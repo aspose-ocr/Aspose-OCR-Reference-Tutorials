@@ -65,7 +65,6 @@ Aspose OCR 能處理 **50+** 種影像格式，且可應付多達 **1,000 頁** 
 `GpuSettings` 是一個設定容器，用於指定 OCR 引擎的 GPU 使用參數。載入 `GpuSettings` 物件、啟用它、選擇裝置，並設定記憶體上限。這兩行設定即為 **啟用 GPU 加速** 的核心。
 
 ```java
-// ```java
 import com.aspose.ocr.GpuSettings;
 
 // Enable GPU acceleration and pick device 0
@@ -88,7 +87,6 @@ gpuSettings.setMemoryLimitMb(2048);    // Optional: cap GPU memory at 2 GB
 `OcrEngine` is the main class that performs OCR operations and manages the GPU context. Pass the configured `GpuSettings` instance to the `OcrEngine`. This step binds the GPU context to the OCR runtime, ensuring all subsequent OCR calls use the selected device and memory limits.
 
 ```java
-// ```java
 import com.aspose.ocr.OcrEngine;
 
 // Create the OCR engine and apply the GPU configuration
@@ -103,7 +101,6 @@ ocrEngine.setGpuSettings(gpuSettings);
 `Image` 代表 OCR 引擎處理的記憶體位圖。使用 `Image.load` 方法載入圖像檔案。此方法支援 PNG、JPEG、BMP、TIFF 等多種格式，會自動處理顏色轉換與縮放，以達到最佳 OCR 準確度。
 
 ```java
-// ```java
 import com.aspose.ocr.Image;
 
 // Load the image you want to recognize
@@ -116,7 +113,6 @@ If you need to process many files, wrap the load‑and‑recognize calls in a lo
 `recognize` executes the full OCR pipeline and returns the extracted text as a string. Call `recognize` on the prepared `OcrEngine`. The method performs preprocessing, layout analysis, character classification, and returns a Unicode‑normalized `String` containing the extracted text.
 
 ```java
-// ```java
 // Execute OCR on the image using GPU‑accelerated engine
 String recognizedText = ocrEngine.recognize(inputImage);
 ```
@@ -129,7 +125,6 @@ String recognizedText = ocrEngine.recognize(inputImage);
 將 OCR 結果印出或傳遞給業務邏輯。此最後步驟確認 GPU 加速的管線正確運作，並提供快速方式比對抽取文字與原始圖像。
 
 ```java
-// ```java
 // Show the OCR result in the console
 System.out.println("GPU‑OCR result:\n" + recognizedText);
 ```
@@ -137,7 +132,6 @@ System.out.println("GPU‑OCR result:\n" + recognizedText);
 When you execute the program you should see clear, readable text similar to:
 
 ```java
-// ```
 GPU‑OCR result:
 The quick brown fox jumps over the lazy dog.
 ```
@@ -148,7 +142,6 @@ The quick brown fox jumps over the lazy dog.
 `setMemoryLimitMb` 限制 OCR 引擎可分配的 VRAM 量，防止其他 GPU 密集型應用程式被搶光。依據伺服器的 VRAM 與工作負載調整 `memoryLimitMb`。當 GPU 被多個服務共享時，此設定尤為重要。
 
 ```java
-// ```java
 // Example: Dynamically adjust memory limit based on a config file
 int desiredLimit = Integer.parseInt(System.getProperty("gpu.mem.limit", "1024"));
 gpuSettings.setMemoryLimitMb(desiredLimit);
@@ -172,7 +165,6 @@ gpuSettings.setMemoryLimitMb(desiredLimit);
 Wrap the previous steps in a simple loop to process many files. The GPU context is reused automatically, giving near‑linear scaling for large batches.
 
 ```java
-// ```java
 import java.nio.file.*;
 import java.util.stream.*;
 
