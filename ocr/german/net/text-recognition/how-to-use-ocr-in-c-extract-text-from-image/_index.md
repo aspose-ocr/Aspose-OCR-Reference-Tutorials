@@ -144,7 +144,7 @@ dotnet run
 
 Wenn Sie koreanische Zeichen sehen, die dem Bild ähneln, herzlichen Glückwunsch – Sie haben **wie man OCR verwendet** mit Aspose.OCR gemeistert!
 
-![Beispiel für die Verwendung von OCR](image.png)
+
 
 *Bild-Alt-Text: Beispiel‑Diagramm zur Verwendung von OCR, das den Ablauf vom Laden eines Bildes bis zum Ausdrucken des erkannten Textes zeigt.*
 

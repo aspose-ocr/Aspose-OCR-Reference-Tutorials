@@ -300,6 +300,6 @@ Miłego kodowania i niech Twoje pamięci podręczne pozostaną szczupłe!
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak przetwarzać wsadowo obrazy OCR przy użyciu List w Aspose.OCR dla .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Wyodrębnianie tekstu z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Jak wyodrębnić tekst z archiwów ZIP przy użyciu Aspose.OCR dla .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [Jak przetwarzać wsadowo obrazy OCR przy użyciu List w Aspose.OCR dla .NET](/ocr/pl/net/ocr-configuration/ocr-operation-with-list/)
+- [Wyodrębnianie tekstu z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/pl/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Jak wyodrębnić tekst z archiwów ZIP przy użyciu Aspose.OCR dla .NET](/ocr/pl/net/ocr-configuration/ocr-operation-with-archive/)

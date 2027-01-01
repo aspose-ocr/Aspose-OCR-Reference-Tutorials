@@ -241,6 +241,6 @@ Haben Sie weitere Fragen zu **wie man Dokumente in Java OCR‑t** oder möchten 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Features meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-- [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/de/java/ocr-operations/)
+- [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/de/java/ocr-operations/recognize-pdf/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/de/net/text-recognition/recognize-pdf/)

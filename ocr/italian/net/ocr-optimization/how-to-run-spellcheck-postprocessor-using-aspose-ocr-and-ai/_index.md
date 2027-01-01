@@ -289,6 +289,6 @@ Se incontri un'eccezione come `ModelNotFoundException`, verifica che `DirectoryM
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Crea Processore di Correzione Ortografica con Aspose OCR AI – Guida Completa](/ocr/english/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/)
-- [Come eseguire OCR con Aspose – Guida completa per aggiungere un postprocessore](/ocr/english/python/general/how-to-run-ocr-with-aspose-complete-guide-to-adding-a-postpr/)
-- [come eseguire OCR con Aspose AI – Guida passo‑passo](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
+- Crea Processore di Correzione Ortografica con Aspose OCR AI – Guida Completa
+- [Come eseguire OCR con Aspose – Guida completa per aggiungere un postprocessore](/ocr/it/python/general/how-to-run-ocr-with-aspose-complete-guide-to-adding-a-postpr/)
+- [come eseguire OCR con Aspose AI – Guida passo‑passo](/ocr/it/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)

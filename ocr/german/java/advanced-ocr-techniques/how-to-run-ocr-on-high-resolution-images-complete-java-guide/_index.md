@@ -38,7 +38,7 @@ In diesem Tutorial führen wir Sie durch das Laden eines hochauflösenden Bildes
 
 **Voraussetzungen:** Java 11+ (oder ein aktuelles JDK), eine OCR‑Bibliothek, die `OcrEngine` bereitstellt (z. B. Tesseract‑Java oder ein kommerzielles SDK), und eine TIFF‑Datei, die Sie scannen möchten. Keine weiteren externen Werkzeuge erforderlich.
 
-![wie man OCR auf hochauflösendem TIFF‑Bild ausführt](ocr-highres.png)
+
 
 *Image alt text: wie man OCR auf hochauflösendem TIFF‑Bild ausführt*
 

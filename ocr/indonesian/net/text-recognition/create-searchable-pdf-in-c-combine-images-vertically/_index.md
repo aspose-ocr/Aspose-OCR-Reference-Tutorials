@@ -122,7 +122,7 @@ Sebagian besar dokumen yang dipindai adalah PDF multi‑halaman, jadi kami perlu
 
 File yang dihasilkan (`combined_searchable.pdf`) berisi teks yang dapat dipilih dan dicari di bawah setiap gambar halaman—tepat apa yang Anda butuhkan untuk **membuat PDF yang dapat dicari** dari sumber yang dipindai.
 
-![Buat PDF yang dapat dicari contoh](/images/create-searchable-pdf.png "contoh pdf yang dapat dicari")
+
 
 *Teks alt gambar: contoh pdf yang dapat dicari menampilkan PDF gabungan dengan teks yang dapat dicari.*
 

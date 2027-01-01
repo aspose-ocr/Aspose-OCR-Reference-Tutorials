@@ -196,6 +196,6 @@ mvn clean compile exec:java -Dexec.mainClass="com.aspose.ocr.examples.SimpleOcrD
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれ、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [JavaでOCRを使用する方法 – 完全ステップバイステップガイド](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-complete-step-by-step-guide/)
-- [Javaで画像にOCRを実行する – 完全 Aspose OCR ガイド](/ocr/english/java/ocr-operations/run-ocr-on-image-with-java-complete-aspose-ocr-guide/)
-- [Javaで Aspose OCR を使用して OCR を実行する方法 – ステップバイステップガイド](/ocr/english/java/ocr-operations/how-to-perform-ocr-with-aspose-ocr-in-java-step-by-step-guid/)
+- [JavaでOCRを使用する方法 – 完全ステップバイステップガイド](/ocr/ja/java/ocr-operations/how-to-use-ocr-in-java-complete-step-by-step-guide/)
+- [Javaで画像にOCRを実行する – 完全 Aspose OCR ガイド](/ocr/ja/java/ocr-operations/run-ocr-on-image-with-java-complete-aspose-ocr-guide/)
+- [Javaで Aspose OCR を使用して OCR を実行する方法 – ステップバイステップガイド](/ocr/ja/java/ocr-operations/how-to-perform-ocr-with-aspose-ocr-in-java-step-by-step-guid/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Γρήγορη μορφοποίηση JSON σε Python και μάθετε πώς να μετατρέπετε JSON
   σε dict ή να φορτώνετε JSON string σε Python για επεξεργασία δεδομένων. Οδηγός βήμα‑βήμα.
-draft: false
 keywords:
 - pretty print json python
 - convert json to dict
@@ -296,6 +296,6 @@ python pretty_json_demo.py
 
 Οι παρακάτω οδηγίες καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Χρησιμοποιήσετε το Aspose OCR για Αποτέλεσμα JSON στην Αναγνώριση Εικόνας](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Πώς να χρησιμοποιήσετε το Aspose OCR για λήψη αποτελεσμάτων JSON στην αναγνώριση εικόνων](/ocr/spanish/net/text-recognition/get-result-as-json/)
-- [Πώς να χρησιμοποιήσετε το Aspose OCR για JSON‑αποτελέσματα στην αναγνώριση εικόνων](/ocr/german/net/text-recognition/get-result-as-json/)
+- [Πώς να Χρησιμοποιήσετε το Aspose OCR για Αποτέλεσμα JSON στην Αναγνώριση Εικόνας](/ocr/el/net/text-recognition/get-result-as-json/)
+- [Πώς να χρησιμοποιήσετε το Aspose OCR για λήψη αποτελεσμάτων JSON στην αναγνώριση εικόνων](/ocr/el/net/text-recognition/get-result-as-json/)
+- [Πώς να χρησιμοποιήσετε το Aspose OCR για JSON‑αποτελέσματα στην αναγνώριση εικόνων](/ocr/el/net/text-recognition/get-result-as-json/)

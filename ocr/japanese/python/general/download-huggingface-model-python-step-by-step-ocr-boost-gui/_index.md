@@ -39,7 +39,7 @@ url: /ja/python/general/download-huggingface-model-python-step-by-step-ocr-boost
 
 それでは実装に入りましょう。
 
-![download huggingface model python workflow](image.png "download huggingface model python diagram")
+
 
 ## Step 1: OCR エンジンのセットアップと使用言語の選択  
 *(ここから **extract text from image python** を開始します。)*

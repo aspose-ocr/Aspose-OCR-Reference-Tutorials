@@ -230,4 +230,4 @@ python process_invoice.py
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [請求書で OCR を実行する方法 – Python で画像からテキストを抽出](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
+- [請求書で OCR を実行する方法 – Python で画像からテキストを抽出](/ocr/ja/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)

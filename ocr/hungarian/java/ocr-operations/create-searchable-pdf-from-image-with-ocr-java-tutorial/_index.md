@@ -188,4 +188,4 @@ Most már **konvertálhatsz képet PDF‑be**, **felismerheted a szöveget a ké
 
 Van kérdésed a szélsőséges esetekkel, licenceléssel vagy teljesítményhangolással kapcsolatban? Írj kommentet alább, és jó kódolást kívánunk! 
 
-![OCR folyamatot ábrázoló diagram – kereshető pdf létrehozása](/images/ocr-pipeline.png "Kereshető PDF diagram")
+

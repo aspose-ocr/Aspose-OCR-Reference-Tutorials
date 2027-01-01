@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Zainicjuj silnik OCR w Pythonie, aby wyodrębniać tekst z wielostronicowych
   plików PDF, używając własnych słowników, ustawień języka i określania regionu.
-draft: false
 keywords:
 - initialize OCR engine
 - configure OCR language
@@ -282,6 +282,6 @@ Właśnie nauczyłeś się **
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz wyczerpujące wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-- [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/pl/java/ocr-operations/)
+- [recognize text image with Aspose OCR for multiple languages](/ocr/pl/net/ocr-settings/working-with-different-languages/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/pl/net/ocr-optimization/)

@@ -285,6 +285,6 @@ Prova det, justera språkinställningarna, och se hur dina data blir omedelbart 
 
 ## Vad bör du lära dig härnäst?
 
-- [Extrahera text från bild med Aspose OCR – Steg‑för‑steg‑guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Extrahera text från bild – OCR‑optimering med Aspose.OCR för .NET](/ocr/english/net/ocr-optimization/)
+- [Extrahera text från bild med Aspose OCR – Steg‑för‑steg‑guide](/ocr/sv/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/sv/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extrahera text från bild – OCR‑optimering med Aspose.OCR för .NET](/ocr/sv/net/ocr-optimization/)

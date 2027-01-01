@@ -211,4 +211,4 @@ class PreprocessDemo
 
 มีคำถามหรือกรณีแปลก ๆ ไหม? แสดงความคิดเห็นและเรามาแก้ไขด้วยกัน. Happy coding!  
 
-![how to deskew image example](deskew-example.png "how to deskew image example")
+

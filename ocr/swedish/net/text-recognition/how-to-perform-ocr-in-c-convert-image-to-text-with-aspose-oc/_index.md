@@ -223,10 +223,10 @@ Vad blir nästa steg? Prova att mata in PDF‑filer i motorn (genom att konverte
 
 Känn dig fri att lämna en kommentar om du stöter på problem eller upptäcker ett smart knep—lycka till med kodandet!
 
-![Exempel på hur man utför OCR](/images/ocr-example.png "Hur man utför OCR i C# – visuell översikt")
+
 
 ## Relaterade handledningar
 
-- [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Konvertera bild till text – Utför OCR på bild från URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Hur man OCR‑bild – Utför OCR på bild i OCR‑bildigenkänning](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/sv/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Konvertera bild till text – Utför OCR på bild från URL](/ocr/sv/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Hur man OCR‑bild – Utför OCR på bild i OCR‑bildigenkänning](/ocr/sv/net/image-and-drawing-recognition/perform-ocr-on-image/)

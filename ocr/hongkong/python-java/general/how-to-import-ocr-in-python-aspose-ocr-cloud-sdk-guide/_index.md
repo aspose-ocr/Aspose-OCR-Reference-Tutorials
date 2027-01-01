@@ -169,6 +169,6 @@ A: 雲端 SDK 會將影像傳送至 Aspose 伺服器進行處理，因此 OCR �
 
 以下教學與本指南的技巧密切相關，能幫助你進一步掌握 API 功能並探索不同的實作方式：
 
-- [使用 Aspose.OCR 進行語言辨識的影像文字 OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [使用 Aspose.OCR for Java 從 URL 取得影像文字](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [Extrahera text från bild med Aspose OCR – Steg‑för‑steg guide](/ocr/swedish/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [使用 Aspose.OCR 進行語言辨識的影像文字 OCR](/ocr/zh-hant/java/ocr-operations/perform-ocr-language-selection/)
+- [使用 Aspose.OCR for Java 從 URL 取得影像文字](/ocr/zh-hant/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Extrahera text från bild med Aspose OCR – Steg‑för‑steg guide](/ocr/zh-hant/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)

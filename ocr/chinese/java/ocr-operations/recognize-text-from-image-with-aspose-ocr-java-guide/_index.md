@@ -170,6 +170,6 @@ Aspose 让将 OCR 输出导出为 DOCX 文件变得非常简单。当需要可�
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行扩展。每篇资源都包含完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能并在项目中探索替代实现方式。
 
-- [使用 Aspose.OCR BufferedImage 将图像转换为文本（Java）](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [使用 Aspose.OCR 检测区域模式从图像提取文字（Java）](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [使用 Aspose.OCR 按语言 OCR 图像文字](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [使用 Aspose.OCR BufferedImage 将图像转换为文本（Java）](/ocr/zh/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [使用 Aspose.OCR 检测区域模式从图像提取文字（Java）](/ocr/zh/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [使用 Aspose.OCR 按语言 OCR 图像文字](/ocr/zh/java/ocr-operations/perform-ocr-language-selection/)

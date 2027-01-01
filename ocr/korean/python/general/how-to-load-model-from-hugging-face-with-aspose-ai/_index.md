@@ -210,7 +210,7 @@ Model response:
 
 ## 시각적 개요
 
-![Aspose AI를 사용하여 **how to load model from Hugging Face**를 설명하고 GPU 레이어가 적용되는 위치를 보여주는 다이어그램](image.png)
+
 
 ## 일반적인 질문
 
@@ -243,6 +243,6 @@ Aspose AI와 함께 **how to load model from Hugging Face**에 대한 완전하�
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대안 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose OCR로 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Java에서 Aspose OCR 라이선스 설정 및 확인 방법](/ocr/english/java/ocr-basics/set-license/)
-- [Aspose.OCR을 사용하여 언어별 이미지 텍스트 OCR 방법](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR로 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/ko/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Java에서 Aspose OCR 라이선스 설정 및 확인 방법](/ocr/ko/java/ocr-basics/set-license/)
+- [Aspose.OCR을 사용하여 언어별 이미지 텍스트 OCR 방법](/ocr/ko/java/ocr-operations/perform-ocr-language-selection/)

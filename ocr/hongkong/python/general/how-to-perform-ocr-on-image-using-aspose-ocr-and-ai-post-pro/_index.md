@@ -217,5 +217,5 @@ python ocr_receipt.py
 
 以下教學與本指南的技術緊密相關，提供完整的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在專案中探索其他實作方式。
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [How to Perform OCR in C# – Extract Text from Image Using Aspose OCR](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/zh-hant/java/ocr-operations/perform-ocr-language-selection/)
+- [How to Perform OCR in C# – Extract Text from Image Using Aspose OCR](/ocr/zh-hant/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)

@@ -205,4 +205,4 @@ Evet. Aspose.OCR çapraz platformdur; sadece .NET çalışma zamanının kurulu 
 
 Bir sonraki meydan okumaya hazır mısınız? OCR dil algılaması eklemeyi deneyin ya da bu akışı bir web API'ye entegre edin, böylece kullanıcılar görüntüleri yükleyip anında ePub dosyaları alabilir. Kodlamaktan keyif alın ve o tozlu taramaları şık dijital kitaplara dönüştürmenin tadını çıkarın!
 
-![how to use aspose OCR to create an ePub file](/images/aspose-ocr-epub.png)
+

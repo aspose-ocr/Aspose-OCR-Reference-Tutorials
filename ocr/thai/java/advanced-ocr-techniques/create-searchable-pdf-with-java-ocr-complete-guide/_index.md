@@ -230,6 +230,6 @@ mvn compile exec:java -Dexec.mainClass="com.example.ocr.QuickDemo"
 
 ## บทเรียนที่เกี่ยวข้อง
 
-- [จดจำข้อความ PDF – การดำเนินการ OCR ด้วย Aspose.OCR สำหรับ Java](/ocr/english/java/ocr-operations/)
-- [OCR จดจำเอกสาร PDF ใน Aspose.OCR สำหรับ Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [วิธี OCR PDF ใน .NET ด้วย Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [จดจำข้อความ PDF – การดำเนินการ OCR ด้วย Aspose.OCR สำหรับ Java](/ocr/th/java/ocr-operations/)
+- [OCR จดจำเอกสาร PDF ใน Aspose.OCR สำหรับ Java](/ocr/th/java/ocr-operations/recognize-pdf/)
+- [วิธี OCR PDF ใน .NET ด้วย Aspose.OCR](/ocr/th/net/text-recognition/recognize-pdf/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-12-03
 description: Μάθετε πώς να παραθέτετε τα τοπικά μοντέλα AI, να ανακτάτε τη διαδρομή
   αποθήκευσης του μοντέλου και να επαληθεύετε ότι η μηχανή AI έχει αρχικοποιηθεί σε
   λίγα απλά βήματα.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -275,5 +275,5 @@ INFO:root:AI engine ready for inference.
 
 Τα παρακάτω tutorials καλύπτουν στενά συνδεδεμένα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Λίστα αποθηκευμένων μοντέλων – πώς να δείτε το φάκελο κρυφής μνήμης και να εμφανίσετε τη διαδρομή](/ocr/english/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
-- [πώς να διαγράψετε αρχεία σε Python – tutorial καθαρισμού κρυφής μνήμης μοντέλων](/ocr/english/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)
+- [Λίστα αποθηκευμένων μοντέλων – πώς να δείτε το φάκελο κρυφής μνήμης και να εμφανίσετε τη διαδρομή](/ocr/el/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
+- [πώς να διαγράψετε αρχεία σε Python – tutorial καθαρισμού κρυφής μνήμης μοντέλων](/ocr/el/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)

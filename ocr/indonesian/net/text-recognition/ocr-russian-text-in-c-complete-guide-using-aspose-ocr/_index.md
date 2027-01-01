@@ -289,10 +289,10 @@ Ingat, kunci OCR yang handal adalah bahan sumber yang baik: font yang jelas, DPI
 
 Ada pertanyaan atau gambar sulit yang tidak mau bekerja? Tinggalkan komentar di bawah, dan selamat coding!  
 
-![ocr russian text example](ocr-russian-example.png){alt="ocr russian text example"}
+
 
 ## Tutorial Terkait
 
-- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [mengenali gambar teks dengan Aspose OCR untuk banyak bahasa](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Ekstrak Teks dari Gambar Menggunakan Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
+- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/id/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [mengenali gambar teks dengan Aspose OCR untuk banyak bahasa](/ocr/id/net/ocr-settings/working-with-different-languages/)
+- [Ekstrak Teks dari Gambar Menggunakan Aspose.OCR .NET](/ocr/id/net/image-and-drawing-recognition/)

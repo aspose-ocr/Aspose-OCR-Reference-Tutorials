@@ -272,6 +272,6 @@ namespace ReceiptOcrDemo
 
 निम्नलिखित ट्यूटोरियल उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट में वैकल्पिक इम्प्लीमेंटेशन एप्रोच का अन्वेषण कर सकें।
 
-- [इमेज से टेक्स्ट निकालें – .NET के लिए Aspose.OCR के साथ OCR अनुकूलन](/ocr/english/net/ocr-optimization/)
-- [AspOCR का उपयोग कैसे करें: .NET के लिए इमेज OCR फ़िल्टर प्रीप्रोसेस](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Aspose.OCR का उपयोग करके भाषा चयन के साथ इमेज टेक्स्ट निकालें C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [इमेज से टेक्स्ट निकालें – .NET के लिए Aspose.OCR के साथ OCR अनुकूलन](/ocr/hi/net/ocr-optimization/)
+- [AspOCR का उपयोग कैसे करें: .NET के लिए इमेज OCR फ़िल्टर प्रीप्रोसेस](/ocr/hi/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Aspose.OCR का उपयोग करके भाषा चयन के साथ इमेज टेक्स्ट निकालें C#](/ocr/hi/net/ocr-configuration/ocr-operation-with-language-selection/)

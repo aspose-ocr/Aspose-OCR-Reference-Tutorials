@@ -34,7 +34,7 @@ url: /ko/java/ocr-operations/aspose-ocr-java-example-extract-text-from-a-region/
 
 그게 전부입니다. 추가 OCR 엔진이나 네이티브 바이너리 없이 순수 Java와 Aspose만 있으면 됩니다.
 
-![Aspose OCR Java example screenshot](/images/aspose-ocr-java-example.png "Aspose OCR Java example showing region extraction")
+
 
 ## Aspose OCR Java 예제 – OCR 엔진 초기화
 

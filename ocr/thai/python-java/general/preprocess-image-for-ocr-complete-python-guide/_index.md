@@ -259,7 +259,7 @@ def batch_extract(folder: str):
 
 ## Visual Summary
 
-![preprocess image for OCR example](/images/ocr_preprocess_example.png "แผนภาพแสดง pipeline การเตรียมภาพสำหรับ OCR: deskew → binarize → denoise → OCR engine")
+
 
 *แผนภาพนี้แสดงแต่ละขั้นตอนของ workflow **preprocess image for OCR** ตั้งแต่สแกนดิบจนถึงผลลัพธ์ข้อความขั้นสุดท้าย*
 
@@ -277,6 +277,6 @@ Happy coding, and may your OCR results be ever crystal‑clear!
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบต่าง ๆ ในโปรเจกต์ของคุณ
 
-- [สกัดข้อความจากภาพด้วย Aspose OCR – คู่มือขั้นตอนโดยละเอียด](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [คำนวณมุมเอียงสำหรับการเตรียมภาพ OCR](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
-- [วิธีตั้งค่า Threshold Value ในการจดจำภาพ OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [สกัดข้อความจากภาพด้วย Aspose OCR – คู่มือขั้นตอนโดยละเอียด](/ocr/th/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [คำนวณมุมเอียงสำหรับการเตรียมภาพ OCR](/ocr/th/net/skew-angle-calculation/calculate-skew-angle/)
+- [วิธีตั้งค่า Threshold Value ในการจดจำภาพ OCR](/ocr/th/net/ocr-settings/set-threshold-value/)

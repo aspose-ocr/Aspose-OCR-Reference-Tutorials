@@ -261,6 +261,6 @@ Veel programmeerplezier, en onthoud dat nauwkeurige OCR begint met een duidelijk
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/nl/net/text-recognition/get-recognition-result/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/nl/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/nl/net/image-and-drawing-recognition/recognize-image-from-stream/)

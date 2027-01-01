@@ -179,7 +179,7 @@ Artık uygulamanız **görüntüleri OCR ile gerçek zamanlı işliyor**, her ye
 
 ## Görsel Özet
 
-![convert images to text example](/images/convert-images-to-text.png "convert images to text workflow diagram")
+
 
 *Yukarıdaki diyagram, uçtan uca akışı görselleştiriyor: gelen görüntüler → batch OCR → düz‑metin dosyaları.*
 

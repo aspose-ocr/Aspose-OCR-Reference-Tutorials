@@ -153,7 +153,7 @@ Nếu ảnh không chứa ký tự nào có thể nhận dạng, chuỗi sẽ r�
 
 Dưới đây là ảnh chụp màn hình placeholder minh họa phản hồi JSON bạn sẽ nhận được sau một yêu cầu OCR thành công.
 
-![How to perform OCR result – screenshot of JSON response showing extracted text](/images/ocr-result.png)
+
 
 *Alt text:* **kết quả thực hiện OCR screenshot hiển thị văn bản đã trích xuất từ hình ảnh**
 
@@ -230,6 +230,6 @@ Chúc lập trình vui vẻ, và hy vọng văn bản của bạn luôn rõ ràn
 
 ## Các Hướng Dẫn Liên Quan
 
-- [Cách OCR Hình Ảnh – Thực Hiện OCR trên Hình Ảnh trong Nhận Diện Hình Ảnh OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [Cách Sử Dụng Aspose để Nhận Diện Hình Ảnh từ Stream trong Nhận Diện Hình Ảnh OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Cách Đặt Giá Trị Ngưỡng trong Nhận Diện Hình Ảnh OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Cách OCR Hình Ảnh – Thực Hiện OCR trên Hình Ảnh trong Nhận Diện Hình Ảnh OCR](/ocr/vi/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Cách Sử Dụng Aspose để Nhận Diện Hình Ảnh từ Stream trong Nhận Diện Hình Ảnh OCR](/ocr/vi/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Cách Đặt Giá Trị Ngưỡng trong Nhận Diện Hình Ảnh OCR](/ocr/vi/net/ocr-settings/set-threshold-value/)

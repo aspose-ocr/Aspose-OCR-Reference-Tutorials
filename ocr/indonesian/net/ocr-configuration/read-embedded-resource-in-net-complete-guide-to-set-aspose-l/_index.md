@@ -209,7 +209,7 @@ string json = await reader.ReadToEndAsync();
 
 ## Gambaran Visual
 
-![Diagram yang menggambarkan cara membaca sumber daya tersemat dan menetapkan lisensi Aspose](read-embedded-resource-diagram.png)
+
 
 *Alt text:* read embedded resource – diagram yang menunjukkan proses penyematan, pengambilan dengan GetManifestResourceStream, dan penerapan lisensi Aspose.
 

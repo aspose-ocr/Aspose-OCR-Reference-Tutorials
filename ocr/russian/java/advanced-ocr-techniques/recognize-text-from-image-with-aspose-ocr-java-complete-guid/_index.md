@@ -66,7 +66,7 @@ url: /ru/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-
 
 > **Prerequisites** – Java 8 или новее, базовая среда Maven/Gradle и изображение (JPEG, PNG, BMP), которое вы хотите сканировать. Предыдущий опыт работы с OCR не требуется.
 
-![recognize text from image example](/images/ocr-example.png "Example of recognizing text from image using Aspose OCR")
+
 
 ## Распознавание текста с изображения – полный пример на Java
 
@@ -240,6 +240,6 @@ my-ocr-project/
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/ru/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/ru/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/ru/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

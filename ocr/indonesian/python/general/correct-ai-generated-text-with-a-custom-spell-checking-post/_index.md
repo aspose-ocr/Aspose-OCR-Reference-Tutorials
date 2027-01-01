@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-15
 description: Perbaiki teks yang dihasilkan AI secara instan dengan menerapkan pemeriksaan
   ejaan dalam Python. Pelajari post‑processor yang dapat digunakan kembali untuk membersihkan
   output LLM.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -220,4 +220,4 @@ Silakan bereksperimen dengan pengaturan opsional, dan bagikan peningkatan Anda k
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/id/java/ocr-operations/perform-ocr-language-selection/)

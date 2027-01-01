@@ -61,7 +61,7 @@ Trong hướng dẫn này, chúng ta sẽ đi qua một ví dụ thực tế cho
 
 Không cần kinh nghiệm trước với Aspose; chỉ cần kiến thức cơ bản về C# và Visual Studio (hoặc IDE yêu thích). Hãy bắt đầu.
 
-![Ví dụ tiền xử lý hình ảnh cho OCR](preprocess-ocr.png "Tiền xử lý hình ảnh cho OCR")
+
 
 ## Bước 1: Thiết lập Aspose.OCR Engine – Tiền xử lý hình ảnh cho OCR
 
@@ -217,6 +217,6 @@ Hãy tự do thử nghiệm các giá trị bộ lọc, thử các định dạn
 
 ## Các Hướng Dẫn Liên Quan
 
-- [Tiền xử lý Image OCR với Aspose.OCR Filters cho .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Trích xuất Văn bản từ Image – Tối ưu OCR với Aspose.OCR cho .NET](/ocr/english/net/ocr-optimization/)
-- [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Tiền xử lý Image OCR với Aspose.OCR Filters cho .NET](/ocr/vi/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Trích xuất Văn bản từ Image – Tối ưu OCR với Aspose.OCR cho .NET](/ocr/vi/net/ocr-optimization/)
+- [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/vi/net/ocr-configuration/ocr-operation-with-language-selection/)

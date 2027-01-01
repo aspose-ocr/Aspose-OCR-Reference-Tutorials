@@ -108,7 +108,7 @@ class AutoDownloadExample
 ```
 
 > **ตัวอย่างภาพ**  
-> ![ตัวอย่าง PNG ที่มีข้อความ Cyrillic ใช้สำหรับ recognize text from image](cyrillic_sample.png)
+> 
 
 `OcrImage.FromFile` รองรับ PNG, JPEG, BMP, และรูปแบบอื่น ๆ อีกหลายชนิด. หากคุณต้องการทำงานกับ `Stream` (เช่นจากเว็บ API), มี overload ที่รับอ็อบเจ็กต์ `Stream` ด้วย.  
 
@@ -235,6 +235,6 @@ class AutoDownloadExample
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ทางเลือกในโปรเจกต์ของคุณ.  
 
-- [สกัดข้อความจากภาพ C# พร้อมการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [recognize text image ด้วย Aspose OCR สำหรับหลายภาษา](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [สกัดข้อความจากภาพ – การปรับแต่ง OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-optimization/)
+- [สกัดข้อความจากภาพ C# พร้อมการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/th/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [recognize text image ด้วย Aspose OCR สำหรับหลายภาษา](/ocr/th/net/ocr-settings/working-with-different-languages/)
+- [สกัดข้อความจากภาพ – การปรับแต่ง OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/th/net/ocr-optimization/)

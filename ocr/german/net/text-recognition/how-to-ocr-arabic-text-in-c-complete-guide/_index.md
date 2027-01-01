@@ -69,7 +69,7 @@ In diesem Tutorial führen wir Sie durch ein vollständig funktionierendes Beisp
 
 Keine zusätzlichen OCR‑Engines oder externen Tools sind nötig; Aspose.OCR lädt die arabischen Sprachdaten beim ersten Ausführen des Codes automatisch herunter.
 
-![Wie man Arabisch OCR‑t Beispiel](/images/how-to-ocr-arabic.png "Wie man Arabisch OCR‑t Beispiel")
+
 
 *Bild‑Alt‑Text: Wie man Arabisch OCR‑t Beispiel, das die Konsolenausgabe des erkannten arabischen Textes zeigt.*
 
@@ -245,6 +245,6 @@ Haben Sie weitere Fragen zum Erkennen von Text aus PNG‑Dateien, zum Umgang mit
 
 ## Verwandte Tutorials
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/de/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [recognize text image with Aspose OCR for multiple languages](/ocr/de/net/ocr-settings/working-with-different-languages/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/de/net/ocr-optimization/prepare-rectangles/)

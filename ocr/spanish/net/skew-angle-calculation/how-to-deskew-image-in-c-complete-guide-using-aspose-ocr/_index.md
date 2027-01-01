@@ -39,7 +39,7 @@ En este tutorial recorreremos todo el proceso: desde instalar la biblioteca, hab
 
 No se requieren otras herramientas de terceros. La biblioteca maneja la corrección de inclinación, OCR e incluso la detección de idioma internamente.
 
-![ejemplo de cómo corregir la inclinación de la imagen](/images/deskew-example.png "cómo corregir la inclinación de la imagen usando Aspose OCR")
+
 
 ## Paso 1: Configurar el proyecto e instalar Aspose.OCR
 

@@ -225,4 +225,4 @@ Jste připraveni na další krok? Zkuste vyměnit jazyk, experimentovat s vlastn
 
 Máte otázky nebo jste narazili na podivný okrajový případ? Zanechte komentář níže; rád vám pomohu doladit workflow. Šťastné programování a ať je vaše OCR vždy krystalicky čisté!  
 
-![Diagram ukazující pipeline předzpracování OCR – extrahování textu z obrázku po redukci šumu, adaptivním prahování a vyrovnání](extract-text-from-image-ocr-pipeline.png)
+

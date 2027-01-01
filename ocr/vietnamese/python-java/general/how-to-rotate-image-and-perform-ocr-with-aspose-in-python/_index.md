@@ -71,7 +71,7 @@ rotated_image = source_image.rotate_flip(RotateFlipType.ROTATE_90_CLOCKWISE)
 > **Trường hợp đặc biệt:** Nếu bạn không chắc hình ảnh cần quay 90°, 180° hay 270°, bạn có thể kiểm tra `source_image.width` so với `source_image.height` hoặc sử dụng thẻ định hướng `exif`. Phương thức `rotate_flip` của Aspose cũng hỗ trợ `ROTATE_180` và `ROTATE_270_CLOCKWISE`.
 
 > **Xem trước hình ảnh (tùy chọn):**  
-> ![how to rotate image example](/assets/rotate-demo.png "How to rotate image – before and after rotation")
+> 
 
 ---
 

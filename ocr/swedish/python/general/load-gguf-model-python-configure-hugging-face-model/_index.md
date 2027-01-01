@@ -209,6 +209,6 @@ Om du ser något liknande, grattis – du har framgångsrikt **load gguf model p
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man ställer in licens och verifierar Aspose.OCR‑licens i Java](/ocr/english/java/ocr-basics/set-license/)
-- [Hur man OCR‑läser bildtext med språk med Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Hur man utför bildtextutdrag från ström med Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Hur man ställer in licens och verifierar Aspose.OCR‑licens i Java](/ocr/sv/java/ocr-basics/set-license/)
+- [Hur man OCR‑läser bildtext med språk med Aspose.OCR](/ocr/sv/java/ocr-operations/perform-ocr-language-selection/)
+- [Hur man utför bildtextutdrag från ström med Aspose OCR](/ocr/sv/net/image-and-drawing-recognition/recognize-image-from-stream/)

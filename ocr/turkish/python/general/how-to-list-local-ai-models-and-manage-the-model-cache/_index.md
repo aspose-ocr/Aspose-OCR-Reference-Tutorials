@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-12-03
 description: Yerel AI modellerini listelemeyi, model depolama yolunu almayı ve AI
   motorunun başlatıldığını birkaç basit adımda doğrulamayı öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -273,5 +273,5 @@ Betik'i ortamınıza göre uyarlamaktan, ek SDK özelliklerini denemekten ve top
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [list cached models – how to view cache folder and show cache directory](/ocr/english/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
-- [how to delete files in Python – clear model cache tutorial](/ocr/english/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)
+- [list cached models – how to view cache folder and show cache directory](/ocr/tr/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
+- [how to delete files in Python – clear model cache tutorial](/ocr/tr/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)

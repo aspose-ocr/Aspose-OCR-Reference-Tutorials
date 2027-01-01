@@ -185,4 +185,4 @@ namespace ExtractCyrillicDemo
 
 직접 스크린샷을 가지고 시도해 보고, 언어 팩을 아랍어·중국어 등으로 교체해 보세요. 전 세계 어디서든 같은 패턴으로 OCR 결과를 얻을 수 있습니다. 즐거운 코딩 되시고, OCR 결과가 언제나 선명하길 바랍니다! 
 
-![Extract text from image example](extract-text-from-image.png "Extract text from image example")
+

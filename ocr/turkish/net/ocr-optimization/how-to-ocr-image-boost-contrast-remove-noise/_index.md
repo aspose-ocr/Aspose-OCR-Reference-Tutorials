@@ -38,7 +38,7 @@ Bu öğreticide, baştan sona bir çözüm üzerinden adım adım ilerleyeceğiz
 
 Hepsi bu. Bunlara sahipseniz doğrudan koda geçebiliriz.
 
-![how to ocr image example](/images/ocr-demo.png){alt="görüntüyü ocr yapma örneği"}
+
 
 ## Adım 1: OCR Motorunu Başlatma – görüntüyü ocr doğru şekilde
 

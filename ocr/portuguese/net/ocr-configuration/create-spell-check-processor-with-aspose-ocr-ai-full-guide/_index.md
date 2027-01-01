@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Crie um processador de verificação ortográfica usando o Aspose OCR AI.
   Aprenda a configurar o modelo, executar o pós‑processador e recuperar o texto corrigido
   em minutos.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -301,6 +301,6 @@ Se o modelo precisar ser baixado, você verá uma linha curta de log como:
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que expandem as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Improve OCR Accuracy with Spell Checking in Images](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Improve OCR Accuracy with Spell Checking in Images](/ocr/pt/net/ocr-optimization/result-correction-with-spell-checking/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/pt/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/pt/net/text-recognition/get-recognition-result/)

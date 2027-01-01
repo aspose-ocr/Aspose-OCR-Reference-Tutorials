@@ -240,7 +240,7 @@ Je zou de gecorrigeerde meertalige tekst in de console moeten zien verschijnen.
 - **Custom dictionaries:** Als je domein gespecialiseerde terminologie gebruikt (medisch, juridisch), voer dan een aangepaste woordenlijst in via `ocrEngine.getSpellCorrector().addUserDictionary(...)`.  
 - **Parallelism:** Java’s `ForkJoinPool` kan meerdere OCR‑taken gelijktijdig uitvoeren, maar let op het geheugenverbruik omdat elke engine beeldbuffers bevat.
 
-![Improve OCR accuracy example](/images/ocr-example.png){alt="Verbeter OCR-nauwkeurigheid screenshot die gecorrigeerde meertalige tekst toont"}
+
 
 ---
 

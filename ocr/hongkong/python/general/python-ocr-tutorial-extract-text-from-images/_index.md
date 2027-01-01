@@ -42,7 +42,7 @@ url: /zh-hant/python/general/python-ocr-tutorial-extract-text-from-images/
 
 > **Pro tip:** 如果你已在使用 virtualenv，現在就啟動它。這樣可以讓相依套件保持整潔，避免版本衝突。
 
-![Python OCR 教學截圖，顯示已辨識文字](path/to/ocr_example.png "Python OCR 教學 – 提取的純文字顯示")
+
 
 ## 步驟 1 – 安裝 Aspose OCR Cloud SDK
 

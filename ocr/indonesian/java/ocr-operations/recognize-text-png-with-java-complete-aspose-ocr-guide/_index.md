@@ -202,6 +202,6 @@ Ada pertanyaan atau ingin berbagi kasus penggunaan menarik? Tinggalkan komentar 
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/id/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/id/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/id/java/ocr-operations/perform-ocr-detect-areas-mode/)

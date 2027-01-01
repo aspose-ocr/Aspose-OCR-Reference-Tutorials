@@ -206,4 +206,4 @@ Most már tudod, **hogyan használjuk az Aspose**‑t **kép konvertálásához 
 
 Készen állsz a következő kihívásra? Próbáld ki az OCR nyelvfelismerést, vagy integráld ezt a folyamatot egy web‑API‑ba, hogy a felhasználók képeket tölthessenek fel, és helyben megkapják az ePub fájlokat. Jó kódolást, és élvezd a poros beolvasott anyagok elegáns digitális könyvekké alakítását!
 
-![hogyan használjuk az Aspose OCR‑t ePub fájl létrehozásához](/images/aspose-ocr-epub.png)
+

@@ -211,6 +211,6 @@ Please remit payment within 30 days.
 
 以下教學涵蓋與本指南緊密相關的主題，建立在此處示範的技巧之上。每個資源都提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Calculate Skew Angle for OCR Image Preprocessing](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/zh-hant/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Calculate Skew Angle for OCR Image Preprocessing](/ocr/zh-hant/net/skew-angle-calculation/calculate-skew-angle/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/zh-hant/net/ocr-settings/set-threshold-value/)

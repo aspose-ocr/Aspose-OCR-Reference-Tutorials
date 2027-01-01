@@ -212,7 +212,7 @@ Model response:
 
 ## दृश्य अवलोकन
 
-![How to load model from hugging face diagram](image.png)
+
 
 *वैकल्पिक पाठ:* Aspose AI का उपयोग करके **how to load model from Hugging Face** को दर्शाने वाला आरेख और जहाँ GPU लेयर्स लागू होती हैं।
 
@@ -247,6 +247,6 @@ Aspose AI वर्तमान में GGUF और ONNX फ़ॉर्मे
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करेंगे।
 
-- [Aspose OCR के साथ इमेज से टेक्स्ट निकालें – चरण‑दर‑चरण गाइड](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Java में Aspose OCR लाइसेंस सेट करना और सत्यापित करना](/ocr/english/java/ocr-basics/set-license/)
-- [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट OCR करना](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR के साथ इमेज से टेक्स्ट निकालें – चरण‑दर‑चरण गाइड](/ocr/hi/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Java में Aspose OCR लाइसेंस सेट करना और सत्यापित करना](/ocr/hi/java/ocr-basics/set-license/)
+- [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट OCR करना](/ocr/hi/java/ocr-operations/perform-ocr-language-selection/)

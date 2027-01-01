@@ -203,7 +203,7 @@ public class OcrController : ControllerBase
 
 Ниже схематическое изображение процесса (ключевое слово присутствует в alt‑тексте для SEO):
 
-![ocr multi page pdf схема конвертации](/images/ocr-multi-page-pdf-flow.png "ocr multi page pdf conversion flow")
+
 
 *Диаграмма показывает: Load PDF → Set HTML output → Recognize → Save per‑page HTML.*
 

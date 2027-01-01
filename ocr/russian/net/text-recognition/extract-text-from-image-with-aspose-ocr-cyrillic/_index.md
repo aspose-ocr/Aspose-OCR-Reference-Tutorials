@@ -243,6 +243,6 @@ using (OcrEngine engine = new OcrEngine())
 
 ## Что стоит изучить дальше?
 
-- [Извлечение текста из изображения C# с выбором языка с помощью Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [распознавание текста изображения с Aspose OCR для нескольких языков](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Извлечение текста из изображения — оптимизация OCR с Aspose.OCR для .NET](/ocr/english/net/ocr-optimization/)
+- [Извлечение текста из изображения C# с выбором языка с помощью Aspose.OCR](/ocr/ru/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [распознавание текста изображения с Aspose OCR для нескольких языков](/ocr/ru/net/ocr-settings/working-with-different-languages/)
+- [Извлечение текста из изображения — оптимизация OCR с Aspose.OCR для .NET](/ocr/ru/net/ocr-optimization/)

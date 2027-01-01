@@ -269,6 +269,6 @@ Jika Anda mengalami kendala, tinggalkan komentar di bawah. Selamat coding, semog
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [mengenali teks gambar dengan Aspose OCR – Tutorial OCR Java Lengkap](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Cara mengekstrak teks dari gambar melalui URL menggunakan Aspose.OCR untuk Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [mengenali teks gambar dengan Aspose OCR – Tutorial OCR Java Lengkap](/ocr/id/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/id/java/ocr-operations/perform-ocr-language-selection/)
+- [Cara mengekstrak teks dari gambar melalui URL menggunakan Aspose.OCR untuk Java](/ocr/id/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

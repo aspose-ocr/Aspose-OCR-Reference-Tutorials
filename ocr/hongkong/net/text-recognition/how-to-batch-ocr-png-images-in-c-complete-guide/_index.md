@@ -105,7 +105,7 @@ class Program
 
 > **預期輸出：** 每個 `image01.png` 皆會產生一個 `image01.txt`，內含辨識出的字元。主控台會列出每個寫入的檔案。
 
-![批量 OCR 圖解](how-to-batch-ocr-diagram.png "說明如何使用 C# 批量 OCR PNG 圖像的圖示")
+
 
 ---
 

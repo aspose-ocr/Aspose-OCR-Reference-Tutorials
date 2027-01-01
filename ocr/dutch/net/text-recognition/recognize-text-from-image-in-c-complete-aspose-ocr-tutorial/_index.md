@@ -202,4 +202,4 @@ Je hebt nu een **volledig, uitvoerbaar voorbeeld** dat laat zien hoe je **tekst 
 
 Klaar voor de volgende uitdaging? Probeer een batch afbeeldingen parallel te verwerken, experimenteer met taalpakketten, of combineer OCR‑output met natural‑language processing om facturen automatisch te categoriseren. De mogelijkheden zijn eindeloos—veel plezier met coderen!
 
-![tekst herkennen uit afbeelding](/images/ocr-sample.png "voorbeeld van tekst herkennen uit afbeelding")
+

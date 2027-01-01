@@ -192,4 +192,4 @@ Pronto para o próximo passo? Tente integrar este script em uma API Flask para q
 
 Feliz codificação, e que seu texto extraído esteja sempre limpo!  
 
-![Diagrama de fluxo mostrando como extrair texto de imagem usando Aspose OCR](workflow.png){: .center-image alt="Fluxo de trabalho para extrair texto de imagem usando Aspose OCR"}
+

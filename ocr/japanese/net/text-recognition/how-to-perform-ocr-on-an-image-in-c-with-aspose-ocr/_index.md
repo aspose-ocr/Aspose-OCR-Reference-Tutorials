@@ -212,6 +212,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには完全な動作コード例とステップバイステップの解説が含まれ、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Aspose.OCR を使用した言語選択付き C# 画像テキスト抽出](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [画像をテキストに変換 – URL から画像の OCR を実行](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [.NET 用 Aspose.OCR で画像からテキストを抽出する方法](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Aspose.OCR を使用した言語選択付き C# 画像テキスト抽出](/ocr/ja/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [画像をテキストに変換 – URL から画像の OCR を実行](/ocr/ja/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [.NET 用 Aspose.OCR で画像からテキストを抽出する方法](/ocr/ja/net/text-recognition/get-recognition-result/)

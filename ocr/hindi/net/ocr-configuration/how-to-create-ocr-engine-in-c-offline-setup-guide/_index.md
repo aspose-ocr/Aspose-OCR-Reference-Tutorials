@@ -47,7 +47,7 @@ url: /hi/net/ocr-configuration/how-to-create-ocr-engine-in-c-offline-setup-guide
 
 बस इतना ही—कोई भी NuGet पैकेज नहीं जो रनटाइम पर इंटरनेट से कनेक्ट हो।
 
-![ऑफ़लाइन OCR प्रवाह दिखाने वाला आरेख – नेटवर्क कॉल्स के बिना OCR इंजन कैसे बनाएं](offline-ocr-diagram.png)
+
 
 *छवि वैकल्पिक पाठ: कैसे OCR इंजन ऑफ़लाइन बनाएं आरेख*
 

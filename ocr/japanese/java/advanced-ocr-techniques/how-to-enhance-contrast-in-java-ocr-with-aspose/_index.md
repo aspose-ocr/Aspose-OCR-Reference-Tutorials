@@ -223,6 +223,6 @@ public class FilterPipelineDemo {
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose OCR で画像からテキストを認識 – 完全な Java OCR チュートリアル](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Aspose.OCR を使用した Java での傾き角度計算方法](/ocr/english/java/ocr-basics/calculate-skew-angle/)
-- [Aspose.OCR Detect Areas モードで Java から画像のテキスト抽出](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Aspose OCR で画像からテキストを認識 – 完全な Java OCR チュートリアル](/ocr/ja/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Aspose.OCR を使用した Java での傾き角度計算方法](/ocr/ja/java/ocr-basics/calculate-skew-angle/)
+- [Aspose.OCR Detect Areas モードで Java から画像のテキスト抽出](/ocr/ja/java/ocr-operations/perform-ocr-detect-areas-mode/)

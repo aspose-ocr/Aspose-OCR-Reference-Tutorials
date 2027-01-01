@@ -217,6 +217,6 @@ Boldog kódolást, és élvezze a képek kereshető szöveggé alakítását!
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [How to Use OCR in Java – Extract Text from Image with Spell Correction](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-image-with-spell-co/)
-- [Convert Image to Text in Java Using Aspose OCR – Full Guide](/ocr/english/java/ocr-operations/convert-image-to-text-in-java-using-aspose-ocr-full-guide/)
-- [How to Enable GPU for OCR in Java – Extract Text from Image](/ocr/english/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
+- [How to Use OCR in Java – Extract Text from Image with Spell Correction](/ocr/hu/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-image-with-spell-co/)
+- [Convert Image to Text in Java Using Aspose OCR – Full Guide](/ocr/hu/java/ocr-operations/convert-image-to-text-in-java-using-aspose-ocr-full-guide/)
+- [How to Enable GPU for OCR in Java – Extract Text from Image](/ocr/hu/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)

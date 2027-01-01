@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Lär dig hur du använder OCR i Java med Aspose. Denna steg‑för‑steg‑guide
   täcker automatisk korrigering av snedställda bilder, automatisk språkdetektering
   och enkel extrahering av text från bilder.
-draft: false
 keywords:
 - how to use OCR
 - auto language detection
@@ -263,12 +263,12 @@ Har du frågor eller vill dela dina resultat? Lämna en kommentar nedan eller ko
 
 ---
 
-![Exempel på hur man använder OCR i Java](/images/ocr-java-example.png "Hur man använder OCR i Java – Aspose demo skärmbild")
+
 
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man OCR‑ar bildtext med språk med Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extrahera text från bild i Java med Aspose.OCR Detektera områden‑läge](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Hur man använder OCR – Avancerade tekniker med Aspose.OCR för Java](/ocr/english/java/advanced-ocr-techniques/)
+- [Hur man OCR‑ar bildtext med språk med Aspose.OCR](/ocr/sv/java/ocr-operations/perform-ocr-language-selection/)
+- [Extrahera text från bild i Java med Aspose.OCR Detektera områden‑läge](/ocr/sv/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Hur man använder OCR – Avancerade tekniker med Aspose.OCR för Java](/ocr/sv/java/advanced-ocr-techniques/)

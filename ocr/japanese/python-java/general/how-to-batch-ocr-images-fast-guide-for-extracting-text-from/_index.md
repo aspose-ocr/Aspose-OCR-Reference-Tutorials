@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-01-12
 description: Pythonで画像を高速にバッチOCRし、JPEGファイルからテキストを抽出する方法。完全に実行可能なサンプルを使って、ステップバイステップのバッチ処理を学びましょう。
-draft: false
 keywords:
 - how to batch OCR images
 - extract text from JPEG files

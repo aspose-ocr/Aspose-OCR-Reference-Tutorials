@@ -199,7 +199,7 @@ class BatchExample
 
 ## Visual Summary
 
-![extract text images example](images/ocr-batch.png){alt="extract text images example"}
+
 
 डायग्राम फ्लो दिखाता है: **PNG फ़ाइलें → ImageStream कलेक्शन → OcrEngine (मैक्स पैरललिज़्म) → OCR परिणाम → कंसोल / डाउनस्ट्रीम स्टोरेज**।
 

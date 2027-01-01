@@ -77,7 +77,7 @@ url: /th/java/advanced-ocr-techniques/recognize-text-from-images-with-java-paral
 
 หากคุณขาดสิ่งใดสิ่งหนึ่ง ให้ดาวน์โหลด JDK ล่าสุดจาก Oracle หรือ AdoptOpenJDK แล้วตั้งค่าโครงการ Maven ง่าย ๆ — ไม่ต้องซับซ้อน.
 
-![แผนภาพการจดจำข้อความจากภาพ](image.png){alt="แผนภาพการจดจำข้อความจากภาพ"}
+
 [แผนภาพการจดจำข้อความจากภาพ](image.png)
 
 ## คำอธิบายไลบรารี Aspose OCR

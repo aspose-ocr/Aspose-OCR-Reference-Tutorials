@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Python OCRチュートリアルでは、画像テキストの認識、ハイレゾリューションOCRの実行、GPUアクセラレートされたOCRを使用したスペイン語テキストの抽出方法を示します。
-draft: false
 keywords:
 - python ocr tutorial
 - recognize image text
@@ -268,5 +268,5 @@ print(final_text)
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説とともに完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [How to Recognize Page Rectangles for OCR Text Recognition in Aspose.OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/ja/java/ocr-operations/perform-ocr-language-selection/)
+- [How to Recognize Page Rectangles for OCR Text Recognition in Aspose.OCR](/ocr/ja/net/ocr-optimization/prepare-rectangles/)

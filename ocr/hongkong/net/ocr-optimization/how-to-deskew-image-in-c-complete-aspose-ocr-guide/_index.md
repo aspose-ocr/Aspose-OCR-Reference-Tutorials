@@ -110,7 +110,7 @@ class DeskewExample
 ```
 
 > **圖像範例**  
-> ![校正圖像範例](/images/deskew-example.png "校正圖像範例")
+> 
 
 ### 為什麼先使用 Deskew Filter？
 
@@ -273,6 +273,6 @@ Total: $1,250.00
 
 以下教學涵蓋與本指南緊密相關的主題，並在此基礎上延伸技術。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通其他 API 功能，並在專案中探索替代實作方式。
 
-- [如何使用 AspOCR：為 .NET 預處理圖像 OCR 濾鏡](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [如何 OCR 圖像 – 在 OCR 圖像辨識中執行圖像 OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [如何設定閾值於 OCR 圖像辨識](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [如何使用 AspOCR：為 .NET 預處理圖像 OCR 濾鏡](/ocr/zh-hant/net/ocr-optimization/preprocessing-filters-for-image/)
+- [如何 OCR 圖像 – 在 OCR 圖像辨識中執行圖像 OCR](/ocr/zh-hant/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [如何設定閾值於 OCR 圖像辨識](/ocr/zh-hant/net/ocr-settings/set-threshold-value/)

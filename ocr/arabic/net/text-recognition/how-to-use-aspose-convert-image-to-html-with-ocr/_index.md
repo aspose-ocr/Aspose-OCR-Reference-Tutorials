@@ -253,7 +253,7 @@ foreach (var file in Directory.GetFiles(@"YOUR_DIRECTORY", "*.jpg"))
 
 جرّبه، عدّل الإعدادات، وشاهد كيف يحول Aspose الصور إلى محتوى جاهز للويب بسهولة. إذا واجهت أي مشاكل، اترك تعليقًا—برمجة سعيدة!  
 
-![مخطط يوضح خط أنابيب OCR من الصورة إلى تخطيط HTML – كيفية استخدام Aspose](/images/ocr-pipeline.png "كيفية استخدام Aspose")
+
 
 ---
 
@@ -261,6 +261,6 @@ foreach (var file in Directory.GetFiles(@"YOUR_DIRECTORY", "*.jpg"))
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [استخراج نص الصورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [تحويل الصورة إلى نص – تنفيذ OCR على صورة من URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [التعرف على نص الصورة باستخدام Aspose OCR لعدة لغات](/ocr/english/net/ocr-settings/working-with-different-languages/)
+- [استخراج نص الصورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/ar/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [تحويل الصورة إلى نص – تنفيذ OCR على صورة من URL](/ocr/ar/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [التعرف على نص الصورة باستخدام Aspose OCR لعدة لغات](/ocr/ar/net/ocr-settings/working-with-different-languages/)

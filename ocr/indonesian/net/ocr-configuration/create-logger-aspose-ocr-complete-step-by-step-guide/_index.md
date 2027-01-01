@@ -276,6 +276,6 @@ Punya pertanyaan tentang path model, integrasi logger, atau optimasi performa? T
 
 Tutorial berikut membahas topik terkait yang memperluas teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose OCR Tutorial – Optical Character Recognition](/ocr/id/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/id/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/id/net/ocr-configuration/ocr-operation-with-language-selection/)

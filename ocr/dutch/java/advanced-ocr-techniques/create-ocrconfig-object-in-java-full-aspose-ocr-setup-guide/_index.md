@@ -194,12 +194,12 @@ De logische volgende stappen zijn het verkennen van taalpakketten (`ocrConfig.se
 
 Heb je meer vragen? Laat een reactie achter, experimenteer met verschillende limieten, en happy coding! 
 
-![Schermafbeelding die laat zien hoe je een OCRConfig-object maakt in Java](/images/create-ocrconfig-object-java.png "OCRConfig-object Java voorbeeld")
+
 
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe licentie instellen en Aspose.OCR-licentie verifiëren in Java](/ocr/english/java/ocr-basics/set-license/)
-- [Tekst extraheren uit afbeelding Java met Aspose.OCR Detect Areas-modus](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [OCR PDF‑documenten herkennen in Aspose.OCR voor Java](/ocr/hongkong/java/ocr-operations/recognize-pdf/)
+- [Hoe licentie instellen en Aspose.OCR-licentie verifiëren in Java](/ocr/nl/java/ocr-basics/set-license/)
+- [Tekst extraheren uit afbeelding Java met Aspose.OCR Detect Areas-modus](/ocr/nl/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [OCR PDF‑documenten herkennen in Aspose.OCR voor Java](/ocr/nl/java/ocr-operations/recognize-pdf/)

@@ -209,6 +209,6 @@ public class SearchablePdfDemo {
 
 ## 相關教學
 
-- [辨識 PDF 文字 – 使用 Aspose.OCR for Java 的 OCR 操作](/ocr/english/java/ocr-operations/)
-- [在 Aspose.OCR for Java 中 OCR 辨識 PDF 文件](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [.NET 中使用 Aspose.OCR 進行 PDF OCR 的方法](/ocr/english/net/text-recognition/recognize-pdf/)
+- [辨識 PDF 文字 – 使用 Aspose.OCR for Java 的 OCR 操作](/ocr/zh-hant/java/ocr-operations/)
+- [在 Aspose.OCR for Java 中 OCR 辨識 PDF 文件](/ocr/zh-hant/java/ocr-operations/recognize-pdf/)
+- [.NET 中使用 Aspose.OCR 進行 PDF OCR 的方法](/ocr/zh-hant/net/text-recognition/recognize-pdf/)

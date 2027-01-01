@@ -39,7 +39,7 @@ Chúng ta sẽ bao phủ mọi thứ từ cài đặt thư viện đến việc 
 
 Nếu bạn đã có những mục trên, hãy bắt đầu.
 
-![Ví dụ cách nhận diện văn bản viết tay](/images/handwritten-sample.jpg "Ví dụ cách nhận diện văn bản viết tay")
+
 
 *(Văn bản thay thế: “ví dụ cách nhận diện văn bản viết tay hiển thị một ghi chú viết tay đã quét”)*
 

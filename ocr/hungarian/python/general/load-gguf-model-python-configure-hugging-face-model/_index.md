@@ -209,6 +209,6 @@ Ha hasonlót látsz, gratulálunk – sikeresen **load gguf model python**‑t h
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan állíts be licencet és ellenőrizd az Aspose.OCR licencet Java‑ban](/ocr/english/java/ocr-basics/set-license/)
-- [Hogyan végezz OCR‑t képen nyelv kiválasztásával az Aspose.OCR segítségével](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Hogyan olvass ki képszöveget stream‑ből az Aspose OCR‑rel](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Hogyan állíts be licencet és ellenőrizd az Aspose.OCR licencet Java‑ban](/ocr/hu/java/ocr-basics/set-license/)
+- [Hogyan végezz OCR‑t képen nyelv kiválasztásával az Aspose.OCR segítségével](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)
+- [Hogyan olvass ki képszöveget stream‑ből az Aspose OCR‑rel](/ocr/hu/net/image-and-drawing-recognition/recognize-image-from-stream/)

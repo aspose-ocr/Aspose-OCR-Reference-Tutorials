@@ -265,6 +265,6 @@ Ao dominar esses padrões, você será capaz de
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Reconhecer Texto em PDF – Operações de OCR com Aspose.OCR para Java](/ocr/english/java/ocr-operations/)
-- [Como fazer OCR em PDF no .NET com Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Como Extrair Texto de Arquivos ZIP Usando Aspose.OCR para .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [Reconhecer Texto em PDF – Operações de OCR com Aspose.OCR para Java](/ocr/pt/java/ocr-operations/)
+- [Como fazer OCR em PDF no .NET com Aspose.OCR](/ocr/pt/net/text-recognition/recognize-pdf/)
+- [Como Extrair Texto de Arquivos ZIP Usando Aspose.OCR para .NET](/ocr/pt/net/ocr-configuration/ocr-operation-with-archive/)

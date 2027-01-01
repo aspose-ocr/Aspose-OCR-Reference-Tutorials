@@ -187,7 +187,7 @@ Total Amount: $1,234.56
 
 فيما يلي مخطط بسيط يوضح سير العملية. يحتوي نص alt على الكلمة الرئيسية لتلبية متطلبات SEO.
 
-![Diagram showing steps to run OCR on PDF and improve OCR accuracy with an AI post‑processor](run-ocr-on-pdf-diagram.png)
+
 
 ---
 
@@ -249,6 +249,6 @@ ocr_engine.language = aocr.Language.French  # or aocr.Language.Spanish, etc.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شاملة من الكود مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية OCR لملف PDF في .NET باستخدام Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [كيفية استخدام Aspose.OCR في .NET لإجراء OCR على PDF](/ocr/hongkong/net/text-recognition/recognize-pdf/)
-- [كيفية OCR لملف PDF باستخدام Aspose.OCR في .NET](/ocr/korean/net/text-recognition/recognize-pdf/)
+- [كيفية OCR لملف PDF في .NET باستخدام Aspose.OCR](/ocr/ar/net/text-recognition/recognize-pdf/)
+- [كيفية استخدام Aspose.OCR في .NET لإجراء OCR على PDF](/ocr/ar/net/text-recognition/recognize-pdf/)
+- [كيفية OCR لملف PDF باستخدام Aspose.OCR في .NET](/ocr/ar/net/text-recognition/recognize-pdf/)

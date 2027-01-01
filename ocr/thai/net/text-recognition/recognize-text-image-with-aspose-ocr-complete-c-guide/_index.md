@@ -275,6 +275,6 @@ Amount Due: $2,340.00
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบต่าง ๆ ในโปรเจกต์ของคุณ
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/th/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/th/net/ocr-optimization/)
+- [recognize text image with Aspose OCR for multiple languages](/ocr/th/net/ocr-settings/working-with-different-languages/)

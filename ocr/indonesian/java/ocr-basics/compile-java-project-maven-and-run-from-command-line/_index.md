@@ -201,6 +201,6 @@ Bereksperimenlah dengan variasi ini untuk menyesuaikan alur kerja ke dalam proye
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Menggunakan OCR di Java – Panduan Lengkap Langkah‑per‑Langkah](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-complete-step-by-step-guide/)
-- [Jalankan OCR pada Gambar dengan Java – Panduan Lengkap Aspose OCR](/ocr/english/java/ocr-operations/run-ocr-on-image-with-java-complete-aspose-ocr-guide/)
-- [Cara Melakukan OCR dengan Aspose OCR di Java – Panduan Langkah‑per‑Langkah](/ocr/english/java/ocr-operations/how-to-perform-ocr-with-aspose-ocr-in-java-step-by-step-guid/)
+- [Cara Menggunakan OCR di Java – Panduan Lengkap Langkah‑per‑Langkah](/ocr/id/java/ocr-operations/how-to-use-ocr-in-java-complete-step-by-step-guide/)
+- [Jalankan OCR pada Gambar dengan Java – Panduan Lengkap Aspose OCR](/ocr/id/java/ocr-operations/run-ocr-on-image-with-java-complete-aspose-ocr-guide/)
+- [Cara Melakukan OCR dengan Aspose OCR di Java – Panduan Langkah‑per‑Langkah](/ocr/id/java/ocr-operations/how-to-perform-ocr-with-aspose-ocr-in-java-step-by-step-guid/)

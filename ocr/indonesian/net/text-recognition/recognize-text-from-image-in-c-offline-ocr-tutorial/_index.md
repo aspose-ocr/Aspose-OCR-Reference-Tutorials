@@ -113,7 +113,7 @@ This is an offline test.
 
 Jika output kosong, periksa kembali `ResourcesPath` dan pastikan modul bahasa (misalnya `English`) ada.
 
-![mengenali teks dari gambar menggunakan Aspose OCR](/images/offline_ocr_demo.png "mengenali teks dari gambar")
+
 
 *Tangkap layar di atas menunjukkan output konsol setelah mengekstrak teks dari png.*
 

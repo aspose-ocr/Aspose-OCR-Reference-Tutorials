@@ -162,7 +162,7 @@ Nyní jste nejen **spustili OCR na obrázku**, ale také vytvořili znovupoužit
 
 Níže je zástupný snímek výstupu konzole.
 
-![Spuštění OCR na obrázku – ukázkový výstup](example.png "Spuštění OCR na obrázku – výsledek v konzoli zobrazující rozpoznaný hindský text")
+
 
 ---
 

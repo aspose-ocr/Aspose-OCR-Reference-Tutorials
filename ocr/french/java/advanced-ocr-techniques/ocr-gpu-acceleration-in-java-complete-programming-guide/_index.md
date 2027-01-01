@@ -245,6 +245,6 @@ Vous devriez voir s’afficher dans la console le texte contenu dans `sample.jpg
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [reconnaître le texte d’une image avec Aspose OCR – Tutoriel complet Java OCR](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Extraire du texte d’une image Java avec le mode Détection de zones Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Comment OCR le texte d’une image avec la langue en utilisant Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [reconnaître le texte d’une image avec Aspose OCR – Tutoriel complet Java OCR](/ocr/fr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Extraire du texte d’une image Java avec le mode Détection de zones Aspose.OCR](/ocr/fr/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Comment OCR le texte d’une image avec la langue en utilisant Aspose.OCR](/ocr/fr/java/ocr-operations/perform-ocr-language-selection/)

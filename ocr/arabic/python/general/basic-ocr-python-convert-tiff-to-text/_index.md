@@ -82,7 +82,7 @@ Date: 2024-07-15
 
 هل لاحظت الـ *أصفار* قبل الحروف؟ هذا أثر شائع للـ OCR سنقوم بتنظيفه لاحقًا.
 
-![basic ocr python workflow](/images/ocr-workflow.png "مخطط سير عمل basic ocr python")
+
 
 ---
 

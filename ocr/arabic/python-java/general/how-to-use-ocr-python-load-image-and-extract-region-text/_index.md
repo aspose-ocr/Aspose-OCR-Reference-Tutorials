@@ -227,6 +227,6 @@ python extract_invoice.py
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/ar/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/ar/net/ocr-optimization/prepare-rectangles/)
+- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/ar/net/ocr-optimization/preprocessing-filters-for-image/)

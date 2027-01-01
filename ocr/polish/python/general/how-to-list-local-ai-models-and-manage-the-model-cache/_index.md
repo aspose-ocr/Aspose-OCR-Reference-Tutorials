@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-12-03
 description: Dowiedz się, jak wyświetlić listę lokalnych modeli AI, uzyskać ścieżkę
   do przechowywania modelu oraz zweryfikować, czy silnik AI został zainicjowany, w
   kilku prostych krokach.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -274,5 +274,5 @@ Kolejne kroki mogą obejmować:
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu wraz z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [list cached models – how to view cache folder and show cache directory](/ocr/english/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
-- [how to delete files in Python – clear model cache tutorial](/ocr/english/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)
+- [list cached models – how to view cache folder and show cache directory](/ocr/pl/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
+- [how to delete files in Python – clear model cache tutorial](/ocr/pl/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)

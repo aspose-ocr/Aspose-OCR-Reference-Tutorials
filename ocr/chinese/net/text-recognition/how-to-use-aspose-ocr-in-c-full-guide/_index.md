@@ -63,7 +63,7 @@ url: /zh/net/text-recognition/how-to-use-aspose-ocr-in-c-full-guide/
 
 就这些。如果你已经准备好上述内容，就可以立即开始编码。
 
-![how to use aspose OCR example](ocr-example.png "Illustration of how to use aspose OCR to process PNG files")
+
 
 ## 第一步：创建项目并安装 Aspose.OCR
 
@@ -277,6 +277,6 @@ catch (Exception ex)
 
 ## 相关教程
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extract Text from Images Using OCR Operation on Folders](/ocr/zh/net/ocr-configuration/ocr-operation-with-folder/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/zh/net/ocr-optimization/)

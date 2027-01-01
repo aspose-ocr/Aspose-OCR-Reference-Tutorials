@@ -198,6 +198,6 @@ Viel Spaß beim Programmieren!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Text aus einem Bild extrahiert, indem man Rechtecke in OCR vorbereitet](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Bildtext in C# mit Sprachauswahl mittels Aspose.OCR extrahieren](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Text aus Bild extrahieren – OCR‑Optimierung mit Aspose.OCR für .NET](/ocr/english/net/ocr-optimization/)
+- [Wie man Text aus einem Bild extrahiert, indem man Rechtecke in OCR vorbereitet](/ocr/de/net/ocr-optimization/prepare-rectangles/)
+- [Bildtext in C# mit Sprachauswahl mittels Aspose.OCR extrahieren](/ocr/de/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Text aus Bild extrahieren – OCR‑Optimierung mit Aspose.OCR für .NET](/ocr/de/net/ocr-optimization/)

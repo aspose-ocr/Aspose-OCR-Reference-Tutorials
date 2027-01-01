@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: OCR lisansını anında yükleyin ve güncellenmiş lisansı nasıl uygulayacağınızı
   veya Python uygulamanızda lisans dosyasını nasıl ayarlayacağınızı öğrenin. Hızlı,
   güvenilir OCR kurulumu.
-draft: false
 keywords:
 - load OCR license
 - apply updated license
@@ -177,6 +177,6 @@ Kodlamaktan keyif alın, ve OCR'niz her zaman lisanslı olsun!
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakın konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose OCR Lisansını Ayarlama ve Java'da Doğrulama](/ocr/english/java/ocr-basics/set-license/)
-- [Aspose.OCR Kullanarak Dil ile Görüntü Metnini OCR'lamak](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Java için Aspose.OCR ile tiff dosyasından metin çıkarma](/ocr/english/java/ocr-operations/recognize-tiff/)
+- [Aspose OCR Lisansını Ayarlama ve Java'da Doğrulama](/ocr/tr/java/ocr-basics/set-license/)
+- [Aspose.OCR Kullanarak Dil ile Görüntü Metnini OCR'lamak](/ocr/tr/java/ocr-operations/perform-ocr-language-selection/)
+- [Java için Aspose.OCR ile tiff dosyasından metin çıkarma](/ocr/tr/java/ocr-operations/recognize-tiff/)

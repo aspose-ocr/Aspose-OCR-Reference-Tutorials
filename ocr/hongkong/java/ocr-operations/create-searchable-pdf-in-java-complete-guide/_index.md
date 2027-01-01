@@ -48,7 +48,7 @@ url: /zh-hant/java/ocr-operations/create-searchable-pdf-in-java-complete-guide/
 
 如果你已具備上述條件，讓我們開始吧。
 
-![建立可搜尋 PDF 工作流程 – Java OCR 轉 PDF](/images/create-searchable-pdf-workflow.png "展示使用 Aspose OCR 建立可搜尋 PDF 的步驟圖")
+
 
 ## 第一步：加入 Aspose OCR 相依性
 
@@ -217,6 +217,6 @@ public class PdfOcrDemo {
 
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎延伸。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通其他 API 功能，並在專案中探索替代實作方式。
 
-- [辨識 PDF 文字 – 使用 Aspose.OCR for Java 的 OCR 操作](/ocr/english/java/ocr-operations/)
-- [在 Aspose.OCR for Java 中辨識 PDF 文件](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [如何在 .NET 使用 Aspose.OCR 進行 PDF OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [辨識 PDF 文字 – 使用 Aspose.OCR for Java 的 OCR 操作](/ocr/zh-hant/java/ocr-operations/)
+- [在 Aspose.OCR for Java 中辨識 PDF 文件](/ocr/zh-hant/java/ocr-operations/recognize-pdf/)
+- [如何在 .NET 使用 Aspose.OCR 進行 PDF OCR](/ocr/zh-hant/net/text-recognition/recognize-pdf/)

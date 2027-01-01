@@ -193,6 +193,6 @@ with open("extracted.txt", "w", encoding="utf-8") as f:
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [ดึงข้อความจากรูปภาพด้วย Aspose OCR – คู่มือขั้นตอนต่อขั้นตอน](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [แปลงรูปภาพเป็นข้อความ – ทำ OCR บนรูปจาก URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [ดึงข้อความจากรูปภาพ – การเพิ่มประสิทธิภาพ OCR ด้วย Aspose OCR สำหรับ .NET](/ocr/english/net/ocr-optimization/)
+- [ดึงข้อความจากรูปภาพด้วย Aspose OCR – คู่มือขั้นตอนต่อขั้นตอน](/ocr/th/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [แปลงรูปภาพเป็นข้อความ – ทำ OCR บนรูปจาก URL](/ocr/th/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [ดึงข้อความจากรูปภาพ – การเพิ่มประสิทธิภาพ OCR ด้วย Aspose OCR สำหรับ .NET](/ocr/th/net/ocr-optimization/)

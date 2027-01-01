@@ -98,7 +98,7 @@ Menyematkan menghilangkan kebutuhan mengirim file lisensi terpisah, mengurangi r
 
 > **Pro tip:** Buka *Object Browser* atau jalankan `Assembly.GetExecutingAssembly().GetManifestResourceNames()` dalam aplikasi console cepat untuk menampilkan semua sumber daya yang disematkan. Ini membantu Anda menghindari kesalahan pengetikan saat nanti **mengambil aliran sumber daya manifest**.  
 > 
-> ![how to set aspose license in C# example](path/to/image.png "how to set aspose license in C# example")
+> 
 
 ## Cara memuat lisensi yang disematkan pada runtime
 

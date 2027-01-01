@@ -232,4 +232,4 @@ Genom att experimentera med dessa idéer förvandlar du en enkel OCR‑demo till
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man kör OCR på fakturor – Extrahera text från bild med Python](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
+- [Hur man kör OCR på fakturor – Extrahera text från bild med Python](/ocr/sv/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)

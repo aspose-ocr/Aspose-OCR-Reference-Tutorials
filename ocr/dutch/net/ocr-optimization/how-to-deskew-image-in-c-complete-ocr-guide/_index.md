@@ -232,4 +232,4 @@ Veel plezier met coderen, en moge je OCR‑resultaten kristalhelder zijn!
 
 --- 
 
-![how to deskew image example](/images/deskew-example.png "how to deskew image")
+

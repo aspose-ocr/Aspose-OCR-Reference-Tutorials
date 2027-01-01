@@ -201,6 +201,6 @@ Vous disposez maintenant d’un **exemple complet et exécutable** qui montre co
 
 Prêt pour le prochain défi ? Essayez de traiter un lot d’images en parallèle, expérimentez les packs de langues, ou combinez la sortie OCR avec le traitement du langage naturel pour auto‑catégoriser les factures. Le ciel est la limite—bon codage !
 
-![reconnaître du texte à partir d'une image](/images/ocr-sample.png "exemple de reconnaissance de texte à partir d'une image")
+
 
 ---

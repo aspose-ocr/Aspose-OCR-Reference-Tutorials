@@ -86,7 +86,7 @@ In the beginning God created the heavens and the earth.
 
 Đó là tất cả—hoạt động **trích xuất văn bản từ DJVU** đầu tiên của bạn đã thành công.
 
-![how to use OCR example](/images/ocr-demo.png "Screenshot showing how to use OCR in a C# console app")
+
 
 *Alt text: “cách sử dụng OCR” ảnh chụp màn hình đầu ra console.*
 

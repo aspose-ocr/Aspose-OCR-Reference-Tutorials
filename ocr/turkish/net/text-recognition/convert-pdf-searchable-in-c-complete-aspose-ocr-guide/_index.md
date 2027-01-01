@@ -49,7 +49,7 @@ Başlamadan önce aşağıdakilerin mevcut olduğundan emin olun:
 
 Eğer bunlardan biri eksikse, şimdi temin edin—aksi takdirde kod derlenmez.
 
-![convert pdf searchable example](convert-pdf-searchable.png){: .center alt="convert pdf searchable örneği"}
+
 
 ## Step 1: Initialize the OCR Engine (the heart of **convert pdf searchable**)
 

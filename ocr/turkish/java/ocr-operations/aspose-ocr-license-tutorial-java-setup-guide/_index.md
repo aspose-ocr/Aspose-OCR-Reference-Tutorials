@@ -199,6 +199,6 @@ Kodlamanın tadını çıkarın ve Aspose OCR’un tam gücünden, hiçbir filig
 
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Java'da Aspose OCR Lisansını Ayarlama ve Doğrulama](/ocr/english/java/ocr-basics/set-license/)
-- [Aspose OCR ile Metin Görüntüsü Tanıma – Tam Java OCR Eğitimi](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Aspose.OCR for Java ile tiff dosyasından metin çıkarma](/ocr/english/java/ocr-operations/recognize-tiff/)
+- [Java'da Aspose OCR Lisansını Ayarlama ve Doğrulama](/ocr/tr/java/ocr-basics/set-license/)
+- [Aspose OCR ile Metin Görüntüsü Tanıma – Tam Java OCR Eğitimi](/ocr/tr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Aspose.OCR for Java ile tiff dosyasından metin çıkarma](/ocr/tr/java/ocr-operations/recognize-tiff/)

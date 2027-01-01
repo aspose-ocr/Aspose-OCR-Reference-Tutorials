@@ -42,7 +42,7 @@ pip install aocr
 
 बस इतना ही। कोई भारी‑फ़्रेमवर्क नहीं, कोई बाहरी सर्विस नहीं, सिर्फ शुद्ध Python।
 
-![High‑confidence OCR result – how to extract ocr from a receipt](/images/ocr-high-confidence.png)
+
 
 *Image alt text: Python OCR का उपयोग करके रसीद से OCR निकालने का तरीका*
 

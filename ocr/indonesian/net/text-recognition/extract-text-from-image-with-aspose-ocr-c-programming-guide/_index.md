@@ -187,4 +187,4 @@ Kami baru saja menunjukkan cara **extract text from image** dengan Aspose OCR,
 
 Cobalah pada tangkapan layar Anda sendiri, ganti paket bahasa dengan Arab atau Cina, dan lihat bagaimana pola yang sama bekerja di seluruh dunia. Selamat coding, dan semoga hasil OCR Anda selalu jernih! 
 
-![Extract text from image example](extract-text-from-image.png "Extract text from image example")
+

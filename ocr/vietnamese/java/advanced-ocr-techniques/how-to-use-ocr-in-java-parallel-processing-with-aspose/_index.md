@@ -75,7 +75,7 @@ Aspose OCR hỗ trợ **hơn 50 định dạng đầu vào** (bao gồm PDF, TIF
 
 Nếu bạn đã có những thứ này, hãy bắt đầu.
 
-![Sơ đồ mô tả quy trình OCR – cách sử dụng OCR trong Java với xử lý song song](how-to-use-ocr-pipeline.png)
+
 
 *Văn bản thay thế hình ảnh: sơ đồ ví dụ cách sử dụng OCR*
 

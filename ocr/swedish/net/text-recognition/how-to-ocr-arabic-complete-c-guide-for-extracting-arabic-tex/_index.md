@@ -203,6 +203,6 @@ Prova med dina egna bilder, justera DPI och experimentera med batch‑bearbetnin
 
 ---
 
-![Skärmdump som visar hur man OCR:ar arabiskt utdata i konsolen](/images/ocr-arabic-output.png "exempel på hur man OCR:ar arabiskt")
+
 
 *Bildens alt‑text: exempel på hur man OCR:ar arabiskt konsolutdata*

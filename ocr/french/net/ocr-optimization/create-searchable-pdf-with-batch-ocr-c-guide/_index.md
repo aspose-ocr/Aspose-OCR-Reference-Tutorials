@@ -209,7 +209,7 @@ Absolument. Réglez `MaxDegreeOfParallelism` à `1` ou `2`. Le lot prendra plus 
 
 Si vous aimez un diagramme rapide, imaginez ce flux :
 
-![Create searchable pdf workflow – shows input folder → preprocessing → OCR → searchable PDF output](/images/ocr-workflow.png)
+
 
 *Texte alternatif :* **Diagramme du flux de création de PDF consultable** – illustre le traitement OCR par lots, la conversion et les étapes de redressement.
 

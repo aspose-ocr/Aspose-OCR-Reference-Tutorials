@@ -226,6 +226,6 @@ Có câu hỏi hoặc trường hợp sử dụng thú vị? Hãy để lại b�
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Nhận dạng văn bản từ hình ảnh với Aspose OCR – Hướng dẫn OCR Java đầy đủ](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Cách tính góc nghiêng trong Java bằng Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
-- [Trích xuất văn bản từ hình ảnh Java với Aspose.OCR Chế độ Phát hiện Khu vực](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Nhận dạng văn bản từ hình ảnh với Aspose OCR – Hướng dẫn OCR Java đầy đủ](/ocr/vi/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Cách tính góc nghiêng trong Java bằng Aspose.OCR](/ocr/vi/java/ocr-basics/calculate-skew-angle/)
+- [Trích xuất văn bản từ hình ảnh Java với Aspose.OCR Chế độ Phát hiện Khu vực](/ocr/vi/java/ocr-operations/perform-ocr-detect-areas-mode/)

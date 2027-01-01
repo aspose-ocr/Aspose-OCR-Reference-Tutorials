@@ -254,6 +254,6 @@ Heb je meer vragen over **aspose ocr pdf** of wil je een diepere duik in PDF‑c
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-- [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [Reconocimiento OCR de documentos PDF en Aspose.OCR para Java](/ocr/spanish/java/ocr-operations/recognize-pdf/)
+- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/nl/java/ocr-operations/)
+- [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/nl/java/ocr-operations/recognize-pdf/)
+- [Reconocimiento OCR de documentos PDF en Aspose.OCR para Java](/ocr/nl/java/ocr-operations/recognize-pdf/)

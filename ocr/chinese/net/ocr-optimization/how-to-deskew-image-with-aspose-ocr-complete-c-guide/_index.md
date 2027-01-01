@@ -201,4 +201,4 @@ class DeskewOcrDemo
 
 对特定文件类型有疑问或需要帮助微调 `ContrastBoost` 参数？在下方留言或前往 Aspose 论坛交流。祝编码愉快，愿你的 OCR 始终精准无误！  
 
-![左侧为原始倾斜图像，右侧为去倾斜并清理后的结果示意图](deskew-diagram.png "原始倾斜图像与去倾斜结果示意图 – 如何去倾斜图像示例")
+

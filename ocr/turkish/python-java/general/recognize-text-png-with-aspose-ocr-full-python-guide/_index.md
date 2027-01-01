@@ -171,7 +171,7 @@ Toplu işleme, veri alım hatları için **extract text from image** yapmanız g
 
 Aşağıda konsol çıktısının küçük bir ekran görüntüsü yer alıyor. Alt metin, SEO gereksinimini karşılayan anahtar kelimeyi içerir.
 
-![recognize text png example](path/to/console_screenshot.png "Console output after running the OCR script – recognize text png")
+
 
 ---
 

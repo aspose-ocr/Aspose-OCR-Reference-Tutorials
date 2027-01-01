@@ -39,7 +39,7 @@ Dans ce tutoriel, nous allons parcourir une solution complète, de bout en bout.
 
 C’est tout. Si vous avez ces éléments, nous pouvons passer directement au code.
 
-![exemple de comment faire de l'ocr d'image](/images/ocr-demo.png){alt="exemple de comment faire de l'ocr d'image"}
+
 
 ## Étape 1 : Initialiser le moteur OCR – comment faire de l'ocr d'image correctement  
 

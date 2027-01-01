@@ -70,7 +70,7 @@ url: /zh-hant/java/ocr-operations/recognize-text-from-image-with-java-complete-a
 
 如果你想快速開始，只需從 Aspose 官方網站下載 JAR 並將其加入 classpath 即可。
 
-![從圖像辨識文字工作流程圖](ocr-workflow.png){alt="從圖像辨識文字工作流程圖"}
+
 
 ## 步驟 1：初始化 Aspose OCR 引擎
 
@@ -194,6 +194,6 @@ Files.write(Paths.get("output.json"), json.getBytes(StandardCharsets.UTF_8));
 
 ## 相關教學
 
-- [使用 Aspose OCR 辨識圖像文字 – 完整 Java OCR 教學](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [使用 Aspose.OCR 偵測區域模式從影像擷取文字（Java）](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [如何使用 Aspose.OCR 以語言辨識影像文字](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [使用 Aspose OCR 辨識圖像文字 – 完整 Java OCR 教學](/ocr/zh-hant/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [使用 Aspose.OCR 偵測區域模式從影像擷取文字（Java）](/ocr/zh-hant/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [如何使用 Aspose.OCR 以語言辨識影像文字](/ocr/zh-hant/java/ocr-operations/perform-ocr-language-selection/)

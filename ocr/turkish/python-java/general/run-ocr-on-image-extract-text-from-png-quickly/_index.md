@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: PNG'den metin çıkarmak ve aranabilir PDF oluşturmak için görüntüde OCR
   çalıştırın. Metin görüntüsünü tanımayı ve PNG'yi dakikalar içinde PDF'ye dönüştürmeyi
   öğrenin.
-draft: false
 keywords:
 - run OCR on image
 - extract text from png
@@ -144,7 +144,7 @@ if __name__ == "__main__":
 
 PDF bölümünün yorumunu kaldırırsanız, `article_searchable.pdf` dosyasına da sahip olursunuz; bu dosyayı herhangi bir PDF görüntüleyicide açabilir ve **Ctrl + F** arama kutusunu kullanarak kelimeleri anında bulabilirsiniz.
 
-![Görüntüde OCR Çalıştırma örnek çıktısı](example.png "Görüntüde OCR Çalıştırma – hOCR ve PDF sonuçları")
+
 
 ## OcrEngine Kullanarak PNG'den Metin Nasıl Çıkarılır
 

@@ -39,7 +39,7 @@ Dans ce tutoriel, nous parcourrons l’ensemble du processus : de l’installa
 
 Aucun autre outil tiers n’est requis. La bibliothèque gère le redressement, l’OCR et même la détection de langue en interne.
 
-![exemple de désalignement d'image](/images/deskew-example.png "comment redresser une image avec Aspose OCR")
+
 
 ## Étape 1 : Configurer le projet et installer Aspose.OCR
 

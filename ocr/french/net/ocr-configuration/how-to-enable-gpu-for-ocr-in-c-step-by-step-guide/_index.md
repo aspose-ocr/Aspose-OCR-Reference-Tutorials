@@ -196,4 +196,4 @@ Bonne programmation, et profitez de la puissance supplémentaire que l’accél�
 
 ---
 
-![illustration de comment activer le gpu](gpu-ocr-diagram.png "illustration de comment activer le gpu")
+

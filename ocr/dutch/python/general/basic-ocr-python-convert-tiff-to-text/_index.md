@@ -84,7 +84,7 @@ Date: 2024-07-15
 
 Merk je de *nullen* vóór de letters op? Dat is een klassiek OCR‑artefact dat we later zullen opruimen.
 
-![basis ocr python workflow](/images/ocr-workflow.png "basis ocr python workflow diagram")
+
 
 ---
 

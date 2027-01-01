@@ -226,4 +226,4 @@ Buon coding, e che le tue pipeline OCR siano sempre veloci!
 
 ---
 
-![Diagram showing the flow of a c# ocr tutorial that loads a TIFF, processes the image using GPU, runs OCR, and outputs text](csharp-ocr-tutorial-diagram.png "c# ocr tutorial diagram – process image using GPU to extract text from tiff")
+

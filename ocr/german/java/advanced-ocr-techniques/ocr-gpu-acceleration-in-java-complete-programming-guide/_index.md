@@ -245,6 +245,6 @@ Sie sollten die Konsolenausgabe des Textes sehen, der in `sample.jpg` enthalten 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Texterkennung Bild mit Aspose OCR – Vollständiges Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Text aus Bild in Java mit Aspose.OCR Erkennungs‑Bereichs‑Modus extrahieren](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Wie man Bildtext mit Sprache mittels Aspose.OCR OCR‑t.](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Texterkennung Bild mit Aspose OCR – Vollständiges Java OCR Tutorial](/ocr/de/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Text aus Bild in Java mit Aspose.OCR Erkennungs‑Bereichs‑Modus extrahieren](/ocr/de/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Wie man Bildtext mit Sprache mittels Aspose.OCR OCR‑t.](/ocr/de/java/ocr-operations/perform-ocr-language-selection/)

@@ -203,4 +203,4 @@ Bu genişletmeler, az önce kurduğunuz `Aspose OCR AI` temeli üzerine inşa ed
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [OCR Post Processing – Karakter Seçeneklerini Al](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
+- [OCR Post Processing – Karakter Seçeneklerini Al](/ocr/tr/net/text-recognition/get-choices-for-recognized-characters/)

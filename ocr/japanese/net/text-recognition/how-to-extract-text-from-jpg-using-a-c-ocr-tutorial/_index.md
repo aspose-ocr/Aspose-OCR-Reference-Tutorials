@@ -291,6 +291,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、API の追加機能や代替実装アプローチを習得するのに役立ちます。
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Extract Text from Image in C# – Offline OCR with Aspose (Step‑by‑Step Guide)](/ocr/english/net/text-recognition/extract-text-from-image-in-c-offline-ocr-with-aspose-step-by/)
-- [Extract Text from Image in C# – Complete Aspose OCR Guide](/ocr/english/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-guide/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/ja/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extract Text from Image in C# – Offline OCR with Aspose (Step‑by‑Step Guide)](/ocr/ja/net/text-recognition/extract-text-from-image-in-c-offline-ocr-with-aspose-step-by/)
+- [Extract Text from Image in C# – Complete Aspose OCR Guide](/ocr/ja/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-guide/)

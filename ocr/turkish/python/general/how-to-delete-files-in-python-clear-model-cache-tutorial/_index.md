@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: Python'da dosyaları nasıl silinir ve model önbelleği hızlıca nasıl temizlenir.
   Python ile dizin dosyalarını listelemeyi, uzantıya göre dosya filtrelemeyi ve dosyayı
   güvenli bir şekilde silmeyi öğrenin.
-draft: false
 keywords:
 - how to delete files
 - clear model cache

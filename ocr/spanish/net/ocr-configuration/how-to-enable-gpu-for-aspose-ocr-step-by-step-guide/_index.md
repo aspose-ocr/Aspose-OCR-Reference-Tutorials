@@ -119,7 +119,7 @@ var ocrEngine = new OcrEngine
 
 ### Visión general visual  
 
-![Diagrama que muestra cómo el motor OCR delega el trabajo a la GPU cuando se establece “how to enable gpu”](/images/enable-gpu-diagram.png){: .center .responsive alt="cómo habilitar gpu"}
+
 
 [Diagrama que muestra cómo el motor OCR delega el trabajo a la GPU cuando se establece “how to enable gpu”](/images/enable-gpu-diagram.png)
 

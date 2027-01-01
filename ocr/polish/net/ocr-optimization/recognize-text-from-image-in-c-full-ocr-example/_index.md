@@ -271,6 +271,6 @@ Jeśli ten przewodnik pomógł Ci rozwiązać problem, zostaw komentarz, podziel
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/pl/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/pl/net/ocr-optimization/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/pl/net/text-recognition/get-recognition-result/)

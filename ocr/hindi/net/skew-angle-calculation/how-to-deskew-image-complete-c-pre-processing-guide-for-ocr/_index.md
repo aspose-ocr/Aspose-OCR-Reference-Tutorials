@@ -130,7 +130,7 @@ Thank you for your business!
 
 यदि आउटपुट गड़बड़ दिखे, तो मूल इमेज को दोबारा चेक करें—अत्यधिक ब्लर या बहुत अंधेरे क्षेत्रों को अतिरिक्त प्री‑प्रोसेसिंग (जैसे `SharpenFilter`) की आवश्यकता हो सकती है।
 
-![how to deskew image example](images/deskewed_example.png "how to deskew image – before and after processing")
+
 
 *ऊपर की इमेज बाएँ ओर मूल झुकी हुई स्कैन और दाएँ ओर सुधारी हुई, डेनॉइज़्ड, हाई‑कंट्रास्ट संस्करण दिखाती है।*
 

@@ -53,7 +53,7 @@ Yüksek seviyede program üç şey yapar:
 
 Hepsi bu. Kod kasıtlı olarak çok kısa tutulmuş, ancak açık dil seçimi, doğru kaynak temizliği ve yaygın kenar durumları için hata yönetimi gibi en iyi uygulamaları sergiliyor.
 
-![C#'ta OCR nasıl kullanılır örneği](/images/how-to-use-ocr-csharp.png "C#'ta OCR kullanarak taramalardan metin çıkarma illüstrasyonu")
+
 
 ## Adım 1: OCR Motorunu Başlatın (OCR Nasıl Kullanılır)
 

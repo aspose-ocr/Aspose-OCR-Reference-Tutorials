@@ -46,7 +46,7 @@ Geen speciale hardware, geen externe services en geen geheime configuratiebestan
 
 ---
 
-![Create searchable PDF example](/images/create-searchable-pdf.png "Create searchable PDF from a scanned TIFF using Aspose OCR")
+
 
 ---
 

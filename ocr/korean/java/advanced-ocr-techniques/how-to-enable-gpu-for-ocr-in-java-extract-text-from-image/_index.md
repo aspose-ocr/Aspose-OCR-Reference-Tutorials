@@ -257,7 +257,7 @@ A: 엔진을 만든 뒤 `ocrEngine.getConfig().setRequireGpu(true)`를 호출합
 
 ---
 
-![Aspose OCR Java 코드에서 GPU를 활성화하는 방법을 보여주는 다이어그램 – GPU 활성화](gpu-ocr-diagram.png)
+
 
 [Aspose OCR Java 코드에서 GPU를 활성화하는 방법을 보여주는 다이어그램 – GPU 활성화](gpu-ocr-diagram.png)
 

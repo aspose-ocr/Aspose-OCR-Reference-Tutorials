@@ -168,7 +168,7 @@ Bu ayarlamalar **java ocr example**'ı çok‑dilli, çok‑sayfalı projeler i�
 
 Aşağıda **image to text java** işleme akışını gösteren basit bir diyagram bulunmaktadır.  
 
-![Diagram of image to text java workflow – load image, pre‑process (deskew, binarization), OCR, output text](image-to-text-java-workflow.png)
+
 
 *(Alt metin anahtar kelimeyi içerir, SEO gereksinimini karşılar.)*
 

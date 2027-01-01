@@ -236,6 +236,6 @@ catch (Exception ex)
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का अन्वेषण कर सकें।
 
-- [How to Use OCR in C# – Extract Text from Image Files](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-files/)
-- [Convert Image to Text in C# with Aspose OCR – Step‑by‑Step Guide](/ocr/english/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
-- [How to Perform OCR in C# – Extract Text and Write JSON](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-and-write-json/)
+- [How to Use OCR in C# – Extract Text from Image Files](/ocr/hi/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-files/)
+- [Convert Image to Text in C# with Aspose OCR – Step‑by‑Step Guide](/ocr/hi/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
+- [How to Perform OCR in C# – Extract Text and Write JSON](/ocr/hi/net/text-recognition/how-to-perform-ocr-in-c-extract-text-and-write-json/)

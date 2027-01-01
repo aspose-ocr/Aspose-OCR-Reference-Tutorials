@@ -169,6 +169,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شاملة من الشيفرة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية استخدام AspOCR: مرشحات معالجة صورة OCR لـ .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [كيفية استخراج نص OCR في C# – دليل خطوة بخطوة كامل](/ocr/english/net/text-recognition/how-to-extract-ocr-text-in-c-complete-step-by-step-guide/)
-- [كيفية استخدام Aspose OCR للحصول على نتيجة JSON في التعرف على الصور](/ocr/english/net/text-recognition/get-result-as-json/)
+- [كيفية استخدام AspOCR: مرشحات معالجة صورة OCR لـ .NET](/ocr/ar/net/ocr-optimization/preprocessing-filters-for-image/)
+- [كيفية استخراج نص OCR في C# – دليل خطوة بخطوة كامل](/ocr/ar/net/text-recognition/how-to-extract-ocr-text-in-c-complete-step-by-step-guide/)
+- [كيفية استخدام Aspose OCR للحصول على نتيجة JSON في التعرف على الصور](/ocr/ar/net/text-recognition/get-result-as-json/)

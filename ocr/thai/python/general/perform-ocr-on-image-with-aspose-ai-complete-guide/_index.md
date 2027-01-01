@@ -62,7 +62,7 @@ url: /th/python/general/perform-ocr-on-image-with-aspose-ai-complete-guide/
 
 ไม่จำเป็นต้องมีประสบการณ์กับ Aspose มาก่อน—แค่มีสภาพแวดล้อม Python 3 ทำงานและรูปภาพที่คุณเลือกมา เริ่มกันเลย
 
-![ตัวอย่างการทำ OCR บนรูปภาพ](image.png "แผนภาพแสดงขั้นตอนการทำ OCR – ทำ OCR บนรูปภาพ")
+
 
 ## ขั้นตอนที่ 1 – เริ่มต้นเครื่องมือ OCR และโหลดรูปภาพของคุณ
 
@@ -233,5 +233,5 @@ ai.free_resources()
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [วิธีใช้ Aspose OCR เพื่อรับผลลัพธ์เป็น JSON ในการจดจำรูปภาพ](/ocr/english/net/text-recognition/get-result-as-json/)
-- [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
+- [วิธีใช้ Aspose OCR เพื่อรับผลลัพธ์เป็น JSON ในการจดจำรูปภาพ](/ocr/th/net/text-recognition/get-result-as-json/)
+- [recognize text image with Aspose OCR for multiple languages](/ocr/th/net/ocr-settings/working-with-different-languages/)

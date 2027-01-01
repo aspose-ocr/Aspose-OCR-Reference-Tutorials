@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Créez un polygone de ROI pour exécuter l'OCR sur la zone sélectionnée.
   Apprenez à définir plusieurs régions, les enregistrer et extraire le texte avec
   un moteur OCR Python.
-draft: false
 keywords:
 - create roi polygon
 - ocr on selected area
@@ -199,7 +199,7 @@ Si vous êtes curieux au sujet de **ocr on selected area** pour des documents pl
 
 ### Aperçu visuel  
 
-![Diagramme montrant deux polygones ROI sur une image d'exemple](roi_diagram.png){alt="exemple de création de polygone ROI montrant deux zones sélectionnées"}
+
 
 Le diagramme illustre comment les deux rectangles (bleu et vert) se superposent à l’image sous‑jacente, mettant en évidence exactement ce que le moteur OCR lira.
 

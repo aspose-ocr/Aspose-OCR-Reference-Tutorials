@@ -144,7 +144,7 @@ class OfflineModeTutorial
 
 运行程序（在终端执行 `dotnet run` 或在 Visual Studio 中按 F5），观察控制台输出。如果一切配置正确，你已经 **extract text from image**，且整个过程完全在本机完成。
 
-![使用 Aspose OCR 离线模式从图像中提取文本](extract-text-image.png)
+
 
 *图片替代文字：“使用 Aspose OCR 离线模式从图像中提取文本”*  
 

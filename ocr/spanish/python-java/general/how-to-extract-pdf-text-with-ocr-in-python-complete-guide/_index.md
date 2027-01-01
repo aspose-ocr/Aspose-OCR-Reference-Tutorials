@@ -222,12 +222,12 @@ Hemos cubierto **cómo extraer PDF** cuando el análisis tradicional falla, demo
 
 ¿Tienes preguntas o te encuentras con un PDF problemático? ¡Deja un comentario y feliz codificación!  
 
-![Cómo extraer PDF usando OCR en Python](image.png "Cómo extraer PDF usando OCR en Python")
+
 
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Extraer texto de imagen con Aspose OCR – Guía paso a paso](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Reconocer texto PDF – Operaciones OCR con Aspose.OCR para Java](/ocr/english/java/ocr-operations/)
-- [Extraer texto de imagen en C# con selección de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extraer texto de imagen con Aspose OCR – Guía paso a paso](/ocr/es/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Reconocer texto PDF – Operaciones OCR con Aspose.OCR para Java](/ocr/es/java/ocr-operations/)
+- [Extraer texto de imagen en C# con selección de idioma usando Aspose.OCR](/ocr/es/net/ocr-configuration/ocr-operation-with-language-selection/)

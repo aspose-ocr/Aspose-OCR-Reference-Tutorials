@@ -188,6 +188,6 @@ Heb je vragen over randgevallen, licenties of prestatie‑afstemming? Laat een r
 
 ## Gerelateerde tutorials
 
-- [Hoe PDF OCR'en in .NET met Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Afbeeldingen naar PDF C# converteren – Meerdere pagina's OCR‑resultaat opslaan](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [Hoe afbeeldingstekst OCR'en met taal met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Hoe PDF OCR'en in .NET met Aspose.OCR](/ocr/nl/net/text-recognition/recognize-pdf/)
+- [Afbeeldingen naar PDF C# converteren – Meerdere pagina's OCR‑resultaat opslaan](/ocr/nl/net/ocr-optimization/save-multipage-result-as-document/)
+- [Hoe afbeeldingstekst OCR'en met taal met Aspose.OCR](/ocr/nl/java/ocr-operations/perform-ocr-language-selection/)

@@ -69,7 +69,7 @@ url: /ar/net/text-recognition/how-to-ocr-arabic-text-in-c-complete-guide/
 
 لا تحتاج إلى أي محركات OCR إضافية أو أدوات خارجية؛ تقوم Aspose.OCR بتنزيل بيانات اللغة العربية تلقائيًا في المرة الأولى التي تشغل فيها الكود.
 
-![مثال على كيفية التعرف الضوئي على النص العربي](/images/how-to-ocr-arabic.png "مثال على كيفية التعرف الضوئي على النص العربي")
+
 
 *نص بديل للصورة: مثال على كيفية التعرف الضوئي على النص العربي يُظهر مخرجات الكونسول للنص العربي المُتعرف عليه.*
 
@@ -245,6 +245,6 @@ engine.Configuration.Language = Language.Arabic | Language.English;
 
 ## دروس ذات صلة
 
-- [استخراج نص الصورة في C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [التعرف على نص الصورة باستخدام Aspose OCR لعدة لغات](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [كيفية استخراج النص من الصورة عن طريق إعداد المستطيلات في OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [استخراج نص الصورة في C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/ar/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [التعرف على نص الصورة باستخدام Aspose OCR لعدة لغات](/ocr/ar/net/ocr-settings/working-with-different-languages/)
+- [كيفية استخراج النص من الصورة عن طريق إعداد المستطيلات في OCR](/ocr/ar/net/ocr-optimization/prepare-rectangles/)

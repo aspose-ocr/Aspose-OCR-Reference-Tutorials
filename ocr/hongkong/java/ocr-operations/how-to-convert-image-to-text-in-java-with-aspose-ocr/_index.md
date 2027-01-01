@@ -237,6 +237,6 @@ public class SimpleOcrExample {
 
 以下教學與本指南的技術緊密相關，能幫助您進一步掌握 API 功能並在專案中探索其他實作方式。每篇資源皆提供完整可執行的程式碼範例與逐步說明。
 
-- [如何在 Java 中使用 Aspose OCR 讀取圖像文字 – 完整指南](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
-- [image to text java：使用 Aspose.OCR 將圖像轉換為文字](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [如何使用 Aspose.OCR 以語言辨識圖像文字](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [如何在 Java 中使用 Aspose OCR 讀取圖像文字 – 完整指南](/ocr/zh-hant/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
+- [image to text java：使用 Aspose.OCR 將圖像轉換為文字](/ocr/zh-hant/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [如何使用 Aspose.OCR 以語言辨識圖像文字](/ocr/zh-hant/java/ocr-operations/perform-ocr-language-selection/)

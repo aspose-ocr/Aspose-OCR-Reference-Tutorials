@@ -193,12 +193,12 @@ Bu konuların her biri bu **aspose ocr java tutorial**'da ele alınan temel kavr
 
 Kodu çalıştırın, farklı görüntülerle denemeler yapın ve yazım‑düzeltme motorunun sizi şaşırtmasına izin verin. Sorularınız veya iş birliği yapmayan zor bir görüntünüz mü var? Aşağıya yorum bırakın—iyi kodlamalar!  
 
-![Screenshot of OCR output in console – aspose ocr java tutorial](/images/ocr-console-output.png "aspose ocr java tutorial output")
+
 
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Java'da Aspose.OCR Lisansını Ayarlama ve Doğrulama](/ocr/english/java/ocr-basics/set-license/)
-- [Metin Görüntülerini Çıkarma – Aspose.OCR for Java ile OCR Temelleri](/ocr/english/java/ocr-basics/)
-- [Java'da Görüntüden Metin Çıkarma – Aspose.OCR Detect Areas Modu ile](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Java'da Aspose.OCR Lisansını Ayarlama ve Doğrulama](/ocr/tr/java/ocr-basics/set-license/)
+- [Metin Görüntülerini Çıkarma – Aspose.OCR for Java ile OCR Temelleri](/ocr/tr/java/ocr-basics/)
+- [Java'da Görüntüden Metin Çıkarma – Aspose.OCR Detect Areas Modu ile](/ocr/tr/java/ocr-operations/perform-ocr-detect-areas-mode/)

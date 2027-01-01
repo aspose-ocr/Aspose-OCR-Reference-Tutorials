@@ -241,4 +241,4 @@ Give it a try on your own PDFs, tweak the page list, and see how quickly you can
 
 ---
 
-![how to ocr pdf](/images/how-to-ocr-pdf.png "how to OCR PDF – Aspose OCR example")
+

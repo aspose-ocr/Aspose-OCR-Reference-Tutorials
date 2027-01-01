@@ -61,7 +61,7 @@ We zullen ook ingaan op best practices voor **batch image to text conversion**, 
 
 Dat is alles. Geen externe services, geen API‑sleutels, alleen pure C# en Aspose.
 
-![Schermafbeelding van een TIFF‑bestand dat wordt verwerkt en het resulterende tekstbestand](/images/ocr-result.png "OCR‑resultaat dat de geconverteerde TIFF‑naar‑tekst uitvoer toont")
+
 
 *(Alt‑tekst: Schermafbeelding die de geconverteerde TIFF‑naar‑tekst uitvoer op het scherm toont)*
 
@@ -188,6 +188,6 @@ Probeer het, pas de paralleliteit aan, en begin die nieuw aangemaakte tekstbesta
 
 ## Gerelateerde tutorials
 
-- [Tekst extraheren uit afbeeldingen met OCR‑bewerking op mappen](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Tekst extraheren uit afbeelding – OCR‑optimalisatie met Aspose.OCR voor .NET](/ocr/english/net/ocr-optimization/)
-- [Afbeeldingstekst extraheren in C# met taalkeuze met Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Tekst extraheren uit afbeeldingen met OCR‑bewerking op mappen](/ocr/nl/net/ocr-configuration/ocr-operation-with-folder/)
+- [Tekst extraheren uit afbeelding – OCR‑optimalisatie met Aspose.OCR voor .NET](/ocr/nl/net/ocr-optimization/)
+- [Afbeeldingstekst extraheren in C# met taalkeuze met Aspose.OCR](/ocr/nl/net/ocr-configuration/ocr-operation-with-language-selection/)

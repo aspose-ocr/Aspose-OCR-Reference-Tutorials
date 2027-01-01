@@ -238,4 +238,4 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử thêm **bước phát hiệ
 
 Chúc lập trình vui vẻ, và mong ảnh của bạn luôn thẳng hoàn hảo! 
 
-![Illustration of a corrected document after deskewing](deskewed_example.png "how to deskew image")
+

@@ -229,6 +229,6 @@ Artık Java'da Aspose OCR için **GPU'yu nasıl etkinleştireceğinizi**, **gör
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Java'da Aspose OCR Kullanarak Görüntüden Metin Okuma – Tam Kılavuz](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
-- [Aspose OCR ile metin görüntüsü tanıma – Tam Java OCR Öğreticisi](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Java'da görüntüden metne: Aspose.OCR ile Görüntüyü Metne Dönüştürme](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Java'da Aspose OCR Kullanarak Görüntüden Metin Okuma – Tam Kılavuz](/ocr/tr/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
+- [Aspose OCR ile metin görüntüsü tanıma – Tam Java OCR Öğreticisi](/ocr/tr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Java'da görüntüden metne: Aspose.OCR ile Görüntüyü Metne Dönüştürme](/ocr/tr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

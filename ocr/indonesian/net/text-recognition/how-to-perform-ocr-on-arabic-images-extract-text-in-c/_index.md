@@ -40,7 +40,7 @@ Dalam tutorial ini Anda akan melihat solusi lengkap yang dapat dijalankan yang *
 
 Itu saja. Tanpa SDK berat, tanpa kunci cloud, hanya beberapa baris C#.
 
-![cara melakukan OCR pada tanda Arab](/images/arabic_sign.jpg)
+
 
 *Image alt text: cara melakukan OCR pada tanda Arab*
 

@@ -217,6 +217,6 @@ What’s next? Try feeding the extracted text into a natural‑language pipeline
 
 Happy coding, and may your PDFs always be searchable! 
 
-![how to use OCR example](/images/ocr_workflow.png "how to use OCR")
+
 
 ---

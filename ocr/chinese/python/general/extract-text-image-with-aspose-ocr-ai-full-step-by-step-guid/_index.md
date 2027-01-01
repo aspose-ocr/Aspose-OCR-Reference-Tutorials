@@ -274,6 +274,6 @@ def fix_with_formatting(text, _):
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并在项目中探索替代实现方案，每篇均附完整可运行代码示例和逐步解释。
 
-- [从图像中提取文本 – Aspose.OCR .NET OCR 优化](/ocr/english/net/ocr-optimization/)
-- [使用 Aspose.OCR 在 C# 中进行语言选择的图像文本提取](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [将图像转换为文本 – 从 URL 执行 OCR](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [从图像中提取文本 – Aspose.OCR .NET OCR 优化](/ocr/zh/net/ocr-optimization/)
+- [使用 Aspose.OCR 在 C# 中进行语言选择的图像文本提取](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [将图像转换为文本 – 从 URL 执行 OCR](/ocr/zh/net/ocr-optimization/perform-ocr-on-image-from-url/)

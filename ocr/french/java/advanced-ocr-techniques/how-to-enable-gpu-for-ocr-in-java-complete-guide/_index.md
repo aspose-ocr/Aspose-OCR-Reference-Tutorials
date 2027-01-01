@@ -69,7 +69,7 @@ Vous aurez besoin des éléments suivants avant de commencer :
 
 C'est tout. Aucun service externe, aucun crédit cloud, juste votre machine et la bonne pile de pilotes.
 
-![Flux de travail OCR GPU – comment activer le traitement GPU](gpu-ocr-workflow.png)
+
 
 [Flux de travail OCR GPU – comment activer le traitement GPU](gpu-ocr-workflow.png)
 

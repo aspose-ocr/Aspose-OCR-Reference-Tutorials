@@ -261,7 +261,7 @@ def batch_extract(folder: str):
 
 ## Vizuális összefoglaló
 
-![preprocess image for OCR példa](/images/ocr_preprocess_example.png "Diagram, amely bemutatja a preprocess image for OCR csővezetékét: deskew → binarize → denoise → OCR engine")
+
 
 *A diagram a **preprocess image for OCR** munkafolyamat minden szakaszát ábrázolja, a nyers szkennelt képtől a végső szövegkimenetig.*
 
@@ -279,6 +279,6 @@ Boldog kódolást, és legyenek az OCR eredményeid mindig kristálytisztaak!
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Képből szöveg kinyerése Aspose OCR-rel – Lépésről‑lépésre útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Ferdeségi szög kiszámítása OCR képelőfeldolgozáshoz](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
-- [Hogyan állítsuk be a küszöbértéket OCR képfelismerésben](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Képből szöveg kinyerése Aspose OCR-rel – Lépésről‑lépésre útmutató](/ocr/hu/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Ferdeségi szög kiszámítása OCR képelőfeldolgozáshoz](/ocr/hu/net/skew-angle-calculation/calculate-skew-angle/)
+- [Hogyan állítsuk be a küszöbértéket OCR képfelismerésben](/ocr/hu/net/ocr-settings/set-threshold-value/)

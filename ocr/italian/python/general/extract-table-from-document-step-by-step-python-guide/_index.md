@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-01-02
 description: Estrai la tabella dal documento usando Python. Scopri come leggere le
   tabelle da PDF e iterare le righe della tabella con una soluzione pulita e riutilizzabile.
-draft: false
 keywords:
 - extract table from document
 - how to read tables from pdf

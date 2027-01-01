@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Распознавать текст с изображения с помощью Aspose OCR и узнать, как автоматически
   загружать AI‑модель для бесшовного улучшения OCR.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -101,5 +101,5 @@ engine.load_image("YOUR_DIRECTORY/invoice.png")  # replace with your own path
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как извлечь текст из изображения по URL с помощью Aspose.OCR для Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [Как выполнять OCR текста изображения с учётом языка, используя Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Как извлечь текст из изображения по URL с помощью Aspose.OCR для Java](/ocr/ru/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Как выполнять OCR текста изображения с учётом языка, используя Aspose.OCR](/ocr/ru/java/ocr-operations/perform-ocr-language-selection/)

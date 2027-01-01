@@ -158,7 +158,7 @@ To hybrydowe podejście zapewnia, że aplikacja nigdy nie zawiedzie z powodu bra
 
 ## Ilustracja obrazkowa
 
-![Diagram pokazujący, jak aplikacja Java kontaktuje się z serwerem licencji, aby pobrać plik .lic i następnie uruchamia OCR bez znaku wodnego – przepływ usuwania znaku wodnego oceny](/images/remove-evaluation-watermark-diagram.png)
+
 
 *Alt text:* *diagram usuwania znaku wodnego ilustrujący pobieranie licencji z serwera dla Aspose OCR Java.*
 

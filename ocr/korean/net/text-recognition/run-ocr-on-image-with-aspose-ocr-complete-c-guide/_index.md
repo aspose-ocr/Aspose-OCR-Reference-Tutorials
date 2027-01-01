@@ -105,7 +105,7 @@ Total: $1,234.56
 
 이미지에 따라 정확한 내용은 달라지지만, 무작위 문자 대신 깔끔하게 포맷된 텍스트 블록이 표시될 것입니다.
 
-![OCR 파이프라인을 보여주는 다이어그램 – run OCR on image, preprocess, load, recognize](/images/ocr-pipeline.png "run OCR on image pipeline diagram")
+
 
 ### Why Each Step Is Important
 

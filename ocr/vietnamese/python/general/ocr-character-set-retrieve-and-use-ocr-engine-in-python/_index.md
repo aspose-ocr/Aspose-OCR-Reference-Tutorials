@@ -162,7 +162,7 @@ def plot_character_grid(chars, title="OCR Character Set"):
 plot_character_grid(latin_chars, title="Latin OCR Character Set")
 ```
 
-> **Văn bản thay thế hình ảnh:** ![Bộ ký tự OCR](ocr_character_set.png){alt="Tổng quan bộ ký tự OCR"}
+> **Văn bản thay thế hình ảnh:** 
 
 Biểu đồ không bắt buộc cho giải pháp cốt lõi, nhưng nó minh họa cách bạn có thể **sử dụng engine OCR** để khai thác siêu dữ liệu ngoài việc in ra màn hình.
 
@@ -241,6 +241,6 @@ def plot_character_grid(chars, title="OCR Character Set"):
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code đầy đủ cùng giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Hướng dẫn Aspose OCR – Nhận dạng ký tự quang học](/ocr/english/)
-- [Xử lý hậu OCR – Lấy các lựa chọn ký tự](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [Cách Đặt Giá Trị Ngưỡng trong Nhận dạng Hình ảnh OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Hướng dẫn Aspose OCR – Nhận dạng ký tự quang học](/ocr/vi/)
+- [Xử lý hậu OCR – Lấy các lựa chọn ký tự](/ocr/vi/net/text-recognition/get-choices-for-recognized-characters/)
+- [Cách Đặt Giá Trị Ngưỡng trong Nhận dạng Hình ảnh OCR](/ocr/vi/net/ocr-settings/set-threshold-value/)

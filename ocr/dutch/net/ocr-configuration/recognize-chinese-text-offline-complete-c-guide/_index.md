@@ -203,4 +203,4 @@ Heb je meer scenario’s waar je nieuwsgierig naar bent—zoals het verwerken va
 
 ---  
 
-![Screenshot of console output showing recognized Chinese text](/images/recognize-chinese-text-console.png "recognize chinese text console output")
+

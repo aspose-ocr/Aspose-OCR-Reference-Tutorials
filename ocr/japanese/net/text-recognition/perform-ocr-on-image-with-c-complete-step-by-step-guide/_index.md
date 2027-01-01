@@ -224,6 +224,6 @@ C# で **画像の OCR を実行** し、**PNG からテキストを抽出** し
 
 ## 関連チュートリアル
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Extract Text from Image – Recognize Line with Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/ja/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/ja/net/ocr-optimization/prepare-rectangles/)
+- [Extract Text from Image – Recognize Line with Aspose.OCR](/ocr/ja/net/image-and-drawing-recognition/recognize-line/)

@@ -274,6 +274,6 @@ Abbiamo coperto tutto ciò di cui hai bisogno per **elencare i modelli** usando 
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [How to Set Aspose OCR License and Verify It in Java](/ocr/english/java/ocr-basics/set-license/)
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/it/net/ocr-configuration/ocr-operation-with-list/)
+- [How to Set Aspose OCR License and Verify It in Java](/ocr/it/java/ocr-basics/set-license/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/it/net/text-recognition/get-recognition-result/)

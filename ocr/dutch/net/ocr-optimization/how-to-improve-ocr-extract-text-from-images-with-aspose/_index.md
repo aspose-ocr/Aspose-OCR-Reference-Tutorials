@@ -192,4 +192,4 @@ Laat gerust een reactie achter als je ergens vastloopt, of deel je eigen tips om
 
 ---  
 
-![hoe OCR te verbeteren voorbeeld](/images/aspose-ocr-example.png "hoe OCR – voor en na filtertoepassing")
+

@@ -98,7 +98,7 @@ Running the program prints “Conversion completed.” and you’ll find `output
 
 | Before (scanned) | After (searchable) |
 |------------------|--------------------|
-| ![Create searchable PDF example](image.png) | Same visual layout, but you can now type text into the search box and locate matches instantly. |
+|  | Same visual layout, but you can now type text into the search box and locate matches instantly. |
 
 *(The image above is a placeholder; replace with a screenshot of your own PDF if you publish this tutorial.)*
 

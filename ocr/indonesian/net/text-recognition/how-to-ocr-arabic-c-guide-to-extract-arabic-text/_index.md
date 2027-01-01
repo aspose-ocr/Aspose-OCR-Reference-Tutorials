@@ -193,4 +193,4 @@ Siap untuk tantangan berikutnya? Cobalah menggabungkan ini dengan **mengekstrak 
 
 Jika Anda mengalami kendala atau memiliki optimasi cerdas untuk dibagikan, tinggalkan komentar di bawah. Selamat coding!  
 
-![how to ocr arabic example](arabic-ocr-example.png){alt="contoh cara OCR Arab"}
+

@@ -251,4 +251,4 @@ Lycka till med kodandet, och om du stöter på problem, kom ihåg att dubbelkoll
 
 --- 
 
-![Diagram showing OCR flow to recognize chinese text](ocr-flow.png)
+

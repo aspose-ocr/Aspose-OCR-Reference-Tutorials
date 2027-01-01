@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: เตรียมภาพสำหรับ OCR เพื่อเพิ่มความแม่นยำของ OCR อย่างมากด้วยการทำ preprocessing
   โดยใช้ Aspose OCR Java. ทำตามคู่มือขั้นตอนเต็มรูปแบบ.
-draft: false
 keywords:
 - preprocess image for OCR
 - improve OCR accuracy with preprocessing
@@ -167,7 +167,7 @@ This is a sample text line for OCR testing.
 
 ด้านล่างเป็นแผนภาพแสดงการไหลของภาพผ่านแต่ละฟิลเตอร์ ช่วยอธิบายกระบวนการให้ทีมงานหรือใส่ในเอกสาร
 
-![preprocess image for OCR pipeline diagram](pipeline.png "Diagram showing AutoDeskew → DenoiseMedian → ContrastStretch stages for preprocess image for OCR")
+
 
 *Alt text:* *preprocess image for OCR diagram illustrating the three filters applied before recognition.*
 
@@ -227,6 +227,6 @@ public class PreprocessDemo {
 
 ## คุณควรเรียนรู้อะไรต่อไป?
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [How to calculate skew angle java using Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/th/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/th/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [How to calculate skew angle java using Aspose.OCR](/ocr/th/java/ocr-basics/calculate-skew-angle/)

@@ -261,6 +261,6 @@ Got questions about edge cases, licensing, or performance tuning? Drop a comment
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Извлечение текста из изображения C# с выбором языка с помощью Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Как извлечь текст из изображения с помощью Aspose.OCR для .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Как извлечь текст из изображения, подготовив прямоугольники в OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Извлечение текста из изображения C# с выбором языка с помощью Aspose.OCR](/ocr/ru/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Как извлечь текст из изображения с помощью Aspose.OCR для .NET](/ocr/ru/net/text-recognition/get-recognition-result/)
+- [Как извлечь текст из изображения, подготовив прямоугольники в OCR](/ocr/ru/net/ocr-optimization/prepare-rectangles/)

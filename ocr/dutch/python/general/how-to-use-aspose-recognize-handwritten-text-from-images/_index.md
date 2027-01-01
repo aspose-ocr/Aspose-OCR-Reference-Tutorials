@@ -177,4 +177,4 @@ Klaar voor de volgende uitdaging? Probeer de OCR‑output in een doorzoekbare da
 
 ---
 
-![how to use aspose OCR example](/images/aspose-ocr-handwriting.png "how to use aspose OCR to read handwritten notes")
+

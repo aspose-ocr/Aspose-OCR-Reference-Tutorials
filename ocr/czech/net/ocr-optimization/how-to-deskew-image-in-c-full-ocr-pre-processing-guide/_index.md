@@ -46,7 +46,7 @@ dotnet add package Aspose.OCR
 
 ---
 
-![Jak vyrovnat obrázek – příklad](/images/deskew-example.png "jak vyrovnat obrázek")
+
 
 *Alt text: jak vyrovnat obrázek – před a po zpracování*
 

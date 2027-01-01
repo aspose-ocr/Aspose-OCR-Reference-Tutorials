@@ -214,6 +214,6 @@ public class OcrExample {
 
 以下教學與本指南緊密相關，能進一步深化技巧。每篇資源皆提供完整可執行的程式範例與逐步說明，協助你掌握更多 API 功能，並在專案中探索其他實作方式。
 
-- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [image to text java: Convert Image to Text with Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/zh-hant/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [image to text java: Convert Image to Text with Aspose.OCR](/ocr/zh-hant/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/zh-hant/java/ocr-operations/perform-ocr-detect-areas-mode/)

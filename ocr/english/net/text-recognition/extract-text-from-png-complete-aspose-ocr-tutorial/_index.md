@@ -211,4 +211,4 @@ Ready for the next step? Try swapping the PNG for a scanned receipt, add more do
 
 Happy coding, and may your OCR always be spot‑on! 
 
-![Extract text from png example](/images/extract-text-from-png.png "extract text from png – Aspose OCR demo")
+

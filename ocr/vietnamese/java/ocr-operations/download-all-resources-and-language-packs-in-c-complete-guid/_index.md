@@ -265,6 +265,6 @@ Chương trình minh họa **download all resources**, **how to bulk
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tải mô hình ngôn ngữ OCR trong C# với Aspose – Hướng dẫn đầy đủ](/ocr/english/net/ocr-configuration/download-ocr-language-model-in-c-with-aspose-full-guide/)
-- [Cách kiểm tra hỗ trợ ngôn ngữ OCR trong C# – Hướng dẫn chi tiết](/ocr/english/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/)
-- [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Tải mô hình ngôn ngữ OCR trong C# với Aspose – Hướng dẫn đầy đủ](/ocr/vi/net/ocr-configuration/download-ocr-language-model-in-c-with-aspose-full-guide/)
+- [Cách kiểm tra hỗ trợ ngôn ngữ OCR trong C# – Hướng dẫn chi tiết](/ocr/vi/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/)
+- [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/vi/net/ocr-configuration/ocr-operation-with-language-selection/)

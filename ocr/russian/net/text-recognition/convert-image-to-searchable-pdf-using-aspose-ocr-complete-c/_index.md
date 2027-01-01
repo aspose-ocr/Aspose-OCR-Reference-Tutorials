@@ -278,6 +278,6 @@ PdfAStandard = PdfAStandard.PdfA1b
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/spanish/net/text-recognition/recognize-pdf/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/ru/net/text-recognition/recognize-pdf/)
+- [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/ru/net/ocr-optimization/save-multipage-result-as-document/)
+- [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/ru/net/text-recognition/recognize-pdf/)

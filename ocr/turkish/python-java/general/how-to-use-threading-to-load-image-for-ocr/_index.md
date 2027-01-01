@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Python’da OCR için görüntü yüklemek amacıyla threading nasıl kullanılır.
   Geri aramalar, arka plan iş parçacıkları ve görüntü yükleme ile asenkron OCR işleme
   birkaç adımda öğrenin.
-draft: false
 keywords:
 - how to use threading
 - load image for OCR

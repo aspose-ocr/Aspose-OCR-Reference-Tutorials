@@ -218,6 +218,6 @@ public class OcrExample {
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Aspose OCR で画像からテキストを認識 – 完全な Java OCR チュートリアル](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [image to text java: Aspose.OCR で画像をテキストに変換](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [Aspose.OCR Detect Areas モードで Image Java からテキストを抽出](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Aspose OCR で画像からテキストを認識 – 完全な Java OCR チュートリアル](/ocr/ja/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [image to text java: Aspose.OCR で画像をテキストに変換](/ocr/ja/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Aspose.OCR Detect Areas モードで Image Java からテキストを抽出](/ocr/ja/java/ocr-operations/perform-ocr-detect-areas-mode/)

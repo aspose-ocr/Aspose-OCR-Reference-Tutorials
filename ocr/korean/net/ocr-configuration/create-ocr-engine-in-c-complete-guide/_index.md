@@ -250,6 +250,6 @@ if (engine == null)
 
 ## 관련 튜토리얼
 
-- [OCR 추출 방법 – OCR 구성](/ocr/english/net/ocr-configuration/)
-- [Aspose.OCR for .NET으로 OCR 결과 얻는 방법](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Aspose.OCR을 사용한 .NET에서 PDF OCR 방법](/ocr/english/net/text-recognition/recognize-pdf/)
+- [OCR 추출 방법 – OCR 구성](/ocr/ko/net/ocr-configuration/)
+- [Aspose.OCR for .NET으로 OCR 결과 얻는 방법](/ocr/ko/net/text-recognition/get-recognition-result/)
+- [Aspose.OCR을 사용한 .NET에서 PDF OCR 방법](/ocr/ko/net/text-recognition/recognize-pdf/)

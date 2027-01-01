@@ -122,7 +122,7 @@ La plupart des documents scannés sont des PDF multi‑pages, il faut donc assem
 
 Le fichier résultant (`combined_searchable.pdf`) contient du texte sélectionnable et interrogeable sous chaque image de page — exactement ce dont vous avez besoin pour **créer un PDF interrogeable** à partir de sources scannées.
 
-![Exemple de création de PDF interrogeable](/images/create-searchable-pdf.png "exemple de création de PDF interrogeable")
+
 
 *Texte alternatif de l’image : exemple de création de PDF interrogeable montrant un PDF combiné avec du texte interrogeable.*
 

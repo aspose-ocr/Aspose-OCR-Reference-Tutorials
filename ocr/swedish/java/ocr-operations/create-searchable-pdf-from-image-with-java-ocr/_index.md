@@ -105,7 +105,7 @@ Bakom kulisserna skapar biblioteket ett osynligt textlager som matchar den urspr
 ```
 
 Kör programmet, öppna sedan `french_invoice_searchable.pdf`. Försök söka efter ett ord du vet finns i fakturan (t.ex. “Total”). Om markeringen hamnar på rätt ställe har du lyckats **create searchable pdf**.  
-![Exempel på sökbar PDF](example.png)<!-- alt text includes primary keyword -->
+<!-- alt text includes primary keyword -->
 
 ### Förväntad utdata
 

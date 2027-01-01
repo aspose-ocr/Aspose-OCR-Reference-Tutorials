@@ -38,7 +38,7 @@ url: /zh-hant/net/text-recognition/create-searchable-pdf-from-scanned-image-c-gu
 
 就這些——不需要額外函式庫，也不需要複雜設定。準備好了嗎？開始吧。
 
-![建立可搜尋 PDF 範例](create-searchable-pdf.png "建立可搜尋 PDF 範例")
+
 
 ## 步驟 1 – 初始化 OCR 引擎（Create Searchable PDF）
 

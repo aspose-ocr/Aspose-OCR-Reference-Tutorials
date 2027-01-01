@@ -39,7 +39,7 @@ Ha valaha is a telefonod kameráját egy nyugtára, jelre vagy beolvasott űrlap
 
 Nem szükséges semmilyen bonyolult harmadik fél eszköz—csak az Aspose.OCR könyvtár és egy kis C# tudás.
 
-![Hogyan korrigáljuk a kép dőlését példa](/images/deskew-demo.png "Hogyan korrigáljuk a kép dőlését – eredeti vs korrigált")
+
 
 ---
 

@@ -245,4 +245,4 @@ Klaar voor de volgende stap? Probeer een andere taal, experimenteer met aangepas
 
 Heb je vragen, of zie je een vreemd randgeval? Laat een reactie achter; ik help je graag de workflow te verfijnen. Veel programmeerplezier, en moge je OCR altijd kristal‑helder zijn!
 
-![Diagram dat de OCR‑preprocessing‑pipeline toont – tekst uit afbeelding extraheren na ruisonderdrukking, adaptieve drempelwaarde en deskew](extract-text-from-image-ocr-pipeline.png)
+

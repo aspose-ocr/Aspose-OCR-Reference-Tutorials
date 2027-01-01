@@ -41,7 +41,7 @@ Vi kommer också att strö in de sekundära ämnen du kanske letar efter: **extr
 
 > **Prerequisite:** .NET 6+ (eller .NET Framework 4.7.2) och ett kompatibelt GPU. Om du inte har ett GPU kommer koden att falla tillbaka smidigt till CPU‑läge.
 
-![Hur man använder OCR med GPU‑acceleration i C#](ocr-gpu.png "exempel på hur man använder OCR som visar GPU‑användning")
+
 
 *Bildtext: illustration av hur man använder OCR med GPU‑acceleration*
 

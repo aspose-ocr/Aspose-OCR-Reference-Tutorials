@@ -205,7 +205,7 @@ Extracted text: ПАСПОРТ РФ № 1234567890 ИМЯ ФАМИЛИЯ ДАТ�
 
 ---
 
-![perform OCR on image example](ocr_example.png "perform OCR on image example")
+
 
 *Alt text: “इमेज पर OCR का उदाहरण, जिसमें Python कोड पासपोर्ट स्कैन से सिरिलिक टेक्स्ट निकाल रहा है।”*
 
@@ -232,6 +232,6 @@ Extracted text: ПАСПОРТ РФ № 1234567890 ИМЯ ФАМИЛИЯ ДАТ�
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोचेज़ को एक्सप्लोर करने में मदद करेंगे।
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/hi/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Convert Image to Text – Perform OCR on Image from URL](/ocr/hi/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/hi/net/ocr-configuration/ocr-operation-with-language-selection/)

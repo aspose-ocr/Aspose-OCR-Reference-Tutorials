@@ -50,7 +50,7 @@ Il processo può essere ridotto a tre passaggi logici:
 
 Di seguito approfondiremo ogni passaggio, spiegheremo *perché* è importante e mostreremo il codice esatto di cui hai bisogno.
 
-![Diagramma che illustra il flusso: JPG → OCR engine → searchable PDF](/images/create-searchable-pdf-flow.png "Diagramma che mostra come creare PDF ricercabile da un JPG usando OCR")
+
 
 *Testo alternativo: Diagramma che mostra come creare PDF ricercabile da un JPG usando OCR.*
 

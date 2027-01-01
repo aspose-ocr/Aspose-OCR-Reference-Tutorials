@@ -224,6 +224,6 @@ engine.Save("output.docx", new WordSaveOptions { PreserveLayout = true });
 
 ## 相关教程
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Extract Text from Image – Recognize Line with Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/zh/net/ocr-optimization/prepare-rectangles/)
+- [Extract Text from Image – Recognize Line with Aspose.OCR](/ocr/zh/net/image-and-drawing-recognition/recognize-line/)

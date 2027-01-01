@@ -46,7 +46,7 @@ url: /hi/net/ocr-configuration/recognize-image-text-in-c-arabic-ocr-with-aspose/
 
 कोई अन्य थर्ड‑पार्टी टूल्स आवश्यक नहीं हैं; Aspose इमेज डिकोडिंग से लेकर भाषा‑मॉडल मैनेजमेंट तक सब संभालता है।
 
-![इमेज टेक्स्ट पहचान का उदाहरण](/images/recognize-image-text-arabic-receipt.png "अरबी रसीद से इमेज टेक्स्ट पहचान को दिखाने वाला डायग्राम")
+
 
 ## चरण 1: प्रोजेक्ट सेट अप करें और Aspose OCR इंस्टॉल करें
 

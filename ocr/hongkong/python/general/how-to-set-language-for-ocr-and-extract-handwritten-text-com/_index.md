@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: 如何在 OCR 引擎中設定語言並從圖像中提取手寫文字 – 逐步教學將圖像轉換為文字。
-draft: false
 keywords:
 - how to set language
 - extract handwritten text
@@ -58,7 +58,7 @@ ocr_engine.recognize_handwritten = True
 
 > **專業提示：** 若你處理多語言文件，請為每種語言建立獨立的引擎，或在每次呼叫前動態切換 `ocr_engine.language`。這樣可避免載入未使用字元集的額外開銷。
 
-![OCR 引擎設定畫面示意圖，說明如何設定語言](/images/ocr-set-language.png "在 OCR 引擎上設定語言")
+
 
 *圖片替代文字： “在 OCR 引擎設定畫面上設定語言”。*
 

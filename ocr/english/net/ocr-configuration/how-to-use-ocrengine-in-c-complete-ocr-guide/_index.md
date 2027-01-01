@@ -309,6 +309,6 @@ Got a twist you’re curious about—like handling handwritten notes or integrat
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
-- [How to Perform OCR on Archive Images with Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/net/text-recognition/recognize-pdf/)
+- [How to Extract OCR – OCR Configuration](/ocr/net/ocr-configuration/)
+- [How to Perform OCR on Archive Images with Aspose.OCR for .NET](/ocr/net/ocr-configuration/ocr-operation-with-archive/)

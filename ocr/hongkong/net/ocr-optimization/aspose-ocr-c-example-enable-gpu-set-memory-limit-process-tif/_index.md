@@ -268,6 +268,6 @@ class GpuDemo
 
 以下教學與本篇內容密切相關，能進一步擴充你的技巧與 API 應用範圍，每篇皆附完整可執行的程式碼與步驟說明。
 
-- [Extract Text from Image Using Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extract Text from Image Using Aspose.OCR .NET](/ocr/zh-hant/net/image-and-drawing-recognition/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/zh-hant/net/ocr-optimization/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)

@@ -250,6 +250,6 @@ namespace AsposeOcrDemo
 
 ## संबंधित ट्यूटोरियल
 
-- [Aspose.OCR for .NET का उपयोग करके इमेज से टेबल कैसे निकालें](/ocr/english/net/text-recognition/recognize-table/)
-- [इमेज रिकग्निशन में JSON परिणाम के लिए Aspose OCR का उपयोग कैसे करें](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Aspose.OCR का उपयोग करके भाषा चयन के साथ इमेज टेक्स्ट C# में निकालें](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose.OCR for .NET का उपयोग करके इमेज से टेबल कैसे निकालें](/ocr/hi/net/text-recognition/recognize-table/)
+- [इमेज रिकग्निशन में JSON परिणाम के लिए Aspose OCR का उपयोग कैसे करें](/ocr/hi/net/text-recognition/get-result-as-json/)
+- [Aspose.OCR का उपयोग करके भाषा चयन के साथ इमेज टेक्स्ट C# में निकालें](/ocr/hi/net/ocr-configuration/ocr-operation-with-language-selection/)

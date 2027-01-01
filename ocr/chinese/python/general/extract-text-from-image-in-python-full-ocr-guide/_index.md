@@ -71,7 +71,7 @@ url: /zh/python/general/extract-text-from-image-in-python-full-ocr-guide/
 
 ---
 
-![Diagram showing the flow of extracting text from image using Python OCR](extract-text-from-image-python-ocr.png){alt="使用 Python OCR 提取图像文本的流程图"}
+
 
 ## 从图像中提取文本 – 步骤式 Python OCR
 
@@ -245,6 +245,6 @@ python receipt_ocr.py
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [使用 Aspose OCR 提取图像文本 – 步骤式指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [提取图像文本 – 使用 Aspose.OCR for .NET 进行 OCR 优化](/ocr/english/net/ocr-optimization/)
-- [如何使用 Aspose.OCR for .NET 从图像中提取表格](/ocr/english/net/text-recognition/recognize-table/)
+- [使用 Aspose OCR 提取图像文本 – 步骤式指南](/ocr/zh/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [提取图像文本 – 使用 Aspose.OCR for .NET 进行 OCR 优化](/ocr/zh/net/ocr-optimization/)
+- [如何使用 Aspose.OCR for .NET 从图像中提取表格](/ocr/zh/net/text-recognition/recognize-table/)

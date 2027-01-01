@@ -119,7 +119,7 @@ Recognized 12457 characters in 312 ms
 
 Çok megabaytlık bir TIFF için işleme süresinin düşük yüzlerce milisaniye olarak ölçüldüğüne dikkat edin—bu, **GPU OCR kullan** dığınızda beklediğiniz hız artışıdır.
 
-![perform OCR on image example](/images/perform-ocr-on-image.png "Screenshot showing console output after performing OCR on image")
+
 
 *Yukarıdaki ekran görüntüsü, GPU hızlandırmalı görüntü üzerinde OCR gerçekleştirdikten sonra konsol çıktısını göstermektedir.*
 

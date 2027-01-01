@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: دورة تعليمية للـ OCR الدفعي في بايثون تُظهر كيفية تشغيل OCR متعدد الخيوط
   على مجلد من صور PNG باستخدام Tesseract و pathlib. تعلم OCR للصور الدفعي بسرعة في
   بايثون.
-draft: false
 keywords:
 - python batch ocr tutorial
 - multithreaded OCR in Python
@@ -231,7 +231,7 @@ Output folder set to YOUR_DIRECTORY/ocr_results
 
 هل لديك أسئلة؟ لا تتردد في التعليق أدناه، وبرمجة سعيدة!
 
-![مخطط تدفق برنامج python batch ocr tutorial لمعالجة ملفات PNG متعددة بالتوازي](/images/python-batch-ocr-workflow.png){.center width=600 alt="دورة عمل python batch ocr tutorial"}
+
 
 ---
 
@@ -239,6 +239,6 @@ Output folder set to YOUR_DIRECTORY/ocr_results
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [دورة Aspose OCR – التعرف الضوئي على الأحرف](/ocr/english/)
-- [كيفية معالجة صور OCR دفعيًا باستخدام List في Aspose.OCR لـ .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [استخراج نص الصورة بـ C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [دورة Aspose OCR – التعرف الضوئي على الأحرف](/ocr/ar/)
+- [كيفية معالجة صور OCR دفعيًا باستخدام List في Aspose.OCR لـ .NET](/ocr/ar/net/ocr-configuration/ocr-operation-with-list/)
+- [استخراج نص الصورة بـ C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/ar/net/ocr-configuration/ocr-operation-with-language-selection/)

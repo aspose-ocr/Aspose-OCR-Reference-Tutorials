@@ -197,6 +197,6 @@ Meeting Minutes – 2024
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Batch OCR Εικόνες με Λίστα στο Aspose.OCR για .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Εξαγωγή Κειμένου από Εικόνες Χρησιμοποιώντας OCR Λειτουργία σε Φακέλους](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Πώς να Batch OCR Εικόνες με Λίστα στο Aspose.OCR για .NET](/ocr/el/net/ocr-configuration/ocr-operation-with-list/)
+- [Εξαγωγή Κειμένου από Εικόνες Χρησιμοποιώντας OCR Λειτουργία σε Φακέλους](/ocr/el/net/ocr-configuration/ocr-operation-with-folder/)
+- [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/el/net/ocr-configuration/ocr-operation-with-language-selection/)

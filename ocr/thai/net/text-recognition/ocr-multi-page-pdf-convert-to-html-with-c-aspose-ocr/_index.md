@@ -199,7 +199,7 @@ public class OcrController : ControllerBase
 
 ## ภาพรวมแบบภาพ
 
-![แผนผังการแปลง ocr multi page pdf](/images/ocr-multi-page-pdf-flow.png "แผนผังการแปลง ocr multi page pdf")
+
 
 *แผนผังแสดง: โหลด PDF → ตั้งค่าเอาต์พุตเป็น HTML → Recognize → บันทึก HTML แยกตามหน้า*
 

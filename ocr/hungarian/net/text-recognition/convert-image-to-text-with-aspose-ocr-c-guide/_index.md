@@ -207,7 +207,7 @@ Futtassa a programot a `dotnet run` paranccsal, és a konzolon megjelenik az ara
 
 Az alábbi helyőrző képernyőfotó szemlélteti a konzol kimenetét. A **alternatív szöveg** tartalmazza a fő kulcsszót a SEO megfelelés érdekében.
 
-![példa képről szöveg konvertálásra – konzol, amely arab OCR eredményt mutat](convert-image-to-text-example.png)
+
 
 ---
 

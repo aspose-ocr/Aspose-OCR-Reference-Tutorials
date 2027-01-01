@@ -171,7 +171,7 @@ The quick brown fox jumps over the lazy dog.
 
 ## ภาพรวมโดยภาพ
 
-![Extract text from image flow diagram](ocr_flow.png "Extract text from image")
+
 
 แผนภาพด้านบนแสดงขั้นตอนการทำงาน: **create OCR engine → apply median filter → load image for OCR → run OCR recognition → get text** เป็นอ้างอิงสั้น ๆ ที่คุณสามารถติดไว้บนโต๊ะได้
 

@@ -264,6 +264,6 @@ Total: $12.99
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックを扱っています。各リソースは完全なコード例とステップバイステップの解説を含み、API の追加機能を習得したり、プロジェクトで代替実装を検討したりするのに役立ちます。
 
-- [Aspose OCRで画像テキストを認識する – 完全な Java OCR チュートリアル](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Aspose.OCR を使用した言語選択付き画像テキスト OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Aspose.OCR for Java で URL から画像テキストを抽出する方法](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Aspose OCRで画像テキストを認識する – 完全な Java OCR チュートリアル](/ocr/ja/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Aspose.OCR を使用した言語選択付き画像テキスト OCR](/ocr/ja/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose.OCR for Java で URL から画像テキストを抽出する方法](/ocr/ja/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

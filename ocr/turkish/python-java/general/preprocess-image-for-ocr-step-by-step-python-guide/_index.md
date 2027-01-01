@@ -94,7 +94,7 @@ Bu rehberde, Aspose OCR for Python kullanarak **görüntüden metin çıkarma*
 
 Aşağıda, ihtiyacınız olan kodun adım adım açıklaması yer alıyor. Her bölüm, **ne** yaptığımızı *ve* **neden** yaptığımızı açıklıyor, böylece tahmin etmeden pipeline'ı daha sonra ayarlayabilirsiniz.
 
-![OCR için görüntü ön işleme örneği](ocr-preprocess.png){alt="OCR için görüntü ön işleme"}
+
 
 ### Adım 1 – OCR Motorunu Başlatın ve Kaynak Görüntünüzü Yükleyin
 
@@ -244,5 +244,5 @@ Deneyin, filtre güçlerini ayarlayın ve tanıma oranlarınızın yükseldiğin
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [AspOCR Nasıl Kullanılır: .NET için Görüntü OCR Filtrelerini Ön İşleme](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Görüntüden Metin Çıkarma – .NET için Aspose.OCR ile OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
+- [AspOCR Nasıl Kullanılır: .NET için Görüntü OCR Filtrelerini Ön İşleme](/ocr/tr/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Görüntüden Metin Çıkarma – .NET için Aspose.OCR ile OCR Optimizasyonu](/ocr/tr/net/ocr-optimization/)

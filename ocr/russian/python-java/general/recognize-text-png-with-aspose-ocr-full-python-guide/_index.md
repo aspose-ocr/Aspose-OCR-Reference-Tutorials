@@ -172,7 +172,7 @@ def ocr_folder(folder_path: str, output_folder: str):
 
 Ниже небольшой скриншот вывода консоли. Alt‑текст содержит основной ключевой запрос, удовлетворяя SEO‑требованиям.
 
-![recognize text png example](path/to/console_screenshot.png "Console output after running the OCR script – recognize text png")
+
 
 ---
 

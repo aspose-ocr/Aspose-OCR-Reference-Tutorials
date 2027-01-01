@@ -195,6 +195,6 @@ Miłego kodowania i niech Twoje pipeline’y OCR będą zawsze precyzyjne!
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Jak rozpoznać tekst na obrazie z uwzględnieniem języka przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Wyodrębnianie tekstu z obrazów przy użyciu Aspose.OCR – Dozwolone znaki](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
-- [Jak wyodrębnić tekst z obrazu podanego pod URL przy użyciu Aspose.OCR dla Javy](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Jak rozpoznać tekst na obrazie z uwzględnieniem języka przy użyciu Aspose.OCR](/ocr/pl/java/ocr-operations/perform-ocr-language-selection/)
+- [Wyodrębnianie tekstu z obrazów przy użyciu Aspose.OCR – Dozwolone znaki](/ocr/pl/java/advanced-ocr-techniques/specify-allowed-characters/)
+- [Jak wyodrębnić tekst z obrazu podanego pod URL przy użyciu Aspose.OCR dla Javy](/ocr/pl/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

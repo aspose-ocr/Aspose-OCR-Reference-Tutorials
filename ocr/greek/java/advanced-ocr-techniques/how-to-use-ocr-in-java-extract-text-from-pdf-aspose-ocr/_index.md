@@ -93,7 +93,7 @@ url: /el/java/advanced-ocr-techniques/how-to-use-ocr-in-java-extract-text-from-p
 
 Θα μάθετε επίσης πότε να προσαρμόζετε τον αριθμό των νημάτων για βέλτιστη απόδοση, πώς να διαχειρίζεστε κρυπτογραφημένα PDF και γιατί αυτή η προσέγγιση είναι ιδανική για τη μετατροπή σαρωμένων εγγράφων PDF σε αναζητήσιμα αρχεία.
 
-![how to use OCR with Aspose OCR Java](/images/ocr-parallel.png "Illustration of parallel OCR processing in Java – how to use OCR")
+
 [how to use OCR with Aspose OCR Java](/images/ocr-parallel.png "Illustration of parallel OCR processing in Java – how to use OCR")
 
 ## Γρήγορες απαντήσεις

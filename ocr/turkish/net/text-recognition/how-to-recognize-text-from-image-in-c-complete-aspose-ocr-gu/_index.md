@@ -224,12 +224,12 @@ Deneyin, toplu boyutu ayarlayın ve OCR verimliliğinizin nasıl arttığını i
 
 Sorularınız veya iş birliğine ihtiyaç duyduğunuz zor bir görüntünüz varsa, aşağıya yorum bırakın, birlikte sorunları çözelim. İyi kodlamalar!  
 
-![görüntüden metin tanıma Aspose OCR GPU kullanarak](ocr_gpu_example.png)
+
 
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.OCR ile Dil Kullanarak Görüntü Metni OCR Yapma](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Aspose.OCR for Java ile URL’den Görüntü Metni Çıkarma](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [Aspose OCR ile JSON Sonucu Kullanarak Görüntü Tanıma](/ocr/english/net/text-recognition/get-result-as-json/)
+- [Aspose.OCR ile Dil Kullanarak Görüntü Metni OCR Yapma](/ocr/tr/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose.OCR for Java ile URL’den Görüntü Metni Çıkarma](/ocr/tr/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Aspose OCR ile JSON Sonucu Kullanarak Görüntü Tanıma](/ocr/tr/net/text-recognition/get-result-as-json/)

@@ -68,7 +68,7 @@ var image = Image.Load(imagePath);
 
 Als het bestand zich niet in dezelfde map bevindt als je uitvoerbare bestand, pas dan het pad aan. De `Image.Load`‑aanroep **converteert afbeeldingstekst** naar een interne representatie die de OCR‑engine kan begrijpen.
 
-![hoe aspose OCR te gebruiken voorbeeld](/images/aspose-ocr-korean.png "hoe aspose OCR te gebruiken om Koreaanse tekst te herkennen")
+
 
 *Afbeeldingsalt‑tekst: “hoe aspose OCR voorbeeld toont een Koreaans straatbord.”*
 

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Python에서 이미지를 빠르게 OCR 처리합니다. OCR을 위한 이미지 로드 방법, 스캔된 양식에서 텍스트 추출 방법, 그리고
   Python으로 이미지 인식을 위한 OCR 사용법을 배워보세요.
-draft: false
 keywords:
 - perform OCR on image
 - load image for OCR
@@ -207,11 +207,11 @@ if __name__ == "__main__":
 
 스크립트를 실행해보고, 임계값을 조정해보며 문서가 몇 분 안에 검색 가능해지는 모습을 확인해보세요. 궁금한 점이나 협조가 필요한 폼이 있다면 아래 댓글에 남겨 주세요. 함께 해결해봅시다. Happy coding!
 
-![Perform OCR on image example](example.png "Perform OCR on image")
+
 
 ## What Should You Learn Next?
 
 다음 튜토리얼들은 이번 가이드에서 다룬 기술을 기반으로 하여, 추가적인 API 기능을 마스터하고 다양한 구현 방식을 탐색할 수 있도록 완전한 코드 예제와 단계별 설명을 제공합니다.
 
-- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/ko/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/ko/net/ocr-configuration/ocr-operation-with-language-selection/)

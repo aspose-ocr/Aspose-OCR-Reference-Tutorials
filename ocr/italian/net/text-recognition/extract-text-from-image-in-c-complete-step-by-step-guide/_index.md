@@ -128,7 +128,7 @@ Se `receipt_ru.jpg` contiene una riga come `Сумма: 123,45 ₽`, vedrai:
 
 Questo è l'intero flusso—**estrarre testo da immagine**, **convertire immagine in testo**, **leggere immagine della ricevuta**, **riconoscere testo russo**, e **riconoscere testo da file**—tutto confezionato in una pulita app console.
 
-![estrarre testo da immagine esempio](/images/ocr-receipt-example.png "Esempio di estrazione di testo da immagine usando Aspose OCR")
+
 
 ---
 

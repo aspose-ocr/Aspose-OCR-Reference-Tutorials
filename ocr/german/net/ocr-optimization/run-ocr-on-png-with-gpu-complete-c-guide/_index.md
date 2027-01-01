@@ -42,7 +42,7 @@ Wir werden außerdem das „Wie“ und das „Warum“ jedes Schrittes behandeln
 
 Am Ende dieses Leitfadens können Sie **run OCR on PNG**‑Dateien mit GPU‑Geschwindigkeit ausführen und den Speicherverbrauch Ihrer OCR‑Aufgaben sicher steuern.
 
-![Diagramm, das OCR auf PNG mit GPU‑Beschleunigung zeigt](run-ocr-on-png-diagram.png "Beispiel für OCR auf PNG")
+
 
 ## Voraussetzungen
 

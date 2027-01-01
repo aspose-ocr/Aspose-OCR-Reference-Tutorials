@@ -195,6 +195,6 @@ class Program
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบอื่นในโปรเจกต์ของคุณ
 
-- [วิธีทำ OCR ใน C# – จดจำข้อความ Cyrillic ด้วย Aspose](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
-- [อ่านข้อความจาก PNG – สกัดข้อความ Cyrillic ด้วย Aspose OCR](/ocr/english/net/ocr-configuration/read-text-from-png-extract-cyrillic-text-with-aspose-ocr/)
-- [สกัดข้อความจากภาพใน C# – ตัวอย่าง Aspose OCR ฉบับสมบูรณ์](/ocr/english/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-example/)
+- [วิธีทำ OCR ใน C# – จดจำข้อความ Cyrillic ด้วย Aspose](/ocr/th/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
+- [อ่านข้อความจาก PNG – สกัดข้อความ Cyrillic ด้วย Aspose OCR](/ocr/th/net/ocr-configuration/read-text-from-png-extract-cyrillic-text-with-aspose-ocr/)
+- [สกัดข้อความจากภาพใน C# – ตัวอย่าง Aspose OCR ฉบับสมบูรณ์](/ocr/th/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-example/)

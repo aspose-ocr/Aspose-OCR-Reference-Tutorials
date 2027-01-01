@@ -86,7 +86,7 @@ var ocrEngine = new OcrEngine
 
 > **Pro tip:** Jika Anda menangani foto dengan pencahayaan rendah, tambahkan `ContrastFilter` sebelum binarisasi. Ini tidak wajib untuk contoh kami, tetapi sering menyelamatkan Anda dari beberapa masalah.  
 
-![Diagram alur OCR](ocr-pipeline.png "Diagram alur OCR")  
+  
 
 > *Teks alt:* Diagram alur OCR  
 

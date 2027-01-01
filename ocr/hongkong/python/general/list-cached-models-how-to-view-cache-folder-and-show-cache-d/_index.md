@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: 學習如何列出已快取的模型，並快速顯示您電腦上的快取目錄。包括查看快取資料夾及管理本機 AI 模型儲存的步驟。
-draft: false
 keywords:
 - list cached models
 - show cache directory

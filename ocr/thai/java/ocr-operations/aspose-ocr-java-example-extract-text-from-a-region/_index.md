@@ -36,7 +36,7 @@ url: /th/java/ocr-operations/aspose-ocr-java-example-extract-text-from-a-region/
 
 แค่นั้นเอง ไม่ต้องมีเอนจิน OCR เพิ่มเติม, ไม่ต้องมีไบนารีเนทีฟ, เพียงแค่ Java และ Aspose
 
-![ภาพตัวอย่าง Aspose OCR Java](/images/aspose-ocr-java-example.png "Aspose OCR Java แสดงการดึงข้อความจากพื้นที่")
+
 
 ## ตัวอย่าง Aspose OCR Java – เริ่มต้น Engine OCR
 

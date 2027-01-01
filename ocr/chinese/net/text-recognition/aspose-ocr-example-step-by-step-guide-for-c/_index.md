@@ -247,6 +247,6 @@ namespace AsposeOcrDemo
 
 ## 相关教程
 
-- [如何使用 Aspose.OCR for .NET 从图像中提取表格](/ocr/english/net/text-recognition/recognize-table/)
-- [如何在图像识别中使用 Aspose OCR 获取 JSON 结果](/ocr/english/net/text-recognition/get-result-as-json/)
-- [使用 Aspose.OCR 在 C# 中提取图像文本并选择语言](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [如何使用 Aspose.OCR for .NET 从图像中提取表格](/ocr/zh/net/text-recognition/recognize-table/)
+- [如何在图像识别中使用 Aspose OCR 获取 JSON 结果](/ocr/zh/net/text-recognition/get-result-as-json/)
+- [使用 Aspose.OCR 在 C# 中提取图像文本并选择语言](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)

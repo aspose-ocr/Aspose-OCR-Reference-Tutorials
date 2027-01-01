@@ -190,7 +190,7 @@ A: 將圖像分批處理，將每個結果寫入資料庫或訊息佇列，並�
 **Q: 有辦法自訂拼寫檢查字典嗎？**  
 A: 有。於執行後處理器前，使用 `ai_processor.set_custom_dictionary(["Invoice", "VAT", "Subtotal"])` 來設定自訂字典。
 
-![Extract text from image example](extract_text_image.png "Extract text from image with Aspose OCR")
+
 
 ---
 

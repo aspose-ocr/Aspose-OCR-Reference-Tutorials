@@ -217,4 +217,4 @@ Wir haben ein vollständiges **Aspose OCR Tutorial C#** durchgearbeitet, das gen
 
 Probieren Sie es mit Ihren eigenen PDFs aus, passen Sie die Seitenliste an und sehen Sie, wie schnell Sie unlesbare Scans in durchsuchbaren Text verwandeln können. Viel Spaß beim Programmieren!
 
-![wie man PDF OCR durchführt](/images/how-to-ocr-pdf.png "wie man PDF OCR durchführt – Aspose OCR Beispiel")
+

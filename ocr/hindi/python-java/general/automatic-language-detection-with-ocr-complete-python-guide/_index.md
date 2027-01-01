@@ -228,6 +228,6 @@ python automatic_language_detection_ocr.py
 
 ## आगे आप क्या सीखें?
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/hi/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/hi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [recognize text image with Aspose OCR for multiple languages](/ocr/hi/net/ocr-settings/working-with-different-languages/)

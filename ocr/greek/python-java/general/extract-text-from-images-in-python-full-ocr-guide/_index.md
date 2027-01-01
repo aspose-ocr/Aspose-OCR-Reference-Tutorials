@@ -262,6 +262,6 @@ python batch_ocr.py ./my_images 4
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές του παρόντος οδηγού. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κυριαρχήσετε σε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/el/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Extract Text from Images Using OCR Operation on Folders](/ocr/el/net/ocr-configuration/ocr-operation-with-folder/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/el/net/ocr-optimization/)

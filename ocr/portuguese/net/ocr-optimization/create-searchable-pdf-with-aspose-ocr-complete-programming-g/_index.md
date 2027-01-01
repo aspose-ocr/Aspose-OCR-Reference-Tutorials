@@ -48,7 +48,7 @@ Nenhuma dependência externa além do Aspose OCR é necessária, e o código f
 
 ---
 
-![Exemplo de PDF pesquisável gerado pelo Aspose OCR – criar PDF pesquisável](images/searchable-pdf-sample.png "exemplo de criar PDF pesquisável")
+
 
 ## Etapa 1: Criar PDF pesquisável – Ativar GPU e definir caminho de recursos  
 
@@ -195,6 +195,6 @@ Tem dúvidas ou encontrou algum obstáculo? Deixe um comentário, e feliz codifi
 
 ## Tutoriais relacionados
 
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [How to extract table from image using Aspose.OCR for .NET](/ocr/english/net/text-recognition/recognize-table/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/pt/net/text-recognition/recognize-pdf/)
+- [How to extract table from image using Aspose.OCR for .NET](/ocr/pt/net/text-recognition/recognize-table/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/pt/java/ocr-operations/perform-ocr-language-selection/)

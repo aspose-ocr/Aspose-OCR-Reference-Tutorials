@@ -210,4 +210,4 @@ Prêt pour le prochain défi ? Essayez d'étendre la pipeline pour gérer les 
 
 Des questions ou une image récalcitrante qui ne coopère toujours pas ? Laissez un commentaire ci‑dessous, et nous résoudrons le problème ensemble. Bon codage !
 
-![exemple de comment redresser une image](/images/deskew-example.png "Illustration de comment redresser une image avec Aspose OCR")
+

@@ -162,7 +162,7 @@ class Program
 
 Aşağıda, görüntü dosyasından çıkarılan metne kadar olan akışı gösteren basit bir diyagram yer alıyor.  
 
-![C#'ta Görüntüden Metne Dönüşümünü Gösteren OCR Akış Diyagramı](/images/ocr-flow.png)
+
 
 *Alt metin:* *C#'ta görüntüden metne dönüşümü gösteren OCR akış diyagramı.*
 

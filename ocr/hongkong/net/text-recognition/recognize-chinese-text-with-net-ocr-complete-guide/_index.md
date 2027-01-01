@@ -211,6 +211,6 @@ Arabic OCR Output:
 
 以下教學與本指南的技巧密切相關，能幫助你進一步掌握 API 功能並探索其他實作方式：
 
-- [使用 Aspose OCR 識別多語言文字](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [從影像提取文字 – 使用 Aspose.OCR for .NET 進行 OCR 最佳化](/ocr/english/net/ocr-optimization/)
-- [從影像提取文字 – 使用 Aspose.OCR 識別線條](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
+- [使用 Aspose OCR 識別多語言文字](/ocr/zh-hant/net/ocr-settings/working-with-different-languages/)
+- [從影像提取文字 – 使用 Aspose.OCR for .NET 進行 OCR 最佳化](/ocr/zh-hant/net/ocr-optimization/)
+- [從影像提取文字 – 使用 Aspose.OCR 識別線條](/ocr/zh-hant/net/image-and-drawing-recognition/recognize-line/)

@@ -203,7 +203,7 @@ Wypróbuj go z różnymi językami, spróbuj przetwarzania wsadowego lub podłą
 
 ---
 
-![przykład wyodrębniania tekstu z obrazu w Javie](/images/ocr-sample.png "przykład wyodrębniania tekstu z obrazu w Javie")  
+  
 [przykład wyodrębniania tekstu z obrazu w Javie](/images/ocr-sample.png "przykład wyodrębniania tekstu z obrazu w Javie")
 
 *Miłego kodowania! Jeśli napotkasz jakiekolwiek problemy, śmiało zostaw komentarz poniżej.*

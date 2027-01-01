@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: 如何使用 Python 批量 OCR。学习对多个图像进行 OCR，从 PNG 中提取文本，并通过完整的 Python OCR 教程将图像转换为文本。
-draft: false
 keywords:
 - how to batch OCR
 - ocr multiple images
@@ -287,5 +287,5 @@ if __name__ == "__main__":
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在项目中进一步掌握 API 功能并探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
+- [Extract Text from Images Using OCR Operation on Folders](/ocr/zh/net/ocr-configuration/ocr-operation-with-folder/)
+- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/zh/net/ocr-configuration/ocr-operation-with-list/)

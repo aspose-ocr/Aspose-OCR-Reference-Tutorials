@@ -42,7 +42,7 @@ Metni **görüntüden hızlıca çıkarmak** mı istiyorsunuz? Python'un async O
 
 ---
 
-![görüntüden metin çıkarma iş akışı](workflow.png){: .align-center alt="görüntüden metin çıkarma iş akışı"}
+
 
 ## Görüntüden Metin Çıkarma – Async OCR Genel Bakış
 

@@ -119,7 +119,7 @@ class PreprocessDemo
 
 การเพิ่มฟิลเตอร์เป็นเรื่องหนึ่ง; การเห็นผลลัพธ์เป็นอีกเรื่อง. ด้านล่างเป็นภาพเปรียบเทียบก่อน‑และ‑หลังอย่างง่าย (เปลี่ยนเป็นสกรีนช็อตของคุณเมื่อทดสอบ).
 
-![แผนภาพของกระบวนการเตรียมภาพสำหรับ OCR](image.png){alt="แผนภาพของกระบวนการเตรียมภาพสำหรับ OCR"}
+
 
 ด้านซ้ายแสดงสแกนดิบที่มีสัญญาณรบกวน, ส่วนด้านขวาแสดงภาพเดียวกันหลังจาก **enhance image contrast**, **remove noise from scanned image**, และการแก้เอียง. สังเกตว่าตัวอักษรกลายเป็นคมชัดและแยกออก—ตรงกับที่เครื่อง OCR ต้องการ
 
@@ -157,6 +157,6 @@ The quick brown fox jumps over the lazy dog.
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจคของคุณ.
 
-- [วิธีใช้ AspOCR: ฟิลเตอร์ OCR สำหรับการเตรียมภาพสำหรับ .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [สกัดข้อความจากภาพ – การปรับแต่ง OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-optimization/)
-- [วิธีสกัดข้อความจากภาพด้วย Aspose.OCR สำหรับ .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [วิธีใช้ AspOCR: ฟิลเตอร์ OCR สำหรับการเตรียมภาพสำหรับ .NET](/ocr/th/net/ocr-optimization/preprocessing-filters-for-image/)
+- [สกัดข้อความจากภาพ – การปรับแต่ง OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/th/net/ocr-optimization/)
+- [วิธีสกัดข้อความจากภาพด้วย Aspose.OCR สำหรับ .NET](/ocr/th/net/text-recognition/get-recognition-result/)

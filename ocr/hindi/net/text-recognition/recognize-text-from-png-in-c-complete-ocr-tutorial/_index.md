@@ -252,6 +252,6 @@ class Program
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक रिसोर्स में पूर्ण कार्यशील कोड उदाहरण और स्टेप‑बाय‑स्टेप एक्सप्लानेशन है, जिससे आप अतिरिक्त API फीचर्स को मास्टर कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
 
-- [Extract Text from Image Using Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Use OCR - Recognize Image without Text Area Detection](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
+- [Extract Text from Image Using Aspose.OCR .NET](/ocr/hi/net/image-and-drawing-recognition/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/hi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Use OCR - Recognize Image without Text Area Detection](/ocr/hi/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)

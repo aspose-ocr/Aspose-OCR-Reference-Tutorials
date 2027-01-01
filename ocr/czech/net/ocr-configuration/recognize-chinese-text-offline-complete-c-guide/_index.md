@@ -203,4 +203,4 @@ Máte další scénáře, o které máte zájem – například zpracování
 
 ---  
 
-![Snímek obrazovky výstupu konzole zobrazující rozpoznaný čínský text](/images/recognize-chinese-text-console.png "výstup konzole rozpoznávání čínského textu")
+

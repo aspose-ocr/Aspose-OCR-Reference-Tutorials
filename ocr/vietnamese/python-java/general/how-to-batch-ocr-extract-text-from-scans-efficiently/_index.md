@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Cách thực hiện OCR hàng loạt cho tài liệu và trích xuất văn bản từ các
   bản quét bằng Python. Học quy trình xử lý hàng loạt từng bước với OcrEngine để xuất
   ra định dạng JSON.
-draft: false
 keywords:
 - how to batch OCR
 - extract text from scans

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Εξάγετε κείμενο από εικόνες σε Python με μια απλή μηχανή OCR. Μάθετε
   πώς να μετατρέπετε σαρωμένες εικόνες σε κείμενο, να αναγνωρίζετε κείμενο από φωτογραφίες
   και να καταγράφετε αρχεία εικόνας σε Python αποδοτικά.
-draft: false
 keywords:
 - extract text from images
 - convert scanned images to text
@@ -277,5 +277,5 @@ Price: $4.50
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Εξαγωγή Κειμένου από Εικόνες – Βασικά OCR με Aspose.OCR για Java](/ocr/english/java/ocr-basics/)
-- [Πώς να εξάγετε κείμενο από εικόνα από URL χρησιμοποιώντας Aspose.OCR για Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Εξαγωγή Κειμένου από Εικόνες – Βασικά OCR με Aspose.OCR για Java](/ocr/el/java/ocr-basics/)
+- [Πώς να εξάγετε κείμενο από εικόνα από URL χρησιμοποιώντας Aspose.OCR για Java](/ocr/el/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

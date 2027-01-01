@@ -117,7 +117,7 @@ Recognized 12457 characters in 312 ms
 
 Všimněte si, že doba zpracování je měřena v řádu stovek milisekund pro multi‑megabajtový TIFF – přesně takové zrychlení očekáváte při **use GPU OCR**.
 
-![příklad provádění OCR na obrázku](/images/perform-ocr-on-image.png "Snímek obrazovky zobrazující výstup konzole po provedení OCR na obrázku")
+
 
 *Výše uvedený snímek obrazovky ilustruje výstup konzole po provedení OCR na obrázku s akcelerací GPU.*
 

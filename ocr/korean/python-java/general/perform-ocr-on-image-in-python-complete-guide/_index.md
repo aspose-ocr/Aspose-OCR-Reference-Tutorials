@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Python을 사용해 몇 줄만으로 이미지에서 OCR을 수행하세요. OCR용 이미지를 로드하는 방법, PNG에서 텍스트를 인식하는
   방법, 그리고 OCR 엔진을 효율적으로 사용하는 방법을 배워보세요.
-draft: false
 keywords:
 - perform OCR on image
 - recognize text from PNG
@@ -189,6 +189,6 @@ Got questions or a quirky image that refuses to cooperate? Drop a comment below,
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [이미지를 텍스트로 변환 – URL에서 이미지 OCR 수행](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [AspOCR 사용 방법: .NET용 이미지 OCR 필터 전처리](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [OCR에서 사각형을 준비해 이미지에서 텍스트 추출하기](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [이미지를 텍스트로 변환 – URL에서 이미지 OCR 수행](/ocr/ko/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [AspOCR 사용 방법: .NET용 이미지 OCR 필터 전처리](/ocr/ko/net/ocr-optimization/preprocessing-filters-for-image/)
+- [OCR에서 사각형을 준비해 이미지에서 텍스트 추출하기](/ocr/ko/net/ocr-optimization/prepare-rectangles/)

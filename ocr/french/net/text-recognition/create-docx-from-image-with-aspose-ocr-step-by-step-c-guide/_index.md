@@ -186,7 +186,7 @@ Chacune de ces options s’appuie sur les mêmes concepts fondamentaux que nous 
 
 Voici un diagramme simple du flux de données.
 
-![Diagramme montrant l'entrée d'image → moteur Aspose OCR → sortie DOCX (créer docx à partir d'image)](ocr-flow.png "OCR flow – create docx from image")  
+  
 
 ## Conclusion  
 

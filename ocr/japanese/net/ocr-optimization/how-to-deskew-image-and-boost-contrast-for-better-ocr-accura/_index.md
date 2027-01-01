@@ -246,4 +246,4 @@ foreach (var region in ocrResult.Regions)
 
 --- 
 
-![画像の傾きを補正する例](deskew_example.png)
+

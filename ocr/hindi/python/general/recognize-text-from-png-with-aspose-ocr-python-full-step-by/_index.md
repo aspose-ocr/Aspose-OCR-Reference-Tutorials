@@ -274,6 +274,6 @@ if __name__ == "__main__":
 
 निम्नलिखित ट्यूटोरियल्स उन संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑बद्ध व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर करने में मदद करेंगे।
 
-- [Aspose OCR के साथ इमेज से टेक्स्ट निकालें – स्टेप‑बाय‑स्टेप गाइड](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट को OCR कैसे करें](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Java के लिए Aspose.OCR का उपयोग करके URL से इमेज से टेक्स्ट निकालना कैसे करें](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Aspose OCR के साथ इमेज से टेक्स्ट निकालें – स्टेप‑बाय‑स्टेप गाइड](/ocr/hi/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट को OCR कैसे करें](/ocr/hi/java/ocr-operations/perform-ocr-language-selection/)
+- [Java के लिए Aspose.OCR का उपयोग करके URL से इमेज से टेक्स्ट निकालना कैसे करें](/ocr/hi/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

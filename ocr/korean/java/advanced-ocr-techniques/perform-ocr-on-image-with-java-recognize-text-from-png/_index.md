@@ -218,7 +218,7 @@ mvn compile exec:java -Dexec.mainClass=SpellCorrectExample
 
 ## 시각적 요약
 
-![perform OCR on image – 맞춤법 교정 전후](/images/ocr-example.png){alt="perform OCR on image – 맞춤법 교정 전후"}
+
 
 스크린샷은 왼쪽에 노이즈가 있는 PNG, 오른쪽에 깨끗한 맞춤법 교정 출력이 표시됩니다.
 

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: تعلم كيفية استخراج نص OCR وتحسين دقة OCR باستخدام المعالجة اللاحقة بالذكاء
   الاصطناعي. نظّف نص OCR بسهولة في بايثون مع مثال خطوة بخطوة.
-draft: false
 keywords:
 - how to extract OCR
 - improve OCR accuracy

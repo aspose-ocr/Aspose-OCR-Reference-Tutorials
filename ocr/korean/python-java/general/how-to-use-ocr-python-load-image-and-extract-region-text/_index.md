@@ -227,6 +227,6 @@ A: 각 페이지를 먼저 이미지로 변환(`pdf2image` 등 사용)한 뒤, �
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 확장하고, 추가 API 기능을 마스터하며, 다양한 구현 방법을 탐구할 수 있도록 구성되었습니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있습니다.
 
-- [이미지에서 텍스트 추출하기 – Aspose OCR 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [OCR에서 사각형을 준비하여 이미지에서 텍스트 추출하기](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [AspOCR 사용법: .NET용 이미지 전처리 OCR 필터](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [이미지에서 텍스트 추출하기 – Aspose OCR 단계별 가이드](/ocr/ko/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [OCR에서 사각형을 준비하여 이미지에서 텍스트 추출하기](/ocr/ko/net/ocr-optimization/prepare-rectangles/)
+- [AspOCR 사용법: .NET용 이미지 전처리 OCR 필터](/ocr/ko/net/ocr-optimization/preprocessing-filters-for-image/)

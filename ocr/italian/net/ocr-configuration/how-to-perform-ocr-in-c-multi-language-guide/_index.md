@@ -210,4 +210,4 @@ Prova il codice, sostituisci le immagini di esempio con le tue e sperimenta con 
 
 Buona programmazione, e che le tue avventure di estrazione del testo siano senza errori! 
 
-![how to perform OCR example](/images/ocr-demo.png "how to perform OCR example")
+

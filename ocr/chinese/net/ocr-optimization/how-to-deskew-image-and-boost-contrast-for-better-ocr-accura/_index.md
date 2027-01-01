@@ -246,4 +246,4 @@ foreach (var region in ocrResult.Regions)
 
 --- 
 
-![如何校正图像示例](deskew_example.png)
+

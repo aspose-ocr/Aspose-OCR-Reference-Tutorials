@@ -219,7 +219,7 @@ and the OCR engine has correctly read them.
 
 ## 圖像範例（視覺說明）
 
-![如何校正圖像範例](/images/deskew-example.png)
+
 
 *此圖片顯示一張旋轉 12°、含雜訊的掃描件，經過校正與清理前後的對比。*
 

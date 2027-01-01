@@ -92,7 +92,7 @@ I den här guiden går vi igenom ett komplett, end‑to‑end‑exempel som **ex
 
 Nedan är hjärtat i handledningen – en steg‑för‑steg‑genomgång av den kod du behöver. Varje avsnitt förklarar **what** vi gör *och* **why** vi gör det, så att du kan justera pipelinen senare utan att gissa.
 
-![preprocess image for OCR example](ocr-preprocess.png){alt="preprocess image for OCR"}
+
 
 ### Steg 1 – Initiera OCR‑motorn och ladda din källbild
 
@@ -236,5 +236,5 @@ Prova det, justera filterstyrkorna och se dina igenkänningsnivåer stiga. Om du
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man använder AspOCR: Förbehandla bild OCR‑filter för .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Extrahera text från bild – OCR‑optimering med Aspose.OCR för .NET](/ocr/english/net/ocr-optimization/)
+- [Hur man använder AspOCR: Förbehandla bild OCR‑filter för .NET](/ocr/sv/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Extrahera text från bild – OCR‑optimering med Aspose.OCR för .NET](/ocr/sv/net/ocr-optimization/)

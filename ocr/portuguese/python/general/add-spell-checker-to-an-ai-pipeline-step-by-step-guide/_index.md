@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Adicione verificador ortográfico ao seu pipeline de IA e aprenda como
   definir o pós-processador, adicionar pós-processamento e aplicar a verificação ortográfica
   em Python.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -205,6 +205,6 @@ Experimente diferentes configurações e compartilhe suas descobertas com a comu
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais, com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Improve OCR Accuracy with Spell Checking in Images](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
-- [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Improve OCR Accuracy with Spell Checking in Images](/ocr/pt/net/ocr-optimization/result-correction-with-spell-checking/)
+- [OCR Post Processing – Get Character Choices](/ocr/pt/net/text-recognition/get-choices-for-recognized-characters/)
+- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/pt/net/ocr-optimization/preprocessing-filters-for-image/)

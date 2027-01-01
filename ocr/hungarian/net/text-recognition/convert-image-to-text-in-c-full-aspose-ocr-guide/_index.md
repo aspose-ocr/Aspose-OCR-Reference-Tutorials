@@ -133,7 +133,7 @@ This is a sample image containing text.
 
 Ez a kimenet bizonyítja, hogy sikeresen **converted image to text**. A konzol most megjeleníti az OCR motor által felismert pontos karaktereket, lehetővé téve további feldolgozást, tárolást vagy elemzést.
 
-![Convert image to text console output](convert-image-to-text.png){alt="Kép szöveggé konvertálása konzol kimenet, amely a mintakép felismert szövegét mutatja"}
+
 
 ## Gyakori szélhelyzetek kezelése
 
@@ -254,6 +254,6 @@ Következő
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan vonjunk ki szöveget képből az Aspose.OCR .NET-hez](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Kép szövegének kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Hogyan végezzünk képszöveg-kivonást streamből az Aspose OCR használatával](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Hogyan vonjunk ki szöveget képből az Aspose.OCR .NET-hez](/ocr/hu/net/text-recognition/get-recognition-result/)
+- [Kép szövegének kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Hogyan végezzünk képszöveg-kivonást streamből az Aspose OCR használatával](/ocr/hu/net/image-and-drawing-recognition/recognize-image-from-stream/)

@@ -252,6 +252,6 @@ Got questions about tweaking recognition settings or integrating the JSON output
 
 ## Tutorial correlati
 
-- [How to extract table from image using Aspose.OCR for .NET](/ocr/english/net/text-recognition/recognize-table/)
-- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to extract table from image using Aspose.OCR for .NET](/ocr/it/net/text-recognition/recognize-table/)
+- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/it/net/text-recognition/get-result-as-json/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/it/net/ocr-configuration/ocr-operation-with-language-selection/)

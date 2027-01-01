@@ -219,6 +219,6 @@ A tutorial lépéseinek követésével szilárd alapot kap minden olyan projekth
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Extract Text from Image with Aspose OCR – C# Quickstart](/ocr/english/net/text-recognition/extract-text-from-image-with-aspose-ocr-c-quickstart/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/hu/net/text-recognition/get-recognition-result/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extract Text from Image with Aspose OCR – C# Quickstart](/ocr/hu/net/text-recognition/extract-text-from-image-with-aspose-ocr-c-quickstart/)

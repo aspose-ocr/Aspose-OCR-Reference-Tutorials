@@ -209,7 +209,7 @@ Claro. Defina `MaxDegreeOfParallelism` para `1` ou `2`. O lote levará mais temp
 
 Se você gosta de um diagrama rápido, imagine este fluxo:
 
-![Fluxo de criação de PDF pesquisável – mostra pasta de entrada → pré-processamento → OCR → saída de PDF pesquisável](/images/ocr-workflow.png)
+
 
 *Texto alternativo da imagem:* **Diagrama de fluxo de criação de PDF pesquisável** – ilustra o processamento OCR em lote, conversão e etapas de correção de inclinação.
 

@@ -226,6 +226,6 @@ Ha bármilyen akadályba ütközöl – például a választott OCR könyvtár m
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Képek szövegének kinyerése – OCR alapok Aspose.OCR for Java‑val](/ocr/english/java/ocr-basics/)
-- [Hogyan ismerjünk fel TIFF‑et Aspose.OCR for Java‑val](/ocr/english/java/ocr-operations/recognize-tiff/)
-- [Hogyan OCR‑eljünk képszöveget nyelvvel Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Képek szövegének kinyerése – OCR alapok Aspose.OCR for Java‑val](/ocr/hu/java/ocr-basics/)
+- [Hogyan ismerjünk fel TIFF‑et Aspose.OCR for Java‑val](/ocr/hu/java/ocr-operations/recognize-tiff/)
+- [Hogyan OCR‑eljünk képszöveget nyelvvel Aspose.OCR használatával](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)

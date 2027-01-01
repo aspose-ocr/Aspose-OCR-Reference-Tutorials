@@ -79,7 +79,7 @@ Dans ce tutoriel pas à pas, nous parcourrons un exemple Java prêt à l’emplo
 
 Si l’un de ces éléments vous est inconnu, faites une pause ici et procurez‑vous ce qui manque. Le reste du guide part du principe que tout est prêt.
 
-![Diagramme de lecture de texte OCR montrant le flux par lots des images vers le texte extrait](read-ocr-text-diagram.png)
+
 
 *Texte alternatif de l’image : Diagramme illustrant comment lire du texte OCR à partir de plusieurs images en parallèle.*
 
@@ -306,6 +306,6 @@ Si vous rencontrez le moindre problème, laissez un commentaire ci‑dessous ou 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Extraction de texte d’images – Bases de l’OCR avec Aspose.OCR pour Java](/ocr/english/java/ocr-basics/)
-- [Extraction de texte d’image Java avec le mode Détection de zones d’Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Comment faire de l’OCR de texte d’image avec sélection de langue en utilisant Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Extraction de texte d’images – Bases de l’OCR avec Aspose.OCR pour Java](/ocr/fr/java/ocr-basics/)
+- [Extraction de texte d’image Java avec le mode Détection de zones d’Aspose.OCR](/ocr/fr/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Comment faire de l’OCR de texte d’image avec sélection de langue en utilisant Aspose.OCR](/ocr/fr/java/ocr-operations/perform-ocr-language-selection/)

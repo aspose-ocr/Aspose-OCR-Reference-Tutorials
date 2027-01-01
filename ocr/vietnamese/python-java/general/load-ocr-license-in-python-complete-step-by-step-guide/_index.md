@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Tải giấy phép OCR ngay lập tức và tìm hiểu cách áp dụng giấy phép cập
   nhật hoặc thiết lập tệp giấy phép trong ứng dụng Python của bạn. Cài đặt OCR nhanh
   chóng, đáng tin cậy.
-draft: false
 keywords:
 - load OCR license
 - apply updated license
@@ -199,6 +199,6 @@ Chúc bạn lập trình vui vẻ, và mong OCR của bạn luôn được cấp
 
 Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách đặt giấy phép Aspose OCR và xác minh trong Java](/ocr/english/java/ocr-basics/set-license/)
-- [Cách OCR văn bản ảnh với ngôn ngữ bằng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Cách trích xuất văn bản từ tiff với Aspose.OCR cho Java](/ocr/english/java/ocr-operations/recognize-tiff/)
+- [Cách đặt giấy phép Aspose OCR và xác minh trong Java](/ocr/vi/java/ocr-basics/set-license/)
+- [Cách OCR văn bản ảnh với ngôn ngữ bằng Aspose.OCR](/ocr/vi/java/ocr-operations/perform-ocr-language-selection/)
+- [Cách trích xuất văn bản từ tiff với Aspose.OCR cho Java](/ocr/vi/java/ocr-operations/recognize-tiff/)

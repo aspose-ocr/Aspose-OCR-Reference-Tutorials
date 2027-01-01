@@ -216,6 +216,6 @@ Redo för nästa utmaning? Prova att bearbeta en batch av bilder parallellt, exp
 
 ---
 
-![recognize text from image](/images/ocr-sample.png "recognize text from image example")
+
 
 ---

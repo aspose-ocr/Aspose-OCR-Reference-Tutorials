@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Batch‑OCR‑verwerking in Python eenvoudig gemaakt. Leer hoe je tekst uit
   een batch afbeeldingen kunt extraheren en beheers batch‑afbeeldingstekstextractie
   met parallelle threads.
-draft: false
 keywords:
 - batch OCR processing
 - extract text from image batch
@@ -244,5 +244,5 @@ Heb je vragen over taalinstellingen, afbeelding‑pre‑processing, of het inzet
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑features onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/nl/net/ocr-configuration/ocr-operation-with-list/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/nl/net/ocr-optimization/)

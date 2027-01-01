@@ -262,6 +262,6 @@ Pokud vám tento tutoriál pomohl překonat běžné překážky OCR, dejte mu h
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Extrahovat text z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
-- [Jak použít AspOCR: předzpracovat OCR filtry pro obrázek pro .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extrahovat text z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/cs/net/ocr-optimization/)
+- [Jak použít AspOCR: předzpracovat OCR filtry pro obrázek pro .NET](/ocr/cs/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/cs/net/ocr-configuration/ocr-operation-with-language-selection/)

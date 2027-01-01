@@ -176,7 +176,7 @@ if __name__ == "__main__":
 
 A szkript futtatása kiírja a kinyert karaktereket a konzolra, és elmenti őket a `result.txt` fájlba. Ez a teljes **python ocr tutorial**, amelyet bármely projektbe beilleszthetsz.
 
-![Python OCR tutorial eredmény, amely a kinyert szöveget mutatja](/images/python-ocr-result.png "Python OCR tutorial képernyőkép")
+
 
 *A fenti kép a szkript egy mintapng feldolgozása után a konzol kimenetét szemlélteti.*
 

@@ -37,7 +37,7 @@ W tym samouczku przeprowadzimy Cię przez samodzielny przykład, który pokaże,
 
 Jeśli to brzmi znajomo, świetnie – zanurzmy się.
 
-![how to perform OCR example](image.png){alt="how to perform OCR"}
+
 
 ## Jak wykonać OCR przy użyciu Aspose.OCR w C#
 

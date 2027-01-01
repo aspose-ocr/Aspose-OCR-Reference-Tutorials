@@ -222,7 +222,7 @@ java -cp ".:aspose-ocr-23.12.jar" SpellCorrectionTutorial
 - **自訂字典：** 若你的領域使用專業術語（醫療、法律），可將自訂詞彙表加入 `ocrEngine.getSpellCorrector().addUserDictionary(...)`。  
 - **平行處理：** Java 的 `ForkJoinPool` 可同時執行多個 OCR 任務，但需留意記憶體使用，因為每個引擎都會佔用影像緩衝區。  
 
-![提升 OCR 準確度示例](/images/ocr-example.png){alt="提升 OCR 準確度示例截圖，顯示已校正的多語言文字"}
+
 
 ## 結論
 

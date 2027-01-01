@@ -56,7 +56,7 @@ Chúng tôi sẽ bao phủ mọi thứ từ dòng code đầu tiên cho tới vi
 - Kiến thức cơ bản về các khái niệm suy luận mạng nơ‑ron (bạn không cần bằng tiến sĩ, chỉ cần tò mò).
 - Tùy chọn: một máy có GPU để thử nghiệm sự khác biệt giữa chạy trên CPU và GPU runs
 
-![Sơ đồ minh họa cách chạy mô hình trên CPU thay vì GPU](run-model-on-cpu-diagram.png)
+
 
 ## Bước 1: Gắn Post‑Processor Kiểm Tra Chính Tả (Không Cần Cài Đặt Tùy Chỉnh)
 
@@ -197,6 +197,6 @@ Có câu hỏi về kiến trúc mô hình cụ thể nào hoặc cần trợ gi
 
 Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Hướng Dẫn Aspose OCR – Nhận Diện Ký Tự Quang Ánh](/ocr/english/)
-- [Trích Xuất Văn Bản Từ Hình Ảnh với Aspose OCR – Hướng Dẫn Từng Bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Cách OCR Văn Bản Hình Ảnh Theo Ngôn Ngữ Sử Dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Hướng Dẫn Aspose OCR – Nhận Diện Ký Tự Quang Ánh](/ocr/vi/)
+- [Trích Xuất Văn Bản Từ Hình Ảnh với Aspose OCR – Hướng Dẫn Từng Bước](/ocr/vi/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Cách OCR Văn Bản Hình Ảnh Theo Ngôn Ngữ Sử Dụng Aspose.OCR](/ocr/vi/java/ocr-operations/perform-ocr-language-selection/)

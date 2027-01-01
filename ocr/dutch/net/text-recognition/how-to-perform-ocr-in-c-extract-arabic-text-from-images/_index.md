@@ -225,4 +225,4 @@ Probeer het – wissel het afbeeldingspad, verander de taal naar Urdu, of koppel
 
 Voel je vrij om een reactie achter te laten als je tegen problemen aanloopt, of deel hoe je dit patroon hebt aangepast voor je eigen projecten. Veel plezier met coderen!  
 
-![voorbeeld van OCR uitvoeren](images/ocr_flow.png "voorbeeld van OCR uitvoeren")
+

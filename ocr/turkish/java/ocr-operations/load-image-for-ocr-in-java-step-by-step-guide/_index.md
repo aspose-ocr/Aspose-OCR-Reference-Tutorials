@@ -187,7 +187,7 @@ OCR motoru herhangi bir metin bulamazsa, `ocrResult.getText()` boş bir dize dö
 
 Bu uzantıların tümü, az önce ele aldığımız temel modele dayanır: **load image for OCR**, **how to set OCR** yapılandırması, bir bölge tanımlama, motoru çalıştırma ve sonucu işleme.
 
-![Form üzerindeki ROI'nin vurgulandığını gösteren ekran görüntüsü – load image for OCR örneği](roi-screenshot.png "load image for OCR örneği")
+
 
 *Görsel alt metni: load image for OCR – örnek bir formda vurgulanan ilgi bölgesi.*
 

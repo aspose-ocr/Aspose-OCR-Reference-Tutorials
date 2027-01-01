@@ -260,6 +260,6 @@ Har du frågor om kantfall, licensiering eller prestandaoptimering? Lämna en ko
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Hur man extraherar text från bild med Aspose.OCR för .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Hur man extraherar text från bild genom att förbereda rektanglar i OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/sv/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Hur man extraherar text från bild med Aspose.OCR för .NET](/ocr/sv/net/text-recognition/get-recognition-result/)
+- [Hur man extraherar text från bild genom att förbereda rektanglar i OCR](/ocr/sv/net/ocr-optimization/prepare-rectangles/)

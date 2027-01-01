@@ -231,6 +231,6 @@ Van kérdésed a szélhelyzetekkel, a teljesítményhangolással vagy más Aspos
 
 ## Mit érdemes következőként megtanulni?
 
-- [Hogyan használjuk az Aspose-t kép felismerésére streamből az OCR képfelismerésben](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Hogyan használjuk az Aspose OCR-t JSON eredményhez a képfelismerésben](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Kép szövegének kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Hogyan használjuk az Aspose-t kép felismerésére streamből az OCR képfelismerésben](/ocr/hu/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Hogyan használjuk az Aspose OCR-t JSON eredményhez a képfelismerésben](/ocr/hu/net/text-recognition/get-result-as-json/)
+- [Kép szövegének kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)

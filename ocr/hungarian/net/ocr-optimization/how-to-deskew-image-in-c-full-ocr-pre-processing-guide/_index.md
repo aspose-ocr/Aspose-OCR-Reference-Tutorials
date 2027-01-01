@@ -47,7 +47,7 @@ dotnet add package Aspose.OCR
 
 ---
 
-![Képek kiegyenesítése példa](/images/deskew-example.png "képek kiegyenesítése")
+
 
 *Alt szöveg: képek kiegyenesítése – előtte és utána*
 

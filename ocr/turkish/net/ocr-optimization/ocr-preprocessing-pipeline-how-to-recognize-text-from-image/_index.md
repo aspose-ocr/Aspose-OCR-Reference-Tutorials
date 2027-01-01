@@ -214,4 +214,4 @@ Bir sonraki adıma hazır mısınız? Bir dosya topluluğunu hat üzerinden geç
 
 Kodlamaktan keyif alın, ve OCR sonuçlarınız her zaman doğru olsun! 🚀
 
-![ocr ön işleme hattının adımlarını gösteren diyagram: görüntüyü yükle → akıllı düzleştirme → gürültü azaltma → OCR → metni çıktıla](ocr-preprocessing-pipeline.png "ocr ön işleme hattı diyagramı")
+

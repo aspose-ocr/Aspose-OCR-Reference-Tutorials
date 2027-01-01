@@ -140,7 +140,7 @@ Nu heb je succesvol **download ocr model**, de directory ingesteld en het pad be
 
 Hieronder staat een eenvoudige diagram die de stroom van configuratie naar een kant‑en‑klaar model toont.  
 
-![download ocr model stroomdiagram dat configuratie, automatische download en lokaal pad toont](/images/download-ocr-model-flow.png)
+
 
 *Alt‑tekst bevat het primaire zoekwoord voor SEO.*
 

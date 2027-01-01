@@ -261,6 +261,6 @@ OCR result: The quick brown fox jumps over the lazy dog.
 
 以下教程涵盖与本指南技术密切相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式。
 
-- [Download OCR Language Model in C# with Aspose – Full Guide](/ocr/english/net/ocr-configuration/download-ocr-language-model-in-c-with-aspose-full-guide/)
-- [How to Check OCR Language Support in C# – Complete Guide](/ocr/english/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Download OCR Language Model in C# with Aspose – Full Guide](/ocr/zh/net/ocr-configuration/download-ocr-language-model-in-c-with-aspose-full-guide/)
+- [How to Check OCR Language Support in C# – Complete Guide](/ocr/zh/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)

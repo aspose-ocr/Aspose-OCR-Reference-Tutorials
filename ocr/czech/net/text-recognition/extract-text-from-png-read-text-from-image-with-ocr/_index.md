@@ -228,7 +228,7 @@ namespace ReceiptOcrDemo
 
 Uložte, spusťte `dotnet run` a uvidíte obsah účtenky vytištěný v konzoli.
 
-![příklad extrakce textu z png](receipt.png "příklad extrakce textu z png")
+
 
 *Obrázek výše ukazuje ukázkový PNG soubor účtenky, který kód dokáže zpracovat.*
 

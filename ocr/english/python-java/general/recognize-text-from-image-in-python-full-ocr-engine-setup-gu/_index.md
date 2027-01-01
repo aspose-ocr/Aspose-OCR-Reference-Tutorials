@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: recognize text from image using Python OCR engine. Learn how to configure
   OCR engine python and extract text from image with cloud processing in minutes.
-draft: false
 keywords:
 - recognize text from image
 - extract text from image
@@ -258,5 +258,5 @@ Happy coding, and feel free to drop any questions in the comments—nothing beat
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Extract Text from Image – Recognize Line with Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Extract Text from Image – Recognize Line with Aspose.OCR](/ocr/net/image-and-drawing-recognition/recognize-line/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/net/ocr-optimization/prepare-rectangles/)

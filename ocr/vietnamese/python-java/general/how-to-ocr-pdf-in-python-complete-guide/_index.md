@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Cách OCR PDF bằng Python trong vài phút – học cách trích xuất văn bản
   từ PDF, chạy OCR trên PDF và chuyển đổi văn bản PDF đã quét một cách hiệu quả.
-draft: false
 keywords:
 - how to OCR PDF
 - extract text from PDF
@@ -74,7 +74,7 @@ engine = ocr.OcrEngine()
 
 > **Mẹo chuyên nghiệp:** Khởi tạo engine không tốn nhiều tài nguyên, nhưng nếu bạn dự định xử lý hàng chục PDF trong một batch, hãy tái sử dụng cùng một đối tượng `engine` để tiết kiệm bộ nhớ.
 
-![Sơ đồ quy trình OCR minh họa cách OCR PDF](/images/ocr-pdf-workflow.png "Quy trình OCR PDF")
+
 
 ## Bước 2 – Chọn Ngôn ngữ Phù hợp (Run OCR on PDF)
 
@@ -199,6 +199,6 @@ Có câu hỏi về **load PDF for OCR** hoặc gặp khó khăn khi **run OCR o
 
 Các tutorial dưới đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã nguồn đầy đủ hoạt động cùng các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-- [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/vi/net/text-recognition/recognize-pdf/)
+- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/vi/java/ocr-operations/)
+- [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/vi/net/ocr-optimization/save-multipage-result-as-document/)

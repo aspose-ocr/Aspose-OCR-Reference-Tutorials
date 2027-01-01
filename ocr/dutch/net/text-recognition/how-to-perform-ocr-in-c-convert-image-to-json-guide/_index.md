@@ -226,7 +226,7 @@ Console.WriteLine(plainText);
 
 Dit fragment demonstreert **extract text image c#** zonder de lay‑outdetails—handig voor snelle zoekopdrachten of logging.
 
-![Diagram dat OCR-werkstroom toont – hoe OCR uit te voeren, afbeelding naar JSON converteren, en tekst uit afbeelding extraheren](/images/ocr-workflow.png "hoe OCR-werkstroom uit te voeren")
+
 
 *Afbeeldings‑alt‑tekst: "hoe OCR-werkstroom diagram dat afbeelding naar JSON converteert en tekst uit afbeelding extraheren"*  
 

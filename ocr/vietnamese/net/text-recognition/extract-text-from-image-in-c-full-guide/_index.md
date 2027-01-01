@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-23
 description: Trích xuất văn bản từ hình ảnh bằng Aspose OCR trong C# và học cách thêm
   logger console để nhận phản hồi thời gian thực.
-draft: false
 keywords:
 - extract text from image
 - add console logger

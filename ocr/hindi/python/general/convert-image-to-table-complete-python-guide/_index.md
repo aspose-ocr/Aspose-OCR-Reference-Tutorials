@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Python का उपयोग करके OCR और AI के साथ छवि को तालिका में बदलें। सीखें
   कि छवि से तालिका कैसे निकालें, OCR की सटीकता कैसे बढ़ाएँ, और तेज़ी से संरचित परिणाम
   प्राप्त करें।
-draft: false
 keywords:
 - convert image to table
 - extract table from image

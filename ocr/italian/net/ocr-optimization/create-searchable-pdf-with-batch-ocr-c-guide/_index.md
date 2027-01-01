@@ -209,7 +209,7 @@ Assolutamente. Imposta `MaxDegreeOfParallelism` a `1` o `2`. Il batch impiegher�
 
 Se ti piace una rapida rappresentazione diagrammatica, immagina questo flusso:
 
-![Diagramma del flusso per creare PDF ricercabili – mostra cartella di input → preprocessing → OCR → output PDF ricercabile](/images/ocr-workflow.png)
+
 
 *Testo alternativo immagine:* **Diagramma del flusso per creare PDF ricercabili** – illustra l’elaborazione OCR batch, la conversione e i passaggi di raddrizzamento.
 

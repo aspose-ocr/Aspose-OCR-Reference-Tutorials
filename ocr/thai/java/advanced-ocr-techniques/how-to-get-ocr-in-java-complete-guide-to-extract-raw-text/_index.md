@@ -62,7 +62,7 @@ url: /th/java/advanced-ocr-techniques/how-to-get-ocr-in-java-complete-guide-to-e
 
 ---
 
-![Diagram illustrating the OCR workflow, showing how to get OCR raw text from an image](/images/ocr-workflow.png){: .center alt="ขั้นตอนการทำงานของ OCR เพื่อสกัดข้อความดิบจากภาพ"}
+
 
 ---
 
@@ -275,6 +275,6 @@ mvn compile exec:java -Dexec.mainClass=SpellCorrectDemo
 
 ## บทแนะนำที่เกี่ยวข้อง
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/th/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/th/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/th/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

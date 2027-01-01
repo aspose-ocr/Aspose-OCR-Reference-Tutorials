@@ -258,7 +258,7 @@ Hemos cubierto **cómo habilitar GPU** para Aspose OCR en Java, recorrido un eje
 
 ---
 
-![Diagrama que ilustra cómo habilitar GPU en el código Aspose OCR Java – cómo habilitar gpu](gpu-ocr-diagram.png)
+
 
 [Diagrama que muestra cómo habilitar GPU en el código Aspose OCR Java – cómo habilitar gpu](gpu-ocr-diagram.png)
 

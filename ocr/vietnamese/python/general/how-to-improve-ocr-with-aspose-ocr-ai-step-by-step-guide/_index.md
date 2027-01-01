@@ -47,7 +47,7 @@ pip install aspose-ocr-python-net
 
 Xong rồi. Hãy bắt đầu.
 
-![ví dụ cải thiện OCR](/images/ocr-improvement.png "ảnh chụp màn hình cách cải thiện OCR hiển thị văn bản thô và đã được chỉnh sửa")
+
 
 ## Bước 1 – Tạo Engine OCR (Nền tảng Cải thiện OCR)
 

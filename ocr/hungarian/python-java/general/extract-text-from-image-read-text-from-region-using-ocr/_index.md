@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Szöveg kinyerése képről Python OCR-rel. Tanulja meg, hogyan töltsön be
   képet OCR-hez, olvassa el a szöveget egy régióból, és néhány sor kóddal nyerje ki
   a számla szövegét.
-draft: false
 keywords:
 - extract text from image
 - read text from region
@@ -52,7 +52,7 @@ Ha már megvannak ezek, nagyszerű — vágjunk bele. Ha nem, töltsd le a legú
 
 ---
 
-![Kép szövegének kinyerése példa](extract-text-from-image.png "Kép szövegének kinyerése – régió‑alapú OCR bemutató")
+
 
 *Az előző kép a régiót (piros téglalap) mutatja, amelyet a **kép szövegének kinyeréséhez** célozunk meg.*
 
@@ -251,5 +251,5 @@ Nyugodtan kísérletezz
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/hu/net/ocr-optimization/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/hu/net/ocr-optimization/prepare-rectangles/)

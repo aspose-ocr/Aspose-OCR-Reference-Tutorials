@@ -257,6 +257,6 @@ Kísérletezzen különböző bemeneti forrásokkal – PDF-ek, Word fájlok vag
 
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [OCR Utófeldolgozás – Karakterválasztások lekérése](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [Hogyan OCR-eljük a képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Hogyan számítsuk ki az OCR-t az Aspose.OCR-rel .NET-hez](/ocr/english/net/)
+- [OCR Utófeldolgozás – Karakterválasztások lekérése](/ocr/hu/net/text-recognition/get-choices-for-recognized-characters/)
+- [Hogyan OCR-eljük a képszöveget nyelvvel az Aspose.OCR használatával](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)
+- [Hogyan számítsuk ki az OCR-t az Aspose.OCR-rel .NET-hez](/ocr/hu/net/)

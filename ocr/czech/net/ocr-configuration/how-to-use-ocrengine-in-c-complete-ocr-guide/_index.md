@@ -309,6 +309,6 @@ Máte nápad, který vás zajímá — například zpracování rukopisných
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
-- [How to Perform OCR on Archive Images with Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/cs/net/text-recognition/recognize-pdf/)
+- [How to Extract OCR – OCR Configuration](/ocr/cs/net/ocr-configuration/)
+- [How to Perform OCR on Archive Images with Aspose.OCR for .NET](/ocr/cs/net/ocr-configuration/ocr-operation-with-archive/)

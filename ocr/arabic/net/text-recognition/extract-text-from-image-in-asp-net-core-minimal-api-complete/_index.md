@@ -290,6 +290,6 @@ From here you can:
 
 ## دروس ذات صلة
 
-- [استخراج النص من الصورة باستخدام Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
-- [استخراج النص من الصورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/english/net/ocr-optimization/)
-- [استخراج نص الصورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [استخراج النص من الصورة باستخدام Aspose.OCR .NET](/ocr/ar/net/image-and-drawing-recognition/)
+- [استخراج النص من الصورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/ar/net/ocr-optimization/)
+- [استخراج نص الصورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/ar/net/ocr-configuration/ocr-operation-with-language-selection/)

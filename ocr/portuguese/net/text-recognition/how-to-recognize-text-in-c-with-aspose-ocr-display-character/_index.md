@@ -151,7 +151,7 @@ Evaluation limit remaining: 9873
 
 Seus números variarão conforme o conteúdo da imagem e sua cota atual, mas a estrutura permanecerá a mesma.
 
-![how to recognize text example](ocr-screenshot.png "how to recognize text example")
+
 
 ## Perguntas Frequentes & Casos de Borda
 

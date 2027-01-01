@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Java OCR इंजन का उपयोग करके छवि से टेक्स्ट पहचानें। छवि से टेक्स्ट निकालना,
   OCR की सटीकता बढ़ाना, और PNG फ़ाइलों पर OCR के लिए छवि को पूर्व‑प्रसंस्करण करना
   सीखें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -218,6 +218,6 @@ try (Stream<Path> files = Files.list(dir)) {
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑बद्ध व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का अन्वेषण कर सकें।
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [image to text java: Convert Image to Text with Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/hi/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/hi/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [image to text java: Convert Image to Text with Aspose.OCR](/ocr/hi/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

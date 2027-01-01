@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Aspose OCR을 사용하여 이미지에서 텍스트를 인식하고 JPEG에서 텍스트를 추출하는 방법을 배웁니다. OCR 정확도를
   향상시키고 이미지를 OCR에 로드하는 단계별 가이드.
-draft: false
 keywords:
 - recognize text from image
 - extract text from jpeg
@@ -38,7 +38,7 @@ url: /ko/python-java/general/recognize-text-from-image-complete-aspose-ocr-java-
 
 ---
 
-![Aspose OCR을 사용한 이미지에서 텍스트 인식](image.png)
+
 
 *Alt text: Aspose OCR을 사용한 이미지에서 텍스트 인식*
 

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Kvittoavläsning med OCR i Python gjort enkelt – lär dig hur du extraherar
   kvittodata, laddar bild‑OCR och ser ett komplett Python‑OCR‑exempel.
-draft: false
 keywords:
 - receipt parsing OCR
 - how to extract receipt
@@ -198,5 +198,5 @@ Lycklig kodning!
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man OCR‑ar bild – utför OCR på bild i OCR‑bildigenkänning](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [Hur man använder AspOCR: förprocessa bild‑OCR‑filter för .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Hur man OCR‑ar bild – utför OCR på bild i OCR‑bildigenkänning](/ocr/sv/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Hur man använder AspOCR: förprocessa bild‑OCR‑filter för .NET](/ocr/sv/net/ocr-optimization/preprocessing-filters-for-image/)

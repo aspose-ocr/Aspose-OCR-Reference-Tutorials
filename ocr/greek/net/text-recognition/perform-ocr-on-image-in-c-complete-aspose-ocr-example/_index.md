@@ -56,7 +56,7 @@ In this tutorial we’ll walk through an end‑to‑end **aspose ocr example** t
 
 Σε αυτό το tutorial θα περάσουμε βήμα-βήμα ένα end‑to‑end **aspose ocr example** που φορτώνει μια εικόνα, εξάγει τους χαρακτήρες, μορφοποιεί το αποτέλεσμα ως pretty‑printed JSON, και τελικά **save json file c#** στο δίσκο. Στο τέλος θα έχετε ένα αυτόνομο πρόγραμμα που μπορείτε να ενσωματώσετε σε οποιοδήποτε έργο .NET.
 
-![Perform OCR on image example](perform-ocr-on-image.png "Screenshot showing OCR result – perform ocr on image")
+
 
 ## Τι θα πετύχετε
 
@@ -319,6 +319,6 @@ The following tutorials cover closely related topics that build on the technique
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να χρησιμοποιήσετε το Aspose OCR για αποτέλεσμα JSON στην αναγνώριση εικόνας](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας το Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Πώς να εκτελέσετε εξαγωγή κειμένου εικόνας από ροή χρησιμοποιώντας το Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Πώς να χρησιμοποιήσετε το Aspose OCR για αποτέλεσμα JSON στην αναγνώριση εικόνας](/ocr/el/net/text-recognition/get-result-as-json/)
+- [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας το Aspose.OCR](/ocr/el/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Πώς να εκτελέσετε εξαγωγή κειμένου εικόνας από ροή χρησιμοποιώντας το Aspose OCR](/ocr/el/net/image-and-drawing-recognition/recognize-image-from-stream/)

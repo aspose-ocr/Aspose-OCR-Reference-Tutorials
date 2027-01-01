@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Bài hướng dẫn bounding box OCR trong Java cho thấy cách trích xuất văn
   bản từ hình ảnh, đọc văn bản từ hình ảnh và lấy điểm tin cậy OCR cho các tệp JPG.
-draft: false
 keywords:
 - ocr bounding box
 - extract text from image
@@ -60,7 +60,7 @@ Nếu bạn chưa có thư viện, chỉ cần thêm phụ thuộc Maven này:
 
 Bây giờ chúng ta cùng bắt đầu.
 
-![OCR bounding box example](ocr-bounding-box.png "OCR bounding box example")
+
 
 ## OCR Bounding Box: Cài đặt Engine
 
@@ -184,6 +184,6 @@ public class OcrBoundingBoxDemo {
 
 Những hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Trích xuất Văn bản từ Hình ảnh Java với Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Trích xuất Văn bản Hình ảnh – Cơ bản OCR với Aspose.OCR cho Java](/ocr/english/java/ocr-basics/)
-- [Cách OCR Văn bản Hình ảnh với Ngôn ngữ Sử dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Trích xuất Văn bản từ Hình ảnh Java với Aspose.OCR Detect Areas Mode](/ocr/vi/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Trích xuất Văn bản Hình ảnh – Cơ bản OCR với Aspose.OCR cho Java](/ocr/vi/java/ocr-basics/)
+- [Cách OCR Văn bản Hình ảnh với Ngôn ngữ Sử dụng Aspose.OCR](/ocr/vi/java/ocr-operations/perform-ocr-language-selection/)

@@ -223,6 +223,6 @@ All download operations completed.
 
 Τα παρακάτω εκπαιδευτικά μαθήματα καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες λειτουργίες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να εξάγετε OCR – Ρύθμιση OCR](/ocr/english/net/ocr-configuration/)
-- [Πώς να ορίσετε αριθμό νημάτων για βελτίωση της ακρίβειας OCR στο .NET](/ocr/english/net/ocr-settings/set-threads-count/)
-- [Πώς να επεξεργαστείτε σε παρτίδες εικόνες OCR με λίστα στο Aspose.OCR για .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
+- [Πώς να εξάγετε OCR – Ρύθμιση OCR](/ocr/el/net/ocr-configuration/)
+- [Πώς να ορίσετε αριθμό νημάτων για βελτίωση της ακρίβειας OCR στο .NET](/ocr/el/net/ocr-settings/set-threads-count/)
+- [Πώς να επεξεργαστείτε σε παρτίδες εικόνες OCR με λίστα στο Aspose.OCR για .NET](/ocr/el/net/ocr-configuration/ocr-operation-with-list/)

@@ -40,7 +40,7 @@ We lopen een compleet, kant‑klaar voorbeeld door dat elke stap toont — van h
 
 Als je de taalpakketten mist, haal ze dan één keer op van het Aspose‑portaal, pak ze uit in een map zoals `AsposeOCRResources`, en je bent klaar. Er zullen geen verdere downloads plaatsvinden zodra je de auto‑downloadfunctie hebt uitgeschakeld.
 
-![How to disable OCR offline](/images/how-to-disable-ocr.png "how to disable OCR illustration")
+
 
 ## Stap 1 – Maak een OCR‑engine‑instantie  
 

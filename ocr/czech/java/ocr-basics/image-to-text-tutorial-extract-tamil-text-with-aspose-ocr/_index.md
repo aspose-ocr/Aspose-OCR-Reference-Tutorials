@@ -80,7 +80,7 @@ Aspose OCR podporuje **více než 70 jazyků**, včetně tamilštiny, a dokáže
 
 Pokud jsou některé z těchto položek neznámé, níže uvedené sekce obsahují stručná vysvětlení, abyste se rychle zorientovali.
 
-![tutoriál převodu obrázku na text ukazující kód Aspose OCR Java](image-to-text.png)
+
 
 ## Jak přidat Aspose OCR do vašeho Java projektu?
 Přidání knihovny do vašeho buildu zajistí, že všechny potřebné třídy jsou k dispozici při kompilaci a že správné jazykové balíčky jsou zabaleny s vaší aplikací. Maven automaticky stáhne JAR soubory ze centrálního repozitáře, zatímco Gradle provede podobný krok rozlišení. Tento krok je nezbytný před psaním jakéhokoli OCR‑souvisejícího kódu.

@@ -67,7 +67,7 @@ url: /el/java/ocr-operations/perform-ocr-on-pdf-with-aspose-ocr-in-java-complete
 
 Καμία επιπλέον εγγενής βιβλιοθήκη, κανένα περίπλοκο αρχείο ρυθμίσεων—μόνο καθαρή Java και μια ενιαία συντεταγμένη Maven.
 
-![διάγραμμα ροής εκτέλεσης ocr σε pdf](images/ocr-workflow.png "διάγραμμα ροής εκτέλεσης ocr σε pdf")
+
 
 *(Image alt text: διάγραμμα ροής εκτέλεσης ocr σε pdf)*
 
@@ -233,6 +233,6 @@ System.out.println("PDF converted to text file at " + output.toAbsolutePath());
 
 ## Σχετικά Μαθήματα
 
-- [Αναγνώριση Κειμένου PDF – Λειτουργίες OCR με Aspose.OCR για Java](/ocr/english/java/ocr-operations/)
-- [OCR Αναγνώριση Εγγράφων PDF στο Aspose.OCR για Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [Πώς να εξάγετε κείμενο από εικόνα από URL χρησιμοποιώντας Aspose.OCR για Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Αναγνώριση Κειμένου PDF – Λειτουργίες OCR με Aspose.OCR για Java](/ocr/el/java/ocr-operations/)
+- [OCR Αναγνώριση Εγγράφων PDF στο Aspose.OCR για Java](/ocr/el/java/ocr-operations/recognize-pdf/)
+- [Πώς να εξάγετε κείμενο από εικόνα από URL χρησιμοποιώντας Aspose.OCR για Java](/ocr/el/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

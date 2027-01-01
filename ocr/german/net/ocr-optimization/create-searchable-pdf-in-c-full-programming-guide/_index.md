@@ -47,7 +47,7 @@ In diesem Tutorial führen wir Sie durch den gesamten Prozess, von der Konfigura
 
 Wenn Sie diese haben, legen wir los.
 
-![Durchsuchbares PDF mit Aspose OCR](image.png "Durchsuchbares PDF mit Aspose OCR")
+
 
 ## Durchsuchbares PDF erstellen – Überblick
 

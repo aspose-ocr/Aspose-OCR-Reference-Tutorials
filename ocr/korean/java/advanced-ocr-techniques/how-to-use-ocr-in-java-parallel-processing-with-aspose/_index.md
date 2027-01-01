@@ -75,7 +75,7 @@ Aspose OCR은 **PDF, TIFF, JPEG, PNG, BMP** 등을 포함한 **50개 이상의 �
 
 위 조건을 갖추셨다면, 시작해봅시다.
 
-![OCR 파이프라인 다이어그램 – Java에서 병렬 처리를 사용한 OCR 사용 방법](how-to-use-ocr-pipeline.png)
+
 
 *이미지 대체 텍스트: OCR 사용 예시 다이어그램*
 

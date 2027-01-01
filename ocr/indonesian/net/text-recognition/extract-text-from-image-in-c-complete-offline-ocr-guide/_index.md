@@ -122,7 +122,7 @@ This is an English line.
 
 Jika Anda melihat karakter yang kacau, periksa kembali bahwa paket bahasa Cyrillic ditempatkan dengan benar di folder sumber daya dan gambar tidak terlalu buram.
 
-![contoh ekstrak teks dari gambar](extract_text_image.png "ekstrak teks dari gambar")
+
 
 *Teks alt gambar: ekstrak teks dari gambar – hasil OCR menampilkan baris Bahasa Inggris dan Cyrillic.*
 

@@ -40,7 +40,7 @@ url: /zh-hant/net/text-recognition/how-to-create-epub-from-images-in-c-step-by-s
 
 ---
 
-![如何使用 Aspose OCR 從掃描圖像建立 ePub](/images/how-to-create-epub.png "如何使用 Aspose OCR 從掃描圖像建立 ePub")
+
 
 ## 第一步 – 建立專案並安裝 Aspose.OCR
 

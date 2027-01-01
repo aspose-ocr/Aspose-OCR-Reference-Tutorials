@@ -297,6 +297,6 @@ V: Természetesen. Cseréld le az `aocr` hívásokat `pytesseract.image_to
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek tovább építenek a jelen útmutatóban bemutatott technikákra. Minden forrás tartalmaz teljesen működő kódpéldákat lépés‑ről‑lépésre magyarázatokkal, hogy segítsenek az API további funkcióinak elsajátításában és alternatív megvalósítási megközelítések felfedezésében a saját projektjeidben.
 
-- [Hogyan OCR PDF-et .NET-ben az Aspose.OCR használatával](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Hogyan végezz képszöveg‑kivonást stream‑ből Aspose OCR‑rel](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Hogyan nyerj ki szöveget egy URL‑ről származó képből Aspose.OCR‑val Java-ban](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Hogyan OCR PDF-et .NET-ben az Aspose.OCR használatával](/ocr/hu/net/text-recognition/recognize-pdf/)
+- [Hogyan végezz képszöveg‑kivonást stream‑ből Aspose OCR‑rel](/ocr/hu/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Hogyan nyerj ki szöveget egy URL‑ről származó képből Aspose.OCR‑val Java-ban](/ocr/hu/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

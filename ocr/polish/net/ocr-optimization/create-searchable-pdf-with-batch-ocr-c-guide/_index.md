@@ -209,7 +209,7 @@ Oczywiście. Ustaw `MaxDegreeOfParallelism` na `1` lub `2`. Batch potrwa dłuże
 
 Jeśli lubisz szybki diagram, wyobraź sobie ten przepływ:
 
-![Create searchable pdf workflow – shows input folder → preprocessing → OCR → searchable PDF output](/images/ocr-workflow.png)
+
 
 *Tekst alternatywny obrazu:* **Diagram przepływu tworzenia przeszukiwalnego PDF** – ilustruje batch OCR, konwersję i kroki prostowania.
 

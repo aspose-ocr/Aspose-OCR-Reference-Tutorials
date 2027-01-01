@@ -42,7 +42,7 @@ url: /ar/net/text-recognition/how-to-create-epub-from-images-in-c-step-by-step-g
 
 ---
 
-![كيفية إنشاء ePub من صورة ممسوحة ضوئيًا](/images/how-to-create-epub.png "كيفية إنشاء ePub من صورة ممسوحة ضوئيًا باستخدام Aspose OCR")
+
 
 ## الخطوة 1 – إعداد المشروع وتثبيت Aspose.OCR
 

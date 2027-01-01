@@ -44,7 +44,7 @@ Nem szükséges további rendszer‑szintű függőség; az Aspose OCR motor min
 
 ---
 
-![perform OCR on image example](image.png "Example of performing OCR on image with Aspose OCR and an LLM post‑processor")
+
 
 *Image alt text: “perform OCR on image – Aspose OCR output before and after AI cleaning”*
 

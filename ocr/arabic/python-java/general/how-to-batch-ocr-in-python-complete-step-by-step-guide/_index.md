@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: كيفية تنفيذ OCR على دفعات باستخدام بايثون. تعلم إجراء OCR لعدة صور، استخراج
   النص من ملفات PNG، وتحويل الصورة إلى نص من خلال دورة شاملة لتعليم OCR باستخدام بايثون.
-draft: false
 keywords:
 - how to batch OCR
 - ocr multiple images
@@ -291,5 +291,5 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تُكمل التقنيات التي تم استعراضها في هذا الدليل. كل مورد يحتوي على أمثلة شاملة مع شروحات خطوة‑بخطوة لتساعدك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
+- [Extract Text from Images Using OCR Operation on Folders](/ocr/ar/net/ocr-configuration/ocr-operation-with-folder/)
+- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/ar/net/ocr-configuration/ocr-operation-with-list/)

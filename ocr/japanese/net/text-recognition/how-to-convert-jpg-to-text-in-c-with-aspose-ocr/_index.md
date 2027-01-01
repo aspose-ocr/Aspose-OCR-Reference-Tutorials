@@ -206,6 +206,6 @@ Console.WriteLine("Text saved to output.txt");
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [How to Perform OCR in C# – Extract Text from Image Using Aspose OCR](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-with-aspose/)
-- [Convert Image to Text in C# with Aspose OCR – Step‑by‑Step Guide](/ocr/english/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Perform OCR in C# – Extract Text from Image Using Aspose OCR](/ocr/ja/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-with-aspose/)
+- [Convert Image to Text in C# with Aspose OCR – Step‑by‑Step Guide](/ocr/ja/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/ja/net/ocr-configuration/ocr-operation-with-language-selection/)

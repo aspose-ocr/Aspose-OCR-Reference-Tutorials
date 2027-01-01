@@ -188,7 +188,7 @@ if __name__ == "__main__":
 
 ## Visuell sammanfattning
 
-![how to recognize handwriting example output](/images/handwriting_ocr_output.png)
+
 
 *Alt text:* exempel på hur man känner igen handskrift som visar extraherad text från en blandad handskriven bild.
 
@@ -206,6 +206,6 @@ Redo för nästa utmaning? Försök mata utdata i en naturlig språk‑parser, l
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Extrahera text från bild med Aspose OCR – Steg‑för‑steg‑guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Hur man utför bildtextextraktion från ström med Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Extrahera text från bild – OCR‑optimering med Aspose.OCR för .NET](/ocr/english/net/ocr-optimization/)
+- [Extrahera text från bild med Aspose OCR – Steg‑för‑steg‑guide](/ocr/sv/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Hur man utför bildtextextraktion från ström med Aspose OCR](/ocr/sv/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Extrahera text från bild – OCR‑optimering med Aspose.OCR för .NET](/ocr/sv/net/ocr-optimization/)

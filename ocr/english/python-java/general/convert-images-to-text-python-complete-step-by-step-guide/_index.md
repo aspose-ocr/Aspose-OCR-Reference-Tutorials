@@ -245,5 +245,5 @@ Got questions, or spotted a hiccup with a particular file type? Drop a comment b
 
 ## What Should You Learn Next?
 
-- [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extract Text from Images Using OCR Operation on Folders](/ocr/net/ocr-configuration/ocr-operation-with-folder/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)

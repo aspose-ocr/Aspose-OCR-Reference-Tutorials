@@ -189,4 +189,4 @@ namespace AsposeOcrDemo
 
 ---  
 
-![OCR 改善例](/images/aspose-ocr-example.png "OCR 改善 – フィルタ適用前後")
+

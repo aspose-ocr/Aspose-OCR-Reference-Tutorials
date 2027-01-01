@@ -231,6 +231,6 @@ dotnet run
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [ดึงข้อความจากรูปภาพใน C# – OCR แบบออฟไลน์กับ Aspose (คู่มือขั้นตอนเต็ม)](/ocr/english/net/text-recognition/extract-text-from-image-in-c-offline-ocr-with-aspose-step-by/)
-- [ดึงข้อความจากรูปภาพ C# พร้อมเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [วิธีดึงข้อความจากรูปภาพโดยใช้ Aspose.OCR สำหรับ .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [ดึงข้อความจากรูปภาพใน C# – OCR แบบออฟไลน์กับ Aspose (คู่มือขั้นตอนเต็ม)](/ocr/th/net/text-recognition/extract-text-from-image-in-c-offline-ocr-with-aspose-step-by/)
+- [ดึงข้อความจากรูปภาพ C# พร้อมเลือกภาษาโดยใช้ Aspose.OCR](/ocr/th/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [วิธีดึงข้อความจากรูปภาพโดยใช้ Aspose.OCR สำหรับ .NET](/ocr/th/net/text-recognition/get-recognition-result/)

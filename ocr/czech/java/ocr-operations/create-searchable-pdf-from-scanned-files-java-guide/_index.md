@@ -97,7 +97,7 @@ Spuštění programu vypíše „Conversion completed.“ a soubor `output.pdf` 
 
 | Před (skenované) | Po (prohledávatelné) |
 |------------------|----------------------|
-| ![Příklad vytvoření prohledávatelného PDF](image.png) | Stejné vizuální rozložení, ale nyní můžete do vyhledávacího pole zadat text a okamžitě najít shody. |
+|  | Stejné vizuální rozložení, ale nyní můžete do vyhledávacího pole zadat text a okamžitě najít shody. |
 
 *(Obrázek výše je jen zástupný; pokud tento tutoriál publikujete, nahraďte jej snímkem vlastního PDF.)*
 

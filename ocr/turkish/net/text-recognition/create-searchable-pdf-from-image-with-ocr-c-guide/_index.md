@@ -182,4 +182,4 @@ Bunların tümü, ele aldığımız aynı temel desen üzerine kuruludur: yükle
 
 *Tarama arşivlerinizi aranabilir PDF'lere dönüştürmeye hazır mısınız? Kodu alın, görüntülerinize yönlendirin ve Aspose'un ağır işleri halletmesine izin verin. Kodlamanın tadını çıkarın!*
 
-![Aranabilir PDF örneği oluşturma](/images/create-searchable-pdf.png "Bir görüntüden oluşturulan aranabilir PDF'nin illüstrasyonu")
+

@@ -246,6 +246,6 @@ N’hésitez pas à adapter le code à votre SDK spécifique ou à l’étendre 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code fonctionnels complets avec des explications étape par étape pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [liste des modèles d'apprentissage automatique avec Python – Guide rapide](/ocr/english/python/general/list-machine-learning-models-with-python-quick-guide/)
-- [Liste des modèles d'apprentissage automatique en hongrois – Guide rapide](/ocr/hungarian/python/general/list-machine-learning-models-with-python-quick-guide/)
-- [Liste des modèles d'apprentissage automatique en espagnol – Guide rapide](/ocr/spanish/python/general/list-machine-learning-models-with-python-quick-guide/)
+- liste des modèles d'apprentissage automatique avec Python – Guide rapide
+- Liste des modèles d'apprentissage automatique en hongrois – Guide rapide
+- Liste des modèles d'apprentissage automatique en espagnol – Guide rapide

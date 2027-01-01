@@ -42,7 +42,7 @@ Probereme také „jak“ i „proč“ každého kroku, takže si odnesete soli
 
 Na konci tohoto průvodce budete schopni **spustit OCR na PNG** souborech na GPU rychlostí a sebejistě řídit paměťovou stopu svých OCR úloh.
 
-![Diagram ukazující spuštění OCR na PNG s akcelerací GPU](run-ocr-on-png-diagram.png "příklad spuštění OCR na PNG")
+
 
 ## Předpoklady
 

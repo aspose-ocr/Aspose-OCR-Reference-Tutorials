@@ -54,7 +54,7 @@ implementation 'com.aspose:aspose-ocr:23.9'
 
 Nyní, když jsou předpoklady za sebou, pojďme se ponořit do kódu.
 
-![Ilustrace vytvoření prohledávatelného PDF ukazující skenovaný dokument, který se mění na prohledávatelný text](/images/create-searchable-pdf.png)
+
 
 *Text obrázku: ilustrace vytvoření prohledávatelného pdf*
 

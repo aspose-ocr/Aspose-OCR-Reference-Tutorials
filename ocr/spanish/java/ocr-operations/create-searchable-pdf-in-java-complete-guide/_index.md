@@ -51,7 +51,7 @@ En este tutorial recorreremos un ejemplo práctico usando Aspose OCR para Java. 
 
 Si ya tienes todo eso, vamos al grano.
 
-![Crear flujo de trabajo de PDF buscable – Conversión de OCR Java a PDF](/images/create-searchable-pdf-workflow.png "Diagrama que muestra los pasos para crear PDF buscable con Aspose OCR")
+
 
 ## Paso 1: Añadir la dependencia de Aspose OCR
 
@@ -220,6 +220,6 @@ Acabamos de cubrir todo lo necesario para **create searchable pdf** en Java usan
 
 Los tutoriales siguientes cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funcionalidades adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-- [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/es/java/ocr-operations/)
+- [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/es/java/ocr-operations/recognize-pdf/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/es/net/text-recognition/recognize-pdf/)

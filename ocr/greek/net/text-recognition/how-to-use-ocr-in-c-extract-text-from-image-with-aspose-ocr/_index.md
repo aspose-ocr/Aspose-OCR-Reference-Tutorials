@@ -42,7 +42,7 @@ url: /el/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-with-a
 
 Αυτό είναι όλο. Αν έχετε τα παραπάνω, είστε έτοιμοι να ξεκινήσετε.
 
-![Διάγραμμα που δείχνει τη ροή εργασίας OCR – πώς να χρησιμοποιήσετε OCR για εξαγωγή κειμένου από μια εικόνα](/images/ocr-workflow.png)
+
 
 ## Βήμα 1: Εγκατάσταση Aspose.OCR και Προσθήκη Namespaces
 

@@ -178,6 +178,6 @@ class Program
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [Windows.Media.Ocr를 사용해 C#에서 텍스트 이미지 인식 – 전체 OCR 가이드](/ocr/english/net/text-recognition/recognize-text-image-in-c-full-ocr-guide/)
-- [C#에서 OCR 사용 방법 – 비동기적으로 이미지에서 텍스트 추출](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-asynchronously/)
-- [C#에서 OCR 사용 방법 – Aspose OCR로 이미지에서 텍스트 추출](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-with-aspose-ocr/)
+- [Windows.Media.Ocr를 사용해 C#에서 텍스트 이미지 인식 – 전체 OCR 가이드](/ocr/ko/net/text-recognition/recognize-text-image-in-c-full-ocr-guide/)
+- [C#에서 OCR 사용 방법 – 비동기적으로 이미지에서 텍스트 추출](/ocr/ko/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-asynchronously/)
+- [C#에서 OCR 사용 방법 – Aspose OCR로 이미지에서 텍스트 추출](/ocr/ko/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-with-aspose-ocr/)

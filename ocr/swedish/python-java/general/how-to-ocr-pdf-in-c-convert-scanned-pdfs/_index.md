@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Hur man OCR:ar PDF i C# – lär dig konvertera skannade PDF-filer, skapa
   sökbara PDF-filer, lägga till vattenstämpel i PDF och extrahera text från PDF med
   ett enkelt OcrEngine‑arbetsflöde.
-draft: false
 keywords:
 - how to ocr pdf
 - convert scanned pdf

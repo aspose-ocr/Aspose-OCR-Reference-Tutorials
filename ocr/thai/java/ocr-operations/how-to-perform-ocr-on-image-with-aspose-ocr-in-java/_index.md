@@ -223,6 +223,6 @@ Hello World
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญคุณลักษณะ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบอื่นในโครงการของคุณ.
 
-- [จดจำข้อความจากรูปภาพด้วย Aspose OCR – บทแนะนำ OCR Java เต็มรูปแบบ](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [วิธีทำ OCR ข้อความรูปภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [เตรียมข้อมูล OCR รูปภาพใน Java ด้วย Aspose OCR – เพิ่มความแม่นยำและสกัดข้อความ](/ocr/english/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
+- [จดจำข้อความจากรูปภาพด้วย Aspose OCR – บทแนะนำ OCR Java เต็มรูปแบบ](/ocr/th/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [วิธีทำ OCR ข้อความรูปภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/th/java/ocr-operations/perform-ocr-language-selection/)
+- [เตรียมข้อมูล OCR รูปภาพใน Java ด้วย Aspose OCR – เพิ่มความแม่นยำและสกัดข้อความ](/ocr/th/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)

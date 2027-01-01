@@ -205,6 +205,6 @@ Cosa fare dopo? Prova a inserire il testo estratto in una pipeline di elaborazio
 
 Buon coding! Se hai incontrato problemi, sentiti libero di lasciare un commento qui sotto—risolviamo insieme.
 
-![Screenshot del risultato OCR nella console – recognize text from image](/images/ocr_console_result.png "esempio di recognize text from image")
+
 
 ---

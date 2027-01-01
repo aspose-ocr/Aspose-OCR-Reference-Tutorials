@@ -273,6 +273,6 @@ A: aocr 包含 `ARABIC` 枚举。字符列表会包含阿拉伯字形，但在�
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在已有技巧的基础上进一步深入。每篇资源都提供完整可运行的代码示例以及逐步解释，助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [Specify Allowed Characters OCR – Using Aspose.OCR for .NET](/ocr/english/net/ocr-settings/specify-allowed-characters/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
+- [Specify Allowed Characters OCR – Using Aspose.OCR for .NET](/ocr/zh/net/ocr-settings/specify-allowed-characters/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/zh/java/ocr-operations/perform-ocr-language-selection/)
+- [OCR Post Processing – Get Character Choices](/ocr/zh/net/text-recognition/get-choices-for-recognized-characters/)

@@ -217,4 +217,4 @@ Végigvezettünk egy teljes **Aspose OCR útmutatón C#-ban**, amely pontosan be
 
 Próbáld ki a saját PDF-jeiden, módosítsd az oldallistát, és nézd meg, milyen gyorsan alakíthatod át az olvashatatlan beolvasásokat kereshető szöveggé. Boldog kódolást!
 
-![how to ocr pdf](/images/how-to-ocr-pdf.png "how to OCR PDF – Aspose OCR example")
+

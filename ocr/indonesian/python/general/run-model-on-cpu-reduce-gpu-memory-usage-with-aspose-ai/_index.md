@@ -59,7 +59,7 @@ Kami akan mencakup semuanya mulai dari baris kode pertama hingga memvalidasi bah
 
 Jika Anda belum memiliki salah satu dari hal tersebut, silakan instal SDK terlebih dahulu; sisa tutorial mengasumsikan impor berhasil.
 
-![Diagram illustrating how to run model on cpu instead of gpu](run-model-on-cpu-diagram.png)
+
 
 ## Langkah 1: Lampirkan Post‑Processor Pemeriksa Ejaan (Tidak Perlu Pengaturan Khusus)
 
@@ -200,6 +200,6 @@ Ada pertanyaan tentang arsitektur model tertentu atau butuh bantuan menyesuaikan
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Tutorial Aspose OCR – Pengenalan Karakter Optik](/ocr/english/)
-- [Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah‑per‑Langkah](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Tutorial Aspose OCR – Pengenalan Karakter Optik](/ocr/id/)
+- [Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah‑per‑Langkah](/ocr/id/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/id/java/ocr-operations/perform-ocr-language-selection/)

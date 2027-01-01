@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Xử lý OCR hàng loạt trong Python trở nên dễ dàng. Học cách trích xuất
   văn bản từ một loạt ảnh và làm chủ việc trích xuất văn bản từ ảnh hàng loạt bằng
   các luồng song song.
-draft: false
 keywords:
 - batch OCR processing
 - extract text from image batch
@@ -245,5 +245,5 @@ Có câu hỏi về cài đặt ngôn ngữ, tiền xử lý ảnh, hoặc tri�
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ, kèm theo giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/vi/net/ocr-configuration/ocr-operation-with-list/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/vi/net/ocr-optimization/)

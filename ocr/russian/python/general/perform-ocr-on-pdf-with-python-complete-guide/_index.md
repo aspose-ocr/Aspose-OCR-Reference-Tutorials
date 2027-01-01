@@ -295,6 +295,6 @@ Recitals: Whereas, the parties desire to ...
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как выполнить OCR PDF в .NET с помощью Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Как извлечь текст из изображения из потока с помощью Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Как извлечь текст из изображения по URL с помощью Aspose.OCR для Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Как выполнить OCR PDF в .NET с помощью Aspose.OCR](/ocr/ru/net/text-recognition/recognize-pdf/)
+- [Как извлечь текст из изображения из потока с помощью Aspose OCR](/ocr/ru/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Как извлечь текст из изображения по URL с помощью Aspose.OCR для Java](/ocr/ru/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

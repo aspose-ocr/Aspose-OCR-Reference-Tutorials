@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-01-09
 description: Tutorial C# OCR yang menunjukkan cara mengenali teks dari gambar dan
   memproses pra‑gambar untuk OCR menggunakan filter Aspose.OCR – panduan langkah demi
   langkah.
-draft: false
 keywords:
 - c# ocr tutorial
 - recognize text from image
@@ -98,7 +98,7 @@ ocrEngine.Filters.Add(new ContrastBoostFilter { Level = 1.5 });
 Jika Anda menyisipkan gambar, pastikan teks alt berisi kata kunci utama:
 
 ```markdown
-![c# ocr tutorial preprocessing example](/images/ocr-preprocess.png)
+
 ```
 
 ## Langkah 4: Mengenali Teks dari Gambar – momen kebenaran

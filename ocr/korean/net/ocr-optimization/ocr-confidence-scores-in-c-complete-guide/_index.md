@@ -251,6 +251,6 @@ foreach (var file in System.IO.Directory.GetFiles(folder, "*.jpg"))
 
 ## 다음에 배울 내용은?
 
-- [Aspose.OCR을 사용한 언어 선택이 가능한 C# 이미지 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [이미지 인식에서 인식된 문자에 대한 OCR 문자 선택 가져오기](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [이미지 인식에서 JSON 결과를 위한 Aspose OCR 사용 방법](/ocr/english/net/text-recognition/get-result-as-json/)
+- [Aspose.OCR을 사용한 언어 선택이 가능한 C# 이미지 텍스트 추출](/ocr/ko/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [이미지 인식에서 인식된 문자에 대한 OCR 문자 선택 가져오기](/ocr/ko/net/text-recognition/get-choices-for-recognized-characters/)
+- [이미지 인식에서 JSON 결과를 위한 Aspose OCR 사용 방법](/ocr/ko/net/text-recognition/get-result-as-json/)

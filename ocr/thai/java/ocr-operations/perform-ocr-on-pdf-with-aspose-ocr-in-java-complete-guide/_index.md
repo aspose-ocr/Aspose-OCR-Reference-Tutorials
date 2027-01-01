@@ -65,7 +65,7 @@ url: /th/java/ocr-operations/perform-ocr-on-pdf-with-aspose-ocr-in-java-complete
 
 ไม่มีไบนารีเนทีฟเพิ่มเติม, ไม่มีไฟล์กำหนดค่าที่ซับซ้อน—แค่ Java ธรรมดาและ Maven coordinate เพียงอันเดียว
 
-![แผนผังการทำ OCR บน PDF](images/ocr-workflow.png "ทำ OCR บน PDF workflow")
+
 
 *(ข้อความแทนภาพ: แผนผังการทำ OCR บน PDF)*
 
@@ -231,6 +231,6 @@ Happy coding, and may your PDFs always be searchable!
 
 ## บทเรียนที่เกี่ยวข้อง
 
-- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-- [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/th/java/ocr-operations/)
+- [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/th/java/ocr-operations/recognize-pdf/)
+- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/th/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

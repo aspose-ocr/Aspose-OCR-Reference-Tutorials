@@ -279,7 +279,7 @@ Kísérletezz, hibázz, majd javíts—így sajátíthatod el igazán az OCR-t a
 
 ---
 
-![how to use aspose OCR screenshot](/images/aspose-ocr-demo.png){alt="hogyan használjuk az Aspose OCR-t Java kóddal példában"}
+
 
 [how to use aspose OCR screenshot](/images/aspose-ocr-demo.png)
 

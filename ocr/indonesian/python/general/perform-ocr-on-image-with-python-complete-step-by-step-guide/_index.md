@@ -205,7 +205,7 @@ Jika gambar tajam dan font cocok dengan model OCR, Anda akan mendapatkan transkr
 | Orientasi salah | Gambar diputar 90° | Atur `ocr_engine.auto_rotate = True` |
 | Performa lambat | Gambar besar ( >5 MP ) | Ubah ukuran dengan `aocr.Image.resize(width=1024)` sebelum pengenalan |
 
-![contoh melakukan OCR pada gambar](ocr_example.png "contoh melakukan OCR pada gambar")
+
 
 *Teks alternatif: “contoh melakukan OCR pada gambar menampilkan kode Python yang mengekstrak teks Cyrillic dari pemindaian paspor.”*
 
@@ -232,6 +232,6 @@ Selamat coding, semoga gambar Anda selalu terbaca!
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah‑per‑Langkah](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Konversi Gambar ke Teks – Lakukan OCR pada Gambar dari URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah‑per‑Langkah](/ocr/id/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Konversi Gambar ke Teks – Lakukan OCR pada Gambar dari URL](/ocr/id/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/id/net/ocr-configuration/ocr-operation-with-language-selection/)

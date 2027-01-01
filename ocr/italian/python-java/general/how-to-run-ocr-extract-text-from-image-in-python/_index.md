@@ -145,7 +145,7 @@ Se l'output appare confuso, verifica che il tuo dizionario personalizzato e i ca
 
 ## Panoramica visiva
 
-![diagramma di come eseguire OCR](ocr-workflow.png){alt="diagramma di come eseguire OCR"}
+
 
 Il diagramma sopra illustra il flusso dal caricamento dell'immagine all'ottenimento di testo pulito, evidenziando dove è possibile inserire dizionari personalizzati e set di caratteri.
 

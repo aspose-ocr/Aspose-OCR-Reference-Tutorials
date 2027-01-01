@@ -225,4 +225,4 @@ Si estás listo para avanzar, prueba a sustituir el registrador basado en `print
 
 ---
 
-![how to log ai screenshot](image.png "how to log ai example")
+

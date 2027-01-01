@@ -223,10 +223,10 @@ Következő lépések? Próbáld meg összekapcsolni ezt a szkriptet egy fájlfi
 
 Van még kérdésed a **how to run OCR**-rel kapcsolatban más nyelvekben vagy keretrendszerekben? Hagyj egy megjegyzést alább, és jó kódolást! 
 
-![Diagram, amely a beolvasott képből → OCR motor → kereshető PDF (create searchable pdf) folyamatot mutatja](searchable-pdf-flow.png "Create searchable pdf folyamat diagram")
+
 
 ## Mit érdemes még megtanulni?
 
-- [Hogyan OCR‑elj PDF-et .NET‑ben az Aspose.OCR segítségével](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Képek konvertálása PDF‑be C# – Többoldalas OCR eredmény mentése](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [Hogyan OCR‑elj képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Hogyan OCR‑elj PDF-et .NET‑ben az Aspose.OCR segítségével](/ocr/hu/net/text-recognition/recognize-pdf/)
+- [Képek konvertálása PDF‑be C# – Többoldalas OCR eredmény mentése](/ocr/hu/net/ocr-optimization/save-multipage-result-as-document/)
+- [Hogyan OCR‑elj képszöveget nyelvvel az Aspose.OCR használatával](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)

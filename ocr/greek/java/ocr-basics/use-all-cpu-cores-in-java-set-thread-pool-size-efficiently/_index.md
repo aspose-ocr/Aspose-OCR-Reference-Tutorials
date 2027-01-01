@@ -87,7 +87,7 @@ url: /el/java/ocr-basics/use-all-cpu-cores-in-java-set-thread-pool-size-efficien
 
 Αν έχετε τσεκάρει αυτά τα κουτάκια, είστε έτοιμοι να ξεκινήσετε.
 
-![Διάγραμμα χρήσης όλων των πυρήνων CPU](cpu-cores.png){alt="Χρήση όλων των πυρήνων CPU σε Java"}
+
 
 ## Βήμα 1: Πρόσβαση στη Διαμόρφωση της Μηχανής
 
@@ -255,6 +255,6 @@ Fixed task 3 on pool-2-thread-4
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Χρησιμοποιήσετε OCR - Προηγμένες Τεχνικές με Aspose.OCR για Java](/ocr/english/java/advanced-ocr-techniques/)
-- [Πώς να Ορίσετε τον Αριθμό Νημάτων για Βελτίωση της Ακρίβειας OCR σε .NET](/ocr/english/net/ocr-settings/set-threads-count/)
-- [αναγνώριση κειμένου εικόνας με Aspose OCR – Πλήρης Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Πώς να Χρησιμοποιήσετε OCR - Προηγμένες Τεχνικές με Aspose.OCR για Java](/ocr/el/java/advanced-ocr-techniques/)
+- [Πώς να Ορίσετε τον Αριθμό Νημάτων για Βελτίωση της Ακρίβειας OCR σε .NET](/ocr/el/net/ocr-settings/set-threads-count/)
+- [αναγνώριση κειμένου εικόνας με Aspose OCR – Πλήρης Java OCR Tutorial](/ocr/el/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

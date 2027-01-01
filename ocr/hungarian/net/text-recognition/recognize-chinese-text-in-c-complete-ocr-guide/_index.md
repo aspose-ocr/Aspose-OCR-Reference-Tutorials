@@ -41,7 +41,7 @@ Ebben az útmutatóban végigvezetünk a teljes folyamaton: a SDK telepítését
 
 > **Pro tip:** Ha egy friss gépen vagy, futtasd a `dotnet restore` parancsot a csomag hozzáadása után, hogy minden függőség helyesen letöltődjön.
 
-![kínai szöveg felismerése példa](/images/ocr-chinese.png "Example of recognizing Chinese text from a JPG")
+
 
 *Kép alt szöveg: “recognize Chinese text from a JPEG using Aspose.OCR”*
 

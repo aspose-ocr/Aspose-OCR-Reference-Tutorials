@@ -71,7 +71,7 @@ Tin tốt? Với Aspose.OCR, bạn có thể *chuyển đổi hình ảnh thành
 
 Nếu bạn đã có tất cả các mục trên, hãy bắt đầu.
 
-![Sơ đồ minh họa quy trình xử lý OCR hàng loạt](batch-ocr-workflow.png "Luồng xử lý OCR hàng loạt")
+
 
 ## Bước 1: Cài đặt Aspose.OCR qua NuGet
 
@@ -266,6 +266,6 @@ Mỗi chủ đề trên dựa trên các khái niệm cốt lõi mà chúng ta �
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với các giải thích từng bước, giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [Extract Text from Images Using OCR Operation on Folders](/ocr/vi/net/ocr-configuration/ocr-operation-with-folder/)
+- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/vi/net/ocr-configuration/ocr-operation-with-list/)
+- [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/vi/net/ocr-configuration/ocr-operation-with-archive/)

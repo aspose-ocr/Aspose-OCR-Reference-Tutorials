@@ -127,7 +127,7 @@ Infine, stampa il testo estratto sulla console—oppure scrivilo su un file, un 
 
 Il programma completo è ora eseguibile. Compilalo ed eseguilo, e dovresti vedere testo pulito e leggibile anche se l'immagine di origine era inclinata e rumorosa.
 
-![esempio di correzione dell'inclinazione dell'immagine](/images/deskew-demo.png "Demo della correzione dell'inclinazione dell'immagine usando Aspose OCR")
+
 
 *Lo screenshot sopra mostra un prima‑e‑dopo dell'immagine corretta, illustrando l'impatto della pipeline di pre‑processing.*
 

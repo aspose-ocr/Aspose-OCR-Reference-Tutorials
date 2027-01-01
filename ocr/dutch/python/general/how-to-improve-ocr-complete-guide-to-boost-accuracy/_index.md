@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-15
 description: Hoe je OCR‑resultaten snel verbetert. Leer tekst uit afbeeldingen te
   extraheren, OCR‑fouten te corrigeren en de OCR‑nauwkeurigheid te verbeteren met
   een eenvoudige Python‑postprocessor.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -65,7 +65,7 @@ In deze tutorial lopen we een praktische workflow door die **extraheert tekst‑
 
 **Prerequisites** – je hebt Python 3.8+, een OCR‑bibliotheek zoals `pytesseract`, en een spell‑checking pakket zoals `pyspellchecker` nodig. Als je die hebt, laten we beginnen.
 
-![OCR workflow diagram that ruwe tekst, spell‑checker en uiteindelijke output toont](/images/ocr-workflow.png){.center width=600px alt="Diagram dat OCR‑workflow toont met post‑processing voor foutcorrectie"}
+
 
 ## Stap 1: OCR‑afbeelding uitvoeren en tekst extraheren
 
@@ -307,5 +307,5 @@ We hebben een volledige, end‑to‑end recept behandeld voor **hoe je OCR kunt 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Tekst Extracten uit Afbeelding – OCR‑optimalisatie met Aspose.OCR voor .NET](/ocr/english/net/ocr-optimization/)
-- [OCR‑nauwkeurigheid Verbeteren – Detect Areas‑modus in OCR](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)
+- [Tekst Extracten uit Afbeelding – OCR‑optimalisatie met Aspose.OCR voor .NET](/ocr/nl/net/ocr-optimization/)
+- [OCR‑nauwkeurigheid Verbeteren – Detect Areas‑modus in OCR](/ocr/nl/net/text-recognition/ocr-detect-areas-mode/)

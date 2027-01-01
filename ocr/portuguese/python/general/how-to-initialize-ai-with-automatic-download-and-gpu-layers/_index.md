@@ -251,6 +251,6 @@ Cada um desses tópicos se baseia nos conceitos de configuração abordados aqui
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Lista de modelos de aprendizado de máquina com Python – Guia rápido](/ocr/indonesian/python/general/list-machine-learning-models-with-python-quick-guide/)
-- [Como corrigir a inclinação de imagem – Guia de OCR acelerado por GPU](/ocr/english/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/)
-- [Como definir a contagem de threads para melhorar a precisão do OCR em .NET](/ocr/english/net/ocr-settings/set-threads-count/)
+- Lista de modelos de aprendizado de máquina com Python – Guia rápido
+- [Como corrigir a inclinação de imagem – Guia de OCR acelerado por GPU](/ocr/pt/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/)
+- [Como definir a contagem de threads para melhorar a precisão do OCR em .NET](/ocr/pt/net/ocr-settings/set-threads-count/)

@@ -297,6 +297,6 @@ Neváhejte experimentovat s pokročilými nastaveními, dávkovým zpracováním
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Extrahování textu z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [rozpoznání textu na obrázku pomocí Aspose OCR pro více jazyků](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Jak extrahovat text z obrázku pomocí Aspose.OCR pro .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Extrahování textu z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/cs/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [rozpoznání textu na obrázku pomocí Aspose OCR pro více jazyků](/ocr/cs/net/ocr-settings/working-with-different-languages/)
+- [Jak extrahovat text z obrázku pomocí Aspose.OCR pro .NET](/ocr/cs/net/text-recognition/get-recognition-result/)

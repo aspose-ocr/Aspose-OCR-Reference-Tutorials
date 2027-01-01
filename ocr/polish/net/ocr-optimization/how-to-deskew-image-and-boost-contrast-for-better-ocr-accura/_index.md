@@ -248,4 +248,4 @@ Szczęśliwego kodowania i niech wyniki OCR będą zawsze krystalicznie czyste!
 
 --- 
 
-![przykład prostowania obrazu](deskew_example.png)
+

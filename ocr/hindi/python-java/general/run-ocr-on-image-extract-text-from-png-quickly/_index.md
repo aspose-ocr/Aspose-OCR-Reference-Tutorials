@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: इमेज पर OCR चलाएँ ताकि PNG से टेक्स्ट निकाला जा सके और सर्चेबल PDF बनाया
   जा सके। सीखें कि कैसे टेक्स्ट इमेज को पहचानें और मिनटों में PNG को PDF में बदलें।
-draft: false
 keywords:
 - run OCR on image
 - extract text from png
@@ -145,7 +145,7 @@ if __name__ == "__main__":
 
 यदि आप PDF सेक्शन को अनकमेंट करेंगे, तो आपको `article_searchable.pdf` भी मिलेगा, जिसे आप किसी भी PDF व्यूअर में खोल सकते हैं और **Ctrl + F** सर्च बॉक्स से तुरंत शब्द खोज सकते हैं।
 
-![Run OCR on image example output](example.png "Run OCR on image – hOCR and PDF results")
+
 
 ## How to Extract Text from PNG Using OcrEngine
 

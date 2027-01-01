@@ -202,7 +202,7 @@ namespace ArabicOcrSample
 
 ---
 
-![콘솔에서 아랍어 OCR 출력이 표시된 스크린샷](/images/ocr-arabic-output.png "how to OCR Arabic 예시")
+
 
 *이미지 대체 텍스트: 콘솔에서 아랍어 OCR 출력 예시*
 

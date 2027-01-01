@@ -305,6 +305,6 @@ namespace OcrEngineDemo
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.OCR を使用した .NET での PDF OCR 方法](/ocr/english/net/text-recognition/recognize-pdf/)
-- [OCR 抽出方法 – OCR 設定](/ocr/english/net/ocr-configuration/)
-- [Aspose.OCR for .NET を使用したアーカイブ画像の OCR 実行方法](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [Aspose.OCR を使用した .NET での PDF OCR 方法](/ocr/ja/net/text-recognition/recognize-pdf/)
+- [OCR 抽出方法 – OCR 設定](/ocr/ja/net/ocr-configuration/)
+- [Aspose.OCR for .NET を使用したアーカイブ画像の OCR 実行方法](/ocr/ja/net/ocr-configuration/ocr-operation-with-archive/)

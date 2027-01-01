@@ -158,7 +158,7 @@ Te wskazówki utrzymują Twój potok OCR w dobrej kondycji, nawet gdy dane wejś
 
 ## Odniesienie wizualne
 
-![jak ustawić język w przykładzie Aspose OCR](image.png "Zrzut ekranu pokazujący, jak ustawić język w przykładzie Aspose OCR Python")
+
 
 *Alt text:* **jak ustawić język** zrzut ekranu ilustrujący przypisanie właściwości języka w środowisku Python IDE.
 

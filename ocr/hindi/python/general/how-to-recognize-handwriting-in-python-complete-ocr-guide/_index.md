@@ -187,7 +187,7 @@ if __name__ == "__main__":
 
 ## Visual Summary
 
-![how to recognize handwriting example output](/images/handwriting_ocr_output.png)
+
 
 *Alt text:* हाथ से लिखी मिश्रित इमेज से निकाले गए टेक्स्ट को दिखाता हुआ उदाहरण आउटपुट।
 
@@ -205,6 +205,6 @@ if __name__ == "__main__":
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक रिसोर्स में पूर्ण कार्यशील कोड उदाहरण और स्टेप‑बाय‑स्टेप व्याख्याएँ हैं, जिससे आप अतिरिक्त API फीचर्स को मास्टर कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/hi/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/hi/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/hi/net/ocr-optimization/)

@@ -213,4 +213,4 @@ Prêt pour le prochain défi ? Essayez d’alimenter un PDF multi‑pages dans
 
 Des questions ou un cas particulier ? Laissez un commentaire, et résolvons-le ensemble. Bon codage !  
 
-![exemple de comment redresser une image](deskew-example.png "exemple de comment redresser une image")
+

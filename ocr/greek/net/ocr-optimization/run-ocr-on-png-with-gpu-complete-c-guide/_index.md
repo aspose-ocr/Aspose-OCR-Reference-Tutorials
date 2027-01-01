@@ -42,7 +42,7 @@ Ever needed to **run OCR on PNG** files but felt stuck at the performance line? 
 
 Στο τέλος αυτού του οδηγού θα μπορείτε να **run OCR on PNG** αρχεία με ταχύτητα GPU και να ελέγχετε με σιγουριά το αποτύπωμα μνήμης των εργασιών OCR σας.
 
-![Diagram showing run OCR on PNG with GPU acceleration](run-ocr-on-png-diagram.png "run OCR on PNG example")
+
 
 ## Προαπαιτούμενα
 

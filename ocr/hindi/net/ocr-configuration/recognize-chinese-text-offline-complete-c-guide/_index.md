@@ -202,4 +202,4 @@ Aspose.OCR सीधे PDF को हैंडल कर सकता है, �
 
 ---  
 
-![Screenshot of console output showing recognized Chinese text](/images/recognize-chinese-text-console.png "recognize chinese text console output")
+

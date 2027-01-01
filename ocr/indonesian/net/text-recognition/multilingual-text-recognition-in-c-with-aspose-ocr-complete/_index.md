@@ -221,4 +221,4 @@ Apa selanjutnya? Coba ganti mask bahasa untuk menyertakan paket tambahan seperti
 
 Selamat coding, semoga hasil OCR Anda selalu jernih!
 
-![Diagram showing multilingual text recognition flow – load image, set languages, run OCR, get text](/images/multilingual-ocr-flow.png "Multilingual text recognition flow diagram")
+

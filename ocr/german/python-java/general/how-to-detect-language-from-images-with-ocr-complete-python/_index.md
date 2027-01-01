@@ -281,12 +281,12 @@ Jetzt können Sie diese Logik in größere Anwendungen einbetten – sei es ein 
 
 Fragen zu Sonderfällen oder ein cooles Anwendungsbeispiel zu teilen? Hinterlassen Sie einen Kommentar unten. Viel Spaß beim Coden und beim Umwandeln von Bildern in durchsuchbaren Text!  
 
-![wie man Sprache aus Bild erkennt](ocr-demo.png "Screenshot, der zeigt, wie man Sprache aus Bild mit Python OCR erkennt")
+
 
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [Text aus Bild mit Aspose OCR extrahieren – Schritt‑für‑Schritt‑Anleitung](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Bildtext in C# mit Sprachauswahl mittels Aspose.OCR extrahieren](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Wie man AspOCR verwendet: Bild‑OCR‑Filter für .NET vorverarbeiten](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Text aus Bild mit Aspose OCR extrahieren – Schritt‑für‑Schritt‑Anleitung](/ocr/de/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Bildtext in C# mit Sprachauswahl mittels Aspose.OCR extrahieren](/ocr/de/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Wie man AspOCR verwendet: Bild‑OCR‑Filter für .NET vorverarbeiten](/ocr/de/net/ocr-optimization/preprocessing-filters-for-image/)

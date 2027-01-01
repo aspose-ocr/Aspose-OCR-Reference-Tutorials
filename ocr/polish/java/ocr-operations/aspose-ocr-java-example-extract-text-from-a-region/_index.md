@@ -35,7 +35,7 @@ Możesz się zastanawiać, dlaczego warto ograniczyć OCR do prostokąta zamiast
 
 To wszystko. Bez dodatkowych silników OCR, bez natywnych binarek, tylko czysta Java i Aspose.
 
-![Zrzut ekranu przykładu Aspose OCR Java](/images/aspose-ocr-java-example.png "Przykład Aspose OCR Java pokazujący wyodrębnianie regionu")
+
 
 ## Przykład Aspose OCR Java – Inicjalizacja silnika OCR
 

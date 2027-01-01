@@ -233,6 +233,6 @@ catch (Exception ex)
 
 以下教學涵蓋與本指南緊密相關的主題，建立在此處示範的技術之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [How to Use OCR in C# – Extract Text from Image Files](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-files/)
-- [Convert Image to Text in C# with Aspose OCR – Step‑by‑Step Guide](/ocr/english/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
-- [How to Perform OCR in C# – Extract Text and Write JSON](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-and-write-json/)
+- [How to Use OCR in C# – Extract Text from Image Files](/ocr/zh-hant/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-files/)
+- [Convert Image to Text in C# with Aspose OCR – Step‑by‑Step Guide](/ocr/zh-hant/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
+- [How to Perform OCR in C# – Extract Text and Write JSON](/ocr/zh-hant/net/text-recognition/how-to-perform-ocr-in-c-extract-text-and-write-json/)

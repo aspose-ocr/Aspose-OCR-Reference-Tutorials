@@ -214,7 +214,7 @@ Aspose OCR pracuje s image streamy, takže nejprve musíte rasterizovat každou 
 
 ## Vizualizace
 
-![jak povolit gpu pro Java OCR engine](/images/gpu-ocr.png "Diagram ukazující GPU‑akcelerovaný OCR pipeline")
+
 
 *Diagram ilustruje tok od načtení obrázku → GPU‑povolené OCR → extrakce textu.*
 

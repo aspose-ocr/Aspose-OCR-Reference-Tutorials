@@ -50,7 +50,7 @@ Proses ini dapat disederhanakan menjadi tiga langkah logis:
 
 Di bawah ini kami akan menguraikan setiap langkah, menjelaskan *mengapa* penting, dan menunjukkan kode tepat yang Anda butuhkan.
 
-![Diagram yang menggambarkan alur: JPG → mesin OCR → PDF yang dapat dicari](/images/create-searchable-pdf-flow.png "Diagram yang menunjukkan cara membuat PDF yang dapat dicari dari JPG menggunakan OCR")
+
 
 *Alt text: Diagram yang menunjukkan cara membuat PDF yang dapat dicari dari JPG menggunakan OCR.*
 

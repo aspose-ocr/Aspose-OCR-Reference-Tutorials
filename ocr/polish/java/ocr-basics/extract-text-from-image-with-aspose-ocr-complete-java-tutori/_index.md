@@ -292,6 +292,6 @@ Masz pytania dotyczące konkretnego scenariusza — może OCR na odręcznych not
 
 ## Co powinieneś nauczyć się dalej?
 
-- [Wyodrębnianie tekstu z obrazu w Javie przy użyciu Aspose.OCR tryb wykrywania obszarów](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Jak wykonać OCR tekstu obrazu z określonym językiem przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Konwersja obrazu na tekst w Javie przy użyciu Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Wyodrębnianie tekstu z obrazu w Javie przy użyciu Aspose.OCR tryb wykrywania obszarów](/ocr/pl/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Jak wykonać OCR tekstu obrazu z określonym językiem przy użyciu Aspose.OCR](/ocr/pl/java/ocr-operations/perform-ocr-language-selection/)
+- [Konwersja obrazu na tekst w Javie przy użyciu Aspose.OCR BufferedImage](/ocr/pl/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

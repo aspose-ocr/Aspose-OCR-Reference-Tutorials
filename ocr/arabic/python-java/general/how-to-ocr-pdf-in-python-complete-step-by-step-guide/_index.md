@@ -183,7 +183,7 @@ In the beginning God created the heavens and the earth. Now the earth was formle
 
 فيما يلي تصور سريع لسير العمل. نص alt مكتوب عمدًا ليتوافق مع تحسين محركات البحث.
 
-![مخطط سير عمل كيفية التعرف الضوئي على PDF يوضح تهيئة المحرك، إعداد اللغة، خيارات العرض، التعرف، واستخراج النص](/images/ocr-workflow.png)
+
 
 *المخطط غير مطلوب لتشغيل الكود، لكنه يساعد المتعلمين البصريين على رؤية موضع كل خطوة.*
 
@@ -205,6 +205,6 @@ Next, you might want to explore:
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [التعرف على نص PDF – عمليات OCR مع Aspose.OCR للـ Java](/ocr/english/java/ocr-operations/)
-- [كيفية التعرف الضوئي على نص الصورة مع اللغة باستخدام Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [كيفية التعرف الضوئي على PDF في .NET مع Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [التعرف على نص PDF – عمليات OCR مع Aspose.OCR للـ Java](/ocr/ar/java/ocr-operations/)
+- [كيفية التعرف الضوئي على نص الصورة مع اللغة باستخدام Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-language-selection/)
+- [كيفية التعرف الضوئي على PDF في .NET مع Aspose.OCR](/ocr/ar/net/text-recognition/recognize-pdf/)

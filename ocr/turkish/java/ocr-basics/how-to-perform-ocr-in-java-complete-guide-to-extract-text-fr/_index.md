@@ -66,7 +66,7 @@ Optik Karakter Tanıma (OCR), harf resimlerini gerçek, aranabilir metne dönü�
 
 Sonunda, herhangi bir projeye ekleyebileceğiniz ve anında çalıştırabileceğiniz bağımsız bir Java programına sahip olacaksınız.
 
-![how to perform OCR example](ocr-example.png "how to perform OCR in Java illustration")
+
 
 ## Adım 1 – Bir OCR Kütüphanesi Kurun ve İçe Aktarın (ocr in java)
 
@@ -233,6 +233,6 @@ Bu snippet, tek bir JPG'den bir klasör içindeki tüm taramalara ölçeklendirm
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren eksiksiz çalışan kod örnekleri sunar.
 
-- [Metin Görsellerini Çıkar – Aspose.OCR for Java ile OCR Temelleri](/ocr/english/java/ocr-basics/)
-- [Java'da Aspose.OCR BufferedImage Kullanarak Görüntüyü Metne Dönüştür](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [Aspose.OCR Kullanarak Dil ile Görüntü Metnini OCR Yapma](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Metin Görsellerini Çıkar – Aspose.OCR for Java ile OCR Temelleri](/ocr/tr/java/ocr-basics/)
+- [Java'da Aspose.OCR BufferedImage Kullanarak Görüntüyü Metne Dönüştür](/ocr/tr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Aspose.OCR Kullanarak Dil ile Görüntü Metnini OCR Yapma](/ocr/tr/java/ocr-operations/perform-ocr-language-selection/)

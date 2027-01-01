@@ -218,12 +218,12 @@ Ora puoi affermare con sicurezza di sapere come **ocr image to excel**, e hai un
 
 Hai domande su casi limite o vuoi condividere una storia di successo? Lascia un commento qui sotto—continuiamo la conversazione. Buona programmazione!  
 
-![Diagramma che mostra il flusso di lavoro OCR Image to Excel – l'immagine della tabella scansionata viene elaborata e trasformata in un file Excel](/images/ocr-image-to-excel-workflow.png){: .center alt="ocr image to excel workflow diagram"}
+
 
 ## Cosa dovresti imparare dopo?
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come estrarre una tabella da un'immagine usando Aspose.OCR per .NET](/ocr/english/net/text-recognition/recognize-table/)
-- [Come estrarre testo da un'immagine usando Aspose.OCR per .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Come estrarre testo da un'immagine preparando rettangoli in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Come estrarre una tabella da un'immagine usando Aspose.OCR per .NET](/ocr/it/net/text-recognition/recognize-table/)
+- [Come estrarre testo da un'immagine usando Aspose.OCR per .NET](/ocr/it/net/text-recognition/get-recognition-result/)
+- [Come estrarre testo da un'immagine preparando rettangoli in OCR](/ocr/it/net/ocr-optimization/prepare-rectangles/)

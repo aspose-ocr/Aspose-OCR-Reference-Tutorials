@@ -213,4 +213,4 @@ Probieren Sie den Code aus, ersetzen Sie die Beispielbilder durch Ihre eigenen u
 
 Viel Spaß beim Programmieren und möge Ihre Text‑Extraktions‑Abenteuer fehlerfrei sein! 
 
-![Beispiel für OCR‑Durchführung](/images/ocr-demo.png "Beispiel für OCR‑Durchführung")
+

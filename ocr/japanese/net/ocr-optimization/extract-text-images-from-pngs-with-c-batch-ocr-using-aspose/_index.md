@@ -178,7 +178,7 @@ class BatchExample
 
 ## ビジュアルサマリー
 
-![テキスト画像抽出例](images/ocr-batch.png){alt="テキスト画像抽出例"}
+
 
 この図はフローを示しています: **PNG ファイル → ImageStream コレクション → OcrEngine（max parallelism） → OCR 結果 → コンソール / 下流ストレージ**。
 

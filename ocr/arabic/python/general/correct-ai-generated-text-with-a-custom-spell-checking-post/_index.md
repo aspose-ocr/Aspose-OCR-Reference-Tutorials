@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-15
 description: صحّح النص المُولد بواسطة الذكاء الاصطناعي فورًا باستخدام تدقيق إملائي
   في بايثون. تعلّم معالجًا لاحقًا قابلًا لإعادة الاستخدام ينظف مخرجات نموذج اللغة
   الكبيرة.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -221,4 +221,4 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-language-selection/)

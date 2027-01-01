@@ -37,7 +37,7 @@ url: /th/python/general/perform-ocr-on-image-convert-handwritten-image-to-text/
 
 แค่นั้นเอง ไม่ต้องใช้บริการภายนอก ไม่ต้องมี API key เพียงแค่เอนจินในเครื่องที่สามารถ **perform OCR on image** ข้อมูลได้  
 
-![ภาพหน้าจอการทำ OCR บนรูปภาพ](example.png)
+
 
 *ข้อความแทนภาพ: ภาพหน้าจอการทำ OCR บนรูปภาพที่แสดงตัวแก้ไขโค้ดพร้อมสคริปต์ OCR.*  
 

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Bezplatné AI zdroje vás provedou extrakcí textu z obrázku pomocí OCR
   enginu v Pythonu. Naučte se načíst OCR obrázku, provést post‑processing a vyčistit
   OCR.
-draft: false
 keywords:
 - free ai resources
 - extract text image
@@ -285,5 +285,5 @@ Co dál? Zkuste nahradit stub AI skutečným modelem TensorFlow Lite, experiment
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak extrahovat text z obrázku z URL pomocí Aspose.OCR pro Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Jak extrahovat text z obrázku z URL pomocí Aspose.OCR pro Java](/ocr/cs/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/cs/net/ocr-configuration/ocr-operation-with-language-selection/)

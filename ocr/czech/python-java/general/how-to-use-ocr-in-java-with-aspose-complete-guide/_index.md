@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Naučte se, jak používat OCR v Javě s Aspose. Tento krok‑za‑krokem průvodce
   zahrnuje automatické vyrovnání obrázků, automatickou detekci jazyka a snadné získání
   textu z obrázku.
-draft: false
 keywords:
 - how to use OCR
 - auto language detection
@@ -262,12 +262,12 @@ Máte otázky nebo chcete sdílet výsledky? Zanechte komentář níže nebo mě
 
 ---
 
-![Jak používat OCR v Javě příklad](/images/ocr-java-example.png "Jak používat OCR v Javě – ukázkový screenshot Aspose")
+
 
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak OCR text z obrázku s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extrahovat text z obrázku v Javě s Aspose.OCR Detekce oblastí](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Jak používat OCR – pokročilé techniky s Aspose.OCR pro Javu](/ocr/english/java/advanced-ocr-techniques/)
+- [Jak OCR text z obrázku s jazykem pomocí Aspose.OCR](/ocr/cs/java/ocr-operations/perform-ocr-language-selection/)
+- [Extrahovat text z obrázku v Javě s Aspose.OCR Detekce oblastí](/ocr/cs/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Jak používat OCR – pokročilé techniky s Aspose.OCR pro Javu](/ocr/cs/java/advanced-ocr-techniques/)

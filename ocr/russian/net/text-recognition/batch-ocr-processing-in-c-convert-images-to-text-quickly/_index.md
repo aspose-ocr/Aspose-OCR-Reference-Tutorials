@@ -287,6 +287,6 @@ connection.Execute(
 
 Следующие руководства охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Извлечение текста из изображений с помощью операции OCR по папкам](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Как пакетно выполнять OCR изображений со списком в Aspose.OCR для .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Как извлекать текст из ZIP‑архивов с помощью Aspose.OCR для .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [Извлечение текста из изображений с помощью операции OCR по папкам](/ocr/ru/net/ocr-configuration/ocr-operation-with-folder/)
+- [Как пакетно выполнять OCR изображений со списком в Aspose.OCR для .NET](/ocr/ru/net/ocr-configuration/ocr-operation-with-list/)
+- [Как извлекать текст из ZIP‑архивов с помощью Aspose.OCR для .NET](/ocr/ru/net/ocr-configuration/ocr-operation-with-archive/)

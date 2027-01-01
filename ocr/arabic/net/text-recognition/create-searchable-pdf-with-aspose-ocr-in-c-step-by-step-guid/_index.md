@@ -252,6 +252,6 @@ Searchable PDF created at: C:\Docs\contract_searchable.pdf
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إجراء OCR لملف PDF في .NET باستخدام Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [تحويل الصور إلى PDF C# – حفظ نتيجة OCR متعددة الصفحات](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [كيفية عمل OCR لملف PDF في .NET باستخدام Aspose.OCR](/ocr/spanish/net/text-recognition/recognize-pdf/)
+- [كيفية إجراء OCR لملف PDF في .NET باستخدام Aspose.OCR](/ocr/ar/net/text-recognition/recognize-pdf/)
+- [تحويل الصور إلى PDF C# – حفظ نتيجة OCR متعددة الصفحات](/ocr/ar/net/ocr-optimization/save-multipage-result-as-document/)
+- [كيفية عمل OCR لملف PDF في .NET باستخدام Aspose.OCR](/ocr/ar/net/text-recognition/recognize-pdf/)

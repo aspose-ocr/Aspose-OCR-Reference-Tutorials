@@ -252,12 +252,12 @@ python ocr_pdf.py > extracted_text.txt
 
 Έχετε ερωτήσεις σχετικά με τη διαχείριση κρυπτογραφημένων PDF ή την ενσωμάτωση με αποθήκευση στο cloud; Αφήστε ένα σχόλιο παρακάτω—καλή κωδικοποίηση! 
 
-![Διάγραμμα που δείχνει τη ροή εργασίας OCR PDF – πώς να κάνετε OCR PDF, φόρτωση PDF από ροή, αναγνώριση σελίδων, και εξαγωγή κειμένου](ocr-pdf-workflow.png "how to OCR PDF workflow diagram")
+
 
 ## Τι Θα Μάθετε Στη Σειρά;
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να κάνετε OCR PDF σε .NET με Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Πώς να Εξάγετε Κείμενο από Εικόνα Χρησιμοποιώντας Aspose.OCR για .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Πώς να Εξάγετε Κείμενο από Αρχεία ZIP Χρησιμοποιώντας Aspose.OCR για .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [Πώς να κάνετε OCR PDF σε .NET με Aspose.OCR](/ocr/el/net/text-recognition/recognize-pdf/)
+- [Πώς να Εξάγετε Κείμενο από Εικόνα Χρησιμοποιώντας Aspose.OCR για .NET](/ocr/el/net/text-recognition/get-recognition-result/)
+- [Πώς να Εξάγετε Κείμενο από Αρχεία ZIP Χρησιμοποιώντας Aspose.OCR για .NET](/ocr/el/net/ocr-configuration/ocr-operation-with-archive/)

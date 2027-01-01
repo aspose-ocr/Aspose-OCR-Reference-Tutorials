@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Python ile aranabilir PDF oluşturun. Tarama yapılan bir PNG'yi OCR'lamak,
   taranmış görüntü PDF'sini dönüştürmek ve dakikalar içinde aranabilir bir PDF elde
   etmeyi öğrenin.
-draft: false
 keywords:
 - create searchable pdf
 - convert scanned image pdf
@@ -268,6 +268,6 @@ Bir şey görmelisiniz
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Nasıl .NET'te Aspose.OCR ile PDF OCR yapılır](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Görüntüleri PDF'ye Dönüştür C# – Çok Sayfalı OCR Sonucunu Kaydet](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [Aspose.OCR for Java'da PDF Belgelerini OCR ile Tanıma](/ocr/hongkong/java/ocr-operations/recognize-pdf/)
+- [Nasıl .NET'te Aspose.OCR ile PDF OCR yapılır](/ocr/tr/net/text-recognition/recognize-pdf/)
+- [Görüntüleri PDF'ye Dönüştür C# – Çok Sayfalı OCR Sonucunu Kaydet](/ocr/tr/net/ocr-optimization/save-multipage-result-as-document/)
+- [Aspose.OCR for Java'da PDF Belgelerini OCR ile Tanıma](/ocr/tr/java/ocr-operations/recognize-pdf/)

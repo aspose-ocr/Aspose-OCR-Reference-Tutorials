@@ -72,7 +72,7 @@ W tym samouczku przeprowadzimy praktyczne rozwiązanie, które nie tylko pokazuj
 
 To wszystko. Bez ciężkich frameworków, bez zewnętrznych usług, tylko czysta Java i Aspose.
 
-![przykład włączenia OCR](/images/ocr-example.png "Ilustracja pokazująca, jak włączyć OCR w Javie")  
+  
 [przykład włączenia OCR](/images/ocr-example.png "Ilustracja pokazująca, jak włączyć OCR w Javie")
 
 ## Klasa AsposeOCR

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Εξαγωγή κειμένου από εικόνα χρησιμοποιώντας Python OCR. Μάθετε πώς να
   φορτώνετε εικόνα για OCR, να διαβάζετε κείμενο από περιοχή και να εξάγετε κείμενο
   από τιμολόγιο με λίγες γραμμές κώδικα.
-draft: false
 keywords:
 - extract text from image
 - read text from region
@@ -54,7 +54,7 @@ url: /el/python-java/general/extract-text-from-image-read-text-from-region-using
 
 ---
 
-![Εξαγωγή κειμένου από εικόνα παράδειγμα](extract-text-from-image.png "Εξαγωγή κειμένου από εικόνα – επίδειξη OCR βάσει περιοχής")
+
 
 *Η παραπάνω εικόνα δείχνει την περιοχή (κόκκινο ορθογώνιο) που θα στοχεύσουμε για **εξαγωγή κειμένου από εικόνα**.*
 
@@ -253,5 +253,5 @@ for name, rect in fields.items():
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετα χαρακτηριστικά API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/el/net/ocr-optimization/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/el/net/ocr-optimization/prepare-rectangles/)

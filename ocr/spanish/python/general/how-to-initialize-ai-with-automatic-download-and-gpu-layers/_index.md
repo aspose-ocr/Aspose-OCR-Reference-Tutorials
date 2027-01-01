@@ -252,6 +252,6 @@ Cada uno de estos temas se basa en los conceptos de configuración cubiertos aqu
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Lista de modelos de aprendizaje automático con Python – Guía rápida](/ocr/indonesian/python/general/list-machine-learning-models-with-python-quick-guide/)
-- [Cómo enderezar una imagen – Guía OCR acelerada con GPU](/ocr/english/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/)
-- [Cómo establecer el recuento de hilos para mejorar la precisión OCR en .NET](/ocr/english/net/ocr-settings/set-threads-count/)
+- Lista de modelos de aprendizaje automático con Python – Guía rápida
+- [Cómo enderezar una imagen – Guía OCR acelerada con GPU](/ocr/es/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/)
+- [Cómo establecer el recuento de hilos para mejorar la precisión OCR en .NET](/ocr/es/net/ocr-settings/set-threads-count/)

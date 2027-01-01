@@ -103,7 +103,7 @@ Aspose OCR suporta **mais de 50 formatos de imagem de entrada** (PNG, JPEG, TIFF
 
 É isso. Sem frameworks extras, sem dependências nativas pesadas.
 
-![Extrair texto de imagem exemplo Java](extract-text-from-image-java.png "extrair texto de imagem exemplo java")
+
 
 Veja a imagem de exemplo: [Extrair texto de imagem exemplo Java](extract-text-from-image-java.png "extrair texto de imagem exemplo java")
 

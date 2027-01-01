@@ -49,7 +49,7 @@ Không có dịch vụ bên ngoài, không sao chép‑dán thủ công—chỉ 
 
 Nếu bạn thiếu bất kỳ mục nào, hãy tạm dừng và cài đặt chúng; phần còn lại của hướng dẫn giả định chúng đã sẵn sàng.
 
-![How to batch OCR example](/images/how-to-batch-ocr.png "how to batch ocr diagram")
+
 
 ## Bước 1: Cài đặt Gói NuGet Aspose.OCR
 

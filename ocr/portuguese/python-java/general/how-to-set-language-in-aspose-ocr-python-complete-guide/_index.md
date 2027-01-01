@@ -158,7 +158,7 @@ Essas dicas mantêm seu pipeline de OCR robusto, mesmo quando a entrada não est
 
 ## Referência Visual
 
-![como definir o idioma no exemplo Aspose OCR](image.png "Captura de tela mostrando a atribuição da propriedade de idioma no exemplo Aspose OCR Python")
+
 
 *Texto alternativo:* **como definir o idioma** captura de tela ilustrando a atribuição da propriedade de idioma em um IDE Python.
 

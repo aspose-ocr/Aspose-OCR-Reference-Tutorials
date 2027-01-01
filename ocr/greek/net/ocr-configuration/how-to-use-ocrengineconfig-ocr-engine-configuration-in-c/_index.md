@@ -219,6 +219,6 @@ var configs = new Dictionary<Language, OcrEngineConfig>
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση των δικών σας έργων.
 
-- [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [How to Extract OCR – OCR Configuration](/ocr/el/net/ocr-configuration/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/el/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/el/net/ocr-settings/set-threshold-value/)

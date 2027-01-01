@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Pythonで画像を前処理し、OCRの精度を向上させましょう。画像ファイルからテキストを抽出する方法、PNGからテキストを認識する方法、そして結果を高めるコツを学びます。
-draft: false
 keywords:
 - improve OCR accuracy
 - preprocess image for OCR
@@ -58,7 +58,7 @@ OCR SDK 以外の外部ライブラリは不要ですが、Python 3.8 以上�
 
 ---
 
-![Diagram showing steps to improve OCR accuracy in Python](image.png "Improve OCR accuracy workflow")
+
 
 *Alt text: OCR精度向上ワークフロー図（前処理と認識のステップを示す）*
 
@@ -240,5 +240,5 @@ if __name__ == "__main__":
 
 ## 次に学ぶべきこと
 
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/ja/net/ocr-optimization/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/ja/net/ocr-optimization/prepare-rectangles/)

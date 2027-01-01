@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Python OCR öğreticisi, görüntü metnini tanıma, yüksek çözünürlüklü OCR
   gerçekleştirme ve GPU hızlandırmalı OCR kullanarak İspanyolca metin çıkarma yöntemlerini
   gösterir.
-draft: false
 keywords:
 - python ocr tutorial
 - recognize image text
@@ -285,5 +285,5 @@ print(final_text)
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [How to Recognize Page Rectangles for OCR Text Recognition in Aspose.OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/tr/java/ocr-operations/perform-ocr-language-selection/)
+- [How to Recognize Page Rectangles for OCR Text Recognition in Aspose.OCR](/ocr/tr/net/ocr-optimization/prepare-rectangles/)

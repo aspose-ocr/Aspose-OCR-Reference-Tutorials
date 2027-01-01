@@ -107,7 +107,7 @@ Total: $1,234.56
 
 A pontos tartalom a betáplált képtől függ, de egy szépen formázott szövegrészletet kell látnod, nem értelmetlen karaktereket.
 
-![Diagram showing the OCR pipeline – run OCR on image, preprocess, load, recognize](/images/ocr-pipeline.png "run OCR on image pipeline diagram")
+
 
 ### Miért fontos minden lépés
 

@@ -42,7 +42,7 @@ A útmutató végére egy futtatható C# konzolalkalmazással fogsz rendelkezni,
 
 Ennyi—semmi más. Kezdjünk bele.
 
-![Aspose OCR használatának példája](/images/how-to-use-aspose-ocr.png "Aspose OCR használatának példája")
+
 
 ## 1. lépés: Az Aspose.OCR NuGet csomag telepítése
 

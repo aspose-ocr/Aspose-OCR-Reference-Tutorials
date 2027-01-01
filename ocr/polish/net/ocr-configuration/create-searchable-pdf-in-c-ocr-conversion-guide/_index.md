@@ -47,7 +47,7 @@ Jeśli zastanawiasz się, *dlaczego warto mieć przeszukiwalny PDF*, pomyśl o t
 
 ---
 
-![Przykład tworzenia przeszukiwalnego PDF](image.png "Zrzut ekranu pokazujący przeszukiwalny PDF utworzony przy użyciu Aspose OCR")
+
 
 ## Krok 1 – Zainstaluj Aspose OCR dla .NET  
 

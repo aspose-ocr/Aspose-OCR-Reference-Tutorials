@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: 무료 AI 리소스가 OCR 엔진 파이썬 코드를 사용해 이미지에서 텍스트를 추출하는 과정을 안내합니다. 이미지 OCR 로드,
   후처리 및 OCR 정리 방법을 배워보세요.
-draft: false
 keywords:
 - free ai resources
 - extract text image
@@ -295,5 +295,5 @@ Hello World On 2026
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하여 밀접하게 관련된 주제를 다룹니다. 각 리소스는 완전한 코드 예시와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose.OCR for Java를 사용해 URL에서 이미지 텍스트 추출하는 방법](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [Aspose.OCR을 사용한 C# 이미지 텍스트 추출 (언어 선택 포함)](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose.OCR for Java를 사용해 URL에서 이미지 텍스트 추출하는 방법](/ocr/ko/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Aspose.OCR을 사용한 C# 이미지 텍스트 추출 (언어 선택 포함)](/ocr/ko/net/ocr-configuration/ocr-operation-with-language-selection/)

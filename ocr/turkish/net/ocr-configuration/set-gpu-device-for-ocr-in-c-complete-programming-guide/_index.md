@@ -215,4 +215,4 @@ Bir sonraki adıma hazır mısınız? Şunları deneyin:
 
 Herhangi bir sorunla karşılaşırsanız yorum bırakmaktan çekinmeyin, iyi kodlamalar!
 
-![Diagram showing how to set GPU device for OCR processing](set-gpu-device.png "set GPU device")
+

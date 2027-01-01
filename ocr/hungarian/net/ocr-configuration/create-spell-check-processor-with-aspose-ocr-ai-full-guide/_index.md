@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Készítsen helyesírás-ellenőrző feldolgozót az Aspose OCR AI segítségével.
   Tanulja meg a modell konfigurálását, a post‑processzor futtatását és a javított
   szöveg lekérését percek alatt.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -301,6 +301,6 @@ Ha a modellnek le kell töltenie, egy rövid naplóbejegyzést látsz, például
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutató technikáira épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy további API funkciókat saját projektjeidben is könnyedén alkalmazhass.
 
-- [OCR pontosságának javítása helyesírás-ellenőrzéssel képeken](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
-- [Képszöveg kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Hogyan nyerjünk ki szöveget képből az Aspose.OCR for .NET használatával](/ocr/english/net/text-recognition/get-recognition-result/)
+- [OCR pontosságának javítása helyesírás-ellenőrzéssel képeken](/ocr/hu/net/ocr-optimization/result-correction-with-spell-checking/)
+- [Képszöveg kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Hogyan nyerjünk ki szöveget képből az Aspose.OCR for .NET használatával](/ocr/hu/net/text-recognition/get-recognition-result/)

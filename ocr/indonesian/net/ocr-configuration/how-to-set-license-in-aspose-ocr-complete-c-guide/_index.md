@@ -39,7 +39,7 @@ Pernah mencoba menjalankan pekerjaan OCR hanya untuk melihat banner “Evaluatio
 
 Tidak diperlukan pustaka pihak ketiga tambahan; semuanya berada di dalam paket Aspose.
 
-![Ilustrasi cara mengatur lisensi](image.png "Cara mengatur lisensi")
+
 
 ## Langkah 1: Instal Paket NuGet Aspose.OCR
 

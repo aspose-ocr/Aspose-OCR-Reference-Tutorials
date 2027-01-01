@@ -141,7 +141,7 @@ Nếu kết quả chứa các ký tự lạ, hãy kiểm tra lại rằng bạn 
 
 Nếu bạn muốn một sơ đồ nhanh về luồng, xem hình ảnh dưới đây.
 
-![Improve OCR accuracy flow diagram](/images/ocr-accuracy-flow.png "Diagram showing steps to improve OCR accuracy")
+
 
 ## Mẹo nâng cao để **cải thiện độ chính xác OCR** hơn nữa
 

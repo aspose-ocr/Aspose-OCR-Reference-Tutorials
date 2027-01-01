@@ -46,7 +46,7 @@ url: /zh-hant/net/text-recognition/perform-ocr-on-image-and-convert-to-epub-full
 
 如果已備妥上述項目，端上一杯咖啡，我們開始吧。
 
-![執行 OCR、擷取文字並產生 EPUB 檔案的工作流程圖](perform-ocr-on-image-workflow.png "執行 OCR 工作流程")
+
 
 ## 第一步：載入圖像以供 OCR
 

@@ -252,6 +252,6 @@ Cobalah, sesuaikan pengaturan bahasa, dan saksikan dokumen hasil pemindaian Anda
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara OCR PDF di .NET dengan Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Konversi Gambar ke PDF C# – Simpan Hasil OCR Multi‑halaman](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/spanish/net/text-recognition/recognize-pdf/)
+- [Cara OCR PDF di .NET dengan Aspose.OCR](/ocr/id/net/text-recognition/recognize-pdf/)
+- [Konversi Gambar ke PDF C# – Simpan Hasil OCR Multi‑halaman](/ocr/id/net/ocr-optimization/save-multipage-result-as-document/)
+- [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/id/net/text-recognition/recognize-pdf/)

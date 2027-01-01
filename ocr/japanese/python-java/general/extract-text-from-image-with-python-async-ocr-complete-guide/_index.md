@@ -38,7 +38,7 @@ Here's the thing—most developers reach for a synchronous library, then stare a
 
 ---
 
-![画像からテキストを抽出するワークフロー](workflow.png){: .align-center alt="画像からテキストを抽出するワークフロー"}
+
 
 ## 画像からテキスト抽出 – Async OCR の概要
 

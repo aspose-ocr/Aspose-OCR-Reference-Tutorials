@@ -205,4 +205,4 @@ ePub created successfully at: C:\MyBooks\book.epub
 
 هل أنت مستعد للتحدي التالي؟ جرّب إضافة اكتشاف لغة OCR، أو دمج هذا التدفق في واجهة ويب API بحيث يمكن للمستخدمين رفع الصور والحصول على ملفات ePub فورًا. برمجة سعيدة، واستمتع بتحويل تلك المسحات القديمة إلى كتب رقمية أنيقة!
 
-![how to use aspose OCR to create an ePub file](/images/aspose-ocr-epub.png)
+

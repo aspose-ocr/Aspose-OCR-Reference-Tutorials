@@ -96,7 +96,7 @@ url: /ko/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-g
 
 외부 문서는 필요하지 않습니다—코드를 복사‑붙여넣기하고 몇 가지 모범 사례 팁만 있으면 됩니다.
 
-![How to check OCR language support diagram](image.png "Diagram showing how to check OCR language support in a C# console app")
+
 [How to check OCR language support diagram](image.png "Diagram showing how to check OCR language support in a C# console app")
 
 ## 빠른 답변

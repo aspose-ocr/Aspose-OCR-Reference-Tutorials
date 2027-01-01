@@ -195,6 +195,6 @@ ai.free_resources()
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом гайде. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающие вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extract Text from Images Using Aspose.OCR – Allowed Characters](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
-- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/ru/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text from Images Using Aspose.OCR – Allowed Characters](/ocr/ru/java/advanced-ocr-techniques/specify-allowed-characters/)
+- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/ru/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

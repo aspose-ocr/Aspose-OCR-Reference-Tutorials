@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: 使用 Python、OCR 和 AI 将图像转换为表格。学习如何从图像中提取表格、提升 OCR 准确率，并快速获得结构化结果。
-draft: false
 keywords:
 - convert image to table
 - extract table from image

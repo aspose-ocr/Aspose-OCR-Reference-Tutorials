@@ -193,4 +193,4 @@ Ready for the next challenge? Try combining this with **extract text from PNG** 
 
 If you hit a snag or have a clever optimization to share, drop a comment below. Happy coding!  
 
-![how to ocr arabic example](arabic-ocr-example.png){alt="how to ocr arabic example"}
+

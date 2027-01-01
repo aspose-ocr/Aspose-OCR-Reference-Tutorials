@@ -235,6 +235,6 @@ Belirli bir makbuz formatı hakkında sorularınız mı var ya da çok sayfalı 
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayalı olarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Resimden Metin Çıkarma – Aspose OCR ile Adım‑Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [OCR’da Dikdörtgen Hazırlayarak Resimden Metin Çıkarma](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Resimden Metin Çıkarma – .NET için Aspose.OCR ile OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
+- [Resimden Metin Çıkarma – Aspose OCR ile Adım‑Adım Kılavuz](/ocr/tr/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [OCR’da Dikdörtgen Hazırlayarak Resimden Metin Çıkarma](/ocr/tr/net/ocr-optimization/prepare-rectangles/)
+- [Resimden Metin Çıkarma – .NET için Aspose.OCR ile OCR Optimizasyonu](/ocr/tr/net/ocr-optimization/)

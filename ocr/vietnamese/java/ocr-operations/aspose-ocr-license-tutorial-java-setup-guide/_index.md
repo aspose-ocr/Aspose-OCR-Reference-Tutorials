@@ -200,6 +200,6 @@ Chúc lập trình vui vẻ, và tận hưởng toàn bộ sức mạnh của As
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Set Aspose OCR License and Verify It in Java](/ocr/english/java/ocr-basics/set-license/)
-- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [How to extract text from tiff with Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-tiff/)
+- [How to Set Aspose OCR License and Verify It in Java](/ocr/vi/java/ocr-basics/set-license/)
+- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/vi/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [How to extract text from tiff with Aspose.OCR for Java](/ocr/vi/java/ocr-operations/recognize-tiff/)

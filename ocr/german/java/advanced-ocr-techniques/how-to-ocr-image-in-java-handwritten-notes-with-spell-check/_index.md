@@ -315,7 +315,7 @@ Haben Sie Fragen zu einem speziellen Randfall oder möchten Sie teilen, wie Sie 
 
 ---
 
-![Beispiel für OCR von handschriftlichen Notizen](/images/ocr-handwritten-example.png "wie man ein Bild von handschriftlichen Notizen OCR")
+
 
 **Zuletzt aktualisiert:** 2026-09-28  
 **Getestet mit:** Aspose OCR for Java 24.11  

@@ -203,7 +203,7 @@ class SpellCheckDemo
 
 ## Visueel overzicht (Afbeeldings‑alt‑tekst)
 
-![Diagram dat de stroom toont om OCR op afbeelding uit te voeren, tekst uit afbeelding te extraheren en vervolgens spelfouten met spellingsuggesties te detecteren](perform-ocr-on-image-flow.png)
+
 
 *Het diagram hierboven illustreert de end‑to‑end‑pipeline: afbeelding → OCR‑engine → ruwe tekst → spell‑checker → suggesties.*
 
@@ -229,6 +229,6 @@ Als je tegen problemen aanloopt of ideeën hebt voor uitbreidingen, laat dan een
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Extract Text from Image Using Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/nl/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extract Text from Image Using Aspose.OCR .NET](/ocr/nl/net/image-and-drawing-recognition/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/nl/net/ocr-optimization/)

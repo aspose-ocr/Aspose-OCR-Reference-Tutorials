@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Förbehandla bild för OCR och känna igen text från skannat dokument med
   Python. Steg‑för‑steg‑handledning med fullständig kod.
-draft: false
 keywords:
 - preprocess image for OCR
 - recognize text from scanned document
@@ -257,5 +257,5 @@ Happy coding, and may your OCR always be crisp!
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Extrahera text från bild – OCR‑optimering med Aspose.OCR för .NET](/ocr/english/net/ocr-optimization/)
-- [Hur man använder AspOCR: Förbehandla bild‑OCR‑filter för .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Extrahera text från bild – OCR‑optimering med Aspose.OCR för .NET](/ocr/sv/net/ocr-optimization/)
+- [Hur man använder AspOCR: Förbehandla bild‑OCR‑filter för .NET](/ocr/sv/net/ocr-optimization/preprocessing-filters-for-image/)

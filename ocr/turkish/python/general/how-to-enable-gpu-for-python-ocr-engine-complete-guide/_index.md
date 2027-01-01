@@ -235,7 +235,7 @@ engine.load_image(downscaled_path)
 
 ## Görsel Özet
 
-![GPU OCR'yi etkinleştirme ekran görüntüsü](how_to_enable_gpu_ocr.png "python ocr motoru için gpu'yu nasıl etkinleştirilir")
+
 
 *Şema, görüntü yüklemeden → GPU‑destekli OCR → metin çıktısına kadar akışı gösterir.*
 
@@ -270,6 +270,6 @@ The following tutorials cover closely related topics that build on the technique
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Metin Görüntülerini Çıkarma – Aspose.OCR ile Java için OCR Temelleri](/ocr/english/java/ocr-basics/)
-- [Görüntüyü Metne Dönüştür – URL'den Görüntü Üzerinde OCR Gerçekleştirme](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/tr/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Metin Görüntülerini Çıkarma – Aspose.OCR ile Java için OCR Temelleri](/ocr/tr/java/ocr-basics/)
+- [Görüntüyü Metne Dönüştür – URL'den Görüntü Üzerinde OCR Gerçekleştirme](/ocr/tr/net/ocr-optimization/perform-ocr-on-image-from-url/)

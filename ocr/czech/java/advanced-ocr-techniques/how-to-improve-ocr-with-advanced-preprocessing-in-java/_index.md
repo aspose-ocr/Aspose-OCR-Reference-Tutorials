@@ -194,6 +194,6 @@ Probrali jsme kompletní odpověď na **jak zlepšit OCR** v Javě povolením de
 
 Máte další otázky ohledně OCR triků nebo potřebujete pomoc s integrací do větší aplikace? Zanechte komentář níže a šťastné programování!  
 
-![Jak zlepšit OCR předzpracování](/images/ocr-preprocess-example.png "jak zlepšit ocr")
+
 
 ---

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-03
 description: Μάθημα Python OCR που δείχνει πώς να φορτώνετε αρχεία εικόνας PNG, να
   αναγνωρίζετε κείμενο από την εικόνα και δωρεάν πόρους AI για ομαδική επεξεργασία
   OCR.
-draft: false
 keywords:
 - python ocr tutorial
 - batch ocr processing

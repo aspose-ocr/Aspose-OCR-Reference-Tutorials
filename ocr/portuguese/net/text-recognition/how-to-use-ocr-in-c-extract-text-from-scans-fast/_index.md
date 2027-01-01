@@ -52,7 +52,7 @@ Em alto nível o programa faz três coisas:
 
 É isso. O código é deliberadamente pequeno, mas demonstra boas práticas como seleção explícita de idioma, descarte adequado de recursos e tratamento de erros para os casos de borda mais comuns.
 
-![Exemplo de como usar OCR em C#](/images/how-to-use-ocr-csharp.png "Ilustração de como usar OCR em C# para extrair texto de scans")
+
 
 ## Etapa 1: Inicializar o Motor OCR (Como Usar OCR)
 

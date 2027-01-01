@@ -46,7 +46,7 @@ Cubrirémos todo lo que podrías preguntarte: por qué deberías cargar el idiom
 
 No se requieren otras herramientas de terceros; Aspose se encarga de todo, desde la decodificación de la imagen hasta la gestión del modelo de idioma.
 
-![ejemplo de reconocimiento de texto de imagen](/images/recognize-image-text-arabic-receipt.png "Diagrama que muestra el reconocimiento de texto de imagen de un recibo en árabe")
+
 
 ## Paso 1: Configurar el proyecto e instalar Aspose OCR
 

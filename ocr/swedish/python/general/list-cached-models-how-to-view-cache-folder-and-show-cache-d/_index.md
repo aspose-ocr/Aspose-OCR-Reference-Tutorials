@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: Lär dig hur du listar cachade modeller och snabbt visar cachekatalogen
   på din maskin. Inkluderar steg för att visa cachemappen och hantera lokal lagring
   av AI-modeller.
-draft: false
 keywords:
 - list cached models
 - show cache directory

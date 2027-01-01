@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-03-28
 description: 對圖片執行光學字符辨識，取得帶有邊框座標的乾淨文字。學習如何提取 OCR、清理 OCR，並一步一步顯示結果。
-draft: false
 keywords:
 - perform OCR on image
 - how to extract OCR

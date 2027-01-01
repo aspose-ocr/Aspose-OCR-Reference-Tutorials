@@ -95,7 +95,7 @@ url: /el/python-java/general/preprocess-image-for-ocr-step-by-step-python-guide/
 
 Παρακάτω είναι η καρδιά του tutorial—μια βήμα‑βήμα ανάλυση του κώδικα που θα χρειαστείτε. Κάθε ενότητα εξηγεί **τι** κάνουμε *και* **γιατί** το κάνουμε, ώστε να μπορείτε να προσαρμόσετε την αλυσίδα αργότερα χωρίς εικασίες.
 
-![preprocess image for OCR example](ocr-preprocess.png){alt="προεπεξεργασία εικόνας για OCR"}
+
 
 ### Βήμα 1 – Initialise the OCR Engine and Load Your Source Image
 
@@ -245,5 +245,5 @@ if __name__ == "__main__":
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Πώς να Χρησιμοποιήσετε AspOCR: Φίλτρα Προεπεξεργασίας Εικόνας OCR για .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Εξαγωγή Κειμένου από Εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/english/net/ocr-optimization/)
+- [Πώς να Χρησιμοποιήσετε AspOCR: Φίλτρα Προεπεξεργασίας Εικόνας OCR για .NET](/ocr/el/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Εξαγωγή Κειμένου από Εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/el/net/ocr-optimization/)

@@ -186,6 +186,6 @@ Te rozszerzenia opierają się na tych samych podstawowych koncepcjach omówiony
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Przykład OCR w Javie – Ładowanie obrazu i rozpoznawanie tekstu z Aspose](/ocr/english/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/)
-- [Wsadowkie OCR obrazów w Javie – Szybkie wyodrębnianie tekstu z plików PNG](/ocr/english/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-- [Wyodrębnianie tekstu z obrazu w Javie przy użyciu Aspose OCR – przewodnik](/ocr/english/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)
+- [Przykład OCR w Javie – Ładowanie obrazu i rozpoznawanie tekstu z Aspose](/ocr/pl/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/)
+- [Wsadowkie OCR obrazów w Javie – Szybkie wyodrębnianie tekstu z plików PNG](/ocr/pl/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
+- [Wyodrębnianie tekstu z obrazu w Javie przy użyciu Aspose OCR – przewodnik](/ocr/pl/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)

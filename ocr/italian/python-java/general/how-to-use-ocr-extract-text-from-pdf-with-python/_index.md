@@ -218,6 +218,6 @@ Qual è il prossimo passo? Prova a inviare il testo estratto in una pipeline di 
 
 Buon coding, e che i tuoi PDF siano sempre ricercabili! 
 
-![come usare OCR esempio](/images/ocr_workflow.png "come usare OCR")
+
 
 ---

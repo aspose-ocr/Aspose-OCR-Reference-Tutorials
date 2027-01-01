@@ -41,7 +41,7 @@ Pas d’abonnement payant, pas de frais cachés—juste des ressources IA gratui
 
 ---
 
-![Illustration des ressources IA gratuites montrant un ordinateur portable traitant une image PNG](/images/free-ai-resources.png "Ressources IA gratuites")
+
 
 ## Ressources IA gratuites : utilisation d’Aspose OCR Python
 

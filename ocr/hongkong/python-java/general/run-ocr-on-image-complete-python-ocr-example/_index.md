@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: 使用 Python 快速執行影像 OCR。學習如何從 PNG 識別文字、載入影像進行 OCR，並在一步一步的指南中從影像中提取詞彙。
-draft: false
 keywords:
 - run OCR on image
 - recognize text from png
@@ -36,7 +36,7 @@ url: /zh-hant/python-java/general/run-ocr-on-image-complete-python-ocr-example/
 
 就這樣。沒有大型相依套件、沒有外部服務，純粹使用 Python。
 
-![run OCR on image example showing a scanned invoice](/images/run-ocr-on-image.png)
+
 
 *Alt text: 執行影像 OCR 範例 – 正在處理的掃描發票*
 

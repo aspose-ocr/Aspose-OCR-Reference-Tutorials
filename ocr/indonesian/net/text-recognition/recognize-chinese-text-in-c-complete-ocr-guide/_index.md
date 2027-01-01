@@ -43,7 +43,7 @@ Dalam panduan ini kami akan membahas seluruh proses: mulai dari menginstal SDK h
 
 ---
 
-![contoh mengenali teks Cina](/images/ocr-chinese.png "Contoh mengenali teks Cina dari sebuah JPG")
+
 
 *Teks alt gambar: “mengenali teks Cina dari sebuah JPEG menggunakan Aspose.OCR”*
 

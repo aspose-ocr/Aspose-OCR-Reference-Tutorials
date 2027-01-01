@@ -252,7 +252,7 @@ Nu har du en bestående fil som du kan skicka till andra tjänster.
 
 ## Visuell sammanfattning
 
-![convert image to json example](convert-image-to-json.png "convert image to json example")
+
 
 *Skärmbilden visar konsolutdata av JSON‑payloaden efter att demon har körts.*
 

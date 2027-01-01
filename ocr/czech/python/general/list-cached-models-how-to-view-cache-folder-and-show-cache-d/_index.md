@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: Naučte se, jak vypsat uložené modely v mezipaměti a rychle zobrazit adresář
   mezipaměti ve vašem počítači. Obsahuje kroky k prohlížení složky mezipaměti a správě
   místního úložiště AI modelů.
-draft: false
 keywords:
 - list cached models
 - show cache directory

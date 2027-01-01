@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: OCR‑rutavgränsningshandledning i Java visar hur man extraherar text från
   en bild, läser text från en bild och får OCR‑tillförlitlighetspoäng för JPG‑filer.
-draft: false
 keywords:
 - ocr bounding box
 - extract text from image
@@ -59,7 +59,7 @@ Om du saknar biblioteket, lägg bara till detta Maven‑beroende:
 
 Nu kör vi igång.
 
-![OCR‑ram exempel](ocr-bounding-box.png "OCR‑ram exempel")
+
 
 ## OCR‑ram: Konfigurera motorn
 
@@ -183,6 +183,6 @@ public class OcrBoundingBoxDemo {
 
 Följande handledningar täcker närliggande ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Extrahera text från bild Java med Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Extrahera textbilder – OCR‑grunder med Aspose.OCR för Java](/ocr/english/java/ocr-basics/)
-- [Hur man OCR‑läser bildtext med språk med Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Extrahera text från bild Java med Aspose.OCR Detect Areas Mode](/ocr/sv/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Extrahera textbilder – OCR‑grunder med Aspose.OCR för Java](/ocr/sv/java/ocr-basics/)
+- [Hur man OCR‑läser bildtext med språk med Aspose.OCR](/ocr/sv/java/ocr-operations/perform-ocr-language-selection/)

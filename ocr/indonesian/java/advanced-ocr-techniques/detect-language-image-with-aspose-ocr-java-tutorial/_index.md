@@ -150,7 +150,7 @@ Selamat coding, dan semoga pipeline OCR Anda selalu akurat!
 
 ---
 
-![detect language image example](detect-language-image.png "detect language image example")
+
 [detect language image example](detect-language-image.png "detect language image example")
 
 **Terakhir Diperbarui:** 2026-12-29  

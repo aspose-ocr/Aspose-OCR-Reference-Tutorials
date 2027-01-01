@@ -242,7 +242,7 @@ java -cp ".:aspose-ocr-23.12.jar" SpellCorrectionTutorial
 
 ---
 
-![Improve OCR accuracy example](/images/ocr-example.png){alt="Скриншот улучшения точности OCR, показывающий исправленный многоязычный текст"}
+
 
 ---
 

@@ -203,4 +203,4 @@ Te rozszerzenia opierają się na tej samej podstawie `Aspose OCR AI`, którą w
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z krok‑po‑kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i eksplorować alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Post‑processing OCR – Pobierz wybory znaków](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
+- [Post‑processing OCR – Pobierz wybory znaków](/ocr/pl/net/text-recognition/get-choices-for-recognized-characters/)

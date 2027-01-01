@@ -246,6 +246,6 @@ except Exception as e:
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能習得や代替実装アプローチの探求に役立ちます。
 
-- [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
-- [Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [How to Set License and Verify Aspose.OCR License in Java](/ocr/ja/java/ocr-basics/set-license/)
+- [Set Threads Count to Improve OCR Accuracy in .NET](/ocr/ja/net/ocr-settings/set-threads-count/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/ja/net/ocr-settings/set-threshold-value/)

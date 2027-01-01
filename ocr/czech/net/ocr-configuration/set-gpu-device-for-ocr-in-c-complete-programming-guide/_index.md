@@ -231,4 +231,4 @@ Připravení na další krok? Vyzkoušejte:
 
 Neváhejte zanechat komentář, pokud narazíte na problémy, a šťastné programování!
 
-![Diagram showing how to set GPU device for OCR processing](set-gpu-device.png "set GPU device")
+

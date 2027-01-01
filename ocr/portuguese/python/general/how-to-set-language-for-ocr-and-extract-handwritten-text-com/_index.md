@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Como definir o idioma em um motor OCR e extrair texto manuscrito de imagens
   – tutorial passo a passo para converter imagem em texto.
-draft: false
 keywords:
 - how to set language
 - extract handwritten text
@@ -60,7 +60,7 @@ ocr_engine.recognize_handwritten = True
 
 > **Dica de especialista:** Se você estiver processando documentos em vários idiomas, instancie um motor separado por idioma ou altere dinamicamente `ocr_engine.language` antes de cada chamada. Isso evita a sobrecarga de carregar conjuntos de caracteres não utilizados.
 
-![Captura de tela da configuração do motor OCR mostrando como definir o idioma](/images/ocr-set-language.png "Como definir o idioma no motor OCR")
+
 
 *Texto alternativo da imagem: “Como definir o idioma na tela de configuração do motor OCR.”*
 

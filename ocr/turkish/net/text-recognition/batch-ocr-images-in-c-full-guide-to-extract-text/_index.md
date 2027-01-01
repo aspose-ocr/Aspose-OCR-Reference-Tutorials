@@ -160,4 +160,4 @@ Sonraki adımlar? WinForms veya WPF ile basit bir UI eklemeyi deneyin, çıktıy
 
 Kodlamaktan keyif alın, ve OCR toplularınız hatasız olsun!  
 
-![Toplu OCR görüntüleri sürecinin diyagramı](batch-ocr-images-diagram.png "Toplu OCR görüntüleri iş akışı")
+

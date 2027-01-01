@@ -227,6 +227,6 @@ Acabas de aprender **cómo mejorar el contraste** en OCR Java usando Aspose, y e
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [reconocer texto de imagen con Aspose OCR – Tutorial completo de OCR Java](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Cómo calcular el ángulo de inclinación en Java usando Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
-- [Extraer texto de una imagen Java con Aspose.OCR Modo Detectar áreas](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [reconocer texto de imagen con Aspose OCR – Tutorial completo de OCR Java](/ocr/es/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Cómo calcular el ángulo de inclinación en Java usando Aspose.OCR](/ocr/es/java/ocr-basics/calculate-skew-angle/)
+- [Extraer texto de una imagen Java con Aspose.OCR Modo Detectar áreas](/ocr/es/java/ocr-operations/perform-ocr-detect-areas-mode/)

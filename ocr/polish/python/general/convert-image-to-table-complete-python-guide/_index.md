@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Konwertuj obraz na tabelę w Pythonie przy użyciu OCR i AI. Dowiedz się,
   jak wyodrębnić tabelę z obrazu, zwiększyć dokładność OCR i szybko uzyskać ustrukturyzowane
   wyniki.
-draft: false
 keywords:
 - convert image to table
 - extract table from image

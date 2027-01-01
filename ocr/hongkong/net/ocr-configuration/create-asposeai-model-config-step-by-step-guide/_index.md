@@ -287,6 +287,6 @@ The quick brown fox jumps over the lazy dog.
 
 以下教學涵蓋與本指南緊密相關的主題，建立在本教學示範的技巧之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何提取 OCR – OCR 設定](/ocr/english/net/ocr-configuration/)
-- [如何在 OCR 圖像辨識中設定閾值](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [如何使用 AspOCR：為 .NET 預處理圖像 OCR 濾鏡](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [如何提取 OCR – OCR 設定](/ocr/zh-hant/net/ocr-configuration/)
+- [如何在 OCR 圖像辨識中設定閾值](/ocr/zh-hant/net/ocr-settings/set-threshold-value/)
+- [如何使用 AspOCR：為 .NET 預處理圖像 OCR 濾鏡](/ocr/zh-hant/net/ocr-optimization/preprocessing-filters-for-image/)

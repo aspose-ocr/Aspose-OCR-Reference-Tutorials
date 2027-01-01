@@ -192,6 +192,6 @@ We’ve just walked through a complete **run OCR on image** workflow in C#. Star
 
 ## 관련 튜토리얼
 
-- [Aspose.OCR을 사용한 언어 선택이 가능한 이미지 텍스트 추출 C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose.OCR for .NET을 활용한 이미지 텍스트 추출 – OCR 최적화](/ocr/english/net/ocr-optimization/)
-- [OCR에서 사각형을 준비하여 이미지 텍스트 추출하는 방법](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Aspose.OCR을 사용한 언어 선택이 가능한 이미지 텍스트 추출 C#](/ocr/ko/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose.OCR for .NET을 활용한 이미지 텍스트 추출 – OCR 최적화](/ocr/ko/net/ocr-optimization/)
+- [OCR에서 사각형을 준비하여 이미지 텍스트 추출하는 방법](/ocr/ko/net/ocr-optimization/prepare-rectangles/)

@@ -242,6 +242,6 @@ C# で **GPU 加速 OCR を有効化**し、**OCR 言語を設定**し、**TIF �
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースは完全なコード例とステップバイステップの解説を含んでおり、API の追加機能習得や代替実装アプローチの探求に役立ちます。
 
-- [Aspose.OCR を使用した言語選択付き C# 画像テキスト抽出](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [複数言語対応の Aspose OCR で画像テキストを認識](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Aspose.OCR for .NET を使って画像からテキストを抽出する方法](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Aspose.OCR を使用した言語選択付き C# 画像テキスト抽出](/ocr/ja/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [複数言語対応の Aspose OCR で画像テキストを認識](/ocr/ja/net/ocr-settings/working-with-different-languages/)
+- [Aspose.OCR for .NET を使って画像からテキストを抽出する方法](/ocr/ja/net/text-recognition/get-recognition-result/)

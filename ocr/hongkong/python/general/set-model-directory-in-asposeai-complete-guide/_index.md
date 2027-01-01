@@ -244,6 +244,6 @@ except Exception as e:
 
 以下教學涵蓋與本指南緊密相關的主題，建立在本教學示範的技巧之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何在 Java 中設定與驗證 Aspose.OCR 授權](/ocr/english/java/ocr-basics/set-license/)
-- [在 .NET 中設定執行緒數以提升 OCR 準確度](/ocr/english/net/ocr-settings/set-threads-count/)
-- [如何在 OCR 影像辨識中設定閾值](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [如何在 Java 中設定與驗證 Aspose.OCR 授權](/ocr/zh-hant/java/ocr-basics/set-license/)
+- [在 .NET 中設定執行緒數以提升 OCR 準確度](/ocr/zh-hant/net/ocr-settings/set-threads-count/)
+- [如何在 OCR 影像辨識中設定閾值](/ocr/zh-hant/net/ocr-settings/set-threshold-value/)

@@ -79,7 +79,7 @@ Bonne nouvelle : avec Aspose OCR for Java, vous pouvez **reconnaître du texte
 
 ---
 
-![exemple d'extraction de texte d'une image numérisée](example.png "Capture d'écran montrant le texte extrait d'une image TIFF numérisée")
+
 
 ## Prérequis
 
@@ -257,6 +257,6 @@ Bon codage, et n’hésitez pas à laisser un commentaire si vous rencontrez un 
 
 Les tutoriels suivants abordent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos projets.
 
-- [How to recognize tiff with Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-tiff/)
-- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [How to recognize tiff with Aspose.OCR for Java](/ocr/fr/java/ocr-operations/recognize-tiff/)
+- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/fr/java/ocr-basics/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/fr/java/ocr-operations/perform-ocr-detect-areas-mode/)

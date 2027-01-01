@@ -62,7 +62,7 @@ Useremo Aspose.OCR per Java, ma i concetti si applicano a qualsiasi SDK OCR che 
 
 I prerequisiti sono minimi: Java 8+ installato, un IDE compatibile con Maven (IntelliJ, Eclipse o VS Code) e un'immagine di esempio contenente caratteri scritti a mano. Se ti manca qualcuno di questi, basta scaricare il JDK da Oracle e l'immagine dal tuo telefono—nessun problema.
 
-![Diagramma che illustra il flusso di lavoro OCR, mostrando come ottenere testo OCR grezzo da un'immagine](/images/ocr-workflow.png){: .center alt="flusso di lavoro per ottenere testo OCR grezzo"}
+
 
 ## Passo 1: Aggiungi Aspose.OCR al tuo progetto
 
@@ -255,6 +255,6 @@ Provali e sentiti libero di lasciare le tue domande nei commenti. Buona programm
 
 ## Tutorial correlati
 
-- [Come fare OCR di testo immagine con lingua usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Estrarre testo da immagine Java con Aspose.OCR modalità rilevamento aree](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [rilevare immagine di testo con Aspose OCR – Tutorial completo OCR Java](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Come fare OCR di testo immagine con lingua usando Aspose.OCR](/ocr/it/java/ocr-operations/perform-ocr-language-selection/)
+- [Estrarre testo da immagine Java con Aspose.OCR modalità rilevamento aree](/ocr/it/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [rilevare immagine di testo con Aspose OCR – Tutorial completo OCR Java](/ocr/it/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

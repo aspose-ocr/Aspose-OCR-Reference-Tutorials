@@ -164,6 +164,6 @@ Jste připraveni na další výzvu? Zkuste přidat předzpracování obrázku (o
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [rozpoznat text z obrázku s Aspose OCR pro více jazyků](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Převod obrázku na text – Provést OCR na obrázku z URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/cs/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [rozpoznat text z obrázku s Aspose OCR pro více jazyků](/ocr/cs/net/ocr-settings/working-with-different-languages/)
+- [Převod obrázku na text – Provést OCR na obrázku z URL](/ocr/cs/net/ocr-optimization/perform-ocr-on-image-from-url/)

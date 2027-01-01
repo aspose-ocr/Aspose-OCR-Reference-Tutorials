@@ -240,6 +240,6 @@ searchablePdf.getInfo().setAuthor(original.getInfo().getAuthor());
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर करने में मदद करेंगे।
 
-- [PDF टेक्स्ट को पहचानें – Aspose.OCR for Java के साथ OCR ऑपरेशन्स](/ocr/english/java/ocr-operations/)
-- [Aspose.OCR for Java में PDF दस्तावेज़ों की OCR पहचान](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [Aspose.OCR के साथ .NET में PDF को OCR कैसे करें](/ocr/english/net/text-recognition/recognize-pdf/)
+- [PDF टेक्स्ट को पहचानें – Aspose.OCR for Java के साथ OCR ऑपरेशन्स](/ocr/hi/java/ocr-operations/)
+- [Aspose.OCR for Java में PDF दस्तावेज़ों की OCR पहचान](/ocr/hi/java/ocr-operations/recognize-pdf/)
+- [Aspose.OCR के साथ .NET में PDF को OCR कैसे करें](/ocr/hi/net/text-recognition/recognize-pdf/)

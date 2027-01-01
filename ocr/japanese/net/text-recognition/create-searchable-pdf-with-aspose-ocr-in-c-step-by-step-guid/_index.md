@@ -255,6 +255,6 @@ Searchable PDF created at: C:\Docs\contract_searchable.pdf
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.OCR を使用した .NET での PDF OCR 方法](/ocr/english/net/text-recognition/recognize-pdf/)
-- [画像を PDF に変換 C# – マルチページ OCR 結果を保存](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [Aspose.OCR を使用した .NET で PDF の OCR を行う方法（スペイン語）](/ocr/spanish/net/text-recognition/recognize-pdf/)
+- [Aspose.OCR を使用した .NET での PDF OCR 方法](/ocr/ja/net/text-recognition/recognize-pdf/)
+- [画像を PDF に変換 C# – マルチページ OCR 結果を保存](/ocr/ja/net/ocr-optimization/save-multipage-result-as-document/)
+- [Aspose.OCR を使用した .NET で PDF の OCR を行う方法（スペイン語）](/ocr/ja/net/text-recognition/recognize-pdf/)

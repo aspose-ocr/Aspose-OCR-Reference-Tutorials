@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: تعلم كيفية التعرف على النص من الصورة واستخراج النص من ملف JPEG باستخدام
   Aspose OCR. دليل خطوة بخطوة لتحسين دقة OCR وتحميل الصورة للـ OCR.
-draft: false
 keywords:
 - recognize text from image
 - extract text from jpeg
@@ -38,7 +38,7 @@ url: /ar/python-java/general/recognize-text-from-image-complete-aspose-ocr-java-
 
 ---
 
-![التعرف على النص من الصورة باستخدام Aspose OCR](image.png)
+
 
 *نص بديل: التعرف على النص من الصورة باستخدام Aspose OCR*
 

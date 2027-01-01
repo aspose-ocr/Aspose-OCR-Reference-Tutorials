@@ -275,6 +275,6 @@ if __name__ == "__main__":
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [วิธีการประมวลผลภาพ OCR เป็นชุดด้วย List ใน Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [วิธีการตั้งค่าใบอนุญาต Aspose OCR และตรวจสอบใน Java](/ocr/english/java/ocr-basics/set-license/)
-- [วิธีการดึงข้อความจากภาพโดยใช้ Aspose.OCR สำหรับ .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [วิธีการประมวลผลภาพ OCR เป็นชุดด้วย List ใน Aspose.OCR สำหรับ .NET](/ocr/th/net/ocr-configuration/ocr-operation-with-list/)
+- [วิธีการตั้งค่าใบอนุญาต Aspose OCR และตรวจสอบใน Java](/ocr/th/java/ocr-basics/set-license/)
+- [วิธีการดึงข้อความจากภาพโดยใช้ Aspose.OCR สำหรับ .NET](/ocr/th/net/text-recognition/get-recognition-result/)

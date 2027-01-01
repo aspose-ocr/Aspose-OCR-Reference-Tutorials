@@ -42,7 +42,7 @@ pip install aocr
 
 그게 전부입니다. 무거운 프레임워크도, 외부 서비스도 필요 없고 순수 Python만 있으면 됩니다.
 
-![High‑confidence OCR result – how to extract ocr from a receipt](/images/ocr-high-confidence.png)
+
 
 *이미지 대체 텍스트: Python OCR을 사용한 how to extract ocr from a receipt*
 

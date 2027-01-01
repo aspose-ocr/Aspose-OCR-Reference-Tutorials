@@ -282,6 +282,6 @@ Nous avons couvert tout le cycle de vie de **reconnaître du texte à partir de 
 
 ## Tutoriels associés
 
-- [Extraire le texte d’une image C# avec sélection de langue en utilisant Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Extraire le texte d’une image – Reconnaître la ligne avec Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-- [Extraire le texte d’une image – Optimisation OCR avec Aspose.OCR pour .NET](/ocr/english/net/ocr-optimization/)
+- [Extraire le texte d’une image C# avec sélection de langue en utilisant Aspose.OCR](/ocr/fr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extraire le texte d’une image – Reconnaître la ligne avec Aspose.OCR](/ocr/fr/net/image-and-drawing-recognition/recognize-line/)
+- [Extraire le texte d’une image – Optimisation OCR avec Aspose.OCR pour .NET](/ocr/fr/net/ocr-optimization/)

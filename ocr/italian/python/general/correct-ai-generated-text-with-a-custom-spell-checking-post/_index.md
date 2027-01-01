@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-15
 description: Correggi istantaneamente il testo generato dall'IA applicando il controllo
   ortografico in Python. Impara un post‑processore riutilizzabile che pulisce l'output
   dei LLM.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -222,4 +222,4 @@ Sentiti libero di sperimentare con le impostazioni opzionali e condividere i tuo
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come fare OCR del testo di un'immagine con lingua usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Come fare OCR del testo di un'immagine con lingua usando Aspose.OCR](/ocr/it/java/ocr-operations/perform-ocr-language-selection/)

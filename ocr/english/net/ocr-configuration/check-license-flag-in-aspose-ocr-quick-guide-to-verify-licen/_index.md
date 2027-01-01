@@ -222,4 +222,4 @@ What’s next? Try integrating this check into a larger OCR pipeline, perhaps to
 
 If you ran into any hiccups, drop a comment below. Happy coding, and may your OCR runs stay fully licensed! 
 
-![check license flag screenshot](/images/check-license-flag.png "check license flag in Aspose OCR console output")
+

@@ -48,7 +48,7 @@ En este tutorial recorreremos cada línea que necesitas para llevar una imagen d
 
 No se requiere experiencia previa con Aspose, solo un IDE compatible con Java y un pequeño archivo de imagen. Vamos a comenzar.
 
-![Diagrama que muestra el flujo de cargar una imagen para OCR, aplicar corrección ortográfica y obtener texto](load-image-ocr.png "diagrama de cargar imagen para OCR")
+
 
 ## Paso 1 – Cargar Imagen para OCR
 
@@ -164,6 +164,6 @@ Hemos cubierto todo lo que necesitas para **cargar imagen para OCR** con Aspose 
 
 ## ¿Qué deberías aprender a continuación?
 
-- [Cómo hacer OCR de texto en imagen con idioma usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extraer texto de una imagen Java con Aspose.OCR modo detección de áreas](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Convertir imagen a texto en Java usando Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Cómo hacer OCR de texto en imagen con idioma usando Aspose.OCR](/ocr/es/java/ocr-operations/perform-ocr-language-selection/)
+- [Extraer texto de una imagen Java con Aspose.OCR modo detección de áreas](/ocr/es/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Convertir imagen a texto en Java usando Aspose.OCR BufferedImage](/ocr/es/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

@@ -57,7 +57,7 @@ Si vous avez besoin de **how to enable GPU** pour l'OCR en Java, ce guide vous a
 
 ---
 
-![Comment activer le GPU pour l'OCR en Java](/images/ocr-gpu.png){alt="Comment activer le GPU pour l'OCR en Java"}
+
 
 ## Ce dont vous aurez besoin
 
@@ -303,6 +303,6 @@ N'hésitez pas à adapter le code pour le traitement par lots, l'intégrer dans 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment lire du texte à partir d'une image en Java avec Aspose OCR – Guide complet](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
-- [Comment OCR du texte d'image avec langue en utilisant Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Prétraiter l'image OCR en Java avec Aspose OCR – Améliorer la précision & extraire du texte](/ocr/english/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
+- [Comment lire du texte à partir d'une image en Java avec Aspose OCR – Guide complet](/ocr/fr/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
+- [Comment OCR du texte d'image avec langue en utilisant Aspose.OCR](/ocr/fr/java/ocr-operations/perform-ocr-language-selection/)
+- [Prétraiter l'image OCR en Java avec Aspose OCR – Améliorer la précision & extraire du texte](/ocr/fr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)

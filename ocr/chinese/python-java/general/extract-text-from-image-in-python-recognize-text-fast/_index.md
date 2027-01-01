@@ -192,6 +192,6 @@ with open("extracted.txt", "w", encoding="utf-8") as f:
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并探索项目中的其他实现方式。每篇资源都提供完整可运行的代码示例和逐步解释。
 
-- [使用 Aspose OCR 提取图像文字 – 步骤指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [将图像转换为文字 – 从 URL 执行 OCR](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [提取图像文字 – 使用 Aspose OCR 进行 .NET OCR 优化](/ocr/english/net/ocr-optimization/)
+- [使用 Aspose OCR 提取图像文字 – 步骤指南](/ocr/zh/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [将图像转换为文字 – 从 URL 执行 OCR](/ocr/zh/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [提取图像文字 – 使用 Aspose OCR 进行 .NET OCR 优化](/ocr/zh/net/ocr-optimization/)

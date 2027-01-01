@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: 使用簡易 OCR 引擎在 Python 中從圖像提取文字。了解如何將掃描圖像轉換為文字、從圖片辨識文字，以及高效地使用 Python 列出圖像檔案。
-draft: false
 keywords:
 - extract text from images
 - convert scanned images to text
@@ -273,5 +273,5 @@ Price: $4.50
 
 以下教學涵蓋與本指南密切相關的主題，建立在所示技巧之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [提取文字圖像 – Aspose.OCR for Java 基礎](/ocr/english/java/ocr-basics/)
-- [如何使用 Aspose.OCR for Java 從 URL 提取圖像文字](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [提取文字圖像 – Aspose.OCR for Java 基礎](/ocr/zh-hant/java/ocr-basics/)
+- [如何使用 Aspose.OCR for Java 從 URL 提取圖像文字](/ocr/zh-hant/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

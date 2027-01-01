@@ -231,7 +231,7 @@ Spuštěním tohoto testu získáte jistotu, že váš nasazovací pipeline neod
 
 Pokud rádi vidíte věci graficky, zde je rychlé schéma toku:
 
-![Použití licence Aspose OCR v Javě](apply-aspose-ocr-license.png "Použití licence Aspose OCR v Javě")
+
 
 *Alt text: Použití licence Aspose OCR v Javě – diagram ukazující načtení licence a následné zpracování OCR bez vodoznaku.*
 
@@ -251,6 +251,6 @@ Nyní můžete integrovat Aspose OCR do jakéhokoli Java projektu s jistotou, ž
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, aby vám pomohly zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Jak nastavit licenci a ověřit licenci Aspose.OCR v Javě](/ocr/english/java/ocr-basics/set-license/)
-- [Rozpoznání textu na obrázku pomocí Aspose OCR – Kompletní Java OCR tutoriál](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Výpočet úhlu sklonu s Aspose OCR Java – Kompletní průvodce](/ocr/english/java/)
+- [Jak nastavit licenci a ověřit licenci Aspose.OCR v Javě](/ocr/cs/java/ocr-basics/set-license/)
+- [Rozpoznání textu na obrázku pomocí Aspose OCR – Kompletní Java OCR tutoriál](/ocr/cs/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Výpočet úhlu sklonu s Aspose OCR Java – Kompletní průvodce](/ocr/cs/java/)

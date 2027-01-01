@@ -308,7 +308,7 @@ Teraz dowolna część Twojego systemu — web API, usługa w tle lub interfejs 
 
 ## Przegląd wizualny (Obraz)
 
-![Diagram przedstawiający pipeline przetwarzania obrazu pod OCR: wejście → binary threshold → denoise → silnik OCR → tekst wyjściowy](preprocess-ocr-pipeline.png "pipeline przetwarzania obrazu pod OCR")
+
 
 *Alt text:* *ilustracja pipeline przetwarzania obrazu pod OCR*
 
@@ -333,6 +333,6 @@ Jeśli zastosujesz powyższe kroki, zauważysz wyraźnie wyższą dokładność 
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak używać AspOCR: filtry przetwarzania obrazu OCR dla .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Jak ustawić wartość progu w rozpoznawaniu obrazu OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [Jak wyodrębnić tekst z obrazu przy użyciu Aspose.OCR dla .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Jak używać AspOCR: filtry przetwarzania obrazu OCR dla .NET](/ocr/pl/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Jak ustawić wartość progu w rozpoznawaniu obrazu OCR](/ocr/pl/net/ocr-settings/set-threshold-value/)
+- [Jak wyodrębnić tekst z obrazu przy użyciu Aspose.OCR dla .NET](/ocr/pl/net/text-recognition/get-recognition-result/)

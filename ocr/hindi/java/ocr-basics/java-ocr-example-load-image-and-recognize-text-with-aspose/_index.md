@@ -222,6 +222,6 @@ A: हाँ। `result.getWords()` एक कलेक्शन लौटात
 
 निम्नलिखित ट्यूटोरियल्स निकटतम संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को खोजने में मदद करती हैं।
 
-- [Aspose OCR के साथ टेक्स्ट इमेज पहचानें – पूर्ण Java OCR ट्यूटोरियल](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Aspose.OCR डिटेक्ट एरिया मोड के साथ इमेज से टेक्स्ट निकालें (Java)](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Aspose.OCR BufferedImage का उपयोग करके Java में इमेज को टेक्स्ट में बदलें](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Aspose OCR के साथ टेक्स्ट इमेज पहचानें – पूर्ण Java OCR ट्यूटोरियल](/ocr/hi/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Aspose.OCR डिटेक्ट एरिया मोड के साथ इमेज से टेक्स्ट निकालें (Java)](/ocr/hi/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Aspose.OCR BufferedImage का उपयोग करके Java में इमेज को टेक्स्ट में बदलें](/ocr/hi/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

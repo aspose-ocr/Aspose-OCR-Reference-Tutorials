@@ -52,7 +52,7 @@ url: /ko/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-scans-fast/
 
 그게 전부입니다. 코드는 의도적으로 작게 유지했지만, 명시적 언어 선택, 적절한 리소스 해제, 일반적인 가장자리 경우에 대한 오류 처리와 같은 모범 사례를 보여줍니다.
 
-![C#에서 OCR 사용 예시](/images/how-to-use-ocr-csharp.png "C#에서 OCR을 사용해 스캔에서 텍스트를 추출하는 방법")
+
 
 ## 단계 1: OCR 엔진 초기화 (How to Use OCR)
 

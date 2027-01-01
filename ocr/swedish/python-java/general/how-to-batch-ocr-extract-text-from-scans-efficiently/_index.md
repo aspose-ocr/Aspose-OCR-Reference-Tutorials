@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Hur du batch‑OCR:ar dina dokument och extraherar text från skanningar
   i Python. Lär dig steg‑för‑steg batchbearbetning med OcrEngine för JSON‑utdata.
-draft: false
 keywords:
 - how to batch OCR
 - extract text from scans

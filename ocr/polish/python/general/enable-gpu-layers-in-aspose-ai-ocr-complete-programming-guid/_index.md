@@ -215,5 +215,5 @@ Masz pytania lub napotkałeś problem? Dodaj komentarz poniżej lub napisz na fo
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Improve OCR Accuracy with Spell Checking in Images](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
-- [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
+- [Improve OCR Accuracy with Spell Checking in Images](/ocr/pl/net/ocr-optimization/result-correction-with-spell-checking/)
+- [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/pl/net/text-recognition/ocr-detect-areas-mode/)

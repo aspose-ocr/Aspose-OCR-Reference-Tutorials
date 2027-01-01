@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-12-03
 description: เรียนรู้วิธีการแสดงรายการโมเดล AI ในเครื่อง, ดึงเส้นทางการจัดเก็บโมเดล,
   และตรวจสอบว่าเอนจิน AI ได้รับการเริ่มต้นแล้วในไม่กี่ขั้นตอนง่าย ๆ
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -272,5 +272,5 @@ INFO:root:AI engine ready for inference.
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [list cached models – how to view cache folder and show cache directory](/ocr/english/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
-- [how to delete files in Python – clear model cache tutorial](/ocr/english/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)
+- [list cached models – how to view cache folder and show cache directory](/ocr/th/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
+- [how to delete files in Python – clear model cache tutorial](/ocr/th/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)

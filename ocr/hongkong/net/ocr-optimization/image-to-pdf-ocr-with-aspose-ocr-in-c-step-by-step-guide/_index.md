@@ -138,7 +138,7 @@ using (var ocrEngine = new Aspose.Ocr.OcrEngine())
 
 當您在任何 PDF 檢視器中開啟 `result.pdf` 時，會看到原始影像，且能選取辨識出的西里爾文字。快速搜尋來源影像中出現的詞彙，即可在 PDF 中突顯相應位置。
 
-![OCR conversion result](/images/ocr-conversion.png){alt="顯示使用 Aspose OCR 於 C# 將影像轉換為 PDF 的 OCR 轉換截圖"}
+
 
 ## 完整可執行範例
 
@@ -224,6 +224,6 @@ namespace ImageToPdfOcrDemo
 
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [使用 Aspose.OCR 於 C# 提取影像文字並選擇語言](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [如何在 C# 中執行 OCR – 使用 Aspose OCR 從影像提取文字](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
-- [如何使用 Aspose.OCR for .NET 從影像提取文字](/ocr/english/net/text-recognition/get-recognition-result/)
+- [使用 Aspose.OCR 於 C# 提取影像文字並選擇語言](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [如何在 C# 中執行 OCR – 使用 Aspose OCR 從影像提取文字](/ocr/zh-hant/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
+- [如何使用 Aspose.OCR for .NET 從影像提取文字](/ocr/zh-hant/net/text-recognition/get-recognition-result/)

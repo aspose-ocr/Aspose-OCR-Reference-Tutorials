@@ -226,4 +226,4 @@ Kodlamaktan keyif alın, ve OCR boru hatlarınız her daim hızlı olsun!
 
 ---
 
-![Bir c# ocr tutorial'ının TIFF yükleyip, görüntüyü GPU ile işleyip, OCR çalıştırıp ve metin çıktısı verdiği akışı gösteren diyagram](csharp-ocr-tutorial-diagram.png "c# ocr tutorial diyagramı – tiff'ten metin çıkarmak için GPU ile görüntü işleme")
+

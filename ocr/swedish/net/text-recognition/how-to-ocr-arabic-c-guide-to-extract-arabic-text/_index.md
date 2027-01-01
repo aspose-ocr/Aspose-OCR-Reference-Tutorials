@@ -194,4 +194,4 @@ Redo för nästa utmaning? Prova att kombinera detta med **extrahera text från 
 
 Om du stöter på problem eller har en smart optimering att dela, lämna en kommentar nedan. Lycka till med kodandet!  
 
-![how to ocr arabic example](arabic-ocr-example.png){alt="hur man OCR:ar arabiska exempel"}
+

@@ -67,7 +67,7 @@ url: /ja/python/general/how-to-perform-ocr-on-receipts-spell-checker-guide/
 
 これらが揃っていれば、余計な説明は省き、すぐに動くソリューションをコピー＆ペーストできる状態です。
 
-![how to perform OCR example diagram](ocr_flow.png)
+
 
 ## How to Perform OCR on Receipts – Overview
 
@@ -236,5 +236,5 @@ Happy coding, and may your receipts always be readable!
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、API の追加機能をマスターしたり、独自プロジェクトで代替実装を試したりするのに役立ちます。
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/ja/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/ja/net/ocr-optimization/preprocessing-filters-for-image/)

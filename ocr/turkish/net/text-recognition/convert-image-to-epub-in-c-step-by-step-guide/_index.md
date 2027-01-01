@@ -40,7 +40,7 @@ Her adımı adım adım göstereceğiz—resmi yüklemekten **ocr image to text 
 
 İpucu: Her iki Aspose kütüphanesi de üretim kullanımı için lisans gerektirir, ancak öğrenme için mükemmel olan 30 günlük ücretsiz deneme sürümüyle birlikte gelir.
 
-![görüntüyü epub'a dönüştürme iş akışı diyagramı](image.png "görüntüyü epub'a dönüştürme iş akışı diyagramı")
+
 
 ## Adım 1 – Görüntüyü ePub'a Dönüştürme: JPG'yi Yükle ve OCR Uygula
 

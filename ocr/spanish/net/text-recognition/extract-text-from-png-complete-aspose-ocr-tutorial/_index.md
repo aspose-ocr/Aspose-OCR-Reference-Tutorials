@@ -211,4 +211,4 @@ Hemos recorrido una solución **completa, de extremo a extremo** para **extraer 
 
 ¡Feliz codificación, y que tu OCR siempre sea preciso!
 
-![Ejemplo de extracción de texto de png](/images/extract-text-from-png.png "extracción de texto de png – demostración de Aspose OCR")
+

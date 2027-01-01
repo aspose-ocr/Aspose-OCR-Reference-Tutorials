@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Aspose OCR AI का उपयोग करके स्पेल‑चेक प्रोसेसर बनाएं। मॉडल को कॉन्फ़िगर
   करना सीखें, पोस्ट‑प्रोसेसर चलाएँ और कुछ ही मिनटों में सुधारा हुआ टेक्स्ट प्राप्त
   करें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -300,6 +300,6 @@ This is an example
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में निपुण हो सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
 
-- [इमेज में Spell Checking के साथ OCR सटीकता बढ़ाएँ](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
-- [Aspose.OCR का उपयोग करके भाषा चयन के साथ इमेज टेक्स्ट निकालें (C#)](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [.NET के लिए Aspose.OCR से इमेज से टेक्स्ट निकालने का तरीका](/ocr/english/net/text-recognition/get-recognition-result/)
+- [इमेज में Spell Checking के साथ OCR सटीकता बढ़ाएँ](/ocr/hi/net/ocr-optimization/result-correction-with-spell-checking/)
+- [Aspose.OCR का उपयोग करके भाषा चयन के साथ इमेज टेक्स्ट निकालें (C#)](/ocr/hi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [.NET के लिए Aspose.OCR से इमेज से टेक्स्ट निकालने का तरीका](/ocr/hi/net/text-recognition/get-recognition-result/)

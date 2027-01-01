@@ -38,7 +38,7 @@ url: /ja/net/text-recognition/how-to-run-ocr-with-aspose-ocr-in-c-complete-guide
 
 追加の設定は不要です。ライブラリには必要な OCR モデルがすべて同梱されています。
 
-![Receipt image for OCR processing – how to run OCR](receipt.png)
+
 
 > *Alt text: Receipt image for OCR processing – how to run OCR*
 

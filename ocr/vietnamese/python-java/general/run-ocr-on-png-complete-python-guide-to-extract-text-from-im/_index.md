@@ -252,4 +252,4 @@ Next, you might explore:
 
 Hãy thử, điều chỉnh ngưỡng tin cậy, và xem quy trình xử lý tài liệu của bạn trở nên nhẹ nhàng. Có thêm câu hỏi hoặc trường hợp sử dụng thú vị? Để lại bình luận bên dưới—chúc OCR vui vẻ!  
 
-![ví dụ chạy OCR trên PNG](run-ocr-on-png.png "run OCR on PNG – ví dụ hình ảnh kết quả OCR")
+

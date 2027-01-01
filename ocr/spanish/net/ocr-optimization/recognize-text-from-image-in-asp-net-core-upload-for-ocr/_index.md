@@ -205,6 +205,6 @@ Si olvidas enviar un archivo, obtendrás:
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funcionalidades adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo realizar extracción de texto de imagen desde Stream usando Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Extraer texto de imagen – Optimización OCR con Aspose.OCR para .NET](/ocr/english/net/ocr-optimization/)
-- [Extraer texto de imagen en C# con selección de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Cómo realizar extracción de texto de imagen desde Stream usando Aspose OCR](/ocr/es/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Extraer texto de imagen – Optimización OCR con Aspose.OCR para .NET](/ocr/es/net/ocr-optimization/)
+- [Extraer texto de imagen en C# con selección de idioma usando Aspose.OCR](/ocr/es/net/ocr-configuration/ocr-operation-with-language-selection/)

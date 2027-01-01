@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: 간단한 OCR 엔진을 사용해 파이썬으로 이미지에서 텍스트를 추출합니다. 스캔한 이미지를 텍스트로 변환하고, 사진에서 텍스트를
   인식하며, 파이썬으로 이미지 파일을 효율적으로 나열하는 방법을 배워보세요.
-draft: false
 keywords:
 - extract text from images
 - convert scanned images to text
@@ -274,5 +274,5 @@ Happy coding, and may your text be ever legible!
 
 다음 튜토리얼들은 이번 가이드에서 다룬 기술을 확장·심화할 수 있는 관련 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공해 API 기능을 마스터하고 다양한 구현 방식을 탐색하도록 돕습니다.
 
-- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/ko/java/ocr-basics/)
+- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/ko/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

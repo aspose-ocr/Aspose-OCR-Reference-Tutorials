@@ -254,6 +254,6 @@ Artık makbuz işleme, taranmış sözleşmeleri arşivleme ya da gömülü meti
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [PDF Metni Tanıma – Aspose.OCR for Java ile OCR İşlemleri](/ocr/english/java/ocr-operations/)
-- [Aspose.OCR for Java ile PDF Belgelerinde OCR Tanıma](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [Aspose.OCR for Java’da PDF Belgelerinde OCR Tanıma (İspanyolca)](/ocr/spanish/java/ocr-operations/recognize-pdf/)
+- [PDF Metni Tanıma – Aspose.OCR for Java ile OCR İşlemleri](/ocr/tr/java/ocr-operations/)
+- [Aspose.OCR for Java ile PDF Belgelerinde OCR Tanıma](/ocr/tr/java/ocr-operations/recognize-pdf/)
+- [Aspose.OCR for Java’da PDF Belgelerinde OCR Tanıma (İspanyolca)](/ocr/tr/java/ocr-operations/recognize-pdf/)

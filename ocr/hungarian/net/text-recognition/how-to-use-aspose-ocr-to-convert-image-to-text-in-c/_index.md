@@ -233,4 +233,4 @@ Készen állsz a következő kihívásra? Próbáld meg összekapcsolni ezt az O
 
 Boldog kódolást, és legyenek a képeid mindig kristálytisztek! 
 
-![Aspose OCR használati példa](/images/aspose-ocr-demo.png "how to use aspose OCR képernyőkép a konzol kimenettel")
+

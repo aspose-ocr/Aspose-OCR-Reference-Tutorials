@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Python'da toplu OCR işleme artık çok kolay. Görüntü toplularından metin
   çıkarmayı ve paralel iş parçacıklarıyla toplu görüntü metin çıkarımını nasıl ustalaştıracağınızı
   öğrenin.
-draft: false
 keywords:
 - batch OCR processing
 - extract text from image batch
@@ -245,5 +245,5 @@ Dil ayarları, görüntü ön‑işleme veya bunu bulutta dağıtma hakkında so
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan, yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/tr/net/ocr-configuration/ocr-operation-with-list/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/tr/net/ocr-optimization/)

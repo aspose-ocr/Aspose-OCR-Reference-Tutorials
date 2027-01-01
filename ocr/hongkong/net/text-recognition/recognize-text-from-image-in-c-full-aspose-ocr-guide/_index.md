@@ -171,4 +171,4 @@ foreach (var file in pngFiles)
 
 對於邊緣案例或效能調校有任何疑問嗎？歡迎在下方留言——祝開發愉快！ 
 
-![辨識影像文字示範](/images/ocr-demo.png "說明 Aspose OCR 如何辨識影像文字的圖示")
+

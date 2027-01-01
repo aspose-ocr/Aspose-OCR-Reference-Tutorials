@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: 이미지를 빠르게 기울기 보정하는 방법. OCR을 위한 이미지 전처리, 이미지 회전 보정, 그리고 Python으로 스캔을 텍스트로
   변환하는 방법을 배워보세요.
-draft: false
 keywords:
 - how to deskew image
 - preprocess image for ocr
@@ -52,7 +52,7 @@ url: /ko/python-java/general/how-to-deskew-image-complete-guide-for-ocr-preproce
 
 위 조건을 갖추셨다면, 시작해봅시다.
 
-![이미지 기울기 보정 예시](deskew_before_after.png){alt="이미지 기울기 보정 전후"}
+
 
 ## 단계 1: OCR 엔진 설정 – Python을 사용한 이미지 기울기 보정
 
@@ -215,6 +215,6 @@ show_comparison(raw_image, preprocessed)
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하여 밀접하게 연관된 주제를 다룹니다. 각 리소스는 완전한 코드 예시와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [AspOCR 사용 방법: .NET용 이미지 OCR 필터 전처리](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Aspose.OCR을 사용한 C# 이미지 텍스트 추출 및 언어 선택](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [이미지 OCR 방법 – OCR 이미지 인식에서 이미지에 OCR 수행](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [AspOCR 사용 방법: .NET용 이미지 OCR 필터 전처리](/ocr/ko/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Aspose.OCR을 사용한 C# 이미지 텍스트 추출 및 언어 선택](/ocr/ko/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [이미지 OCR 방법 – OCR 이미지 인식에서 이미지에 OCR 수행](/ocr/ko/net/image-and-drawing-recognition/perform-ocr-on-image/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Führen Sie OCR auf einem Bild mit Python aus und sehen Sie sich die Vertrauenswerte
   an. Lernen Sie, wie Sie Wörter mit geringem Vertrauen filtern, Schwellenwerte festlegen
   und Sonderfälle behandeln.
-draft: false
 keywords:
 - run OCR on image
 - Python OCR tutorial
@@ -323,6 +323,6 @@ Wir haben gerade **OCR auf Bild** mit Python ausgeführt, das Gesamtergebnis‑V
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/de/net/ocr-settings/set-threshold-value/)
+- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/de/net/text-recognition/get-result-as-json/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/de/net/ocr-optimization/)

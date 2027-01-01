@@ -181,7 +181,7 @@ print(f"Structured OCR result saved to {output_path}")
 
 Níže je před‑ a po‑snímek pipeline předzpracování. Všimněte si, jak kontrast stoupá a šum mizí.
 
-![Předzpracování obrázku pro OCR – originál vs vyčištěný](/images/ocr_preprocess_example.png){: .align-center alt="příklad předzpracování obrázku pro OCR"}
+
 
 *Pokud jste zvědaví:* Vyměňte `ocrutil.preprocess` za vlastní OpenCV rutinu a stále budete dodržovat stejnou filozofii **předzpracovat obrázek pro OCR** – prahování, filtrování a pak předání.
 
@@ -213,6 +213,6 @@ Jste připraveni na další úroveň? Zkuste nahradit vestavěný `ocrutil.prepr
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Extrahovat text z obrázku pomocí Aspose OCR – krok za krokem](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Extrahovat text z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
-- [Jak nastavit hodnotu prahu v OCR rozpoznávání obrázku](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Extrahovat text z obrázku pomocí Aspose OCR – krok za krokem](/ocr/cs/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Extrahovat text z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/cs/net/ocr-optimization/)
+- [Jak nastavit hodnotu prahu v OCR rozpoznávání obrázku](/ocr/cs/net/ocr-settings/set-threshold-value/)

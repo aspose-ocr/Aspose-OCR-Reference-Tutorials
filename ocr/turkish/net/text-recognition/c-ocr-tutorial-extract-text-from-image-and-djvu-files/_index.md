@@ -243,4 +243,4 @@ Sonraki adımda **PDF'lerden metin çıkarma**, OCR adımını bir web API'ye en
 
 Başka sorularınız mı var? Bir yorum bırakın, kodu kendi belgelerinizde deneyin ve iyi kodlamalar!
 
-![c# OCR tutorial screenshot showing console output](/images/csharp-ocr-tutorial.png "c# OCR tutorial – console output example")
+

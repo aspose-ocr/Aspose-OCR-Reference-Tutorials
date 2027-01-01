@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Texterkennung aus Bildern mit Java-OCR-Engine. Erfahren Sie, wie Sie
   Text aus Bildern extrahieren, die OCR‑Genauigkeit verbessern und Bilder für OCR
   bei PNG‑Dateien vorverarbeiten.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -240,6 +240,6 @@ public class BatchOcrDemo {
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Bildtext mit Sprache mittels Aspose.OCR OCR‑t](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Text aus Bild in Java mit Aspose.OCR Detect Areas Mode extrahieren](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Bild zu Text Java: Bild mit Aspose.OCR in Text konvertieren](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Wie man Bildtext mit Sprache mittels Aspose.OCR OCR‑t](/ocr/de/java/ocr-operations/perform-ocr-language-selection/)
+- [Text aus Bild in Java mit Aspose.OCR Detect Areas Mode extrahieren](/ocr/de/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Bild zu Text Java: Bild mit Aspose.OCR in Text konvertieren](/ocr/de/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

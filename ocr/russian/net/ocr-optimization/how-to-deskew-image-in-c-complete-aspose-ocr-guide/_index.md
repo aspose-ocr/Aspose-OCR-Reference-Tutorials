@@ -114,7 +114,7 @@ class DeskewExample
 ```
 
 > **Пример изображения**  
-> ![how to deskew image example](/images/deskew-example.png "how to deskew image example")
+> 
 
 ### Почему сначала нужен фильтр исправления наклона?
 
@@ -275,6 +275,6 @@ Total: $1,250.00
 
 Следующие руководства охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в своих проектах.
 
-- [Как использовать AspOCR: Предобработка изображений OCR фильтрами для .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Как выполнить OCR изображения – Выполнение OCR на изображении в распознавании изображений OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [Как установить пороговое значение в распознавании изображений OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Как использовать AspOCR: Предобработка изображений OCR фильтрами для .NET](/ocr/ru/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Как выполнить OCR изображения – Выполнение OCR на изображении в распознавании изображений OCR](/ocr/ru/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Как установить пороговое значение в распознавании изображений OCR](/ocr/ru/net/ocr-settings/set-threshold-value/)

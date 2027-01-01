@@ -44,7 +44,7 @@ Dat is alles—geen extra services, geen externe API‑sleutels. Klaar? Laten we
 
 ## Afbeelding naar JSON converteren met Aspose OCR
 
-![convert image to json example](image.png "convert image to json example")
+
 
 Hieronder staat een **complete, zelf‑containende programma** dat alles doet van engine‑creatie tot het schrijven van bestanden. Elk blok is geannoteerd zodat je kunt zien *waarom* we doen wat we doen.
 

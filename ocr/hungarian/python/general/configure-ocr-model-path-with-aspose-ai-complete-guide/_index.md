@@ -195,6 +195,6 @@ Boldog kódolást, és legyenek az OCR csővezetékeid mindig pontosak!
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan OCR-eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Szöveg kinyerése képekből az Aspose.OCR használatával – Engedélyezett karakterek](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
-- [Hogyan nyerjünk ki szöveget URL‑ről származó képből az Aspose.OCR for Java használatával](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Hogyan OCR-eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)
+- [Szöveg kinyerése képekből az Aspose.OCR használatával – Engedélyezett karakterek](/ocr/hu/java/advanced-ocr-techniques/specify-allowed-characters/)
+- [Hogyan nyerjünk ki szöveget URL‑ről származó képből az Aspose.OCR for Java használatával](/ocr/hu/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

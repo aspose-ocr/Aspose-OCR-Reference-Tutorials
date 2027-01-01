@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Εκτελέστε OCR σε εικόνα χρησιμοποιώντας Python και δείτε τις βαθμολογίες
   εμπιστοσύνης. Μάθετε πώς να φιλτράρετε λέξεις χαμηλής εμπιστοσύνης, να ορίζετε όρια
   και να αντιμετωπίζετε ειδικές περιπτώσεις.
-draft: false
 keywords:
 - run OCR on image
 - Python OCR tutorial
@@ -323,6 +323,6 @@ Low‑confidence word: 'imgae' (57.90%)
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσεις επιπλέον δυνατότητες API και να εξερευνήσεις εναλλακτικές προσεγγίσεις στα δικά σου έργα.
 
-- [Πώς να Ορίσετε Τιμή Κατωφλίου στην Αναγνώριση OCR Εικόνας](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [Πώς να Χρησιμοποιήσετε το Aspose OCR για Αποτέλεσμα JSON στην Αναγνώριση Εικόνας](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Εξαγωγή Κειμένου από Εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/english/net/ocr-optimization/)
+- [Πώς να Ορίσετε Τιμή Κατωφλίου στην Αναγνώριση OCR Εικόνας](/ocr/el/net/ocr-settings/set-threshold-value/)
+- [Πώς να Χρησιμοποιήσετε το Aspose OCR για Αποτέλεσμα JSON στην Αναγνώριση Εικόνας](/ocr/el/net/text-recognition/get-result-as-json/)
+- [Εξαγωγή Κειμένου από Εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/el/net/ocr-optimization/)

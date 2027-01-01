@@ -43,7 +43,7 @@ Voordat je begint, zorg dat je het volgende hebt:
 
 Dat is alles—niets anders. Laten we beginnen.
 
-![Voorbeeld van hoe Aspose OCR te gebruiken](/images/how-to-use-aspose-ocr.png "voorbeeld van hoe Aspose OCR te gebruiken")
+
 
 ## Stap 1: Installeer het Aspose.OCR NuGet‑pakket
 

@@ -218,6 +218,6 @@ Di seguito trovi uno script autonomo che collega tutti i passaggi. Eseguilo con 
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Create a custom OCR post‑processor in Python with Aspose AI](/ocr/english/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/)
-- [Clean OCR Text with a Custom OCR Post Processor – Full Python Guide](/ocr/english/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/)
-- [How to improve OCR accuracy with Aspose AI post‑processor](/ocr/english/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/)
+- [Create a custom OCR post‑processor in Python with Aspose AI](/ocr/it/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/)
+- Clean OCR Text with a Custom OCR Post Processor – Full Python Guide
+- [How to improve OCR accuracy with Aspose AI post‑processor](/ocr/it/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/)

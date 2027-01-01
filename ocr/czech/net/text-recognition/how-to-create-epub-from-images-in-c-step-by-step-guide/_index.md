@@ -42,7 +42,7 @@ V tomto tutoriálu projdeme celým procesem: načtení obrázku, extrakci textu,
 
 ---
 
-![Jak vytvořit ePub ze skenovaného obrázku](/images/how-to-create-epub.png "Jak vytvořit ePub ze skenovaného obrázku pomocí Aspose OCR")
+
 
 ## Krok 1 – Nastavení projektu a instalace Aspose.OCR
 

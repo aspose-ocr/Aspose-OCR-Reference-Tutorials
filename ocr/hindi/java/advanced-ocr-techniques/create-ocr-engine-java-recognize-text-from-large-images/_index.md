@@ -78,7 +78,7 @@ Aspose.OCR **50+ इमेज फ़ॉर्मेट** को सपोर्�
 
 > **प्रो टिप:** TIFF फ़ाइल को अपने सोर्स कोड के समान डायरेक्टरी में रखें या एब्सोल्यूट पाथ से रेफ़र करें; इंजन आंतरिक रूप से टाइलिंग संभाल लेगा, इसलिए आपको इमेज को खुद विभाजित करने की जरूरत नहीं है।
 
-![Create OCR Engine Java workflow](ocr-workflow.png){alt="Create OCR Engine Java workflow diagram"}  
+  
 [Create OCR Engine Java workflow](ocr-workflow.png)
 
 ## Java में TIFF से टेक्स्ट कैसे निकालें?

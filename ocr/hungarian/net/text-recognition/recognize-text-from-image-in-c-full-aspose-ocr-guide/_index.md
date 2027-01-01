@@ -173,4 +173,4 @@ Mi a következő lépés? Próbáld meg a JSON‑t keresőindexbe betölteni, ko
 
 Van kérdésed a széljegyekkel vagy a teljesítményhangolással kapcsolatban? Írj kommentet alább – jó kódolást!
 
-![szöveg felismerése képről bemutató](/images/ocr-demo.png "Diagram, amely azt mutatja, hogyan ismeri fel az Aspose OCR a szöveget képről")
+

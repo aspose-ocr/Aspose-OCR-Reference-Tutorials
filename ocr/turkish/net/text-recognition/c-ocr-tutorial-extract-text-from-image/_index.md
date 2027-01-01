@@ -116,7 +116,7 @@ Programı çalıştırdığınızda aşağıdakine benzer bir çıktı görmelis
 
 Bu, beklediğiniz **görüntüyü metne dönüştürme** anıdır.
 
-![c# OCR tutorial – tanınan metnin örnek çıktısı](/images/ocr-sample-output.png)
+
 
 *Alt metin: c# OCR tutorial, bir JPEG görüntüsünden çıkarılan metni gösteriyor.*
 

@@ -264,12 +264,12 @@ Thank you for your business!
 
 Καλή προγραμματιστική δουλειά, και εύχομαι τα OCR αποτελέσματά σας να είναι πάντα κρυστάλλινα!  
 
-![Screenshot of Python console showing enhanced OCR output](/images/ocr_output.png){alt="Στιγμιότυπο οθόνης που δείχνει πώς να αναγνωρίζετε κείμενο από εικόνα χρησιμοποιώντας Aspose OCR"}
+
 
 ## Τι Θα Μάθετε Στη Σειρά;
 
 Οι παρακάτω οδηγίες καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Εξαγωγή Κειμένου από Εικόνα με Aspose OCR – Οδηγός Βήμα‑βήμα](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Μετατροπή Εικόνας σε Κείμενο – Εκτέλεση OCR σε Εικόνα από URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Εξαγωγή Κειμένου από Εικόνα με Aspose OCR – Οδηγός Βήμα‑βήμα](/ocr/el/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Μετατροπή Εικόνας σε Κείμενο – Εκτέλεση OCR σε Εικόνα από URL](/ocr/el/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/el/net/ocr-configuration/ocr-operation-with-language-selection/)

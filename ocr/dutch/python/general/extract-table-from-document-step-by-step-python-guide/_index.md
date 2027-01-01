@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-01-02
 description: Tabel extraheren uit document met Python. Leer hoe je tabellen uit PDF
   kunt lezen en tabelrijen kunt itereren met een schone, herbruikbare oplossing.
-draft: false
 keywords:
 - extract table from document
 - how to read tables from pdf

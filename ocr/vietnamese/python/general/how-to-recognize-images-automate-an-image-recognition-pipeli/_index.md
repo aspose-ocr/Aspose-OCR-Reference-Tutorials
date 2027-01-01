@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Cách nhận dạng hình ảnh nhanh chóng bằng Python. Tìm hiểu quy trình nhận
   dạng hình ảnh, xử lý hàng loạt và tự động hoá nhận dạng hình ảnh bằng AI.
-draft: false
 keywords:
 - how to recognize images
 - image recognition pipeline
@@ -37,7 +37,7 @@ Trong tutorial này, chúng ta sẽ đi qua một ví dụ đầy đủ, có th�
 
 > **Yêu cầu trước:** Python 3.8+, kiến thức cơ bản về hàm và vòng lặp, và một vài file ảnh (hoặc đường dẫn) bạn muốn xử lý. Không cần thư viện bên ngoài cho ví dụ cốt lõi, nhưng chúng tôi sẽ đề cập đến nơi bạn có thể tích hợp các SDK AI thực tế.
 
-![Sơ đồ cách nhận diện hình ảnh trong quy trình xử lý batch](pipeline.png "Sơ đồ cách nhận diện hình ảnh")
+
 
 ## Bước 1: Batch Hình Ảnh – Cách Batch Hình Ảnh Hiệu Quả
 

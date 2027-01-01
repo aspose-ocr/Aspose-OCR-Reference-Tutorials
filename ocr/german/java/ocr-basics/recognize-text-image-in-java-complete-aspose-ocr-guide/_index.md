@@ -281,6 +281,6 @@ Kompilieren und ausführen –
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Text aus Bild in Java extrahieren mit Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Wie man Bildtext mit Sprache mittels Aspose.OCR OCR‑t](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Bild zu Text Java: Bild in Text konvertieren mit Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Text aus Bild in Java extrahieren mit Aspose.OCR Detect Areas Mode](/ocr/de/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Wie man Bildtext mit Sprache mittels Aspose.OCR OCR‑t](/ocr/de/java/ocr-operations/perform-ocr-language-selection/)
+- [Bild zu Text Java: Bild in Text konvertieren mit Aspose.OCR](/ocr/de/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

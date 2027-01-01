@@ -195,7 +195,7 @@ A: Ano. Použijte `ai_processor.set_custom_dictionary(["Invoice", "VAT", "Subtot
 
 ---
 
-![Příklad extrakce textu z obrázku](extract_text_image.png "Extrahovat text z obrázku pomocí Aspose OCR")
+
 
 ---
 

@@ -220,6 +220,6 @@ print("📝 OCR Result:", result.text)
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在自己的项目中进一步掌握 API 功能并探索替代实现方式。每个资源均提供完整可运行的代码示例和逐步解释。
 
-- [使用 Aspose OCR 从流中执行图像文本提取](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [在图像识别中使用 Aspose OCR 获取 JSON 结果](/ocr/english/net/text-recognition/get-result-as-json/)
-- [使用 Aspose.OCR for Java 从 URL 提取图像文本](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [使用 Aspose OCR 从流中执行图像文本提取](/ocr/zh/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [在图像识别中使用 Aspose OCR 获取 JSON 结果](/ocr/zh/net/text-recognition/get-result-as-json/)
+- [使用 Aspose.OCR for Java 从 URL 提取图像文本](/ocr/zh/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

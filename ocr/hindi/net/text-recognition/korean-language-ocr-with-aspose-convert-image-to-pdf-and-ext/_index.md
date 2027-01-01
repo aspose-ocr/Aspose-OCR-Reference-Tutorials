@@ -269,6 +269,6 @@ Aspose.OCR आपको `Language = Language.AutoDetect` सेट करने 
 
 ## संबंधित ट्यूटोरियल
 
-- [Aspose.OCR का उपयोग करके भाषा चयन के साथ C# में इमेज टेक्स्ट निकालें](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose OCR के साथ कई भाषाओं के लिए इमेज टेक्स्ट पहचानें](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [इमेज से टेक्स्ट निकालें – .NET के लिए Aspose.OCR के साथ OCR ऑप्टिमाइज़ेशन](/ocr/english/net/ocr-optimization/)
+- [Aspose.OCR का उपयोग करके भाषा चयन के साथ C# में इमेज टेक्स्ट निकालें](/ocr/hi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose OCR के साथ कई भाषाओं के लिए इमेज टेक्स्ट पहचानें](/ocr/hi/net/ocr-settings/working-with-different-languages/)
+- [इमेज से टेक्स्ट निकालें – .NET के लिए Aspose.OCR के साथ OCR ऑप्टिमाइज़ेशन](/ocr/hi/net/ocr-optimization/)

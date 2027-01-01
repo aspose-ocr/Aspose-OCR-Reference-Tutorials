@@ -253,6 +253,6 @@ engine.getRecognitionOptions().setExtractAreas(true);   // get bounding boxes
 
 以下のチュートリアルは、本ガイドで示したテクニックを踏まえてさらに応用できる内容です。各リソースには、完全なコード例とステップバイステップの解説が含まれているので、API の追加機能習得や別実装アプローチの探索に役立ちます。
 
-- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/ja/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/ja/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/ja/java/ocr-operations/perform-ocr-detect-areas-mode/)

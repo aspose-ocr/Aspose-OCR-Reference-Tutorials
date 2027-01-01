@@ -41,7 +41,7 @@ I den här handledningen går vi igenom allt du behöver veta: från att install
 
 Inga externa tjänster, inga moln‑nycklar – bara lokal kod som körs på sekunder.
 
-![exempel på hur man utför OCR](/images/ocr-example.png "hur man utför OCR på ett TIFF-dokument")
+
 
 *Bildtext: hur man utför OCR på ett TIFF-dokument – förhandsgranskning av extraherad text.*
 

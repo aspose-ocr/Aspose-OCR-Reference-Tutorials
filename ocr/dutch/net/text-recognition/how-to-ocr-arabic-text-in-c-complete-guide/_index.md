@@ -69,7 +69,7 @@ In deze tutorial lopen we een volledig werkend voorbeeld door dat **Arabische te
 
 Er zijn geen extra OCR‑engines of externe tools nodig; Aspose.OCR downloadt de Arabische taaldataset automatisch de eerste keer dat je de code uitvoert.
 
-![Voorbeeld van hoe Arabisch OCR'en](/images/how-to-ocr-arabic.png "voorbeeld van hoe Arabisch OCR'en")
+
 
 *Afbeeldings‑alt‑tekst: voorbeeld van hoe Arabisch OCR'en toont console‑output van herkende Arabische tekst.*
 
@@ -245,6 +245,6 @@ Heb je meer vragen over het herkennen van tekst uit PNG‑bestanden, het omgaan 
 
 ## Gerelateerde Tutorials
 
-- [Afbeeldingstekst extraheren C# met taalselectie met Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [tekst in afbeelding herkennen met Aspose OCR voor meerdere talen](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Hoe tekst uit afbeelding extraheren door rechthoeken voor te bereiden in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Afbeeldingstekst extraheren C# met taalselectie met Aspose.OCR](/ocr/nl/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [tekst in afbeelding herkennen met Aspose OCR voor meerdere talen](/ocr/nl/net/ocr-settings/working-with-different-languages/)
+- [Hoe tekst uit afbeelding extraheren door rechthoeken voor te bereiden in OCR](/ocr/nl/net/ocr-optimization/prepare-rectangles/)

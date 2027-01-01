@@ -253,6 +253,6 @@ Masz pytania lub ciekawy przypadek użycia? zostaw komentarz poniżej i powodzen
 
 Poniższe samouczki obejmują tematy blisko powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/pl/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/pl/net/ocr-settings/set-threshold-value/)
+- [Convert Image to Text – Perform OCR on Image from URL](/ocr/pl/net/ocr-optimization/perform-ocr-on-image-from-url/)

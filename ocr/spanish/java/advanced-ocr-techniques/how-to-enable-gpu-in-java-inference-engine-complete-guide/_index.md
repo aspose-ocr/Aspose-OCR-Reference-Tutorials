@@ -203,6 +203,6 @@ Si encuentras un problema, revisita la tabla de “Problemas comunes” o deja u
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo usar OCR - Técnicas avanzadas con Aspose.OCR para Java](/ocr/english/java/advanced-ocr-techniques/)
-- [Cómo extraer texto de una imagen desde URL usando Aspose.OCR para Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [Cómo hacer OCR de texto en imágenes con idioma usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Cómo usar OCR - Técnicas avanzadas con Aspose.OCR para Java](/ocr/es/java/advanced-ocr-techniques/)
+- [Cómo extraer texto de una imagen desde URL usando Aspose.OCR para Java](/ocr/es/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Cómo hacer OCR de texto en imágenes con idioma usando Aspose.OCR](/ocr/es/java/ocr-operations/perform-ocr-language-selection/)

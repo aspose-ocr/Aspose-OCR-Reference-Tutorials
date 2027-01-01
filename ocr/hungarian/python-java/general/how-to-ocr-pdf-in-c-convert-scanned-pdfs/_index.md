@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Hogyan OCR-elj PDF-et C#-ban – tanulja meg, hogyan konvertáljon beolvasott
   PDF-et, hozzon létre kereshető PDF-et, adjon vízjelet a PDF-hez, és nyerjen ki szöveget
   a PDF-ből egy egyszerű OcrEngine munkafolyamat segítségével.
-draft: false
 keywords:
 - how to ocr pdf
 - convert scanned pdf

@@ -86,7 +86,7 @@ Nenhuma biblioteca externa é necessária — apenas Java 8+ puro e um pouquinho
 
 Se você marcou esses itens, está pronto para começar.
 
-![Diagrama de uso de todos os núcleos da CPU](cpu-cores.png){alt="Usar todos os núcleos da CPU em Java"}
+
 
 ## Step 1: Access the Engine Configuration
 
@@ -254,6 +254,6 @@ Happy coding, and may every core be fully utilized!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
-- [How to Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
-- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/pt/java/advanced-ocr-techniques/)
+- [How to Set Threads Count to Improve OCR Accuracy in .NET](/ocr/pt/net/ocr-settings/set-threads-count/)
+- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/pt/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

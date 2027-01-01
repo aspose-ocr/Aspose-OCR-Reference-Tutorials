@@ -196,6 +196,6 @@ Meeting Minutes – 2024
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक रिसोर्स में पूर्ण कार्यशील कोड उदाहरण और स्टेप‑बाय‑स्टेप एक्सप्लेनैशन शामिल है, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
 
-- [Aspose.OCR for .NET में लिस्ट के साथ बैच OCR इमेज कैसे करें](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [फ़ोल्डर्स पर OCR ऑपरेशन का उपयोग करके इमेज से टेक्स्ट निकालें](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Aspose.OCR के साथ भाषा चयन के साथ C# में इमेज टेक्स्ट निकालें](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose.OCR for .NET में लिस्ट के साथ बैच OCR इमेज कैसे करें](/ocr/hi/net/ocr-configuration/ocr-operation-with-list/)
+- [फ़ोल्डर्स पर OCR ऑपरेशन का उपयोग करके इमेज से टेक्स्ट निकालें](/ocr/hi/net/ocr-configuration/ocr-operation-with-folder/)
+- [Aspose.OCR के साथ भाषा चयन के साथ C# में इमेज टेक्स्ट निकालें](/ocr/hi/net/ocr-configuration/ocr-operation-with-language-selection/)

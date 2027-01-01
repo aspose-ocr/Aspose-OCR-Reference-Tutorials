@@ -43,7 +43,7 @@ pip install aocr
 
 Dat is alles. Geen zware frameworks, geen externe services, alleen pure Python.
 
-![High‑confidence OCR result – how to extract ocr from a receipt](/images/ocr-high-confidence.png)
+
 
 *Afbeeldings‑alt‑tekst: hoe ocr te extraheren uit een bon met Python OCR*
 

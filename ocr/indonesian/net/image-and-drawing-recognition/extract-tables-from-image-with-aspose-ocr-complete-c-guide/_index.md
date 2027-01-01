@@ -333,6 +333,6 @@ Kami baru saja menunjukkan cara
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-- [How to extract table from image using Aspose.OCR for .NET](/ocr/english/net/text-recognition/recognize-table/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [How to extract table from image using Aspose.OCR for .NET](/ocr/id/net/text-recognition/recognize-table/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/id/net/ocr-optimization/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/id/net/ocr-optimization/prepare-rectangles/)

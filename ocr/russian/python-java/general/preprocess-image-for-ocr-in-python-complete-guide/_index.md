@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Подготовьте изображение для OCR и распознайте текст из отсканированного
   документа с помощью Python. Пошаговое руководство с полным кодом.
-draft: false
 keywords:
 - preprocess image for OCR
 - recognize text from scanned document
@@ -257,5 +257,5 @@ Acme Corp.
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/ru/net/ocr-optimization/)
+- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/ru/net/ocr-optimization/preprocessing-filters-for-image/)

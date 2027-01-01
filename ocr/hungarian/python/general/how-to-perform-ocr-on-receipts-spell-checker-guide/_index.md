@@ -69,7 +69,7 @@ Ebben az útmutatóban végigvezetünk a teljes folyamaton: a nyugta kép betöl
 
 Ha ezek megvannak, vágjunk bele – semmi felesleges szöveg, csak egy működő megoldás, amit másol‑beilleszthetsz.
 
-![hogyan végezzen OCR-t példadiagram](ocr_flow.png)
+
 
 ## Hogyan végezzünk OCR-t nyugtákon – Áttekintés
 
@@ -238,5 +238,5 @@ Boldog kódolást, és legyenek a nyugtáid mindig olvashatóak!
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépés‑ről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Kép szövegének kinyerése C#‑ban nyelvválasztással Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Hogyan használjuk az AspOCR‑t: Kép előfeldolgozó OCR szűrők .NET‑hez](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Kép szövegének kinyerése C#‑ban nyelvválasztással Aspose.OCR használatával](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Hogyan használjuk az AspOCR‑t: Kép előfeldolgozó OCR szűrők .NET‑hez](/ocr/hu/net/ocr-optimization/preprocessing-filters-for-image/)

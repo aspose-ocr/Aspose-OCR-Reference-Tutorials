@@ -122,7 +122,7 @@ class AllInOneDemo
 
 परिणामी फ़ाइल (`combined_searchable.pdf`) प्रत्येक पेज इमेज के नीचे चयन योग्य, सर्चेबल टेक्स्ट रखती है—बिल्कुल वही जो आपको स्कैन किए गए स्रोतों से **create searchable PDF** बनाने के लिए चाहिए।
 
-![Create searchable PDF example](/images/create-searchable-pdf.png "create searchable pdf example")
+
 
 *छवि वैकल्पिक पाठ: create searchable pdf example showing a combined PDF with searchable text.*
 

@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: 使用 Aspose OCR AI 建立拼字檢查處理器。學習如何設定模型、執行後處理程序，並在數分鐘內取得校正後的文字。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -296,6 +296,6 @@ This is an example
 
 以下教學與本指南緊密相關，能幫助你進一步掌握 API 功能，並探索在專案中實作的其他方式。
 
-- [提升影像 OCR 準確度：使用拼寫檢查](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
-- [使用 Aspose.OCR 以 C# 進行影像文字擷取並選擇語言](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [使用 Aspose.OCR for .NET 從影像擷取文字](/ocr/english/net/text-recognition/get-recognition-result/)
+- [提升影像 OCR 準確度：使用拼寫檢查](/ocr/zh-hant/net/ocr-optimization/result-correction-with-spell-checking/)
+- [使用 Aspose.OCR 以 C# 進行影像文字擷取並選擇語言](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [使用 Aspose.OCR for .NET 從影像擷取文字](/ocr/zh-hant/net/text-recognition/get-recognition-result/)

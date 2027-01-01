@@ -117,7 +117,7 @@ Aspose भाषा पैक्स को ऑन‑डिमांड डाउ
 
 यही वह **convert image to text** क्षण है जिसका आप इंतज़ार कर रहे थे।
 
-![c# OCR tutorial – sample output of recognized text](/images/ocr-sample-output.png)
+
 
 *Alt text: c# OCR tutorial showing extracted text from a JPEG image.*
 

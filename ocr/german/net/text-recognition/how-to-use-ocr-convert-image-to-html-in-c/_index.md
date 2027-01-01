@@ -40,7 +40,7 @@ Wenn Sie später **Text aus Bild** für andere Formate extrahieren möchten, gil
 
 ---
 
-![Diagramm, das zeigt, wie man OCR verwendet, um ein Bild in HTML zu konvertieren](/images/ocr-process.png){alt="Diagramm, das zeigt, wie man OCR verwendet, um ein Bild in HTML zu konvertieren"}
+
 
 ## Schritt 1: Projekt einrichten und die OCR‑Bibliothek hinzufügen
 

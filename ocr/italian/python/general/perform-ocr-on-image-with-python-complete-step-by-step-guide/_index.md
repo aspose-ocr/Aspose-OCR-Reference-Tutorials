@@ -207,7 +207,7 @@ Se l'immagine è nitida e il font corrisponde al modello OCR, otterrai una trasc
 
 ---
 
-![perform OCR on image example](ocr_example.png "perform OCR on image example")
+
 
 *Testo alternativo: “esempio di OCR su immagine che mostra codice Python che estrae testo cirillico da una scansione di passaporto.”*
 
@@ -234,6 +234,6 @@ Buon coding, e che le tue immagini siano sempre leggibili!
 
 I tutorial seguenti trattano argomenti strettamente correlati che approfondiscono le tecniche illustrate in questa guida. Ogni risorsa include esempi di codice completi e spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità API ed esplorare approcci alternativi nei tuoi progetti.
 
-- [Estrai testo da immagine con Aspose OCR – Guida passo‑passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Converti immagine in testo – Esegui OCR su immagine da URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Estrai testo da immagine C# con selezione della lingua usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Estrai testo da immagine con Aspose OCR – Guida passo‑passo](/ocr/it/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Converti immagine in testo – Esegui OCR su immagine da URL](/ocr/it/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Estrai testo da immagine C# con selezione della lingua usando Aspose.OCR](/ocr/it/net/ocr-configuration/ocr-operation-with-language-selection/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-28
 description: Utför OCR på bilden och få ren text med koordinater för avgränsningsrutor.
   Lär dig hur du extraherar OCR, rensar OCR och visar resultaten steg för steg.
-draft: false
 keywords:
 - perform OCR on image
 - how to extract OCR

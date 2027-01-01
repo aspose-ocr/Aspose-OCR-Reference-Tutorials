@@ -192,4 +192,4 @@ Készen állsz a következő lépésre? Próbáld meg beépíteni ezt a szkripte
 
 Boldog kódolást, és legyen mindig tiszta a kinyert szöveg!  
 
-![Workflow diagram showing how to extract text from image using Aspose OCR](workflow.png){: .center-image alt="Workflow to extract text from image using Aspose OCR"}
+

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Парсинг чеков с помощью OCR в Python стал простым — узнайте, как извлекать
   данные из чеков, загружать изображение для OCR и посмотреть полный пример OCR на
   Python.
-draft: false
 keywords:
 - receipt parsing OCR
 - how to extract receipt
@@ -200,5 +200,5 @@ print(json_str)
 
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в своих проектах.
 
-- [Как выполнить OCR изображения – OCR в распознавании изображений](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [Как использовать AspOCR: предобработка фильтров OCR для изображений в .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Как выполнить OCR изображения – OCR в распознавании изображений](/ocr/ru/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Как использовать AspOCR: предобработка фильтров OCR для изображений в .NET](/ocr/ru/net/ocr-optimization/preprocessing-filters-for-image/)

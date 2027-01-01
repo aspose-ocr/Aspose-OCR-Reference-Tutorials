@@ -250,6 +250,6 @@ Miłego kodowania i niech Twoje wyniki OCR zawsze będą wyraźne i dokładne!
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak używać Aspose OCR do uzyskania wyniku JSON w rozpoznawaniu obrazu](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Wyodrębnianie tekstu z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Wyodrębnianie tekstu z obrazu – rozpoznawanie linii przy użyciu Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
+- [Jak używać Aspose OCR do uzyskania wyniku JSON w rozpoznawaniu obrazu](/ocr/pl/net/text-recognition/get-result-as-json/)
+- [Wyodrębnianie tekstu z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/pl/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Wyodrębnianie tekstu z obrazu – rozpoznawanie linii przy użyciu Aspose.OCR](/ocr/pl/net/image-and-drawing-recognition/recognize-line/)

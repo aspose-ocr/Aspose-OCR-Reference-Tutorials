@@ -39,7 +39,7 @@ url: /ar/net/text-recognition/how-to-ocr-arabic-in-c-complete-programming-guide/
 
 هذا كل شيء. لا محركات OCR إضافية، لا ملفات DLL أصلية، مجرد إشارة NuGet واحدة.
 
-![مثال على كيفية التعرف الضوئي على الأحرف العربية](/images/ocr-arabic.png "لقطة شاشة لكيفية التعرف الضوئي على الأحرف العربية")
+
 
 ## الخطوة 1 – تثبيت حزمة Aspose.OCR NuGet
 

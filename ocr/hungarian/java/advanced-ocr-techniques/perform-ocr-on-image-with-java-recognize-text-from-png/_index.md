@@ -201,7 +201,7 @@ A **corrected text**-et kell látnod a konzolon, ami megerősíti, hogy sikerese
 
 ## Vizuális összefoglaló
 
-![Perform OCR on image példája](/images/ocr-example.png){alt="perform OCR on image – előtte és után a helyesírás-javítás"}
+
 
 A képernyőképen bal oldalon egy zajos PNG, jobb oldalon pedig a tiszta, helyesírás-javított kimenet látható.
 

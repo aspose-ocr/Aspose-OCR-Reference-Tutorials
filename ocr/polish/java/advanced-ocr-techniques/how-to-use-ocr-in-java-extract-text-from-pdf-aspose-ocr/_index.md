@@ -93,7 +93,7 @@ W tym samouczku odkryjesz **jak używać przykładu Aspose OCR Java**, aby przek
 
 Dowiesz się także, kiedy dostosować liczbę wątków dla optymalnej wydajności, jak obsługiwać zaszyfrowane pliki PDF oraz dlaczego to podejście jest idealne do konwertowania zeskanowanych dokumentów PDF na przeszukiwalne archiwa.
 
-![jak używać OCR z Aspose OCR Java](/images/ocr-parallel.png "Ilustracja równoległego przetwarzania OCR w Javie – jak używać OCR")
+
 [jak używać OCR z Aspose OCR Java](/images/ocr-parallel.png "Ilustracja równoległego przetwarzania OCR w Javie – jak używać OCR")
 
 ## Szybkie odpowiedzi

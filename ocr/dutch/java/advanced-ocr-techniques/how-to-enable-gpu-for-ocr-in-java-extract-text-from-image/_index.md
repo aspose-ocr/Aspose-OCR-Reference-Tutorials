@@ -258,7 +258,7 @@ Klaar voor de volgende stap? Probeer de OCR‑output te voeden in een natural‑
 
 ---
 
-![Diagram dat laat zien hoe GPU in Aspose OCR Java‑code in te schakelen – hoe GPU in te schakelen](gpu-ocr-diagram.png)
+
 
 [Diagram dat laat zien hoe GPU in Aspose OCR Java‑code in te schakelen – hoe GPU in te schakelen](gpu-ocr-diagram.png)
 

@@ -203,4 +203,4 @@ Jste připraveni na další výzvu? Zkuste spojit více obrázků dohromady a vy
 
 Máte otázky ohledně konkrétního typu souboru nebo potřebujete pomoci s doladěním hodnoty `ContrastBoost`? Zanechte komentář níže nebo se připojte k Aspose fóru. Šťastné kódování a ať je váš OCR vždy přesný!  
 
-![Diagram showing original skewed image on the left and the deskewed, cleaned result on the right](deskew-diagram.png "Diagram ukazující původní nakloněný obrázek vlevo a vyrovnaný, vyčištěný výsledek vpravo")  
+  

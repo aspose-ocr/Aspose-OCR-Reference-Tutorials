@@ -282,6 +282,6 @@ Kami telah membahas seluruh siklus hidup **recognize text from png** menggunakan
 
 ## Tutorial Terkait
 
-- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Ekstrak Teks dari Gambar – Kenali Garis dengan Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-- [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/english/net/ocr-optimization/)
+- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/id/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Ekstrak Teks dari Gambar – Kenali Garis dengan Aspose.OCR](/ocr/id/net/image-and-drawing-recognition/recognize-line/)
+- [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/id/net/ocr-optimization/)

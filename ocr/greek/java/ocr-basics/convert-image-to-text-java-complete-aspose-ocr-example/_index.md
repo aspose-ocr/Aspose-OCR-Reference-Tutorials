@@ -211,10 +211,10 @@ Hello World
 
 Έχετε ερωτήσεις ή αντιμετωπίζετε μια δύσκολη εικόνα; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική!
 
-![παράδειγμα εξόδου μετατροπής εικόνας σε κείμενο java](image.png "convert image to text java")
+
 
 ## Τι Θα Πρέπει Να Μάθετε Στη Σειρά;
 
-- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/el/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/el/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/el/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

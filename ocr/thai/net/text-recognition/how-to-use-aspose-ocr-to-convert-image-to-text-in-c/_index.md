@@ -231,4 +231,4 @@ namespace AsposeOcrDemo
 
 Happy coding, and may your images always be crystal clear! 
 
-![วิธีใช้ Aspose OCR ตัวอย่าง](/images/aspose-ocr-demo.png "ภาพหน้าจอการใช้ Aspose OCR แสดงผลคอนโซล")
+

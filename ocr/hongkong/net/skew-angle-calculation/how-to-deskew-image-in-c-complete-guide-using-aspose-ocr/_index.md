@@ -35,7 +35,7 @@ url: /zh-hant/net/skew-angle-calculation/how-to-deskew-image-in-c-complete-guide
 
 不需要其他第三方工具。此函式庫內部已處理校正傾斜、OCR 以及語言偵測。
 
-![校正圖像示例](/images/deskew-example.png "使用 Aspose OCR 校正圖像")
+
 
 ## 步驟 1：設定專案並安裝 Aspose.OCR
 

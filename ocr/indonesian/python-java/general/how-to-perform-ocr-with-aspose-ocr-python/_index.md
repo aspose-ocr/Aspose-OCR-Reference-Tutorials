@@ -267,5 +267,5 @@ Menjalankan ini akan memberikan output ringkas yang sama seperti sebelumnya,
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
-- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/id/net/text-recognition/get-result-as-json/)
+- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/id/net/image-and-drawing-recognition/recognize-image-from-stream/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: OCR के रुचि क्षेत्र (ROI) का उपयोग करके OCR के लिए छवि लोड करना और आयत
   से टेक्स्ट निकालना सीखें, बिल पर राशि पहचानने के लिए एकदम उपयुक्त।
-draft: false
 keywords:
 - ocr region of interest
 - extract text from rectangle
@@ -238,6 +238,6 @@ Amount: 1,245.67
 
 ## आगे आप क्या सीखें?
 
-- [OCR में आयतें तैयार करके इमेज से टेक्स्ट निकालना कैसे करें](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Aspose.OCR डिटेक्ट एरिया मोड के साथ जावा में इमेज से टेक्स्ट निकालें](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [इमेज से टेक्स्ट निकालें – .NET के लिए Aspose.OCR के साथ OCR ऑप्टिमाइज़ेशन](/ocr/english/net/ocr-optimization/)
+- [OCR में आयतें तैयार करके इमेज से टेक्स्ट निकालना कैसे करें](/ocr/hi/net/ocr-optimization/prepare-rectangles/)
+- [Aspose.OCR डिटेक्ट एरिया मोड के साथ जावा में इमेज से टेक्स्ट निकालें](/ocr/hi/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [इमेज से टेक्स्ट निकालें – .NET के लिए Aspose.OCR के साथ OCR ऑप्टिमाइज़ेशन](/ocr/hi/net/ocr-optimization/)

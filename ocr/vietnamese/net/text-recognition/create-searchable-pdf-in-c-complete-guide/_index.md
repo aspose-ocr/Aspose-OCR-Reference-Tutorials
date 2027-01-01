@@ -256,4 +256,4 @@ Bạn có thể tự do điều chỉnh `PdfExportOptions` (nén, phiên bản P
 
 Có câu hỏi nào về việc mở rộng quy mô này lên hàng ngàn tệp hoặc tích hợp vào API ASP.NET không? Để lại bình luận bên dưới hoặc nhắn tin cho tôi trên GitHub—chúc lập trình vui!
 
-![Ví dụ PDF có thể tìm kiếm](/images/searchable-pdf.png "Ví dụ PDF có thể tìm kiếm")
+

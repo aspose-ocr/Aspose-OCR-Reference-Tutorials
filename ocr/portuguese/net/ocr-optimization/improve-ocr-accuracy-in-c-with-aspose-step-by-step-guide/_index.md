@@ -139,7 +139,7 @@ Se o resultado contiver símbolos estranhos, verifique novamente se você habili
 
 Se preferir um diagrama rápido do fluxo, veja a imagem abaixo. O texto alternativo inclui nossa palavra‑chave principal, atendendo aos requisitos de SEO.
 
-![Diagrama de fluxo para melhorar a precisão de OCR](/images/ocr-accuracy-flow.png "Diagrama mostrando as etapas para melhorar a precisão de OCR")
+
 
 ## Dicas Avançadas para **Melhorar Ainda Mais a Precisão de OCR**
 

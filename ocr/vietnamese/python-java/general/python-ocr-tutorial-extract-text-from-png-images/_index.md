@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Hướng dẫn OCR bằng Python cho thấy cách trích xuất văn bản từ các tệp
   PNG, đọc hình ảnh chứa văn bản và nhận dạng văn bản trong hình ảnh bằng một công
   cụ đơn giản, không có bản quyền.
-draft: false
 keywords:
 - python ocr tutorial
 - extract text png
@@ -248,7 +248,7 @@ Bạn sẽ thấy chuỗi đã nhận dạng được in ra và một tệp `sam
 
 ## Tổng quan Hình ảnh
 
-![Hướng dẫn OCR Python – tải ảnh cho OCR và trích xuất văn bản từ PNG](/images/python-ocr-flow.png)
+
 
 *Alt text:* *Sơ đồ hướng dẫn OCR Python mô tả luồng từ tải ảnh cho OCR đến trích xuất văn bản PNG.*
 
@@ -268,5 +268,5 @@ Có câu hỏi hoặc ảnh khó xử lý? Để lại bình luận bên dưới
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Trích xuất Văn bản từ Ảnh – Tối ưu hóa OCR với Aspose.OCR cho .NET](/ocr/english/net/ocr-optimization/)
-- [Cách OCR Văn bản Ảnh với Ngôn ngữ Sử dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Trích xuất Văn bản từ Ảnh – Tối ưu hóa OCR với Aspose.OCR cho .NET](/ocr/vi/net/ocr-optimization/)
+- [Cách OCR Văn bản Ảnh với Ngôn ngữ Sử dụng Aspose.OCR](/ocr/vi/java/ocr-operations/perform-ocr-language-selection/)

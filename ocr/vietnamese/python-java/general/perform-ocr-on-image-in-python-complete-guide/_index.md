@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Thực hiện OCR trên hình ảnh bằng Python chỉ trong vài dòng. Tìm hiểu
   cách tải hình ảnh cho OCR, nhận dạng văn bản từ PNG và sử dụng engine OCR một cách
   hiệu quả.
-draft: false
 keywords:
 - perform OCR on image
 - recognize text from PNG
@@ -191,6 +191,6 @@ Có câu hỏi hoặc hình ảnh lạ khiến bạn gặp khó khăn? Để l�
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Chuyển đổi hình ảnh thành văn bản – Thực hiện OCR trên hình ảnh từ URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Cách sử dụng AspOCR: Tiền xử lý bộ lọc OCR cho hình ảnh trong .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Cách trích xuất văn bản từ hình ảnh bằng cách chuẩn bị các hình chữ nhật trong OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Chuyển đổi hình ảnh thành văn bản – Thực hiện OCR trên hình ảnh từ URL](/ocr/vi/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Cách sử dụng AspOCR: Tiền xử lý bộ lọc OCR cho hình ảnh trong .NET](/ocr/vi/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Cách trích xuất văn bản từ hình ảnh bằng cách chuẩn bị các hình chữ nhật trong OCR](/ocr/vi/net/ocr-optimization/prepare-rectangles/)

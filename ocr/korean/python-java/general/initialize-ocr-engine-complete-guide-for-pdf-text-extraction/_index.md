@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Python에서 OCR 엔진을 초기화하여 사용자 정의 사전, 언어 설정 및 영역 타깃팅을 사용해 다중 페이지 PDF에서 텍스트를
   추출합니다.
-draft: false
 keywords:
 - initialize OCR engine
 - configure OCR language
@@ -281,6 +281,6 @@ for page_index, page in enumerate(pages, start=1):
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 확장하고, 추가 API 기능을 마스터하며, 프로젝트에 다양한 구현 방식을 적용할 수 있도록 도와줍니다.
 
-- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-- [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/ko/java/ocr-operations/)
+- [recognize text image with Aspose OCR for multiple languages](/ocr/ko/net/ocr-settings/working-with-different-languages/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/ko/net/ocr-optimization/)

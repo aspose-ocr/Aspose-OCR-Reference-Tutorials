@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Scopri come utilizzare la regione di interesse OCR per caricare l'immagine
   per l'OCR ed estrarre il testo da un rettangolo, perfetto per riconoscere l'importo
   su una fattura.
-draft: false
 keywords:
 - ocr region of interest
 - extract text from rectangle
@@ -222,6 +222,6 @@ Se incontri un problema, lascia un commento qui sotto—buon OCR!
 
 ## Cosa Dovresti Imparare Dopo?
 
-- [Come Estrarre Testo da Immagine Preparando Rettangoli in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Estrarre Testo da Immagine Java con Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Estrarre Testo da Immagine – Ottimizzazione OCR con Aspose.OCR per .NET](/ocr/english/net/ocr-optimization/)
+- [Come Estrarre Testo da Immagine Preparando Rettangoli in OCR](/ocr/it/net/ocr-optimization/prepare-rectangles/)
+- [Estrarre Testo da Immagine Java con Aspose.OCR Detect Areas Mode](/ocr/it/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Estrarre Testo da Immagine – Ottimizzazione OCR con Aspose.OCR per .NET](/ocr/it/net/ocr-optimization/)

@@ -252,4 +252,4 @@ Selamat coding, dan jika Anda menemui kendala, ingatlah untuk memeriksa kembali 
 
 --- 
 
-![Diagram yang menunjukkan alur OCR untuk mengenali teks Cina](ocr-flow.png)
+

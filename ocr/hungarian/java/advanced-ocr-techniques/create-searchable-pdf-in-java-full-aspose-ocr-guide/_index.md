@@ -263,6 +263,6 @@ Oszd meg tapasztalataidat vagy tegyél fel további kérdéseket a megjegyzések
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy könnyedén elsajátíthasd az API további funkcióit, illetve alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [PDF szöveg felismerése – OCR műveletek Aspose.OCR for Java használatával](/ocr/english/java/ocr-operations/)
-- [PDF dokumentumok OCR felismerése Aspose.OCR for Java-ban](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [PDF dokumentumok OCR felismerése Aspose.OCR for Java-ban (spanyol)](/ocr/spanish/java/ocr-operations/recognize-pdf/)
+- [PDF szöveg felismerése – OCR műveletek Aspose.OCR for Java használatával](/ocr/hu/java/ocr-operations/)
+- [PDF dokumentumok OCR felismerése Aspose.OCR for Java-ban](/ocr/hu/java/ocr-operations/recognize-pdf/)
+- [PDF dokumentumok OCR felismerése Aspose.OCR for Java-ban (spanyol)](/ocr/hu/java/ocr-operations/recognize-pdf/)

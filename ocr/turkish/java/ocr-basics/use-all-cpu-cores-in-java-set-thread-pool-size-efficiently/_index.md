@@ -87,7 +87,7 @@ Harici kütüphanelere gerek yok—sadece saf Java 8+ ve biraz hayal gücü.
 
 Bu maddeleri işaretlediyseniz, hazırsınız.
 
-![Use all CPU cores diagram](cpu-cores.png){alt="Java'da tüm CPU çekirdeklerini kullanma"}
+
 
 ## Adım 1: Motor Yapılandırmasına Erişme
 
@@ -255,6 +255,6 @@ Kodlamaktan keyif alın ve her çekirdeğin tam olarak kullanılmasını sağlay
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen teknikler üzerine inşa edilen yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [OCR Nasıl Kullanılır - Aspose.OCR for Java ile İleri Teknikler](/ocr/english/java/advanced-ocr-techniques/)
-- [.NET'te OCR Doğruluğunu Artırmak İçin İş Parçacığı Sayısını Ayarlama](/ocr/english/net/ocr-settings/set-threads-count/)
-- [Aspose OCR ile Metin Görüntüsü Tanıma – Tam Java OCR Öğreticisi](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [OCR Nasıl Kullanılır - Aspose.OCR for Java ile İleri Teknikler](/ocr/tr/java/advanced-ocr-techniques/)
+- [.NET'te OCR Doğruluğunu Artırmak İçin İş Parçacığı Sayısını Ayarlama](/ocr/tr/net/ocr-settings/set-threads-count/)
+- [Aspose OCR ile Metin Görüntüsü Tanıma – Tam Java OCR Öğreticisi](/ocr/tr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

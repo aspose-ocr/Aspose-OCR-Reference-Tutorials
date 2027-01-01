@@ -184,7 +184,7 @@ print(f"Structured OCR result saved to {output_path}")
 
 فيما يلي لقطة قبل وبعد لخط أنابيب المعالجة المسبقة. لاحظ كيف ارتفع التباين واختفت الضوضاء.
 
-![معالجة الصورة للـ OCR – الأصلية مقابل المنقحة](/images/ocr_preprocess_example.png){: .align-center alt="مثال على معالجة الصورة للـ OCR"}
+
 
 *إذا كنت فضوليًا:* استبدل `ocrutil.preprocess` بإجراء OpenCV الخاص بك وستظل تتبع نفس فلسفة **preprocess image for OCR**—الحدّ، الترشيح، ثم الإرسال.
 
@@ -216,6 +216,6 @@ print(f"Structured OCR result saved to {output_path}")
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [استخراج النص من صورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [استخراج النص من صورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/english/net/ocr-optimization/)
-- [كيفية ضبط قيمة العتبة في التعرف على صورة OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [استخراج النص من صورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/ar/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [استخراج النص من صورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/ar/net/ocr-optimization/)
+- [كيفية ضبط قيمة العتبة في التعرف على صورة OCR](/ocr/ar/net/ocr-settings/set-threshold-value/)

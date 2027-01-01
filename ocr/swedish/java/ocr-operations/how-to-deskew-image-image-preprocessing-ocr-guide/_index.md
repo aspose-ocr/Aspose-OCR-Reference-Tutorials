@@ -213,6 +213,6 @@ Du har nu en solid förståelse för **hur man räta upp bild** och varför varj
 
 De följande handledningarna täcker nära besläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Calculate Skew Angle for OCR Image Preprocessing](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/sv/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Calculate Skew Angle for OCR Image Preprocessing](/ocr/sv/net/skew-angle-calculation/calculate-skew-angle/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/sv/net/ocr-settings/set-threshold-value/)

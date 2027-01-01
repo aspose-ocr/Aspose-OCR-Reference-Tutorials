@@ -262,6 +262,6 @@ Ognuno di questi argomenti si basa sul **Python OCR library** che hai appena con
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/it/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Extract Text from Images Using OCR Operation on Folders](/ocr/it/net/ocr-configuration/ocr-operation-with-folder/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/it/net/ocr-optimization/)

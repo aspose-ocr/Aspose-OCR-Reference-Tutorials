@@ -47,7 +47,7 @@ Avant de commencer, assurez‑vous d’avoir :
 
 C’est tout—aucun package NuGet qui contacte Internet au moment de l’exécution.
 
-![Diagramme montrant le flux OCR hors ligne – comment créer un moteur OCR sans appels réseau](offline-ocr-diagram.png)
+
 
 *Texte alternatif de l’image : diagramme de création d’un moteur OCR hors ligne*
 

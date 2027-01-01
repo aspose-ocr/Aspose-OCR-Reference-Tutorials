@@ -199,7 +199,7 @@ Extracted text: ПАСПОРТ РФ № 1234567890 ИМЯ ФАМИЛИЯ ДАТ�
 | 方向错误 | 图像旋转了 90° | 设置 `ocr_engine.auto_rotate = True` |
 | 性能慢 | 大图像（>5 MP） | 在识别前使用 `aocr.Image.resize(width=1024)` 调整大小 |
 
-![展示 Python 代码从护照扫描中提取西里尔文字的示例](ocr_example.png "perform OCR on image 示例")
+
 
 *Alt 文本：“perform OCR on image 示例，展示 Python 代码从护照扫描中提取西里尔文字。”*
 
@@ -224,6 +224,6 @@ Extracted text: ПАСПОРТ РФ № 1234567890 ИМЯ ФАМИЛИЯ ДАТ�
 
 以下教程涵盖与本指南技术紧密相关的主题。每个资源都提供完整可运行的代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [使用 Aspose OCR 从图像提取文本 – 分步指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [将图像转换为文本 – 从 URL 执行 OCR](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [使用 Aspose.OCR 的语言选择提取图像文本（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [使用 Aspose OCR 从图像提取文本 – 分步指南](/ocr/zh/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [将图像转换为文本 – 从 URL 执行 OCR](/ocr/zh/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [使用 Aspose.OCR 的语言选择提取图像文本（C#）](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)

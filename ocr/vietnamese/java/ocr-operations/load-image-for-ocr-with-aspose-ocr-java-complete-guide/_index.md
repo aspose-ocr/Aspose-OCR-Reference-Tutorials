@@ -47,7 +47,7 @@ Trong tutorial này chúng ta sẽ đi qua từng dòng code cần thiết để
 
 Không cần kinh nghiệm trước với Aspose, chỉ cần một IDE hỗ trợ Java và một tệp ảnh nhỏ. Hãy bắt đầu.
 
-![Sơ đồ mô tả luồng tải ảnh để OCR, áp dụng sửa lỗi chính tả và lấy văn bản](load-image-ocr.png "sơ đồ tải ảnh để OCR")
+
 
 ## Bước 1 – Tải Ảnh Để OCR
 
@@ -163,6 +163,6 @@ Chúc lập trình vui vẻ, và hy vọng kết quả OCR của bạn luôn tro
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/vi/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/vi/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/vi/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

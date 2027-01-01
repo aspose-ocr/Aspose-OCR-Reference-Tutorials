@@ -288,10 +288,10 @@ Próbáld ki, kísérletezz további szűrőkkel, és nézd meg, ahogy az OCR er
 
 ---
 
-![Deskewed image example](deskewed_example.png){alt="hogyan korrigáljuk a kép dőlését az Aspose OCR segítségével"}
+
 
 ## Kapcsolódó tutorialok
 
-- [Kép előfeldolgozása OCR‑hez Aspose.OCR szűrőkkel .NET‑hez](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Hogyan állítsuk be a küszöbértéket OCR képfelismerésben](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [Hogyan OCR‑eljünk képet – OCR végrehajtása képen OCR képfelismerésben](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Kép előfeldolgozása OCR‑hez Aspose.OCR szűrőkkel .NET‑hez](/ocr/hu/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Hogyan állítsuk be a küszöbértéket OCR képfelismerésben](/ocr/hu/net/ocr-settings/set-threshold-value/)
+- [Hogyan OCR‑eljünk képet – OCR végrehajtása képen OCR képfelismerésben](/ocr/hu/net/image-and-drawing-recognition/perform-ocr-on-image/)

@@ -222,6 +222,6 @@ Confidence: 98.73%
 
 以下教程与本指南的技术紧密相关，帮助你进一步掌握 API 的其他功能，并探索在项目中实现的不同方案。每篇资源均提供完整可运行的代码示例和逐步说明。
 
-- [使用 Aspose.OCR 进行语言选择的图像文本提取 C# 示例](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [使用 Aspose OCR 进行多语言文本识别](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [使用 Aspose.OCR for .NET 提取图像文本的完整指南](/ocr/english/net/text-recognition/get-recognition-result/)
+- [使用 Aspose.OCR 进行语言选择的图像文本提取 C# 示例](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [使用 Aspose OCR 进行多语言文本识别](/ocr/zh/net/ocr-settings/working-with-different-languages/)
+- [使用 Aspose.OCR for .NET 提取图像文本的完整指南](/ocr/zh/net/text-recognition/get-recognition-result/)

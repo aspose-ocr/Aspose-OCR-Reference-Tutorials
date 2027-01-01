@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: قم بتشغيل تقنية التعرف الضوئي على الأحرف (OCR) على الصورة لاستخراج النص
   من ملف PNG وإنشاء ملف PDF قابل للبحث. تعلم كيفية التعرف على النص في الصورة وتحويل
   PNG إلى PDF في دقائق.
-draft: false
 keywords:
 - run OCR on image
 - extract text from png
@@ -144,7 +144,7 @@ if __name__ == "__main__":
 
 إذا قمت بإلغاء التعليق عن قسم PDF، ستحصل أيضًا على `article_searchable.pdf`، والذي يمكنك فتحه بأي عارض PDF واستخدام صندوق البحث **Ctrl + F** لتحديد الكلمات فورًا.
 
-![مثال ناتج تشغيل OCR على الصورة](example.png "تشغيل OCR على الصورة – نتائج hOCR و PDF")
+
 
 ## كيفية استخراج النص من PNG باستخدام OcrEngine
 

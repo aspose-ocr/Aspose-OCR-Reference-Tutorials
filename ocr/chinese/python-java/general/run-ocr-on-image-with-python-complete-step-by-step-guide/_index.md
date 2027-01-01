@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: 使用 Python 对图像进行 OCR 并查看置信度分数。了解如何过滤低置信度词汇、设置阈值以及处理边缘情况。
-draft: false
 keywords:
 - run OCR on image
 - Python OCR tutorial
@@ -319,6 +319,6 @@ A: EasyOCR 会在检测到兼容的 GPU 与已安装的 PyTorch 时自动使用 
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并探索其他实现方式：
 
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/zh/net/ocr-settings/set-threshold-value/)
+- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/zh/net/text-recognition/get-result-as-json/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/zh/net/ocr-optimization/)

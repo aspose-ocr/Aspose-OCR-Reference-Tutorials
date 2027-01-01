@@ -222,10 +222,10 @@ pdf_save_options.compression = "None"
 
 هل لديك أسئلة إضافية حول **how to run OCR** بلغات أو أطر أخرى؟ اترك تعليقًا أدناه، ونتمنى لك برمجة سعيدة! 
 
-![مخطط يوضح التدفق من الصورة الممسوحة → محرك OCR → PDF قابل للبحث (create searchable pdf)](searchable-pdf-flow.png "مخطط تدفق إنشاء PDF قابل للبحث")
+
 
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
-- [كيفية التعرف الضوئي على النص في PDF باستخدام .NET مع Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [تحويل الصور إلى PDF C# – حفظ نتيجة OCR متعددة الصفحات](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [كيفية التعرف الضوئي على نص الصورة مع اللغة باستخدام Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [كيفية التعرف الضوئي على النص في PDF باستخدام .NET مع Aspose.OCR](/ocr/ar/net/text-recognition/recognize-pdf/)
+- [تحويل الصور إلى PDF C# – حفظ نتيجة OCR متعددة الصفحات](/ocr/ar/net/ocr-optimization/save-multipage-result-as-document/)
+- [كيفية التعرف الضوئي على نص الصورة مع اللغة باستخدام Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-language-selection/)

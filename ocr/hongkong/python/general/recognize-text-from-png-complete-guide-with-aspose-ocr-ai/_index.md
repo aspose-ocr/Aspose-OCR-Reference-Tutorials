@@ -71,7 +71,7 @@ url: /zh-hant/python/general/recognize-text-from-png-complete-guide-with-aspose-
 
 不需要外部服務，也沒有隱藏的魔法——只有純粹的 Python 程式碼，你可以直接放入 `.py` 檔案執行。
 
-![Diagram of recognize text from png workflow](workflow.png){alt="從 PNG 識別文字工作流程圖"}
+
 
 ## 前置需求
 
@@ -301,6 +301,6 @@ python recognize_text_from_png_batch.py
 
 以下教學與本篇內容緊密相關，能幫助你進一步掌握 API 功能或探索其他實作方式：
 
-- [如何在 Aspose.OCR for .NET 中使用 List 進行批次 OCR 圖片](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [在資料夾上執行 OCR 操作以擷取圖像文字](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [使用 Aspose.OCR 依語言 OCR 圖像文字](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [如何在 Aspose.OCR for .NET 中使用 List 進行批次 OCR 圖片](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-list/)
+- [在資料夾上執行 OCR 操作以擷取圖像文字](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-folder/)
+- [使用 Aspose.OCR 依語言 OCR 圖像文字](/ocr/zh-hant/java/ocr-operations/perform-ocr-language-selection/)

@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-01-12
 description: OCRエンジンPythonを使用してPDFからテキストを抽出 – OCRでPDFを読み取り、OCR用に画像をロードし、構造化された結果を取得する方法を学びましょう。
-draft: false
 keywords:
 - extract text from pdf
 - read pdf with ocr
@@ -37,7 +37,7 @@ PDFからテキストを抽出する必要があったことはありますか�
 
 ---
 
-![OCRエンジンがPDFを処理し、構造化テキストを出力する様子を示す図。](images/ocr_flow.png "PDFからテキストを抽出する図")
+
 
 *画像代替テキスト: OCR処理手順を示す PDFからテキストを抽出する図。*
 

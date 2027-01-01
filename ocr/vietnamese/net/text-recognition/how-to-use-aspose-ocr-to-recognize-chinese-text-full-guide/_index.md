@@ -44,7 +44,7 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn đã có:
 
 Đó là tất cả—không cần gì thêm. Bắt đầu thôi.
 
-![How to Use Aspose OCR example](/images/how-to-use-aspose-ocr.png "how to use aspose OCR example")
+
 
 ## Bước 1: Cài Đặt Gói NuGet Aspose.OCR
 

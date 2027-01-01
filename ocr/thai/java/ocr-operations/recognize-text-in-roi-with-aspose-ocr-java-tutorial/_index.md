@@ -180,12 +180,12 @@ System.out.println(testEngine.recognize());
 
 ลองใช้กับฟอร์มของคุณเอง, ปรับพิกัดให้เหมาะ, แล้วคุณจะสามารถอัตโนมัติการกรอกข้อมูลจากเอกสารสแกนได้อย่างมืออาชีพ มีคำถามหรือฟอร์มที่ทำงานยาก? แสดงความคิดเห็นด้านล่าง—ขอให้สนุกกับการเขียนโค้ด!
 
-![ตัวอย่าง Java OCR ROI – จดจำข้อความใน ROI](/images/ocr-roi-example.png){alt="จดจำข้อความใน ROI โดยใช้ Aspose OCR Java"}
+
 
 ---
 
 ## สิ่งที่คุณควรเรียนต่อไป
 
-- [วิธีการจดจำสี่เหลี่ยมหน้ากระดาษสำหรับการจดจำข้อความ OCR ใน Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-- [ดึงข้อความจากรูปภาพ Java ด้วยโหมด Detect Areas ของ Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [แปลงรูปภาพเป็นข้อความ – จดจำข้อความจากรูปภาพและดึงสี่เหลี่ยมพื้นที่ข้อความ](/ocr/english/java/ocr-basics/get-rectangles-with-text-areas/)
+- [วิธีการจดจำสี่เหลี่ยมหน้ากระดาษสำหรับการจดจำข้อความ OCR ใน Aspose.OCR](/ocr/th/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [ดึงข้อความจากรูปภาพ Java ด้วยโหมด Detect Areas ของ Aspose.OCR](/ocr/th/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [แปลงรูปภาพเป็นข้อความ – จดจำข้อความจากรูปภาพและดึงสี่เหลี่ยมพื้นที่ข้อความ](/ocr/th/java/ocr-basics/get-rectangles-with-text-areas/)

@@ -49,7 +49,7 @@ Keine externen Dienste, kein manuelles Kopieren – nur reines C# und eine z
 
 Falls Ihnen etwas davon fehlt, legen Sie jetzt eine Pause ein und installieren Sie es; der Rest des Leitfadens geht davon aus, dass alles bereits vorhanden ist.
 
-![Beispiel für Batch-OCR](/images/how-to-batch-ocr.png "Diagramm zum Batch-OCR")
+
 
 ## Schritt 1: Das Aspose.OCR‑NuGet‑Paket installieren
 

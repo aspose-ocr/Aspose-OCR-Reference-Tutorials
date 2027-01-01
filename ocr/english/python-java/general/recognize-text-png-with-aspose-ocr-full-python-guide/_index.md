@@ -169,7 +169,7 @@ Batch processing is a common real‑world scenario when you need to **extract te
 
 Below is a tiny screenshot of the console output.
 
-![recognize text png example](path/to/console_screenshot.png "Console output after running the OCR script – recognize text png")
+
 
 ---
 

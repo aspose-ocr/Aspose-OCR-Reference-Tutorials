@@ -102,7 +102,7 @@ Aspose 讓這一步變得毫不費力：`recognizeToPdf` 會執行辨識引擎�
 ```
 
 執行程式後，開啟 `french_invoice_searchable.pdf`。嘗試搜尋發票中確定會出現的詞彙（例如 “Total”）。若高亮正確定位到相應位置，代表你已成功 **create searchable pdf**。  
-![Create searchable PDF example](example.png)<!-- alt text includes primary keyword -->
+<!-- alt text includes primary keyword -->
 
 ### 預期輸出
 

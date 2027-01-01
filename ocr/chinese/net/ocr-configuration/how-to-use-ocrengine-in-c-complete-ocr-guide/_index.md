@@ -307,6 +307,6 @@ namespace OcrEngineDemo
 
 以下教程涵盖了与本指南技术紧密相关的主题，提供完整的代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中尝试不同实现方式。
 
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
-- [How to Perform OCR on Archive Images with Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/zh/net/text-recognition/recognize-pdf/)
+- [How to Extract OCR – OCR Configuration](/ocr/zh/net/ocr-configuration/)
+- [How to Perform OCR on Archive Images with Aspose.OCR for .NET](/ocr/zh/net/ocr-configuration/ocr-operation-with-archive/)

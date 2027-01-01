@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: كيفية ضبط اللغة في محرك OCR واستخراج النص المكتوب يدوياً من الصور – دليل
   خطوة بخطوة لتحويل الصورة إلى نص.
-draft: false
 keywords:
 - how to set language
 - extract handwritten text
@@ -62,7 +62,7 @@ ocr_engine.recognize_handwritten = True
 
 > **نصيحة احترافية:** إذا كنت تعالج مستندات بعدة لغات، أنشئ محركًا منفصلًا لكل لغة أو غيّر `ocr_engine.language` ديناميكيًا قبل كل استدعاء. هذا يُجنبك تحميل مجموعات أحرف غير مستخدمة.
 
-![لقطة شاشة لتكوين محرك OCR تُظهر كيفية ضبط اللغة](/images/ocr-set-language.png "كيفية ضبط اللغة على محرك OCR")
+
 
 *نص بديل للصورة: “كيفية ضبط اللغة على شاشة تكوين محرك OCR.”*
 

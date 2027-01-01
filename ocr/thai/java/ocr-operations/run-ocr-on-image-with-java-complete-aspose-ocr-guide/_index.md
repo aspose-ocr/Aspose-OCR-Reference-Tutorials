@@ -184,7 +184,7 @@ java -Dfile.encoding=UTF-8 -cp "libs/*" LanguageExample
 
 ## ภาพรวมเชิงภาพ
 
-![แผนภาพตัวอย่างการ Run OCR บนภาพ](ocr_flow.png "แผนภาพตัวอย่างการ Run OCR บนภาพ")
+
 
 แผนภาพด้านบนแสดงกระบวนการ: **run OCR on image → language configuration → auto detect language OCR (optional) → extract text from PNG**.
 

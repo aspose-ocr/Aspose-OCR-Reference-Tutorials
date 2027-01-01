@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Como usar OCR em Python para reconhecer texto de imagem, extrair texto,
   converter imagem em texto e limpar o texto OCR com pós‑processamento de IA.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -228,4 +228,4 @@ Sinta‑se à vontade para adaptar o código ao seu fluxo de trabalho específic
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Extrair texto de imagem – otimização OCR com Aspose.OCR para .NET](/ocr/english/net/ocr-optimization/)
+- [Extrair texto de imagem – otimização OCR com Aspose.OCR para .NET](/ocr/pt/net/ocr-optimization/)

@@ -211,4 +211,4 @@ Thank you for your business!
 
 برمجة سعيدة، ولتكن OCR دائمًا دقيقة! 
 
-![مثال استخراج النص من PNG](/images/extract-text-from-png.png "استخراج النص من PNG – عرض Aspose OCR")
+

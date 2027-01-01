@@ -29,7 +29,7 @@ Har du någonsin undrat **hur man utför OCR** på en suddig, sned bild utan att
 
 Den goda nyheten? Genom att lägga till några smarta förbehandlingssteg—**preprocess image for OCR**, **remove noise from image**, **auto deskew image**, och **boost image contrast**—kan du förvandla ett kaos till läsbar text på sekunder. Nedan får du ett färdigt C#‑exempel som gör exakt det, plus resonemanget bakom varje filter.
 
-![how to perform OCR example](ocr-example.png "how to perform OCR example")
+
 
 ## Vad du kommer att lära dig
 

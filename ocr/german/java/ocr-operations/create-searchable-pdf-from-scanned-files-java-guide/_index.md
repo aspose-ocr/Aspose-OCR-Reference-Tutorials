@@ -100,7 +100,7 @@ Das Ausführen des Programms gibt „Conversion completed.“ aus und Sie finden
 
 | Vorher (gescannt) | Nachher (durchsuchbar) |
 |-------------------|------------------------|
-| ![Beispiel für durchsuchbares PDF](image.png) | Gleiche visuelle Anordnung, aber Sie können jetzt Text in das Suchfeld eingeben und Treffer sofort finden. |
+|  | Gleiche visuelle Anordnung, aber Sie können jetzt Text in das Suchfeld eingeben und Treffer sofort finden. |
 
 *(Das obige Bild ist ein Platzhalter; ersetzen Sie es durch einen Screenshot Ihres eigenen PDFs, wenn Sie dieses Tutorial veröffentlichen.)*
 

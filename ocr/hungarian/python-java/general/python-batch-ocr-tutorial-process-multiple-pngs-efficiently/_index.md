@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Python kötegelt OCR útmutató, amely megmutatja, hogyan futtathatunk több
   szálú OCR-t egy PNG képeket tartalmazó mappán a Tesseract és a pathlib használatával.
   Tanulj meg gyors kötegelt képoszlopolvasást Pythonban.
-draft: false
 keywords:
 - python batch ocr tutorial
 - multithreaded OCR in Python
@@ -229,7 +229,7 @@ The script is ready to drop into any pipeline, whether you’re processing recei
 
 Got questions? Feel free to comment below, and happy coding!
 
-![Munkafolyamat-diagram a python batch ocr tutorial több PNG fájl párhuzamos feldolgozásáról](/images/python-batch-ocr-workflow.png){.center width=600 alt="python batch ocr tutorial munkafolyamata"}
+
 
 ---
 
@@ -237,6 +237,6 @@ Got questions? Feel free to comment below, and happy coding!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose OCR Tutorial – Optikai karakterfelismerés](/ocr/english/)
-- [Hogyan batch OCR képeket listával az Aspose.OCR .NET-ben](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Képszöveg kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose OCR Tutorial – Optikai karakterfelismerés](/ocr/hu/)
+- [Hogyan batch OCR képeket listával az Aspose.OCR .NET-ben](/ocr/hu/net/ocr-configuration/ocr-operation-with-list/)
+- [Képszöveg kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)

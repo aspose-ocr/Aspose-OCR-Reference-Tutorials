@@ -40,7 +40,7 @@ In deze gids lopen we het volledige proces door: van het installeren van de SDK 
 
 > **Pro tip:** Als je op een nieuwe machine werkt, voer dan `dotnet restore` uit na het toevoegen van het pakket om er zeker van te zijn dat alle afhankelijkheden correct worden gedownload.
 
-![voorbeeld van het herkennen van Chinese tekst](/images/ocr-chinese.png "Voorbeeld van het herkennen van Chinese tekst vanuit een JPG")
+
 
 *Afbeeldings‑alt‑tekst: “herken Chinese tekst vanuit een JPEG met Aspose.OCR”*
 

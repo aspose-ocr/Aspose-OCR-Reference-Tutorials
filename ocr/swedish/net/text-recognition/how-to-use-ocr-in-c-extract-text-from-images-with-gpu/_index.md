@@ -158,7 +158,7 @@ ocrEngine.DetectOrientation = true;
 
 Nedan är ett enkelt diagram som illustrerar **how to use OCR** med valfri GPU‑acceleration. Det är inte ett krav för att koden ska köras, men det hjälper dig att se helheten.
 
-![Diagram som visar hur man använder OCR med GPU‑behandling](/images/ocr-gpu-flow.png)
+
 
 *Alt text:* *Diagram som visar hur man använder OCR med GPU‑behandling, med markering av fallback till CPU när det behövs.*
 

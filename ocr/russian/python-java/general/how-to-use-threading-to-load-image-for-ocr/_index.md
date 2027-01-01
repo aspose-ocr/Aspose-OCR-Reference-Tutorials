@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Как использовать многопоточность для загрузки изображения для OCR в Python.
   Узнайте асинхронную обработку OCR с обратными вызовами, фоновыми потоками и загрузкой
   изображений всего за несколько шагов.
-draft: false
 keywords:
 - how to use threading
 - load image for OCR

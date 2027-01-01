@@ -290,6 +290,6 @@ Jeśli napotkasz jakiekolwiek problemy — np. obraz nie ładuje się lub tabele
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Wyodrębnij tekst z obrazu – optymalizacja OCR z Aspose.OCR dla .NET](/ocr/english/net/ocr-optimization/)
-- [Popraw dokładność OCR przy użyciu sprawdzania pisowni w obrazach](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
-- [Popraw dokładność OCR – tryb wykrywania obszarów w OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
+- [Wyodrębnij tekst z obrazu – optymalizacja OCR z Aspose.OCR dla .NET](/ocr/pl/net/ocr-optimization/)
+- [Popraw dokładność OCR przy użyciu sprawdzania pisowni w obrazach](/ocr/pl/net/ocr-optimization/result-correction-with-spell-checking/)
+- [Popraw dokładność OCR – tryb wykrywania obszarów w OCR](/ocr/pl/net/text-recognition/ocr-detect-areas-mode/)

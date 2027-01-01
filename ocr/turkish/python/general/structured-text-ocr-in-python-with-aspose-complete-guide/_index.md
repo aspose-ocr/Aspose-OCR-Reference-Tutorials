@@ -233,7 +233,7 @@ Tüm bunlar, herhangi bir Python projesine ekleyebileceğiniz tek bir, bağıms�
 
 Eğer toplu olarak **how to OCR image** dosyaları hakkında meraklıysanız, bir dizin üzerinde döngü kurup her JSON sonucunu bir ana dosyaya eklemeyi düşünün. Aynı desen PDF'ler için de çalışır—önce her sayfayı bir görüntüye dönüştürün.
 
-![Yapılandırılmış OCR Boru Hattı Diyagramı – load image OCR, preprocessing, OCR engine, AI post‑processing, and output](/images/structured_ocr_pipeline.png "yapılandırılmış metin ocr boru hattı")
+
 
 *Görsel alt metni: yapılandırılmış metin OCR boru hattı illüstrasyonu*  
 
@@ -249,5 +249,5 @@ Bir sorunla karşılaşırsanız, aşağıya yorum bırakın veya en son API de�
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Görüntü Tanıma'da JSON Sonucu için Aspose OCR Nasıl Kullanılır](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Aspose.OCR Kullanarak Dil ile Görüntü Metnini OCR Yapma](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Görüntü Tanıma'da JSON Sonucu için Aspose OCR Nasıl Kullanılır](/ocr/tr/net/text-recognition/get-result-as-json/)
+- [Aspose.OCR Kullanarak Dil ile Görüntü Metnini OCR Yapma](/ocr/tr/java/ocr-operations/perform-ocr-language-selection/)

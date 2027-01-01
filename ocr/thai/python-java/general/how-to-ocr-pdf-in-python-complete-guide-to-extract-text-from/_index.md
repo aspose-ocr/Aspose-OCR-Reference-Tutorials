@@ -263,12 +263,12 @@ python ocr_pdf.py > extracted_text.txt
 
 มีคำถามเกี่ยวกับการจัดการ PDF ที่เข้ารหัสหรือการเชื่อมต่อกับคลาวด์สตอเรจหรือไม่? แสดงความคิดเห็นด้านล่าง—ขอให้โค้ดสนุก!
 
-![แผนภาพแสดงขั้นตอนการทำ OCR PDF – วิธีทำ OCR PDF, โหลด PDF จากสตรีม, จดจำหน้า, และสกัดข้อความ](ocr-pdf-workflow.png "แผนภาพขั้นตอนการทำ OCR PDF")
+
 
 ## สิ่งที่คุณควรเรียนต่อไป?
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจคของคุณเอง
 
-- [วิธีทำ OCR PDF ด้วย .NET กับ Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [วิธีสกัดข้อความจากภาพด้วย Aspose.OCR สำหรับ .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [วิธีสกัดข้อความจากไฟล์ ZIP ด้วย Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [วิธีทำ OCR PDF ด้วย .NET กับ Aspose.OCR](/ocr/th/net/text-recognition/recognize-pdf/)
+- [วิธีสกัดข้อความจากภาพด้วย Aspose.OCR สำหรับ .NET](/ocr/th/net/text-recognition/get-recognition-result/)
+- [วิธีสกัดข้อความจากไฟล์ ZIP ด้วย Aspose.OCR สำหรับ .NET](/ocr/th/net/ocr-configuration/ocr-operation-with-archive/)

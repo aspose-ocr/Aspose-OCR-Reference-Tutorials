@@ -160,7 +160,7 @@ def plot_character_grid(chars, title="OCR Character Set"):
 plot_character_grid(latin_chars, title="Latin OCR Character Set")
 ```
 
-> **圖片說明文字：** ![OCR 字元集圖示](ocr_character_set.png){alt="OCR 字元集概覽"}
+> **圖片說明文字：** 
 
 此圖示並非核心解決方案所必需，但它展示了如何 **use OCR engine** 的中繼資料超越純文字列印的應用。
 
@@ -212,6 +212,6 @@ else:
 
 以下教學與本指南所示技術緊密相關，能幫助您進一步掌握 API 功能，並在自己的專案中探索其他實作方式。
 
-- [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
-- [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Aspose OCR Tutorial – Optical Character Recognition](/ocr/zh-hant/)
+- [OCR Post Processing – Get Character Choices](/ocr/zh-hant/net/text-recognition/get-choices-for-recognized-characters/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/zh-hant/net/ocr-settings/set-threshold-value/)

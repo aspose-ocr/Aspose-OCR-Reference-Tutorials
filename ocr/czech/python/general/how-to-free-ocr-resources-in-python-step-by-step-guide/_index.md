@@ -252,4 +252,4 @@ Jste připraveni na další výzvu? Zkuste nahradit výchozí Aspose model vlast
 
 Máte otázky nebo vlastní chytrý tip? Zanechte komentář, podělte se o své zkušenosti a udržujme OCR komunitu v chodu. Šťastné kódování! 
 
-![Diagram showing how to free ocr resources after processing](image.png)
+

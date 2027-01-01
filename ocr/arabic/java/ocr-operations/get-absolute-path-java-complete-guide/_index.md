@@ -250,6 +250,6 @@ Verified: directory exists.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [How to Set Aspose OCR License and Verify It in Java](/ocr/english/java/ocr-basics/set-license/)
-- [How to OCR PDF Documents with Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [How to Set Aspose OCR License and Verify It in Java](/ocr/ar/java/ocr-basics/set-license/)
+- [How to OCR PDF Documents with Aspose.OCR for Java](/ocr/ar/java/ocr-operations/recognize-pdf/)
+- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/ar/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

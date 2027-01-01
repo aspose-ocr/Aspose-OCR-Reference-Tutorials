@@ -287,10 +287,10 @@ Deneyin, ek filtreler ekleyin ve OCR sonuçlarınızın “meh”den “wow”a 
 
 ---
 
-![Deskewed image example](deskewed_example.png){alt="Aspose OCR kullanarak görüntüyü nasıl düzeltirsiniz"}
+
 
 ## İlgili Öğreticiler
 
-- [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/tr/net/ocr-optimization/preprocessing-filters-for-image/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/tr/net/ocr-settings/set-threshold-value/)
+- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/tr/net/image-and-drawing-recognition/perform-ocr-on-image/)

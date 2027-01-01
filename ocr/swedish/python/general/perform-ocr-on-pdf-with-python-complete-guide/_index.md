@@ -297,6 +297,6 @@ A: Absolutely. Replace the `aocr` calls with `pytesseract.image_to
 
 De följande handledningarna täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man OCR‑ar PDF i .NET med Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Hur man utför bildtextutdragning från ström med Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Hur man extraherar text från bild från URL med Aspose.OCR för Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Hur man OCR‑ar PDF i .NET med Aspose.OCR](/ocr/sv/net/text-recognition/recognize-pdf/)
+- [Hur man utför bildtextutdragning från ström med Aspose OCR](/ocr/sv/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Hur man extraherar text från bild från URL med Aspose.OCR för Java](/ocr/sv/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

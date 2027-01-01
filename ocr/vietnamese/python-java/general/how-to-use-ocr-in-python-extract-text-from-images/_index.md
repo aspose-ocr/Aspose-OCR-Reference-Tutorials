@@ -258,5 +258,5 @@ Có câu hỏi nào về việc xử lý phông chữ khó, tối ưu hiệu nă
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ code hoàn chỉnh kèm giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Trích Xuất Văn Bản từ Hình Ảnh – Tối Ưu Hóa OCR với Aspose.OCR cho .NET](/ocr/english/net/ocr-optimization/)
-- [Trích Xuất Văn Bản Hình Ảnh C# với Lựa Chọn Ngôn Ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Trích Xuất Văn Bản từ Hình Ảnh – Tối Ưu Hóa OCR với Aspose.OCR cho .NET](/ocr/vi/net/ocr-optimization/)
+- [Trích Xuất Văn Bản Hình Ảnh C# với Lựa Chọn Ngôn Ngữ bằng Aspose.OCR](/ocr/vi/net/ocr-configuration/ocr-operation-with-language-selection/)

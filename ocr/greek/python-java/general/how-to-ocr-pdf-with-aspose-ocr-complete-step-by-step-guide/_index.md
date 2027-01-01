@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-03
 description: Πώς να κάνετε OCR σε PDF χρησιμοποιώντας το Aspose OCR Java. Μάθετε πώς
   να εκτελείτε OCR σε PDF, να αναγνωρίζετε κείμενο σε PDF, να μετατρέπετε PDF σε JSON
   και να φορτώνετε PDF για OCR με λίγες μόνο γραμμές κώδικα.
-draft: false
 keywords:
 - how to ocr pdf
 - run ocr on pdf

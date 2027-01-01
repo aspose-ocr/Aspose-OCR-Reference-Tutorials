@@ -223,6 +223,6 @@ engine.Save("output.docx", new WordSaveOptions { PreserveLayout = true });
 
 ## 相關教學
 
-- [使用 Aspose.OCR 進行語言選擇的 C# 圖像文字提取](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [透過在 OCR 中準備矩形來提取圖像文字的方法](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [提取圖像文字 – 使用 Aspose.OCR 辨識行](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
+- [使用 Aspose.OCR 進行語言選擇的 C# 圖像文字提取](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [透過在 OCR 中準備矩形來提取圖像文字的方法](/ocr/zh-hant/net/ocr-optimization/prepare-rectangles/)
+- [提取圖像文字 – 使用 Aspose.OCR 辨識行](/ocr/zh-hant/net/image-and-drawing-recognition/recognize-line/)

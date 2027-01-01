@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-03
 description: Hogyan használjuk az Aspose OCR Java-t PDF OCR-hez. Tanulja meg, hogyan
   futtasson OCR-t PDF-en, hogyan ismerje fel a szöveget PDF-ben, hogyan konvertálja
   a PDF-et JSON formátumba, és hogyan töltse be a PDF-et OCR-hez néhány kódsorral.
-draft: false
 keywords:
 - how to ocr pdf
 - run ocr on pdf

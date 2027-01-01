@@ -224,4 +224,4 @@ Aspose OCR で **AI をログする方法** を最初から最後までカバー
 
 ---
 
-![how to log ai screenshot](image.png "how to log ai example")
+

@@ -39,7 +39,7 @@ url: /hi/net/text-recognition/c-ocr-tutorial-batch-ocr-processing-for-scanned-ti
 
 बाहरी लाइब्रेरी की आवश्यकता नहीं है, सिवाय उस OCR SDK के जो आपके पास पहले से है, और कोड .NET 6+ पर बॉक्स से बाहर चलता है। तैयार हैं? चलिए शुरू करते हैं।
 
-![Diagram of OCR pipeline for batch processing of a multi‑page TIFF](/images/ocr-pipeline.png "c# OCR tutorial diagram")
+
 
 *Image alt text: c# OCR ट्यूटोरियल डायग्राम जो एक TIFF फ़ाइल की बैच OCR प्रोसेसिंग दिखाता है।*
 

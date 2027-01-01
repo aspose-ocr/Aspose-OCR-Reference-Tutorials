@@ -141,7 +141,7 @@ Om resultatet innehåller främmande symboler, dubbelkolla att du har aktiverat 
 
 Om du föredrar ett snabbt diagram över flödet, se bilden nedan.
 
-![Improve OCR accuracy flow diagram](/images/ocr-accuracy-flow.png "Diagram showing steps to improve OCR accuracy")
+
 
 ## Avancerade tips för att ytterligare **förbättra OCR‑noggrannhet**
 

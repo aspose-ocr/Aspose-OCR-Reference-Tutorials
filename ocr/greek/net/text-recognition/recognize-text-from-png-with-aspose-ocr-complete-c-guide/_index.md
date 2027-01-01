@@ -295,6 +295,6 @@ for (int pageNum = 1; pageNum <= pdf.Pages.Count; pageNum++)
 
 ## Related Tutorials
 
-- [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Εξαγωγή κειμένου από εικόνα – Αναγνώριση γραμμής με Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-- [Εξαγωγή κειμένου από εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/english/net/ocr-optimization/)
+- [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/el/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Εξαγωγή κειμένου από εικόνα – Αναγνώριση γραμμής με Aspose.OCR](/ocr/el/net/image-and-drawing-recognition/recognize-line/)
+- [Εξαγωγή κειμένου από εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/el/net/ocr-optimization/)

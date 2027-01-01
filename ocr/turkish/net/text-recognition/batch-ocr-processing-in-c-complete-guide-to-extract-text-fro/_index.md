@@ -69,7 +69,7 @@ Her bir resim için ayrı bir döngü yazmadan **toplu OCR işleme**yi C#’ta n
 
 Bu maddeleri işaretlediyseniz, başlayalım.
 
-![Diagram illustrating batch OCR processing flow](batch-ocr-workflow.png "Batch OCR processing flow")
+
 
 ## Adım 1: Aspose.OCR’yi NuGet üzerinden kurun
 
@@ -264,6 +264,6 @@ Bu konular, burada ele aldığımız temel kavramlar üzerine inşa edildiği i�
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [Extract Text from Images Using OCR Operation on Folders](/ocr/tr/net/ocr-configuration/ocr-operation-with-folder/)
+- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/tr/net/ocr-configuration/ocr-operation-with-list/)
+- [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/tr/net/ocr-configuration/ocr-operation-with-archive/)

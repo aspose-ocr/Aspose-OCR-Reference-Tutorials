@@ -251,11 +251,11 @@ ocr_engine.setLanguage(Language.Latin | Language.Cyrillic)
 
 Οι δυνατότητες είναι τόσο ευρείες όσο τα έγγραφα που χρειάζεται να ψηφιοποιήσετε. Έχετε μια δύσκολη εικόνα που δεν συνεργάζεται; Αφήστε ένα σχόλιο και θα το αντιμετωπίσουμε μαζί. Καλή προγραμματιστική!
 
-![recognize text from image example](/images/ocr_example.png "recognize text from image – Aspose OCR output")
+
 
 ## Τι Θα Μάθετε Στη Σειρά Επόμενη;
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κυριαρχήσετε σε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση των δικών σας έργων.
 
-- [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [recognize text image with Aspose OCR for multiple languages](/ocr/el/net/ocr-settings/working-with-different-languages/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/el/net/ocr-settings/set-threshold-value/)

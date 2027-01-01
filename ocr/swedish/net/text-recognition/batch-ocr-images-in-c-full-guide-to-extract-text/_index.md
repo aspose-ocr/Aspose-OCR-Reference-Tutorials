@@ -160,4 +160,4 @@ Nästa steg? Prova att lägga till ett enkelt UI med WinForms eller WPF, integre
 
 Lycka till med kodningen, och må dina OCR‑batcher vara felfria!  
 
-![Diagram över batch OCR-bilder process](batch-ocr-images-diagram.png "Batch OCR images arbetsflöde")
+

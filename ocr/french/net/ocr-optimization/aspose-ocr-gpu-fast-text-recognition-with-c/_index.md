@@ -199,7 +199,7 @@ Enregistrez-le sous `Program.cs`, restaurez les packages NuGet (`dotnet add pack
 
 ## Résumé visuel
 
-![Exemple Aspose OCR GPU montrant la sortie console avec le nombre de caractères](aspose-ocr-gpu-example.png "aspose ocr gpu")
+
 
 ## Conclusion
 

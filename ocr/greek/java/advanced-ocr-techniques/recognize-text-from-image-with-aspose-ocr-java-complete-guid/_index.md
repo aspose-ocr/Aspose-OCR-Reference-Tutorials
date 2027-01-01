@@ -67,7 +67,7 @@ url: /el/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-
 
 > **Προαπαιτούμενα** – Java 8 ή νεότερη, ένα βασικό περιβάλλον Maven/Gradle, και μια εικόνα (JPEG, PNG, BMP) που θέλετε να σαρώσετε. Δεν απαιτείται προηγούμενη εμπειρία OCR.
 
-![αναγνώριση κειμένου από εικόνα παράδειγμα](/images/ocr-example.png "Παράδειγμα αναγνώρισης κειμένου από εικόνα χρησιμοποιώντας Aspose OCR")
+
 
 ## Αναγνώριση Κειμένου από Εικόνα – Πλήρες Παράδειγμα Java
 
@@ -241,6 +241,6 @@ my-ocr-project/
 
 Τα παρακάτω σεμινάρια καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να κάνετε OCR κειμένου εικόνας με γλώσσα χρησιμοποιώντας Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Εξαγωγή κειμένου από εικόνα Java με Aspose.OCR λειτουργία ανίχνευσης περιοχών](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Μετατροπή εικόνας σε κείμενο σε Java χρησιμοποιώντας Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Πώς να κάνετε OCR κειμένου εικόνας με γλώσσα χρησιμοποιώντας Aspose.OCR](/ocr/el/java/ocr-operations/perform-ocr-language-selection/)
+- [Εξαγωγή κειμένου από εικόνα Java με Aspose.OCR λειτουργία ανίχνευσης περιοχών](/ocr/el/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Μετατροπή εικόνας σε κείμενο σε Java χρησιμοποιώντας Aspose.OCR BufferedImage](/ocr/el/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

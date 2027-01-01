@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Cara melakukan OCR batch menggunakan Python. Pelajari cara OCR banyak
   gambar, mengekstrak teks dari PNG, dan mengubah gambar menjadi teks dengan tutorial
   OCR Python lengkap.
-draft: false
 keywords:
 - how to batch OCR
 - ocr multiple images
@@ -290,5 +290,5 @@ Cobalah, ubah pengaturan bahasa, bahkan ganti `pyocr` dengan `pytesseract` – p
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
+- [Extract Text from Images Using OCR Operation on Folders](/ocr/id/net/ocr-configuration/ocr-operation-with-folder/)
+- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/id/net/ocr-configuration/ocr-operation-with-list/)

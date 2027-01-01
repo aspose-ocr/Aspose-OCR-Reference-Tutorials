@@ -150,7 +150,7 @@ Boldog kódolást, és legyenek az OCR csővezetékeid mindig pontosak!
 
 ---
 
-![detect language image example](detect-language-image.png "detect language image example")
+
 [detect language image example](detect-language-image.png "detect language image example")
 
 **Utolsó frissítés:** 2026-12-29  

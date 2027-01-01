@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Python OCR を使用して画像からテキストを抽出します。OCR 用に画像を読み込む方法、領域からテキストを読み取る方法、数行のコードで請求書からテキストを抽出する方法を学びましょう。
-draft: false
 keywords:
 - extract text from image
 - read text from region
@@ -46,7 +46,7 @@ url: /ja/python-java/general/extract-text-from-image-read-text-from-region-using
 
 これらがすでに揃っているなら、素晴らしいです—さっそく始めましょう。まだの場合は、python.org から最新の Python を入手し、`pip install your-ocr-lib` で OCR パッケージをインストールしてください。
 
-![画像からテキストを抽出する例](extract-text-from-image.png "画像からテキストを抽出 – 領域ベース OCR デモ")
+
 
 *上の画像は、**画像からテキストを抽出** する対象となる領域（赤い矩形）を示しています。*
 
@@ -225,5 +225,5 @@ for name, rect in fields.items():
 
 以下のチュートリアルは、本ガイドで示した手法を応用した、密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全に動作するコード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [画像からテキストを抽出 – Aspose.OCR for .NET による OCR 最適化](/ocr/english/net/ocr-optimization/)
-- [OCR で矩形を準備して画像からテキストを抽出する方法](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [画像からテキストを抽出 – Aspose.OCR for .NET による OCR 最適化](/ocr/ja/net/ocr-optimization/)
+- [OCR で矩形を準備して画像からテキストを抽出する方法](/ocr/ja/net/ocr-optimization/prepare-rectangles/)

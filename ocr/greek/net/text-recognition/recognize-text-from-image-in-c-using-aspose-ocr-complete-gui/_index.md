@@ -112,7 +112,7 @@ class AutoDownloadExample
 ```
 
 > **Παράδειγμα εικόνας**  
-> ![Δείγμα PNG που περιέχει κυριλλικό κείμενο χρησιμοποιείται για την αναγνώριση κειμένου από εικόνα](cyrillic_sample.png)
+> 
 
 Η μέθοδος `OcrImage.FromFile` υποστηρίζει PNG, JPEG, BMP και μερικές άλλες μορφές. Αν χρειαστεί ποτέ να εργαστείτε με `Stream` (π.χ., από web API), υπάρχει υπερφόρτωση που δέχεται αντικείμενα `Stream` επίσης.
 
@@ -241,6 +241,6 @@ class AutoDownloadExample
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετες λειτουργίες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [αναγνώριση κειμένου εικόνας με Aspose OCR για πολλαπλές γλώσσες](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Εξαγωγή Κειμένου από Εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/english/net/ocr-optimization/)
+- [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/el/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [αναγνώριση κειμένου εικόνας με Aspose OCR για πολλαπλές γλώσσες](/ocr/el/net/ocr-settings/working-with-different-languages/)
+- [Εξαγωγή Κειμένου από Εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/el/net/ocr-optimization/)

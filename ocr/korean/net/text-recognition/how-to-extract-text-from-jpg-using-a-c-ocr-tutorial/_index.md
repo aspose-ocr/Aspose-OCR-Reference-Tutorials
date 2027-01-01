@@ -293,6 +293,6 @@ class Program
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하여 밀접하게 관련된 주제를 다룹니다. 각 리소스에는 완전한 작동 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.OCR을 사용한 언어 선택 C# 이미지 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [C#에서 이미지 텍스트 추출 – Aspose 오프라인 OCR (단계별 가이드)](/ocr/english/net/text-recognition/extract-text-from-image-in-c-offline-ocr-with-aspose-step-by/)
-- [C#에서 이미지 텍스트 추출 – 완전한 Aspose OCR 가이드](/ocr/english/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-guide/)
+- [Aspose.OCR을 사용한 언어 선택 C# 이미지 텍스트 추출](/ocr/ko/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [C#에서 이미지 텍스트 추출 – Aspose 오프라인 OCR (단계별 가이드)](/ocr/ko/net/text-recognition/extract-text-from-image-in-c-offline-ocr-with-aspose-step-by/)
+- [C#에서 이미지 텍스트 추출 – 완전한 Aspose OCR 가이드](/ocr/ko/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-guide/)

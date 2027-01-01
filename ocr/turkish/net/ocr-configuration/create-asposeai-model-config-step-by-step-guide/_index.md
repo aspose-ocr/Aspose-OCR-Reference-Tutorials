@@ -289,6 +289,6 @@ Deneyin, yolları ayarlayın ve OCR iyileştirmenin ne kadar sorunsuz olabilece�
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [OCR Nasıl Çıkarılır – OCR Yapılandırması](/ocr/english/net/ocr-configuration/)
-- [OCR Görüntü Tanıma'da Eşik Değerini Nasıl Ayarlarsınız](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [AspOCR Nasıl Kullanılır: .NET için Görüntü OCR Filtrelerini Ön İşleme](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [OCR Nasıl Çıkarılır – OCR Yapılandırması](/ocr/tr/net/ocr-configuration/)
+- [OCR Görüntü Tanıma'da Eşik Değerini Nasıl Ayarlarsınız](/ocr/tr/net/ocr-settings/set-threshold-value/)
+- [AspOCR Nasıl Kullanılır: .NET için Görüntü OCR Filtrelerini Ön İşleme](/ocr/tr/net/ocr-optimization/preprocessing-filters-for-image/)

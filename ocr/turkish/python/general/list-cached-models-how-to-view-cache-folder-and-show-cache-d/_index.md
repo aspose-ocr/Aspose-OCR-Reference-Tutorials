@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: Önbelleğe alınmış modelleri nasıl listeleyeceğinizi ve makinenizdeki
   önbellek dizinini hızlıca nasıl göstereceğinizi öğrenin. Önbellek klasörünü görüntüleme
   ve yerel AI model depolamasını yönetme adımlarını içerir.
-draft: false
 keywords:
 - list cached models
 - show cache directory

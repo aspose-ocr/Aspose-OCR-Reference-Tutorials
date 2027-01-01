@@ -225,4 +225,4 @@ Aspose.OCR 能逐頁處理。遍歷 `PdfDocument.Pages`，將每頁轉為圖像�
 
 有任何問題，或發現奇怪的邊緣情況？在下方留言，我很樂意協助你微調工作流程。祝編程愉快，願你的 OCR 永遠清晰如水！
 
-![顯示 OCR 前置處理流程圖 – 在降噪、自適應閾值與去斜後提取圖像文字](extract-text-from-image-ocr-pipeline.png)
+

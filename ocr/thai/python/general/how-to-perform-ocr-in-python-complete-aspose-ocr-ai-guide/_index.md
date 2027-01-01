@@ -280,6 +280,6 @@ for filename in os.listdir("invoices"):
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [ดึงข้อความจากรูปภาพด้วย Aspose OCR – คู่มือขั้นตอน](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [วิธีใช้ AspOCR: ตัวกรองการประมวลผลล่วงหน้าภาพ OCR สำหรับ .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [ดึงข้อความจากรูปภาพ C# พร้อมการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [ดึงข้อความจากรูปภาพด้วย Aspose OCR – คู่มือขั้นตอน](/ocr/th/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [วิธีใช้ AspOCR: ตัวกรองการประมวลผลล่วงหน้าภาพ OCR สำหรับ .NET](/ocr/th/net/ocr-optimization/preprocessing-filters-for-image/)
+- [ดึงข้อความจากรูปภาพ C# พร้อมการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/th/net/ocr-configuration/ocr-operation-with-language-selection/)

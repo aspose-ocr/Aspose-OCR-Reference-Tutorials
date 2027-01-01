@@ -76,7 +76,7 @@ Na konci tohoto průvodce budete mít samostatný program, který načte JPEG (n
 
 ---
 
-![Diagram showing the flow of extracting text from image using Java OCR engine](/images/extract-text-from-image-java.png)
+
 
 *Alt text: Diagram toku procesu extrahování textu z obrázku v Javě.*
 
@@ -277,6 +277,6 @@ Prošli jsme vším, co potřebujete k **extrahování textu z obrázku** pomoc�
 
 ## Související tutoriály
 
-- [rozpoznat textový obrázek pomocí Aspose OCR – Kompletní Java OCR tutoriál](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Jak OCR obrázkový text s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Převést obrázek na text v Javě pomocí Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [rozpoznat textový obrázek pomocí Aspose OCR – Kompletní Java OCR tutoriál](/ocr/cs/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Jak OCR obrázkový text s jazykem pomocí Aspose.OCR](/ocr/cs/java/ocr-operations/perform-ocr-language-selection/)
+- [Převést obrázek na text v Javě pomocí Aspose.OCR BufferedImage](/ocr/cs/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

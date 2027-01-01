@@ -194,6 +194,6 @@ Recognised text:
 
 以下教程涵盖与本指南技术密切相关的主题，构建在本指南展示的技巧之上。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方法。
 
-- [使用 Aspose.OCR 进行语言选择的 C# 图像文本提取](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [使用 Aspose OCR 进行多语言图像文本识别](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [OCR 预处理管道 – 如何在 C# 中识别图像文本](/ocr/english/net/ocr-optimization/ocr-preprocessing-pipeline-how-to-recognize-text-from-image/)
+- [使用 Aspose.OCR 进行语言选择的 C# 图像文本提取](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [使用 Aspose OCR 进行多语言图像文本识别](/ocr/zh/net/ocr-settings/working-with-different-languages/)
+- [OCR 预处理管道 – 如何在 C# 中识别图像文本](/ocr/zh/net/ocr-optimization/ocr-preprocessing-pipeline-how-to-recognize-text-from-image/)

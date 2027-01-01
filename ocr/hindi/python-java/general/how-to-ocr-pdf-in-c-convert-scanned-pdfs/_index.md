@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: C# में PDF को OCR कैसे करें – स्कैन किए गए PDF को बदलना सीखें, खोज योग्य
   PDF बनाएं, PDF में वॉटरमार्क जोड़ें, और एक सरल OcrEngine वर्कफ़्लो के साथ PDF से
   टेक्स्ट निकालें।
-draft: false
 keywords:
 - how to ocr pdf
 - convert scanned pdf

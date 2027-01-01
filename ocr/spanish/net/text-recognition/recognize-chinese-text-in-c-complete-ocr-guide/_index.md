@@ -41,7 +41,7 @@ En esta guía recorreremos todo el proceso: desde la instalación del SDK hasta 
 
 ---
 
-![recognize Chinese text example](/images/ocr-chinese.png "Example of recognizing Chinese text from a JPG")
+
 
 *Texto alternativo de la imagen: “reconocer texto chino de un JPEG usando Aspose.OCR”*
 

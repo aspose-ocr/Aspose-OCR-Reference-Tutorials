@@ -227,4 +227,4 @@ Prova det med dina egna dokument, experimentera med olika språk, och kanske til
 - **Post‑OCR‑rengöring** med reguljära uttryck för att normalisera datum, belopp eller ID:n.  
 - **Integrera med Azure Cognitive Services** om du behöver molnbaserad OCR med ytterligare funktioner.  
 
-Känn dig fri att lämna en kommentar om du stöter på problem, eller dela hur du har utökat detta grundflöde. Lycka till med kodandet!   (Image: ![OCR‑resultatskärmdump som visar extraherad text](/images/ocr-result.png){.align-center alt="exempel på OCR‑utdata"} )
+Känn dig fri att lämna en kommentar om du stöter på problem, eller dela hur du har utökat detta grundflöde. Lycka till med kodandet!   (Image:  )

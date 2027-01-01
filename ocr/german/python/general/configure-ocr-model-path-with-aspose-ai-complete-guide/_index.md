@@ -195,6 +195,6 @@ Viel Spaß beim Coden, und mögen Ihre OCR‑Pipelines stets präzise sein!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [Wie man Bildtext mit Sprache mittels Aspose.OCR erkennt](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Text aus Bildern mit Aspose.OCR extrahieren – erlaubte Zeichen](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
-- [Wie man Text aus einem Bild‑URL mit Aspose.OCR für Java extrahiert](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Wie man Bildtext mit Sprache mittels Aspose.OCR erkennt](/ocr/de/java/ocr-operations/perform-ocr-language-selection/)
+- [Text aus Bildern mit Aspose.OCR extrahieren – erlaubte Zeichen](/ocr/de/java/advanced-ocr-techniques/specify-allowed-characters/)
+- [Wie man Text aus einem Bild‑URL mit Aspose.OCR für Java extrahiert](/ocr/de/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

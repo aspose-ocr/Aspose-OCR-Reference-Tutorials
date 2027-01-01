@@ -141,7 +141,7 @@ Ahora has **download ocr model** con éxito, establecido el directorio y confirm
 
 A continuación se muestra un diagrama sencillo que ilustra el flujo desde la configuración hasta un modelo listo para usar.  
 
-![download ocr model flow diagram showing configuration, automatic download, and local path](/images/download-ocr-model-flow.png)
+
 
 ---
 

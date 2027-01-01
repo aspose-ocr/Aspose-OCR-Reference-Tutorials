@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Leer hoe je OCR-gebied van interesse gebruikt om een afbeelding te laden
   voor OCR en tekst uit een rechthoek te extraheren, perfect voor het herkennen van
   het bedrag op een factuur.
-draft: false
 keywords:
 - ocr region of interest
 - extract text from rectangle
@@ -222,6 +222,6 @@ Als je tegen een probleem aanloopt, laat dan een reactie achter—veel succes me
 
 ## Wat kun je hierna leren?
 
-- [Hoe tekst uit afbeelding te extraheren door rechthoeken voor OCR voor te bereiden](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Tekst uit afbeelding extraheren Java met Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Tekst uit afbeelding extraheren – OCR-optimalisatie met Aspose.OCR voor .NET](/ocr/english/net/ocr-optimization/)
+- [Hoe tekst uit afbeelding te extraheren door rechthoeken voor OCR voor te bereiden](/ocr/nl/net/ocr-optimization/prepare-rectangles/)
+- [Tekst uit afbeelding extraheren Java met Aspose.OCR Detect Areas Mode](/ocr/nl/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Tekst uit afbeelding extraheren – OCR-optimalisatie met Aspose.OCR voor .NET](/ocr/nl/net/ocr-optimization/)

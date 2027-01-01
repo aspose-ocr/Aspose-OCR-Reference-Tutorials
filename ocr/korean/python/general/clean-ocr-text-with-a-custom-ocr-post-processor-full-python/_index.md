@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Python에서 OCR 후처리기를 사용해 OCR 텍스트를 정리하는 방법을 배워보세요. 단계별 코드와 설명, 그리고 신뢰할 수
   있는 구조화된 JSON 출력을 위한 팁을 제공합니다.
-draft: false
 keywords:
 - clean OCR text
 - OCR post processor
@@ -255,5 +255,5 @@ print("Structured JSON:", structured_result.text)
 
 아래 튜토리얼들은 이번 가이드에서 다룬 기술을 확장하고, 추가 API 기능을 마스터하거나 대체 구현 방식을 탐색할 수 있도록 도와줍니다.
 
-- [Aspose.OCR로 언어별 이미지 텍스트 OCR 수행하기](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Aspose.OCR에서 페이지 사각형을 준비해 OCR 텍스트 인식하기](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [Aspose.OCR로 언어별 이미지 텍스트 OCR 수행하기](/ocr/ko/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose.OCR에서 페이지 사각형을 준비해 OCR 텍스트 인식하기](/ocr/ko/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)

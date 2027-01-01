@@ -37,7 +37,7 @@ Here’s the thing: Aspose OCR for Java makes the whole pipeline almost painle
 
 لا تحتاج إلى أي خبرة سابقة مع Aspose، فقط بيئة تطوير Java أساسية (JDK 11+ وأي IDE تفضله). لنبدأ.
 
-![مثال على تشغيل OCR](/images/ocr-demo.png){alt="مثال على تشغيل OCR على نموذج ممسوح"}
+
 
 ## الخطوة 1: تهيئة محرك OCR – **كيفية تشغيل OCR**
 

@@ -68,7 +68,7 @@ Java 애플리케이션에 **gpu accelerated ocr tutorial**을 적용해 사진�
 
 **Prerequisites** – 최신 JDK(8 이상), Maven 또는 Gradle을 이용한 의존성 관리, 그리고 적절한 드라이버가 설치된 GPU 지원 머신이 필요합니다. 다른 라이브러리는 필요 없으며, Aspose.OCR이 모든 필요한 요소를 포함하고 있습니다.
 
-![gpu accelerated ocr tutorial 워크플로우 다이어그램](image.png "gpu accelerated ocr tutorial 워크플로우")
+
 
 ---
 
@@ -240,6 +240,6 @@ java -cp ".:path/to/aspose-ocr.jar" GpuOcrDemo
 
 다음 튜토리얼들은 이 가이드에서 보여준 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움을 줍니다.
 
-- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/ko/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/ko/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/ko/java/ocr-operations/perform-ocr-language-selection/)

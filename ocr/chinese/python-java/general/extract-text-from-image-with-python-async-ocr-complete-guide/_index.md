@@ -38,7 +38,7 @@ url: /zh/python-java/general/extract-text-from-image-with-python-async-ocr-compl
 
 ---
 
-![extract text from image workflow](workflow.png){: .align-center alt="从图像提取文本工作流"}
+
 
 ## 异步 OCR 概览 – 从图像提取文本
 

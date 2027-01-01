@@ -229,6 +229,6 @@ Kodlamaktan keyif alın ve görüntüleriniz her zaman okunaklı olsun!
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.OCR kullanarak dil seçimiyle C#'ta görüntü metni çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose OCR ile çoklu diller için görüntüden metin tanıma](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Görüntüden Metin Çıkarma – .NET için Aspose.OCR ile OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
+- [Aspose.OCR kullanarak dil seçimiyle C#'ta görüntü metni çıkarma](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose OCR ile çoklu diller için görüntüden metin tanıma](/ocr/tr/net/ocr-settings/working-with-different-languages/)
+- [Görüntüden Metin Çıkarma – .NET için Aspose.OCR ile OCR Optimizasyonu](/ocr/tr/net/ocr-optimization/)

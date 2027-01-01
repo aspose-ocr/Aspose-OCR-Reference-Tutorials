@@ -111,7 +111,7 @@ YOUR_DIRECTORY/doc3.tif: Shipping Manifest – Batch 07 – Items:
 
 Powyższy fragment wypisuje krótki podgląd, co jest przydatne, gdy masz dziesiątki plików i chcesz szybko zweryfikować, czy OCR faktycznie wyłapuje tekst.
 
-![jak wykonać OCR wsadowe podgląd](/images/batch-ocr-preview.png "Ilustracja podglądu wyników OCR wsadowego w konsoli")
+
 
 > **Przypadek brzegowy:** Jeśli `result.Text` jest pusty, callback i tak zostanie wywołany. Możesz chcieć zalogować ostrzeżenie lub przenieść plik do folderu „do‑przeglądu”. Zapewnia to, że nie utracisz danych w trakcie **wsadowego wyodrębniania tekstu**.
 

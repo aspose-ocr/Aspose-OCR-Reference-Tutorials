@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Realiza OCR en una imagen en Java con unas pocas líneas de código. Aprende
   cómo cargar la imagen para OCR, extraer texto de la imagen y reconocer texto de
   JPG de manera eficiente.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -228,6 +228,6 @@ Aquí tienes el programa completo que puedes copiar y pegar en `OcrDemo.java`. C
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [reconocer texto de imagen con Aspose OCR – Tutorial Completo de OCR en Java](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Extraer Texto de Imagen Java con Aspose.OCR Modo Detectar Áreas](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Cómo OCR Texto de Imagen con Idioma Usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [reconocer texto de imagen con Aspose OCR – Tutorial Completo de OCR en Java](/ocr/es/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Extraer Texto de Imagen Java con Aspose.OCR Modo Detectar Áreas](/ocr/es/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Cómo OCR Texto de Imagen con Idioma Usando Aspose.OCR](/ocr/es/java/ocr-operations/perform-ocr-language-selection/)

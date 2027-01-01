@@ -78,7 +78,7 @@ In diesem Tutorial führen wir Sie durch ein praktisches Beispiel, das **zeigt, 
 
 Im Folgenden zerlegen wir jeden Schritt, erklären **warum** er wichtig ist und zeigen den genauen Code, den Sie benötigen.
 
-![wie man Bilder für OCR vorverarbeitet Beispiel](image.png "wie man Bilder für OCR vorverarbeitet Beispiel")
+
 
 ## Schritt 1: OCR‑Engine‑Instanz erstellen
 
@@ -220,6 +220,6 @@ Viel Spaß beim Coden, und möge Ihre OCR stets präzise sein!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Bildtext in C# extrahieren mit Sprachauswahl mittels Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Wie man Schwellenwert im OCR‑Bilderkennung festlegt](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [Wie man ein Bild OCR‑t – OCR auf Bild ausführen in OCR‑Bilderkennung](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Bildtext in C# extrahieren mit Sprachauswahl mittels Aspose.OCR](/ocr/de/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Wie man Schwellenwert im OCR‑Bilderkennung festlegt](/ocr/de/net/ocr-settings/set-threshold-value/)
+- [Wie man ein Bild OCR‑t – OCR auf Bild ausführen in OCR‑Bilderkennung](/ocr/de/net/image-and-drawing-recognition/perform-ocr-on-image/)

@@ -258,6 +258,6 @@ With Logging health: True
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [สกัดข้อความจากภาพด้วย Aspose OCR – คู่มือขั้นตอนโดยละเอียด](/ocr/swedish/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [วิธีทำ OCR ข้อความในรูปภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [วิธีทำ OCR เอกสาร PDF ด้วย Aspose.OCR สำหรับ Java](/ocr/english/java/ocr-operations/recognize-pdf/)
+- [สกัดข้อความจากภาพด้วย Aspose OCR – คู่มือขั้นตอนโดยละเอียด](/ocr/th/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [วิธีทำ OCR ข้อความในรูปภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/th/java/ocr-operations/perform-ocr-language-selection/)
+- [วิธีทำ OCR เอกสาร PDF ด้วย Aspose.OCR สำหรับ Java](/ocr/th/java/ocr-operations/recognize-pdf/)

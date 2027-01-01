@@ -77,7 +77,7 @@ Ebben az útmutatóban végigvezetünk minden szükséges lépésen a *kép szö
 
 > **Előfeltétel:** .NET 6.0 vagy újabb, alap C# ismeretek, valamint egy Hindi karaktereket tartalmazó kép (pl. `hindi-sample.png`). Korábbi OCR tapasztalat nem szükséges.
 
-![Hindi szöveg kinyerésének példaképernyő](image.png "Képernyőfelvétel, amely a konzolban megjelenő kinyert Hindi szöveget mutatja")
+
 
 ## Aspose OCR telepítése és a projekt beállítása
 
@@ -201,6 +201,6 @@ Van kérdésed a különleges esetekkel vagy a teljesítményhangolással kapcso
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Képszöveg kinyerése C#-ban nyelvválasztással az Aspose.OCR segítségével](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [szöveg felismerése képen az Aspose OCR több nyelvhez](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Képből szöveg kinyerése – OCR optimalizálás Aspose.OCR-rel .NET-hez](/ocr/english/net/ocr-optimization/)
+- [Képszöveg kinyerése C#-ban nyelvválasztással az Aspose.OCR segítségével](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [szöveg felismerése képen az Aspose OCR több nyelvhez](/ocr/hu/net/ocr-settings/working-with-different-languages/)
+- [Képből szöveg kinyerése – OCR optimalizálás Aspose.OCR-rel .NET-hez](/ocr/hu/net/ocr-optimization/)

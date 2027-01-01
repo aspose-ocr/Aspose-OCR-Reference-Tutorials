@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Processamento em lote de OCR em Python facilitado. Aprenda como extrair
   texto de um lote de imagens e domine a extração de texto de lotes de imagens com
   threads paralelas.
-draft: false
 keywords:
 - batch OCR processing
 - extract text from image batch
@@ -245,5 +245,5 @@ Tem dúvidas sobre configurações de idioma, pré‑processamento de imagens ou
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como fazer OCR em lote de imagens com lista no Aspose.OCR para .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Extrair texto de imagem – Otimização de OCR com Aspose.OCR para .NET](/ocr/english/net/ocr-optimization/)
+- [Como fazer OCR em lote de imagens com lista no Aspose.OCR para .NET](/ocr/pt/net/ocr-configuration/ocr-operation-with-list/)
+- [Extrair texto de imagem – Otimização de OCR com Aspose.OCR para .NET](/ocr/pt/net/ocr-optimization/)

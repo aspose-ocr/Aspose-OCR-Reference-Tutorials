@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-06
 description: Képből szöveg kinyerése Aspose OCR-rel C#-ban. Tanulja meg, hogyan konvertáljon
   JPG-t szöveggé, állítsa be az OCR nyelvet, és olvassa el hatékonyan a szöveget a
   JPG-ből.
-draft: false
 keywords:
 - extract text from image
 - convert jpg to text

@@ -36,7 +36,7 @@ url: /ja/net/text-recognition/c-ocr-tutorial-batch-ocr-processing-for-scanned-ti
 
 必要なのは既に所有している OCR SDK だけで、外部ライブラリは不要です。また、コードは .NET 6+ でそのまま実行できます。準備はいいですか？さっそく手を動かしてみましょう。
 
-![マルチページ TIFF のバッチ処理用 OCR パイプラインの図](/images/ocr-pipeline.png "c# OCR チュートリアル図")
+
 
 *画像代替テキスト: TIFF ファイルのバッチ OCR 処理を示す c# OCR チュートリアル図*
 

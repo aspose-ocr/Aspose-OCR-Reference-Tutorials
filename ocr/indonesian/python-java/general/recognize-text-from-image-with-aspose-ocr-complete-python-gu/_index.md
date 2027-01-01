@@ -251,11 +251,11 @@ Dari sini Anda dapat:
 
 Kemungkinannya seluas dokumen yang perlu Anda digitalisasi. Memiliki gambar sulit yang menolak bekerja? Tinggalkan komentar, dan kami akan membantu memecahkan masalah bersama. Selamat coding! 
 
-![recognize text from image example](/images/ocr_example.png "recognize text from image – Aspose OCR output")
+
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [recognize text image with Aspose OCR for multiple languages](/ocr/id/net/ocr-settings/working-with-different-languages/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/id/net/ocr-settings/set-threshold-value/)

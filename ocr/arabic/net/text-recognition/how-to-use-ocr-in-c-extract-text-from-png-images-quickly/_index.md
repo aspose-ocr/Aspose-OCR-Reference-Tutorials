@@ -227,4 +227,4 @@ Console.WriteLine("All pages saved to OcrOutput.txt");
 - **تنظيف ما بعد OCR** باستخدام تعبيرات نمطية لتوحيد التواريخ، المبالغ، أو المعرفات.  
 - **دمج مع Azure Cognitive Services** إذا احتجت OCR سحابي بميزات إضافية.  
 
-لا تتردد في ترك تعليق إذا واجهت أي صعوبة، أو مشاركة كيفية توسيعك لهذا التدفق الأساسي. برمجة سعيدة!   ![OCR result screenshot showing extracted text](/images/ocr-result.png){.align-center alt="نتيجة مثال استخدام OCR"} 
+لا تتردد في ترك تعليق إذا واجهت أي صعوبة، أو مشاركة كيفية توسيعك لهذا التدفق الأساسي. برمجة سعيدة!    

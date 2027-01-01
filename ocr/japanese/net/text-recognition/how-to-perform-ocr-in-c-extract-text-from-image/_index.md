@@ -247,4 +247,4 @@ You now know **how to perform OCR** in C# from start to finish, how to **extract
 
 質問やうまくいかない画像があれば、下にコメントを残してください。一緒にトラブルシュートしましょう。ハッピーコーディング！  
 
-![how to perform OCR example](images/ocr-example.png "how to perform OCR example")
+

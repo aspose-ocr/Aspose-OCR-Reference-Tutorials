@@ -80,7 +80,7 @@ Kết thúc phần này, bạn sẽ có thể **trích xuất văn bản từ h�
 
 ---
 
-![extract text from scanned image example](example.png "Screenshot showing extracted text from a scanned TIFF image")
+
 
 ## Yêu cầu trước
 
@@ -258,6 +258,6 @@ Chúc lập trình vui vẻ, và đừng ngại để lại bình luận nếu g
 
 Các tutorial sau đây liên quan chặt chẽ đến các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã nguồn hoàn chỉnh và giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to recognize tiff with Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-tiff/)
-- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [How to recognize tiff with Aspose.OCR for Java](/ocr/vi/java/ocr-operations/recognize-tiff/)
+- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/vi/java/ocr-basics/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/vi/java/ocr-operations/perform-ocr-detect-areas-mode/)

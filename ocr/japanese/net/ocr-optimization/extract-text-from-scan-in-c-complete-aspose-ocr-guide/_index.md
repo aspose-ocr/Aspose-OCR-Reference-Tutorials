@@ -124,7 +124,7 @@ Thank you for your business!
 
 出力が文字化けしている場合は、画像パスが正しいか、前処理オプションが有効かを再確認してください。微妙な回転や強いノイズが原因であることが多いです。
 
-![extract text from scan example](/images/ocr-example.png)
+
 
 *Alt text: Aspose OCR を使用して C# でスキャンからテキストを抽出する様子を示すスクリーンショット*
 

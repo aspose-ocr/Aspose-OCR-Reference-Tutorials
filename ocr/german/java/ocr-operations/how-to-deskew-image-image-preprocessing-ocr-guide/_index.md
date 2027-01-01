@@ -213,6 +213,6 @@ Sie haben nun ein solides Verständnis von **how to deskew image** und warum jed
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man AspOCR verwendet: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Skew‑Winkel für OCR‑Bildvorverarbeitung berechnen](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
-- [Wie man den Schwellenwert in OCR‑Bilderkennung festlegt](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Wie man AspOCR verwendet: Preprocess Image OCR Filters for .NET](/ocr/de/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Skew‑Winkel für OCR‑Bildvorverarbeitung berechnen](/ocr/de/net/skew-angle-calculation/calculate-skew-angle/)
+- [Wie man den Schwellenwert in OCR‑Bilderkennung festlegt](/ocr/de/net/ocr-settings/set-threshold-value/)

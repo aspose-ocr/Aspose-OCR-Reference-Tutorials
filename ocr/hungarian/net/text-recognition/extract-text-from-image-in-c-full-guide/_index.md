@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-23
 description: Képről szöveg kinyerése Aspose OCR használatával C#-ban, és megtanulni,
   hogyan adjunk hozzá konzol naplózót a valós idejű visszajelzéshez.
-draft: false
 keywords:
 - extract text from image
 - add console logger

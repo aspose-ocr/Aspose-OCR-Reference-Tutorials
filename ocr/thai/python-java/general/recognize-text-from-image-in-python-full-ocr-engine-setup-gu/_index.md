@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: จดจำข้อความจากภาพโดยใช้เครื่องมือ OCR ของ Python เรียนรู้วิธีกำหนดค่าเครื่องมือ
   OCR ของ Python และดึงข้อความจากภาพด้วยการประมวลผลบนคลาวด์ในไม่กี่นาที.
-draft: false
 keywords:
 - recognize text from image
 - extract text from image
@@ -260,5 +260,5 @@ python ocr_demo.py
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ทางเลือกในโปรเจกต์ของคุณ.
 
-- [Extract Text from Image – Recognize Line with Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Extract Text from Image – Recognize Line with Aspose.OCR](/ocr/th/net/image-and-drawing-recognition/recognize-line/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/th/net/ocr-optimization/prepare-rectangles/)

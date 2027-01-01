@@ -232,6 +232,6 @@ Ada pertanyaan tentang penyetelan kinerja, lisensi, atau mengintegrasikan alur k
 
 ## Tutorial Terkait
 
-- [Mengenali Teks PDF – Operasi OCR dengan Aspose.OCR untuk Java](/ocr/english/java/ocr-operations/)
-- [OCR Mengenali Dokumen PDF dalam Aspose.OCR untuk Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [Cara OCR PDF di .NET dengan Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [Mengenali Teks PDF – Operasi OCR dengan Aspose.OCR untuk Java](/ocr/id/java/ocr-operations/)
+- [OCR Mengenali Dokumen PDF dalam Aspose.OCR untuk Java](/ocr/id/java/ocr-operations/recognize-pdf/)
+- [Cara OCR PDF di .NET dengan Aspose.OCR](/ocr/id/net/text-recognition/recognize-pdf/)

@@ -173,4 +173,4 @@ foreach (var file in pngFiles)
 
 Έχετε ερωτήσεις σχετικά με ακραίες περιπτώσεις ή βελτιστοποίηση απόδοσης; Αφήστε ένα σχόλιο παρακάτω—καλή προγραμματιστική! 
 
-![επίδειξη αναγνώρισης κειμένου από εικόνα](/images/ocr-demo.png "Diagram showing how Aspose OCR recognizes text from image")
+

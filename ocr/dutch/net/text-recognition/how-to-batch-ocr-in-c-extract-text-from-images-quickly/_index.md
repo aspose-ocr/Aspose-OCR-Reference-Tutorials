@@ -38,7 +38,7 @@ In deze tutorial lopen we een compleet, kant‑klaar voorbeeld door dat precies 
 
 Geen externe services, geen verborgen configuratiebestanden — alleen pure C#‑code die je vandaag nog kunt compileren en uitvoeren.
 
-![Diagram illustrating how to batch ocr processing flow](/images/how-to-batch-ocr-flow.png "how to batch ocr flow diagram")
+
 
 ## Stap 1: Installeer Aspose.OCR en zet het project op
 

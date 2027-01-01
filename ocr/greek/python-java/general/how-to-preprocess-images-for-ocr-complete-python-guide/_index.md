@@ -79,7 +79,7 @@ url: /el/python-java/general/how-to-preprocess-images-for-ocr-complete-python-gu
 
 Παρακάτω διασπάμε κάθε βήμα, εξηγούμε **γιατί** είναι σημαντικό, και δείχνουμε τον ακριβή κώδικα που χρειάζεστε.
 
-![πώς να προεπεξεργαστείτε εικόνες για OCR παράδειγμα](image.png "πώς να προεπεξεργαστείτε εικόνες για OCR παράδειγμα")
+
 
 ## Βήμα 1: Δημιουργία Στιγμιότυπου Μηχανής OCR
 
@@ -221,6 +221,6 @@ Die schnelle braune Füchsin springt über den faulen Hund.
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Εξαγωγή κειμένου από εικόνα C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Πώς να Ορίσετε Τιμή Κατωφλίου στην Αναγνώριση Εικόνας OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [Πώς να Κάνετε OCR σε Εικόνα – Εκτέλεση OCR σε Εικόνα στην Αναγνώριση Εικόνας OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Εξαγωγή κειμένου από εικόνα C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/el/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Πώς να Ορίσετε Τιμή Κατωφλίου στην Αναγνώριση Εικόνας OCR](/ocr/el/net/ocr-settings/set-threshold-value/)
+- [Πώς να Κάνετε OCR σε Εικόνα – Εκτέλεση OCR σε Εικόνα στην Αναγνώριση Εικόνας OCR](/ocr/el/net/image-and-drawing-recognition/perform-ocr-on-image/)

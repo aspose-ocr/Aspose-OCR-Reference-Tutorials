@@ -142,7 +142,7 @@ Akhirnya, tulis PDF ke disk. Pilih jalur yang memiliki izin menulis untuk aplika
 
 Saat Anda membuka `result.pdf` di penampil PDF apa pun, Anda akan melihat gambar asli dan dapat memilih teks Cyrillic yang dikenali. Pencarian cepat untuk kata yang muncul di gambar sumber akan menyorot lokasi yang sesuai di PDF.
 
-![OCR conversion result](/images/ocr-conversion.png){alt="Tangkapan layar yang menunjukkan konversi OCR dari gambar ke PDF menggunakan Aspose OCR di C#"}
+
 
 ## Contoh lengkap yang dapat dijalankan
 
@@ -228,6 +228,6 @@ Jalankan program (`dotnet run`) dan verifikasi bahwa `result.pdf` muncul di `C:\
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Cara Melakukan OCR di C# – Ekstrak Teks dari Gambar Menggunakan Aspose OCR](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
-- [Cara Mengekstrak Teks dari Gambar Menggunakan Aspose.OCR untuk .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/id/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Cara Melakukan OCR di C# – Ekstrak Teks dari Gambar Menggunakan Aspose OCR](/ocr/id/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
+- [Cara Mengekstrak Teks dari Gambar Menggunakan Aspose.OCR untuk .NET](/ocr/id/net/text-recognition/get-recognition-result/)

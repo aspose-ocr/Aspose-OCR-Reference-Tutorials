@@ -37,7 +37,7 @@ url: /ko/net/skew-angle-calculation/how-to-deskew-image-in-c-complete-guide-usin
 
 그 외에 별도의 서드파티 도구는 필요하지 않습니다. 라이브러리가 기울기 보정, OCR, 언어 감지를 모두 내부에서 처리합니다.
 
-![how to deskew image example](/images/deskew-example.png "Aspose OCR을 사용한 이미지 기울기 보정 예시")
+
 
 ## 1단계: 프로젝트 설정 및 Aspose.OCR 설치
 

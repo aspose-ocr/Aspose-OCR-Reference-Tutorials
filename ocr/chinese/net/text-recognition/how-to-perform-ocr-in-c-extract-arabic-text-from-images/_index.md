@@ -219,4 +219,4 @@ namespace ArabicOcrDemo
 
 如果遇到任何问题，欢迎留言，或分享你在项目中如何改编此模式。祝编码愉快！  
 
-![how to perform OCR example](images/ocr_flow.png "how to perform OCR example")
+

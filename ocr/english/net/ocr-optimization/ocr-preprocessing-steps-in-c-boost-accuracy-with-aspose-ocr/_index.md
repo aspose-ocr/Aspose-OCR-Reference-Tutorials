@@ -226,6 +226,6 @@ Feel free to experiment: swap `Language.Spanish` for a multilingual document, or
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
-- [Calculate Skew Angle for OCR Image Preprocessing](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Set Threads Count to Improve OCR Accuracy in .NET](/ocr/net/ocr-settings/set-threads-count/)
+- [Calculate Skew Angle for OCR Image Preprocessing](/ocr/net/skew-angle-calculation/calculate-skew-angle/)

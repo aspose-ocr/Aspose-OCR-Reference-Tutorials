@@ -186,7 +186,7 @@ async def safe_async_ocr(image_path):
 
 ## 視覺概覽
 
-![Async OCR tutorial diagram](async-ocr-diagram.png){alt="Async OCR 教學流程圖，顯示 async_ocr 輔助函式、事件迴圈與 Aspose OCR 引擎"}
+
 
 上圖視覺化了流程：事件迴圈 → `async_ocr` → `OcrEngine` → 背景執行緒 → 結果回傳至迴圈。
 
@@ -224,5 +224,5 @@ async def safe_async_ocr(image_path):
 
 ## 接下來該學什麼？
 
-- [Aspose OCR 教學 – 光學字符辨識](/ocr/english/)
-- [如何使用 Aspose.OCR 以語言 OCR 影像文字](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR 教學 – 光學字符辨識](/ocr/zh-hant/)
+- [如何使用 Aspose.OCR 以語言 OCR 影像文字](/ocr/zh-hant/java/ocr-operations/perform-ocr-language-selection/)

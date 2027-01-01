@@ -162,7 +162,7 @@ Se l’output appare confuso, verifica che l’immagine sia chiara e che la ling
 
 Di seguito trovi un semplice diagramma che illustra il flusso dal file immagine al testo estratto.  
 
-![How to use OCR flow diagram – image to text conversion](/images/ocr-flow.png)
+
 
 *Alt text:* *Diagramma di flusso su come usare OCR che mostra la conversione da immagine a testo in C#.*
 

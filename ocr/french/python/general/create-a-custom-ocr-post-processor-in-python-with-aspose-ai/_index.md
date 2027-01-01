@@ -203,4 +203,4 @@ Ces extensions s’appuient sur la même base `Aspose OCR AI` que vous venez de 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
+- [OCR Post Processing – Get Character Choices](/ocr/fr/net/text-recognition/get-choices-for-recognized-characters/)

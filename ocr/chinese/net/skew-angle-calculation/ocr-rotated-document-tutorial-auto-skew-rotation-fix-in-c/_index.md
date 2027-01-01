@@ -256,6 +256,6 @@ dotnet run
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都提供完整的可运行代码示例和分步说明，帮助你掌握更多 API 功能并在项目中探索替代实现方式。  
 
-- [ocr 文档模式 – OCR 图像识别中的检测区域模式](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)  
-- [使用 Aspose.OCR 的语言选择提取图像文本 C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)  
-- [Aspose OCR 教程 – 光学字符识别](/ocr/english/)
+- [ocr 文档模式 – OCR 图像识别中的检测区域模式](/ocr/zh/net/text-recognition/ocr-detect-areas-mode/)  
+- [使用 Aspose.OCR 的语言选择提取图像文本 C#](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)  
+- [Aspose OCR 教程 – 光学字符识别](/ocr/zh/)

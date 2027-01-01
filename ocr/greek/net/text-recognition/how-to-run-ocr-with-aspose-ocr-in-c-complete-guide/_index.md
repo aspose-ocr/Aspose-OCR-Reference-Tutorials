@@ -42,7 +42,7 @@ url: /el/net/text-recognition/how-to-run-ocr-with-aspose-ocr-in-c-complete-guide
 
 Δεν απαιτείται πρόσθετη ρύθμιση· η βιβλιοθήκη περιλαμβάνει όλα τα απαραίτητα μοντέλα OCR.
 
-![Receipt image for OCR processing – how to run OCR](receipt.png)
+
 
 > *Alt text: Εικόνα απόδειξης για επεξεργασία OCR – πώς να εκτελέσετε OCR*
 

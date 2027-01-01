@@ -40,7 +40,7 @@ Képzeld el, hogy egy költségkövető alkalmazást építesz, és a fényképe
 
 Nem szükséges további konfiguráció; a könyvtár minden szükséges OCR modellt magában tartalmaz.
 
-![Nyugta kép OCR feldolgozáshoz – hogyan futtassunk OCR-t](receipt.png)
+
 
 > *Alt text: Nyugta kép OCR feldolgozáshoz – hogyan futtassunk OCR-t*
 

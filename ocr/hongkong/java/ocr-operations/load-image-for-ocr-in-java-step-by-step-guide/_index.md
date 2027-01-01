@@ -185,7 +185,7 @@ Total: $1,250.00
 
 所有這些延伸都建立在我們剛剛示範的核心模式之上：**load image for OCR**、設定 **how to set OCR**、定義區域、執行引擎、處理結果。
 
-![Screenshot showing ROI highlighted on a form – load image for OCR example](roi-screenshot.png "load image for OCR example")
+
 
 *圖片說明：load image for OCR – 在範例表單上突顯的感興趣區域。*
 

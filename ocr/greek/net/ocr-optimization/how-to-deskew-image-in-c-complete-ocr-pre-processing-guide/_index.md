@@ -63,7 +63,7 @@ url: /el/net/ocr-optimization/how-to-deskew-image-in-c-complete-ocr-pre-processi
 
 Αυτό είναι όλο. Χωρίς επιπλέον εγγενείς βιβλιοθήκες, χωρίς Docker containers—απλώς καθαρός διαχειριζόμενος κώδικας.
 
-![Διάγραμμα που δείχνει πώς να διορθώσετε την κλίση εικόνας, αποθορυβοποίηση, ενίσχυση αντίθεσης, και στη συνέχεια OCR](/images/ocr-pipeline.png "Ροή εργασίας για τη διόρθωση κλίσης εικόνας – βήματα προεπεξεργασίας πριν το OCR")
+
 
 *Κείμενο alt εικόνας: “Ροή εργασίας για τη διόρθωση κλίσης εικόνας που απεικονίζει τα βήματα προεπεξεργασίας για OCR.”*
 
@@ -226,6 +226,6 @@ Console.WriteLine($"Clean confidence: {cleanConfidence:P2}");
 
 ## Σχετικά Tutorials
 
-- [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/el/net/ocr-optimization/preprocessing-filters-for-image/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/el/net/ocr-optimization/prepare-rectangles/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/el/net/ocr-settings/set-threshold-value/)

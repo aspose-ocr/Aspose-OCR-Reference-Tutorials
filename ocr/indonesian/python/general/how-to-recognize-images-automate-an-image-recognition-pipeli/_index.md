@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Cara mengenali gambar dengan cepat menggunakan Python. Pelajari alur
   kerja pengenalan gambar, pemrosesan batch, dan mengotomatiskan pengenalan gambar
   menggunakan AI.
-draft: false
 keywords:
 - how to recognize images
 - image recognition pipeline
@@ -39,7 +39,7 @@ Dalam tutorial ini kami akan menelusuri contoh lengkap yang dapat dijalankan yan
 
 > **Prasyarat:** Python 3.8+, pemahaman dasar tentang fungsi dan loop, serta beberapa file gambar (atau path) yang ingin Anda proses. Tidak ada pustaka eksternal yang diperlukan untuk contoh inti, tetapi kami akan menyebutkan di mana Anda dapat menyambungkan SDK AI nyata.
 
-![Diagram cara mengenali gambar dalam pipeline pemrosesan batch](pipeline.png "Diagram cara mengenali gambar")
+
 
 ## Langkah 1: Batch Gambar Anda – Cara Membuat Batch Gambar Secara Efisien
 

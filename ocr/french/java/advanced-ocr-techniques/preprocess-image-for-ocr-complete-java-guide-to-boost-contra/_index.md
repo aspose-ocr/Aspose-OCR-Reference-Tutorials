@@ -205,7 +205,7 @@ Si vous devez inspecter ce que le moteur OCR voit après le prétraitement, vous
         ImageIO.write(processed, "png", new File("processed.png"));
 ```
 
-![exemple de prétraitement d'image pour OCR](/images/ocr-preprocess-example.png "prétraitement d'image pour OCR – avant et après l'augmentation du contraste")
+
 [exemple de prétraitement d'image pour OCR](/images/ocr-preprocess-example.png "prétraitement d'image pour OCR – avant et après l'augmentation du contraste")
 
 *L'image ci‑dessus illustre comment l'augmentation du contraste et le débruitage transforment une numérisation floue en une image propre, prête pour l'OCR.*

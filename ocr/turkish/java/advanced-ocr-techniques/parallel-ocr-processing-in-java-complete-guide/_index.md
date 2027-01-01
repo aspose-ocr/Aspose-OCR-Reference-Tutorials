@@ -212,6 +212,6 @@ Sorularınız mı var ya da kendi performans ipuçlarınızı paylaşmak mı ist
 
 ## İlgili Öğreticiler
 
-- [Aspose OCR ile metin görüntüsü tanıma – Tam Java OCR Öğreticisi](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Metin Görüntülerini Çıkarma – Aspose.OCR for Java ile OCR Temelleri](/ocr/english/java/ocr-basics/)
-- [Java'da Görüntüyü Metne Dönüştürme – Aspose.OCR BufferedImage Kullanarak](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Aspose OCR ile metin görüntüsü tanıma – Tam Java OCR Öğreticisi](/ocr/tr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Metin Görüntülerini Çıkarma – Aspose.OCR for Java ile OCR Temelleri](/ocr/tr/java/ocr-basics/)
+- [Java'da Görüntüyü Metne Dönüştürme – Aspose.OCR BufferedImage Kullanarak](/ocr/tr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

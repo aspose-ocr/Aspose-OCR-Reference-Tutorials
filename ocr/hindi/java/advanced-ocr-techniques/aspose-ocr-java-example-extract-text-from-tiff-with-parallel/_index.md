@@ -229,6 +229,6 @@ String cleaned = result.getText().trim();
 
 निम्नलिखित ट्यूटोरियल्स उन संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में निपुण बनने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर करने में मदद करेंगे।
 
-- [इमेज से टेक्स्ट निकालें – Aspose.OCR for Java के साथ OCR बेसिक्स](/ocr/english/java/ocr-basics/)
-- [Aspose.OCR for Java के साथ TIFF को कैसे पहचानें](/ocr/english/java/ocr-operations/recognize-tiff/)
-- [OCR का उपयोग कैसे करें - Aspose.OCR for Java के साथ उन्नत तकनीकें](/ocr/english/java/advanced-ocr-techniques/)
+- [इमेज से टेक्स्ट निकालें – Aspose.OCR for Java के साथ OCR बेसिक्स](/ocr/hi/java/ocr-basics/)
+- [Aspose.OCR for Java के साथ TIFF को कैसे पहचानें](/ocr/hi/java/ocr-operations/recognize-tiff/)
+- [OCR का उपयोग कैसे करें - Aspose.OCR for Java के साथ उन्नत तकनीकें](/ocr/hi/java/advanced-ocr-techniques/)

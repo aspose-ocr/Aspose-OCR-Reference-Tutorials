@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Szerezz meg határolódoboz-koordinátákat képekből Python segítségével.
   Tanuld meg, hogyan lehet szöveget kinyerni képből Pythonban az Aspose OCR-rel és
   JSON-parszolással percek alatt.
-draft: false
 keywords:
 - get bounding box coordinates
 - extract text from image python
@@ -300,5 +300,5 @@ def box_to_rect(box):
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/hu/net/text-recognition/get-result-as-json/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/hu/net/ocr-optimization/prepare-rectangles/)

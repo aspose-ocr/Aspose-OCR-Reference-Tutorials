@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Μετατρέψτε την εικόνα σε πίνακα με Python χρησιμοποιώντας OCR και AI.
   Μάθετε πώς να εξάγετε πίνακα από εικόνα, να βελτιώσετε την ακρίβεια του OCR και
   να λαμβάνετε δομημένα αποτελέσματα γρήγορα.
-draft: false
 keywords:
 - convert image to table
 - extract table from image

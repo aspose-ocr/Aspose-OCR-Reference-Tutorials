@@ -78,7 +78,7 @@ Bu öğreticide, Python kullanarak **OCR için görüntüleri nasıl ön işleme
 
 Aşağıda her adımı ayrıntılı olarak açıklıyor, **neden** önemli olduğunu gösteriyor ve ihtiyacınız olan tam kodu sunuyoruz.
 
-![how to preprocess images for OCR example](image.png "how to preprocess images for OCR example")
+
 
 ## Step 1: Create an OCR Engine Instance
 
@@ -220,6 +220,6 @@ Kendi taramalarınızla betiği deneyin, parametrelerle oynayın ve sonuçların
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakın konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Aspose.OCR kullanarak dil seçimiyle C# görüntü metni çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [OCR Görüntü Tanıma’da Eşik Değerini Nasıl Ayarlarsınız](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [Görüntüyü OCR Yapma – OCR Görüntü Tanıma’da Görüntü Üzerinde OCR Gerçekleştirme](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Aspose.OCR kullanarak dil seçimiyle C# görüntü metni çıkarma](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [OCR Görüntü Tanıma’da Eşik Değerini Nasıl Ayarlarsınız](/ocr/tr/net/ocr-settings/set-threshold-value/)
+- [Görüntüyü OCR Yapma – OCR Görüntü Tanıma’da Görüntü Üzerinde OCR Gerçekleştirme](/ocr/tr/net/image-and-drawing-recognition/perform-ocr-on-image/)

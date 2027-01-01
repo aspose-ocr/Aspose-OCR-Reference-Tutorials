@@ -277,6 +277,6 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم استعراضها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [استخراج النص من الصورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [كيفية التعرف الضوئي على نص الصورة باستخدام لغة باستخدام Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [كيفية استخراج النص من صورة عبر URL باستخدام Aspose.OCR للجاڤا](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [استخراج النص من الصورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/ar/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [كيفية التعرف الضوئي على نص الصورة باستخدام لغة باستخدام Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-language-selection/)
+- [كيفية استخراج النص من صورة عبر URL باستخدام Aspose.OCR للجاڤا](/ocr/ar/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

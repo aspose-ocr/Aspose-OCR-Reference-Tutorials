@@ -260,6 +260,6 @@ Van kérdésed az egyedi konfigurációkkal vagy a fejlett naplózással kapcsol
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Kép szövegének kinyerése Aspose OCR-rel – Lépésről‑lépésre útmutató](/ocr/swedish/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Képszöveg OCR-olása nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [PDF dokumentumok OCR-olása az Aspose.OCR Java verziójával](/ocr/english/java/ocr-operations/recognize-pdf/)
+- [Kép szövegének kinyerése Aspose OCR-rel – Lépésről‑lépésre útmutató](/ocr/hu/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Képszöveg OCR-olása nyelvvel az Aspose.OCR használatával](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)
+- [PDF dokumentumok OCR-olása az Aspose.OCR Java verziójával](/ocr/hu/java/ocr-operations/recognize-pdf/)

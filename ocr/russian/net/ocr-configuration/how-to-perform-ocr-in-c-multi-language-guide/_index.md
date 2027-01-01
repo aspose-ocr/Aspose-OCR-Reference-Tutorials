@@ -228,4 +228,4 @@ Hindi: नमस्ते दुनिया! यह एक परीक्ष�
 
 Happy coding, and may your text‑extraction adventures be error‑free! 
 
-![пример выполнения OCR](/images/ocr-demo.png "пример выполнения OCR")
+

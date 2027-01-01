@@ -39,7 +39,7 @@ Ingen betald prenumeration, inga dolda avgifter—bara gratis AI-resurser som du
 
 ---
 
-![Illustration av gratis AI-resurser som visar en laptop som bearbetar en PNG-bild](/images/free-ai-resources.png "Gratis AI-resurser")
+
 
 ## Gratis AI-resurser: Använda Aspose OCR Python
 

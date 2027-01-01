@@ -48,7 +48,7 @@ Aspose OCR dışındaki harici bağımlılıklar gerekmez ve kod .NET 6+ (ve
 
 ---
 
-![Aspose OCR tarafından oluşturulan örnek searchable PDF – searchable PDF örneği](images/searchable-pdf-sample.png "searchable PDF örneği")
+
 
 ## Adım 1: Searchable PDF Oluşturma – GPU’yu Etkinleştir ve Kaynak Yolunu Ayarla  
 
@@ -191,6 +191,6 @@ Sorularınız mı var ya da bir sorunla mı karşılaştınız? Yorum bırakın,
 
 ## İlgili Eğitimler
 
-- [Aspose.OCR ile .NET’te PDF OCR Nasıl Yapılır](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Aspose.OCR for .NET ile görüntüden tablo nasıl çıkarılır](/ocr/english/net/text-recognition/recognize-table/)
-- [Aspose.OCR ile Dil Kullanarak Görüntü Metni OCR Nasıl Yapılır](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose.OCR ile .NET’te PDF OCR Nasıl Yapılır](/ocr/tr/net/text-recognition/recognize-pdf/)
+- [Aspose.OCR for .NET ile görüntüden tablo nasıl çıkarılır](/ocr/tr/net/text-recognition/recognize-table/)
+- [Aspose.OCR ile Dil Kullanarak Görüntü Metni OCR Nasıl Yapılır](/ocr/tr/java/ocr-operations/perform-ocr-language-selection/)

@@ -40,7 +40,7 @@ Dalam tutorial ini kami akan menunjukkan secara tepat **cara melakukan OCR pada 
 
 Itu saja—tanpa perpustakaan tambahan, tanpa konfigurasi rumit. Siap? Ayo mulai.
 
-![Create searchable PDF example](create-searchable-pdf.png "create searchable pdf example")
+
 
 ## Langkah 1 – Inisialisasi Mesin OCR (Buat PDF yang Dapat Dicari)
 

@@ -39,7 +39,7 @@ Kami akan membahas semua yang Anda perlukan: mulai dari memilih perangkat GPU ya
 
 > **Prasyarat** – .NET 6+ (atau .NET Core 3.1+), Visual Studio 2022 (atau IDE apa pun), GPU NVIDIA dengan dukungan CUDA, dan lisensi Aspose.OCR untuk .NET. Jika Anda belum memiliki lisensi, Anda dapat meminta kunci sementara gratis dari Aspose.
 
-![menghapus latar belakang OCR](remove-background-ocr.png "menghapus latar belakang OCR"){: .align-center alt="menghapus latar belakang OCR"}
+
 
 ## Langkah 1: Menghapus Latar Belakang OCR – Inisialisasi Mesin GPU
 

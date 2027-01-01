@@ -192,4 +192,4 @@ Jste připraveni na další krok? Zkuste změnit obdélník ROI, zaměřit se na
 
 Máte další otázky ohledně OCR, předzpracování obrazu nebo integrace s Javou? Zanechte komentář a šťastné programování! 
 
-![Jak používat OCR příklad](/images/ocr-demo.png "jak používat OCR – Java příklad ukazující předzpracování a výsledek")
+

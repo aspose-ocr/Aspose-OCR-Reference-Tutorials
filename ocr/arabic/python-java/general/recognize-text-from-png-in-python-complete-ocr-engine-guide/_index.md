@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: 'التعرف على النص من ملف PNG باستخدام بايثون: دليل خطوة بخطوة لإنشاء محرك
   OCR بايثون، تشغيل OCR على مستند تقني واستخراج النص من صورة المستند التقني.'
-draft: false
 keywords:
 - recognize text from png
 - ocr image to text python
@@ -153,7 +153,7 @@ Total: $1,299.00
 ```
 
 > **مثال على الصورة**  
-> ![recognize text from png output](images/ocr_result.png)  
+>   
 > *نص بديل:* *التعرف على النص من png – مثال نتيجة OCR معروضة في وحدة التحكم.*
 
 تُظهر لقطة الشاشة استخراجًا نظيفًا حيث ضَمَن القاموس المخصص أن يبقى رمز المنتج سليماً.
@@ -214,5 +214,5 @@ engine.language = ocr.Language.German
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية استخراج نص الصورة من تدفق باستخدام Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [تحويل الصورة إلى نص – تنفيذ OCR على صورة من URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [كيفية استخراج نص الصورة من تدفق باستخدام Aspose OCR](/ocr/ar/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [تحويل الصورة إلى نص – تنفيذ OCR على صورة من URL](/ocr/ar/net/ocr-optimization/perform-ocr-on-image-from-url/)

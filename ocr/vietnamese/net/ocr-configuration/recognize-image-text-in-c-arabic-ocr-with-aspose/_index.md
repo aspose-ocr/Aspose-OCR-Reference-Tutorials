@@ -46,7 +46,7 @@ Chúng ta sẽ đề cập đến mọi điều bạn có thể thắc mắc: t�
 
 Không cần công cụ bên thứ ba nào khác; Aspose xử lý mọi thứ từ giải mã hình ảnh đến quản lý mô hình ngôn ngữ.
 
-![ví dụ nhận dạng văn bản trong hình ảnh](/images/recognize-image-text-arabic-receipt.png "Sơ đồ cho thấy việc nhận dạng văn bản trong hình ảnh từ một biên lai tiếng Ả Rập")
+
 
 ## Bước 1: Thiết lập dự án và cài đặt Aspose OCR
 

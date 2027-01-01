@@ -39,7 +39,7 @@ Bu rehberde, **convert handwritten image** dosyalarını nasıl **extract text f
 
 Hepsi bu. Harici hizmetler, API anahtarları yok, sadece **perform OCR on image** verisini işleyebilen yerel bir motor.
 
-![perform OCR on image ekran görüntüsü](example.png)
+
 
 *Alt metin: perform OCR on image ekran görüntüsü, OCR betiğiyle kod editörünü gösteriyor.*
 

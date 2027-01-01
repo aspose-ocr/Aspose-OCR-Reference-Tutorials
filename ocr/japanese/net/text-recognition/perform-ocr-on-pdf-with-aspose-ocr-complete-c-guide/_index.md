@@ -285,6 +285,6 @@ A: 精度は元データの品質に依存します。高解像度（>300 dpi�
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの説明と完全なコード例が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装を検討したりするのに役立ちます。
 
-- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
+- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/ja/java/ocr-operations/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/ja/net/text-recognition/recognize-pdf/)
+- [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/ja/net/ocr-optimization/save-multipage-result-as-document/)

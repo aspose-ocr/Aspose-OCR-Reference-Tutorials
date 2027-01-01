@@ -128,7 +128,7 @@ Hello World
 
 يقوم البرنامج بالضبط بما وصفه المقتطف الأصلي المكوّن من أربع خطوات، لكنه يضيف معالجة الأخطاء، مرونة سطر الأوامر، وتعليقات واضحة تشرح كل مرحلة من مراحل خط أنابيب **convert image to text**.
 
-![مخطط خط أنابيب OCR يتعرف على نص PNG](/images/ocr-pipeline.png "خط أنابيب OCR يتعرف على ملفات PNG النصية")
+
 
 *نص بديل:* *مخطط لخط أنابيب OCR في Java يتعرف على ملفات PNG النصية.*
 
@@ -203,6 +203,6 @@ System.out.println(text);
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تعلم كيفية التعرف على النص من صور PNG باستخدام Aspose OCR في Java – استخراج النص بكفاءة](/ocr/english/java/ocr-operations/how-to-recognize-text-from-png-images-using-aspose-ocr-in-ja/)
-- [معالجة OCR للصور دفعةً في Java – استخراج النص من ملفات PNG بسرعة](/ocr/english/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-- [استخراج النص من الصورة – تحويل PNG إلى نص في Java](/ocr/english/java/ocr-basics/extract-text-from-image-convert-png-to-text-in-java/)
+- [تعلم كيفية التعرف على النص من صور PNG باستخدام Aspose OCR في Java – استخراج النص بكفاءة](/ocr/ar/java/ocr-operations/how-to-recognize-text-from-png-images-using-aspose-ocr-in-ja/)
+- [معالجة OCR للصور دفعةً في Java – استخراج النص من ملفات PNG بسرعة](/ocr/ar/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
+- [استخراج النص من الصورة – تحويل PNG إلى نص في Java](/ocr/ar/java/ocr-basics/extract-text-from-image-convert-png-to-text-in-java/)

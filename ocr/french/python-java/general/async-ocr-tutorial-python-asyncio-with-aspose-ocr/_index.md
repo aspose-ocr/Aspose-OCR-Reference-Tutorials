@@ -190,7 +190,7 @@ Désormais, `batch_ocr()` peut appeler `safe_async_ocr` à la place, garantissan
 
 ## Vue d’ensemble visuelle
 
-![Diagramme du tutoriel OCR asynchrone](async-ocr-diagram.png){alt="Diagramme du flux du tutoriel OCR asynchrone montrant le helper async_ocr, la boucle d'événements et le moteur Aspose OCR"}
+
 
 Le diagramme ci‑dessus visualise le flux : boucle d’événements → `async_ocr` → `OcrEngine` → thread en arrière‑plan → résultat renvoyé à la boucle.
 
@@ -228,5 +228,5 @@ Bon codage, et que votre extraction de texte soit toujours rapide !
 
 ## Que devez‑vous apprendre ensuite ?
 
-- [Tutoriel Aspose OCR – Reconnaissance optique de caractères](/ocr/english/)
-- [Comment OCR‑er du texte d’image avec langue en utilisant Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Tutoriel Aspose OCR – Reconnaissance optique de caractères](/ocr/fr/)
+- [Comment OCR‑er du texte d’image avec langue en utilisant Aspose.OCR](/ocr/fr/java/ocr-operations/perform-ocr-language-selection/)

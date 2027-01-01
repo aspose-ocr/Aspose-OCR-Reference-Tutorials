@@ -288,6 +288,6 @@ ai_processor.set_dictionary(custom_dict)
 
 以下教學與本指南所示技巧緊密相關，能幫助你進一步掌握 API 功能並探索其他實作方式：
 
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [Improve OCR Accuracy with Spell Checking in Images](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
-- [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/zh-hant/net/ocr-optimization/)
+- [Improve OCR Accuracy with Spell Checking in Images](/ocr/zh-hant/net/ocr-optimization/result-correction-with-spell-checking/)
+- [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/zh-hant/net/text-recognition/ocr-detect-areas-mode/)

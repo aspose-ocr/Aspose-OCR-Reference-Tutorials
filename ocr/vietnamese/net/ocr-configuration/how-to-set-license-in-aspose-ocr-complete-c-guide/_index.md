@@ -39,7 +39,7 @@ Bạn đã bao giờ chạy một công việc OCR mà chỉ thấy một biểu
 
 Không cần thư viện bên thứ ba nào thêm; mọi thứ đều nằm trong gói Aspose.
 
-![How to set license illustration](image.png "How to set license")
+
 
 ## Bước 1: Cài Đặt Gói NuGet Aspose.OCR
 

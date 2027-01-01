@@ -198,7 +198,7 @@ for page, result in zip(tiff_image.pages, page_results):
     page.show()   # Opens the annotated page
 ```
 
-![How to use OCR in Python – OCR overlay on a TIFF page](ocr_overlay_example.png)
+
 
 *ข้อความแทน:* วิธีใช้ OCR ใน Python – การวางชั้นภาพของข้อความที่จำแนกบนหน้า TIFF
 
@@ -236,6 +236,6 @@ for page, result in zip(tiff_image.pages, page_results):
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโครงการของคุณ.
 
-- [ดึงข้อความจากภาพด้วย Aspose OCR – คู่มือขั้นตอนโดยละเอียด](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [วิธีดึงข้อความจาก tiff ด้วย Aspose.OCR สำหรับ Java](/ocr/english/java/ocr-operations/recognize-tiff/)
-- [วิธีทำการดึงข้อความจากภาพจากสตรีมโดยใช้ Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [ดึงข้อความจากภาพด้วย Aspose OCR – คู่มือขั้นตอนโดยละเอียด](/ocr/th/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [วิธีดึงข้อความจาก tiff ด้วย Aspose.OCR สำหรับ Java](/ocr/th/java/ocr-operations/recognize-tiff/)
+- [วิธีทำการดึงข้อความจากภาพจากสตรีมโดยใช้ Aspose OCR](/ocr/th/net/image-and-drawing-recognition/recognize-image-from-stream/)

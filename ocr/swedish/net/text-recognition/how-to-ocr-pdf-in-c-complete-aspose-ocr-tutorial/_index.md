@@ -215,4 +215,4 @@ Vi har gått igenom en komplett **Aspose OCR tutorial C#** som visar exakt **how
 
 Prova det på dina egna PDF‑filer, justera sidlistan, och se hur snabbt du kan omvandla oläsliga skanningar till sökbar text. Lycka till med kodningen!
 
-![how to ocr pdf](/images/how-to-ocr-pdf.png "how to OCR PDF – Aspose OCR example")
+

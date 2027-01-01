@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-01-02
 description: แสดงรายการโมเดลการเรียนรู้ของเครื่องใน Python – เรียนรู้วิธีตรวจสอบโมเดลที่มีอยู่,
   ดูโมเดล AI ในเครื่อง, และแสดงรายการโมเดลด้วย Python โดยใช้ ai_engine_module.
-draft: false
 keywords:
 - list machine learning models
 - check available models
@@ -165,7 +165,7 @@ import ai_engine_module as ai_engine; print("Models:", ai_engine.list_local())
 
 ## ภาพประกอบ
 
-![list machine learning models diagram showing import → query → output flow](image.png "Diagram of the model‑listing process")
+
 
 *Alt text*: “แผนภาพรายการโมเดลแมชชีนเลิร์นนิง แสดงขั้นตอน import, query, และ output”
 

@@ -227,4 +227,4 @@ def file_logger(message: str):
 
 ---
 
-![скриншот как вести журнал AI](image.png "пример как вести журнал AI")
+

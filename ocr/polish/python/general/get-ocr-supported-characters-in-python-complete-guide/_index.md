@@ -252,6 +252,6 @@ Szczęśliwego kodowania i niech Twoje zestawy znaków zawsze będą kompletne!
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i eksplorować alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Określ dozwolone znaki OCR – używając Aspose.OCR dla .NET](/ocr/english/net/ocr-settings/specify-allowed-characters/)
-- [Jak wykonać OCR tekstu obrazu z językiem przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Postprocessing OCR – uzyskaj wybory znaków](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
+- [Określ dozwolone znaki OCR – używając Aspose.OCR dla .NET](/ocr/pl/net/ocr-settings/specify-allowed-characters/)
+- [Jak wykonać OCR tekstu obrazu z językiem przy użyciu Aspose.OCR](/ocr/pl/java/ocr-operations/perform-ocr-language-selection/)
+- [Postprocessing OCR – uzyskaj wybory znaków](/ocr/pl/net/text-recognition/get-choices-for-recognized-characters/)

@@ -161,7 +161,7 @@ Mẹo chuyên nghiệp: bao bọc lời gọi `set_license` trong một khối `
 
 ## Tóm Tắt Trực Quan
 
-![cách đặt giấy phép trong ví dụ Aspose OCR](/images/aspose-ocr-license.png "cách đặt giấy phép trong ví dụ Aspose OCR")
+
 
 *Ảnh chụp màn hình cho thấy script in ra “License OK” sau khi kích hoạt thành công.*
 

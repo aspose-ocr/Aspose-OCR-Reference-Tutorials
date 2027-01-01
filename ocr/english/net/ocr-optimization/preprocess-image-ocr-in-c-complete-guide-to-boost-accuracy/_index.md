@@ -178,4 +178,4 @@ Give it a spin with your own noisy scans—tweak the filter parameters, maybe ad
 
 Happy coding, and may your OCR always be crystal clear! 
 
-![preprocess image OCR example](/images/ocr-preprocess-example.png "Illustration of preprocessing steps for OCR")
+

@@ -161,7 +161,7 @@ Pro tip: यदि आप “file not found” और “invalid format” त�
 
 ## Visual Summary
 
-![Aspose OCR में लाइसेंस सेट करने का उदाहरण](/images/aspose-ocr-license.png "Aspose OCR में लाइसेंस सेट करने का उदाहरण")
+
 
 *स्क्रीनशॉट दिखाता है कि सफल सक्रियण के बाद स्क्रिप्ट “License OK” आउटपुट कर रही है।*
 

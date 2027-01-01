@@ -144,7 +144,7 @@ Jeśli wynik wygląda na zniekształcony, sprawdź ponownie, czy własny słowni
 
 ## Przegląd wizualny
 
-![how to run OCR diagram](ocr-workflow.png){alt="diagram jak uruchomić OCR"}
+
 
 Diagram powyżej ilustruje przepływ od wczytania obrazu do uzyskania czystego tekstu, podkreślając miejsca, w których możesz wstrzyknąć własne słowniki i zestawy znaków.
 

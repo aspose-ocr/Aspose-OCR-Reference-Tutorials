@@ -209,6 +209,6 @@ Pokud uvidíte něco podobného, gratulujeme – úspěšně jste **load gguf mo
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční kódové příklady s krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak nastavit licenci a ověřit Aspose.OCR licenci v Javě](/ocr/english/java/ocr-basics/set-license/)
-- [Jak provést OCR textu z obrázku s výběrem jazyka pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Jak extrahovat text z obrázku ze streamu pomocí Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Jak nastavit licenci a ověřit Aspose.OCR licenci v Javě](/ocr/cs/java/ocr-basics/set-license/)
+- [Jak provést OCR textu z obrázku s výběrem jazyka pomocí Aspose.OCR](/ocr/cs/java/ocr-operations/perform-ocr-language-selection/)
+- [Jak extrahovat text z obrázku ze streamu pomocí Aspose OCR](/ocr/cs/net/image-and-drawing-recognition/recognize-image-from-stream/)

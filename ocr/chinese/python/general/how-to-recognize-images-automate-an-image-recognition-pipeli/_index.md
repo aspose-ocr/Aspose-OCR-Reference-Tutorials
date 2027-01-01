@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: 如何使用 Python 快速识别图像。学习图像识别流水线、批处理，并使用 AI 自动化图像识别。
-draft: false
 keywords:
 - how to recognize images
 - image recognition pipeline
@@ -35,7 +35,7 @@ url: /zh/python/general/how-to-recognize-images-automate-an-image-recognition-pi
 
 > **先决条件：** Python 3.8+、对函数和循环有基本了解，以及若干待处理的图像文件（或路径）。核心示例不依赖外部库，但我们会指出可以接入真实 AI SDK 的位置。
 
-![批处理流水线中如何识别图像的示意图](pipeline.png "如何识别图像示意图")
+
 
 ## 步骤 1：批量处理你的图像 – 如何高效批量处理图像
 

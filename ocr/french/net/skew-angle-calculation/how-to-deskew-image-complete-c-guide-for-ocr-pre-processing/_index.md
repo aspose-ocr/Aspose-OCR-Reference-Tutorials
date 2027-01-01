@@ -127,7 +127,7 @@ Enfin, affichez le texte extrait dans la console — ou écrivez‑le dans un fi
 
 Le programme complet est maintenant exécutable. Compilez‑le et lancez‑le, et vous devriez voir un texte propre et lisible même si l'image source était inclinée et bruyante.
 
-![exemple de redressement d'image](/images/deskew-demo.png "Démo du redressement d'image avec Aspose OCR")
+
 
 *La capture d'écran ci‑dessus montre un avant‑et‑après de l'image redressée, illustrant l'impact du pipeline de pré‑traitement.*
 

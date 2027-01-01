@@ -284,4 +284,4 @@ Nästa steg? Prova att mata in JSON‑filen i ett front‑end som ritar avgräns
 
 Har du fler frågor om OCR, Aspose eller JSON‑hantering? Lämna en kommentar nedan, och lycka till med kodandet! 
 
-![Receipt image example for recognize text from image](receipt.jpg "Receipt image example")
+

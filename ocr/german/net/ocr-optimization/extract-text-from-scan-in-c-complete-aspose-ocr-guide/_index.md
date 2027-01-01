@@ -126,7 +126,7 @@ Thank you for your business!
 
 Sieht die Ausgabe verzerrt aus, prüfen Sie, ob der Bildpfad korrekt ist und ob die Vorverarbeitungsoptionen aktiviert sind. Oft ist eine subtile Drehung oder starkes Rauschen der Übeltäter.
 
-![extract text from scan example](/images/ocr-example.png)
+
 
 *Alt‑Text: Screenshot, der das Extrahieren von Text aus einem Scan mit Aspose OCR in C# zeigt*
 

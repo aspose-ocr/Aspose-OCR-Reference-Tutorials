@@ -71,7 +71,7 @@ You’ll need the following items before you start:
 
 That’s it. No external services, no cloud credits, just your machine and the right driver stack.
 
-![GPU OCR workflow – how to enable GPU processing](gpu-ocr-workflow.png)
+
 
 [GPU OCR workflow – how to enable GPU processing](gpu-ocr-workflow.png)
 

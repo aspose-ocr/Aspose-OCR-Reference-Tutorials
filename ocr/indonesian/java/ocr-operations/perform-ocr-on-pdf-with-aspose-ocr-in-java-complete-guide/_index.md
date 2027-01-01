@@ -66,7 +66,7 @@ Sebelum kita mulai, pastikan Anda memiliki hal‑hal berikut:
 
 Tidak ada binari native tambahan, tidak ada file konfigurasi yang rumit—hanya Java biasa dan satu koordinat Maven.
 
-![diagram alur melakukan ocr pada pdf](images/ocr-workflow.png "diagram alur melakukan ocr pada pdf")
+
 
 *(Teks alt gambar: diagram alur melakukan ocr pada pdf)*
 
@@ -232,6 +232,6 @@ Selamat coding, semoga PDF Anda selalu dapat dicari!
 
 ## Tutorial Terkait
 
-- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-- [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/id/java/ocr-operations/)
+- [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/id/java/ocr-operations/recognize-pdf/)
+- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/id/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

@@ -50,7 +50,7 @@ Na vysoké úrovni program dělá tři věci:
 
 A to je vše. Kód je úmyslně malý, přesto ukazuje osvědčené postupy jako explicitní výběr jazyka, správné uvolňování prostředků a ošetření chyb pro nejčastější okrajové případy.
 
-![Příklad použití OCR v C#](/images/how-to-use-ocr-csharp.png "Ilustrace použití OCR v C# k extrahování textu ze skenů")
+
 
 ## Krok 1: Inicializace OCR Engine (Jak používat OCR)
 

@@ -257,4 +257,4 @@ python python_ocr_tutorial.py
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Python OCR Tutorial: Extract Table Text from Images](/ocr/english/python-java/general/python-ocr-tutorial-extract-table-text-from-images/)
+- [Python OCR Tutorial: Extract Table Text from Images](/ocr/hi/python-java/general/python-ocr-tutorial-extract-table-text-from-images/)

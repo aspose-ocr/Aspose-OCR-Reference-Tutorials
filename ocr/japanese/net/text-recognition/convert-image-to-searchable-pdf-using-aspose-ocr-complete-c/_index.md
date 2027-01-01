@@ -274,6 +274,6 @@ Happy coding, and may your PDFs always stay searchable!
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能習得や代替実装アプローチの探求に役立ちます。
 
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/spanish/net/text-recognition/recognize-pdf/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/ja/net/text-recognition/recognize-pdf/)
+- [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/ja/net/ocr-optimization/save-multipage-result-as-document/)
+- [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/ja/net/text-recognition/recognize-pdf/)

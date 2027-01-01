@@ -222,4 +222,4 @@ lic.setLicense("Aspose.OCR.Java.lic");
 
 Happy coding, and may your text extraction be swift and spot‑on! 
 
-![एकाधिक PNG फ़ाइलों को संभालते हुए समानांतर OCR कार्यकर्ताओं का आरेख](/images/batch-ocr-diagram.png){: .center alt="बैच इमेज OCR प्रोसेसिंग डायग्राम"}
+

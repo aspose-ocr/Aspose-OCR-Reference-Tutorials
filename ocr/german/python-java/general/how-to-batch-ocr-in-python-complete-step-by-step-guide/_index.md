@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Wie man OCR stapelweise mit Python verwendet. Lernen Sie, mehrere Bilder
   zu OCRen, Text aus PNGs zu extrahieren und Bilder in Text zu konvertieren – ein
   umfassendes Python-OCR-Tutorial.
-draft: false
 keywords:
 - how to batch OCR
 - ocr multiple images
@@ -291,5 +291,5 @@ Probieren Sie es aus, passen Sie die Spracheinstellungen an und ersetzen Sie eve
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
+- [Extract Text from Images Using OCR Operation on Folders](/ocr/de/net/ocr-configuration/ocr-operation-with-folder/)
+- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/de/net/ocr-configuration/ocr-operation-with-list/)

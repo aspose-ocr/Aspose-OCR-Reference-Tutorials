@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: OCR을 단계별로 실행하고 일반 텍스트 OCR 기술로 정확도를 향상시키는 방법. 신뢰할 수 있는 텍스트 추출을 위한 빠른 워크플로우를
   배우세요.
-draft: false
 keywords:
 - how to run OCR
 - improve OCR accuracy
@@ -281,6 +281,6 @@ Total $60.50
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하며, 단계별 설명과 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 도와줍니다.
 
-- [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Aspose.OCR for Java 고급 OCR 기술 사용법](/ocr/english/java/advanced-ocr-techniques/)
-- [OCR 정확도 향상 – 영역 감지 모드](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)
+- [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/ko/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose.OCR for Java 고급 OCR 기술 사용법](/ocr/ko/java/advanced-ocr-techniques/)
+- [OCR 정확도 향상 – 영역 감지 모드](/ocr/ko/net/text-recognition/ocr-detect-areas-mode/)

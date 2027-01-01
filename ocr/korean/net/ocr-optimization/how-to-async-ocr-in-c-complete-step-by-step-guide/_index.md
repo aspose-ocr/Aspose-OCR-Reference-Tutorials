@@ -207,4 +207,4 @@ Got questions about **Aspose OCR async** or need help tweaking the code for your
 
 **Aspose OCR async**에 대한 질문이 있거나 특정 사용 사례에 맞게 코드를 조정하는 데 도움이 필요하면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!
 
-![Screenshot of console output showing async OCR completed and text length](/images/async-ocr-output.png "async OCR console result")
+

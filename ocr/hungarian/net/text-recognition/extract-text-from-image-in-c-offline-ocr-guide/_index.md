@@ -148,7 +148,7 @@ class OfflineModeTutorial
 
 Futtasd a programot (`dotnet run` a terminálból vagy nyomd meg az F5‑öt a Visual Studio‑ban) és figyeld a konzol kimenetét. Ha minden helyesen van beállítva, akkor **szöveget nyertél ki képből** anélkül, hogy a géped elhagyná a helyi környezetet.
 
-![Szöveg kinyerése képből az Aspose OCR offline móddal](extract-text-image.png)
+
 
 *Image alt text: “szöveg kinyerése képből az Aspose OCR offline móddal”*  
 

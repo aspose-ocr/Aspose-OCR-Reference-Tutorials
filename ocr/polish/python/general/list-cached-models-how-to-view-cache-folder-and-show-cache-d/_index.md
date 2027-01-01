@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: Dowiedz się, jak wyświetlić listę zbuforowanych modeli i szybko pokazać
   katalog pamięci podręcznej na swoim komputerze. Zawiera kroki do przeglądania folderu
   pamięci podręcznej i zarządzania lokalnym przechowywaniem modeli AI.
-draft: false
 keywords:
 - list cached models
 - show cache directory

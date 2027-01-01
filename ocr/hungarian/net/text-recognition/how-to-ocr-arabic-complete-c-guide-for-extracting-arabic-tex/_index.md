@@ -206,7 +206,7 @@ Próbáld ki a saját képeiddel, kísérletezz a DPI-vel, és nézd meg a köte
 
 ---
 
-![Screenshot showing how to OCR Arabic output in console](/images/ocr-arabic-output.png "hogyan OCR-eljünk arab példája")
+
 
 *Kép alt szövege: hogyan OCR-eljünk arab konzol kimenet példája*
 

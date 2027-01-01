@@ -61,7 +61,7 @@ En este tutorial recorreremos un ejemplo del mundo real que muestra cómo **ejec
 
 No se requiere experiencia previa con Aspose; solo conocimientos básicos de C# y Visual Studio (o tu IDE favorito). ¡Comencemos!
 
-![Ejemplo de preprocesar imagen para OCR](preprocess-ocr.png "Preprocesar imagen para OCR")
+
 
 ## Paso 1: Configurar el motor Aspose.OCR – Preprocesar Imagen para OCR
 
@@ -217,6 +217,6 @@ Siéntete libre de experimentar con los valores de los filtros, probar diferente
 
 ## Tutoriales Relacionados
 
-- [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/es/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/es/net/ocr-optimization/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/es/net/ocr-configuration/ocr-operation-with-language-selection/)

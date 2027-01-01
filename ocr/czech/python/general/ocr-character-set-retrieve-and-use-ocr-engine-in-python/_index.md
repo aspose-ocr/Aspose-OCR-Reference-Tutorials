@@ -154,7 +154,7 @@ def plot_character_grid(chars, title="OCR Character Set"):
 plot_character_grid(latin_chars, title="Latin OCR Character Set")
 ```
 
-> **Image alt text:** ![Diagram sady znaků OCR](ocr_character_set.png){alt="Přehled sady znaků OCR"}
+> **Image alt text:** 
 
 Diagram není vyžadován pro hlavní řešení, ale ukazuje, jak můžete **use OCR engine** metadata využít nad rámec prostého výpisu.
 
@@ -227,6 +227,6 @@ def plot_character_grid(chars, title="OCR Character Set"):
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Aspose OCR tutoriál – Optické rozpoznávání znaků](/ocr/english/)
-- [OCR post processing – Získání možností znaků](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [Jak nastavit prahovou hodnotu v OCR rozpoznávání obrazu](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Aspose OCR tutoriál – Optické rozpoznávání znaků](/ocr/cs/)
+- [OCR post processing – Získání možností znaků](/ocr/cs/net/text-recognition/get-choices-for-recognized-characters/)
+- [Jak nastavit prahovou hodnotu v OCR rozpoznávání obrazu](/ocr/cs/net/ocr-settings/set-threshold-value/)

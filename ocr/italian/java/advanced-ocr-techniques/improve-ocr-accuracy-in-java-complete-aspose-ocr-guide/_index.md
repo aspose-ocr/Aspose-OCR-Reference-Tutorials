@@ -240,7 +240,7 @@ Dovresti vedere il testo multilingue corretto stampato sulla console.
 - **Dizionari personalizzati:** Se il tuo dominio utilizza terminologia specializzata (medica, legale), fornisci un elenco di parole personalizzato a `ocrEngine.getSpellCorrector().addUserDictionary(...)`.  
 - **Parallelismo:** `ForkJoinPool` di Java può eseguire più attività OCR in parallelo, ma fai attenzione all'uso della memoria poiché ogni motore mantiene buffer di immagini.
 
-![Improve OCR accuracy example](/images/ocr-example.png){alt="Screenshot di miglioramento dell'accuratezza OCR che mostra testo multilingue corretto"}
+
 
 ## Conclusione
 

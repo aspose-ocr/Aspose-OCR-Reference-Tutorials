@@ -218,7 +218,7 @@ ocrEngine.LoadImage("temp.png");
 
 ## ملخص بصري
 
-![how to enhance contrast in OCR preprocessing](/images/ocr-contrast-pipeline.png "Illustration of the image‑processing pipeline that enhances contrast, removes noise, and prepares the image for OCR")
+
 
 *يوضح المخطط التدفق من الإدخال الخام → تصحيح الميل → إزالة الضوضاء → تعزيز التباين → التحويل الثنائي → OCR.*
 

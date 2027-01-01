@@ -65,7 +65,7 @@ Optical Character Recognition (OCR) é a tecnologia que transforma fotos de letr
 
 Ao final, você terá um programa Java autônomo que pode ser inserido em qualquer projeto e executado instantaneamente.
 
-![how to perform OCR example](ocr-example.png "how to perform OCR in Java illustration")
+
 
 ## Etapa 1 – Instalar e Importar uma Biblioteca OCR (ocr in java)
 
@@ -232,6 +232,6 @@ Esse trecho demonstra como é fácil escalar de um único JPG para uma pasta int
 
 Os tutoriais abaixo cobrem tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/pt/java/ocr-basics/)
+- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/pt/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/pt/java/ocr-operations/perform-ocr-language-selection/)

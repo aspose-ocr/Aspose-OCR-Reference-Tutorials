@@ -200,6 +200,6 @@ public class PreprocessDemo {
 
 OCR 팁에 대해 더 궁금한 점이 있거나 대규모 애플리케이션에 통합하는 데 도움이 필요하면 아래 댓글로 남겨 주세요. 즐거운 코딩 되세요!  
 
-![OCR 전처리 개선 방법](/images/ocr-preprocess-example.png "ocr 개선 방법")
+
 
 ---

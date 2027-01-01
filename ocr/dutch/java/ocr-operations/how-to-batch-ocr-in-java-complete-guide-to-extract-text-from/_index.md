@@ -72,7 +72,7 @@ Geen voorafgaande ervaring met Aspose vereist—alleen een basis‑Java‑instal
 
 ---
 
-![Diagram die laat zien hoe meerdere afbeeldingsbestanden batch-OCR worden verwerkt](/images/batch-ocr-diagram.png "hoe batch ocr")
+
 
 *Afbeeldingsalt‑tekst: diagram hoe batch ocr die meerdere afbeeldingsbestanden samen verwerkt.*
 

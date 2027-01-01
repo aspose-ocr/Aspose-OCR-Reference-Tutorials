@@ -234,4 +234,4 @@ Sperimentando con queste idee, trasformerai una semplice demo OCR in una pipelin
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come eseguire OCR su fatture – Estrarre testo da immagine con Python](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
+- [Come eseguire OCR su fatture – Estrarre testo da immagine con Python](/ocr/it/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)

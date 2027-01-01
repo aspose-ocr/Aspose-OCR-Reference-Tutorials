@@ -222,4 +222,4 @@ Bereit für den nächsten Schritt? Wechseln Sie die Sprache zu Französisch, exp
 
 Viel Spaß beim Coden und möge Ihre Textextraktion schnell und präzise sein! 
 
-![Diagram showing parallel OCR workers handling multiple PNG files](/images/batch-ocr-diagram.png){: .center alt="Diagramm, das parallele OCR‑Worker zeigt, die mehrere PNG‑Dateien verarbeiten"}
+

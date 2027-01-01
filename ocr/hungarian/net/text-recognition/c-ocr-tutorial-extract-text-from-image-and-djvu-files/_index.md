@@ -243,4 +243,4 @@ Ezután érdemes lehet felfedezni, **hogyan nyerjünk ki szöveget** PDF‑ekbő
 
 Van még kérdésed? Hagyj egy megjegyzést, próbáld ki a kódot a saját dokumentumaidon, és jó kódolást! 
 
-![c# OCR tutorial screenshot showing console output](/images/csharp-ocr-tutorial.png "c# OCR tutorial – console output example")
+

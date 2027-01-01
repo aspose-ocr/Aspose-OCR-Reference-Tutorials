@@ -41,7 +41,7 @@ Bạn đã bao giờ tự hỏi làm thế nào để **chạy OCR trên hình �
 
 Trong hướng dẫn này, chúng ta sẽ thực hành một ví dụ không chỉ **chạy OCR trên hình ảnh** mà còn cho bạn thấy cách **trích xuất văn bản thuần từ hình ảnh** bằng engine OCR của Aspose, sau đó tinh chỉnh kết quả bằng một bộ xử lý hậu kỳ AI nhỏ gọn. Khi kết thúc, bạn sẽ có một script sẵn sàng chạy, hiểu rõ từng phần, và một vài mẹo để tránh những lỗi thường gặp.
 
-![Run OCR on Image example](/images/run-ocr-on-image.png){: .align-center alt="Kết quả chạy OCR trên hình ảnh hiển thị văn bản gốc và văn bản được AI cải thiện"}
+
 
 ## Những gì bạn cần
 
@@ -243,5 +243,5 @@ Chúng ta đã **chạy OCR trên hình ảnh** bằng Aspose OCR, minh họa c�
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã nguồn hoàn chỉnh cùng các giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/vi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/vi/net/ocr-optimization/)

@@ -117,7 +117,7 @@ Hello World
 
 如果影像模糊，你會發現原始文字包含奇怪的字元，而拼寫檢查後的行則通常較為自然。
 
-![Diagram showing the flow to recognize text from image using Aspose OCR](/images/ocr-flow.png "recognize text from image workflow")
+
 
 *請注意 alt 文字已包含主要關鍵字，有助於搜尋爬蟲與螢幕閱讀器。*
 

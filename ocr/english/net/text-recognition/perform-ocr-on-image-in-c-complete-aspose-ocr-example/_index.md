@@ -50,7 +50,7 @@ Ever needed to **perform OCR on image** files from a C# console app but weren’
 
 In this tutorial we’ll walk through an end‑to‑end **aspose ocr example** that loads an image, extracts the characters, formats the result as pretty‑printed JSON, and finally **save json file c#** to disk. By the end you’ll have a self‑contained program you can drop into any .NET project.
 
-![Perform OCR on image example](perform-ocr-on-image.png "Screenshot showing OCR result – perform ocr on image")
+
 
 ## What You’ll Achieve
 
@@ -271,6 +271,6 @@ Give it a spin, tweak the language settings, and watch the OCR accuracy improve.
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/net/text-recognition/get-result-as-json/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/net/image-and-drawing-recognition/recognize-image-from-stream/)

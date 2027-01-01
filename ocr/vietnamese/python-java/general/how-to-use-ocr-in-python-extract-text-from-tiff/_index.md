@@ -199,7 +199,7 @@ for page, result in zip(tiff_image.pages, page_results):
     page.show()   # Opens the annotated page
 ```
 
-![Cách sử dụng OCR trong Python – lớp phủ OCR trên một trang TIFF](ocr_overlay_example.png)
+
 
 *Alt text:* Cách sử dụng OCR trong Python – lớp phủ trực quan của văn bản đã nhận dạng trên một trang TIFF.
 
@@ -237,6 +237,6 @@ Hãy thử với các cuốn sách đã quét, biên lai hoặc hình ảnh lưu
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Trích Xuất Văn Bản từ Hình Ảnh với Aspose OCR – Hướng Dẫn Từng Bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Cách trích xuất văn bản từ tiff với Aspose.OCR cho Java](/ocr/english/java/ocr-operations/recognize-tiff/)
-- [Cách Thực Hiện Trích Xuất Văn Bản Hình Ảnh từ Luồng Sử Dụng Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Trích Xuất Văn Bản từ Hình Ảnh với Aspose OCR – Hướng Dẫn Từng Bước](/ocr/vi/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Cách trích xuất văn bản từ tiff với Aspose.OCR cho Java](/ocr/vi/java/ocr-operations/recognize-tiff/)
+- [Cách Thực Hiện Trích Xuất Văn Bản Hình Ảnh từ Luồng Sử Dụng Aspose OCR](/ocr/vi/net/image-and-drawing-recognition/recognize-image-from-stream/)

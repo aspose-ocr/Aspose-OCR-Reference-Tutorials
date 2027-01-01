@@ -76,7 +76,7 @@ Az Aspose OCR **50+ bemeneti formátumot** támogat (beleértve a PDF, TIFF, JPE
 
 Ha ezek megvannak, merüljünk el benne.
 
-![Diagram a OCR csővezetékáról – hogyan használjuk az OCR-t Java-ban párhuzamos feldolgozással](how-to-use-ocr-pipeline.png)
+
 
 *Kép alt szöveg: OCR használati példa diagram*
 

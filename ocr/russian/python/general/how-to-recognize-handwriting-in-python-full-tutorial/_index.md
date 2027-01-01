@@ -39,7 +39,7 @@ url: /ru/python/general/how-to-recognize-handwriting-in-python-full-tutorial/
 
 Если всё готово, приступим.
 
-![How to recognize handwriting example](/images/handwritten-sample.jpg "How to recognize handwriting example")
+
 
 *(Alt text: “пример распознавания рукописного текста, показывающий отсканированную рукописную заметку”)*
 

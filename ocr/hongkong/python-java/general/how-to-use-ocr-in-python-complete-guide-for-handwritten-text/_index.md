@@ -249,6 +249,6 @@ python handwritten_ocr.py ./samples/handwritten_note.jpg
 
 以下教學與本指南示範的技巧密切相關，提供完整可執行的程式碼範例與逐步說明，幫助你掌握更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [如何使用 AspOCR：.NET 的影像 OCR 前處理濾鏡](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [如何透過準備矩形區域在 OCR 中抽取影像文字](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [使用 Aspose.OCR 以語言選擇抽取 C# 影像文字](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [如何使用 AspOCR：.NET 的影像 OCR 前處理濾鏡](/ocr/zh-hant/net/ocr-optimization/preprocessing-filters-for-image/)
+- [如何透過準備矩形區域在 OCR 中抽取影像文字](/ocr/zh-hant/net/ocr-optimization/prepare-rectangles/)
+- [使用 Aspose.OCR 以語言選擇抽取 C# 影像文字](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)

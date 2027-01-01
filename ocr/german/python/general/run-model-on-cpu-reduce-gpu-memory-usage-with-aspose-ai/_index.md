@@ -60,7 +60,7 @@ Wir decken alles ab, von der allerersten Codezeile bis zur Validierung, dass das
 
 Falls Ihnen etwas davon fehlt, installieren Sie zuerst das SDK; der Rest des Tutorials geht davon aus, dass der Import funktioniert.
 
-![Diagram illustrating how to run model on cpu instead of gpu](run-model-on-cpu-diagram.png)
+
 
 ## Schritt 1: Spell‑Check‑Post‑Processor anhängen (keine benutzerdefinierten Einstellungen erforderlich)
 
@@ -201,6 +201,6 @@ Haben Sie Fragen zu einer bestimmten Modellarchitektur oder benötigen Hilfe bei
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Aspose OCR Tutorial – Optische Zeichenerkennung](/ocr/english/)
-- [Text aus Bild mit Aspose OCR extrahieren – Schritt‑für‑Schritt‑Anleitung](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Wie man Bildtext mit Sprache mittels Aspose.OCR OCR‑t](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR Tutorial – Optische Zeichenerkennung](/ocr/de/)
+- [Text aus Bild mit Aspose OCR extrahieren – Schritt‑für‑Schritt‑Anleitung](/ocr/de/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Wie man Bildtext mit Sprache mittels Aspose.OCR OCR‑t](/ocr/de/java/ocr-operations/perform-ocr-language-selection/)

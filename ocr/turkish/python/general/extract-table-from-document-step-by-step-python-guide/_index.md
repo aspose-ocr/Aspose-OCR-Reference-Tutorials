@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-01-02
 description: Python kullanarak belgelerden tablo çıkarın. PDF'den tabloları nasıl
   okuyacağınızı ve tablo satırlarını temiz, yeniden kullanılabilir bir çözümle nasıl
   yineleyeceğinizi öğrenin.
-draft: false
 keywords:
 - extract table from document
 - how to read tables from pdf

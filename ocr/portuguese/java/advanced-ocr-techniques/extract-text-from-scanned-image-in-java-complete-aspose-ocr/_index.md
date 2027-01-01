@@ -79,7 +79,7 @@ Ao final você será capaz de **extrair texto de imagem digitalizada** arquivos 
 
 ---
 
-![extract text from scanned image example](example.png "Screenshot showing extracted text from a scanned TIFF image")
+
 
 ## Pré-requisitos
 
@@ -255,6 +255,6 @@ Happy coding, and feel free to drop a comment if you hit a snag!
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como reconhecer tiff com Aspose.OCR para Java](/ocr/english/java/ocr-operations/recognize-tiff/)
-- [Extrair Texto de Imagens – Conceitos Básicos de OCR com Aspose.OCR para Java](/ocr/english/java/ocr-basics/)
-- [Extrair Texto de Imagem Java com Aspose.OCR Modo Detectar Áreas](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Como reconhecer tiff com Aspose.OCR para Java](/ocr/pt/java/ocr-operations/recognize-tiff/)
+- [Extrair Texto de Imagens – Conceitos Básicos de OCR com Aspose.OCR para Java](/ocr/pt/java/ocr-basics/)
+- [Extrair Texto de Imagem Java com Aspose.OCR Modo Detectar Áreas](/ocr/pt/java/ocr-operations/perform-ocr-detect-areas-mode/)

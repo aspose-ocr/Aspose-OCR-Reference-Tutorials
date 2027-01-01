@@ -85,7 +85,7 @@ url: /hi/java/ocr-basics/use-all-cpu-cores-in-java-set-thread-pool-size-efficien
 
 यदि आप ये सभी बिंदु चेक कर लेते हैं, तो आप तैयार हैं।
 
-![Use all CPU cores diagram](cpu-cores.png){alt="Java में सभी CPU कोर का उपयोग"}
+
 
 ## चरण 1: Engine कॉन्फ़िगरेशन तक पहुंचें
 
@@ -253,6 +253,6 @@ Fork/Join पूल भी डिफ़ॉल्ट रूप से `availableP
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर करने में मदद करेंगे।
 
-- [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
-- [How to Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
-- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/hi/java/advanced-ocr-techniques/)
+- [How to Set Threads Count to Improve OCR Accuracy in .NET](/ocr/hi/net/ocr-settings/set-threads-count/)
+- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/hi/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

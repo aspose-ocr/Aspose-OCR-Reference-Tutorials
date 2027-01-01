@@ -58,7 +58,7 @@ url: /zh/net/text-recognition/recognize-text-from-image-in-c-a-complete-ocr-exam
 
 ---
 
-![使用 Aspose OCR 在 C# 中识别图像文字工作流的示意图](/images/ocr-workflow.png "识别图像文字工作流图")
+
 
 ## 第一步：安装 Aspose.OCR NuGet 包
 
@@ -207,6 +207,6 @@ class Program
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并探索替代实现方式。
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [recognize text image with Aspose OCR for multiple languages](/ocr/zh/net/ocr-settings/working-with-different-languages/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/zh/net/text-recognition/get-recognition-result/)

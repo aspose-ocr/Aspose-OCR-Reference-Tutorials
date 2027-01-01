@@ -63,7 +63,7 @@ Before we dive in, make sure you have the following:
 
 No extra native binaries, no obscure configuration files—just plain Java and a single Maven coordinate.
 
-![perform ocr on pdf workflow diagram](images/ocr-workflow.png "perform ocr on pdf workflow")
+
 
 *(Image alt text: perform ocr on pdf workflow diagram)*
 

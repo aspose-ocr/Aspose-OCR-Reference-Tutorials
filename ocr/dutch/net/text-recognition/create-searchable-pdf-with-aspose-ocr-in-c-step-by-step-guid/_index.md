@@ -244,6 +244,6 @@ Probeer het, pas de taalinstellingen aan, en zie hoe je gescande documenten onmi
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe PDF OCR'en in .NET met Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Afbeeldingen naar PDF C# converteren – Multipage OCR-resultaat opslaan](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [Hoe OCR op PDF te doen in .NET met Aspose.OCR](/ocr/spanish/net/text-recognition/recognize-pdf/)
+- [Hoe PDF OCR'en in .NET met Aspose.OCR](/ocr/nl/net/text-recognition/recognize-pdf/)
+- [Afbeeldingen naar PDF C# converteren – Multipage OCR-resultaat opslaan](/ocr/nl/net/ocr-optimization/save-multipage-result-as-document/)
+- [Hoe OCR op PDF te doen in .NET met Aspose.OCR](/ocr/nl/net/text-recognition/recognize-pdf/)

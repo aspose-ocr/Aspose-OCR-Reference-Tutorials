@@ -212,7 +212,7 @@ Model response:
 
 ## ภาพรวมเชิงภาพ
 
-![แผนภาพแสดง **how to load model from Hugging Face** ด้วย Aspose AI และตำแหน่งที่ใช้ GPU layers](image.png)
+
 
 *Alt text:* แผนภาพแสดง **how to load model from Hugging Face** ด้วย Aspose AI และตำแหน่งที่ใช้ GPU layers
 
@@ -247,6 +247,6 @@ Aspose AI ปัจจุบันรองรับฟอร์แมต GGUF �
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณ
 
-- [สกัดข้อความจากภาพด้วย Aspose OCR – คู่มือขั้นตอน](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [วิธีตั้งค่าใบอนุญาต Aspose OCR และตรวจสอบใน Java](/ocr/english/java/ocr-basics/set-license/)
-- [วิธี OCR ข้อความในภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [สกัดข้อความจากภาพด้วย Aspose OCR – คู่มือขั้นตอน](/ocr/th/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [วิธีตั้งค่าใบอนุญาต Aspose OCR และตรวจสอบใน Java](/ocr/th/java/ocr-basics/set-license/)
+- [วิธี OCR ข้อความในภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/th/java/ocr-operations/perform-ocr-language-selection/)

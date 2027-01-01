@@ -178,7 +178,7 @@ Si tout est correctement câblé, une chaîne de caractères reconnue sera impri
 
 ## Vue d’ensemble visuelle (Optionnel)
 
-![Diagram showing configure aspose ocr model workflow](image.png)
+
 
 *Le diagramme illustre le flux depuis l’import → la configuration → l’initialisation du moteur → l’exécution OCR, en soulignant l’étape de téléchargement automatique.*
 
@@ -226,6 +226,6 @@ Chacun de ces sujets s’appuie sur les bases que nous venons de poser, et tous 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Extraire du texte d’une image avec Aspose OCR – Guide étape par étape](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Comment extraire du texte d’une image avec Aspose.OCR pour .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Extraire du texte d’une image en C# avec sélection de langue en utilisant Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extraire du texte d’une image avec Aspose OCR – Guide étape par étape](/ocr/fr/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Comment extraire du texte d’une image avec Aspose.OCR pour .NET](/ocr/fr/net/text-recognition/get-recognition-result/)
+- [Extraire du texte d’une image en C# avec sélection de langue en utilisant Aspose.OCR](/ocr/fr/net/ocr-configuration/ocr-operation-with-language-selection/)

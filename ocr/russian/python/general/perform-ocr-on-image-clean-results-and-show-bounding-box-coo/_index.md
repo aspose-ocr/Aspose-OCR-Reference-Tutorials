@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-28
 description: Выполните OCR на изображении и получите чистый текст с координатами ограничивающих
   рамок. Узнайте, как извлекать OCR, очищать его и отображать результаты пошагово.
-draft: false
 keywords:
 - perform OCR on image
 - how to extract OCR

@@ -112,7 +112,7 @@ class DeskewExample
 ```
 
 > **Image example**  
-> ![이미지 기울기 보정 예시](/images/deskew-example.png "이미지 기울기 보정 예시")
+> 
 
 ### 왜 먼저 DeskewFilter를 적용해야 할까?
 
@@ -273,6 +273,6 @@ Total: $1,250.00
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하며, 관련 주제를 깊이 있게 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 제공해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [AspOCR 사용 방법: .NET용 이미지 OCR 필터 전처리](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [이미지 OCR 수행 – 이미지 인식에서 OCR 수행](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [OCR 이미지 인식에서 임계값 설정](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [AspOCR 사용 방법: .NET용 이미지 OCR 필터 전처리](/ocr/ko/net/ocr-optimization/preprocessing-filters-for-image/)
+- [이미지 OCR 수행 – 이미지 인식에서 OCR 수행](/ocr/ko/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [OCR 이미지 인식에서 임계값 설정](/ocr/ko/net/ocr-settings/set-threshold-value/)

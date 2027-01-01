@@ -311,6 +311,6 @@ public class ParallelBatchDemo {
 
 ## 接下来你可以学习什么？
 
-- [提取文本图像 – Aspose.OCR for Java OCR 基础](/ocr/english/java/ocr-basics/)
-- [使用 Aspose.OCR 进行语言选择的图像文字 OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [使用 Aspose OCR 进行图像文字识别 – 完整 Java OCR 教程](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [提取文本图像 – Aspose.OCR for Java OCR 基础](/ocr/zh/java/ocr-basics/)
+- [使用 Aspose.OCR 进行语言选择的图像文字 OCR](/ocr/zh/java/ocr-operations/perform-ocr-language-selection/)
+- [使用 Aspose OCR 进行图像文字识别 – 完整 Java OCR 教程](/ocr/zh/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

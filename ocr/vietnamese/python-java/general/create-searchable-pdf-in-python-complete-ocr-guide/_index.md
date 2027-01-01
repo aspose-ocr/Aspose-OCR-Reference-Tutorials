@@ -277,6 +277,6 @@ Chúng tôi đã bao phủ mọi thứ bạn cần để **create searchable PDF
 
 Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Nhận dạng văn bản PDF – Các thao tác OCR với Aspose.OCR cho Java](/ocr/english/java/ocr-operations/)
-- [Cách OCR PDF trong .NET với Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Chuyển đổi hình ảnh sang PDF C# – Lưu kết quả OCR đa trang](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
+- [Nhận dạng văn bản PDF – Các thao tác OCR với Aspose.OCR cho Java](/ocr/vi/java/ocr-operations/)
+- [Cách OCR PDF trong .NET với Aspose.OCR](/ocr/vi/net/text-recognition/recognize-pdf/)
+- [Chuyển đổi hình ảnh sang PDF C# – Lưu kết quả OCR đa trang](/ocr/vi/net/ocr-optimization/save-multipage-result-as-document/)

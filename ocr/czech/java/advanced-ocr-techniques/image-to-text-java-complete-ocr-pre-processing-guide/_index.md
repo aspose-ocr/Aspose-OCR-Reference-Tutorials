@@ -168,7 +168,7 @@ Tyto úpravy dělají **java ocr example** dostatečně univerzální pro projek
 
 Níže je jednoduchý diagram, který ukazuje tok zpracování **image to text java**.
 
-![Diagram workflow image to text java – načtení obrázku, předzpracování (deskew, binarizace), OCR, výstup textu](image-to-text-java-workflow.png)
+
 
 ## Testování nastavení
 

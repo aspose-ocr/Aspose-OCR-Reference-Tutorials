@@ -298,6 +298,6 @@ Enter a model name to purge (or press Enter to skip):
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在本教程展示的技巧之上进一步提升。每个资源都提供完整可运行的代码示例，并配有逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/zh/net/ocr-configuration/ocr-operation-with-list/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/zh/net/ocr-configuration/ocr-operation-with-archive/)

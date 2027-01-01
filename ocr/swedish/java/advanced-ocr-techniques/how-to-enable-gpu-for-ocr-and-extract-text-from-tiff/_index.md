@@ -75,7 +75,7 @@ Ladda din bild, slå på GPU och anropa `recognize`—det är allt du behöver. 
 - En exempel‑fil med flersidig TIFF (t.ex. `sample_large.tif`).  
 - Ingen Maven? Släng bara JAR‑filen i din classpath.
 
-![Hur man aktiverar GPU för OCR i Java](gpu-ocr.png)
+
 
 [Hur man aktiverar GPU för OCR i Java](gpu-ocr.png)
 

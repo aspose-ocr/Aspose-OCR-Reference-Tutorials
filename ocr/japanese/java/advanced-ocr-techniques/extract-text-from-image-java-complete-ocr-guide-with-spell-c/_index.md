@@ -102,7 +102,7 @@ Aspose OCR は **50 以上の入力画像フォーマット**（PNG、JPEG、TIF
 
 以上です。余分なフレームワークや重いネイティブ依存は不要です。
 
-![画像からテキストを抽出する Java の例](extract-text-from-image-java.png "画像からテキストを抽出する Java の例")
+
 
 例の画像を見る: [画像からテキストを抽出する Java の例](extract-text-from-image-java.png "画像からテキストを抽出する Java の例")
 

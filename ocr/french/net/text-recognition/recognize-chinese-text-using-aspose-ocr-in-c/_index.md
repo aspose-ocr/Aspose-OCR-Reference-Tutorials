@@ -252,4 +252,4 @@ Bon codage, et si vous rencontrez un problème, n'oubliez pas de revérifier que
 
 --- 
 
-![Diagramme montrant le flux OCR pour reconnaître du texte chinois](ocr-flow.png)
+

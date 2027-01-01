@@ -208,6 +208,6 @@ Des questions ou envie de partager un cas d'utilisation intéressant ? Laissez
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Convertir une image en texte en Java avec Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [Comment faire de l'OCR sur le texte d'une image avec la langue en utilisant Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extraire du texte d'une image Java avec Aspose.OCR Mode Détection des zones](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Convertir une image en texte en Java avec Aspose.OCR BufferedImage](/ocr/fr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Comment faire de l'OCR sur le texte d'une image avec la langue en utilisant Aspose.OCR](/ocr/fr/java/ocr-operations/perform-ocr-language-selection/)
+- [Extraire du texte d'une image Java avec Aspose.OCR Mode Détection des zones](/ocr/fr/java/ocr-operations/perform-ocr-detect-areas-mode/)

@@ -175,4 +175,4 @@ Als je de volgende logische stap wilt zetten, probeer dan de ePub‑output te ve
 
 Heb je vragen over een specifiek afbeeldingsformaat, of wil je een voorbeeld van een ePub met meerdere pagina’s zien? Laat een reactie achter, en ik help je graag verder. Veel programmeerplezier, en geniet van het omzetten van foto’s naar boeken!  
 
-![how to OCR image example](/images/ocr-image-to-epub.png)
+

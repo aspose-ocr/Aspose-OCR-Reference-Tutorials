@@ -263,12 +263,12 @@ Készen állsz a következő lépésre? Próbáld ki a Qwen modellt egy nagyobbr
 
 Boldog kódolást, és legyenek az OCR eredményeid mindig kristálytiszta!  
 
-![Python konzol képernyőképe, amely a javított OCR kimenetet mutatja](/images/ocr_output.png){alt="Képernyőkép, amely bemutatja, hogyan lehet szöveget felismerni képről az Aspose OCR használatával"}
+
 
 ## Mit érdemes következőként megtanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat, és alternatív megvalósítási megközelítéseket fedezhess fel saját projektjeidben.
 
-- [Szöveg kinyerése képről Aspose OCR‑rel – Lépésről‑lépésre útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Kép konvertálása szöveggé – OCR végrehajtása képen URL‑ről](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Képszöveg kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Szöveg kinyerése képről Aspose OCR‑rel – Lépésről‑lépésre útmutató](/ocr/hu/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Kép konvertálása szöveggé – OCR végrehajtása képen URL‑ről](/ocr/hu/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Képszöveg kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)

@@ -47,7 +47,7 @@ By the end of this guide you’ll be able to:
 
 If you have those, let’s dive in.
 
-![Create searchable PDF with Aspose OCR](image.png "Create searchable PDF with Aspose OCR")
+
 
 ## Create searchable PDF – Overview
 

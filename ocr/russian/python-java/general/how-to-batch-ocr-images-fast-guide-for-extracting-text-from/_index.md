@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-01-12
 description: Как быстро выполнять пакетное OCR изображений и извлекать текст из JPEG‑файлов
   в Python. Узнайте пошаговую пакетную обработку с полным исполняемым примером.
-draft: false
 keywords:
 - how to batch OCR images
 - extract text from JPEG files

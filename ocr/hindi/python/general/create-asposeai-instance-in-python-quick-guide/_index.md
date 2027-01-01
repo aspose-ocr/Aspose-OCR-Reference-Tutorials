@@ -259,6 +259,6 @@ With Logging health: True
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर करने में मदद करेंगे।
 
-- [Aspose OCR के साथ छवि से टेक्स्ट निकालें – चरण‑दर‑चरण गाइड](/ocr/swedish/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट OCR कैसे करें](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Java के लिए Aspose.OCR के साथ PDF दस्तावेज़ OCR कैसे करें](/ocr/english/java/ocr-operations/recognize-pdf/)
+- [Aspose OCR के साथ छवि से टेक्स्ट निकालें – चरण‑दर‑चरण गाइड](/ocr/hi/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट OCR कैसे करें](/ocr/hi/java/ocr-operations/perform-ocr-language-selection/)
+- [Java के लिए Aspose.OCR के साथ PDF दस्तावेज़ OCR कैसे करें](/ocr/hi/java/ocr-operations/recognize-pdf/)

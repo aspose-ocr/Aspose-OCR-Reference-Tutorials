@@ -241,4 +241,4 @@ Hello World
 
 質問があればコメントで教えてください。自分のドキュメントでコードを試し、楽しいコーディングを！ 
 
-![c# OCR tutorial screenshot showing console output](/images/csharp-ocr-tutorial.png "c# OCR tutorial – console output example")
+

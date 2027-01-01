@@ -38,7 +38,7 @@ In questo tutorial vedremo un esempio completo, pronto‑da‑eseguire, che most
 
 Nessun servizio esterno, nessun file di configurazione nascosto—solo puro codice C# che puoi compilare ed eseguire subito.
 
-![Diagram illustrating how to batch ocr processing flow](/images/how-to-batch-ocr-flow.png "how to batch ocr flow diagram")
+
 
 ## Passo 1: Installa Aspose.OCR e configura il progetto
 

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-01-12
 description: OCR motoru Python kullanarak PDF'den metin çıkarma – OCR ile PDF nasıl
   okunur, OCR için görüntü nasıl yüklenir ve yapılandırılmış sonuçlar nasıl elde edilir
   öğrenin.
-draft: false
 keywords:
 - extract text from pdf
 - read pdf with ocr
@@ -41,7 +41,7 @@ Bu öğreticinin sonunda, bir sayfa olsun ya da yüzlercesi, **PDF'den metin ç�
 
 ---
 
-![OCR motorunun bir PDF'i işleyip yapılandırılmış metin çıktısı vermesini gösteren diyagram.](images/ocr_flow.png "pdf'den metin çıkarma diyagramı")
+
 
 *Görsel alt metni: pdf'den metin çıkarma diyagramı, OCR işleme adımlarını göstermektedir.*
 

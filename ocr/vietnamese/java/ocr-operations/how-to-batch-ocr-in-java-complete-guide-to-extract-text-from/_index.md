@@ -72,7 +72,7 @@ Không cần kinh nghiệm trước với Aspose—chỉ cần cài đặt Java 
 
 ---
 
-![Diagram illustrating how to batch OCR multiple image files](/images/batch-ocr-diagram.png "how to batch ocr")
+
 
 *Image alt text: how to batch ocr diagram showing multiple image files processed together.*
 

@@ -232,7 +232,7 @@ for ent in doc.ents:
 
 यदि आप **how to OCR image** फ़ाइलों को बैच में प्रोसेस करना चाहते हैं, तो किसी डायरेक्टरी पर लूप चलाकर प्रत्येक JSON परिणाम को एक मास्टर फ़ाइल में जोड़ने पर विचार करें। वही पैटर्न PDFs पर भी काम करता है—पहले प्रत्येक पेज को इमेज में बदलें।
 
-![Diagram of Structured OCR Pipeline – showing load image OCR, preprocessing, OCR engine, AI post‑processing, and output](/images/structured_ocr_pipeline.png "संरचित टेक्स्ट OCR पाइपलाइन")
+
 
 *छवि वैकल्पिक पाठ: संरचित टेक्स्ट OCR पाइपलाइन चित्रण*  
 
@@ -248,5 +248,5 @@ for ent in doc.ents:
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दर्शाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर कर सकें।
 
-- [छवि पहचान में JSON परिणाम के लिए Aspose OCR का उपयोग कैसे करें](/ocr/english/net/text-recognition/get-result-as-json/)
-- [भाषा के साथ छवि टेक्स्ट OCR करने के लिए Aspose.OCR का उपयोग कैसे करें](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [छवि पहचान में JSON परिणाम के लिए Aspose OCR का उपयोग कैसे करें](/ocr/hi/net/text-recognition/get-result-as-json/)
+- [भाषा के साथ छवि टेक्स्ट OCR करने के लिए Aspose.OCR का उपयोग कैसे करें](/ocr/hi/java/ocr-operations/perform-ocr-language-selection/)

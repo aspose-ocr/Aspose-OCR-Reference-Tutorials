@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Java の OCR バウンディングボックスチュートリアルでは、画像からテキストを抽出し、画像のテキストを読み取り、JPG ファイルの OCR
   信頼度スコアを取得する方法を示しています。
-draft: false
 keywords:
 - ocr bounding box
 - extract text from image
@@ -58,7 +58,7 @@ Text: "Hello World"  Confidence: 0.97  Box: (x=12, y=45, width=210, height=30)
 
 それでは始めましょう。
 
-![OCR bounding box example](ocr-bounding-box.png "OCR bounding box example")
+
 
 ## OCR バウンディングボックス: エンジンの設定
 
@@ -182,6 +182,6 @@ public class OcrBoundingBoxDemo {
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/ja/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/ja/java/ocr-basics/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/ja/java/ocr-operations/perform-ocr-language-selection/)

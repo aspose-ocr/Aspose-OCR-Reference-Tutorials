@@ -74,7 +74,7 @@ url: /hi/java/ocr-basics/extract-text-from-image-in-java-get-text-from-ocr/
 
 इस गाइड के अंत तक आपके पास एक स्व-निहित प्रोग्राम होगा जो यूक्रेनी अक्षरों वाली JPEG (या PNG) पढ़ता है और पहचाने गए स्ट्रिंग को कंसोल में प्रिंट करता है। भाषा या इमेज बदलने में संकोच न करें—सब कुछ मॉड्यूलर है।
 
-![Diagram showing the flow of extracting text from image using Java OCR engine](/images/extract-text-from-image-java.png)
+
 
 *Alt text: जावा में इमेज से टेक्स्ट निकालने की प्रक्रिया का फ्लो डायग्राम.*
 
@@ -273,6 +273,6 @@ public class FullDemo {
 
 ## संबंधित ट्यूटोरियल्स
 
-- [Aspose OCR के साथ टेक्स्ट इमेज पहचानें – पूर्ण जावा OCR ट्यूटोरियल](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट को OCR कैसे करें](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Aspose.OCR BufferedImage का उपयोग करके जावा में इमेज को टेक्स्ट में बदलें](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Aspose OCR के साथ टेक्स्ट इमेज पहचानें – पूर्ण जावा OCR ट्यूटोरियल](/ocr/hi/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट को OCR कैसे करें](/ocr/hi/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose.OCR BufferedImage का उपयोग करके जावा में इमेज को टेक्स्ट में बदलें](/ocr/hi/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

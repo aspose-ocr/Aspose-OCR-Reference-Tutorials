@@ -213,6 +213,6 @@ Page 2: Another line appears here.
 
 ## دروس ذات صلة
 
-- [التعرف على نص الصورة باستخدام Aspose OCR – دليل OCR كامل لجافا](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [استخراج نصوص الصور – أساسيات OCR مع Aspose.OCR لجافا](/ocr/english/java/ocr-basics/)
-- [تحويل الصورة إلى نص في جافا باستخدام Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [التعرف على نص الصورة باستخدام Aspose OCR – دليل OCR كامل لجافا](/ocr/ar/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [استخراج نصوص الصور – أساسيات OCR مع Aspose.OCR لجافا](/ocr/ar/java/ocr-basics/)
+- [تحويل الصورة إلى نص في جافا باستخدام Aspose.OCR BufferedImage](/ocr/ar/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

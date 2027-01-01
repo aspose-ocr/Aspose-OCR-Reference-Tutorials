@@ -72,7 +72,7 @@ rotated_image = source_image.rotate_flip(RotateFlipType.ROTATE_90_CLOCKWISE)
 > **Köşe durumu:** Görüntünün 90°, 180° veya 270° döndürülmesi gerektiğinden emin değilseniz `source_image.width` ile `source_image.height` karşılaştırabilir ya da `exif` yönlendirme etiketlerini kullanabilirsiniz. Aspose’un `rotate_flip` metodu ayrıca `ROTATE_180` ve `ROTATE_270_CLOCKWISE` seçeneklerini destekler.
 
 > **Görüntü önizlemesi (isteğe bağlı):**  
-> ![görüntüyü nasıl döndürürüm örneği](/assets/rotate-demo.png "Görüntüyü nasıl döndürürüm – döndürmeden önce ve sonra")
+> 
 
 ---
 

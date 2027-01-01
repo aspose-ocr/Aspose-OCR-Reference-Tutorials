@@ -220,4 +220,4 @@ Jste připraveni na další krok? Zkuste přepnout jazyk na francouzštinu, expe
 
 Šťastné programování a ať je vaše extrakce textu rychlá a přesná! 
 
-![Diagram ukazující paralelní OCR pracovníky zpracovávající více PNG souborů](/images/batch-ocr-diagram.png){: .center alt="Diagram zpracování hromadného OCR obrázků"}
+

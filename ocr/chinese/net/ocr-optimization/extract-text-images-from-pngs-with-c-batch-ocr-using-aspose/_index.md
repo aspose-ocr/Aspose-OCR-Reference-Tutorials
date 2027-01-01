@@ -196,7 +196,7 @@ class BatchExample
 
 ## 可视化概览
 
-![extract text images example](images/ocr-batch.png){alt="提取文本图像示例"}
+
 
 该图展示了流程：**PNG 文件 → ImageStream 集合 → OcrEngine（最大并行度） → OCR 结果 → 控制台 / 下游存储**。
 

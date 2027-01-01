@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Szöveg kinyerése képekből és PDF-ből Python OCR-rel. Tanulja meg, hogyan
   konvertálhatja a beolvasott dokumentumokat szöveggé gyorsan aszinkron kötegelt felismeréssel.
-draft: false
 keywords:
 - extract text from images pdf
 - convert scanned documents to text
@@ -202,5 +202,5 @@ Van egy saját ötleted – például OCR kézírásos jegyzeteken vagy felhőal
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek az API további funkcióinak elsajátításában és alternatív megvalósítási megközelítések felfedezésében a saját projektjeidben.
 
-- [Szöveg kinyerése képekből OCR művelettel mappákon](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Szöveg kinyerése képekből Aspose.OCR-rel – Engedélyezett karakterek](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
+- [Szöveg kinyerése képekből OCR művelettel mappákon](/ocr/hu/net/ocr-configuration/ocr-operation-with-folder/)
+- [Szöveg kinyerése képekből Aspose.OCR-rel – Engedélyezett karakterek](/ocr/hu/java/advanced-ocr-techniques/specify-allowed-characters/)

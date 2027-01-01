@@ -185,7 +185,7 @@ async def safe_async_ocr(image_path):
 
 ## ビジュアル概要
 
-![非同期 OCR チュートリアル図](async-ocr-diagram.png){alt="async_ocr ヘルパー、イベントループ、Aspose OCR エンジンを示す非同期 OCR チュートリアルのフローチャート"}
+
 
 上の図はフローを視覚化しています：イベントループ → `async_ocr` → `OcrEngine` → バックグラウンドスレッド → 結果がループに戻る。
 
@@ -223,5 +223,5 @@ async def safe_async_ocr(image_path):
 
 ## 次に学ぶべきことは？
 
-- [Aspose OCR チュートリアル – 光学文字認識](/ocr/english/)
-- [Aspose.OCR を使用した言語別画像テキスト OCR の方法](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR チュートリアル – 光学文字認識](/ocr/ja/)
+- [Aspose.OCR を使用した言語別画像テキスト OCR の方法](/ocr/ja/java/ocr-operations/perform-ocr-language-selection/)

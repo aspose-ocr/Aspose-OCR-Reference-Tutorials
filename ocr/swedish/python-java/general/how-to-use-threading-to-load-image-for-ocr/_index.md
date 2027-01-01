@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Hur man använder trådar för att ladda en bild för OCR i Python. Lär dig
   asynkron OCR‑behandling med återuppringningar, bakgrundstrådar och bildladdning
   på bara några steg.
-draft: false
 keywords:
 - how to use threading
 - load image for OCR

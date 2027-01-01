@@ -229,4 +229,4 @@ namespace AsposeOcrDemo
 
 祝程式開發順利，願你的圖像永遠清晰如晶！
 
-![如何使用 Aspose OCR 示例](/images/aspose-ocr-demo.png "如何使用 Aspose OCR 截圖顯示控制台輸出")
+

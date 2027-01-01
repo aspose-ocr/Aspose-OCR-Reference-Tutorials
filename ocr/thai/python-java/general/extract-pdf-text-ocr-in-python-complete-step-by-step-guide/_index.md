@@ -46,7 +46,7 @@ url: /th/python-java/general/extract-pdf-text-ocr-in-python-complete-step-by-ste
 
 ---
 
-![Diagram illustrating the extract pdf text OCR workflow in Python.](extract-pdf-text-ocr.png "Diagram of extract pdf text OCR process")
+
 
 *Alt text: แผนภาพแสดงขั้นตอนการทำงานของ extract pdf text OCR ใน Python.*
 
@@ -208,5 +208,5 @@ python extract_pdf_text_ocr.py
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่นในโปรเจกต์ของคุณ
 
-- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/th/java/ocr-basics/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/th/java/ocr-operations/perform-ocr-language-selection/)

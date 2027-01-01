@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: تهيئة محرك OCR في بايثون لاستخراج النص من ملفات PDF متعددة الصفحات باستخدام
   القواميس المخصصة وإعدادات اللغة وتحديد المناطق.
-draft: false
 keywords:
 - initialize OCR engine
 - configure OCR language
@@ -281,6 +281,6 @@ for page_index, page in enumerate(pages, start=1):
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [التعرف على نص PDF – عمليات OCR مع Aspose.OCR للـ Java](/ocr/english/java/ocr-operations/)
-- [التعرف على نص الصورة مع Aspose OCR لعدة لغات](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [استخراج النص من الصورة – تحسين OCR مع Aspose.OCR للـ .NET](/ocr/english/net/ocr-optimization/)
+- [التعرف على نص PDF – عمليات OCR مع Aspose.OCR للـ Java](/ocr/ar/java/ocr-operations/)
+- [التعرف على نص الصورة مع Aspose OCR لعدة لغات](/ocr/ar/net/ocr-settings/working-with-different-languages/)
+- [استخراج النص من الصورة – تحسين OCR مع Aspose.OCR للـ .NET](/ocr/ar/net/ocr-optimization/)

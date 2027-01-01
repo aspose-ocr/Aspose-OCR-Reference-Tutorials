@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Aspose OCR ile görüntüden metin tanımayı ve JPEG'ten metin çıkarmayı
   öğrenin. OCR doğruluğunu artırmak ve OCR için görüntü yüklemek üzerine adım adım
   rehber.
-draft: false
 keywords:
 - recognize text from image
 - extract text from jpeg
@@ -40,7 +40,7 @@ Ek native kütüphane yok, bulut anahtarı yok—sadece saf Java.
 
 ---
 
-![recognize text from image using Aspose OCR](image.png)
+
 
 *Alt metin: Aspose OCR kullanarak görselden metin tanıma*
 

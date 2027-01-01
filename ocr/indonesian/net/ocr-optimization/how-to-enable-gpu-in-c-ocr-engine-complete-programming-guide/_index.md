@@ -210,7 +210,7 @@ Siap untuk tingkat berikutnya? Cobalah memberi batch gambar melalui loop `Parall
 
 Jika Anda mengalami kendala atau memiliki ide perbaikan, tinggalkan komentar—selamat coding!  
 
-![cara mengaktifkan gpu di mesin OCR](/images/ocr-gpu-setup.png "Diagram yang menunjukkan pipeline OCR dengan GPU – cara mengaktifkan gpu")
+
 
 ---
 
@@ -218,6 +218,6 @@ Jika Anda mengalami kendala atau memiliki ide perbaikan, tinggalkan komentar—s
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara OCR Gambar – Lakukan OCR pada Gambar dalam Pengenalan Gambar OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [Cara Menggunakan Aspose untuk Mengenali Gambar dari Stream dalam Pengenalan Gambar OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Cara Mengatur Nilai Ambang dalam Pengenalan Gambar OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Cara OCR Gambar – Lakukan OCR pada Gambar dalam Pengenalan Gambar OCR](/ocr/id/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Cara Menggunakan Aspose untuk Mengenali Gambar dari Stream dalam Pengenalan Gambar OCR](/ocr/id/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Cara Mengatur Nilai Ambang dalam Pengenalan Gambar OCR](/ocr/id/net/ocr-settings/set-threshold-value/)

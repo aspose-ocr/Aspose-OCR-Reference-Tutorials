@@ -39,7 +39,7 @@ Já tentou executar um trabalho de OCR e só apareceu um banner “Versão de av
 
 Nenhuma biblioteca de terceiros adicional é necessária; tudo está dentro do pacote Aspose.
 
-![How to set license illustration](image.png "How to set license")
+
 
 ## Etapa 1: Instalar o Pacote NuGet Aspose.OCR
 

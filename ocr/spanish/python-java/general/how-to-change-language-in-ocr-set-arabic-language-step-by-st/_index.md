@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Cómo cambiar el idioma en los motores OCR rápidamente. Aprende a configurar
   el idioma OCR árabe (ar) usando código simple y evita errores comunes.
-draft: false
 keywords:
 - how to change language
 - ocr language arabic
@@ -270,6 +270,6 @@ Ahora sabes **cómo cambiar el idioma en motores OCR**, específicamente cómo e
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo hacer OCR de texto en imágenes con selección de idioma usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extraer texto de imagen en C# con selección de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Cómo extraer OCR – Configuración de OCR](/ocr/english/net/ocr-configuration/)
+- [Cómo hacer OCR de texto en imágenes con selección de idioma usando Aspose.OCR](/ocr/es/java/ocr-operations/perform-ocr-language-selection/)
+- [Extraer texto de imagen en C# con selección de idioma usando Aspose.OCR](/ocr/es/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Cómo extraer OCR – Configuración de OCR](/ocr/es/net/ocr-configuration/)

@@ -249,6 +249,6 @@ OCR はクリーンな入力と強力なモデルの両方が重要です。
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、API の追加機能を習得したり、代替実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
 
-- [Aspose.OCR .NET を使用した画像からテキストを抽出](/ocr/english/net/image-and-drawing-recognition/)
-- [Aspose.OCR を使った言語選択付き C# 画像テキスト抽出](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [OCR の使い方 – テキスト領域検出なしで画像を認識](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
+- [Aspose.OCR .NET を使用した画像からテキストを抽出](/ocr/ja/net/image-and-drawing-recognition/)
+- [Aspose.OCR を使った言語選択付き C# 画像テキスト抽出](/ocr/ja/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [OCR の使い方 – テキスト領域検出なしで画像を認識](/ocr/ja/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)

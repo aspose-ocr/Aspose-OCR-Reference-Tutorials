@@ -84,7 +84,7 @@ In the beginning God created the heavens and the earth.
 
 これで完了です—最初の成功した **extract text from DJVU** 操作です。
 
-![OCR の使用例](/images/ocr-demo.png "C# コンソールアプリで OCR を使用する様子のスクリーンショット")
+
 
 *Alt text: “how to use OCR” のコンソール出力スクリーンショット。*
 

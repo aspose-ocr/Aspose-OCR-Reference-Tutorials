@@ -121,7 +121,7 @@ Meeting notes:
 - Review budget next week
 ```
 
-![how to ocr handwriting example output](handwriting_ocr_result.png)
+
 
 *Texto alternativo de la imagen: ejemplo de salida de OCR de escritura a mano mostrando el texto reconocido de una nota manuscrita.*
 
@@ -220,6 +220,6 @@ Ahora que has aprendido **cómo hacer OCR de escritura a mano**, considera estas
 
 Los tutoriales siguientes cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/es/java/ocr-basics/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/es/java/ocr-operations/perform-ocr-language-selection/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/es/net/ocr-optimization/prepare-rectangles/)

@@ -257,6 +257,6 @@ python ocr_demo.py
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能習得や代替実装アプローチの探求に役立ちます。
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/ja/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/ja/net/ocr-optimization/)
+- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/ja/net/image-and-drawing-recognition/perform-ocr-on-image/)

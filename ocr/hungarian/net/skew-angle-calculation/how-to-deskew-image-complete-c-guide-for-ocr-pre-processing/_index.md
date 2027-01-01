@@ -127,7 +127,7 @@ Végül írd ki a kinyert szöveget a konzolra – vagy fájlba, adatbázisba, b
 
 A teljes program most már futtatható. Építsd és futtasd, és tiszta, olvasható szöveget kell látnod, még akkor is, ha a forráskép eredetileg ferde és zajos volt.
 
-![hogyan korrigáljuk a kép dőlését példakép](/images/deskew-demo.png "Demo a kép dőlésének korrigálásáról az Aspose OCR használatával")
+
 
 *Az előző képernyőkép a korrigált kép elő‑ és utólagos állapotát mutatja, bemutatva az előfeldolgozási csővezeték hatását.*
 

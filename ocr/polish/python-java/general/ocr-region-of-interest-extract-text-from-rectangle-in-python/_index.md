@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Poznaj, jak używać regionu zainteresowania OCR do wczytywania obrazu
   i wyodrębniania tekstu z prostokąta, co jest idealne do rozpoznawania kwoty na fakturze.
-draft: false
 keywords:
 - ocr region of interest
 - extract text from rectangle
@@ -204,6 +204,6 @@ Jeśli napotkasz problem, zostaw komentarz poniżej — powodzenia w OCR!
 
 ## Co powinieneś nauczyć się dalej?
 
-- [Jak wyodrębnić tekst z obrazu, przygotowując prostokąty w OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Wyodrębnij tekst z obrazu w Java z Aspose.OCR Tryb wykrywania obszarów](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Wyodrębnij tekst z obrazu – optymalizacja OCR z Aspose.OCR dla .NET](/ocr/english/net/ocr-optimization/)
+- [Jak wyodrębnić tekst z obrazu, przygotowując prostokąty w OCR](/ocr/pl/net/ocr-optimization/prepare-rectangles/)
+- [Wyodrębnij tekst z obrazu w Java z Aspose.OCR Tryb wykrywania obszarów](/ocr/pl/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Wyodrębnij tekst z obrazu – optymalizacja OCR z Aspose.OCR dla .NET](/ocr/pl/net/ocr-optimization/)

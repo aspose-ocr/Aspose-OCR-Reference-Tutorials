@@ -48,7 +48,7 @@ url: /hi/net/text-recognition/perform-ocr-on-image-and-convert-to-epub-full-c-gu
 
 यदि आपके पास ये सब है, तो एक कप कॉफ़ी लें और चलिए शुरू करते हैं।
 
-![Workflow diagram showing how to perform OCR on image, extract text, and generate an EPUB file](perform-ocr-on-image-workflow.png "इमेज पर OCR कैसे किया जाए, टेक्स्ट निकालें, और EPUB फ़ाइल जेनरेट करें वर्कफ़्लो डायग्राम")
+
 
 ## Step 1: Load Image for OCR
 

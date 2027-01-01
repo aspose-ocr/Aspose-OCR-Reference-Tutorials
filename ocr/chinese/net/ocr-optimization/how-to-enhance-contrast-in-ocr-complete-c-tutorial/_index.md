@@ -216,7 +216,7 @@ ocrEngine.LoadImage("temp.png");
 
 ## 可视化概览
 
-![如何在 OCR 预处理中增强对比度](/images/ocr-contrast-pipeline.png "图示图像处理流水线：增强对比度、去除噪声并为 OCR 做准备")
+
 
 *该图展示了从原始输入 → 去倾斜 → 去噪 → 对比度提升 → 二值化 → OCR 的流程。*
 

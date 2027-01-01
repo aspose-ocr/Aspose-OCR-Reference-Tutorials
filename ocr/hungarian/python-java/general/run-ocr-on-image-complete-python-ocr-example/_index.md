@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Futtass OCR-t képen gyorsan Python segítségével. Tanuld meg, hogyan ismerj
   fel szöveget PNG-ből, tölts be képet OCR-hez, és nyerj ki szavakat a képből egy
   lépésről‑lépésre útmutatóban.
-draft: false
 keywords:
 - run OCR on image
 - recognize text from png
@@ -38,7 +38,7 @@ Mindent lefedünk, amire szükséged lesz: a szükséges könyvtárat, hogyan á
 
 Ennyi. Nincs nehéz függőség, nincs külső szolgáltatás, csak tiszta Python.
 
-![run OCR on image példa, amely egy beolvasott számlát mutat](/images/run-ocr-on-image.png)
+
 
 *Alt text: run OCR on image példa – beolvasott számla feldolgozása*
 

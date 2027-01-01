@@ -104,7 +104,7 @@ Total: $1,234.56
 
 實際內容會依你輸入的圖像而異，但你應該會看到一段格式良好的文字，而非亂碼。
 
-![顯示 OCR 流程圖 – 執行 OCR on Image、前處理、載入、辨識](/images/ocr-pipeline.png "run OCR on image 流程圖")
+
 
 ### 為何每個步驟都重要
 

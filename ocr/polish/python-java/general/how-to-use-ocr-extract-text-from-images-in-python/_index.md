@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Jak używać OCR do wyodrębniania tekstu z obrazów – szybki przewodnik
   po rozpoznawaniu tekstu z plików PNG i wczytywaniu obrazów do OCR.
-draft: false
 keywords:
 - how to use OCR
 - extract text from image

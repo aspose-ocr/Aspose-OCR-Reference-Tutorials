@@ -206,7 +206,7 @@ for file, txt in batch_results.items():
 
 OCR 결과를 원본 이미지 위에 겹쳐 보고 싶다면, 많은 라이브러리가 `draw_boxes` 유틸리티를 제공합니다. 아래는 자리표시자 이미지 태그이며, `handwritten_ocr_result.png`를 실제 생성된 스크린샷 파일명으로 교체하세요.
 
-![Handwritten OCR 결과 – 인식된 단어 주변에 경계 상자를 표시 (convert handwritten note to text)](/images/handwritten_ocr_result.png)
+
 
 ## Frequently Asked Questions
 
@@ -249,6 +249,6 @@ Happy coding, and may your notes become instantly searchable!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/ko/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Convert Image to Text – Perform OCR on Image from URL](/ocr/ko/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/ko/java/ocr-operations/perform-ocr-language-selection/)

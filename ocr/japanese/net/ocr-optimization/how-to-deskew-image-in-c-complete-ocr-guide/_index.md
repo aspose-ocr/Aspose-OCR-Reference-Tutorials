@@ -229,4 +229,4 @@ Aspose.OCR は PDF ページを画像として読み取れますが、各ペー�
 
 --- 
 
-![how to deskew image example](/images/deskew-example.png "how to deskew image")
+

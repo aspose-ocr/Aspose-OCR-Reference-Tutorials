@@ -251,6 +251,6 @@ mixed-ocr-demo/
 
 以下教學涵蓋與本指南緊密相關的主題，並建立在此處示範的技巧之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在專案中探索其他實作方式。
 
-- [提取文字影像 – Aspose.OCR for Java OCR 基礎](/ocr/english/java/ocr-basics/)
-- [如何使用 Aspose.OCR 依語言 OCR 影像文字](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [使用 Aspose OCR 辨識文字影像 – 完整 Java OCR 教學](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [提取文字影像 – Aspose.OCR for Java OCR 基礎](/ocr/zh-hant/java/ocr-basics/)
+- [如何使用 Aspose.OCR 依語言 OCR 影像文字](/ocr/zh-hant/java/ocr-operations/perform-ocr-language-selection/)
+- [使用 Aspose OCR 辨識文字影像 – 完整 Java OCR 教學](/ocr/zh-hant/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

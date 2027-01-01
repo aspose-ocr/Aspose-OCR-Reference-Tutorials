@@ -212,4 +212,4 @@ Thank you for your business!
 
 Счастливого кодинга, и пусть ваш OCR всегда будет безупречным! 
 
-![Пример извлечения текста из png](/images/extract-text-from-png.png "извлечение текста из png – демонстрация Aspose OCR")
+

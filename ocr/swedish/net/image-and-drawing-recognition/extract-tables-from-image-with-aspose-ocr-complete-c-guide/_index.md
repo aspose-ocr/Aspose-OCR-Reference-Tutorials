@@ -332,6 +332,6 @@ Vi har precis visat dig hur du
 
 ## Vad bör du lära dig härnäst?
 
-- [Hur man extraherar tabell från bild med Aspose.OCR för .NET](/ocr/english/net/text-recognition/recognize-table/)
-- [Extrahera text från bild – OCR‑optimering med Aspose.OCR för .NET](/ocr/english/net/ocr-optimization/)
-- [Hur man extraherar text från bild genom att förbereda rektanglar i OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Hur man extraherar tabell från bild med Aspose.OCR för .NET](/ocr/sv/net/text-recognition/recognize-table/)
+- [Extrahera text från bild – OCR‑optimering med Aspose.OCR för .NET](/ocr/sv/net/ocr-optimization/)
+- [Hur man extraherar text från bild genom att förbereda rektanglar i OCR](/ocr/sv/net/ocr-optimization/prepare-rectangles/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Δημιουργήστε πολύγωνο ROI για να εκτελέσετε OCR στην επιλεγμένη περιοχή.
   Μάθετε πώς να ορίζετε πολλαπλές περιοχές, να τις καταχωρίζετε και να εξάγετε κείμενο
   με μια μηχανή OCR σε Python.
-draft: false
 keywords:
 - create roi polygon
 - ocr on selected area
@@ -199,7 +199,7 @@ print(result)
 
 ### Visual Overview  
 
-![Diagram showing two ROI polygons on a sample image](roi_diagram.png){alt="παράδειγμα δημιουργίας roi polygon που δείχνει δύο επιλεγμένες περιοχές"}
+
 
 Το διάγραμμα απεικονίζει πώς τα δύο ορθογώνια (μπλε και πράσινο) τοποθετούνται πάνω στην υποκείμενη εικόνα, επισημαίνοντας ακριβώς τι θα διαβάσει η μηχανή OCR.
 

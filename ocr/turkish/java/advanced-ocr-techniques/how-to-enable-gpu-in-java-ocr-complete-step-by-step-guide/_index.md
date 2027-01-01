@@ -237,6 +237,6 @@ GPU‑hızlandırmalı OCR hakkında daha fazla sorunuz mu var ya da ayarları i
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Metin Görüntülerini Çıkar – Aspose.OCR for Java ile OCR Temelleri](/ocr/english/java/ocr-basics/)
-- [Java'da Aspose.OCR BufferedImage kullanarak Görüntüyü Metne Dönüştür](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [Aspose.OCR ile Dil Kullanarak Görüntü Metnini OCR'lamak](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Metin Görüntülerini Çıkar – Aspose.OCR for Java ile OCR Temelleri](/ocr/tr/java/ocr-basics/)
+- [Java'da Aspose.OCR BufferedImage kullanarak Görüntüyü Metne Dönüştür](/ocr/tr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Aspose.OCR ile Dil Kullanarak Görüntü Metnini OCR'lamak](/ocr/tr/java/ocr-operations/perform-ocr-language-selection/)

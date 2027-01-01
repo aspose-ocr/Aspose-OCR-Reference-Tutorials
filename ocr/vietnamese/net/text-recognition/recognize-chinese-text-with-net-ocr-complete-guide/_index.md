@@ -227,6 +227,6 @@ Hãy thử, điều chỉnh tiền xử lý hình ảnh, và để engine OCR th
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh kèm giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [nhận dạng hình ảnh văn bản với Aspose OCR cho nhiều ngôn ngữ](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Trích xuất văn bản từ hình ảnh – Tối ưu hóa OCR với Aspose.OCR cho .NET](/ocr/english/net/ocr-optimization/)
-- [Trích xuất văn bản từ hình ảnh – Nhận dạng dòng với Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
+- [nhận dạng hình ảnh văn bản với Aspose OCR cho nhiều ngôn ngữ](/ocr/vi/net/ocr-settings/working-with-different-languages/)
+- [Trích xuất văn bản từ hình ảnh – Tối ưu hóa OCR với Aspose.OCR cho .NET](/ocr/vi/net/ocr-optimization/)
+- [Trích xuất văn bản từ hình ảnh – Nhận dạng dòng với Aspose.OCR](/ocr/vi/net/image-and-drawing-recognition/recognize-line/)

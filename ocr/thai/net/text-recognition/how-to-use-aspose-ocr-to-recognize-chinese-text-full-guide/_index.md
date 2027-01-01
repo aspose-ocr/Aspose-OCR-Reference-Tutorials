@@ -39,7 +39,7 @@ url: /th/net/text-recognition/how-to-use-aspose-ocr-to-recognize-chinese-text-fu
 
 เท่านี้—ไม่มีอะไรเพิ่มเติม เริ่มกันเลย
 
-![ตัวอย่างการใช้ Aspose OCR](/images/how-to-use-aspose-ocr.png "ตัวอย่างการใช้ Aspose OCR")
+
 
 ## ขั้นตอนที่ 1: ติดตั้งแพคเกจ NuGet Aspose.OCR
 

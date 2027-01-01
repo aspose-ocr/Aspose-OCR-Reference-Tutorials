@@ -36,7 +36,7 @@ Aspose OCR のインストール、エンジンの日本語対応設定、画像
 
 これらに心当たりがなくても安心してください。NuGet パッケージのインストールは、プロジェクトを右クリック → **Manage NuGet Packages** → **Aspose.OCR** を検索して **Install** をクリックするだけです。  
 
-![日本語 OCR の例](/images/ocr-japanese-demo.png "日本語 OCR デモンストレーション")
+
 
 ## Step 1: Create the OCR Engine – the Core of **日本語 OCR の方法**
 

@@ -222,6 +222,6 @@ What’s next? Try expanding the ROI to capture multiple fields, experiment with
 
 ## İlgili Öğreticiler
 
-- [Görüntülerden Metin Çıkarma – Aspose.OCR for Java ile OCR Temelleri](/ocr/english/java/ocr-basics/)
-- [Görüntüden Metin Çıkarma Java – Aspose.OCR Detect Areas Modu](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Aspose.OCR Kullanarak Dil ile Görüntü Metni OCR'ı](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Görüntülerden Metin Çıkarma – Aspose.OCR for Java ile OCR Temelleri](/ocr/tr/java/ocr-basics/)
+- [Görüntüden Metin Çıkarma Java – Aspose.OCR Detect Areas Modu](/ocr/tr/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Aspose.OCR Kullanarak Dil ile Görüntü Metni OCR'ı](/ocr/tr/java/ocr-operations/perform-ocr-language-selection/)

@@ -97,7 +97,7 @@ Vložení odstraňuje potřebu distribuovat samostatný soubor licence, snižuje
 
 > **Pro tip:** Otevřete *Object Browser* nebo spusťte `Assembly.GetExecutingAssembly().GetManifestResourceNames()` v rychlé konzolové aplikaci, abyste získali seznam všech vložených zdrojů. To vám pomůže vyhnout se překlepům, když později **získáte manifest resource stream**.  
 > 
-> ![jak nastavit licenci aspose v C# příklad](path/to/image.png "jak nastavit licenci aspose v C# příklad")
+> 
 
 ## Jak načíst vloženou licenci za běhu
 

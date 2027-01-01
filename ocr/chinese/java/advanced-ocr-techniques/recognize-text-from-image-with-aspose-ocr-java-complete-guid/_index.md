@@ -64,7 +64,7 @@ url: /zh/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-
 
 > **先决条件** – Java 8 或更高版本、基本的 Maven/Gradle 环境，以及一张你想要扫描的图像（JPEG、PNG、BMP）。不需要任何 OCR 经验。
 
-![recognize text from image example](/images/ocr-example.png "使用 Aspose OCR 识别图像文本的示例")
+
 
 ## 识别图像文本 – 完整 Java 示例
 
@@ -238,6 +238,6 @@ my-ocr-project/
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并探索在项目中的替代实现方式，每篇都提供完整可运行的代码示例和逐步解释。
 
-- [使用 Aspose.OCR 按语言 OCR 图像文本](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [使用 Aspose.OCR 检测区域模式从图像中提取文本（Java）](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [使用 Aspose.OCR BufferedImage 将图像转换为文本（Java）](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [使用 Aspose.OCR 按语言 OCR 图像文本](/ocr/zh/java/ocr-operations/perform-ocr-language-selection/)
+- [使用 Aspose.OCR 检测区域模式从图像中提取文本（Java）](/ocr/zh/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [使用 Aspose.OCR BufferedImage 将图像转换为文本（Java）](/ocr/zh/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

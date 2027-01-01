@@ -69,7 +69,7 @@ In diesem Tutorial gehen wir die gesamte Pipeline durch: das Laden des Beleg‑B
 
 Wenn Sie das haben, lassen Sie uns loslegen – ohne Schnickschnack, nur eine funktionierende Lösung, die Sie copy‑paste können.
 
-![Beispiel‑Diagramm zur OCR‑Durchführung](ocr_flow.png)
+
 
 ## Wie man OCR auf Belegen durchführt – Überblick
 
@@ -238,5 +238,5 @@ Happy coding, and may your receipts always be readable!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Bildtext in C# mit Sprachauswahl extrahieren mit Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Wie man AspOCR verwendet: Bild‑OCR‑Filter vorverarbeiten für .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Bildtext in C# mit Sprachauswahl extrahieren mit Aspose.OCR](/ocr/de/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Wie man AspOCR verwendet: Bild‑OCR‑Filter vorverarbeiten für .NET](/ocr/de/net/ocr-optimization/preprocessing-filters-for-image/)

@@ -306,7 +306,7 @@ Nyní jakákoli část vašeho systému—webové API, background služba nebo d
 
 ## Vizualizace (Obrázek)
 
-![Diagram zobrazující pipeline předzpracování obrázku pro OCR: vstup → binární práh → denoise → OCR engine → výstupní text](preprocess-ocr-pipeline.png "pipeline předzpracování obrázku pro OCR")
+
 
 *Alt text:* *ilustrace pipeline předzpracování obrázku pro OCR*
 
@@ -331,6 +331,6 @@ Pokud budete postupovat podle výše uvedených kroků, zaznamenáte výrazně v
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak použít AspOCR: Preprocess Image OCR Filters pro .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Jak nastavit hodnotu prahu v OCR rozpoznávání obrazu](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [Jak extrahovat text z obrázku pomocí Aspose.OCR pro .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Jak použít AspOCR: Preprocess Image OCR Filters pro .NET](/ocr/cs/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Jak nastavit hodnotu prahu v OCR rozpoznávání obrazu](/ocr/cs/net/ocr-settings/set-threshold-value/)
+- [Jak extrahovat text z obrázku pomocí Aspose.OCR pro .NET](/ocr/cs/net/text-recognition/get-recognition-result/)

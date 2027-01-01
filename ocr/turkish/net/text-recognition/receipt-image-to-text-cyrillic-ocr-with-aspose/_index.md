@@ -114,7 +114,7 @@ OCR completed. Extracted text:
 
 İşte aradığınız **fiş görüntüsünden metne** dönüşüm sonucu.
 
-![fiş görüntüsünden metne örnek](receipt-ocr-example.png "Bir fiş görüntüsünün metne dönüştürülmesinin örneği")
+
 
 *Görsel alt metni: Aspose OCR tarafından çıkarılan Kiril karakterlerini gösteren fiş görüntüsünden metne dönüşüm örneği.*
 

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: قم بتنفيذ التعرف الضوئي على الأحرف (OCR) على صورة في جافا ببضع أسطر من
   الشيفرة. تعلم كيفية تحميل الصورة للتعرف الضوئي على الأحرف، استخراج النص من الصورة،
   والتعرف على النص من ملف JPG بكفاءة.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -242,6 +242,6 @@ if (m.find()) {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [التعرف على نص الصورة باستخدام Aspose OCR – دليل OCR كامل بجافا](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [استخراج النص من صورة جافا باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [كيفية إجراء OCR لنص الصورة مع اللغة باستخدام Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [التعرف على نص الصورة باستخدام Aspose OCR – دليل OCR كامل بجافا](/ocr/ar/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [استخراج النص من صورة جافا باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [كيفية إجراء OCR لنص الصورة مع اللغة باستخدام Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-language-selection/)

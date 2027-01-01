@@ -68,7 +68,7 @@ var image = Image.Load(imagePath);
 
 Pokud soubor není ve stejné složce jako váš spustitelný soubor, upravte cestu podle potřeby. Volání `Image.Load` provádí **převod textu z obrázku** do interní reprezentace, kterou OCR engine dokáže pochopit.
 
-![příklad použití aspose OCR](/images/aspose-ocr-korean.png "jak použít aspose OCR k rozpoznání korejského textu")
+
 
 *Alternativní text obrázku: “příklad použití aspose OCR ukazující korejské pouliční značení.”*
 

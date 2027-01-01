@@ -209,4 +209,4 @@ PNG が 72 dpi でスキャンされていたり、圧縮アーティファク
 
 Happy coding, and may your OCR always be spot‑on!  
 
-![Extract text from png example](/images/extract-text-from-png.png "extract text from png – Aspose OCR demo")
+

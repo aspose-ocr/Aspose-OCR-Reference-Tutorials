@@ -36,7 +36,7 @@ url: /ar/net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-in-c-st
 
 لا تحتاج إلى أدوات طرف ثالث معقدة—فقط مكتبة Aspose.OCR وقليل من معرفة C#.
 
-![مثال على كيفية تصحيح إمالة الصورة](/images/deskew-demo.png "كيفية تصحيح إمالة الصورة – الأصلية مقابل المصححة")
+
 
 ---
 

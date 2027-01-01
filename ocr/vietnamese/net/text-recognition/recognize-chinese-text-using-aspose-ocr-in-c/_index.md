@@ -252,4 +252,4 @@ Chúc lập trình vui vẻ, và nếu gặp khó khăn, hãy nhớ kiểm tra l
 
 --- 
 
-![Diagram showing OCR flow to recognize chinese text](ocr-flow.png)
+

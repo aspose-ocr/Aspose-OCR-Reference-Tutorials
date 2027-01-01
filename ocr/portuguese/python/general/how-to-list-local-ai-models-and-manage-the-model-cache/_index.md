@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-12-03
 description: Aprenda a listar modelos de IA locais, recuperar o caminho de armazenamento
   do modelo e verificar se o motor de IA está inicializado em alguns passos simples.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -273,5 +273,5 @@ Sinta‑se à vontade para adaptar o script ao seu ambiente, experimentar recurs
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que expandem as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Listar modelos em cache – como visualizar a pasta de cache e mostrar o diretório de cache](/ocr/english/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
-- [Como excluir arquivos em Python – tutorial de limpeza de cache de modelo](/ocr/english/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)
+- [Listar modelos em cache – como visualizar a pasta de cache e mostrar o diretório de cache](/ocr/pt/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
+- [Como excluir arquivos em Python – tutorial de limpeza de cache de modelo](/ocr/pt/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)

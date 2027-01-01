@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-01-02
 description: Trích xuất bảng từ tài liệu bằng Python. Tìm hiểu cách đọc bảng từ PDF
   và lặp qua các hàng bảng với giải pháp sạch sẽ, có thể tái sử dụng.
-draft: false
 keywords:
 - extract table from document
 - how to read tables from pdf

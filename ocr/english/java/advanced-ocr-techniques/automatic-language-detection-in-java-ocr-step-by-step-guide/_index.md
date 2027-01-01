@@ -95,7 +95,7 @@ Aspose OCR supports **70+ languages** and can automatically switch between the
 
 Below is the full, ready‑to‑run program.
 
-![Automatic language detection on a mixed‑language PNG](/images/mixed-eng-rus.png "automatic language detection example")
+
 
 ## How to add the java ocr maven dependency?
 The Maven dependency is a short XML snippet that tells Maven which library to download.  

@@ -40,7 +40,7 @@ Ebben az útmutatóban egy teljes, azonnal futtatható példán keresztül vezet
 
 Ennyi – nincs extra AI szolgáltatás, nincs felhőkulcs, csak egy helyi könyvtár, amely elvégzi a nehéz munkát.
 
-![Hindi szöveg felismerése nyugtáról](/images/hindi_ocr_example.png "OCR motor, amely hindi szöveget észlel egy nyugta képen")
+
 
 *Kép alternatív szövege: Hindi szöveg felismerése nyugtáról az Aspose.OCR használatával C#-ban.*
 

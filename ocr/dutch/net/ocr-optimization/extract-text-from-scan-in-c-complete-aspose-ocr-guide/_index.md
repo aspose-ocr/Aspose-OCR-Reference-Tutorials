@@ -124,7 +124,7 @@ Thank you for your business!
 
 Als de output onsamenhangend lijkt, controleer dan of het afbeeldingspad correct is en of de voorbewerkingsopties zijn ingeschakeld. Vaak is een subtiele rotatie of zware ruis de boosdoener.
 
-![voorbeeld van tekst extraheren uit scan](/images/ocr-example.png)
+
 
 *Alt‑tekst: schermafbeelding die laat zien hoe tekst uit een scan wordt geëxtraheerd met Aspose OCR in C#*
 

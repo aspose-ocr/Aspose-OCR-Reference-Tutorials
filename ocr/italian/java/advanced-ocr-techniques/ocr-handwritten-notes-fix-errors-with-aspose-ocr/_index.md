@@ -251,7 +251,7 @@ Ora disponi di una soluzione completa, end‑to‑end per **convertire appunti i
 
 Sentiti libero di modificare l'esempio, aggiungere i tuoi dizionari e condividere le tue esperienze nei commenti. Buon coding!
 
-![Screenshot che mostra l'output OCR corretto per appunti scritti a mano](/images/ocr_handwritten_notes_result.png "output OCR appunti scritti a mano")
+
 
 ---
 

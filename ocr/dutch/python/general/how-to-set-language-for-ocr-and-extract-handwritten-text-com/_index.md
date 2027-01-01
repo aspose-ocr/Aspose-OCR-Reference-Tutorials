@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Hoe stel je de taal in een OCR‑engine in en extraheer je handgeschreven
   tekst uit afbeeldingen – stap‑voor‑stap tutorial om een afbeelding naar tekst te
   converteren.
-draft: false
 keywords:
 - how to set language
 - extract handwritten text
@@ -63,7 +63,7 @@ ocr_engine.recognize_handwritten = True
 
 > **Pro tip:** Als je documenten in meerdere talen verwerkt, maak dan een aparte engine per taal of schakel dynamisch `ocr_engine.language` vóór elke aanroep. Dit voorkomt de overhead van het laden van ongebruikte tekensets.
 
-![Screenshot van OCR-engineconfiguratie die laat zien hoe je de taal instelt](/images/ocr-set-language.png "Hoe de taal in te stellen op OCR-engine")
+
 
 *Afbeeldings‑alt‑tekst: “Hoe de taal in te stellen op OCR-engineconfiguratiescherm.”*
 

@@ -126,7 +126,7 @@ class PreprocessDemo
 
 É uma coisa adicionar um filtro; outra é ver o efeito. Abaixo está uma ilustração simples de antes e depois (substitua pelos seus próprios screenshots ao testar).
 
-![Diagrama do pipeline de pré-processamento de imagem para OCR](image.png){alt="Diagrama do pipeline de pré-processamento de imagem para OCR"}
+
 
 O lado esquerdo mostra a digitalização bruta e ruidosa, enquanto o lado direito exibe a mesma imagem após **enhance image contrast**, **remove noise from scanned image**, e deskewing. Observe como os caracteres ficam nítidos e isolados — exatamente o que o motor de OCR precisa.
 
@@ -170,6 +170,6 @@ Tem uma imagem complicada que ainda se recusa a cooperar? Deixe um comentário, 
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como usar AspOCR: Filtros de pré-processamento de imagem OCR para .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Extrair Texto de Imagem – Otimização de OCR com Aspose.OCR para .NET](/ocr/english/net/ocr-optimization/)
-- [Como extrair texto de imagem usando Aspose.OCR para .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Como usar AspOCR: Filtros de pré-processamento de imagem OCR para .NET](/ocr/pt/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Extrair Texto de Imagem – Otimização de OCR com Aspose.OCR para .NET](/ocr/pt/net/ocr-optimization/)
+- [Como extrair texto de imagem usando Aspose.OCR para .NET](/ocr/pt/net/text-recognition/get-recognition-result/)

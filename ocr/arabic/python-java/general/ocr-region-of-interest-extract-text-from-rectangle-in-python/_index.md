@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: تعلم كيفية استخدام منطقة الاهتمام في OCR لتحميل الصورة للـ OCR واستخراج
   النص من المستطيل، وهو مثالي للتعرف على المبلغ في الفاتورة.
-draft: false
 keywords:
 - ocr region of interest
 - extract text from rectangle
@@ -222,6 +222,6 @@ Amount: 1,245.67
 
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/ar/net/ocr-optimization/prepare-rectangles/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/ar/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/ar/net/ocr-optimization/)

@@ -239,4 +239,4 @@ Tất cả đều dựa trên cùng một đoạn mã cốt lõi mà chúng ta v
 
 Hãy thử nghiệm với các định dạng ảnh khác nhau, tinh chỉnh các cài đặt tiền xử lý, hoặc kết hợp mã này với các thư viện Aspose khác. Nếu gặp vấn đề, để lại bình luận bên dưới—chúc bạn lập trình vui!  
 
-![ví dụ trích xuất văn bản từ hình ảnh](/images/ocr-example.png)
+

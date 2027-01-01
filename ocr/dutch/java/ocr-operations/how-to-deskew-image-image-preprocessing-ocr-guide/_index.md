@@ -213,6 +213,6 @@ Je hebt nu een solide begrip van **hoe je een afbeelding rechtzet** en waarom el
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Calculate Skew Angle for OCR Image Preprocessing](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/nl/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Calculate Skew Angle for OCR Image Preprocessing](/ocr/nl/net/skew-angle-calculation/calculate-skew-angle/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/nl/net/ocr-settings/set-threshold-value/)

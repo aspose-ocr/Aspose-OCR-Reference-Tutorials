@@ -252,6 +252,6 @@ Onthoud, OCR draait net zo veel om schone invoer als om krachtige modellen,
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Tekst uit afbeelding extraheren met Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
-- [Afbeeldingstekst C# met taalkeuze via Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Hoe OCR te gebruiken – afbeelding herkennen zonder tekstgebieddetectie](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
+- [Tekst uit afbeelding extraheren met Aspose.OCR .NET](/ocr/nl/net/image-and-drawing-recognition/)
+- [Afbeeldingstekst C# met taalkeuze via Aspose.OCR](/ocr/nl/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Hoe OCR te gebruiken – afbeelding herkennen zonder tekstgebieddetectie](/ocr/nl/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)

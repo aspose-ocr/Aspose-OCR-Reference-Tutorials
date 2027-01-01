@@ -43,7 +43,7 @@ pip install aocr
 
 И всё. Никаких тяжёлых фреймворков, внешних сервисов, только чистый Python.
 
-![High‑confidence OCR result – how to extract ocr from a receipt](/images/ocr-high-confidence.png)
+
 
 *Image alt text: как извлечь OCR из чека с помощью Python OCR*
 

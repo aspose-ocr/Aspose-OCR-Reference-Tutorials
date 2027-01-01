@@ -236,6 +236,6 @@ catch (Exception ex)
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [How to Use OCR in C# – Extract Text from Image Files](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-files/)
-- [Convert Image to Text in C# with Aspose OCR – Step‑by‑Step Guide](/ocr/english/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
-- [How to Perform OCR in C# – Extract Text and Write JSON](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-and-write-json/)
+- [How to Use OCR in C# – Extract Text from Image Files](/ocr/ar/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-files/)
+- [Convert Image to Text in C# with Aspose OCR – Step‑by‑Step Guide](/ocr/ar/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
+- [How to Perform OCR in C# – Extract Text and Write JSON](/ocr/ar/net/text-recognition/how-to-perform-ocr-in-c-extract-text-and-write-json/)

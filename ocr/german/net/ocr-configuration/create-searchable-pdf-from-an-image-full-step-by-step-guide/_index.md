@@ -76,7 +76,7 @@ In diesem Tutorial gehen wir die genauen Schritte durch, um **Bild in PDF zu kon
 
 ---
 
-![Beispiel für durchsuchbare PDF, das ein Rechnungsbild in ein PDF mit versteckter Textebene umwandelt](/images/create-searchable-pdf.png)
+
 
 ## Schritt 1: OCR‑Engine initialisieren – **how to ocr image**
 
@@ -232,6 +232,6 @@ Bereit für die nächste Herausforderung? Versuchen Sie, Wasserzeichen hinzuzuf�
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man PDF in .NET mit Aspose.OCR OCR‑t](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Bilder zu PDF in C# konvertieren – Mehrseitiges OCR‑Ergebnis speichern](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [Wie man Bild OCR‑t – OCR auf Bild in OCR‑Bild­erkennung anwenden](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Wie man PDF in .NET mit Aspose.OCR OCR‑t](/ocr/de/net/text-recognition/recognize-pdf/)
+- [Bilder zu PDF in C# konvertieren – Mehrseitiges OCR‑Ergebnis speichern](/ocr/de/net/ocr-optimization/save-multipage-result-as-document/)
+- [Wie man Bild OCR‑t – OCR auf Bild in OCR‑Bild­erkennung anwenden](/ocr/de/net/image-and-drawing-recognition/perform-ocr-on-image/)

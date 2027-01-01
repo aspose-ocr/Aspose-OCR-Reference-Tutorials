@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Αναγνώριση κειμένου από εικόνα χρησιμοποιώντας τη μηχανή OCR της Python.
   Μάθετε πώς να ρυθμίσετε τη μηχανή OCR στην Python και να εξάγετε κείμενο από εικόνα
   με επεξεργασία στο σύννεφο σε λίγα λεπτά.
-draft: false
 keywords:
 - recognize text from image
 - extract text from image
@@ -261,5 +261,5 @@ python ocr_demo.py
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Εξαγωγή Κειμένου από Εικόνα – Αναγνώριση Γραμμής με Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-- [Πώς να Εξάγετε Κείμενο από Εικόνα Προετοιμάζοντας Ορθογώνια στο OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Εξαγωγή Κειμένου από Εικόνα – Αναγνώριση Γραμμής με Aspose.OCR](/ocr/el/net/image-and-drawing-recognition/recognize-line/)
+- [Πώς να Εξάγετε Κείμενο από Εικόνα Προετοιμάζοντας Ορθογώνια στο OCR](/ocr/el/net/ocr-optimization/prepare-rectangles/)

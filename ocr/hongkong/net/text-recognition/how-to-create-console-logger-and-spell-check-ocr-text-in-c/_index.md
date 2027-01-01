@@ -175,6 +175,6 @@ The quick brown fox jumps over the lazy dog.
 
 以下教學與本指南技術緊密相關，提供完整範例程式碼與逐步說明，協助您掌握更多 API 功能並探索替代實作方式：
 
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Create Searchable PDF with Aspose OCR Batch Processing – C# Guide](/ocr/english/net/ocr-optimization/create-searchable-pdf-with-batch-ocr-c-guide/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/zh-hant/net/text-recognition/get-recognition-result/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Create Searchable PDF with Aspose OCR Batch Processing – C# Guide](/ocr/zh-hant/net/ocr-optimization/create-searchable-pdf-with-batch-ocr-c-guide/)

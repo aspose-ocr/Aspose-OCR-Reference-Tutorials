@@ -239,4 +239,4 @@ A: 重複使用同一個 `OcrEngine` 實例；它會快取語言資料並降低�
 
 ---  
 
-![如何辨識印地語範例](images/hindi_ocr_demo.png)
+

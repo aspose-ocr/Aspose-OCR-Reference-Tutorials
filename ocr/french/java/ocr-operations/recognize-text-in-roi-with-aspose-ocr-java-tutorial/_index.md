@@ -192,12 +192,12 @@ Vous disposez maintenant d'un exemple complet, prêt à copier‑coller, qui mon
 
 Testez-le avec vos propres formulaires, ajustez les coordonnées, et vous automatiserez bientôt la saisie de données à partir de documents numérisés comme un pro. Vous avez des questions ou un formulaire difficile qui refuse de coopérer ? Laissez un commentaire ci‑dessous—bon codage !
 
-![Exemple Java OCR ROI – reconnaître du texte dans la ROI](/images/ocr-roi-example.png){alt="reconnaître du texte dans la ROI avec Aspose OCR Java"}
+
 
 ---
 
 ## Que devriez‑vous apprendre ensuite ?
 
-- [Comment reconnaître les rectangles de page pour la reconnaissance de texte OCR dans Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-- [Extraire du texte d'une image Java avec le mode Détection de zones d'Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Convertir une image en texte – Reconnaître le texte d'une image et récupérer les rectangles des zones de texte](/ocr/english/java/ocr-basics/get-rectangles-with-text-areas/)
+- [Comment reconnaître les rectangles de page pour la reconnaissance de texte OCR dans Aspose.OCR](/ocr/fr/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [Extraire du texte d'une image Java avec le mode Détection de zones d'Aspose.OCR](/ocr/fr/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Convertir une image en texte – Reconnaître le texte d'une image et récupérer les rectangles des zones de texte](/ocr/fr/java/ocr-basics/get-rectangles-with-text-areas/)

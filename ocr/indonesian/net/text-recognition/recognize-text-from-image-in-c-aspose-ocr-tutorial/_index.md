@@ -122,7 +122,7 @@ Hello World
 
 Jika gambar blur, Anda akan melihat teks mentah berisi karakter aneh, sementara baris yang telah diperiksa ejaannya biasanya lebih natural.
 
-![Diagram yang menunjukkan alur untuk recognize text from image menggunakan Aspose OCR](/images/ocr-flow.png "recognize text from image workflow")
+
 
 *Perhatikan bahwa alt text mencakup kata kunci utama, membantu crawler pencarian dan pembaca layar.*
 

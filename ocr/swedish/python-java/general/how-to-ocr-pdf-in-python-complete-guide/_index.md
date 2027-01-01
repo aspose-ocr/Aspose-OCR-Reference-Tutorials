@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Hur man OCR:ar PDF med Python på några minuter – lär dig extrahera text
   från PDF, köra OCR på PDF och konvertera skannad PDF‑text effektivt.
-draft: false
 keywords:
 - how to OCR PDF
 - extract text from PDF
@@ -74,7 +74,7 @@ engine = ocr.OcrEngine()
 
 > **Pro tip:** Att initiera motorn är billigt, men om du planerar att bearbeta dussintals PDF‑filer i en batch, återanvänd samma `engine`‑objekt för att spara minne.
 
-![Diagram över OCR‑pipeline som visar hur man OCR:ar PDF](/images/ocr-pdf-workflow.png "Hur man OCR:ar PDF arbetsflöde")
+
 
 ## Steg 2 – Välj rätt språk (Run OCR on PDF)
 
@@ -199,6 +199,6 @@ Har du frågor om **load PDF for OCR** eller stöter på problem när du **run O
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man OCR:ar PDF i .NET med Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Känn igen PDF‑text – OCR‑operationer med Aspose.OCR för Java](/ocr/english/java/ocr-operations/)
-- [Konvertera bilder till PDF C# – Spara flersidig OCR‑resultat](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
+- [Hur man OCR:ar PDF i .NET med Aspose.OCR](/ocr/sv/net/text-recognition/recognize-pdf/)
+- [Känn igen PDF‑text – OCR‑operationer med Aspose.OCR för Java](/ocr/sv/java/ocr-operations/)
+- [Konvertera bilder till PDF C# – Spara flersidig OCR‑resultat](/ocr/sv/net/ocr-optimization/save-multipage-result-as-document/)

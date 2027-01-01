@@ -254,4 +254,4 @@ N'hésitez pas à ajuster les `PdfExportOptions` (compression, version PDF, etc.
 
 Des questions sur le passage à des milliers de fichiers ou l'intégration dans une API ASP.NET ? Laissez un commentaire ci‑dessous ou contactez‑moi sur GitHub — bon codage !  
 
-![Exemple de PDF consultable](/images/searchable-pdf.png "Exemple de PDF consultable")
+

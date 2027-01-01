@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Python에서 OCR 오류를 빠르게 수정하세요. OCR을 정리하는 방법, OCR 텍스트를 정리하는 방법, 0을 O로 교체하는
   방법, 그리고 Python OCR 후처리를 적용하는 방법을 배워보세요.
-draft: false
 keywords:
 - fix OCR errors
 - how to clean OCR

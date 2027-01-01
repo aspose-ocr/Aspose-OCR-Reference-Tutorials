@@ -213,7 +213,7 @@ A partir daqui você pode explorar:
 
 Experimente os passos, experimente as opções de configuração, e você verá rapidamente quanto tempo economiza em comparação a construir um pipeline OCR do zero. Feliz codificação!
 
-![Diagrama mostrando fluxo de trabalho OCR para extrair texto de imagem](/images/ocr-workflow.png "fluxo de trabalho de reconhecimento de texto a partir de imagem")
+
 
 ---
 

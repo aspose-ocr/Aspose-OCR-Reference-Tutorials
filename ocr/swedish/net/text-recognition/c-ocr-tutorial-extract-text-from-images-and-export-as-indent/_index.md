@@ -238,4 +238,4 @@ Lycklig kodning, och må dina OCR‑pipelines alltid vara exakta!
 
 ---  
 
-![c# ocr tutorial diagram](image.png "Diagram som illustrerar OCR-flöde")
+

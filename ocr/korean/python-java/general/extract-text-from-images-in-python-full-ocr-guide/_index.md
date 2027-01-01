@@ -260,6 +260,6 @@ Python으로 **이미지에서 텍스트를 추출**하는 기본을 마스터�
 
 다음 튜토리얼들은 이 가이드에서 보여준 기술을 확장하는 관련 주제들을 다룹니다. 각 리소스는 완전한 코드 예시와 단계별 설명을 포함해 API 기능을 더 깊이 파고들고, 프로젝트에 적용할 다양한 구현 방식을 탐색할 수 있게 도와줍니다.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/ko/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Extract Text from Images Using OCR Operation on Folders](/ocr/ko/net/ocr-configuration/ocr-operation-with-folder/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/ko/net/ocr-optimization/)

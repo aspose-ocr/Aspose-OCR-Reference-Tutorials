@@ -275,6 +275,6 @@ class Program
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你进一步学习。每个资源都提供完整的可运行代码示例和分步说明，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [Aspose OCR 教程 – 光学字符识别](/ocr/english/)
-- [如何使用 Aspose.OCR 进行带语言的图像文字 OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [使用 Aspose.OCR 提取图像文字（C#）并选择语言](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose OCR 教程 – 光学字符识别](/ocr/zh/)
+- [如何使用 Aspose.OCR 进行带语言的图像文字 OCR](/ocr/zh/java/ocr-operations/perform-ocr-language-selection/)
+- [使用 Aspose.OCR 提取图像文字（C#）并选择语言](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)

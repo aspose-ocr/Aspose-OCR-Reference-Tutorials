@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: 選択した領域で OCR を実行するための ROI ポリゴンを作成します。複数の領域を定義し、登録し、Python OCR エンジンでテキストを抽出する方法を学びましょう。
-draft: false
 keywords:
 - create roi polygon
 - ocr on selected area
@@ -196,7 +196,7 @@ print(result)
 
 ### Visual Overview  
 
-![Diagram showing two ROI polygons on a sample image](roi_diagram.png){alt="サンプル画像上の 2 つの ROI ポリゴンを示す図"}
+
 
 この図は、青と緑の 2 つの矩形が画像上にどのように配置され、OCR エンジンが読み取る領域が正確にどこかを示しています。
 

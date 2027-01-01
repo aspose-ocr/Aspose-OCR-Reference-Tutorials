@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-06
 description: استخراج النص من الصورة باستخدام Aspose OCR في C#. تعلم كيفية تحويل JPG
   إلى نص، وتعيين لغة OCR، وقراءة النص من JPG بكفاءة.
-draft: false
 keywords:
 - extract text from image
 - convert jpg to text

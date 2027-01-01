@@ -219,6 +219,6 @@ Was kommt als Nächstes? Versuchen Sie, den extrahierten Text in eine Natural‑
 
 Viel Spaß beim Coden, und mögen Ihre PDFs stets durchsuchbar sein! 
 
-![Beispiel für die Verwendung von OCR](/images/ocr_workflow.png "Beispiel für die Verwendung von OCR")
+
 
 ---

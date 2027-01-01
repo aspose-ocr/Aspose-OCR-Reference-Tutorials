@@ -271,6 +271,6 @@ A: `ocrEngine.Language = OcrLanguage.Arabic`을 설정합니다. JSON에는 올�
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하며, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다. 각 리소스에는 완전한 코드 예제와 단계별 설명이 포함되어 있습니다.
 
-- [recognize text from image in C# – Complete Guide to OCR and JSON](/ocr/english/net/text-recognition/recognize-text-from-image-in-c-complete-guide-to-ocr-and-jso/)
-- [Convert Image to Text in C# with Aspose OCR – Step‑by‑Step Guide](/ocr/english/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [recognize text from image in C# – Complete Guide to OCR and JSON](/ocr/ko/net/text-recognition/recognize-text-from-image-in-c-complete-guide-to-ocr-and-jso/)
+- [Convert Image to Text in C# with Aspose OCR – Step‑by‑Step Guide](/ocr/ko/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/ko/net/text-recognition/get-recognition-result/)

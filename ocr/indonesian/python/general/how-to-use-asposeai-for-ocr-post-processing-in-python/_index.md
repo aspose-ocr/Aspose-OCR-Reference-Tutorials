@@ -203,6 +203,6 @@ Selamat coding!
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [cara menjalankan OCR dengan Aspose AI – Panduan Langkah‑per‑Langkah](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
-- [Cara Memperbaiki Hasil OCR dengan Aspose OCR dan Hugging Face – Langkah‑per‑Langkah](/ocr/english/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
-- [Cara Membebaskan Sumber Daya OCR di Python – Panduan Langkah‑per‑Langkah](/ocr/english/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/)
+- [cara menjalankan OCR dengan Aspose AI – Panduan Langkah‑per‑Langkah](/ocr/id/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
+- [Cara Memperbaiki Hasil OCR dengan Aspose OCR dan Hugging Face – Langkah‑per‑Langkah](/ocr/id/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
+- [Cara Membebaskan Sumber Daya OCR di Python – Panduan Langkah‑per‑Langkah](/ocr/id/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/)

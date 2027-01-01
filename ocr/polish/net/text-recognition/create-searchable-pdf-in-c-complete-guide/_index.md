@@ -254,4 +254,4 @@ Właśnie przeszliśmy kompletny przepływ pracy **create searchable pdf** w C#.
 
 Masz pytania dotyczące skalowania tego do tysięcy plików lub integracji z API ASP.NET? Dodaj komentarz poniżej lub napisz do mnie na GitHubie — szczęśliwego kodowania!  
 
-![Przykład tworzenia przeszukiwalnego PDF](/images/searchable-pdf.png "Przykład tworzenia przeszukiwalnego PDF")
+

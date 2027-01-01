@@ -228,12 +228,12 @@ class Program
 
 ---
 
-![손글씨 텍스트 인식 예시](/images/recognize-handwritten-text.png "OCR 엔진이 손글씨를 인식하는 스크린샷")
+
 
 ## 다음에 배울 내용은?
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 단계별 설명과 완전한 코드 예제를 포함하고 있어 추가 API 기능을 마스터하고 다양한 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [이미지에서 텍스트 추출 – Aspose.OCR로 라인 인식](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-- [언어 선택을 통한 C# 이미지 텍스트 추출 – Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [OCR에서 사각형을 지정해 텍스트 추출하기](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [이미지에서 텍스트 추출 – Aspose.OCR로 라인 인식](/ocr/ko/net/image-and-drawing-recognition/recognize-line/)
+- [언어 선택을 통한 C# 이미지 텍스트 추출 – Aspose.OCR](/ocr/ko/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [OCR에서 사각형을 지정해 텍스트 추출하기](/ocr/ko/net/ocr-optimization/prepare-rectangles/)

@@ -35,7 +35,7 @@ Dalam tutorial ini kami akan membahas contoh mandiri yang menunjukkan **bagaiman
 > * Paket NuGet Aspose.OCR (`Install-Package Aspose.OCR`)  
 > * Gambar contoh – misalnya foto kwitansi bernama `photo_receipt.jpg`  
 
-![how to perform OCR example](image.png){alt="cara melakukan OCR"}
+
 
 ## Cara Melakukan OCR dengan Aspose.OCR di C#
 

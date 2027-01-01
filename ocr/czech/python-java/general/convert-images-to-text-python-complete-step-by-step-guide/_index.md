@@ -247,5 +247,5 @@ Máte otázky nebo jste narazili na problém s konkrétním typem souboru? Zanec
 
 ## Co byste se měli naučit dál?
 
-- [Extrahovat text z obrázků pomocí OCR operace na složkách](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extrahovat text z obrázků pomocí OCR operace na složkách](/ocr/cs/net/ocr-configuration/ocr-operation-with-folder/)
+- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/cs/net/ocr-configuration/ocr-operation-with-language-selection/)

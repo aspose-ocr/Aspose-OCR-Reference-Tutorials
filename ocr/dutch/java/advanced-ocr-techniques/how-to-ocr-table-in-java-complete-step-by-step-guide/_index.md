@@ -236,12 +236,12 @@ Klaar voor de volgende uitdaging? Probeer het OCR‑resultaat naar CSV te export
 
 Veel programmeerplezier, en voel je vrij om je vragen of succesverhalen in de reacties hieronder te delen! 
 
-![voorbeeld van hoe een tabel OCR'en](ocr-table-diagram.png "voorbeeld van hoe een tabel OCR'en")
+
 
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe pagina‑rechthoeken te herkennen voor OCR‑tekstherkenning in Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-- [Tekst extraheren uit afbeelding Java met Aspose.OCR Detect Areas‑modus](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [tekstafbeelding herkennen met Aspose OCR – Volledige Java OCR‑tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Hoe pagina‑rechthoeken te herkennen voor OCR‑tekstherkenning in Aspose.OCR](/ocr/nl/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [Tekst extraheren uit afbeelding Java met Aspose.OCR Detect Areas‑modus](/ocr/nl/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [tekstafbeelding herkennen met Aspose OCR – Volledige Java OCR‑tutorial](/ocr/nl/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

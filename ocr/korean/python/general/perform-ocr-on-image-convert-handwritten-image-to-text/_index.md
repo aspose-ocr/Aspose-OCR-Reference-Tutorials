@@ -37,7 +37,7 @@ url: /ko/python/general/perform-ocr-on-image-convert-handwritten-image-to-text/
 
 그게 전부입니다. 외부 서비스나 API 키 없이, 로컬 엔진만으로 **이미지에서 OCR을 수행**할 수 있습니다.
 
-![perform OCR on image screenshot](example.png)
+
 
 *Alt text: OCR 스크립트가 보이는 코드 편집기 화면을 보여주는 이미지.*
 

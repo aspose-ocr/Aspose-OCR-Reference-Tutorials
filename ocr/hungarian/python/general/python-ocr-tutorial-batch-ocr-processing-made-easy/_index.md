@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-03
 description: Python OCR oktató, amely bemutatja, hogyan lehet PNG képfájlokat betölteni,
   szöveget felismerni a képről, és ingyenes AI erőforrásokat használni kötegelt OCR
   feldolgozáshoz.
-draft: false
 keywords:
 - python ocr tutorial
 - batch ocr processing

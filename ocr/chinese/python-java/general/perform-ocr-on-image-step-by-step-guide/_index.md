@@ -36,7 +36,7 @@ url: /zh/python-java/general/perform-ocr-on-image-step-by-step-guide/
 
 如果你已经拥有这些，太好了——已准备就绪。如果没有，请从 python.org 下载 Python 并运行 pip 命令；只需一分钟。
 
-![在图像上执行 OCR – 示例输出显示提取的文本](/images/ocr-example.png)
+
 
 ## 步骤 1：创建 OCR 引擎 – 如何在 Python 中**创建 OCR 引擎**
 

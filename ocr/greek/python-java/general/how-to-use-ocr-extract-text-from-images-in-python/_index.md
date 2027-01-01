@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Πώς να χρησιμοποιήσετε OCR για την εξαγωγή κειμένου από εικόνες – ένας
   γρήγορος οδηγός για την αναγνώριση κειμένου από αρχεία PNG και τη φόρτωση εικόνων
   για OCR.
-draft: false
 keywords:
 - how to use OCR
 - extract text from image

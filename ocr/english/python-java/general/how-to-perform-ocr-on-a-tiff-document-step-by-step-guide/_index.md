@@ -43,7 +43,7 @@ No external services, no cloud keys—just local code that runs in seconds.
 
 ---
 
-![how to perform ocr example](/images/ocr-example.png "how to perform OCR on a TIFF document")
+
 
 *Image alt text: how to perform OCR on a TIFF document – preview of extracted text.*
 

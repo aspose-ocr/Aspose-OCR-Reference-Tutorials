@@ -39,7 +39,7 @@ Als je ooit een telefooncamera op een bon, een bord of een gescande formulier he
 
 Geen dure externe tools nodig—alleen de Aspose.OCR‑bibliotheek en een beetje C#‑kennis.
 
-![Voorbeeld van afbeelding rechtzetten](/images/deskew-demo.png "Hoe een afbeelding rechtzetten – origineel vs gecorrigeerd")
+
 
 ---
 

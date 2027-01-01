@@ -209,7 +209,7 @@ Természetesen. Állítsd be a `MaxDegreeOfParallelism`‑t `1`‑re vagy `2`‑
 
 Ha szeretsz egy gyors diagramot, képzeld el ezt a folyamatot:
 
-![Kereshető PDF munkafolyamat – bemeneti mappa → előfeldolgozás → OCR → kereshető PDF kimenet](/images/ocr-workflow.png)
+
 
 *Image alt text:* **Kereshető PDF munkafolyamat diagram** – bemeneti mappa → előfeldolgozás → OCR → kereshető PDF kimenet.
 

@@ -39,7 +39,7 @@ url: /ar/net/text-recognition/how-to-ocr-japanese-with-aspose-ocr-in-c-full-guid
 
 إذا كان أي من هذه غير مألوف لك، لا تقلق—تثبيت حزمة NuGet سهل كالنقر بزر الفأرة الأيمن على مشروعك → **Manage NuGet Packages** → ابحث عن **Aspose.OCR** واضغط **Install**.  
 
-![مثال على كيفية التعرف الضوئي على الأحرف اليابانية](/images/ocr-japanese-demo.png "عرض توضيحي لكيفية التعرف الضوئي على الأحرف اليابانية")
+
 
 ## الخطوة 1: إنشاء محرك OCR – جوهر **كيفية التعرف الضوئي على الأحرف اليابانية**
 

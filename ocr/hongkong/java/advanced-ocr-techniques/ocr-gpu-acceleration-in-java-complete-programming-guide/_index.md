@@ -242,6 +242,6 @@ $ mvn compile exec:java -Dexec.mainClass=GpuExample
 
 以下教學涵蓋與本指南密切相關的主題，並以此為基礎。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [使用 Aspose OCR 辨識影像文字 – 完整 Java OCR 教學](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [使用 Aspose.OCR 偵測區域模式提取影像文字](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [如何使用 Aspose.OCR 以語言辨識影像文字](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [使用 Aspose OCR 辨識影像文字 – 完整 Java OCR 教學](/ocr/zh-hant/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [使用 Aspose.OCR 偵測區域模式提取影像文字](/ocr/zh-hant/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [如何使用 Aspose.OCR 以語言辨識影像文字](/ocr/zh-hant/java/ocr-operations/perform-ocr-language-selection/)

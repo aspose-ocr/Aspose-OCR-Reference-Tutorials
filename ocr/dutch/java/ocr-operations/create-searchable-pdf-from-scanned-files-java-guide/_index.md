@@ -98,7 +98,7 @@ Het uitvoeren van het programma print “Conversion completed.” en je zult `ou
 
 | Voor (gescand) | Na (doorzoekbaar) |
 |----------------|-------------------|
-| ![Voorbeeld van doorzoekbare PDF maken](image.png) | Zelfde visuele lay-out, maar je kunt nu tekst invoeren in het zoekvak en direct overeenkomsten vinden. |
+|  | Zelfde visuele lay-out, maar je kunt nu tekst invoeren in het zoekvak en direct overeenkomsten vinden. |
 
 *(De bovenstaande afbeelding is een tijdelijke aanduiding; vervang deze door een screenshot van je eigen PDF als je deze tutorial publiceert.)*
 

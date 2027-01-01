@@ -211,6 +211,6 @@ Page 2: Another line appears here.
 
 ## บทแนะนำที่เกี่ยวข้อง
 
-- [จดจำข้อความจากภาพด้วย Aspose OCR – บทแนะนำ OCR Java ฉบับเต็ม](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [ดึงข้อความจากภาพ – พื้นฐาน OCR ด้วย Aspose.OCR สำหรับ Java](/ocr/english/java/ocr-basics/)
-- [แปลงภาพเป็นข้อความใน Java ด้วย Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [จดจำข้อความจากภาพด้วย Aspose OCR – บทแนะนำ OCR Java ฉบับเต็ม](/ocr/th/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [ดึงข้อความจากภาพ – พื้นฐาน OCR ด้วย Aspose.OCR สำหรับ Java](/ocr/th/java/ocr-basics/)
+- [แปลงภาพเป็นข้อความใน Java ด้วย Aspose.OCR BufferedImage](/ocr/th/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

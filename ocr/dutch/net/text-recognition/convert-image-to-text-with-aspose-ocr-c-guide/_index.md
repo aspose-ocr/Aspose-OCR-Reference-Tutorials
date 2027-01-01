@@ -207,7 +207,7 @@ Voer het programma uit met `dotnet run` en je ziet de Arabische tekst in de cons
 
 Hieronder staat een placeholder‑screenshot die de console‑output illustreert. De **alt‑tekst** bevat het belangrijkste zoekwoord voor SEO‑compliance.
 
-![convert image to text example – console showing Arabic OCR result](convert-image-to-text-example.png)
+
 
 ---
 

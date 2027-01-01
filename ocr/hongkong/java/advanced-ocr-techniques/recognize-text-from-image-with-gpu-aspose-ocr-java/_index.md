@@ -114,7 +114,7 @@ System.out.println("GPU‑accelerated result:\n" + extractedText);
 
 若所有設定正確，你會立即看到轉錄的文字。以一般的 RTX 2060 為例，3000 × 2000 px 的影像可在一秒內完成處理。
 
-![使用 GPU Aspose OCR 辨識影像文字](/images/gpu-ocr-demo.png "GPU 加速 OCR 示範")
+
 
 *圖片說明文字:* **辨識影像文字** – GPU OCR 後的主控台輸出截圖。
 

@@ -252,4 +252,4 @@ foreach (var region in ocrResult.Regions)
 
 --- 
 
-![πώς να διορθώσετε την κλίση μιας εικόνας παράδειγμα](deskew_example.png)
+

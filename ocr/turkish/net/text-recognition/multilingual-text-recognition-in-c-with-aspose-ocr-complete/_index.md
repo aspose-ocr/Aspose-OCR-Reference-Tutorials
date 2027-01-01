@@ -219,4 +219,4 @@ Sırada ne var? Dil maskesini değiştirerek `OcrLanguage.Greek` ya da `OcrLangu
 
 Kodlamaktan keyif alın, ve OCR sonuçlarınız her zaman kristal gibi net olsun! 
 
-![Çok dilli metin tanıma akışını gösteren diyagram – görüntüyü yükle, dilleri ayarla, OCR çalıştır, metni al](/images/multilingual-ocr-flow.png "Çok dilli metin tanıma akış diyagramı")
+

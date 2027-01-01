@@ -248,6 +248,6 @@ Zor bir düzenle mi uğraşıyorsunuz? Bir yorum bırakın ya da iyileştirmeler
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Aspose.OCR'da OCR Metin Tanıma için Sayfa Dikdörtgenlerini Nasıl Tanımlanır](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-- [Aspose.OCR Detect Areas Modu ile Java'da Görüntüden Metin Çıkarma](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Aspose.OCR Kullanarak Dil ile Görüntü Metni OCR Nasıl Yapılır](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose.OCR'da OCR Metin Tanıma için Sayfa Dikdörtgenlerini Nasıl Tanımlanır](/ocr/tr/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [Aspose.OCR Detect Areas Modu ile Java'da Görüntüden Metin Çıkarma](/ocr/tr/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Aspose.OCR Kullanarak Dil ile Görüntü Metni OCR Nasıl Yapılır](/ocr/tr/java/ocr-operations/perform-ocr-language-selection/)

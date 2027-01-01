@@ -232,12 +232,12 @@ public class TableOcrDemo {
 
 Καλή προγραμματιστική, και μη διστάσετε να αφήσετε ερωτήσεις ή ιστορίες επιτυχίας στα σχόλια παρακάτω! 
 
-![how to ocr table example](ocr-table-diagram.png "how to ocr table example")
+
 
 ## Τι Θα Μάθετε Στη Σειρά;
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Πώς να Αναγνωρίζετε Πλαίσια Σελίδας για OCR Αναγνώριση Κειμένου στο Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-- [Εξαγωγή Κειμένου από Εικόνα Java με Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Αναγνώριση εικόνας κειμένου με Aspose OCR – Πλήρης Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Πώς να Αναγνωρίζετε Πλαίσια Σελίδας για OCR Αναγνώριση Κειμένου στο Aspose.OCR](/ocr/el/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [Εξαγωγή Κειμένου από Εικόνα Java με Aspose.OCR Detect Areas Mode](/ocr/el/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Αναγνώριση εικόνας κειμένου με Aspose OCR – Πλήρης Java OCR Tutorial](/ocr/el/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Cetak cantik JSON Python dengan cepat dan pelajari cara mengonversi JSON
   ke dict atau memuat string JSON Python untuk manipulasi data. Tutorial langkah demi
   langkah.
-draft: false
 keywords:
 - pretty print json python
 - convert json to dict
@@ -297,6 +297,6 @@ Anda akan melihat JSON yang pretty‑printed, tipe dictionary, setiap kata denga
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Menggunakan Aspose OCR untuk Hasil JSON dalam Pengenalan Gambar](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Cara menggunakan Aspose OCR untuk mendapatkan hasil JSON dalam pengenalan gambar](/ocr/spanish/net/text-recognition/get-result-as-json/)
-- [Cara menggunakan Aspose OCR untuk Hasil JSON dalam Pengenalan Gambar](/ocr/german/net/text-recognition/get-result-as-json/)
+- [Cara Menggunakan Aspose OCR untuk Hasil JSON dalam Pengenalan Gambar](/ocr/id/net/text-recognition/get-result-as-json/)
+- [Cara menggunakan Aspose OCR untuk mendapatkan hasil JSON dalam pengenalan gambar](/ocr/id/net/text-recognition/get-result-as-json/)
+- [Cara menggunakan Aspose OCR untuk Hasil JSON dalam Pengenalan Gambar](/ocr/id/net/text-recognition/get-result-as-json/)

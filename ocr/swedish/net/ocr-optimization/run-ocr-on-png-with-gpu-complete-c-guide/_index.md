@@ -41,7 +41,7 @@ Vi kommer också att gå igenom “hur” och “varför” bakom varje steg, s�
 
 I slutet av den här guiden kommer du att kunna **köra OCR på PNG**‑filer med GPU‑hastighet och tryggt kontrollera minnesavtrycket för dina OCR‑jobb.
 
-![Diagram som visar kör OCR på PNG med GPU‑acceleration](run-ocr-on-png-diagram.png "exempel på kör OCR på PNG")
+
 
 ## Förutsättningar
 

@@ -186,7 +186,7 @@ java -Dfile.encoding=UTF-8 -cp "libs/*" LanguageExample
 
 ## Визуальный обзор
 
-![Run OCR on image example diagram](ocr_flow.png "Run OCR on image example diagram")
+
 
 Диаграмма выше иллюстрирует поток: **run OCR on image → language configuration → auto detect language OCR (optional) → extract text from PNG**.
 

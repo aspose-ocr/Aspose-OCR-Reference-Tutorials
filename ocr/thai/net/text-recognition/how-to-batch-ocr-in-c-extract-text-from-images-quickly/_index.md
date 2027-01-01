@@ -37,7 +37,7 @@ url: /th/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-images-qui
 
 ไม่มีบริการภายนอก, ไม่มีไฟล์กำหนดค่าที่ซ่อนอยู่—เพียงโค้ด C# แท้ ๆ ที่คุณสามารถคอมไพล์และรันได้ทันที
 
-![Diagram illustrating how to batch ocr processing flow](/images/how-to-batch-ocr-flow.png "how to batch ocr flow diagram")
+
 
 ## ขั้นตอนที่ 1: ติดตั้ง Aspose.OCR และตั้งค่าโปรเจกต์
 

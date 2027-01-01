@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: Wie man Dateien in Python löscht und den Modell‑Cache schnell leert.
   Lernen Sie, Verzeichnisdateien in Python aufzulisten, Dateien nach Erweiterung zu
   filtern und Dateien in Python sicher zu löschen.
-draft: false
 keywords:
 - how to delete files
 - clear model cache

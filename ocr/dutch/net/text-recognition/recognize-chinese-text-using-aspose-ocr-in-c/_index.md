@@ -250,4 +250,4 @@ Happy coding, en als je tegen een probleem aanloopt, controleer dan dubbel of he
 
 --- 
 
-![Diagram dat OCR‑stroom toont om Chinese tekst te herkennen](ocr-flow.png)
+

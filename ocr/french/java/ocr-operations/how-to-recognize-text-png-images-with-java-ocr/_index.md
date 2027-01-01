@@ -130,7 +130,7 @@ Hello World
 
 Le programme fait exactement ce que le fragment original en quatre étapes décrivait, mais il ajoute la gestion des erreurs, la flexibilité en ligne de commande et des commentaires clairs qui expliquent chaque phase du pipeline **convert image to text**.
 
-![Pipeline OCR reconnaissant du texte PNG](/images/ocr-pipeline.png "Pipeline OCR qui reconnaît les fichiers PNG texte")
+
 
 *Texte alternatif :* *Diagramme d’un pipeline OCR Java qui reconnaît les fichiers PNG texte.*
 
@@ -203,6 +203,6 @@ Dans ce guide, vous avez appris à **recognize text PNG** des images en utilisan
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d’API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Apprenez à reconnaître du texte à partir d’images PNG en utilisant Aspose OCR en Java – Extraire le texte efficacement](/ocr/english/java/ocr-operations/how-to-recognize-text-from-png-images-using-aspose-ocr-in-ja/)
-- [OCR d’images par lots en Java – Extraire rapidement le texte des fichiers PNG](/ocr/english/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-- [Extraire du texte d’une image – convertir PNG en texte en Java](/ocr/english/java/ocr-basics/extract-text-from-image-convert-png-to-text-in-java/)
+- [Apprenez à reconnaître du texte à partir d’images PNG en utilisant Aspose OCR en Java – Extraire le texte efficacement](/ocr/fr/java/ocr-operations/how-to-recognize-text-from-png-images-using-aspose-ocr-in-ja/)
+- [OCR d’images par lots en Java – Extraire rapidement le texte des fichiers PNG](/ocr/fr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
+- [Extraire du texte d’une image – convertir PNG en texte en Java](/ocr/fr/java/ocr-basics/extract-text-from-image-convert-png-to-text-in-java/)

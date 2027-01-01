@@ -94,7 +94,7 @@ url: /th/python-java/general/preprocess-image-for-ocr-step-by-step-python-guide/
 
 ด้านล่างเป็นหัวใจของบทเรียน—การอธิบายโค้ดแบบขั้นตอน‑โดย‑ขั้นตอนที่คุณต้องใช้ แต่ละส่วนอธิบาย **ว่า** เรากำลังทำอะไร *และ* **ทำไม** เราถึงทำเช่นนั้น เพื่อให้คุณสามารถปรับแต่ง pipeline ได้ในภายหลังโดยไม่ต้องเดา
 
-![preprocess image for OCR example](ocr-preprocess.png){alt="เตรียมภาพสำหรับ OCR"}
+
 
 ### ขั้นตอน 1 – เริ่มต้น OCR Engine และโหลดภาพต้นฉบับของคุณ
 
@@ -244,5 +244,5 @@ A: Absolutely. The `ImagePreprocessor` is extensible—just call `add_filter` ag
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑โดย‑ขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโครงการของคุณเอง
 
-- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/th/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/th/net/ocr-optimization/)

@@ -235,6 +235,6 @@ Vyzkoušejte jej na vlastních snímcích poznámek, upravte předzpracování a
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Extrahovat text z obrázku pomocí Aspose OCR – krok za krokem](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Převést obrázek na text – provést OCR na obrázku z URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Jak extrahovat text z obrázku přípravou obdélníků v OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Extrahovat text z obrázku pomocí Aspose OCR – krok za krokem](/ocr/cs/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Převést obrázek na text – provést OCR na obrázku z URL](/ocr/cs/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Jak extrahovat text z obrázku přípravou obdélníků v OCR](/ocr/cs/net/ocr-optimization/prepare-rectangles/)

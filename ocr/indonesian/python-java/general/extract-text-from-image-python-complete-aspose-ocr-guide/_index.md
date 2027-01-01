@@ -209,6 +209,6 @@ Dari sini Anda dapat menjelajahi topik lanjutan seperti **image to text conversi
 
 Memiliki kasus penggunaan lain atau mengalami masalah? Tinggalkan komentar, bagikan pengalaman Anda, dan mari teruskan diskusinya. Selamat coding!  
 
-![Extract text from image python example](/images/extract-text-from-image-python.png "Screenshot showing OCR output – extract text from image python")
+
 
 ---

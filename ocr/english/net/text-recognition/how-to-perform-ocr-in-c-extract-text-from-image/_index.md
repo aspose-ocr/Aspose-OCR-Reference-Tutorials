@@ -243,4 +243,4 @@ Ready for the next challenge? Try swapping the language to English, feeding a PD
 
 Got questions or a tricky image that won’t cooperate? Drop a comment below, and let’s troubleshoot together. Happy coding!  
 
-![how to perform OCR example](images/ocr-example.png "how to perform OCR example")
+

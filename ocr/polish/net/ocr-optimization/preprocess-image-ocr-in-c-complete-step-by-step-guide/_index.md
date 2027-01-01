@@ -223,4 +223,4 @@ Wypróbuj to na kilku różnych zdjęciach, baw się promieniem filtru i obserwu
 
 Szczęśliwego kodowania i niech Twój OCR zawsze odczytuje czysto! 
 
-![przykład przetwarzania obrazu OCR](/images/preprocess-image-ocr.png "przetwarzanie obrazu OCR – przed i po przetworzeniu")
+

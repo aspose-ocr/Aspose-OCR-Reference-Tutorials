@@ -274,6 +274,6 @@ Har du frågor om att hantera färgade bakgrunder eller flerspråkiga dokument? 
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Extrahera text från bild med Aspose OCR – Steg‑för‑steg‑guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Hur man OCR‑ar bildtext med språk med hjälp av Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Hur man extraherar text från bild från URL med Aspose.OCR för Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Extrahera text från bild med Aspose OCR – Steg‑för‑steg‑guide](/ocr/sv/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Hur man OCR‑ar bildtext med språk med hjälp av Aspose.OCR](/ocr/sv/java/ocr-operations/perform-ocr-language-selection/)
+- [Hur man extraherar text från bild från URL med Aspose.OCR för Java](/ocr/sv/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

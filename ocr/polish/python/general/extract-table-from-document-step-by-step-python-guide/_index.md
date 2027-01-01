@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-01-02
 description: Wyodrębnij tabelę z dokumentu przy użyciu Pythona. Dowiedz się, jak odczytywać
   tabele z PDF i iterować wiersze tabeli przy użyciu czystego, wielokrotnego rozwiązania.
-draft: false
 keywords:
 - extract table from document
 - how to read tables from pdf

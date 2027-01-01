@@ -41,7 +41,7 @@ Provedeme vás kompletním, připraveným k spuštění příkladem v C#, vysv�
 
 ---
 
-![Diagram zobrazující tok extrahování textu z obrázku pomocí Aspose OCR GPU enginu](extract-text-from-image-aspose-ocr-gpu.png "extrahování textu z obrázku pomocí Aspose OCR GPU")
+
 
 ## Krok 1: Inicializace Aspose OCR engine pro GPU zpracování
 

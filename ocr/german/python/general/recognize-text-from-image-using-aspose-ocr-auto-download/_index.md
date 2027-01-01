@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Erkennen Sie Text aus Bildern mit Aspose OCR und erfahren Sie, wie Sie
   das KI‑Modell automatisch herunterladen können, um eine nahtlose OCR‑Verbesserung
   zu erzielen.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -101,5 +101,5 @@ Hier passiert die Magie. Durch das Umschalten einiger Eigenschaften weisen Sie A
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Text aus einem Bild‑URL mit Aspose.OCR für Java extrahiert](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [Wie man Bildtext mit Sprache mittels Aspose.OCR OCR‑t](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Wie man Text aus einem Bild‑URL mit Aspose.OCR für Java extrahiert](/ocr/de/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Wie man Bildtext mit Sprache mittels Aspose.OCR OCR‑t](/ocr/de/java/ocr-operations/perform-ocr-language-selection/)

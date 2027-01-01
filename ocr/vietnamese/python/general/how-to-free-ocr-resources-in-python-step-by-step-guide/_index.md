@@ -253,4 +253,4 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử thay thế mô hình Aspose
 
 Có câu hỏi hoặc mẹo thông minh của bạn? Để lại bình luận, chia sẻ kinh nghiệm, và hãy cùng duy trì cộng đồng OCR sôi động. Chúc lập trình vui vẻ! 
 
-![Diagram showing how to free ocr resources after processing](image.png)
+

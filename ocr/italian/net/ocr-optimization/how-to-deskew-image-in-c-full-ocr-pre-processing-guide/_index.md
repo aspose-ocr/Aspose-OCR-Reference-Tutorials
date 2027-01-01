@@ -49,7 +49,7 @@ dotnet add package Aspose.OCR
 
 ---
 
-![Esempio di correzione dell'inclinazione di un'immagine](/images/deskew-example.png "correzione dell'inclinazione di un'immagine")
+
 
 *Testo alternativo: correzione dell'inclinazione di un'immagine – prima e dopo l'elaborazione*
 

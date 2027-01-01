@@ -38,7 +38,7 @@ Recorreremos todo lo que necesitas: desde seleccionar el dispositivo GPU adecuad
 
 > **Prerequisitos** – .NET 6+ (o .NET Core 3.1+), Visual Studio 2022 (o cualquier IDE), una GPU NVIDIA con soporte CUDA, y una licencia de Aspose.OCR para .NET. Si aún no tienes una licencia, puedes solicitar una clave temporal gratuita a Aspose.
 
-![remove background ocr example](remove-background-ocr.png "remove background ocr"){: .align-center alt="remove background ocr"}
+
 
 ## Paso 1: Remove Background OCR – Inicializar el motor GPU
 

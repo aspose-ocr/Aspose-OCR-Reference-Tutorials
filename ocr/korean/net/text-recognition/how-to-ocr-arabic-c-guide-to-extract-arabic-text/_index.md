@@ -193,4 +193,4 @@ OCR 정확도는 150 dpi 이하에서 급격히 떨어집니다. Aspose에 전
 
 문제가 발생하거나 공유하고 싶은 멋진 최적화가 있다면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!  
 
-![how to ocr arabic example](arabic-ocr-example.png){alt="아랍어 OCR 예시"}
+

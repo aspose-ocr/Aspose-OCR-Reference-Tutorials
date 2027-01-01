@@ -228,6 +228,6 @@ A continuación, prueba cambiar el idioma inglés por otra localidad, experiment
 
 ## Tutoriales Relacionados
 
-- [Extraer texto de imagen C# con selección de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Cómo extraer texto de imagen preparando rectángulos en OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Extraer texto de imagen – Reconocer línea con Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
+- [Extraer texto de imagen C# con selección de idioma usando Aspose.OCR](/ocr/es/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Cómo extraer texto de imagen preparando rectángulos en OCR](/ocr/es/net/ocr-optimization/prepare-rectangles/)
+- [Extraer texto de imagen – Reconocer línea con Aspose.OCR](/ocr/es/net/image-and-drawing-recognition/recognize-line/)

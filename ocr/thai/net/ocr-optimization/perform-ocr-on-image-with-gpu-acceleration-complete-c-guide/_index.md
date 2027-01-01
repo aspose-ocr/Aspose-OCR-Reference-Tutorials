@@ -119,7 +119,7 @@ Recognized 12457 characters in 312 ms
 
 สังเกตว่าระยะเวลาการประมวลผลอยู่ในระดับไม่กี่ร้อยมิลลิวินาทีสำหรับ TIFF ขนาดหลายเมกะไบต์—ซึ่งเป็นความเร็วที่คุณคาดหวังเมื่อ **use GPU OCR**.
 
-![perform OCR on image example](/images/perform-ocr-on-image.png "Screenshot showing console output after performing OCR on image")
+
 
 *ภาพหน้าจอด้านบนแสดงผลลัพธ์ของคอนโซลหลังจากทำ OCR บนภาพด้วยการเร่งความเร็ว GPU*
 

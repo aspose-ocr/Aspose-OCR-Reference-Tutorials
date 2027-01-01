@@ -60,7 +60,7 @@ url: /ru/net/text-recognition/recognize-text-from-image-in-c-a-complete-ocr-exam
 
 ---
 
-![Диаграмма, иллюстрирующая процесс распознавания текста с изображения с помощью Aspose OCR в C#](/images/ocr-workflow.png "диаграмма процесса распознавания текста с изображения")
+
 
 ## Шаг 1: Установите пакет Aspose.OCR NuGet
 
@@ -209,6 +209,6 @@ A: Сначала преобразуйте страницу PDF в изобра�
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом гайде. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/ru/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [recognize text image with Aspose OCR for multiple languages](/ocr/ru/net/ocr-settings/working-with-different-languages/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/ru/net/text-recognition/get-recognition-result/)

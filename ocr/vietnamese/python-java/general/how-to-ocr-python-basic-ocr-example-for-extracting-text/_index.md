@@ -181,4 +181,4 @@ Hãy thoải mái thử nghiệm — thay đổi backend OCR, tinh chỉnh tiề
 
 Có câu hỏi về các trường hợp đặc biệt, gói ngôn ngữ, hay tối ưu hiệu năng? Để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ! 
 
-![how to ocr python example](/images/ocr-python-example.png "Screenshot of how to ocr python script output")
+

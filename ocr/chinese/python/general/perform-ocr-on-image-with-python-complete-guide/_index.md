@@ -41,7 +41,7 @@ url: /zh/python/general/perform-ocr-on-image-with-python-complete-guide/
 
 ---
 
-![perform OCR on image example](image.png "Example of performing OCR on image with Aspose OCR and an LLM post‑processor")
+
 
 *图片替代文字：“perform OCR on image – Aspose OCR 输出前后对比（AI 清理后）”*
 

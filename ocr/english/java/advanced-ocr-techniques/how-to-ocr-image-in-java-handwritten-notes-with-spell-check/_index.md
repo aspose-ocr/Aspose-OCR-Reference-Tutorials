@@ -317,7 +317,7 @@ Got questions about a particular edge case, or want to share how you integrated 
 
 ---
 
-![how to OCR image example](/images/ocr-handwritten-example.png "how to OCR image of handwritten notes")
+
 
 **Last Updated:** 2026-09-28  
 **Tested With:** Aspose OCR for Java 24.11  

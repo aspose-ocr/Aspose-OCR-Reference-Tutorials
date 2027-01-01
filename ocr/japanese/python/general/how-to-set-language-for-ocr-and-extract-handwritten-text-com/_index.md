@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: OCRエンジンで言語を設定し、画像から手書き文字を抽出する方法 – 画像をテキストに変換するステップバイステップチュートリアル
-draft: false
 keywords:
 - how to set language
 - extract handwritten text
@@ -58,7 +58,7 @@ ocr_engine.recognize_handwritten = True
 
 > **プロのコツ:** 複数言語の文書を処理する場合は、言語ごとにエンジンをインスタンス化するか、呼び出し前に `ocr_engine.language` を動的に切り替えてください。未使用の文字セットをロードし続けるオーバーヘッドを防げます。
 
-![OCR エンジン設定画面のスクリーンショット – 言語設定方法](/images/ocr-set-language.png "OCR エンジンで言語を設定する方法")
+
 
 *画像代替テキスト: 「OCR エンジン設定画面で言語を設定する方法」*
 

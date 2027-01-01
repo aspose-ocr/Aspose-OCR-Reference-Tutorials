@@ -158,7 +158,7 @@ License validation failed: License file not found at /path/to/Aspose.OCR.Java.li
 
 ## ملخص بصري
 
-![كيفية تعيين الترخيص في Aspose OCR مثال](/images/aspose-ocr-license.png "how to set license in Aspose OCR example")
+
 
 *تُظهر لقطة الشاشة أن السكريبت يطبع “License OK” بعد تفعيل ناجح.*
 

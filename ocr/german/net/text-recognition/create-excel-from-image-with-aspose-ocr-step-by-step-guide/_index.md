@@ -236,6 +236,6 @@ Bereit für die nächste Herausforderung? Versuchen Sie, diesen Workflow mit ein
 
 ---
 
-![Beispiel für Excel aus Bild erstellen](image.png "Excel aus Bild erstellen - Aspose OCR Ausgabe")
+
 
 *Bildunterschrift: Die erzeugte Excel‑Datei spiegelt die im PNG erfasste Originaltabelle wider.*

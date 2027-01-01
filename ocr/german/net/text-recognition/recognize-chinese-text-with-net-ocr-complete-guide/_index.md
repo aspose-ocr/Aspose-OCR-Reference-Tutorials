@@ -227,6 +227,6 @@ Probieren Sie es aus, passen Sie die Bildvorverarbeitung an und lassen Sie die O
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Erkennen von Textbildern mit Aspose OCR für mehrere Sprachen](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Text aus Bild extrahieren – OCR‑Optimierung mit Aspose.OCR für .NET](/ocr/english/net/ocr-optimization/)
-- [Text aus Bild extrahieren – Zeile erkennen mit Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
+- [Erkennen von Textbildern mit Aspose OCR für mehrere Sprachen](/ocr/de/net/ocr-settings/working-with-different-languages/)
+- [Text aus Bild extrahieren – OCR‑Optimierung mit Aspose.OCR für .NET](/ocr/de/net/ocr-optimization/)
+- [Text aus Bild extrahieren – Zeile erkennen mit Aspose.OCR](/ocr/de/net/image-and-drawing-recognition/recognize-line/)

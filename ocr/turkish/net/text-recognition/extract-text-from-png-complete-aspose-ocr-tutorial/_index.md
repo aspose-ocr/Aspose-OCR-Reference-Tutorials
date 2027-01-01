@@ -211,4 +211,4 @@ Bir sonraki adıma hazır mısınız? PNG'yi taranmış bir makbuzla değiştiri
 
 Kodlamaktan keyif alın ve OCR'niz her zaman kusursuz olsun! 
 
-![Extract text from png example](/images/extract-text-from-png.png "extract text from png – Aspose OCR demo")
+

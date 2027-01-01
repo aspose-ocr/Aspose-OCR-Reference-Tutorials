@@ -200,7 +200,7 @@ for page, result in zip(tiff_image.pages, page_results):
     page.show()   # Opens the annotated page
 ```
 
-![Πώς να χρησιμοποιήσετε OCR σε Python – Επικάλυψη OCR σε σελίδα TIFF](ocr_overlay_example.png)
+
 
 *Κείμενο alt:* Πώς να χρησιμοποιήσετε OCR σε Python – οπτική επικάλυψη του αναγνωρισμένου κειμένου σε σελίδα TIFF.
 
@@ -238,6 +238,6 @@ for page, result in zip(tiff_image.pages, page_results):
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Εξαγωγή Κειμένου από Εικόνα με Aspose OCR – Οδηγός Βήμα‑Βήμα](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Πώς να εξάγετε κείμενο από tiff με Aspose.OCR για Java](/ocr/english/java/ocr-operations/recognize-tiff/)
-- [Πώς να Εκτελέσετε Εξαγωγή Κειμένου από Εικόνα από Ροή Χρησιμοποιώντας Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Εξαγωγή Κειμένου από Εικόνα με Aspose OCR – Οδηγός Βήμα‑Βήμα](/ocr/el/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Πώς να εξάγετε κείμενο από tiff με Aspose.OCR για Java](/ocr/el/java/ocr-operations/recognize-tiff/)
+- [Πώς να Εκτελέσετε Εξαγωγή Κειμένου από Εικόνα από Ροή Χρησιμοποιώντας Aspose OCR](/ocr/el/net/image-and-drawing-recognition/recognize-image-from-stream/)

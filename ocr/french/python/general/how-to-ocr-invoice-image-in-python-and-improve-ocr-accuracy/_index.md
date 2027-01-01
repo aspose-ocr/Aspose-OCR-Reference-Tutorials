@@ -233,5 +233,5 @@ Bon codage, et profitez de l’amélioration de la fiabilité du traitement des 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [How to recognize text from image python with Aspose OCR](/ocr/english/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/)
-- [Free AI Resources: How to Extract Text from an Image with an OCR Engine in](/ocr/english/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/)
+- [How to recognize text from image python with Aspose OCR](/ocr/fr/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/)
+- Free AI Resources: How to Extract Text from an Image with an OCR Engine in

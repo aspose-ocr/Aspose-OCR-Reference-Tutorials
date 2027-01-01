@@ -212,12 +212,12 @@ Sonraki adımlar? Dili İspanyolcaya (`ocr.Language.Spanish`) değiştirin veya 
 
 Sorularınız mı var ya da tuhaf bir PDF ile mi karşılaştınız? Yorum bırakın, iyi kodlamalar!  
 
-![How to extract PDF using OCR in Python](image.png "How to extract PDF using OCR in Python")
+
 
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [PDF Metnini Tanıma – Aspose.OCR ile Java için OCR İşlemleri](/ocr/english/java/ocr-operations/)
-- [Aspose.OCR kullanarak C# ile görüntü metni çıkarma ve dil seçimi](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/tr/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [PDF Metnini Tanıma – Aspose.OCR ile Java için OCR İşlemleri](/ocr/tr/java/ocr-operations/)
+- [Aspose.OCR kullanarak C# ile görüntü metni çıkarma ve dil seçimi](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)

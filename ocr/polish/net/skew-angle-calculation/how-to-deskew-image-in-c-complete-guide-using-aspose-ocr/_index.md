@@ -39,7 +39,7 @@ W tym samouczku przeprowadzimy Cię przez cały proces: od instalacji biblioteki
 
 Nie są wymagane żadne inne zewnętrzne narzędzia. Biblioteka obsługuje wyprostowywanie, OCR i nawet wykrywanie języka wewnętrznie.
 
-![how to deskew image example](/images/deskew-example.png "how to deskew image using Aspose OCR")
+
 
 ## Krok 1: Przygotowanie projektu i instalacja Aspose.OCR
 

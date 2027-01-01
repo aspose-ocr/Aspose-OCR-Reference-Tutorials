@@ -193,4 +193,4 @@ Prêt pour l’étape suivante ? Essayez de remplacer le rectangle ROI pour vo
 
 Vous avez d’autres questions sur l’OCR, le prétraitement d’image ou l’intégration Java ? Laissez un commentaire, et bon codage !
 
-![Exemple d'utilisation de l'OCR](/images/ocr-demo.png "how to use OCR – Exemple Java montrant le prétraitement et le résultat")
+

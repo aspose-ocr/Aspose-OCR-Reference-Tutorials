@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Tanulja meg, hogyan ismerjen fel szöveges képet Python OCR segítségével,
   hogyan extraháljon szöveges PNG fájlokat, és hogyan nyomtassa ki a felismert szöveget
   robusztus hiba kezeléssel.
-draft: false
 keywords:
 - recognize text image
 - extract text png
@@ -242,5 +242,5 @@ Próbáld ki a saját képernyőképeiddel, kísérletezz a kép előfeldolgozá
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Kép szövegkivonás végrehajtása streamből Aspose OCR használatával](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Kép konvertálása szöveggé – OCR végrehajtása URL‑ről származó képen](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Kép szövegkivonás végrehajtása streamből Aspose OCR használatával](/ocr/hu/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Kép konvertálása szöveggé – OCR végrehajtása URL‑ről származó képen](/ocr/hu/net/ocr-optimization/perform-ocr-on-image-from-url/)

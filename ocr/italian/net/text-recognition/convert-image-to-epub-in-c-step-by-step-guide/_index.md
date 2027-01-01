@@ -40,7 +40,7 @@ Ti guideremo passo passo—dallcaricamento dell’immagine, all’esecuzione di 
 
 Consiglio: entrambe le librerie Aspose richiedono una licenza per l'uso in produzione, ma includono una prova gratuita di 30 giorni perfetta per l'apprendimento.
 
-![diagramma del flusso di conversione immagine in epub](image.png "diagramma del flusso di conversione immagine in epub")
+
 
 ## Passo 1 – Converti immagine in ePub: carica e OCR il JPG
 

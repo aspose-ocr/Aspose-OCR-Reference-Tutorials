@@ -254,6 +254,6 @@ Heb je een lastig beeld dat nog steeds niet meewerkt? Laat een reactie achter of
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe AspOCR te gebruiken: OCR‑filters voor afbeelding pre‑processen voor .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Hoe tekst uit afbeelding te extraheren door rechthoeken voor te bereiden in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Afbeeldingstekst extraheren in C# met taalkeuze via Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Hoe AspOCR te gebruiken: OCR‑filters voor afbeelding pre‑processen voor .NET](/ocr/nl/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Hoe tekst uit afbeelding te extraheren door rechthoeken voor te bereiden in OCR](/ocr/nl/net/ocr-optimization/prepare-rectangles/)
+- [Afbeeldingstekst extraheren in C# met taalkeuze via Aspose.OCR](/ocr/nl/net/ocr-configuration/ocr-operation-with-language-selection/)

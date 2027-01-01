@@ -35,7 +35,7 @@ url: /zh-hant/net/text-recognition/c-ocr-tutorial-extract-text-from-jpg-images/
 
 就是這樣。沒有繁重的相依性，沒有外部服務，絕對沒有神祕的設定檔。
 
-![c# OCR tutorial diagram](ocr-diagram.png "c# OCR tutorial diagram")
+
 
 ## 步驟 1：安裝 OCR 套件
 

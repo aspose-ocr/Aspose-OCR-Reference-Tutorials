@@ -93,7 +93,7 @@ Anda memerlukan mesin yang mendukung GPU, pustaka Aspose OCR untuk Java, dan lin
 
 > **Tip pro:** Pada laptop dengan grafis terintegrasi dan terpisah, paksa JVM menggunakan GPU terpisah melalui panel kontrol driver; jika tidak, pustaka secara diam-diam kembali ke CPU.
 
-![contoh cara mengaktifkan gpu](image.png "contoh cara mengaktifkan gpu")
+
 [contoh cara mengaktifkan gpu](image.png "contoh cara mengaktifkan gpu")
 
 *Teks alternatif: contoh cara mengaktifkan gpu menampilkan potongan kode Java.*

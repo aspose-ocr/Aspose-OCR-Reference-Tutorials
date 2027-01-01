@@ -247,12 +247,12 @@ python ocr_pdf.py > extracted_text.txt
 
 هل لديك أسئلة حول التعامل مع ملفات PDF المشفرة أو التكامل مع التخزين السحابي؟ اترك تعليقًا أدناه—برمجة سعيدة! 
 
-![مخطط يوضح سير عمل OCR للـ PDF – كيفية التعرف الضوئي على PDF، تحميل PDF من تدفق، التعرف على الصفحات، واستخراج النص](ocr-pdf-workflow.png "مخطط سير عمل كيفية التعرف الضوئي على PDF")
+
 
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [كيفية التعرف الضوئي على PDF في .NET باستخدام Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [كيفية استخراج النص من صورة باستخدام Aspose.OCR لـ .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [كيفية استخراج النص من أرشيفات ZIP باستخدام Aspose.OCR لـ .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [كيفية التعرف الضوئي على PDF في .NET باستخدام Aspose.OCR](/ocr/ar/net/text-recognition/recognize-pdf/)
+- [كيفية استخراج النص من صورة باستخدام Aspose.OCR لـ .NET](/ocr/ar/net/text-recognition/get-recognition-result/)
+- [كيفية استخراج النص من أرشيفات ZIP باستخدام Aspose.OCR لـ .NET](/ocr/ar/net/ocr-configuration/ocr-operation-with-archive/)

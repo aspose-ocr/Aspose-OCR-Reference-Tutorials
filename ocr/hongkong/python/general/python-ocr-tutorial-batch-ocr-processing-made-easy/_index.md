@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-05-03
 description: Python OCR 教學，示範如何載入 PNG 圖像檔案、辨識圖像文字，並提供免費 AI 資源以進行批量 OCR 處理。
-draft: false
 keywords:
 - python ocr tutorial
 - batch ocr processing

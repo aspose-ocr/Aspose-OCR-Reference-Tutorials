@@ -308,7 +308,7 @@ public static string PreprocessAndRecognize(string imagePath, double threshold =
 
 ## Визуальный обзор (изображение)
 
-![Диаграмма, показывающая конвейер предобработки изображения для OCR: вход → бинарный порог → подавление шума → OCR‑движок → выходной текст](preprocess-ocr-pipeline.png "конвейер предобработки изображения для OCR")
+
 
 *Alt text:* *Иллюстрация конвейера предобработки изображения для OCR*
 
@@ -333,6 +333,6 @@ public static string PreprocessAndRecognize(string imagePath, double threshold =
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/ru/net/ocr-optimization/preprocessing-filters-for-image/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/ru/net/ocr-settings/set-threshold-value/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/ru/net/text-recognition/get-recognition-result/)

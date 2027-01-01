@@ -78,7 +78,7 @@ Aspose OCR은 **70개 이상의 언어**를 지원하며, 타밀어를 포함하
 
 이 항목 중 익숙하지 않은 것이 있다면 아래 섹션에서 간단히 설명합니다.
 
-![image to text tutorial example](image-to-text.png)
+
 
 *Alt text: “Aspose OCR Java 코드를 보여주는 이미지‑텍스트 튜토리얼”*
 

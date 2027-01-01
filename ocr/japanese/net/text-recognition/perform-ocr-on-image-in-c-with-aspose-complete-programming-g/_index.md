@@ -243,6 +243,6 @@ C# と Aspose OCR を用いて **画像に OCR を実行** し、エンジンを
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれているので、API の追加機能をマスターしたり、別の実装アプローチを探求したりする際に役立ちます。
 
-- [Aspose OCR で JSON 結果を取得する方法](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Aspose.OCR for .NET で画像からテキストを抽出する方法](/ocr/english/net/text-recognition/get-recognition-result/)
-- [画像を URL から取得して OCR を実行する](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Aspose OCR で JSON 結果を取得する方法](/ocr/ja/net/text-recognition/get-result-as-json/)
+- [Aspose.OCR for .NET で画像からテキストを抽出する方法](/ocr/ja/net/text-recognition/get-recognition-result/)
+- [画像を URL から取得して OCR を実行する](/ocr/ja/net/ocr-optimization/perform-ocr-on-image-from-url/)

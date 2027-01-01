@@ -241,6 +241,6 @@ using (OcrEngine engine = new OcrEngine())
 
 ## 接下來你應該學什麼？
 
-- [使用 Aspose.OCR 進行語言選擇的 C# 圖像文字提取](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [使用 Aspose OCR 辨識多語言圖像文字](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [從圖像提取文字 – 使用 Aspose.OCR 於 .NET 的 OCR 最佳化](/ocr/english/net/ocr-optimization/)
+- [使用 Aspose.OCR 進行語言選擇的 C# 圖像文字提取](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [使用 Aspose OCR 辨識多語言圖像文字](/ocr/zh-hant/net/ocr-settings/working-with-different-languages/)
+- [從圖像提取文字 – 使用 Aspose.OCR 於 .NET 的 OCR 最佳化](/ocr/zh-hant/net/ocr-optimization/)

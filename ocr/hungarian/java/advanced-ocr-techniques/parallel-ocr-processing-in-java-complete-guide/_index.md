@@ -214,6 +214,6 @@ Van kérdésed, vagy szeretnéd megosztani a saját teljesítménytrükkjeidet? 
 
 ## Kapcsolódó oktatóanyagok
 
-- [szöveg felismerése képen Aspose OCR-rel – Teljes Java OCR oktató](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Szövegkép kinyerése – OCR alapok Aspose.OCR for Java-val](/ocr/english/java/ocr-basics/)
-- [Kép konvertálása szöveggé Java-ban Aspose.OCR BufferedImage használatával](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [szöveg felismerése képen Aspose OCR-rel – Teljes Java OCR oktató](/ocr/hu/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Szövegkép kinyerése – OCR alapok Aspose.OCR for Java-val](/ocr/hu/java/ocr-basics/)
+- [Kép konvertálása szöveggé Java-ban Aspose.OCR BufferedImage használatával](/ocr/hu/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

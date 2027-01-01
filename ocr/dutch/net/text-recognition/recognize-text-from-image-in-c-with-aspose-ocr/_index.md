@@ -190,7 +190,7 @@ foreach (var path in images)
 
 Al deze uitbreidingen volgen nog steeds hetzelfde kernpatroon: laad een licentie, maak een engine, voer een afbeelding in, en lees de tekst.
 
-![Schermafbeelding van console die herkende tekst uit afbeelding toont](/images/ocr-result.png "schermafbeelding van resultaat van tekstherkenning uit afbeelding")
+
 
 ## Conclusie  
 

@@ -177,6 +177,6 @@ Bạn có thể tự do điều chỉnh mã cho trường hợp sử dụng cụ
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Sử dụng Windows.Media.Ocr để nhận dạng hình ảnh văn bản trong C# – Hướng dẫn OCR đầy đủ](/ocr/english/net/text-recognition/recognize-text-image-in-c-full-ocr-guide/)
-- [Cách sử dụng OCR trong C# – Trích xuất văn bản từ ảnh một cách bất đồng bộ](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-asynchronously/)
-- [Cách sử dụng OCR trong C# – Trích xuất văn bản từ ảnh với Aspose OCR](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-with-aspose-ocr/)
+- [Sử dụng Windows.Media.Ocr để nhận dạng hình ảnh văn bản trong C# – Hướng dẫn OCR đầy đủ](/ocr/vi/net/text-recognition/recognize-text-image-in-c-full-ocr-guide/)
+- [Cách sử dụng OCR trong C# – Trích xuất văn bản từ ảnh một cách bất đồng bộ](/ocr/vi/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-asynchronously/)
+- [Cách sử dụng OCR trong C# – Trích xuất văn bản từ ảnh với Aspose OCR](/ocr/vi/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-with-aspose-ocr/)

@@ -226,5 +226,5 @@ Odtud můžete zkoumat:
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto návodu. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak rozpoznat text z obrázku v Pythonu s Aspose OCR](/ocr/english/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/)
-- [Free AI Resources: Jak extrahovat text z obrázku pomocí OCR engine v](/ocr/english/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/)
+- [Jak rozpoznat text z obrázku v Pythonu s Aspose OCR](/ocr/cs/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/)
+- Free AI Resources: Jak extrahovat text z obrázku pomocí OCR engine v

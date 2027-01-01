@@ -203,6 +203,6 @@ searchable.save("YOUR_DIRECTORY/searchable-from-pdf.pdf");
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在项目中进一步掌握 API 功能并探索替代实现方式。每个资源都提供完整的可运行代码示例和逐步解释。
 
-- [识别 PDF 文本 – 使用 Aspose.OCR for Java 的 OCR 操作](/ocr/english/java/ocr-operations/)
-- [在 Aspose.OCR for Java 中 OCR 识别 PDF 文档](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [将图像转换为 PDF C# – 保存多页 OCR 结果](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
+- [识别 PDF 文本 – 使用 Aspose.OCR for Java 的 OCR 操作](/ocr/zh/java/ocr-operations/)
+- [在 Aspose.OCR for Java 中 OCR 识别 PDF 文档](/ocr/zh/java/ocr-operations/recognize-pdf/)
+- [将图像转换为 PDF C# – 保存多页 OCR 结果](/ocr/zh/net/ocr-optimization/save-multipage-result-as-document/)

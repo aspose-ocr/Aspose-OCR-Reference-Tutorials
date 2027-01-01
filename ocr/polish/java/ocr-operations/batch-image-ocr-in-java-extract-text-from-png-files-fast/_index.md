@@ -220,4 +220,4 @@ Gotowy na kolejny krok? Spróbuj zamienić język na francuski, eksperymentuj z 
 
 Szczęśliwego kodowania i niech Twoje wyodrębnianie tekstu będzie szybkie i precyzyjne! 
 
-![Diagram przedstawiający równoległych pracowników OCR obsługujących wiele plików PNG](/images/batch-ocr-diagram.png){: .center alt="Diagram przetwarzania batch image OCR"}
+

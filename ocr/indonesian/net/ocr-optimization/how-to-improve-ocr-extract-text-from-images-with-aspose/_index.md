@@ -192,4 +192,4 @@ Silakan tinggalkan komentar jika Anda mengalami kendala, atau bagikan trik Anda 
 
 ---  
 
-![contoh cara meningkatkan OCR](/images/aspose-ocr-example.png "cara meningkatkan OCR – sebelum dan sesudah penerapan filter")
+

@@ -210,5 +210,5 @@ finally:
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่ใกล้เคียงและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑โดย‑ขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [How to perform OCR on image using Aspose OCR and AI post‑processor in Python](/ocr/english/python/general/how-to-perform-ocr-on-image-using-aspose-ocr-and-ai-post-pro/)
-- [How to Set Language in Aspose OCR with Python – Full Guide](/ocr/english/python-java/general/how-to-set-language-in-aspose-ocr-with-python-full-guide/)
+- [How to perform OCR on image using Aspose OCR and AI post‑processor in Python](/ocr/th/python/general/how-to-perform-ocr-on-image-using-aspose-ocr-and-ai-post-pro/)
+- [How to Set Language in Aspose OCR with Python – Full Guide](/ocr/th/python-java/general/how-to-set-language-in-aspose-ocr-with-python-full-guide/)

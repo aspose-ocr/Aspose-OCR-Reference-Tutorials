@@ -71,7 +71,7 @@ url: /hi/net/text-recognition/extract-text-from-png-with-aspose-ocr-complete-c-g
 
 ---
 
-![OCR वर्कफ़्लो का चित्र – PNG से टेक्स्ट निकालना](/images/ocr-workflow.png "एक चित्र जो दिखाता है कि कैसे PNG इमेज को प्रोसेस किया जाता है और Aspose OCR का उपयोग करके टेक्स्ट में परिवर्तित किया जाता है")
+
 
 *Image alt text: “Aspose OCR का उपयोग करके C# में PNG से टेक्स्ट निकालने की प्रक्रिया दिखाने वाला चित्र।”*
 
@@ -237,6 +237,6 @@ Console.WriteLine("Text saved to extracted_text.txt");
 
 निम्नलिखित ट्यूटोरियल्स उन संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में निपुण बनने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर करने में मदद करती हैं।
 
-- [Aspose.OCR का उपयोग करके भाषा चयन के साथ C# में इमेज टेक्स्ट निकालें](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [OCR में रेक्टेंगल तैयार करके इमेज से टेक्स्ट निकालने का तरीका](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [इमेज को टेक्स्ट में बदलें – URL से इमेज पर OCR करें](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Aspose.OCR का उपयोग करके भाषा चयन के साथ C# में इमेज टेक्स्ट निकालें](/ocr/hi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [OCR में रेक्टेंगल तैयार करके इमेज से टेक्स्ट निकालने का तरीका](/ocr/hi/net/ocr-optimization/prepare-rectangles/)
+- [इमेज को टेक्स्ट में बदलें – URL से इमेज पर OCR करें](/ocr/hi/net/ocr-optimization/perform-ocr-on-image-from-url/)

@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: 使用 Python OCR 引擎辨識圖片中的文字。學習如何設定 OCR 引擎（Python），並在數分鐘內透過雲端處理從圖片提取文字。
-draft: false
 keywords:
 - recognize text from image
 - extract text from image
@@ -256,5 +256,5 @@ python ocr_demo.py
 
 以下教學與本篇內容密切相關，能進一步擴充你的技巧。每篇都提供完整可執行的程式碼範例與逐步說明，協助你在專案中探索更多 API 功能與不同實作方式。
 
-- [從圖像提取文字 – 使用 Aspose.OCR 辨識行](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-- [透過 OCR 事先劃定矩形來提取文字](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [從圖像提取文字 – 使用 Aspose.OCR 辨識行](/ocr/zh-hant/net/image-and-drawing-recognition/recognize-line/)
+- [透過 OCR 事先劃定矩形來提取文字](/ocr/zh-hant/net/ocr-optimization/prepare-rectangles/)

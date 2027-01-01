@@ -236,7 +236,7 @@ System.IO.File.WriteAllText("receipt.json", ocrResult.Json);
 
 ## ملخص بصري
 
-![مثال تحويل الصورة إلى JSON](convert-image-to-json.png "مثال تحويل الصورة إلى JSON")
+
 
 *تظهر لقطة الشاشة مخرجات الكونسول لسلسلة JSON بعد تشغيل النموذج.*
 

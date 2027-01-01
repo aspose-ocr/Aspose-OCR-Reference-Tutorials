@@ -235,7 +235,7 @@ System.IO.File.WriteAllText("receipt.json", ocrResult.Json);
 
 ## दृश्य सारांश
 
-![इमेज को JSON में बदलने का उदाहरण](convert-image-to-json.png "इमेज को JSON में बदलने का उदाहरण")
+
 
 *स्क्रीनशॉट में डेमो चलाने के बाद कंसोल आउटपुट में JSON पेलोड दिखाया गया है।*
 

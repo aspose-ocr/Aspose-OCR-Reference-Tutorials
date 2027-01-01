@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: التعرف على النص من الصورة باستخدام محرك OCR بلغة Java. تعلّم كيفية استخراج
   النص من الصورة، تحسين دقة OCR، ومعالجة الصورة مسبقًا للـ OCR على ملفات PNG.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -217,6 +217,6 @@ try (Stream<Path> files = Files.list(dir)) {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [كيفية إجراء OCR لنص الصورة مع اللغة باستخدام Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [استخراج النص من صورة Java باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [صورة إلى نص Java: تحويل الصورة إلى نص باستخدام Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [كيفية إجراء OCR لنص الصورة مع اللغة باستخدام Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-language-selection/)
+- [استخراج النص من صورة Java باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [صورة إلى نص Java: تحويل الصورة إلى نص باستخدام Aspose.OCR](/ocr/ar/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

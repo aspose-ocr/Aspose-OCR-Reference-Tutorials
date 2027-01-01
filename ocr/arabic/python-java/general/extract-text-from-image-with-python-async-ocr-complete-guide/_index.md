@@ -39,7 +39,7 @@ url: /ar/python-java/general/extract-text-from-image-with-python-async-ocr-compl
 
 > **المتطلبات المسبقة**: Python 3.8+ وملف ترخيص Aspose OCR Cloud (`Aspose.OCR.Java.lic`). لا توجد حزم طرف ثالث أخرى مطلوبة.
 
-![extract text from image workflow](workflow.png){: .align-center alt="مخطط استخراج النص من الصورة"}
+
 
 ## استخراج النص من الصورة – نظرة عامة على OCR غير المتزامن
 

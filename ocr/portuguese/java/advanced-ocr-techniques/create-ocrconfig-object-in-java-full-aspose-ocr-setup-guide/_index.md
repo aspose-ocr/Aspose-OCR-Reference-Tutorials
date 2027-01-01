@@ -198,12 +198,12 @@ Tem mais perguntas? Deixe um comentário, experimente limites diferentes e feliz
 
 ---
 
-![Captura de tela mostrando como criar objeto OCRConfig em Java](/images/create-ocrconfig-object-java.png "exemplo de criação de objeto OCRConfig Java")
+
 
 ## O que você deve aprender a seguir?
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como definir licença e verificar a licença Aspose.OCR em Java](/ocr/english/java/ocr-basics/set-license/)
-- [Extrair texto de imagem Java com Aspose.OCR no modo Detectar Áreas](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Reconhecimento OCR de documentos PDF no Aspose.OCR para Java](/ocr/hongkong/java/ocr-operations/recognize-pdf/)
+- [Como definir licença e verificar a licença Aspose.OCR em Java](/ocr/pt/java/ocr-basics/set-license/)
+- [Extrair texto de imagem Java com Aspose.OCR no modo Detectar Áreas](/ocr/pt/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Reconhecimento OCR de documentos PDF no Aspose.OCR para Java](/ocr/pt/java/ocr-operations/recognize-pdf/)

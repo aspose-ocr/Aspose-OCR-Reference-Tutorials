@@ -119,7 +119,7 @@ Meeting notes:
 - Review budget next week
 ```
 
-![kết quả ví dụ OCR văn viết tay hiển thị văn bản đã nhận dạng từ một ghi chú viết tay](handwriting_ocr_result.png)
+
 
 *Image alt text: kết quả ví dụ OCR văn viết tay hiển thị văn bản đã nhận dạng từ một ghi chú viết tay.*
 
@@ -218,6 +218,6 @@ Bây giờ bạn đã học **cách OCR văn viết tay**, hãy xem xét các m�
 
 Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Trích xuất Văn bản từ Hình ảnh – Cơ bản OCR với Aspose.OCR cho Java](/ocr/english/java/ocr-basics/)
-- [Cách OCR Văn bản Hình ảnh với Ngôn ngữ Sử dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Cách Trích xuất Văn bản từ Hình ảnh bằng cách Chuẩn bị Hình chữ nhật trong OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Trích xuất Văn bản từ Hình ảnh – Cơ bản OCR với Aspose.OCR cho Java](/ocr/vi/java/ocr-basics/)
+- [Cách OCR Văn bản Hình ảnh với Ngôn ngữ Sử dụng Aspose.OCR](/ocr/vi/java/ocr-operations/perform-ocr-language-selection/)
+- [Cách Trích xuất Văn bản từ Hình ảnh bằng cách Chuẩn bị Hình chữ nhật trong OCR](/ocr/vi/net/ocr-optimization/prepare-rectangles/)

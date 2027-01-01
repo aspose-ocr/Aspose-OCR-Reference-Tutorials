@@ -248,6 +248,6 @@ Selamat coding!
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengatur Lisensi Aspose OCR dan Memverifikasinya di Java](/ocr/english/java/ocr-basics/set-license/)
-- [Cara OCR Dokumen PDF dengan Aspose.OCR untuk Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [Cara mengekstrak teks dari gambar dari URL menggunakan Aspose.OCR untuk Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Cara Mengatur Lisensi Aspose OCR dan Memverifikasinya di Java](/ocr/id/java/ocr-basics/set-license/)
+- [Cara OCR Dokumen PDF dengan Aspose.OCR untuk Java](/ocr/id/java/ocr-operations/recognize-pdf/)
+- [Cara mengekstrak teks dari gambar dari URL menggunakan Aspose.OCR untuk Java](/ocr/id/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

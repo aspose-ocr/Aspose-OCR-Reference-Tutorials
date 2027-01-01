@@ -207,7 +207,7 @@ Chaque extension repose sur le même modèle de base que nous venons de couvrir 
 
 Voici un diagramme de flux simple qui résume le pipeline OCR hors ligne.  
 
-![Diagramme de flux d'extraction de texte d'image montrant téléchargement → configuration → chargement de l'image → reconnaissance → sortie](/images/ocr-flow.png)
+
 
 *Texte alternatif de l'image :* *Extraction de texte d'image – illustration du pipeline OCR hors ligne.*
 

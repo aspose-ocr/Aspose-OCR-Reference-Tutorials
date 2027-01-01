@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Python‑Batch‑OCR‑Tutorial, das zeigt, wie man multithreaded OCR auf einem
   Ordner mit PNG‑Bildern mithilfe von Tesseract und pathlib ausführt. Lernen Sie schnelles
   Batch‑Bild‑OCR in Python.
-draft: false
 keywords:
 - python batch ocr tutorial
 - multithreaded OCR in Python
@@ -229,7 +229,7 @@ Das Skript ist bereit, in jede Pipeline integriert zu werden, egal ob Sie Quittu
 
 Haben Sie Fragen? Hinterlassen Sie gerne einen Kommentar unten, und viel Spaß beim Coden!
 
-![Workflow-Diagramm des python batch ocr tutorial, das mehrere PNG‑Dateien parallel verarbeitet](/images/python-batch-ocr-workflow.png){.center width=600 alt="python batch ocr tutorial workflow"}
+
 
 ---
 
@@ -237,6 +237,6 @@ Haben Sie Fragen? Hinterlassen Sie gerne einen Kommentar unten, und viel Spaß b
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Aspose OCR Tutorial – Optische Zeichenerkennung](/ocr/english/)
-- [Wie man OCR‑Bilder stapelweise mit einer Liste in Aspose.OCR für .NET verarbeitet](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Bildtext in C# mit Sprachauswahl mittels Aspose.OCR extrahieren](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose OCR Tutorial – Optische Zeichenerkennung](/ocr/de/)
+- [Wie man OCR‑Bilder stapelweise mit einer Liste in Aspose.OCR für .NET verarbeitet](/ocr/de/net/ocr-configuration/ocr-operation-with-list/)
+- [Bildtext in C# mit Sprachauswahl mittels Aspose.OCR extrahieren](/ocr/de/net/ocr-configuration/ocr-operation-with-language-selection/)

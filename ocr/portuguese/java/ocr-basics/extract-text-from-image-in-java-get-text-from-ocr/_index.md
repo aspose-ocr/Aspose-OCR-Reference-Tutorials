@@ -76,7 +76,7 @@ Ao final deste guia você terá um programa autônomo que lê um JPEG (ou PNG) c
 
 ---
 
-![Diagrama mostrando o fluxo de extração de texto de imagem usando o motor OCR Java](/images/extract-text-from-image-java.png)
+
 
 *Texto alternativo: Diagrama de fluxo do processo de extrair texto de imagem em Java.*
 
@@ -289,6 +289,6 @@ Percorremos tudo que você precisa para **extrair texto de imagem** usando Java:
 
 ## Tutoriais Relacionados
 
-- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/pt/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/pt/java/ocr-operations/perform-ocr-language-selection/)
+- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/pt/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

@@ -152,7 +152,7 @@ SKU: SKU-001
 
 ## 視覺參考
 
-![如何在 Aspose OCR 中設定語言示例](image.png "螢幕截圖顯示在 Aspose OCR Python 示例中設定語言的屬性")
+
 
 *Alt text:* **如何設定語言** 螢幕截圖說明在 Python IDE 中設定 language 屬性的方式。
 

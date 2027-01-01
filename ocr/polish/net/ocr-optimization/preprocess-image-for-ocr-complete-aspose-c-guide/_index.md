@@ -61,7 +61,7 @@ W tym samouczku przeprowadzimy rzeczywisty przykład, który pokaże, jak **run 
 
 Nie wymagana jest wcześniejsza znajomość Aspose; wystarczy podstawowa znajomość C# oraz Visual Studio (lub ulubione IDE). Zaczynajmy.
 
-![Przykład wstępnego przetwarzania obrazu dla OCR](preprocess-ocr.png "Wstępne przetwarzanie obrazu dla OCR")
+
 
 ## Krok 1: Skonfiguruj silnik Aspose.OCR – Preprocess Image for OCR
 
@@ -217,6 +217,6 @@ Razem te kroki dają niezawodne, produkcyjne rozwiązanie OCR w zaledwie kilku l
 
 ## Powiązane samouczki
 
-- [Wstępne przetwarzanie obrazu OCR przy użyciu filtrów Aspose.OCR dla .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Wyodrębnianie tekstu z obrazu – optymalizacja OCR przy użyciu Aspose.OCR dla .NET](/ocr/english/net/ocr-optimization/)
-- [Wyodrębnianie tekstu z obrazu C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Wstępne przetwarzanie obrazu OCR przy użyciu filtrów Aspose.OCR dla .NET](/ocr/pl/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Wyodrębnianie tekstu z obrazu – optymalizacja OCR przy użyciu Aspose.OCR dla .NET](/ocr/pl/net/ocr-optimization/)
+- [Wyodrębnianie tekstu z obrazu C# z wyborem języka przy użyciu Aspose.OCR](/ocr/pl/net/ocr-configuration/ocr-operation-with-language-selection/)

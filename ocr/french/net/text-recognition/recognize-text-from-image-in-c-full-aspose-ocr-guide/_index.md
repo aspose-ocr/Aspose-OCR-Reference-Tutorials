@@ -174,4 +174,4 @@ Et après ? Essayez d’alimenter le JSON dans un index de recherche, combinez
 
 Des questions sur les cas limites ou l’optimisation des performances ? Laissez un commentaire ci‑dessous—bon codage !
 
-![démo de reconnaissance de texte à partir d'une image](/images/ocr-demo.png "Diagramme montrant comment Aspose OCR reconnaît le texte à partir d'une image")
+

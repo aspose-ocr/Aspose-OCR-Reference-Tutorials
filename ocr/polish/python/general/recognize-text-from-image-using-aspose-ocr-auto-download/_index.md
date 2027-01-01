@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Rozpoznawaj tekst z obrazu przy użyciu Aspose OCR i dowiedz się, jak
   automatycznie pobierać model AI, aby uzyskać płynne ulepszenie OCR.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -100,5 +100,5 @@ Tutaj dzieje się magia. Przełączając kilka właściwości, instruujesz Aspos
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak wyodrębnić tekst z obrazu z URL przy użyciu Aspose.OCR dla Javy](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [Jak wykonać OCR tekstu obrazu z wyborem języka przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Jak wyodrębnić tekst z obrazu z URL przy użyciu Aspose.OCR dla Javy](/ocr/pl/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Jak wykonać OCR tekstu obrazu z wyborem języka przy użyciu Aspose.OCR](/ocr/pl/java/ocr-operations/perform-ocr-language-selection/)

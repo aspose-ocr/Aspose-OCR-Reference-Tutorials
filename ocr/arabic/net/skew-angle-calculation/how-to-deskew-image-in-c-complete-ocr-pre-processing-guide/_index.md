@@ -241,7 +241,7 @@ and the OCR engine has correctly read them.
 
 ## مثال صورة (مساعدة بصرية)
 
-![مثال على كيفية تصحيح ميل الصورة](/images/deskew-example.png)
+
 
 *الصورة تُظهر قبل/بعد مسح مائل 12° ومشوش تم تصحيح ميله وتنظيفه.*
 

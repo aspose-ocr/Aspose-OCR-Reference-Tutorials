@@ -209,4 +209,4 @@ class PreprocessDemo
 
 有任何問題或特殊情況想討論？留下評論，我們一起排除故障。祝程式開發愉快！  
 
-![校正圖像範例](deskew-example.png "校正圖像範例")
+

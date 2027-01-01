@@ -227,6 +227,6 @@ python extract_invoice.py
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
 
-- [इमेज से टेक्स्ट निकालें Aspose OCR के साथ – चरण‑दर‑चरण गाइड](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [OCR में आयतें तैयार करके इमेज से टेक्स्ट निकालें](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [AspOCR का उपयोग: .NET के लिए इमेज OCR फ़िल्टर प्री‑प्रोसेस](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [इमेज से टेक्स्ट निकालें Aspose OCR के साथ – चरण‑दर‑चरण गाइड](/ocr/hi/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [OCR में आयतें तैयार करके इमेज से टेक्स्ट निकालें](/ocr/hi/net/ocr-optimization/prepare-rectangles/)
+- [AspOCR का उपयोग: .NET के लिए इमेज OCR फ़िल्टर प्री‑प्रोसेस](/ocr/hi/net/ocr-optimization/preprocessing-filters-for-image/)

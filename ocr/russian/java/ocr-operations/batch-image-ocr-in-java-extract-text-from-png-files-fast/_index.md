@@ -223,4 +223,4 @@ lic.setLicense("Aspose.OCR.Java.lic");
 
 Счастливого кодинга, и пусть ваше извлечение текста будет быстрым и точным! 
 
-![Diagram showing parallel OCR workers handling multiple PNG files](/images/batch-ocr-diagram.png){: .center alt="Диаграмма, показывающая параллельных OCR‑работников, обрабатывающих несколько PNG‑файлов"}
+

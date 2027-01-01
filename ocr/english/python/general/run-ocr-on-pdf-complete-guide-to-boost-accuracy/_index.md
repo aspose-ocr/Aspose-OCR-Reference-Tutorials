@@ -187,7 +187,7 @@ Notice how the AI‑enhanced version corrected the zero‑letter mix‑ups (`Inv
 
 Below is a simple diagram that outlines the flow.
 
-![Diagram showing steps to run OCR on PDF and improve OCR accuracy with an AI post‑processor](run-ocr-on-pdf-diagram.png)
+
 
 ---
 
@@ -249,6 +249,6 @@ If you’ve followed along, you now have a solid foundation for building robust,
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)
-- [.NET에서 Aspose.OCR을 사용하여 PDF OCR하는 방법](/ocr/korean/net/text-recognition/recognize-pdf/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/net/text-recognition/recognize-pdf/)
+- [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/net/text-recognition/recognize-pdf/)
+- [.NET에서 Aspose.OCR을 사용하여 PDF OCR하는 방법](/ocr/net/text-recognition/recognize-pdf/)

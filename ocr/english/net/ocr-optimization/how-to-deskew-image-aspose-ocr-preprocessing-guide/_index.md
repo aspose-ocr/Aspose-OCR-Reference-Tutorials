@@ -212,4 +212,4 @@ Ready for the next challenge? Try feeding a multi‑page PDF into the same pipel
 
 Got questions or a weird edge case? Drop a comment, and let’s troubleshoot together. Happy coding!  
 
-![how to deskew image example](deskew-example.png "how to deskew image example")
+

@@ -39,7 +39,7 @@ Przejdziemy przez kompletny, gotowy do uruchomienia przykład, który pokazuje k
 
 Jeśli brakuje ci pakietów językowych, pobierz je raz z portalu Aspose, rozpakuj do folderu, np. `AsposeOCRResources`, i gotowe. Żadne dalsze pobrania nie będą się odbywać po wyłączeniu funkcji automatycznego pobierania.
 
-![How to disable OCR offline](/images/how-to-disable-ocr.png "how to disable OCR illustration")
+
 
 ## Krok 1 – Utwórz instancję silnika OCR  
 

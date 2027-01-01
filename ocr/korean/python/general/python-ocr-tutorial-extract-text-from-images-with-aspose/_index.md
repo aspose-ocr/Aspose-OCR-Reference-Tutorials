@@ -174,7 +174,7 @@ if __name__ == "__main__":
 
 이 스크립트를 실행하면 추출된 문자들이 콘솔에 출력되고 `result.txt`에 기록됩니다. 이것이 바로 어떤 프로젝트에도 삽입할 수 있는 완전한 **python ocr tutorial**입니다.
 
-![Python OCR 튜토리얼 결과 (추출된 텍스트)](/images/python-ocr-result.png "Python OCR 튜토리얼 스크린샷")
+
 
 *위 이미지는 스크립트가 샘플 PNG를 처리한 후 콘솔에 표시되는 출력을 시각화한 것입니다.*
 

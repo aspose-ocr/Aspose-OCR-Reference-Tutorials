@@ -246,6 +246,6 @@ class JsonResultDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/ar/net/text-recognition/get-result-as-json/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/ar/net/text-recognition/get-recognition-result/)
+- [Convert Image to Text – Perform OCR on Image from URL](/ocr/ar/net/ocr-optimization/perform-ocr-on-image-from-url/)

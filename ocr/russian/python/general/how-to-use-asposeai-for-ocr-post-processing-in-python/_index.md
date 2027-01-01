@@ -205,6 +205,6 @@ if __name__ == "__main__":
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [как запустить OCR с Aspose AI – пошаговое руководство](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
-- [Как исправить результаты OCR с Aspose OCR и Hugging Face – пошагово](/ocr/english/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
-- [Как освободить ресурсы OCR в Python – пошаговое руководство](/ocr/english/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/)
+- [как запустить OCR с Aspose AI – пошаговое руководство](/ocr/ru/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
+- [Как исправить результаты OCR с Aspose OCR и Hugging Face – пошагово](/ocr/ru/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
+- [Как освободить ресурсы OCR в Python – пошаговое руководство](/ocr/ru/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/)

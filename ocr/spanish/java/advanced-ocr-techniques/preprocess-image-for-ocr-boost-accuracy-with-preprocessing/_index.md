@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Preprocese la imagen para OCR y mejore drásticamente la precisión del
   OCR con preprocesamiento usando Aspose OCR Java. Siga una guía completa paso a paso.
-draft: false
 keywords:
 - preprocess image for OCR
 - improve OCR accuracy with preprocessing
@@ -165,7 +165,7 @@ Si aún obtienes caracteres extraños, verifica el orden de los filtros—a vece
 
 A continuación hay un esquema de cómo la imagen fluye a través de cada filtro. Puede ayudarte a explicar el proceso a tus compañeros o incrustarlo en la documentación.
 
-![diagrama de la canalización de preprocess image for OCR](pipeline.png "Diagrama que muestra las etapas AutoDeskew → DenoiseMedian → ContrastStretch para preprocess image for OCR")
+
 
 *Texto alternativo:* *diagrama de preprocess image for OCR que ilustra los tres filtros aplicados antes del reconocimiento.*
 
@@ -225,6 +225,6 @@ Guarda esto como `PreprocessDemo.java`, añade el JAR de Aspose OCR a tu classpa
 
 ## ¿Qué Deberías Aprender a Continuación?
 
-- [Cómo hacer OCR de Texto en Imagen con Idioma Usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extraer Texto de Imagen Java con Aspose.OCR Modo Detectar Áreas](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Cómo calcular el ángulo de inclinación en Java usando Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
+- [Cómo hacer OCR de Texto en Imagen con Idioma Usando Aspose.OCR](/ocr/es/java/ocr-operations/perform-ocr-language-selection/)
+- [Extraer Texto de Imagen Java con Aspose.OCR Modo Detectar Áreas](/ocr/es/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Cómo calcular el ángulo de inclinación en Java usando Aspose.OCR](/ocr/es/java/ocr-basics/calculate-skew-angle/)

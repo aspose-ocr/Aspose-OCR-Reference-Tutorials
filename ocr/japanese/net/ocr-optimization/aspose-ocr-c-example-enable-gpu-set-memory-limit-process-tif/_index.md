@@ -268,6 +268,6 @@ class GpuDemo
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、関連性の高いトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれているので、API の追加機能をマスターしたり、別の実装アプローチを自分のプロジェクトに取り入れたりする際に役立ちます。
 
-- [画像からテキストを抽出する Aspose.OCR .NET の使い方](/ocr/english/net/image-and-drawing-recognition/)
-- [画像からテキストを抽出 – Aspose.OCR for .NET による OCR 最適化](/ocr/english/net/ocr-optimization/)
-- [言語選択付き C# で画像テキスト抽出 – Aspose.OCR の使用例](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [画像からテキストを抽出する Aspose.OCR .NET の使い方](/ocr/ja/net/image-and-drawing-recognition/)
+- [画像からテキストを抽出 – Aspose.OCR for .NET による OCR 最適化](/ocr/ja/net/ocr-optimization/)
+- [言語選択付き C# で画像テキスト抽出 – Aspose.OCR の使用例](/ocr/ja/net/ocr-configuration/ocr-operation-with-language-selection/)

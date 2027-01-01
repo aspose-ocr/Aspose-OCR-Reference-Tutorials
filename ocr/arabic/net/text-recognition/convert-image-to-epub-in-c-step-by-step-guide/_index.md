@@ -40,7 +40,7 @@ url: /ar/net/text-recognition/convert-image-to-epub-in-c-step-by-step-guide/
 
 نصيحة احترافية: كلا المكتبتين Aspose تتطلبان رخصة للاستخدام الإنتاجي، لكنهما توفران نسخة تجريبية مجانية لمدة 30 يوماً مناسبة للتعلم.
 
-![convert image to epub workflow diagram](image.png "convert image to epub workflow diagram")
+
 
 ## الخطوة 1 – تحويل الصورة إلى ePub: تحميل الصورة وتشغيل OCR على JPG
 

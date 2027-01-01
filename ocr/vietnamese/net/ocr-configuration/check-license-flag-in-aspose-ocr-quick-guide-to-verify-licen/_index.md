@@ -224,4 +224,4 @@ Tiếp theo? Hãy tích hợp kiểm tra này vào một pipeline OCR lớn hơn
 
 Nếu gặp bất kỳ khó khăn nào, hãy để lại bình luận bên dưới. Chúc bạn lập trình vui vẻ, và hy vọng các lần chạy OCR của bạn luôn được cấp phép đầy đủ! 
 
-![ảnh chụp màn hình kiểm tra cờ cấp phép](/images/check-license-flag.png "kiểm tra cờ cấp phép trong đầu ra console của Aspose OCR")
+

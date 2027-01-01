@@ -125,7 +125,7 @@ Thank you for your business!
 
 Om utskriften ser förvrängd ut, dubbelkolla att bildsökvägen är korrekt och att förbehandlingsalternativen är aktiverade. Ofta är en subtil rotation eller kraftigt brus boven.
 
-![extract text from scan example](/images/ocr-example.png)
+
 
 *Alt text: skärmdump som visar extract text from scan med Aspose OCR i C#*
 

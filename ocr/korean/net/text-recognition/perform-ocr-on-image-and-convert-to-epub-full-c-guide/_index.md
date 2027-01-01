@@ -48,7 +48,7 @@ url: /ko/net/text-recognition/perform-ocr-on-image-and-convert-to-epub-full-c-gu
 
 위 항목이 준비되었다면 커피 한 잔을 들고 시작해 보세요.
 
-![OCR 수행, 텍스트 추출 및 EPUB 파일 생성 워크플로우 다이어그램](perform-ocr-on-image-workflow.png "OCR 수행 워크플로우")
+
 
 ## Step 1: Load Image for OCR
 

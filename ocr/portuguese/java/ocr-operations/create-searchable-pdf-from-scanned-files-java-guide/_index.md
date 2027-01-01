@@ -98,7 +98,7 @@ Executar o programa imprime “Conversion completed.” e você encontrará `out
 
 | Antes (digitalizado) | Depois (pesquisável) |
 |----------------------|----------------------|
-| ![Exemplo de PDF pesquisável](image.png) | Mesmo layout visual, mas agora você pode digitar texto na caixa de busca e localizar correspondências instantaneamente. |
+|  | Mesmo layout visual, mas agora você pode digitar texto na caixa de busca e localizar correspondências instantaneamente. |
 
 *(A imagem acima é um espaço reservado; substitua por uma captura de tela do seu próprio PDF se publicar este tutorial.)*
 

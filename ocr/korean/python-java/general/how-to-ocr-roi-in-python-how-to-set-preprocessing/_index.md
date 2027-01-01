@@ -42,7 +42,7 @@ url: /ko/python-java/general/how-to-ocr-roi-in-python-how-to-set-preprocessing/
 
 ---
 
-![How to OCR ROI diagram](ocr-roi.png "How to OCR ROI example")
+
 
 *Alt text: 청구서 이미지에 ROI 상자를 표시한 OCR ROI 다이어그램*
 

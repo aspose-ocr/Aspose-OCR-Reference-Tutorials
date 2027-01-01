@@ -112,7 +112,7 @@ This is an offline test.
 
 Ha a kimenet üres, ellenőrizd újra a `ResourcesPath`-t, és győződj meg róla, hogy a nyelvi modul (pl. `English`) jelen van.
 
-![szöveg felismerése képről Aspose OCR használatával](/images/offline_ocr_demo.png "szöveg felismerése képről")
+
 
 *A fenti képernyőkép a konzol kimenetét mutatja a png‑ből kinyert szöveg után.*
 

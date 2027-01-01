@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: Μάθετε πώς να εμφανίζετε τη λίστα των αποθηκευμένων μοντέλων και να δείχνετε
   γρήγορα τον φάκελο cache στον υπολογιστή σας. Περιλαμβάνει βήματα για την προβολή
   του φακέλου cache και τη διαχείριση της τοπικής αποθήκευσης μοντέλων AI.
-draft: false
 keywords:
 - list cached models
 - show cache directory

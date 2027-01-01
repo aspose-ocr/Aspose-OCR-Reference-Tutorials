@@ -199,7 +199,7 @@ Tutte queste estensioni si basano ancora sui passaggi fondamentali trattati: ini
 
 ## Riepilogo visivo
 
-![esempio di come usare OCR](/images/ocr-example.png "come usare l'OCR in C# con Aspose OCR")
+
 
 *Il diagramma sopra illustra il flusso dal caricamento dell'immagine al testo riconosciuto.*
 

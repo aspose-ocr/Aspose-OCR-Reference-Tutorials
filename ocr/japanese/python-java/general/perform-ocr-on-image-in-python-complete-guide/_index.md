@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Python で数行のコードだけで画像の OCR を実行します。OCR 用に画像を読み込む方法、PNG からテキストを認識する方法、そして
   OCR エンジンを効率的に使用する方法を学びましょう。
-draft: false
 keywords:
 - perform OCR on image
 - recognize text from PNG
@@ -187,6 +187,6 @@ Recognized text: SN12345
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能を習得したり、別の実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
 
-- [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Convert Image to Text – Perform OCR on Image from URL](/ocr/ja/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/ja/net/ocr-optimization/preprocessing-filters-for-image/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/ja/net/ocr-optimization/prepare-rectangles/)

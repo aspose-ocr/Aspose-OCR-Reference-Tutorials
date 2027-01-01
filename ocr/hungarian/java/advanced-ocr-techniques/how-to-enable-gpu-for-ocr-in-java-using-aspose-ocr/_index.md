@@ -62,7 +62,7 @@ Az oktatóanyag végére egy teljes, futtatható programot kapsz, amely:
 
 > **Előfeltétel:** Java 17 vagy újabb, Maven, és egy Aspose.OCR for Java licenc (az ingyenes próba a kiértékeléshez megfelelő).
 
-![Hogyan engedélyezzük a GPU-t az OCR-hez Java-ban](/images/ocr-gpu.png){alt="Hogyan engedélyezzük a GPU-t az OCR-hez Java-ban"}
+
 
 ## Amire szükséged lesz
 
@@ -290,6 +290,6 @@ Nyugodtan adaptáld a kódot kötegelt feldolgozáshoz, integráld egy Spring Bo
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan olvassunk szöveget egy képről Java-ban az Aspose OCR használatával – Teljes útmutató](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
-- [Hogyan OCR-eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Kép előfeldolgozás OCR Java-ban az Aspose OCR-rel – Pontosság növelése és szöveg kinyerése](/ocr/english/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
+- [Hogyan olvassunk szöveget egy képről Java-ban az Aspose OCR használatával – Teljes útmutató](/ocr/hu/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
+- [Hogyan OCR-eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)
+- [Kép előfeldolgozás OCR Java-ban az Aspose OCR-rel – Pontosság növelése és szöveg kinyerése](/ocr/hu/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)

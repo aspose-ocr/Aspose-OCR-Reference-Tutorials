@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Wykonaj OCR na obrazie w Javie w kilku linijkach kodu. Dowiedz się, jak
   załadować obraz do OCR, wyodrębnić tekst z obrazu i efektywnie rozpoznać tekst z
   pliku JPG.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -257,6 +257,6 @@ public class OcrDemo {
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [rozpoznaj tekst na obrazie z Aspose OCR – Pełny samouczek OCR w Javie](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Wyodrębnij tekst z obrazu w Javie przy użyciu Aspose.OCR w trybie wykrywania obszarów](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Jak wykonać OCR tekstu obrazu w wybranym języku przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [rozpoznaj tekst na obrazie z Aspose OCR – Pełny samouczek OCR w Javie](/ocr/pl/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Wyodrębnij tekst z obrazu w Javie przy użyciu Aspose.OCR w trybie wykrywania obszarów](/ocr/pl/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Jak wykonać OCR tekstu obrazu w wybranym języku przy użyciu Aspose.OCR](/ocr/pl/java/ocr-operations/perform-ocr-language-selection/)

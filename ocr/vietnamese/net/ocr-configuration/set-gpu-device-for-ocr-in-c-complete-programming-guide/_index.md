@@ -231,4 +231,4 @@ Sẵn sàng cho bước tiếp theo? Hãy thử:
 
 Nếu gặp khó khăn, hãy để lại bình luận, và chúc bạn lập trình vui vẻ!
 
-![Sơ đồ minh họa cách đặt thiết bị GPU cho quá trình xử lý OCR](set-gpu-device.png "set GPU device")
+

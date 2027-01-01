@@ -203,6 +203,6 @@ Feliz codificação!
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui código completo e exemplos passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [how to run OCR with Aspose AI – Step‑by‑Step Guide](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
-- [How to Correct OCR Results with Aspose OCR and Hugging Face – Step‑by‑Step](/ocr/english/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
-- [How to Free OCR Resources in Python – Step‑by‑Step Guide](/ocr/english/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/)
+- [how to run OCR with Aspose AI – Step‑by‑Step Guide](/ocr/pt/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
+- [How to Correct OCR Results with Aspose OCR and Hugging Face – Step‑by‑Step](/ocr/pt/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
+- [How to Free OCR Resources in Python – Step‑by‑Step Guide](/ocr/pt/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/)

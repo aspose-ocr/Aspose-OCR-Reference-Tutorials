@@ -205,7 +205,7 @@ Extracted text: ПАСПОРТ РФ № 1234567890 ИМЯ ФАМИЛИЯ ДАТ�
 
 ---
 
-![이미지에서 OCR 수행 예시](ocr_example.png "이미지에서 OCR 수행 예시")
+
 
 *Alt text: “이미지에서 OCR 수행 예시가 Python 코드를 사용해 여권 스캔에서 키릴 텍스트를 추출하는 모습을 보여줍니다.”*
 
@@ -232,6 +232,6 @@ Extracted text: ПАСПОРТ РФ № 1234567890 ИМЯ ФАМИЛИЯ ДАТ�
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 관련 주제를 심도 있게 다룹니다. 각각 완전한 코드 예제와 단계별 설명을 제공하니, 추가 API 기능을 마스터하고 다양한 구현 방식을 탐구해 보세요.
 
-- [Aspose OCR을 사용한 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [이미지를 텍스트로 변환 – URL에서 이미지에 OCR 수행](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Aspose.OCR을 사용한 언어 선택이 가능한 C# 이미지 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose OCR을 사용한 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/ko/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [이미지를 텍스트로 변환 – URL에서 이미지에 OCR 수행](/ocr/ko/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Aspose.OCR을 사용한 언어 선택이 가능한 C# 이미지 텍스트 추출](/ocr/ko/net/ocr-configuration/ocr-operation-with-language-selection/)

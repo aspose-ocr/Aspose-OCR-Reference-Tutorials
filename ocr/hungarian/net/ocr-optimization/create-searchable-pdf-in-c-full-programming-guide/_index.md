@@ -47,7 +47,7 @@ Ebben az útmutatóban végigvezetünk a teljes folyamaton, a OCR‑motor beáll
 
 Ha ezek megvannak, vágjunk bele.
 
-![Kereshető PDF létrehozása Aspose OCR-rel](image.png "Kereshető PDF létrehozása Aspose OCR-rel")
+
 
 ## Kereshető PDF létrehozása – Áttekintés
 

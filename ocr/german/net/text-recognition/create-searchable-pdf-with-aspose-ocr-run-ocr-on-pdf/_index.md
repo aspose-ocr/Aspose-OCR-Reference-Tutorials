@@ -265,6 +265,6 @@ Passen Sie das Beispiel gerne an, integrieren Sie es in Ihre Dokumenten‑Manage
 
 ## Verwandte Tutorials
 
-- [Wie man PDF in .NET mit Aspose.OCR OCR‑t](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Wie man OCR auf PDF in .NET mit Aspose.OCR macht](/ocr/spanish/net/text-recognition/recognize-pdf/)
-- [Wie man OCR auf eine PDF‑Datei in .NET mit Aspose.OCR durchführt](/ocr/arabic/net/text-recognition/recognize-pdf/)
+- [Wie man PDF in .NET mit Aspose.OCR OCR‑t](/ocr/de/net/text-recognition/recognize-pdf/)
+- [Wie man OCR auf PDF in .NET mit Aspose.OCR macht](/ocr/de/net/text-recognition/recognize-pdf/)
+- [Wie man OCR auf eine PDF‑Datei in .NET mit Aspose.OCR durchführt](/ocr/de/net/text-recognition/recognize-pdf/)

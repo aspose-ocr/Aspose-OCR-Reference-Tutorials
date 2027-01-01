@@ -210,4 +210,4 @@ Készen állsz a következő kihívásra? Próbáld meg kiterjeszteni a pipeline
 
 Van kérdésed, vagy egy makacs kép, ami még mindig nem működik? Írj egy megjegyzést alább, és együtt megoldjuk. Boldog kódolást! 
 
-![how to deskew image example](/images/deskew-example.png "Illustration of how to deskew image using Aspose OCR")
+

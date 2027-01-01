@@ -210,4 +210,4 @@ Klaar voor de volgende uitdaging? Probeer deze OCR‑output te koppelen aan een 
 
 Veel plezier met coderen, en moge je afbeeldingen altijd kristalhelder zijn!
 
-![Voorbeeld van hoe je Aspose OCR gebruikt](/images/aspose-ocr-demo.png "screenshot van hoe je Aspose OCR gebruikt, toont console‑output")
+

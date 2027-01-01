@@ -116,7 +116,7 @@ class AllInOneDemo
 
 產生的檔案（`combined_searchable.pdf`）在每頁影像下方包含可選取、可搜尋的文字——正是從掃描來源 **建立可搜尋的 PDF** 所需的功能。
 
-![建立可搜尋的 PDF 範例](/images/create-searchable-pdf.png "建立可搜尋的 PDF 範例")
+
 
 *圖片說明：建立可搜尋的 PDF 範例，顯示合併後的 PDF 內含可搜尋的文字。*
 

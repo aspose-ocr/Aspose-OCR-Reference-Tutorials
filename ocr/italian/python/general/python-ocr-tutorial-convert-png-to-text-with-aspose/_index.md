@@ -257,4 +257,4 @@ Buona programmazione e divertiti a trasformare le immagini in testo ricercabile 
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Tutorial OCR Python: estrai testo da tabelle nelle immagini](/ocr/english/python-java/general/python-ocr-tutorial-extract-table-text-from-images/)
+- [Tutorial OCR Python: estrai testo da tabelle nelle immagini](/ocr/it/python-java/general/python-ocr-tutorial-extract-table-text-from-images/)

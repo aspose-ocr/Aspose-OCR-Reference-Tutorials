@@ -49,7 +49,7 @@ Keine externen Abhängigkeiten außer Aspose OCR sind erforderlich, und der Co
 
 ---
 
-![Beispiel für ein durchsuchbares PDF, erzeugt von Aspose OCR – Beispiel zum Erstellen durchsuchbarer PDFs](images/searchable-pdf-sample.png "Beispiel zum Erstellen durchsuchbarer PDFs")
+
 
 ## Schritt 1: Durchsuchbares PDF erstellen – GPU aktivieren & Ressourcenpfad festlegen  
 
@@ -196,6 +196,6 @@ Haben Sie Fragen oder stoßen Sie auf ein Problem? Hinterlassen Sie einen Kommen
 
 ## Verwandte Tutorials
 
-- [Wie man PDF in .NET mit Aspose.OCR OCR‑t](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Wie man Tabellen aus Bildern mit Aspose.OCR für .NET extrahiert](/ocr/english/net/text-recognition/recognize-table/)
-- [Wie man Bildtext mit Sprache mittels Aspose.OCR OCR‑t](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Wie man PDF in .NET mit Aspose.OCR OCR‑t](/ocr/de/net/text-recognition/recognize-pdf/)
+- [Wie man Tabellen aus Bildern mit Aspose.OCR für .NET extrahiert](/ocr/de/net/text-recognition/recognize-table/)
+- [Wie man Bildtext mit Sprache mittels Aspose.OCR OCR‑t](/ocr/de/java/ocr-operations/perform-ocr-language-selection/)

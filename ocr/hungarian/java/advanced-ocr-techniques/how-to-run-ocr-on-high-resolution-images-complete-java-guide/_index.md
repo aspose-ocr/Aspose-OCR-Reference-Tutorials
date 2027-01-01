@@ -39,7 +39,7 @@ Ebben a tutorialban végigvezetünk a nagy felbontású kép betöltésén, a p�
 
 **Előfeltételek:** Java 11+ (vagy bármely friss JDK), egy OCR könyvtár, amely biztosítja az `OcrEngine`‑t (pl. Tesseract‑Java vagy egy kereskedelmi SDK), és egy TIFF fájl, amelyet be szeretnél olvasni. Egyéb külső eszközre nincs szükség.
 
-![hogyan futtassunk OCR-t nagy felbontású TIFF képen](ocr-highres.png)
+
 
 *Image alt text: hogyan futtassunk OCR-t nagy felbontású TIFF képen*
 

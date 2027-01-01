@@ -124,7 +124,7 @@ Aspose OCR 附带轻量级核心；语言包按需下载。下面的调用会检
 
 这就是完整的流程——**extract text from image**、**convert image to text**、**read receipt image**、**recognize russian text** 和 **recognize text from file**——全部打包成一个整洁的控制台应用。
 
-![从图像中提取文本示例](/images/ocr-receipt-example.png "Example of extracting text from image using Aspose OCR")
+
 
 ---
 

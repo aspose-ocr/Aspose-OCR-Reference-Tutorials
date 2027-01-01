@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Végezzen OCR-t egy képen Pythonban néhány sor kóddal. Tanulja meg, hogyan
   töltsön be képet OCR-hez, hogyan ismerje fel a szöveget PNG-ből, és hogyan használja
   hatékonyan az OCR-motort.
-draft: false
 keywords:
 - perform OCR on image
 - recognize text from PNG
@@ -191,6 +191,6 @@ Van kérdésed vagy egy makacs kép, ami nem akar együttműködni? Hagyj egy me
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Kép konvertálása szöveggé – OCR végrehajtása képen URL‑ről](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Hogyan használjuk az AspOCR‑t: Kép OCR szűrők előfeldolgozása .NET‑hez](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Hogyan nyerjünk ki szöveget képből téglalapok előkészítésével OCR‑ben](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Kép konvertálása szöveggé – OCR végrehajtása képen URL‑ről](/ocr/hu/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Hogyan használjuk az AspOCR‑t: Kép OCR szűrők előfeldolgozása .NET‑hez](/ocr/hu/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Hogyan nyerjünk ki szöveget képből téglalapok előkészítésével OCR‑ben](/ocr/hu/net/ocr-optimization/prepare-rectangles/)

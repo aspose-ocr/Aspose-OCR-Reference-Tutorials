@@ -193,12 +193,12 @@ System.out.println(testEngine.recognize());
 
 ---
 
-![Java OCR ROI example – recognize text in ROI](/images/ocr-roi-example.png){alt="recognize text in ROI using Aspose OCR Java"}
+
 
 ---
 
 ## Что изучать дальше?
 
-- [How to Recognize Page Rectangles for OCR Text Recognition in Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Convert Image to Text – Recognize Text from Image and Retrieve Text Area Rectangles](/ocr/english/java/ocr-basics/get-rectangles-with-text-areas/)
+- [How to Recognize Page Rectangles for OCR Text Recognition in Aspose.OCR](/ocr/ru/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/ru/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Convert Image to Text – Recognize Text from Image and Retrieve Text Area Rectangles](/ocr/ru/java/ocr-basics/get-rectangles-with-text-areas/)

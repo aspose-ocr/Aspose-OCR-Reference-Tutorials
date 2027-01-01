@@ -181,4 +181,4 @@ Alla dessa bygger på samma kärnmönster vi gick igenom: ladda, känna igen, ko
 
 *Redo att förvandla dina skannade arkiv till sökbara PDF‑filer? Hämta koden, peka den mot dina bilder och låt Aspose göra det tunga arbetet. Lycka till med kodandet!*
 
-![Skapa sökbar PDF‑exempel](/images/create-searchable-pdf.png "Illustration av en sökbar PDF genererad från en bild")
+

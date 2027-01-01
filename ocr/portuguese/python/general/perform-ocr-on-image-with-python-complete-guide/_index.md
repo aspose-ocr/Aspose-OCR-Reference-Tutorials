@@ -44,7 +44,7 @@ Nenhuma dependência adicional ao nível do sistema é necessária; o motor Aspo
 
 ---
 
-![perform OCR on image example](image.png "Example of performing OCR on image with Aspose OCR and an LLM post‑processor")
+
 
 *Texto alternativo da imagem: “perform OCR on image – Saída do Aspose OCR antes e depois da limpeza por IA”*
 

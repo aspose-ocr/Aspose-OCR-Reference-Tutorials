@@ -80,7 +80,7 @@ Keine externen Dienste, keine API‑Schlüssel – nur ein paar Zeilen Python un
 
 Da die Grundlagen nun geschaffen sind, tauchen wir in den Code ein.
 
-![Beispiel für OCR auf Bild](image.png)
+
 
 ## OCR auf Bild – Schritt 1: Initialisieren der OCR‑Engine und Laden des Bildes
 
@@ -262,5 +262,5 @@ Sie sollten die rohen und bereinigten Ausgaben in der Konsole sehen.
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Bildtext in C# extrahieren mit Sprachauswahl mittels Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Bild zu Text konvertieren – OCR auf Bild von URL ausführen](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Bildtext in C# extrahieren mit Sprachauswahl mittels Aspose.OCR](/ocr/de/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Bild zu Text konvertieren – OCR auf Bild von URL ausführen](/ocr/de/net/ocr-optimization/perform-ocr-on-image-from-url/)

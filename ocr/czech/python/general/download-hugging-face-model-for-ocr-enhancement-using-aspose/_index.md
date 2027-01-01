@@ -256,6 +256,6 @@ Máte otázky nebo zajímavý případ použití? Zanechte komentář a pojďme 
 
 ## Co byste se měli naučit dál?
 
-- [Extrahovat text z obrázku pomocí Aspose OCR – krok za krokem průvodce](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Jak získat OCR výsledky s Aspose.OCR pro .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Jak provést OCR PDF v .NET s Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [Extrahovat text z obrázku pomocí Aspose OCR – krok za krokem průvodce](/ocr/cs/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Jak získat OCR výsledky s Aspose.OCR pro .NET](/ocr/cs/net/text-recognition/get-recognition-result/)
+- [Jak provést OCR PDF v .NET s Aspose.OCR](/ocr/cs/net/text-recognition/recognize-pdf/)

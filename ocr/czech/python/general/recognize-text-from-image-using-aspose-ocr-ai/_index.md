@@ -262,12 +262,12 @@ Jste připraveni na další krok? Zkuste vyměnit model Qwen za větší, experi
 
 Šťastné programování a ať jsou vaše OCR výsledky vždy krystalicky čisté!  
 
-![Screenshot of Python console showing enhanced OCR output](/images/ocr_output.png){alt="Screenshot showing how to recognize text from image using Aspose OCR"}
+
 
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Extrahovat text z obrázku pomocí Aspose OCR – průvodce krok za krokem](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Převést obrázek na text – provést OCR na obrázku z URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extrahovat text z obrázku pomocí Aspose OCR – průvodce krok za krokem](/ocr/cs/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Převést obrázek na text – provést OCR na obrázku z URL](/ocr/cs/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/cs/net/ocr-configuration/ocr-operation-with-language-selection/)

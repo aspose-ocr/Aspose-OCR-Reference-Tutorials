@@ -279,7 +279,7 @@ Sinta-se à vontade para experimentar, quebrar coisas e depois consertá‑las�
 
 ---
 
-![how to use aspose OCR example showing Java code](/images/aspose-ocr-demo.png){alt="exemplo de como usar aspose OCR mostrando código Java"}
+
 
 [exemplo de como usar aspose OCR](/images/aspose-ocr-demo.png)
 

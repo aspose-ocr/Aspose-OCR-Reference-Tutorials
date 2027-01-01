@@ -194,4 +194,4 @@ Pronto para o próximo desafio? Experimente combinar isso com **extract text fro
 
 Se encontrar algum problema ou tiver uma otimização inteligente para compartilhar, deixe um comentário abaixo. Feliz codificação!  
 
-![exemplo de como fazer OCR em árabe](arabic-ocr-example.png){alt="exemplo de como fazer OCR em árabe"}
+

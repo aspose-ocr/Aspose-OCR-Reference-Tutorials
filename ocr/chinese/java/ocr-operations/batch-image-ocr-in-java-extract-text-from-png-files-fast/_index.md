@@ -220,4 +220,4 @@ lic.setLicense("Aspose.OCR.Java.lic");
 
 祝编码愉快，愿你的文本提取又快又准！
 
-![Diagram showing parallel OCR workers handling multiple PNG files](/images/batch-ocr-diagram.png){: .center alt="批量图像 OCR 处理示意图"}
+

@@ -60,7 +60,7 @@ JavaでOCRの**GPUを有効にする方法**が必要な場合、このガイド
 
 ---
 
-![How to enable GPU for OCR in Java](/images/ocr-gpu.png){alt="How to enable GPU for OCR in Java"}
+
 
 ## 必要なもの
 
@@ -306,6 +306,6 @@ mvn compile exec:java -Dexec.mainClass=com.example.HelloWorldOcr
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、API の追加機能習得や代替実装アプローチの探求に役立ちます。
 
-- [Java で Aspose OCR を使用して画像からテキストを読み取る完全ガイド](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
-- [Aspose.OCR で言語指定して画像テキストを OCR する方法](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Java で Aspose OCR を用いた画像前処理 – 精度向上とテキスト抽出](/ocr/english/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
+- [Java で Aspose OCR を使用して画像からテキストを読み取る完全ガイド](/ocr/ja/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
+- [Aspose.OCR で言語指定して画像テキストを OCR する方法](/ocr/ja/java/ocr-operations/perform-ocr-language-selection/)
+- [Java で Aspose OCR を用いた画像前処理 – 精度向上とテキスト抽出](/ocr/ja/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)

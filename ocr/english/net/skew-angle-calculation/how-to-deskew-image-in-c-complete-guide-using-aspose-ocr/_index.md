@@ -37,7 +37,7 @@ In this tutorial we’ll walk through the whole process: from installing the lib
 
 No other third‑party tools are required. The library handles deskewing, OCR, and even language detection internally.
 
-![how to deskew image example](/images/deskew-example.png "how to deskew image using Aspose OCR")
+
 
 ## Step 1: Set Up the Project and Install Aspose.OCR
 

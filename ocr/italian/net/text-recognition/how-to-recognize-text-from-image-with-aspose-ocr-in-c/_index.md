@@ -198,6 +198,6 @@ Sentiti libero di sperimentare con lingue aggiuntive, batch più grandi o logich
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Estrai testo da immagine C# con selezione della lingua usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Riconosci testo da immagine con Aspose OCR per più lingue](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Pipeline di pre‑elaborazione OCR – Come riconoscere il testo da un'immagine in C#](/ocr/english/net/ocr-optimization/ocr-preprocessing-pipeline-how-to-recognize-text-from-image/)
+- [Estrai testo da immagine C# con selezione della lingua usando Aspose.OCR](/ocr/it/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Riconosci testo da immagine con Aspose OCR per più lingue](/ocr/it/net/ocr-settings/working-with-different-languages/)
+- [Pipeline di pre‑elaborazione OCR – Come riconoscere il testo da un'immagine in C#](/ocr/it/net/ocr-optimization/ocr-preprocessing-pipeline-how-to-recognize-text-from-image/)

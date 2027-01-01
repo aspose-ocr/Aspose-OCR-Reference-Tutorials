@@ -213,12 +213,12 @@ Kolejne kroki? Spróbuj zamienić język na hiszpański (`ocr.Language.Spanish`)
 
 Masz pytania lub napotkałeś dziwny PDF? zostaw komentarz i szczęśliwego kodowania!  
 
-![How to extract PDF using OCR in Python](image.png "How to extract PDF using OCR in Python")
+
 
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletny działający kod z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Wyodrębnij tekst z obrazu przy użyciu Aspose OCR – przewodnik krok po kroku](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Rozpoznaj tekst PDF – operacje OCR z Aspose.OCR dla Java](/ocr/english/java/ocr-operations/)
-- [Wyodrębnij tekst z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Wyodrębnij tekst z obrazu przy użyciu Aspose OCR – przewodnik krok po kroku](/ocr/pl/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Rozpoznaj tekst PDF – operacje OCR z Aspose.OCR dla Java](/ocr/pl/java/ocr-operations/)
+- [Wyodrębnij tekst z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/pl/net/ocr-configuration/ocr-operation-with-language-selection/)

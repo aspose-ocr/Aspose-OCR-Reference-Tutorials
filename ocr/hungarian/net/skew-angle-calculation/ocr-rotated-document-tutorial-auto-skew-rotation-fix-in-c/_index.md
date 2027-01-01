@@ -266,6 +266,6 @@ Van kérdésed a PDF-ek, többoldalas TIFF-ek kezelése vagy az Azure Functions 
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [ocr dokumentum mód – Területek detektálása mód az OCR képfelismerésben](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
-- [Kép szövegének kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose OCR oktató – Optikai karakterfelismerés](/ocr/english/)
+- [ocr dokumentum mód – Területek detektálása mód az OCR képfelismerésben](/ocr/hu/net/text-recognition/ocr-detect-areas-mode/)
+- [Kép szövegének kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose OCR oktató – Optikai karakterfelismerés](/ocr/hu/)

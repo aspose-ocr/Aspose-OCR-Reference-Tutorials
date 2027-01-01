@@ -261,12 +261,12 @@ Thank you for your business!
 
 祝程式開發順利，願你的 OCR 結果永遠清晰如水晶！  
 
-![顯示如何使用 Aspose OCR 識別圖像文字的螢幕截圖](/images/ocr_output.png){alt="顯示如何使用 Aspose OCR 識別圖像文字的螢幕截圖"}
+
 
 ## 接下來該學什麼？
 
 以下教學涵蓋與本指南緊密相關的主題，建立在所示技術之上。每個資源皆提供完整可運作的程式碼範例與步驟說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [使用 Aspose OCR 從圖像提取文字 – 步驟說明指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [將圖像轉換為文字 – 從 URL 執行 OCR](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [使用 Aspose.OCR 以語言選擇提取圖像文字（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [使用 Aspose OCR 從圖像提取文字 – 步驟說明指南](/ocr/zh-hant/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [將圖像轉換為文字 – 從 URL 執行 OCR](/ocr/zh-hant/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [使用 Aspose.OCR 以語言選擇提取圖像文字（C#）](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)

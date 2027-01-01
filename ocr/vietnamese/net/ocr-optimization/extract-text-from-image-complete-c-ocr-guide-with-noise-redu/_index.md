@@ -244,4 +244,4 @@ Sẵn sàng cho bước tiếp theo? Hãy thử đổi ngôn ngữ, thử nghi�
 
 Có câu hỏi, hoặc gặp trường hợp lạ? Để lại bình luận bên dưới; tôi sẵn sàng giúp bạn tinh chỉnh quy trình. Chúc lập trình vui vẻ, và chúc OCR của bạn luôn rõ nét!
 
-![Diagram showing the OCR preprocessing pipeline – extract text from image after noise reduction, adaptive threshold, and deskew](extract-text-from-image-ocr-pipeline.png)
+

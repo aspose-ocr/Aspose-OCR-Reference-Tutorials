@@ -133,7 +133,7 @@ Thank you for your business!
 
 Se l’output appare illeggibile, ricontrolla l’immagine originale—eccessiva sfocatura o oscurità estrema potrebbero richiedere pre‑elaborazioni aggiuntive (ad es. un `SharpenFilter`).
 
-![esempio di come raddrizzare l'immagine](images/deskewed_example.png "come raddrizzare l'immagine – prima e dopo l'elaborazione")
+
 
 *L’immagine sopra mostra la scansione originale inclinata a sinistra e la versione corretta, denoisata e ad alto contrasto a destra.*
 

@@ -79,7 +79,7 @@ A végére egy másol‑beilleszt megoldást kapsz, amelyet bármely képalapú 
 
 Ha valamelyik hiányzik, töltsd le a legújabb JDK‑t az Oracle‑tól vagy az AdoptOpenJDK‑t, és állíts fel egy egyszerű Maven projektet – semmi bonyolult.
 
-![recognize text from images diagram](image.png){alt="képek szövegének felismerése diagram"}
+
 [képek szövegének felismerése diagram](image.png)
 
 ## Aspose OCR könyvtár leírása

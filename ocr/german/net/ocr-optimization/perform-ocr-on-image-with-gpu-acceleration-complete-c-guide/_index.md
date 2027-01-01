@@ -119,7 +119,7 @@ Recognized 12457 characters in 312 ms
 
 Beachten Sie, dass die Verarbeitungszeit für ein mehr‑megabyte‑TIFF im niedrigen Hunderter‑Millisekunden‑Bereich liegt – genau die Beschleunigung, die Sie erwarten, wenn Sie **use GPU OCR**.
 
-![Beispiel für OCR auf Bild](/images/perform-ocr-on-image.png "Screenshot, der die Konsolenausgabe nach dem Durchführen von OCR auf Bild zeigt")
+
 
 *Der obige Screenshot veranschaulicht die Konsolenausgabe nach dem Durchführen von OCR auf Bild mit GPU‑Beschleunigung.*
 

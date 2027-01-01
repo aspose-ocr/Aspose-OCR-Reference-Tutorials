@@ -221,4 +221,4 @@ A: 가능합니다—Aspose 라이브러리를 포함한 JAR를 패키징해 AWS
 
 행복한 코딩 되시고, 텍스트 추출이 빠르고 정확하길 바랍니다! 
 
-![여러 PNG 파일을 처리하는 병렬 OCR 워커를 보여주는 다이어그램](/images/batch-ocr-diagram.png){: .center alt="Batch image OCR processing diagram"}
+

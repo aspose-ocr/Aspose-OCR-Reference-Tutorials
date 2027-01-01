@@ -40,7 +40,7 @@ Trong tutorial này, chúng ta sẽ đi qua một ví dụ hoàn chỉnh, sẵn 
 
 Không cần dịch vụ bên ngoài, không có tệp cấu hình ẩn—chỉ có code C# thuần mà bạn có thể biên dịch và chạy ngay hôm nay.
 
-![Sơ đồ minh họa quy trình OCR hàng loạt](/images/how-to-batch-ocr-flow.png "sơ đồ quy trình OCR hàng loạt")
+
 
 ## Bước 1: Cài đặt Aspose.OCR và thiết lập dự án
 

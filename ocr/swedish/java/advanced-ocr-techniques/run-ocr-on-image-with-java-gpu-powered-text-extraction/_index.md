@@ -200,4 +200,4 @@ Nästa steg? Prova att stänga av GPU‑flaggan för att se prestandaskillnaden,
 
 Lycka till med kodandet, och må dina kvitton alltid vara läsbara!  
 
-![exempel på kör OCR på bild](/images/run-ocr-on-image.png "kör OCR på bild – Java‑exempel")
+

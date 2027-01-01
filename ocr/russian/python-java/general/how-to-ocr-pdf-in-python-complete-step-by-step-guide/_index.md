@@ -184,7 +184,7 @@ In the beginning God created the heavens and the earth. Now the earth was formle
 
 Ниже представлена быстрая визуализация рабочего процесса. Альтернативный текст специально оптимизирован для SEO.
 
-![диаграмма рабочего процесса OCR PDF, показывающая инициализацию движка, настройку языка, параметры рендеринга, распознавание и извлечение текста](/images/ocr-workflow.png)
+
 
 *Диаграмма не требуется для работы кода, но помогает визуальным ученикам понять, где находится каждый шаг.*
 
@@ -206,6 +206,6 @@ In the beginning God created the heavens and the earth. Now the earth was formle
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Распознавание текста PDF – операции OCR с Aspose.OCR для Java](/ocr/english/java/ocr-operations/)
-- [Как выполнять OCR текста изображения с выбором языка, используя Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Как выполнять OCR PDF в .NET с Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [Распознавание текста PDF – операции OCR с Aspose.OCR для Java](/ocr/ru/java/ocr-operations/)
+- [Как выполнять OCR текста изображения с выбором языка, используя Aspose.OCR](/ocr/ru/java/ocr-operations/perform-ocr-language-selection/)
+- [Как выполнять OCR PDF в .NET с Aspose.OCR](/ocr/ru/net/text-recognition/recognize-pdf/)

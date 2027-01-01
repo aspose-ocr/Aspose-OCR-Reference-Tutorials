@@ -205,10 +205,10 @@ Hello World
 
 質問や難しい画像に直面したら、下にコメントを残してください。ハッピーコーディング！
 
-![画像をテキストに変換 Java の例出力](image.png "画像をテキストに変換 Java")
+
 
 ## 次に学ぶべきこと？
 
-- [Aspose OCR でテキスト画像を認識 – 完全な Java OCR チュートリアル](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Aspose.OCR BufferedImage を使用した Java での画像からテキストへの変換](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [Aspose.OCR for Java を使用して URL から画像のテキストを抽出する方法](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Aspose OCR でテキスト画像を認識 – 完全な Java OCR チュートリアル](/ocr/ja/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Aspose.OCR BufferedImage を使用した Java での画像からテキストへの変換](/ocr/ja/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Aspose.OCR for Java を使用して URL から画像のテキストを抽出する方法](/ocr/ja/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

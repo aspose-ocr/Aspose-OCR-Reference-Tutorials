@@ -278,6 +278,6 @@ Aspose OCR 會在套用前置處理管線前，自動把彩色影像轉成灰階
 
 以下教學與本篇內容密切相關，能在此基礎上延伸更多技巧。每個資源都提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並探索在專案中實作的不同方式。
 
-- [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [How to calculate skew angle java using Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
+- [How to Set License and Verify Aspose.OCR License in Java](/ocr/zh-hant/java/ocr-basics/set-license/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/zh-hant/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [How to calculate skew angle java using Aspose.OCR](/ocr/zh-hant/java/ocr-basics/calculate-skew-angle/)

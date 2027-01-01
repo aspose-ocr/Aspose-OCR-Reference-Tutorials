@@ -201,7 +201,7 @@ Nu kan elke client een PDF POSTen en een array van HTML‑strings ontvangen—pe
 
 Hieronder staat een schematisch overzicht van de stroom (primaire zoekterm staat in de alt‑tekst voor SEO):
 
-![ocr multi page pdf conversie flow diagram](/images/ocr-multi-page-pdf-flow.png "ocr multi page pdf conversie flow")
+
 
 *Het diagram toont: PDF laden → HTML‑output instellen → Recognize → Per‑pagina HTML opslaan.*
 

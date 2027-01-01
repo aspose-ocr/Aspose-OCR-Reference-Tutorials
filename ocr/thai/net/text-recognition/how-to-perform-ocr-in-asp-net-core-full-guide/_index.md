@@ -153,7 +153,7 @@ curl -X POST http://localhost:5000/ocr/upload \
 
 ด้านล่างเป็นภาพหน้าจอตัวอย่างที่แสดงการตอบกลับ JSON ที่คุณจะได้รับหลังจากคำขอ OCR สำเร็จ.
 
-![ผลลัพธ์การทำ OCR – ภาพหน้าจอของการตอบกลับ JSON แสดงข้อความที่ดึงจากภาพ](/images/ocr-result.png)
+
 
 *ข้อความแทนภาพ:* **ผลลัพธ์การทำ OCR แสดงภาพหน้าจอที่แสดงข้อความที่ดึงจากภาพ**
 
@@ -230,6 +230,6 @@ public async Task<IActionResult> BatchUpload([FromForm] List<IFormFile> files)
 
 ## บทเรียนที่เกี่ยวข้อง
 
-- [วิธี OCR ภาพ – ทำ OCR บนภาพใน OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [วิธีใช้ Aspose เพื่อจดจำภาพจากสตรีมใน OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [วิธีตั้งค่าค่าธรณีใน OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [วิธี OCR ภาพ – ทำ OCR บนภาพใน OCR Image Recognition](/ocr/th/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [วิธีใช้ Aspose เพื่อจดจำภาพจากสตรีมใน OCR Image Recognition](/ocr/th/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [วิธีตั้งค่าค่าธรณีใน OCR Image Recognition](/ocr/th/net/ocr-settings/set-threshold-value/)

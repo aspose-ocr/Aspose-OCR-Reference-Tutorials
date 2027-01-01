@@ -43,7 +43,7 @@ Er zijn geen extra systeem‑niveau afhankelijkheden nodig; de Aspose OCR engine
 
 ---
 
-![Voorbeeld van OCR op afbeelding](image.png "Voorbeeld van OCR uitvoeren op afbeelding met Aspose OCR en een LLM post‑processor")
+
 
 *Afbeeldings‑alt‑tekst: “perform OCR on image – Aspose OCR output vóór en na AI‑opschoning”*
 

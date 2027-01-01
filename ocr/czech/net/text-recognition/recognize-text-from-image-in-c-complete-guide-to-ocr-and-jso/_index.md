@@ -282,4 +282,4 @@ Další kroky? Zkuste předat JSON do front‑endu, který kreslí ohraničujíc
 
 Máte další otázky ohledně OCR, Aspose nebo práce s JSON? Zanechte komentář níže a šťastné kódování! 
 
-![Příklad obrázku účtenky pro rozpoznání textu z obrázku](receipt.jpg "Příklad obrázku účtenky")
+

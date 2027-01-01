@@ -256,4 +256,4 @@ Voel je vrij om de `PdfExportOptions` (compressie, PDF‑versie, etc.) aan te pa
 
 Heb je vragen over het schalen naar duizenden bestanden of het integreren in een ASP.NET API? Laat een reactie achter hieronder of ping me op GitHub—veel plezier met coderen!  
 
-![Voorbeeld van zoekbare PDF](/images/searchable-pdf.png "Voorbeeld van zoekbare PDF")
+

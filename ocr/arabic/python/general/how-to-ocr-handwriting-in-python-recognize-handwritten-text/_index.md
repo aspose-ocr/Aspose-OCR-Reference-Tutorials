@@ -122,7 +122,7 @@ Meeting notes:
 - Review budget next week
 ```
 
-![مثال ناتج التعرف الضوئي على الخط اليدوي](handwriting_ocr_result.png)
+
 
 *نص بديل للصورة: مثال ناتج التعرف الضوئي على الخط اليدوي يظهر النص المعترف به من ملاحظة مكتوبة بخط اليد.*
 
@@ -221,6 +221,6 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/ar/java/ocr-basics/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-language-selection/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/ar/net/ocr-optimization/prepare-rectangles/)

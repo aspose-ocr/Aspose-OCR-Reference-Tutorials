@@ -211,6 +211,6 @@ Hemos cubierto **cómo extraer texto de PDF** de documentos solo de imágenes us
 
 ---
 
-![ejemplo de cómo extraer pdf](images/ocr_flowchart.png){alt="diagrama de flujo de extracción de pdf"}
+
 
 ---

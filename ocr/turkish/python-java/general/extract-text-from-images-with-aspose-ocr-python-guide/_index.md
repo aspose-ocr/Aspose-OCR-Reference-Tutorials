@@ -43,7 +43,7 @@ Sonunda, **görsellerden metin çıkarma** ihtiyacını karşılayacak yeniden k
 
 ---
 
-![Extract text from images example](/images/ocr-extract-text.png "görsellerden metin çıkarma")
+
 
 *Image alt text: “Python’da Aspose OCR kullanarak görsellerden metin çıkarma”*
 

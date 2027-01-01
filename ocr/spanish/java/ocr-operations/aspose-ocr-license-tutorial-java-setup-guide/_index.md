@@ -200,6 +200,6 @@ License problem: License file is invalid or not found.
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo establecer la licencia Aspose OCR y verificarla en Java](/ocr/english/java/ocr-basics/set-license/)
-- [Reconocer texto en una imagen con Aspose OCR – Tutorial completo de OCR en Java](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Cómo extraer texto de un TIFF con Aspose.OCR para Java](/ocr/english/java/ocr-operations/recognize-tiff/)
+- [Cómo establecer la licencia Aspose OCR y verificarla en Java](/ocr/es/java/ocr-basics/set-license/)
+- [Reconocer texto en una imagen con Aspose OCR – Tutorial completo de OCR en Java](/ocr/es/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Cómo extraer texto de un TIFF con Aspose.OCR para Java](/ocr/es/java/ocr-operations/recognize-tiff/)

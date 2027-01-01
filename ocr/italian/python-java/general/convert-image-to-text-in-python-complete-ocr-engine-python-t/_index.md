@@ -175,6 +175,6 @@ Di seguito trovi lo script completo, pronto per l'esecuzione, che mette insieme 
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Estrai Testo da Immagine con Aspose OCR – Guida Passo‑Passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Converti Immagine in Testo – Esegui OCR su Immagine da URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Come Estrarre Testo da Immagine Preparando Rettangoli in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Estrai Testo da Immagine con Aspose OCR – Guida Passo‑Passo](/ocr/it/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Converti Immagine in Testo – Esegui OCR su Immagine da URL](/ocr/it/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Come Estrarre Testo da Immagine Preparando Rettangoli in OCR](/ocr/it/net/ocr-optimization/prepare-rectangles/)

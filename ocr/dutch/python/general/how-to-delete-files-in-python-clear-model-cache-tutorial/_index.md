@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: Hoe je bestanden in Python verwijdert en snel de modelcache leegt. Leer
   hoe je directory‑bestanden in Python opsomt, bestanden filtert op extensie en veilig
   bestanden in Python verwijdert.
-draft: false
 keywords:
 - how to delete files
 - clear model cache

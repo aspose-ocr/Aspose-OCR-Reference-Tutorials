@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Trích xuất văn bản từ hình ảnh bằng Python OCR. Tìm hiểu cách tải hình
   ảnh cho OCR, đọc văn bản từ vùng, và trích xuất văn bản từ hoá đơn chỉ với vài dòng
   mã.
-draft: false
 keywords:
 - extract text from image
 - read text from region
@@ -50,7 +50,7 @@ Trong hướng dẫn này, chúng ta sẽ đi qua một ví dụ hoàn chỉnh, 
 
 Nếu bạn đã có những thứ này, tuyệt vời—hãy bắt đầu. Nếu chưa, tải Python mới nhất từ python.org và cài đặt gói OCR bằng `pip install your-ocr-lib`.
 
-![Ví dụ trích xuất văn bản từ hình ảnh](extract-text-from-image.png "Trích xuất văn bản từ hình ảnh – demo OCR dựa trên vùng")
+
 
 *Hình ảnh trên minh họa vùng (hình chữ nhật màu đỏ) mà chúng ta sẽ nhắm tới để **extract text from image**.*
 
@@ -229,5 +229,5 @@ Hãy thoải mái thử nghiệm
 
 Các hướng dẫn sau đây bao quát các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, hoạt động với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Trích xuất Văn bản từ Hình ảnh – Tối ưu hóa OCR với Aspose.OCR cho .NET](/ocr/english/net/ocr-optimization/)
-- [Cách Trích xuất Văn bản từ Hình ảnh bằng cách Chuẩn bị Các Hình chữ nhật trong OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Trích xuất Văn bản từ Hình ảnh – Tối ưu hóa OCR với Aspose.OCR cho .NET](/ocr/vi/net/ocr-optimization/)
+- [Cách Trích xuất Văn bản từ Hình ảnh bằng cách Chuẩn bị Các Hình chữ nhật trong OCR](/ocr/vi/net/ocr-optimization/prepare-rectangles/)

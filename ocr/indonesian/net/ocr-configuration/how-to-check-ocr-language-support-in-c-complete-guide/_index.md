@@ -98,7 +98,7 @@ Anda akan belajar cara:
 
 Tidak diperlukan dokumentasi eksternal—hanya salin‑tempel kode dan beberapa tips praktik terbaik.
 
-![Diagram cara memeriksa dukungan bahasa OCR](image.png "Diagram yang menunjukkan cara memeriksa dukungan bahasa OCR dalam aplikasi konsol C#")
+
 [Diagram cara memeriksa dukungan bahasa OCR](image.png "Diagram yang menunjukkan cara memeriksa dukungan bahasa OCR dalam aplikasi konsol C#")
 
 ## Jawaban Cepat

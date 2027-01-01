@@ -98,7 +98,7 @@ När programmet körs skrivs “Conversion completed.” ut och du hittar `outpu
 
 | Före (skannad) | Efter (sökbar) |
 |----------------|----------------|
-| ![Skapa sökbar PDF‑exempel](image.png) | Samma visuella layout, men du kan nu skriva text i sökfältet och omedelbart hitta matchningar. |
+|  | Samma visuella layout, men du kan nu skriva text i sökfältet och omedelbart hitta matchningar. |
 
 *(Bilden ovan är en platshållare; ersätt den med en skärmdump av din egen PDF om du publicerar den här handledningen.)*
 

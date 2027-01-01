@@ -90,7 +90,7 @@ url: /zh/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recogniz
 
 > **专业提示：** 在同时拥有集成显卡和独立显卡的笔记本电脑上，通过驱动控制面板强制 JVM 使用独立显卡；否则库会默默回退到 CPU。
 
-![how to enable gpu example](image.png "how to enable gpu example")
+
 [how to enable gpu example](image.png "how to enable gpu example")
 
 *Alt text: 展示 Java 代码片段的如何启用 GPU 示例.*

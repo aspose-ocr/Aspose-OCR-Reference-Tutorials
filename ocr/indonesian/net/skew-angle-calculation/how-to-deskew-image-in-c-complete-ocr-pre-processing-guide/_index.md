@@ -242,7 +242,7 @@ Jika output terlihat berantakan, periksa kembali bahwa gambar sumber tidak diput
 
 ## Contoh Gambar (Bantuan Visual)
 
-![how to deskew image example](/images/deskew-example.png)
+
 
 *Gambar ini menunjukkan sebelum/dan sesudah pemindaian berisik yang diputar 12° yang telah dikoreksi kemiringannya dan dibersihkan.*
 

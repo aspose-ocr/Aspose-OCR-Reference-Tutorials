@@ -42,7 +42,7 @@ Ennyi – nincs nehéz keretrendszer, nincs GPU‑specifikus driver, hacsak nem 
 
 Most merüljünk el a tényleges megvalósításban.
 
-![download huggingface model python workflow](image.png "download huggingface model python diagram")
+
 
 ## 1. lépés: Az OCR motor beállítása és nyelv kiválasztása  
 *(Itt kezdődik a **extract text from image python**.)*

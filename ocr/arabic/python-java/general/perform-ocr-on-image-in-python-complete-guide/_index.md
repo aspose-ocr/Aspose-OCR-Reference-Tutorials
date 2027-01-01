@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: قم بتنفيذ التعرف الضوئي على الأحرف (OCR) على صورة باستخدام بايثون في
   بضع أسطر فقط. تعلّم كيفية تحميل الصورة للتعرف الضوئي على الأحرف، واستخراج النص من
   ملف PNG، واستخدام محرك OCR بكفاءة.
-draft: false
 keywords:
 - perform OCR on image
 - recognize text from PNG
@@ -191,6 +191,6 @@ Recognized text: SN12345
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف طرق تنفيذ بديلة في مشاريعك.
 
-- [تحويل الصورة إلى نص – تنفيذ OCR على صورة من URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [كيفية استخدام AspOCR: مرشحات ما قبل معالجة صورة OCR لـ .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [كيفية استخراج النص من صورة عبر إعداد المستطيلات في OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [تحويل الصورة إلى نص – تنفيذ OCR على صورة من URL](/ocr/ar/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [كيفية استخدام AspOCR: مرشحات ما قبل معالجة صورة OCR لـ .NET](/ocr/ar/net/ocr-optimization/preprocessing-filters-for-image/)
+- [كيفية استخراج النص من صورة عبر إعداد المستطيلات في OCR](/ocr/ar/net/ocr-optimization/prepare-rectangles/)

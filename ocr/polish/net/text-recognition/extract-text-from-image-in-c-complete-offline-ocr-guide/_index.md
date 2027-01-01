@@ -121,7 +121,7 @@ This is an English line.
 
 Jeśli zobaczysz zniekształcone znaki, sprawdź ponownie, czy pakiet języka cyrylicy jest prawidłowo umieszczony w folderze zasobów oraz czy obraz nie jest zbyt rozmyty.
 
-![przykład wyodrębniania tekstu z obrazu](extract_text_image.png "wyodrębnianie tekstu z obrazu")
+
 
 *Tekst alternatywny obrazu: wyodrębnianie tekstu z obrazu – wynik OCR pokazujący linie w języku angielskim i cyrylicą.*
 

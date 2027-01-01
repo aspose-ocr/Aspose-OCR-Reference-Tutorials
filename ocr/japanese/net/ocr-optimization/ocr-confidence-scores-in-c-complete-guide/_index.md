@@ -249,6 +249,6 @@ Happy coding, and may your confidence scores always stay high!
 
 ## What Should You Learn Next?
 
-- [Aspose.OCR を使用した言語選択付き C# での画像テキスト抽出](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [画像認識で認識文字の候補を取得する方法](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [画像認識で JSON 結果を取得するための Aspose OCR の使用方法](/ocr/english/net/text-recognition/get-result-as-json/)
+- [Aspose.OCR を使用した言語選択付き C# での画像テキスト抽出](/ocr/ja/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [画像認識で認識文字の候補を取得する方法](/ocr/ja/net/text-recognition/get-choices-for-recognized-characters/)
+- [画像認識で JSON 結果を取得するための Aspose OCR の使用方法](/ocr/ja/net/text-recognition/get-result-as-json/)

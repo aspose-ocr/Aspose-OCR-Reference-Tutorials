@@ -250,4 +250,4 @@ Boa codificação, e que seus resultados de OCR sejam sempre cristalinos!
 
 --- 
 
-![how to deskew image example](deskew_example.png)
+

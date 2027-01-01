@@ -142,7 +142,7 @@ using (var ocrEngine = new Aspose.Ocr.OcrEngine())
 
 Όταν ανοίξετε το `result.pdf` σε οποιονδήποτε προβολέα PDF, θα δείτε την αρχική εικόνα και θα μπορείτε να επιλέξετε το αναγνωρισμένο κυριλλικό κείμενο. Μια γρήγορη αναζήτηση για μια λέξη που εμφανίζεται στην εικόνα προέλευσης θα πρέπει να επισημαίνει την αντίστοιχη θέση στο PDF.
 
-![OCR conversion result](/images/ocr-conversion.png){alt="Screenshot showing OCR conversion from image to PDF using Aspose OCR in C#"}
+
 
 ## Πλήρες εκτελέσιμο παράδειγμα
 
@@ -228,6 +228,6 @@ namespace ImageToPdfOcrDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Πώς να εκτελέσετε OCR σε C# – Εξαγωγή κειμένου από εικόνα χρησιμοποιώντας Aspose OCR](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
-- [Πώς να εξάγετε κείμενο από εικόνα χρησιμοποιώντας Aspose.OCR για .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/el/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Πώς να εκτελέσετε OCR σε C# – Εξαγωγή κειμένου από εικόνα χρησιμοποιώντας Aspose OCR](/ocr/el/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
+- [Πώς να εξάγετε κείμενο από εικόνα χρησιμοποιώντας Aspose.OCR για .NET](/ocr/el/net/text-recognition/get-recognition-result/)

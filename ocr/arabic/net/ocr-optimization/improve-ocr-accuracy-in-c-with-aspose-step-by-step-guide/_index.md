@@ -139,7 +139,7 @@ Console.WriteLine(ocrResult);
 
 إذا كنت تفضّل مخططًا سريعًا للتدفق، انظر الصورة أدناه. يتضمن نص alt الكلمة المفتاحية الأساسية، لتلبية متطلبات SEO.
 
-![مخطط تدفق تحسين دقة OCR](/images/ocr-accuracy-flow.png "Diagram showing steps to improve OCR accuracy")
+
 
 ## نصائح متقدمة لمزيد من **تحسين دقة OCR**
 

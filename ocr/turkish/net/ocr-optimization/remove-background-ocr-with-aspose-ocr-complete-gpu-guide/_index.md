@@ -38,7 +38,7 @@ Doğru GPU cihazını seçmekten **preprocess image ocr** hattını yapılandır
 
 > **Prerequisites** – .NET 6+ (veya .NET Core 3.1+), Visual Studio 2022 (veya herhangi bir IDE), CUDA desteği olan bir NVIDIA GPU ve Aspose.OCR for .NET lisansı. Henüz lisansınız yoksa Aspose’tan ücretsiz geçici bir anahtar talep edebilirsiniz.
 
-![remove background ocr example](remove-background-ocr.png "remove background ocr"){: .align-center alt="remove background ocr"}
+
 
 ## Step 1: Remove Background OCR – Initialize the GPU Engine
 

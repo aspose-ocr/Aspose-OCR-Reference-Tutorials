@@ -42,7 +42,7 @@ url: /zh-hant/net/text-recognition/convert-image-to-json-with-aspose-ocr-step-by
 
 ## 使用 Aspose OCR 將圖像轉換為 JSON
 
-![將圖像轉換為 JSON 範例](image.png "將圖像轉換為 JSON 範例")
+
 
 以下是一個 **complete, self‑contained program**，從引擎建立到檔案寫入全部涵蓋。每個區塊都有註解，讓您了解 *為何* 這樣做。
 

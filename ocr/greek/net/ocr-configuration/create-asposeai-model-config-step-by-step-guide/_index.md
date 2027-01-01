@@ -274,6 +274,6 @@ The quick brown fox jumps over the lazy dog.
 
 Τα παρακάτω σεμινάρια καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Εξάγετε OCR – Ρύθμιση OCR](/ocr/english/net/ocr-configuration/)
-- [Πώς να Ορίσετε Τιμή Κατωφλίου στην Αναγνώριση Εικόνας OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [Πώς να Χρησιμοποιήσετε AspOCR: Προεπεξεργασία Φίλτρων Εικόνας OCR για .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Πώς να Εξάγετε OCR – Ρύθμιση OCR](/ocr/el/net/ocr-configuration/)
+- [Πώς να Ορίσετε Τιμή Κατωφλίου στην Αναγνώριση Εικόνας OCR](/ocr/el/net/ocr-settings/set-threshold-value/)
+- [Πώς να Χρησιμοποιήσετε AspOCR: Προεπεξεργασία Φίλτρων Εικόνας OCR για .NET](/ocr/el/net/ocr-optimization/preprocessing-filters-for-image/)

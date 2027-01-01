@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Erfahren Sie, wie Sie den OCR‑Bereich von Interesse nutzen, um ein Bild
   für die OCR zu laden und Text aus einem Rechteck zu extrahieren – ideal, um den
   Betrag auf einer Rechnung zu erkennen.
-draft: false
 keywords:
 - ocr region of interest
 - extract text from rectangle
@@ -222,6 +222,6 @@ Wenn Sie auf ein Problem stoßen, hinterlassen Sie unten einen Kommentar – hap
 
 ## Was sollten Sie als Nächstes lernen?
 
-- [Wie man Text aus Bild extrahiert, indem man Rechtecke für OCR vorbereitet](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Text aus Bild Java mit Aspose.OCR Detect Areas Mode extrahieren](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Text aus Bild – OCR‑Optimierung mit Aspose.OCR für .NET](/ocr/english/net/ocr-optimization/)
+- [Wie man Text aus Bild extrahiert, indem man Rechtecke für OCR vorbereitet](/ocr/de/net/ocr-optimization/prepare-rectangles/)
+- [Text aus Bild Java mit Aspose.OCR Detect Areas Mode extrahieren](/ocr/de/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Text aus Bild – OCR‑Optimierung mit Aspose.OCR für .NET](/ocr/de/net/ocr-optimization/)

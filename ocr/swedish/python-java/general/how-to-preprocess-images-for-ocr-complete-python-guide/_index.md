@@ -78,7 +78,7 @@ I den här handledningen går vi igenom ett praktiskt exempel som visar **hur ma
 
 Nedan bryter vi ner varje steg, förklarar **varför** det är viktigt, och visar exakt den kod du behöver.
 
-![exempel på hur man förbehandlar bilder för OCR](image.png "exempel på hur man förbehandlar bilder för OCR")
+
 
 ## Steg 1: Skapa en OCR‑motorinstans
 
@@ -220,6 +220,6 @@ Lycka till med kodandet, och må din OCR alltid vara exakt!
 
 De följande handledningarna täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Hur man ställer in tröskelvärde i OCR‑bildigenkänning](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [Hur man OCR:ar bild – Utför OCR på bild i OCR‑bildigenkänning](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/sv/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Hur man ställer in tröskelvärde i OCR‑bildigenkänning](/ocr/sv/net/ocr-settings/set-threshold-value/)
+- [Hur man OCR:ar bild – Utför OCR på bild i OCR‑bildigenkänning](/ocr/sv/net/image-and-drawing-recognition/perform-ocr-on-image/)

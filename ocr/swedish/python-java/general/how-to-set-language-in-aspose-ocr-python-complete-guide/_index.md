@@ -158,7 +158,7 @@ Dessa tips håller din OCR‑pipeline robust, även när indata inte är perfekt
 
 ## Visuell referens
 
-![how to set language in Aspose OCR example](image.png "Screenshot showing how to set language in Aspose OCR Python example")
+
 
 *Alt‑text:* **hur man ställer in språk** skärmdump som illustrerar språkegenskapsinställningen i en Python‑IDE.
 

@@ -195,4 +195,4 @@ Készen állsz a következő kihívásra? Próbáld meg kombinálni ezt a **extr
 
 Ha elakadsz vagy van egy okos optimalizációd, oszd meg a megjegyzésben. Boldog kódolást!  
 
-![hogyan OCR-eljünk arab példát](arabic-ocr-example.png){alt="hogyan OCR-eljünk arab példát"}
+

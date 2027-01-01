@@ -254,6 +254,6 @@ ai.free_resources()
 
 ## 接下來該學什麼？
 
-- [使用 Aspose OCR 從影像擷取文字 – 步驟說明指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [如何使用 Aspose.OCR for .NET 取得 OCR 結果](/ocr/english/net/text-recognition/get-recognition-result/)
-- [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [使用 Aspose OCR 從影像擷取文字 – 步驟說明指南](/ocr/zh-hant/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [如何使用 Aspose.OCR for .NET 取得 OCR 結果](/ocr/zh-hant/net/text-recognition/get-recognition-result/)
+- [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/zh-hant/net/text-recognition/recognize-pdf/)

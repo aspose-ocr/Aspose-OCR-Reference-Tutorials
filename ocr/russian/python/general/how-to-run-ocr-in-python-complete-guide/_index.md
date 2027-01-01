@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Как пошагово выполнять OCR и повышать точность распознавания с помощью
   простых текстовых методов OCR. Узнайте быстрый рабочий процесс для надёжного извлечения
   текста.
-draft: false
 keywords:
 - how to run OCR
 - improve OCR accuracy
@@ -284,6 +284,6 @@ Total $60.50
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в своих проектах.
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
-- [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/ru/java/ocr-operations/perform-ocr-language-selection/)
+- [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/ru/java/advanced-ocr-techniques/)
+- [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/ru/net/text-recognition/ocr-detect-areas-mode/)

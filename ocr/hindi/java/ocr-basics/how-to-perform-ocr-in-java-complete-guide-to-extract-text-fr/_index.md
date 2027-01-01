@@ -65,7 +65,7 @@ url: /hi/java/ocr-basics/how-to-perform-ocr-in-java-complete-guide-to-extract-te
 
 अंत तक आपके पास एक self‑contained जावा प्रोग्राम होगा जिसे आप किसी भी प्रोजेक्ट में डाल सकते हैं और तुरंत चला सकते हैं।
 
-![OCR करने का उदाहरण](ocr-example.png "जावा में OCR करने का चित्रण")
+
 
 ## चरण 1 – OCR लाइब्रेरी इंस्टॉल और इम्पोर्ट करें (ocr in java)
 
@@ -232,6 +232,6 @@ for (File img : new File("batchFolder").listFiles()) {
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर करने में मदद करेंगे।
 
-- [छवियों से टेक्स्ट निकालें – जावा के लिए Aspose.OCR के साथ OCR बेसिक्स](/ocr/english/java/ocr-basics/)
-- [जावा में Aspose.OCR BufferedImage का उपयोग करके इमेज को टेक्स्ट में बदलें](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट को OCR कैसे करें](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [छवियों से टेक्स्ट निकालें – जावा के लिए Aspose.OCR के साथ OCR बेसिक्स](/ocr/hi/java/ocr-basics/)
+- [जावा में Aspose.OCR BufferedImage का उपयोग करके इमेज को टेक्स्ट में बदलें](/ocr/hi/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट को OCR कैसे करें](/ocr/hi/java/ocr-operations/perform-ocr-language-selection/)

@@ -186,7 +186,7 @@ Total: $1,250.00
 
 ส่วนขยายทั้งหมดนี้สร้างบนรูปแบบหลักที่เราอธิบาย: **โหลดรูปภาพสำหรับ OCR**, ตั้งค่า **วิธีตั้งค่า OCR**, กำหนดพื้นที่, รันเอนจิน, และจัดการผลลัพธ์
 
-![Screenshot showing ROI highlighted on a form – load image for OCR example](roi-screenshot.png "load image for OCR example")
+
 
 *ข้อความแทนรูปภาพ: โหลดรูปภาพสำหรับ OCR – พื้นที่สนใจที่ไฮไลท์บนฟอร์มตัวอย่าง*
 

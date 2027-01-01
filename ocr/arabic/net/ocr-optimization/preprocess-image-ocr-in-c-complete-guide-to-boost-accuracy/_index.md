@@ -178,4 +178,4 @@ Aspose.OCR يأتي مع مجموعة متنوعة من الفلاتر: `GammaCo
 
 برمجة سعيدة، ولتكن OCR دائمًا واضحة كالكريستال!
 
-![preprocess image OCR example](/images/ocr-preprocess-example.png "Illustration of preprocessing steps for OCR")
+

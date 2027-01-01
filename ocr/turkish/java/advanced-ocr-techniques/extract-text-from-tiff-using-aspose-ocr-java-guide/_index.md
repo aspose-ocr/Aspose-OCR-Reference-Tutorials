@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Tiff dosyalarından metin çıkarma, Aspose OCR Java ile paralel OCR işleme
   ortamında. Bu özlü Aspose OCR Java örneği, çok çekirdekli iş parçacığıyla performansı
   nasıl artıracağınızı gösterir.
-draft: false
 keywords:
 - extract text from tiff
 - aspose ocr java example
@@ -52,7 +52,7 @@ Hiç **tiff dosyalarından metin çıkarma** ihtiyacı duydunuz ama sürecin sal
 
 Bu temelleri karşıladıysanız, hemen başlayalım.
 
-![Aspose OCR Java kullanarak tiff dosyalarından metin çıkarma – paralel işleme diyagramı](image.png "Paralel OCR işleme, tiff dosyalarından metin çıkarma sürecini gösteren diyagram")
+
 
 ## Adım 1: Projenizi Kurun – en hızlı Aspose OCR Java örneği
 
@@ -160,6 +160,6 @@ Tek dosya demosu öğrenmek için harika, ancak üretimde genellikle toplu iş g
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Metin Çıkarma Görüntüleri – Aspose.OCR for Java ile OCR Temelleri](/ocr/english/java/ocr-basics/)
-- [Görüntüden Metin Çıkarma Java – Aspose.OCR Detect Areas Modu](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [URL'den Görüntüyle Metin Çıkarma – Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Metin Çıkarma Görüntüleri – Aspose.OCR for Java ile OCR Temelleri](/ocr/tr/java/ocr-basics/)
+- [Görüntüden Metin Çıkarma Java – Aspose.OCR Detect Areas Modu](/ocr/tr/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [URL'den Görüntüyle Metin Çıkarma – Aspose.OCR for Java](/ocr/tr/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

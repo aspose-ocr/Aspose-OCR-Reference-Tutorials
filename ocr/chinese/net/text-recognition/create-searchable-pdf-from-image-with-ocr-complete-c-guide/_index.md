@@ -60,7 +60,7 @@ url: /zh/net/text-recognition/create-searchable-pdf-from-image-with-ocr-complete
 
 如果你已经具备上述条件，太好了——让我们开始吧。
 
-![使用 Aspose OCR 在 C# 中创建可搜索的 PDF](image-create-searchable-pdf.png){alt="使用 Aspose OCR 在 C# 中创建可搜索的 PDF"}
+
 
 ## 创建可搜索 PDF – 步骤概览
 
@@ -264,6 +264,6 @@ class PdfExportTutorial
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并探索在项目中的其他实现方式。
 
-- [使用 Aspose.OCR 的语言选择提取图像文本 C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [如何使用 Aspose.OCR 在 .NET 中对 PDF 进行 OCR](/ocr/hindi/net/text-recognition/recognize-pdf/)
-- [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)
+- [使用 Aspose.OCR 的语言选择提取图像文本 C#](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [如何使用 Aspose.OCR 在 .NET 中对 PDF 进行 OCR](/ocr/zh/net/text-recognition/recognize-pdf/)
+- [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/zh/net/text-recognition/recognize-pdf/)

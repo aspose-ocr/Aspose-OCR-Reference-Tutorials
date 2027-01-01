@@ -39,7 +39,7 @@ Har du någonsin försökt köra ett OCR-jobb bara för att se en “Evaluation 
 
 Inga extra tredjepartsbibliotek krävs; allt finns i Aspose‑paketet.
 
-![Illustration för hur man anger licens](image.png "Hur man anger licens")
+
 
 ## Steg 1: Installera Aspose.OCR NuGet‑paketet
 

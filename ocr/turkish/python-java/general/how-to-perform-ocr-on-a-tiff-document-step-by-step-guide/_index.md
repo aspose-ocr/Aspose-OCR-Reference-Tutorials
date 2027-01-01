@@ -43,7 +43,7 @@ Bu öğreticide, bilmeniz gereken her şeyi adım adım ele alacağız: OCR pake
 
 Harici hizmetler yok, bulut anahtarları yok—sadece saniyeler içinde çalışan yerel kod.
 
-![ocr örneği nasıl yapılır](/images/ocr-example.png "TIFF Belgesi Üzerinde OCR Nasıl Yapılır")
+
 
 *Görsel alt metni: TIFF belgesi üzerinde OCR nasıl yapılır – çıkarılan metnin önizlemesi.*
 

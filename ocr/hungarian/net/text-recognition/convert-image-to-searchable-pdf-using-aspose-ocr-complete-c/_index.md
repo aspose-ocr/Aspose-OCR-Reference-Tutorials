@@ -259,6 +259,6 @@ Boldog kódolást, és legyenek a PDF‑eid mindig kereshetők!
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan OCR‑elj PDF‑et .NET‑ben az Aspose.OCR‑rel](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Képek konvertálása PDF‑be C#‑ban – Többoldalas OCR eredmény mentése](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [Hogyan készíts OCR‑t PDF‑hez .NET‑ben az Aspose.OCR‑rel](/ocr/spanish/net/text-recognition/recognize-pdf/)
+- [Hogyan OCR‑elj PDF‑et .NET‑ben az Aspose.OCR‑rel](/ocr/hu/net/text-recognition/recognize-pdf/)
+- [Képek konvertálása PDF‑be C#‑ban – Többoldalas OCR eredmény mentése](/ocr/hu/net/ocr-optimization/save-multipage-result-as-document/)
+- [Hogyan készíts OCR‑t PDF‑hez .NET‑ben az Aspose.OCR‑rel](/ocr/hu/net/text-recognition/recognize-pdf/)

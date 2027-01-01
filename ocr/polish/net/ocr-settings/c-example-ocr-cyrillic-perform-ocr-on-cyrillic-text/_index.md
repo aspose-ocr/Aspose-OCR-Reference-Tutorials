@@ -194,6 +194,6 @@ Eksperymentuj z różnymi jakością obrazów i pakietami językowymi, aby dopas
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak wykonać OCR w C# – Rozpoznawanie tekstu cyrylicą przy użyciu Aspose](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
-- [odczyt tekstu z png – wyodrębnianie tekstu cyrylicą przy użyciu Aspose OCR](/ocr/english/net/ocr-configuration/read-text-from-png-extract-cyrillic-text-with-aspose-ocr/)
-- [Wyodrębnianie tekstu z obrazu w C# – Kompletny przykład Aspose OCR](/ocr/english/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-example/)
+- [Jak wykonać OCR w C# – Rozpoznawanie tekstu cyrylicą przy użyciu Aspose](/ocr/pl/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
+- [odczyt tekstu z png – wyodrębnianie tekstu cyrylicą przy użyciu Aspose OCR](/ocr/pl/net/ocr-configuration/read-text-from-png-extract-cyrillic-text-with-aspose-ocr/)
+- [Wyodrębnianie tekstu z obrazu w C# – Kompletny przykład Aspose OCR](/ocr/pl/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-example/)

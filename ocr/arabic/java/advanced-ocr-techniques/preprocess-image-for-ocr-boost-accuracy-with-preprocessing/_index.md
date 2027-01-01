@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: قم بمعالجة الصورة مسبقًا للتعرف الضوئي على الأحرف لتحسين دقة التعرف بشكل
   كبير باستخدام المعالجة المسبقة مع Aspose OCR Java. اتبع دليلًا كاملاً خطوة بخطوة.
-draft: false
 keywords:
 - preprocess image for OCR
 - improve OCR accuracy with preprocessing
@@ -168,7 +168,7 @@ This is a sample text line for OCR testing.
 
 فيما يلي مخطط يوضح تدفق الصورة عبر كل فلتر. يمكن أن يساعدك في شرح العملية للزملاء أو تضمينه في الوثائق.
 
-![preprocess image for OCR pipeline diagram](pipeline.png "Diagram showing AutoDeskew → DenoiseMedian → ContrastStretch stages for preprocess image for OCR")
+
 
 *نص بديل:* *مخطط preprocess image for OCR يوضح الفلاتر الثلاثة المطبقة قبل التعرف.*
 
@@ -228,6 +228,6 @@ public class PreprocessDemo {
 
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [How to calculate skew angle java using Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/ar/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [How to calculate skew angle java using Aspose.OCR](/ocr/ar/java/ocr-basics/calculate-skew-angle/)

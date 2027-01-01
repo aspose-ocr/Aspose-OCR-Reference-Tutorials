@@ -49,7 +49,7 @@ W tym przewodniku przejdziemy przez cały proces: **wczytanie obrazu do OCR**, w
 
 Jeśli masz już wszystko, weź kawę i zanurzmy się w temacie.
 
-![Diagram przepływu pokazujący, jak wykonać OCR na obrazie, wyodrębnić tekst i wygenerować plik EPUB](perform-ocr-on-image-workflow.png "przepływ OCR na obrazie")
+
 
 ## Krok 1: Wczytaj obraz do OCR
 

@@ -189,7 +189,7 @@ if __name__ == "__main__":
 
 ## Résumé visuel
 
-![how to recognize handwriting example output](/images/handwriting_ocr_output.png)
+
 
 *Texte alternatif :* exemple de reconnaissance d’écriture manuscrite montrant le texte extrait d’une image contenant du texte manuscrit mixte.
 
@@ -207,6 +207,6 @@ Prêt pour le prochain défi ? Essayez d’alimenter la sortie dans un analyse
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui prolongent les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités d’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/fr/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/fr/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/fr/net/ocr-optimization/)

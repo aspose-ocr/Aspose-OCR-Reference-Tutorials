@@ -180,7 +180,7 @@ Votre application **processes images OCR** en temps réel, transformant chaque n
 
 ## Résumé visuel
 
-![exemple de conversion d'images en texte](/images/convert-images-to-text.png "diagramme du flux de travail de conversion d'images en texte")
+
 
 *Le diagramme ci‑dessus visualise le flux de bout en bout : images entrantes → OCR par lots → fichiers texte brut.*
 

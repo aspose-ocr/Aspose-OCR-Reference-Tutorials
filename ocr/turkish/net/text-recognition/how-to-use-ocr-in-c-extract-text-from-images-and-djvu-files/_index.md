@@ -87,7 +87,7 @@ In the beginning God created the heavens and the earth.
 
 Bu kadar—ilk başarılı **DJVU'dan metin çıkarma** işleminiz.
 
-![OCR nasıl kullanılır örneği](/images/ocr-demo.png "C# konsol uygulamasında OCR nasıl kullanılacağını gösteren ekran görüntüsü")
+
 
 *Alt metin: “OCR nasıl kullanılır” konsol çıktısı ekran görüntüsü.*
 

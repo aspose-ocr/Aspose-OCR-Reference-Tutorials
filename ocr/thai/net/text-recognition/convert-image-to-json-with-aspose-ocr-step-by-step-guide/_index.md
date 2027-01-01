@@ -44,7 +44,7 @@ url: /th/net/text-recognition/convert-image-to-json-with-aspose-ocr-step-by-step
 
 ## แปลงภาพเป็น JSON ด้วย Aspose OCR
 
-![convert image to json example](image.png "convert image to json example")
+
 
 ด้านล่างเป็น **complete, self‑contained program** ที่ทำทุกอย่างตั้งแต่การสร้าง engine จนถึงการเขียนไฟล์. แต่ละบล็อกมีคำอธิบายเพื่อให้คุณเห็น *ทำไม* เราถึงทำเช่นนั้น.
 

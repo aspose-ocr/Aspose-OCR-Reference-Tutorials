@@ -104,7 +104,7 @@ Recognized Cyrillic text:
 
 이것이 Aspose OCR을 사용한 **이미지를 텍스트로 변환** 전체 파이프라인입니다.
 
-![인식된 Cyrillic 텍스트를 보여주는 콘솔 출력 스크린샷](/images/ocr-output.png "Cyrillic 읽기 결과")
+
 
 ## 실제 프로젝트에서 이미지 파일에 OCR 실행하기
 

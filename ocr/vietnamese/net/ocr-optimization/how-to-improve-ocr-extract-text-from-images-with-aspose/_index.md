@@ -191,4 +191,4 @@ Bạn cứ thoải mái để lại bình luận nếu gặp khó khăn, hoặc 
 
 ---  
 
-![ví dụ cải thiện OCR](/images/aspose-ocr-example.png "cải thiện OCR – trước và sau khi áp dụng bộ lọc")
+

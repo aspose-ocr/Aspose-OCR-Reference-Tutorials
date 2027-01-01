@@ -269,6 +269,6 @@ Pokud narazíte na problémy, zanechte komentář níže – šťastné kódová
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/cs/java/ocr-operations/perform-ocr-language-selection/)
+- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/cs/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/cs/net/image-and-drawing-recognition/recognize-image-from-stream/)

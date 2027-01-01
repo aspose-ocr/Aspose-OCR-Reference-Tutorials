@@ -235,6 +235,6 @@ wb.Save(@"C:\Output\styled_table.xlsx");
 
 ---
 
-![Create Excel from Image example](image.png "Create Excel from image - Aspose OCR output")
+
 
 *تسمية الصورة: ملف Excel المُنشأ يعكس الجدول الأصلي الملتقط في ملف PNG.*

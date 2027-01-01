@@ -50,7 +50,7 @@ url: /el/net/text-recognition/recognize-text-from-image-in-c-with-aspose-ocr-com
 
 ---
 
-![Διάγραμμα που απεικονίζει τη ροή αναγνώρισης κειμένου από εικόνα με Aspose OCR σε C#](recognize-text-from-image-aspnet-ocr-diagram.png){.align-center alt="αναγνώριση κειμένου από εικόνα χρησιμοποιώντας παράδειγμα Aspose OCR C#"}
+
 
 ## Βήμα 1 – Αναγνώριση Κειμένου από Εικόνα με Aspose OCR
 
@@ -198,6 +198,6 @@ class AutoDetectExample
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/el/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/el/net/text-recognition/get-recognition-result/)
+- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/el/net/image-and-drawing-recognition/recognize-image-from-stream/)

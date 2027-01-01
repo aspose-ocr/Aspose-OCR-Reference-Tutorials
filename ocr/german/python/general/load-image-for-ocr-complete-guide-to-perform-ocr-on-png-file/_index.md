@@ -61,7 +61,7 @@ In diesem Tutorial führen wir Sie durch alles, was Sie benötigen, um **perform
 
 Keine Vorkenntnisse mit `aocr` sind erforderlich; Sie benötigen lediglich eine funktionierende Python 3‑Installation und ein Bild, das Sie lesen möchten. Lassen Sie uns beginnen.
 
-![Beispiel für das Laden eines Bildes für OCR](assets/load-image-ocr.png "Illustration des Ladens eines Bildes für OCR in Python")
+
 
 ## Voraussetzungen
 
@@ -240,6 +240,6 @@ Viel Spaß beim Programmieren, und mögen Ihre OCR‑Pipelines stets fehlerfrei 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Text aus Bild mit Aspose OCR extrahieren – Schritt‑für‑Schritt‑Anleitung](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Wie man ein Bild OCR‑t – OCR auf Bild in OCR‑Bild­erkennung durchführen](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [Text aus Bild extrahieren – OCR‑Optimierung mit Aspose.OCR für .NET](/ocr/english/net/ocr-optimization/)
+- [Text aus Bild mit Aspose OCR extrahieren – Schritt‑für‑Schritt‑Anleitung](/ocr/de/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Wie man ein Bild OCR‑t – OCR auf Bild in OCR‑Bild­erkennung durchführen](/ocr/de/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Text aus Bild extrahieren – OCR‑Optimierung mit Aspose.OCR für .NET](/ocr/de/net/ocr-optimization/)

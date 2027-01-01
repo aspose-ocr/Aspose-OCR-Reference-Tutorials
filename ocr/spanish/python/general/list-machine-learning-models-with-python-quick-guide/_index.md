@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-01-02
 description: lista modelos de aprendizaje automático en Python – aprende cómo verificar
   los modelos disponibles, ver los modelos de IA localmente y listar los modelos con
   Python usando ai_engine_module.
-draft: false
 keywords:
 - list machine learning models
 - check available models
@@ -165,7 +165,7 @@ No es tan legible como la versión de varios pasos, pero demuestra que **listar 
 
 ## Ilustración de imagen
 
-![diagrama de listar modelos de aprendizaje automático mostrando flujo de importación → consulta → salida](image.png "Diagrama del proceso de listado de modelos")
+
 
 *Texto alternativo*: “diagrama de listar modelos de aprendizaje automático que ilustra los pasos de importación, consulta y salida”
 

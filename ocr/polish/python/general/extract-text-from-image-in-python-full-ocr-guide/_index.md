@@ -76,7 +76,7 @@ Nie wymagana jest wcześniejsza znajomość OCR; wystarczy podstawowa konfigurac
 
 ---
 
-![Diagram przedstawiający przepływ wyodrębniania tekstu z obrazu przy użyciu Python OCR](extract-text-from-image-python-ocr.png){alt="wyodrębnianie tekstu z obrazu przy użyciu Python OCR"}
+
 
 ## Wyodrębnianie tekstu z obrazu – krok po kroku OCR w Pythonie
 
@@ -250,6 +250,6 @@ Masz pytania lub napotkałeś problem? zostaw komentarz poniżej i powodzenia w 
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [How to extract table from image using Aspose.OCR for .NET](/ocr/english/net/text-recognition/recognize-table/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/pl/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/pl/net/ocr-optimization/)
+- [How to extract table from image using Aspose.OCR for .NET](/ocr/pl/net/text-recognition/recognize-table/)

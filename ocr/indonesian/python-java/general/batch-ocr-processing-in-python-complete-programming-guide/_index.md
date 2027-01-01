@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Pemrosesan OCR batch di Python menjadi mudah. Pelajari cara mengekstrak
   teks dari kumpulan gambar dan kuasai ekstraksi teks gambar batch dengan thread paralel.
-draft: false
 keywords:
 - batch OCR processing
 - extract text from image batch
@@ -246,5 +246,5 @@ Ada pertanyaan tentang pengaturan bahasa, pra‑pemrosesan gambar, atau penyebar
 
 Tutorial berikut mencakup topik terkait yang erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Batch OCR Gambar dengan Daftar di Aspose.OCR untuk .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/english/net/ocr-optimization/)
+- [Cara Batch OCR Gambar dengan Daftar di Aspose.OCR untuk .NET](/ocr/id/net/ocr-configuration/ocr-operation-with-list/)
+- [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/id/net/ocr-optimization/)

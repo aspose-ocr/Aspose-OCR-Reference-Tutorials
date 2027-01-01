@@ -250,6 +250,6 @@ class Program
 
 以下教學與本指南所示技術緊密相關，並提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，或在自己的專案中探索替代實作方式。
 
-- [使用 Aspose.OCR .NET 從影像擷取文字](/ocr/english/net/image-and-drawing-recognition/)
-- [使用 Aspose.OCR 以語言選擇擷取 C# 影像文字](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [如何使用 OCR – 在未偵測文字區域的情況下辨識影像](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
+- [使用 Aspose.OCR .NET 從影像擷取文字](/ocr/zh-hant/net/image-and-drawing-recognition/)
+- [使用 Aspose.OCR 以語言選擇擷取 C# 影像文字](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [如何使用 OCR – 在未偵測文字區域的情況下辨識影像](/ocr/zh-hant/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)

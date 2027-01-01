@@ -69,7 +69,7 @@ I den här handledningen går vi igenom hela pipeline: laddar kvittobilden, kör
 
 Om du har det, låt oss dyka in—utan onödig prat, bara en fungerande lösning du kan kopiera‑klistra.
 
-![how to perform OCR example diagram](ocr_flow.png)
+
 
 ## Så utför du OCR på kvitton – Översikt
 
@@ -238,5 +238,5 @@ Lycka till med kodningen, och må dina kvitton alltid vara läsbara!
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Hur man använder AspOCR: Förbehandla bild‑OCR‑filter för .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/sv/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Hur man använder AspOCR: Förbehandla bild‑OCR‑filter för .NET](/ocr/sv/net/ocr-optimization/preprocessing-filters-for-image/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Python OCR kullanarak metin görüntülerini tanımayı, metin PNG dosyalarını
   çıkarmayı ve tanınan metni sağlam hata yönetimiyle yazdırmayı öğrenin.
-draft: false
 keywords:
 - recognize text image
 - extract text png
@@ -240,5 +240,5 @@ Kendi ekran görüntülerinizle deneyin, görüntü ön işleme ile oynayın ve 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose OCR Kullanarak Akıştan Görüntü Metni Çıkarma Nasıl Yapılır](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Görüntüyü Metne Dönüştür – URL'den Görüntü Üzerinde OCR Yap](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Aspose OCR Kullanarak Akıştan Görüntü Metni Çıkarma Nasıl Yapılır](/ocr/tr/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Görüntüyü Metne Dönüştür – URL'den Görüntü Üzerinde OCR Yap](/ocr/tr/net/ocr-optimization/perform-ocr-on-image-from-url/)

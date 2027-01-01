@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Ubah gambar menjadi tabel dengan Python menggunakan OCR dan AI. Pelajari
   cara mengekstrak tabel dari gambar, meningkatkan akurasi OCR, dan mendapatkan hasil
   terstruktur dengan cepat.
-draft: false
 keywords:
 - convert image to table
 - extract table from image

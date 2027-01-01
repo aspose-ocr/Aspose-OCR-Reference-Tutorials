@@ -239,4 +239,4 @@ Próbáld ki néhány különböző fotóval, kísérletezz a szűrő sugárral,
 
 Boldog kódolást, és legyen mindig tiszta az OCR‑eredményed! 
 
-![preprocess image OCR example](/images/preprocess-image-ocr.png "preprocess image OCR – before and after processing")
+

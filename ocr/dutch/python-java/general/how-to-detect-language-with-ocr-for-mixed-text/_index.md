@@ -105,7 +105,7 @@ Als de afbeelding Franse secties bevat, zie je `FRENCH` als de gedetecteerde taa
 
 ## Afbeeldingsvoorbeeld (Alt‑tekst voor SEO)
 
-![how to detect language in mixed language OCR image](mixed_lang_invoice.png)
+
 
 *De screenshot hierboven toont een voorbeeldfactuur met zowel Engelse als Franse tekst, en illustreert hoe de OCR‑engine **taal kan detecteren** en de inhoud in één stap kan extraheren.*
 

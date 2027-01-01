@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Tanulja meg, hogyan használja az OCR érdeklődési területet a kép betöltéséhez
   OCR-hez, és szöveget nyerjen ki egy téglalapból – tökéletes a számla összegének
   felismeréséhez.
-draft: false
 keywords:
 - ocr region of interest
 - extract text from rectangle
@@ -223,6 +223,6 @@ Ha elakadsz, írj egy megjegyzést alul – jó OCR‑ozást!
 
 ## Mit tanulj meg legközelebb?
 
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/hu/net/ocr-optimization/prepare-rectangles/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/hu/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/hu/net/ocr-optimization/)

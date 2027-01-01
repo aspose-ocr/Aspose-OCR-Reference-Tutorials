@@ -187,7 +187,7 @@ Als de OCR‑engine geen tekst kan vinden, zal `ocrResult.getText()` een lege st
 
 Al deze uitbreidingen bouwen voort op het kernpatroon dat we net hebben behandeld: **afbeelding laden voor OCR**, configureer **hoe OCR**‑opties, definieer een regio, voer de engine uit, en verwerk het resultaat.
 
-![Schermafbeelding die ROI gemarkeerd op een formulier toont – voorbeeld load image for OCR](roi-screenshot.png "voorbeeld load image for OCR")
+
 
 *Afbeeldings‑alt‑tekst: load image for OCR – gemarkeerde region of interest op een voorbeeldformulier.*
 

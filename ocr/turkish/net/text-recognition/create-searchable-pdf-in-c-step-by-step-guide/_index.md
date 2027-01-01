@@ -44,7 +44,7 @@ Bu rehberde tüm süreci adım adım inceleyeceğiz—taranmış bir görüntüy
 
 Özel bir donanıma, dış hizmetlere ya da gizli yapılandırma dosyalarına ihtiyacınız yok. Sadece birkaç NuGet referansı ve hazırsınız.
 
-![Aranabilir PDF örneği](/images/create-searchable-pdf.png "Aspose OCR kullanarak taranmış bir TIFF'ten aranabilir PDF oluşturma")
+
 
 ---
 

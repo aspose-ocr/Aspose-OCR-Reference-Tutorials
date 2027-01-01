@@ -145,7 +145,7 @@ Als de output er rommelig uitziet, controleer dan dubbel of je aangepaste woorde
 
 ## Visueel overzicht
 
-![diagram hoe OCR uit te voeren](ocr-workflow.png){alt="diagram hoe OCR uit te voeren"}
+
 
 Het diagram hierboven illustreert de stroom van het laden van een afbeelding tot het verkrijgen van schone tekst, en benadrukt waar je aangepaste woordenboeken en tekensets kunt injecteren.
 

@@ -82,7 +82,7 @@ url: /ar/python/general/perform-ocr-on-image-with-aspose-ai-full-python-guide/
 
 الآن بعد أن تم إعداد الأساسيات، دعنا نغوص في الكود.
 
-![perform OCR on image example](image.png)
+
 
 ## perform OCR on image – Step 1: Initialise the OCR engine and load the image
 
@@ -264,5 +264,5 @@ python perform_ocr_on_image.py
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تُبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/ar/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Convert Image to Text – Perform OCR on Image from URL](/ocr/ar/net/ocr-optimization/perform-ocr-on-image-from-url/)

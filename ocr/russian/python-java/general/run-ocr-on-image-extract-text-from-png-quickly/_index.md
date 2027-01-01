@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Запустите OCR на изображении, чтобы извлечь текст из PNG и создать PDF
   с возможностью поиска. Узнайте, как распознавать текст на изображении и конвертировать
   PNG в PDF за считанные минуты.
-draft: false
 keywords:
 - run OCR on image
 - extract text from png
@@ -145,7 +145,7 @@ if __name__ == "__main__":
 
 Если раскомментировать секцию PDF, вы также получите `article_searchable.pdf`, который можно открыть в любом PDF‑просмотрщике и воспользоваться полем поиска **Ctrl + F**, чтобы мгновенно находить слова.
 
-![Пример вывода Run OCR on image](example.png "Run OCR on image – результаты hOCR и PDF")
+
 
 ## Как извлечь текст из PNG с помощью OcrEngine
 

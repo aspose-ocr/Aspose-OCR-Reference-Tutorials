@@ -251,6 +251,6 @@ OCR은 마법이 아니라 깨끗한 입력과 합리적인 후처리를 전제�
 
 다음 튜토리얼들은 이 가이드에서 보여준 기술을 기반으로 하며, 추가 API 기능을 마스터하고 다양한 구현 방식을 탐구할 수 있도록 완전한 코드 예제와 단계별 설명을 제공합니다.
 
-- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/ko/net/ocr-optimization/preprocessing-filters-for-image/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/ko/net/ocr-optimization/prepare-rectangles/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/ko/net/ocr-configuration/ocr-operation-with-language-selection/)

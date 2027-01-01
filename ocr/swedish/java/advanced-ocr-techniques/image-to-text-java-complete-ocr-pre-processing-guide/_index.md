@@ -166,7 +166,7 @@ Dessa justeringar gör **java ocr example** tillräckligt mångsidig för flersp
 
 Nedan är ett enkelt diagram som visar flödet från **image to text java**‑bearbetning.  
 
-![Diagram of image to text java workflow – load image, pre‑process (deskew, binarization), OCR, output text](image-to-text-java-workflow.png)
+
 
 *(Alt‑texten innehåller huvudnyckelordet, vilket uppfyller SEO‑kravet.)*
 

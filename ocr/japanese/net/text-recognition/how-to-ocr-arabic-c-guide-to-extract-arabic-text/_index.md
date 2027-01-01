@@ -189,4 +189,4 @@ OCR の精度は 150 dpi 未満で急激に低下します。Aspose に渡す�
 
 問題が発生したり、便利な最適化手法があればコメントで共有してください。Happy coding!  
 
-![how to ocr arabic example](arabic-ocr-example.png){alt="how to ocr arabic example"}
+

@@ -203,7 +203,7 @@ Testez-le avec différentes langues, essayez le traitement par lots, ou intégre
 
 ---
 
-![extract text from image java example](/images/ocr-sample.png "extract text from image java")  
+  
 [extract text from image java example](/images/ocr-sample.png "extract text from image java")
 
 *Bonne programmation ! Si vous avez rencontré des problèmes, n'hésitez pas à laisser un commentaire ci‑dessous.*

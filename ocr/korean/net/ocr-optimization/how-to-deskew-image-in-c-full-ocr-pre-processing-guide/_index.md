@@ -45,7 +45,7 @@ dotnet add package Aspose.OCR
 
 ---
 
-![이미지 Deskew 예시](/images/deskew-example.png "how to deskew image")
+
 
 *Alt text: how to deskew image – 전후 처리*
 

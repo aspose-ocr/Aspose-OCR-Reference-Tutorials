@@ -192,4 +192,4 @@ Siap untuk langkah berikutnya? Coba integrasikan skrip ini ke dalam API Flask se
 
 Selamat coding, semoga teks yang Anda ekstrak selalu bersih!  
 
-![Workflow diagram showing how to extract text from image using Aspose OCR](workflow.png){: .center-image alt="Alur untuk mengekstrak teks dari gambar menggunakan Aspose OCR"}
+

@@ -248,4 +248,4 @@ Kodu çalıştırın, filtre parametrelerini kendi belge özelliklerinize göre 
 
 --- 
 
-![how to deskew image example](deskew_example.png)
+

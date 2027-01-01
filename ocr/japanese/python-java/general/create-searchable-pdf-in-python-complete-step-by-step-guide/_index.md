@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Python OCR を使用して画像から検索可能な PDF を作成します。OCR を PDF に変換し、画像からテキストを抽出し、画像上で
   OCR を迅速に実行する方法を学びましょう。
-draft: false
 keywords:
 - create searchable pdf
 - convert ocr to pdf
@@ -278,5 +278,5 @@ pdf.add_ocr_text(filtered)
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれているので、API の追加機能習得や別実装アプローチの探索に役立ちます。
 
-- [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/ja/net/ocr-optimization/save-multipage-result-as-document/)
+- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/ja/net/image-and-drawing-recognition/perform-ocr-on-image/)

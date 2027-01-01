@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-03
 description: Διαβάστε δυαδικό αρχείο Java για τη φόρτωση μιας άδειας Aspose OCR. Μάθετε
   τη χρήση του FileInputStream, τη διαχείριση δυαδικών δεδομένων και πρακτικές συμβουλές
   σε αυτόν τον οδηγό βήμα‑βήμα.
-draft: false
 keywords:
 - read binary file java
 - Java FileInputStream

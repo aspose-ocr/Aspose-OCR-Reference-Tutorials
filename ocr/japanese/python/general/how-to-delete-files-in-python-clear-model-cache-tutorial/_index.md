@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: Pythonでファイルを削除し、モデルキャッシュをすばやくクリアする方法。Pythonでディレクトリ内のファイルを一覧表示し、拡張子でファイルをフィルタリングし、安全にファイルを削除する方法を学びましょう。
-draft: false
 keywords:
 - how to delete files
 - clear model cache

@@ -287,10 +287,10 @@ class Program
 
 कोई सवाल या ऐसी इमेज जो सहयोग नहीं कर रही हो? नीचे कमेंट करें, और हैप्पी कोडिंग!
 
-![ocr रूसी टेक्स्ट उदाहरण](ocr-russian-example.png){alt="ocr रूसी टेक्स्ट उदाहरण"}
+
 
 ## संबंधित ट्यूटोरियल
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Extract Text from Image Using Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/hi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [recognize text image with Aspose OCR for multiple languages](/ocr/hi/net/ocr-settings/working-with-different-languages/)
+- [Extract Text from Image Using Aspose.OCR .NET](/ocr/hi/net/image-and-drawing-recognition/)

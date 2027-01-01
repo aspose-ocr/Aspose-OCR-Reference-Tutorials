@@ -278,7 +278,7 @@ Sentiti libero di sperimentare, rompere le cose e poi sistemarle—è così che 
 
 ---
 
-![screenshot di come usare Aspose OCR](/images/aspose-ocr-demo.png){alt="esempio di come usare Aspose OCR che mostra codice Java"}
+
 
 [screenshot di come usare Aspose OCR](/images/aspose-ocr-demo.png)
 

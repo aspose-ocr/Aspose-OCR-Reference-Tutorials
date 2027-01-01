@@ -51,7 +51,7 @@ Heb je ooit **OCR op afbeelding** moeten uitvoeren vanuit een C# console‑app, 
 
 In deze tutorial lopen we een end‑to‑end **aspose ocr example** door die een afbeelding laadt, de tekens extraheert, het resultaat formatteert als mooi opgemaakte JSON, en uiteindelijk **save json file c#** naar schijf schrijft. Aan het einde heb je een zelfstandige programma dat je in elk .NET‑project kunt gebruiken.
 
-![Voorbeeld van OCR op afbeelding](perform-ocr-on-image.png "Schermafbeelding die OCR-resultaat toont – OCR op afbeelding uitvoeren")
+
 
 ## Wat je zult bereiken
 
@@ -270,6 +270,6 @@ Probeer het uit, pas de taalinstellingen aan, en zie de OCR‑nauwkeurigheid ver
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Aspose OCR te gebruiken voor JSON-resultaat bij beeldherkenning](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Afbeeldingstekst extraheren in C# met taalkeuze via Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Hoe tekst uit afbeelding extraheren vanuit stream met Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Hoe Aspose OCR te gebruiken voor JSON-resultaat bij beeldherkenning](/ocr/nl/net/text-recognition/get-result-as-json/)
+- [Afbeeldingstekst extraheren in C# met taalkeuze via Aspose.OCR](/ocr/nl/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Hoe tekst uit afbeelding extraheren vanuit stream met Aspose OCR](/ocr/nl/net/image-and-drawing-recognition/recognize-image-from-stream/)

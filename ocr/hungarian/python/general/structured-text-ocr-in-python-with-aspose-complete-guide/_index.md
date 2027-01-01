@@ -235,7 +235,7 @@ Ha érdekel, hogyan **how to OCR image** fájlokat lehet tömegesen feldolgozni,
 
 ---
 
-![Az Strukturált OCR csővezeték diagramja – bemutatja a load image OCR, előfeldolgozás, OCR motor, AI post‑processing és kimenet lépéseket](/images/structured_ocr_pipeline.png "strukturált szöveg OCR csővezeték")
+
 
 *Kép alt szöveg: strukturált szöveg OCR csővezeték illusztráció*  
 
@@ -251,5 +251,5 @@ Ha elakadsz, hagyj egy megjegyzést alább, vagy nézd meg az Aspose hivatalos d
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan használjuk az Aspose OCR‑t JSON eredményhez képfelismerésben](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Hogyan OCR‑eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Hogyan használjuk az Aspose OCR‑t JSON eredményhez képfelismerésben](/ocr/hu/net/text-recognition/get-result-as-json/)
+- [Hogyan OCR‑eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)

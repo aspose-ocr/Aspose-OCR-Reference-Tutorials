@@ -209,6 +209,6 @@ Jeśli zobaczysz coś podobnego, gratulacje – udało Ci się **załadować mod
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu wraz z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Jak ustawić licencję i zweryfikować licencję Aspose.OCR w Javie](/ocr/english/java/ocr-basics/set-license/)
-- [Jak wykonać OCR tekstu na obrazie z wyborem języka przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Jak wyodrębnić tekst z obrazu ze strumienia przy użyciu Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Jak ustawić licencję i zweryfikować licencję Aspose.OCR w Javie](/ocr/pl/java/ocr-basics/set-license/)
+- [Jak wykonać OCR tekstu na obrazie z wyborem języka przy użyciu Aspose.OCR](/ocr/pl/java/ocr-operations/perform-ocr-language-selection/)
+- [Jak wyodrębnić tekst z obrazu ze strumienia przy użyciu Aspose OCR](/ocr/pl/net/image-and-drawing-recognition/recognize-image-from-stream/)

@@ -212,6 +212,6 @@ Recognized text: Hello, world! This is a sample PNG image.
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움을 줍니다.
 
-- [Recognize Text from Image with Aspose OCR – Full Java Guide](/ocr/english/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/)
-- [Batch Image OCR in Java – Extract Text from PNG Files Fast](/ocr/english/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-- [recognize text image using Aspose OCR GPU – Java](/ocr/english/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)
+- [Recognize Text from Image with Aspose OCR – Full Java Guide](/ocr/ko/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/)
+- [Batch Image OCR in Java – Extract Text from PNG Files Fast](/ocr/ko/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
+- [recognize text image using Aspose OCR GPU – Java](/ocr/ko/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)

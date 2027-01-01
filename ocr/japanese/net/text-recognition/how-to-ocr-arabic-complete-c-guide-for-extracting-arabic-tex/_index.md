@@ -204,7 +204,7 @@ namespace ArabicOcrSample
 
 ---
 
-![コンソールに表示されるアラビア語 OCR 出力のスクリーンショット](/images/ocr-arabic-output.png "アラビア語 OCR の例")
+
 
 *Image alt text: コンソールに表示されるアラビア語 OCR 出力の例*
 

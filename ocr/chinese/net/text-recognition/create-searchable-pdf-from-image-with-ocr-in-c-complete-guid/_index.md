@@ -184,6 +184,6 @@ C:\Your\Path\YOUR_DIRECTORY\invoice_searchable.pdf
 
 ## 相关教程
 
-- [如何在 .NET 中使用 Aspose.OCR 对 PDF 进行 OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [将图像转换为 PDF C# – 保存多页 OCR 结果](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [如何使用 Aspose.OCR 按语言 OCR 图像文本](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [如何在 .NET 中使用 Aspose.OCR 对 PDF 进行 OCR](/ocr/zh/net/text-recognition/recognize-pdf/)
+- [将图像转换为 PDF C# – 保存多页 OCR 结果](/ocr/zh/net/ocr-optimization/save-multipage-result-as-document/)
+- [如何使用 Aspose.OCR 按语言 OCR 图像文本](/ocr/zh/java/ocr-operations/perform-ocr-language-selection/)

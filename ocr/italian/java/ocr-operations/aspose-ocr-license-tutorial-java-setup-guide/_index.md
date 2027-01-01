@@ -196,6 +196,6 @@ Buona programmazione e goditi tutta la potenza di Aspose OCR senza alcuna filigr
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come impostare la licenza Aspose OCR e verificarla in Java](/ocr/english/java/ocr-basics/set-license/)
-- [Riconoscere testo da immagine con Aspose OCR – Tutorial OCR Java completo](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Come estrarre testo da TIFF con Aspose.OCR per Java](/ocr/english/java/ocr-operations/recognize-tiff/)
+- [Come impostare la licenza Aspose OCR e verificarla in Java](/ocr/it/java/ocr-basics/set-license/)
+- [Riconoscere testo da immagine con Aspose OCR – Tutorial OCR Java completo](/ocr/it/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Come estrarre testo da TIFF con Aspose.OCR per Java](/ocr/it/java/ocr-operations/recognize-tiff/)

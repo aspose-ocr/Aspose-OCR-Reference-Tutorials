@@ -281,12 +281,12 @@ Ezt a logikát beépítheted nagyobb alkalmazásokba – legyen szó nyugta‑ol
 
 Van kérdésed a speciális esetekkel kapcsolatban, vagy szeretnél egy izgalmas felhasználási példát megosztani? Írj kommentet alul. Jó kódolást, és élvezd a képek kereshető szöveggé alakítását!  
 
-![hogyan lehet nyelvet felismerni képről](ocr-demo.png "Képernyőkép, amely megmutatja, hogyan lehet nyelvet felismerni képről Python OCR-rel")
+
 
 ## Mit érdemes legközelebb megtanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Szöveg kinyerése képből Aspose OCR-rel – Lépésről‑lépésre útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Hogyan használjuk az AspOCR‑t: Kép előfeldolgozása OCR szűrőkkel .NET‑hez](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Szöveg kinyerése képből Aspose OCR-rel – Lépésről‑lépésre útmutató](/ocr/hu/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Hogyan használjuk az AspOCR‑t: Kép előfeldolgozása OCR szűrőkkel .NET‑hez](/ocr/hu/net/ocr-optimization/preprocessing-filters-for-image/)

@@ -257,7 +257,7 @@ def batch_extract(folder: str):
 
 ## 可视化概览
 
-![预处理图像用于 OCR 示例](/images/ocr_preprocess_example.png "展示预处理图像用于 OCR 流水线的示意图：去倾斜 → 二值化 → 去噪 → OCR 引擎")
+
 
 *该示意图展示了 **preprocess image for OCR** 工作流的每个阶段，从原始扫描到最终文本输出。*
 
@@ -275,6 +275,6 @@ def batch_extract(folder: str):
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整可运行的代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [使用 Aspose OCR 从图像提取文本 – 步骤指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [计算 OCR 图像预处理的倾斜角度](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
-- [如何在 OCR 图像识别中设置阈值](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [使用 Aspose OCR 从图像提取文本 – 步骤指南](/ocr/zh/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [计算 OCR 图像预处理的倾斜角度](/ocr/zh/net/skew-angle-calculation/calculate-skew-angle/)
+- [如何在 OCR 图像识别中设置阈值](/ocr/zh/net/ocr-settings/set-threshold-value/)

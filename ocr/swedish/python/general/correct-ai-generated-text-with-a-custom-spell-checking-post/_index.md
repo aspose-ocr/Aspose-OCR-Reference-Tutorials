@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-15
 description: Korrigera AI‑genererad text omedelbart genom att använda stavningskontroll
   i Python. Lär dig en återanvändbar efterprocessor som rensar upp LLM‑utdata.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -219,4 +219,4 @@ Känn dig fri att experimentera med de valfria inställningarna och dela dina f�
 
 De följande handledningarna behandlar närbesläktade ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationssätt i dina egna projekt.
 
-- [Hur man OCR‑ar bildtext med språk med Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Hur man OCR‑ar bildtext med språk med Aspose.OCR](/ocr/sv/java/ocr-operations/perform-ocr-language-selection/)

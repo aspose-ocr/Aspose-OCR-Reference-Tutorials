@@ -148,7 +148,7 @@ img.save("annotated_output.png")
 img.show()
 ```
 
-![在圖像上執行 OCR 示例 – 顯示邊界框](/images/ocr-bounding-boxes.png "在圖像上執行 OCR – 邊界框疊加")
+
 
 ---
 

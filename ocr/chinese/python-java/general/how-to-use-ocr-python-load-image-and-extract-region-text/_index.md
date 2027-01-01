@@ -225,6 +225,6 @@ A: 先使用 `pdf2image` 或类似工具将每页转换为图像，然后对每�
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并探索在项目中的其他实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [使用 Aspose OCR 从图像提取文本 – 步骤指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [通过准备矩形在 OCR 中提取图像文本](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [如何使用 AspOCR：针对 .NET 的图像 OCR 预处理过滤器](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [使用 Aspose OCR 从图像提取文本 – 步骤指南](/ocr/zh/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [通过准备矩形在 OCR 中提取图像文本](/ocr/zh/net/ocr-optimization/prepare-rectangles/)
+- [如何使用 AspOCR：针对 .NET 的图像 OCR 预处理过滤器](/ocr/zh/net/ocr-optimization/preprocessing-filters-for-image/)

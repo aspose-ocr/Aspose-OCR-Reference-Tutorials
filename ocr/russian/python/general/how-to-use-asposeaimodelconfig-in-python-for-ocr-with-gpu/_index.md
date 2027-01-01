@@ -211,5 +211,5 @@ finally:
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [How to perform OCR on image using Aspose OCR and AI post‑processor in Python](/ocr/english/python/general/how-to-perform-ocr-on-image-using-aspose-ocr-and-ai-post-pro/)
-- [How to Set Language in Aspose OCR with Python – Full Guide](/ocr/english/python-java/general/how-to-set-language-in-aspose-ocr-with-python-full-guide/)
+- [How to perform OCR on image using Aspose OCR and AI post‑processor in Python](/ocr/ru/python/general/how-to-perform-ocr-on-image-using-aspose-ocr-and-ai-post-pro/)
+- [How to Set Language in Aspose OCR with Python – Full Guide](/ocr/ru/python-java/general/how-to-set-language-in-aspose-ocr-with-python-full-guide/)

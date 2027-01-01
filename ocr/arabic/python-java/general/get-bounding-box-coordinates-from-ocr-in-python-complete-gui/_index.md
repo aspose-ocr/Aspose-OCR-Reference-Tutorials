@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: احصل على إحداثيات الصندوق المحيط من الصور باستخدام بايثون. تعلم كيفية
   استخراج النص من صورة بايثون باستخدام Aspose OCR وتحليل JSON في دقائق.
-draft: false
 keywords:
 - get bounding box coordinates
 - extract text from image python
@@ -314,5 +314,5 @@ def box_to_rect(box):
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/ar/net/text-recognition/get-result-as-json/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/ar/net/ocr-optimization/prepare-rectangles/)

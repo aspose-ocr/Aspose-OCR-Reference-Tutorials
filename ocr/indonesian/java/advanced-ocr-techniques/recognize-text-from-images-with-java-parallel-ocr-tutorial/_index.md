@@ -79,7 +79,7 @@ Pada akhir panduan ini Anda akan memiliki solusi salin‑tempel yang dapat Anda 
 
 Jika Anda kekurangan salah satu dari ini, dapatkan JDK terbaru dari Oracle atau AdoptOpenJDK dan siapkan proyek Maven sederhana—tidak perlu yang rumit.
 
-![recognize text from images diagram](image.png){alt="diagram mengenali teks dari gambar"}
+
 [diagram mengenali teks dari gambar](image.png)
 
 ## Definisi pustaka Aspose OCR

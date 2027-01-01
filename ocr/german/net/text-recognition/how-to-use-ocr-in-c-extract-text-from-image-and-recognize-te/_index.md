@@ -48,7 +48,7 @@ Deshalb zeigt Ihnen dieser Leitfaden Schritt für Schritt, wie Sie **Text aus Bi
 
 ---
 
-![Diagramm, das den OCR-Prozess auf einem Foto zeigt](path/to/ocr-diagram.png "Diagramm, das den OCR-Prozess auf einem Foto zeigt")
+
 
 ## So verwenden Sie OCR: Engine einrichten
 

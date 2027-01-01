@@ -111,7 +111,7 @@ This is an offline test.
 
 Pokud je výstup prázdný, zkontrolujte `ResourcesPath` a ujistěte se, že jazykový modul (např. `English`) je přítomen.
 
-![rozpoznat text z obrázku pomocí Aspose OCR](/images/offline_ocr_demo.png "rozpoznat text z obrázku")
+
 
 *Snímek obrazovky výše ukazuje výstup konzole po extrakci textu z png.*
 

@@ -218,7 +218,7 @@ Her `OcrEngine` örneği bağımsızdır, bu yüzden farklı iş parçacıkları
 
 ## Görsel Özet
 
-![OCR ön işleme sırasında kontrastı artırma](/images/ocr-contrast-pipeline.png "Kontrastı artıran, gürültüyü kaldıran ve görüntüyü OCR için hazırlayan görüntü‑işleme boru hattının illüstrasyonu")
+
 
 *Şema, ham girdi → deskew → denoise → contrast boost → binarization → OCR akışını gösterir.*
 

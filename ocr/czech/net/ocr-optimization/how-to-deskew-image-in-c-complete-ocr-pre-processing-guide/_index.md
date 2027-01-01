@@ -59,7 +59,7 @@ V tomto tutoriálu projdeme praktickým, end‑to‑end řešením, které **př
 
 To je vše. Žádné extra nativní knihovny, žádné Docker kontejnery – pouze čistý spravovaný kód.
 
-![Diagram showing how to deskew image, denoise, boost contrast, then OCR](/images/ocr-pipeline.png "How to deskew image workflow – preprocessing steps before OCR")
+
 
 *Alt text obrázku: “Postup opravy zkosení obrázku ilustrující kroky předzpracování pro OCR.”*
 
@@ -222,6 +222,6 @@ Neváhejte ladit kombinaci filtrů, pohrát si s rozlišením obrázků nebo dok
 
 ## Related Tutorials
 
-- [Předzpracování obrázku OCR s filtry Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Jak extrahovat text z obrázku přípravou obdélníků v OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Jak nastavit prahovou hodnotu v OCR rozpoznávání obrázku](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Předzpracování obrázku OCR s filtry Aspose.OCR pro .NET](/ocr/cs/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Jak extrahovat text z obrázku přípravou obdélníků v OCR](/ocr/cs/net/ocr-optimization/prepare-rectangles/)
+- [Jak nastavit prahovou hodnotu v OCR rozpoznávání obrázku](/ocr/cs/net/ocr-settings/set-threshold-value/)

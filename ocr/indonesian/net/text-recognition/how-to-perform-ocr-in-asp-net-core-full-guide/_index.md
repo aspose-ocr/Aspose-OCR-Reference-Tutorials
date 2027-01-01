@@ -154,7 +154,7 @@ Jika gambar tidak mengandung karakter yang dapat dikenali, string akan kosong—
 
 Di bawah ini adalah screenshot placeholder yang menunjukkan respons JSON yang akan Anda terima setelah permintaan OCR berhasil.
 
-![Hasil cara melakukan OCR – screenshot respons JSON yang menampilkan teks yang diekstrak](/images/ocr-result.png)
+
 
 *Alt text:* **screenshot hasil cara melakukan OCR yang menampilkan teks yang diekstrak dari gambar**
 
@@ -231,6 +231,6 @@ Selamat coding, semoga teks Anda selalu terbaca!
 
 ## Tutorial Terkait
 
-- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [How to Use Aspose to Recognize Image from Stream in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/id/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [How to Use Aspose to Recognize Image from Stream in OCR Image Recognition](/ocr/id/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/id/net/ocr-settings/set-threshold-value/)

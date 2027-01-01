@@ -283,10 +283,10 @@ A: 물론입니다. 파이프라인 생성을 메서드로 감싸고 각 파일 
 
 ---
 
-![Deskewed image example](deskewed_example.png){alt="Aspose OCR을 사용한 이미지 기울기 보정 예시"}
+
 
 ## 관련 튜토리얼
 
-- [Aspose.OCR 필터를 사용한 .NET 이미지 OCR 전처리](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [OCR 이미지 인식에서 임계값 설정 방법](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [이미지 OCR 수행 – OCR 이미지 인식에서 이미지에 OCR 적용](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Aspose.OCR 필터를 사용한 .NET 이미지 OCR 전처리](/ocr/ko/net/ocr-optimization/preprocessing-filters-for-image/)
+- [OCR 이미지 인식에서 임계값 설정 방법](/ocr/ko/net/ocr-settings/set-threshold-value/)
+- [이미지 OCR 수행 – OCR 이미지 인식에서 이미지에 OCR 적용](/ocr/ko/net/image-and-drawing-recognition/perform-ocr-on-image/)

@@ -188,7 +188,7 @@ Observa cómo la versión mejorada por IA corrigió los errores de mezcla de cer
 
 A continuación hay un diagrama sencillo que describe el flujo.
 
-![Diagram showing steps to run OCR on PDF and improve OCR accuracy with an AI post‑processor](run-ocr-on-pdf-diagram.png)
+
 
 ---
 
@@ -250,6 +250,6 @@ Si has seguido los pasos, ahora tienes una base sólida para crear documentos ro
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)
-- [.NET에서 Aspose.OCR을 사용하여 PDF OCR하는 방법](/ocr/korean/net/text-recognition/recognize-pdf/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/es/net/text-recognition/recognize-pdf/)
+- [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/es/net/text-recognition/recognize-pdf/)
+- [.NET에서 Aspose.OCR을 사용하여 PDF OCR하는 방법](/ocr/es/net/text-recognition/recognize-pdf/)

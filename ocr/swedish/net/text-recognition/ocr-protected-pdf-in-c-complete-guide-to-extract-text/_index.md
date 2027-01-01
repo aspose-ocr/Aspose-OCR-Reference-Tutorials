@@ -71,7 +71,7 @@ I den här handledningen går vi igenom ett fullt fungerande C#‑exempel som **
 
 Om du har det, låt oss dyka in.
 
-![ocr skyddad pdf arbetsflöde](ocr-protected-pdf.png "ocr skyddad pdf arbetsflöde")
+
 
 ## OCR-skyddad PDF: Ställa in miljön
 
@@ -277,6 +277,6 @@ Har du frågor eller stött på en knasig PDF? Lämna en kommentar nedan, och ly
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man OCR:ar PDF i .NET med Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Konvertera bilder till PDF C# – Spara flersidig OCR‑resultat](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [Hur man använder Aspose.OCR för PDF OCR i .NET](/ocr/hongkong/net/text-recognition/recognize-pdf/)
+- [Hur man OCR:ar PDF i .NET med Aspose.OCR](/ocr/sv/net/text-recognition/recognize-pdf/)
+- [Konvertera bilder till PDF C# – Spara flersidig OCR‑resultat](/ocr/sv/net/ocr-optimization/save-multipage-result-as-document/)
+- [Hur man använder Aspose.OCR för PDF OCR i .NET](/ocr/sv/net/text-recognition/recognize-pdf/)

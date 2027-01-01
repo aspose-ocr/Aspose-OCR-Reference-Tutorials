@@ -251,6 +251,6 @@ Elk van deze onderwerpen bouwt voort op de configuratieconcepten die hier behand
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Daftar model pembelajaran mesin dengan Python – Panduan Cepat](/ocr/indonesian/python/general/list-machine-learning-models-with-python-quick-guide/)
-- [How to Deskew Image – GPU‑Accelerated OCR Guide](/ocr/english/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/)
-- [How to Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
+- Daftar model pembelajaran mesin dengan Python – Panduan Cepat
+- [How to Deskew Image – GPU‑Accelerated OCR Guide](/ocr/nl/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/)
+- [How to Set Threads Count to Improve OCR Accuracy in .NET](/ocr/nl/net/ocr-settings/set-threads-count/)

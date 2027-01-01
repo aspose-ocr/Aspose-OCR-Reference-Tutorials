@@ -203,4 +203,4 @@ Essas extensões se baseiam na mesma fundação `Aspose OCR AI` que você acabou
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Pós‑processamento OCR – Obter opções de caracteres](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
+- [Pós‑processamento OCR – Obter opções de caracteres](/ocr/pt/net/text-recognition/get-choices-for-recognized-characters/)

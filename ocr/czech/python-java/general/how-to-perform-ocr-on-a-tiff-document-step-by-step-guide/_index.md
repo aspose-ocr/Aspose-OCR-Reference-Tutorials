@@ -44,7 +44,7 @@ V tomto tutoriálu projdeme vše, co potřebujete vědět: od instalace OCR bal�
 
 ---
 
-![jak provést OCR příklad](/images/ocr-example.png "jak provést OCR na TIFF dokumentu")
+
 
 *Alt text obrázku: jak provést OCR na TIFF dokumentu – náhled extrahovaného textu.*
 

@@ -147,7 +147,7 @@ public class ThaiOcrDemo {
 }
 ```
 
-![przykład uruchomienia OCR na obrazie](image.png "przykład uruchomienia OCR na obrazie – kod Java wyodrębniający tajski tekst z PNG")
+
 
 ## Krok 5: Typowe warianty i przypadki brzegowe
 

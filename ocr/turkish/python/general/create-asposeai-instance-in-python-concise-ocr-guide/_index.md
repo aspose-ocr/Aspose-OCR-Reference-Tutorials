@@ -62,7 +62,7 @@ Eğer Python'da **AsposeAI örneği oluşturmanız** gerekiyorsa, bu öğretici 
 
 Aspose AI OCR Python kütüphanesi OCR entegrasyonunu basitleştirir, ancak birçok geliştirici **AsposeAI**'yi doğru şekilde **başlatma** ve tanı mesajlarını yakalama konusunda sorular sorar. Aşağıdaki bölümlerde tam, çalıştırılabilir bir örnek, her satırın neden önemli olduğuna dair açıklamalar ve yaygın tuzaklar için ipuçları bulacaksınız.
 
-![Python kodu ile AsposeAI örneği oluşturma kod örneği](image.png "Python kodu ile AsposeAI örneği oluşturma ve isteğe bağlı günlükleme")
+
 
 ## İhtiyacınız olanlar
 
@@ -200,4 +200,4 @@ Dosya eksikse veya görüntü desteklenmiyorsa, logger bir uyarı verir ve istis
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.OCR Kullanarak Dil Seçimiyle Görüntü Metni OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose.OCR Kullanarak Dil Seçimiyle Görüntü Metni OCR](/ocr/tr/java/ocr-operations/perform-ocr-language-selection/)

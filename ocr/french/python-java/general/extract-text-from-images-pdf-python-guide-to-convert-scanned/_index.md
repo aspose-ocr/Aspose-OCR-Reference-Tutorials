@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Extraire du texte d’images PDF à l’aide de Python OCR. Apprenez comment
   convertir rapidement des documents numérisés en texte avec une reconnaissance par
   lots asynchrone.
-draft: false
 keywords:
 - extract text from images pdf
 - convert scanned documents to text
@@ -202,5 +202,5 @@ Vous avez une variante à partager — peut‑être l’OCR sur des notes ma
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Extraire du texte à partir d'images en utilisant l'opération OCR sur des dossiers](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Extraire du texte à partir d'images en utilisant Aspose.OCR – Caractères autorisés](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
+- [Extraire du texte à partir d'images en utilisant l'opération OCR sur des dossiers](/ocr/fr/net/ocr-configuration/ocr-operation-with-folder/)
+- [Extraire du texte à partir d'images en utilisant Aspose.OCR – Caractères autorisés](/ocr/fr/java/advanced-ocr-techniques/specify-allowed-characters/)

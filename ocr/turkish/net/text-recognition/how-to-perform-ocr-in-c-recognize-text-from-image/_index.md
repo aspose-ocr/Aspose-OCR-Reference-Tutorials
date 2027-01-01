@@ -213,7 +213,7 @@ Sınırlı RAM'e sahip bir Docker konteyneri içinde çalışıyorsanız, OOM ç
 
 ## Görsel Genel Bakış
 
-![how to perform OCR example in C#](ocr-example.png "how to perform OCR example in C#")
+
 
 *Ekran görüntüsü, örnek kod çalıştırıldıktan sonra tam konsol çıktısını gösterir.*
 

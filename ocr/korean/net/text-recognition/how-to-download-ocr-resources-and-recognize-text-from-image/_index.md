@@ -126,7 +126,7 @@ class OfflineOcrDemo
 
 이미지에서 추출된 힌디어 구절 “Hello World”입니다—즉, **OCR** 리소스를 성공적으로 **다운로드**하고 엔진을 구성했으며 **이미지에서 텍스트를 인식**했음을 증명합니다.
 
-![OCR 리소스 다운로드 다이어그램](images/ocr-download-diagram.png "OCR 리소스 다운로드")
+
 
 *이미지 대체 텍스트: 오프라인 처리를 위한 OCR 리소스 다운로드 방법.*
 

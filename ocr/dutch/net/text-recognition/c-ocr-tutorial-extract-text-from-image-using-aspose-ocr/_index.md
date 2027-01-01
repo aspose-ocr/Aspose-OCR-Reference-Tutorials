@@ -234,7 +234,7 @@ Dit fragment toont een real‑world scenario waarin je *tekst uit afbeelding*‑
 
 Wil je een visuele hint in het artikel, voeg dan een screenshot van de console‑output toe:
 
-![c# OCR tutorial console output showing extracted text](/images/ocr-console.png)
+
 
 *Alt‑tekst bevat het primaire zoekwoord om aan SEO‑vereisten te voldoen.*
 

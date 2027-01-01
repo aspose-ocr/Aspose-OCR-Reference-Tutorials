@@ -278,7 +278,7 @@ Co dalej? Wypróbuj te pomysły:
 
 ---
 
-![zrzut ekranu użycia aspose OCR](/images/aspose-ocr-demo.png){alt="przykład użycia aspose OCR pokazujący kod Java"}
+
 
 [zrzut ekranu użycia aspose OCR](/images/aspose-ocr-demo.png)
 

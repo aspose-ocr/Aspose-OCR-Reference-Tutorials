@@ -245,6 +245,6 @@ class JsonResultDemo
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом материале. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как использовать Aspose OCR для получения результата в формате JSON при распознавании изображений](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Как извлечь текст из изображения с помощью Aspose.OCR для .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Преобразовать изображение в текст – выполнить OCR на изображении по URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Как использовать Aspose OCR для получения результата в формате JSON при распознавании изображений](/ocr/ru/net/text-recognition/get-result-as-json/)
+- [Как извлечь текст из изображения с помощью Aspose.OCR для .NET](/ocr/ru/net/text-recognition/get-recognition-result/)
+- [Преобразовать изображение в текст – выполнить OCR на изображении по URL](/ocr/ru/net/ocr-optimization/perform-ocr-on-image-from-url/)

@@ -227,10 +227,10 @@ Apa selanjutnya? Coba beri mesin PDF (dengan mengonversi setiap halaman menjadi 
 
 Jangan ragu meninggalkan komentar jika Anda mengalami kendala atau menemukan trik cerdas—selamat coding!
 
-![How to perform OCR example](/images/ocr-example.png "How to perform OCR in C# – visual overview")
+
 
 ## Tutorial Terkait
 
-- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Konversi Gambar ke Teks – Lakukan OCR pada Gambar dari URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Cara OCR Gambar – Lakukan OCR pada Gambar dalam Pengenalan Gambar OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/id/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Konversi Gambar ke Teks – Lakukan OCR pada Gambar dari URL](/ocr/id/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Cara OCR Gambar – Lakukan OCR pada Gambar dalam Pengenalan Gambar OCR](/ocr/id/net/image-and-drawing-recognition/perform-ocr-on-image/)

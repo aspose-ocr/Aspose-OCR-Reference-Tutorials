@@ -94,7 +94,7 @@ url: /zh-hant/net/ocr-configuration/how-to-check-ocr-language-support-in-c-compl
 
 不需要額外文件——只要複製貼上程式碼與少量最佳實踐提示即可。
 
-![How to check OCR language support diagram](image.png "Diagram showing how to check OCR language support in a C# console app")
+
 [How to check OCR language support diagram](image.png "Diagram showing how to check OCR language support in a C# console app")
 
 ## 快速回答

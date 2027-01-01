@@ -131,7 +131,7 @@ This is a sample image containing text.
 
 Diese Ausgabe beweist, dass wir erfolgreich **converted image to text** haben. Die Konsole zeigt nun die genauen Zeichen, die die OCR‑Engine erkannt hat, sodass Sie sie weiter verarbeiten, speichern oder analysieren können.
 
-![Ausgabe der Konsole beim Konvertieren von Bild zu Text](convert-image-to-text.png){alt="Ausgabe der Konsole beim Konvertieren von Bild zu Text, die den erkannten Text eines Beispielbildes zeigt"}
+
 
 ## Häufige Randfälle behandeln
 
@@ -252,6 +252,6 @@ Next
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Text aus Bild mit Aspose.OCR für .NET extrahiert](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Bildtext in C# mit Sprachauswahl mittels Aspose.OCR extrahieren](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Wie man Bildtext aus einem Stream mit Aspose OCR extrahiert](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Wie man Text aus Bild mit Aspose.OCR für .NET extrahiert](/ocr/de/net/text-recognition/get-recognition-result/)
+- [Bildtext in C# mit Sprachauswahl mittels Aspose.OCR extrahieren](/ocr/de/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Wie man Bildtext aus einem Stream mit Aspose OCR extrahiert](/ocr/de/net/image-and-drawing-recognition/recognize-image-from-stream/)

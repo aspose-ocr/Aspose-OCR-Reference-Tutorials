@@ -253,6 +253,6 @@ Se você gostou deste guia, confira nossos tutoriais relacionados sobre **java o
 
 ## Tutoriais relacionados
 
-- [Extrair Imagens de Texto – Conceitos Básicos de OCR com Aspose.OCR para Java](/ocr/english/java/ocr-basics/)
-- [Extrair Texto de Imagem Java com Aspose.OCR Modo Detectar Áreas](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Como fazer OCR de Texto em Imagem com Idioma usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Extrair Imagens de Texto – Conceitos Básicos de OCR com Aspose.OCR para Java](/ocr/pt/java/ocr-basics/)
+- [Extrair Texto de Imagem Java com Aspose.OCR Modo Detectar Áreas](/ocr/pt/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Como fazer OCR de Texto em Imagem com Idioma usando Aspose.OCR](/ocr/pt/java/ocr-operations/perform-ocr-language-selection/)

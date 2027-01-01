@@ -190,6 +190,6 @@ A konzolon látnod kell minden oldal szövegének kiírását és egy sor PNG f�
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan OCR-elj PDF-et .NET-ben az Aspose.OCR-rel](/ocr/english/net/text-recognition/recognize-pdf/)  
-- [PDF szöveg felismerése – OCR műveletek az Aspose.OCR Java verziójával](/ocr/english/java/ocr-operations/recognize-pdf/)  
-- [Képek konvertálása PDF‑re C#‑ban – Többoldalas OCR eredmény mentése](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
+- [Hogyan OCR-elj PDF-et .NET-ben az Aspose.OCR-rel](/ocr/hu/net/text-recognition/recognize-pdf/)  
+- [PDF szöveg felismerése – OCR műveletek az Aspose.OCR Java verziójával](/ocr/hu/java/ocr-operations/recognize-pdf/)  
+- [Képek konvertálása PDF‑re C#‑ban – Többoldalas OCR eredmény mentése](/ocr/hu/net/ocr-optimization/save-multipage-result-as-document/)

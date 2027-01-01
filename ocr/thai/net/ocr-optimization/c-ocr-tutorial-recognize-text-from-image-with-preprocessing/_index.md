@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-01-09
 description: บทเรียน c# OCR ที่แสดงวิธีการจดจำข้อความจากภาพและเตรียมภาพล่วงหน้าสำหรับ
   OCR ด้วยฟิลเตอร์ Aspose.OCR – คู่มือแบบขั้นตอนต่อขั้นตอน
-draft: false
 keywords:
 - c# ocr tutorial
 - recognize text from image
@@ -97,7 +97,7 @@ ocrEngine.Filters.Add(new ContrastBoostFilter { Level = 1.5 });
 หากคุณฝังรูปภาพ อย่าลืมให้ข้อความ alt มีคีย์เวิร์ดหลัก:
 
 ```markdown
-![c# ocr tutorial preprocessing example](/images/ocr-preprocess.png)
+
 ```
 
 ## ขั้นตอนที่ 4: จดจำข้อความจากรูปภาพ – ช่วงเวลาที่สำคัญ

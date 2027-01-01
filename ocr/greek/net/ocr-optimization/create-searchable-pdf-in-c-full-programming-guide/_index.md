@@ -47,7 +47,7 @@ url: /el/net/ocr-optimization/create-searchable-pdf-in-c-full-programming-guide/
 
 Αν έχετε αυτά, ας βουτήξουμε.
 
-![Δημιουργία PDF με δυνατότητα αναζήτησης με Aspose OCR](image.png "Δημιουργία PDF με δυνατότητα αναζήτησης με Aspose OCR")
+
 
 ## Δημιουργία PDF με δυνατότητα αναζήτησης – Επισκόπηση
 

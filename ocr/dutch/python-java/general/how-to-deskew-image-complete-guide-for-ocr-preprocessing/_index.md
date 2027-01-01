@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Hoe je een afbeelding snel rechtzet. Leer hoe je een afbeelding voor
   OCR voorbewerkt, de rotatie corrigeert en een scan naar tekst converteert met Python.
-draft: false
 keywords:
 - how to deskew image
 - preprocess image for ocr
@@ -51,7 +51,7 @@ In deze tutorial lopen we een hands‑on, end‑to‑end voorbeeld door dat **pr
 
 Als je dat hebt, laten we erin duiken.
 
-![how to deskew image example](deskew_before_after.png){alt="hoe een afbeelding rechtzetten – vóór en na correctie"}
+
 
 ## Stap 1: OCR-engine instellen – Hoe een afbeelding rechtzetten met Python
 
@@ -214,6 +214,6 @@ Voel je vrij een reactie achter te laten als je tegen een probleem aanloopt, of 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑features onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe AspOCR te gebruiken: Afbeelding OCR-filters pre-processen voor .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Afbeeldingstekst extraheren C# met taalkeuze met Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Hoe een afbeelding OCR’en – OCR uitvoeren op afbeelding in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Hoe AspOCR te gebruiken: Afbeelding OCR-filters pre-processen voor .NET](/ocr/nl/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Afbeeldingstekst extraheren C# met taalkeuze met Aspose.OCR](/ocr/nl/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Hoe een afbeelding OCR’en – OCR uitvoeren op afbeelding in OCR Image Recognition](/ocr/nl/net/image-and-drawing-recognition/perform-ocr-on-image/)

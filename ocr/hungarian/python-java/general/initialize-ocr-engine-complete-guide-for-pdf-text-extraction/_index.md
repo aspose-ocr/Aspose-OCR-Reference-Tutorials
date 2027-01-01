@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Inicializálja az OCR motorját Pythonban, hogy többoldalas PDF-ekből szöveget
   nyerjen ki egyedi szótárak, nyelvi beállítások és régiócélzás használatával.
-draft: false
 keywords:
 - initialize OCR engine
 - configure OCR language
@@ -282,6 +282,6 @@ You’ve just learned **
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-- [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/hu/java/ocr-operations/)
+- [recognize text image with Aspose OCR for multiple languages](/ocr/hu/net/ocr-settings/working-with-different-languages/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/hu/net/ocr-optimization/)

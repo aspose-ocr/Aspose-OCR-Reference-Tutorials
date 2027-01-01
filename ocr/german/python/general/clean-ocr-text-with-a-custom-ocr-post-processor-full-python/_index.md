@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Erfahren Sie, wie Sie OCR‑Text mit einem OCR‑Postprozessor in Python
   bereinigen. Schritt‑für‑Schritt‑Code, Erklärungen und Tipps für zuverlässige strukturierte
   JSON‑Ausgabe.
-draft: false
 keywords:
 - clean OCR text
 - OCR post processor
@@ -259,5 +259,5 @@ Passen Sie den Code nach Belieben an, experimentieren Sie mit verschiedenen Vert
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [How to Recognize Page Rectangles for OCR Text Recognition in Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/de/java/ocr-operations/perform-ocr-language-selection/)
+- [How to Recognize Page Rectangles for OCR Text Recognition in Aspose.OCR](/ocr/de/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)

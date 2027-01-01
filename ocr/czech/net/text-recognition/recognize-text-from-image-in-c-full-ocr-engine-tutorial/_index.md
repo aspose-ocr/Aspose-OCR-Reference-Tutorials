@@ -243,6 +243,6 @@ Vyzkoušejte kód, upravte the
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy implementace ve vašich projektech.
 
-- [Jak použít Aspose OCR pro výsledek JSON v rozpoznávání obrazu](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Převést obrázek na text — Provést OCR na obrázku z URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Jak použít Aspose OCR pro výsledek JSON v rozpoznávání obrazu](/ocr/cs/net/text-recognition/get-result-as-json/)
+- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/cs/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Převést obrázek na text — Provést OCR na obrázku z URL](/ocr/cs/net/ocr-optimization/perform-ocr-on-image-from-url/)

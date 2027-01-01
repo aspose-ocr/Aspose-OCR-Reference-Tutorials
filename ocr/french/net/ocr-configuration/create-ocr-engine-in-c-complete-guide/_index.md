@@ -252,6 +252,6 @@ Essayez-les, et vous disposerez d’une base OCR robuste prête pour toute appli
 
 ## Tutoriels associés
 
-- [Comment extraire OCR – Configuration OCR](/ocr/english/net/ocr-configuration/)
-- [Comment obtenir les résultats OCR avec Aspose.OCR pour .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Comment OCR un PDF en .NET avec Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [Comment extraire OCR – Configuration OCR](/ocr/fr/net/ocr-configuration/)
+- [Comment obtenir les résultats OCR avec Aspose.OCR pour .NET](/ocr/fr/net/text-recognition/get-recognition-result/)
+- [Comment OCR un PDF en .NET avec Aspose.OCR](/ocr/fr/net/text-recognition/recognize-pdf/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-28
 description: Proveďte OCR na obrázku a získejte čistý text s koordináty ohraničujících
   rámečků. Naučte se, jak extrahovat OCR, vyčistit OCR a zobrazit výsledky krok za
   krokem.
-draft: false
 keywords:
 - perform OCR on image
 - how to extract OCR

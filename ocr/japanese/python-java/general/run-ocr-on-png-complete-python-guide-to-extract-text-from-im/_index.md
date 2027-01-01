@@ -268,4 +268,4 @@ Python で **PNGでOCRを実行** するために必要なすべての手順を�
 
 ぜひ試してみて、信頼度閾値を調整し、ドキュメント処理ワークフローがどれだけ楽になるか体感してください。質問や面白いユースケースがあればコメントで教えてください—Happy OCRing!
 
-![run OCR on PNG example](run-ocr-on-png.png "run OCR on PNG – OCR結果のビジュアル例")
+

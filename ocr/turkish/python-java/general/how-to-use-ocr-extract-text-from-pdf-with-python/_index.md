@@ -217,6 +217,6 @@ Sırada ne var? Çıkarılan metni bir doğal dil işleme hattına besleyin, ara
 
 İyi kodlamalar, ve PDF'leriniz her zaman arama yapılabilir olsun! 
 
-![how to use OCR example](/images/ocr_workflow.png "how to use OCR")
+
 
 ---

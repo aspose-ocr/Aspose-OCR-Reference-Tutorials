@@ -222,4 +222,4 @@ A: Yes—just package the JAR with the Aspose library and deploy to AWS Lambda, 
 
 Happy coding, and may your text extraction be swift and spot‑on! 
 
-![Diagram showing parallel OCR workers handling multiple PNG files](/images/batch-ocr-diagram.png){: .center alt="แผนภาพการประมวลผล OCR ขนานกับไฟล์ PNG หลายไฟล์"}
+

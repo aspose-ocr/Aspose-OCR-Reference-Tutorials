@@ -298,7 +298,7 @@ Experimentieren Sie, brechen Sie Dinge und kommen Sie dann zu diesem Leitfaden z
 
 ---
 
-![GPU OCR Workflow Diagramm](workflow.png "Diagramm, das den GPU OCR‑Prozess von der Bild‑Ladung bis zur Textausgabe illustriert")
+
 
 ---
 
@@ -306,6 +306,6 @@ Experimentieren Sie, brechen Sie Dinge und kommen Sie dann zu diesem Leitfaden z
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [Text aus Bild extrahieren – OCR‑Optimierung mit Aspose.OCR für .NET](/ocr/english/net/ocr-optimization/)
-- [Bildtext in C# extrahieren mit Sprachauswahl mittels Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Text aus Bild extrahieren mit Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
+- [Text aus Bild extrahieren – OCR‑Optimierung mit Aspose.OCR für .NET](/ocr/de/net/ocr-optimization/)
+- [Bildtext in C# extrahieren mit Sprachauswahl mittels Aspose.OCR](/ocr/de/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Text aus Bild extrahieren mit Aspose.OCR .NET](/ocr/de/net/image-and-drawing-recognition/)

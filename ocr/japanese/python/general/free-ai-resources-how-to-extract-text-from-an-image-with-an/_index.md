@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: 無料のAIリソースが、OCRエンジンのPythonコードを使って画像からテキストを抽出する手順を案内します。画像OCRの読み込み、後処理、OCRのクリーンアップを学びましょう。
-draft: false
 keywords:
 - free ai resources
 - extract text image
@@ -293,5 +293,5 @@ Happy coding, and may your OCR pipelines be ever accurate and resource‑light!
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するテーマを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、代替実装アプローチを自分のプロジェクトで探求したりするのに役立ちます。
 
-- [Aspose.OCR for Java で URL から画像テキストを抽出する方法](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [Aspose OCR を使用した言語選択付き C# の画像テキスト抽出](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose.OCR for Java で URL から画像テキストを抽出する方法](/ocr/ja/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Aspose OCR を使用した言語選択付き C# の画像テキスト抽出](/ocr/ja/net/ocr-configuration/ocr-operation-with-language-selection/)

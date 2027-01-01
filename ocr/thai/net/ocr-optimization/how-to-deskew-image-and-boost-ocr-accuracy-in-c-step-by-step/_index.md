@@ -36,7 +36,7 @@ url: /th/net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-in-c-st
 
 ไม่ต้องใช้เครื่องมือของบุคคลที่สามที่ซับซ้อน—แค่ไลบรารี Aspose.OCR และความรู้พื้นฐานของ C#  
 
-![ตัวอย่างการแก้ไขการเอียงของภาพ](/images/deskew-demo.png "การแก้ไขการเอียงของภาพ – ดั้งเดิม vs ปรับปรุง")
+
 
 ---
 

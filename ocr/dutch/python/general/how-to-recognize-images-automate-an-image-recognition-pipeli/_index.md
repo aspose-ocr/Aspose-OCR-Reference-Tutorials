@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Hoe herken je afbeeldingen snel met Python. Leer een beeldherkenningspipeline,
   batchverwerking en automatiseer beeldherkenning met AI.
-draft: false
 keywords:
 - how to recognize images
 - image recognition pipeline
@@ -37,7 +37,7 @@ In deze tutorial lopen we een compleet, uitvoerbaar voorbeeld door dat laat zien
 
 > **Prerequisites:** Python 3.8+, basiskennis van functies en loops, en een handvol afbeeldingsbestanden (of paden) die je wilt verwerken. Er zijn geen externe bibliotheken nodig voor het kernvoorbeeld, maar we noemen waar je echte AI‑SDK’s kunt aansluiten.
 
-![Diagram van hoe afbeeldingen te herkennen in een batchverwerkingspipeline](pipeline.png "Diagram van hoe afbeeldingen te herkennen")
+
 
 ## Stap 1: Batch je afbeeldingen – Hoe afbeeldingen efficiënt te batchen
 

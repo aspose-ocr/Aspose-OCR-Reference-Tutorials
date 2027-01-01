@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-28
 description: Perform OCR on image and get clean text with bounding box coordinates.
   Learn how to extract OCR, clean OCR, and display results step‑by‑step.
-draft: false
 keywords:
 - perform OCR on image
 - how to extract OCR

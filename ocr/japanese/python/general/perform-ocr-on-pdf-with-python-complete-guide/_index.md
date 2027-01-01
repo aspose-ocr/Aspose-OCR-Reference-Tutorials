@@ -293,6 +293,6 @@ A: もちろん可能です。`aocr` の呼び出し部分を `pytesseract.image
 
 以下のチュートリアルは、本ガイドで学んだテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能習得や別実装アプローチの探求に役立ちます。
 
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/ja/net/text-recognition/recognize-pdf/)
+- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/ja/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/ja/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

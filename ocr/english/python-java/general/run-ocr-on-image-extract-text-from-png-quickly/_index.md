@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Run OCR on image to extract text from PNG and generate searchable PDF.
   Learn how to recognize text image and convert PNG to PDF in minutes.
-draft: false
 keywords:
 - run OCR on image
 - extract text from png
@@ -145,7 +145,7 @@ The **expected output** is a UTF‑8‑encoded `.hocr` file that looks something
 
 If you uncomment the PDF section, you’ll also end up with `article_searchable.pdf`, which you can open in any PDF viewer and use the **Ctrl + F** search box to locate words instantly.
 
-![Run OCR on image example output](example.png "Run OCR on image – hOCR and PDF results")
+
 
 ## How to Extract Text from PNG Using OcrEngine
 

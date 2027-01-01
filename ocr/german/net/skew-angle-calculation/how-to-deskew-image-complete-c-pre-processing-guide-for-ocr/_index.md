@@ -132,7 +132,7 @@ Thank you for your business!
 
 Wenn die Ausgabe unleserlich erscheint, überprüfen Sie das Originalbild – übermäßige Unschärfe oder extreme Dunkelheit könnten zusätzliche Vorverarbeitung erfordern (z. B. einen SharpenFilter).
 
-![Beispiel Bild entzerren](images/deskewed_example.png "Bild entzerren – Vorher und nach der Verarbeitung")
+
 
 *Das obige Bild zeigt den original schrägen Scan links und die korrigierte, entrauschte, hochkontrastreiche Version rechts.*
 

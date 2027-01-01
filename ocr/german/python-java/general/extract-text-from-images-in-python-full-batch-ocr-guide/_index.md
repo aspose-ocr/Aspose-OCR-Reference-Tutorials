@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Extrahiere Text aus Bildern in Python mit einer einfachen OCR‑Engine.
   Lerne, wie man gescannte Bilder in Text umwandelt, Text aus Fotos erkennt und Bilddateien
   in Python effizient auflistet.
-draft: false
 keywords:
 - extract text from images
 - convert scanned images to text
@@ -276,5 +276,5 @@ Viel Spaß beim Coden und möge Ihr Text stets lesbar sein!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/de/java/ocr-basics/)
+- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/de/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

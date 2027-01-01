@@ -47,7 +47,7 @@ url: /ru/net/ocr-configuration/how-to-create-ocr-engine-in-c-offline-setup-guide
 
 И всё — никаких NuGet‑пакетов, которые обращаются к интернету во время выполнения.
 
-![Diagram showing offline OCR flow – how to create OCR engine without network calls](offline-ocr-diagram.png)
+
 
 *Текст альтернативы изображения: схема создания OCR‑движка в офлайн‑режиме*
 

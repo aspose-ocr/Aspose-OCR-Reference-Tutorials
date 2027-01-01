@@ -227,6 +227,6 @@ Cobalah, sesuaikan pra‑pemrosesan gambar, dan biarkan engine OCR melakukan pek
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [mengenali gambar teks dengan Aspose OCR untuk banyak bahasa](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/english/net/ocr-optimization/)
-- [Ekstrak Teks dari Gambar – Mengenali Garis dengan Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
+- [mengenali gambar teks dengan Aspose OCR untuk banyak bahasa](/ocr/id/net/ocr-settings/working-with-different-languages/)
+- [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/id/net/ocr-optimization/)
+- [Ekstrak Teks dari Gambar – Mengenali Garis dengan Aspose.OCR](/ocr/id/net/image-and-drawing-recognition/recognize-line/)

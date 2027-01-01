@@ -118,7 +118,7 @@ var ocrEngine = new OcrEngine
 
 ### Gambaran Visual  
 
-![Diagram yang menunjukkan bagaimana mesin OCR memindahkan pekerjaan ke GPU ketika “cara mengaktifkan gpu” diatur](/images/enable-gpu-diagram.png){: .center .responsive alt="how to enable gpu"}
+
 
 [Diagram yang menunjukkan bagaimana mesin OCR memindahkan pekerjaan ke GPU ketika “cara mengaktifkan gpu” diatur](/images/enable-gpu-diagram.png)
 

@@ -40,7 +40,7 @@ url: /th/net/text-recognition/create-searchable-pdf-from-scanned-image-c-guide/
 
 เท่านี้—ไม่ต้องใช้ไลบรารีเพิ่มเติม, ไม่ต้องตั้งค่าซับซ้อน พร้อมหรือยัง? ไปกันเลย
 
-![ตัวอย่างการสร้าง PDF ที่ค้นหาได้](create-searchable-pdf.png "ตัวอย่างการสร้าง PDF ที่ค้นหาได้")
+
 
 ## ขั้นตอนที่ 1 – เริ่มต้น OCR Engine (Create Searchable PDF)
 

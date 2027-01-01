@@ -40,7 +40,7 @@ Before we dive in, make sure you have:
 
 No additional configuration is required; the library ships with all necessary OCR models.
 
-![Receipt image for OCR processing – how to run OCR](receipt.png)
+
 
 > *Alt text: Receipt image for OCR processing – how to run OCR*
 

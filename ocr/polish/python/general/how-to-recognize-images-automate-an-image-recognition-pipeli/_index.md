@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Jak szybko rozpoznawać obrazy w Pythonie. Poznaj pipeline rozpoznawania
   obrazów, przetwarzanie wsadowe i automatyzuj rozpoznawanie obrazów przy użyciu sztucznej
   inteligencji.
-draft: false
 keywords:
 - how to recognize images
 - image recognition pipeline
@@ -38,7 +38,7 @@ W tym samouczku przeprowadzimy Cię przez kompletny, gotowy do uruchomienia przy
 
 > **Wymagania wstępne:** Python 3.8+, podstawowa znajomość funkcji i pętli oraz kilka plików obrazów (lub ścieżek), które chcesz przetworzyć. Do podstawowego przykładu nie są potrzebne zewnętrzne biblioteki, ale wspomnimy, gdzie można podłączyć prawdziwe SDK AI.
 
-![Diagram jak rozpoznawać obrazy w potoku przetwarzania wsadowego](pipeline.png "Diagram rozpoznawania obrazów")
+
 
 ## Krok 1: Grupowanie obrazów – Jak efektywnie grupować obrazy
 

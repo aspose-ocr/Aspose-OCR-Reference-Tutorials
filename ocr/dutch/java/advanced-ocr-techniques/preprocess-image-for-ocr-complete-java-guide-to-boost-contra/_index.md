@@ -205,7 +205,7 @@ Als je moet inspecteren wat de OCR‑engine ziet na preprocessing, kun je de tus
         ImageIO.write(processed, "png", new File("processed.png"));
 ```
 
-![voorbeeld van preprocess image for OCR](/images/ocr-preprocess-example.png "preprocess image for OCR – vóór en na contrastverhoging")
+
 [voorbeeld van preprocess image for OCR](/images/ocr-preprocess-example.png "preprocess image for OCR – vóór en na contrastverhoging")
 
 *De bovenstaande afbeelding illustreert hoe het verhogen van het contrast en denoising een wazige scan omtovert tot een schone, OCR‑klare afbeelding.*

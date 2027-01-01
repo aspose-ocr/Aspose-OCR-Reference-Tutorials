@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Kostenlose KI‑Ressourcen führen Sie durch das Extrahieren von Text aus
   einem Bild mithilfe eines OCR‑Engine‑Python‑Codes. Lernen Sie, Bild‑OCR zu laden,
   nachzuverarbeiten und OCR zu bereinigen.
-draft: false
 keywords:
 - free ai resources
 - extract text image
@@ -290,5 +290,5 @@ Viel Spaß beim Programmieren, und möge Ihre OCR‑Pipeline stets genau und res
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/de/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/de/net/ocr-configuration/ocr-operation-with-language-selection/)

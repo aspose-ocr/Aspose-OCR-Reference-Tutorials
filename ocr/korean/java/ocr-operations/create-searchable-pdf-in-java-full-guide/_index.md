@@ -209,7 +209,7 @@ Searchable PDF created.
 
 이 모든 작업은 Aspose의 유창한 API 덕분에 메서드 호출 하나로 가능합니다.
 
-![검색 가능한 PDF 예시](image.png "검색 가능한 PDF 예시")
+
 
 *이 그림은 PNG가 한 줄의 Java 코드로 검색 가능하고 압축된 PDF로 변환되는 과정을 보여줍니다.*
 
@@ -225,6 +225,6 @@ Searchable PDF created.
 
 다음 튜토리얼은 이 가이드에서 보여준 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움을 줍니다.
 
-- [PDF 텍스트 인식 – Aspose.OCR for Java OCR 작업](/ocr/english/java/ocr-operations/)
-- [Aspose.OCR for Java에서 PDF 문서 OCR 인식](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [.NET에서 Aspose.OCR로 PDF OCR 수행 방법](/ocr/english/net/text-recognition/recognize-pdf/)
+- [PDF 텍스트 인식 – Aspose.OCR for Java OCR 작업](/ocr/ko/java/ocr-operations/)
+- [Aspose.OCR for Java에서 PDF 문서 OCR 인식](/ocr/ko/java/ocr-operations/recognize-pdf/)
+- [.NET에서 Aspose.OCR로 PDF OCR 수행 방법](/ocr/ko/net/text-recognition/recognize-pdf/)

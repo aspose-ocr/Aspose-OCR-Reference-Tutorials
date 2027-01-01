@@ -141,7 +141,7 @@ VAT: 25%
 
 ## 視覺概覽
 
-![how to run OCR diagram](ocr-workflow.png){alt="如何執行 OCR 流程圖"}
+
 
 上圖說明了從載入影像到取得乾淨文字的整體流程，並標示出可插入自訂字典與字元集的環節。
 

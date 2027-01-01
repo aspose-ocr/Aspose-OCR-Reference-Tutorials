@@ -254,4 +254,4 @@ Vervolgens kun je het volgende verkennen:
 
 Probeer het, pas de confidence‑drempels aan, en zie hoe je document‑verwerkingsworkflow een fluitje van een cent wordt. Heb je meer vragen of een coole use‑case om te delen? Laat een reactie achter—happy OCRing!
 
-![run OCR on PNG example](run-ocr-on-png.png "run OCR on PNG – visual example of OCR result")
+

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: วิธีทำ OCR เป็นชุดโดยใช้ Python เรียนรู้การทำ OCR หลายภาพ แยกข้อความจากไฟล์
   PNG และแปลงภาพเป็นข้อความด้วยบทเรียน OCR แบบเต็มใน Python
-draft: false
 keywords:
 - how to batch OCR
 - ocr multiple images
@@ -289,5 +289,5 @@ if __name__ == "__main__":
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
+- [Extract Text from Images Using OCR Operation on Folders](/ocr/th/net/ocr-configuration/ocr-operation-with-folder/)
+- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/th/net/ocr-configuration/ocr-operation-with-list/)

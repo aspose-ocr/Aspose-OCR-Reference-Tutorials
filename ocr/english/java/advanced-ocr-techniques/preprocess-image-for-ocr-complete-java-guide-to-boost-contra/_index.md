@@ -208,7 +208,7 @@ If you need to inspect what the OCR engine sees after preprocessing, you can exp
         ImageIO.write(processed, "png", new File("processed.png"));
 ```
 
-![preprocess image for OCR example](/images/ocr-preprocess-example.png "preprocess image for OCR – before and after contrast boost")
+
 [preprocess image for OCR example](/images/ocr-preprocess-example.png "preprocess image for OCR – before and after contrast boost")
 
 *The image above illustrates how boosting contrast and denoising turns a blurry scan into a clean, OCR‑ready picture.*

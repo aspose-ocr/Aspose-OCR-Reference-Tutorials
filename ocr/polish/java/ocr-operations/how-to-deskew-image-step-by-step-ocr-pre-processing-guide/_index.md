@@ -121,7 +121,7 @@ Jeśli wynik nadal zawiera zniekształcone znaki, sprawdź ponownie:
 
 Poniżej znajduje się mały podgląd obróconego, zaszumionego paragonu. Zauważ przechylenie — nasz kod wyprostuje go dla Ciebie.
 
-![how to deskew image example](deskew-demo.png "how to deskew image")
+
 
 *Alt text: jak prostować obraz – przed i po przetworzeniu.*
 

@@ -50,7 +50,7 @@ In diesem Tutorial führen wir Sie durch ein kompaktes **Aspose OCR C#‑Beispie
 
 ---
 
-![Diagramm, das den Ablauf der Texterkennung aus Bild mit Aspose OCR in C# zeigt](recognize-text-from-image-aspnet-ocr-diagram.png){.align-center alt="Text aus Bild mit Aspose OCR C#‑Beispiel erkennen"}
+
 
 ## Schritt 1 – Text aus Bild mit Aspose OCR erkennen
 
@@ -198,6 +198,6 @@ Viel Spaß beim Coden, und möge Ihr nächstes Projekt Text aus PNGs genauso mü
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/de/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/de/net/text-recognition/get-recognition-result/)
+- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/de/net/image-and-drawing-recognition/recognize-image-from-stream/)

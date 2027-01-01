@@ -117,7 +117,7 @@ Meeting notes:
 - Review budget next week
 ```
 
-![el yazısını ocr ile örnek çıktı](handwriting_ocr_result.png)
+
 
 *Görsel alt metni: el yazısını ocr ile örnek çıktı, el yazısı notundan tanınan metni gösterir.*
 
@@ -216,6 +216,6 @@ if __name__ == "__main__":
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/tr/java/ocr-basics/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/tr/java/ocr-operations/perform-ocr-language-selection/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/tr/net/ocr-optimization/prepare-rectangles/)

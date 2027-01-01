@@ -74,7 +74,7 @@ url: /ko/java/ocr-basics/extract-text-from-image-in-java-get-text-from-ocr/
 
 ---
 
-![Java OCR 엔진을 사용한 이미지에서 텍스트 추출 흐름도](/images/extract-text-from-image-java.png)
+
 
 *Alt text: Java에서 이미지에서 텍스트 추출 프로세스 흐름도*
 
@@ -273,6 +273,6 @@ public class FullDemo {
 
 ## 관련 튜토리얼
 
-- [Aspose OCR로 텍스트 이미지 인식 – 전체 Java OCR 튜토리얼](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Aspose.OCR를 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Aspose.OCR BufferedImage를 사용한 Java 이미지 텍스트 변환](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Aspose OCR로 텍스트 이미지 인식 – 전체 Java OCR 튜토리얼](/ocr/ko/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Aspose.OCR를 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/ko/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose.OCR BufferedImage를 사용한 Java 이미지 텍스트 변환](/ocr/ko/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

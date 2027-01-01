@@ -74,7 +74,7 @@ In diesem Tutorial führen wir Sie durch ein komplettes, sofort ausführbares Be
 
 Am Ende dieses Leitfadens haben Sie ein eigenständiges Programm, das ein JPEG (oder PNG) mit ukrainischen Zeichen liest und die erkannte Zeichenkette in der Konsole ausgibt. Sie können die Sprache oder das Bild problemlos austauschen – alles ist modular.
 
-![Flussdiagramm des Prozesses zum Extrahieren von Text aus Bild in Java](/images/extract-text-from-image-java.png)
+
 
 *Alt text: Flussdiagramm des Prozesses zum Extrahieren von Text aus Bild in Java.*
 
@@ -273,6 +273,6 @@ Wir haben alles durchgegangen, was Sie benötigen, um **extract text from image*
 
 ## Verwandte Tutorials
 
-- [Textbild mit Aspose OCR erkennen – Vollständiges Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Wie man Bildtext mit Sprache mittels Aspose.OCR OCRt](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Bild in Text in Java konvertieren mit Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Textbild mit Aspose OCR erkennen – Vollständiges Java OCR Tutorial](/ocr/de/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Wie man Bildtext mit Sprache mittels Aspose.OCR OCRt](/ocr/de/java/ocr-operations/perform-ocr-language-selection/)
+- [Bild in Text in Java konvertieren mit Aspose.OCR BufferedImage](/ocr/de/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

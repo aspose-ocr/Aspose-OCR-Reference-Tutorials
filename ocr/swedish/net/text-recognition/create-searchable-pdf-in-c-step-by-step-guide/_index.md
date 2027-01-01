@@ -43,7 +43,7 @@ I den här guiden går vi igenom hela processen – att ladda en skannad bild, k
 
 Ingen speciell hårdvara, inga externa tjänster och inga hemliga konfigurationsfiler. Bara några NuGet‑referenser så är du klar.
 
-![Skapa sökbar PDF-exempel](/images/create-searchable-pdf.png "Skapa sökbar PDF från en skannad TIFF med Aspose OCR")
+
 
 ---
 

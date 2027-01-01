@@ -48,7 +48,7 @@ Ecco perché questa guida ti mostra un metodo passo‑a‑passo per **estrarre t
 
 ---
 
-![Diagramma che mostra il processo OCR su una foto](path/to/ocr-diagram.png "Diagramma che mostra il processo OCR su una foto")
+
 
 ## Come usare l'OCR: Configurare il motore
 

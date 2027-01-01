@@ -38,7 +38,7 @@ Heb je ooit **tekstafbeelding moeten herkennen** maar wist je niet welke bibliot
 
 Het goede nieuws? Met Aspose OCR kun je **tekstafbeelding herkennen** in een handvol regels, vervolgens direct **afbeelding naar ePub converteren**, een **afbeelding naar txt OCR** bestand opslaan, en zelfs **OCR Excel**-spreadsheets exporteren voor downstream-analyse. Laten we meteen naar een werkende oplossing springen.
 
-![recognize text image example](ocr_flow.png "recognize text image example")
+
 
 ## Wat je nodig hebt
 
@@ -204,6 +204,6 @@ Voel je vrij om te experimenteren: probeer verschillende afbeeldingsformaten, pa
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe tekst uit afbeelding extraheren met Aspose.OCR voor .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Afbeeldingstekst extraheren in C# met taalkeuze met Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Afbeelding naar tekst converteren – OCR uitvoeren op afbeelding vanaf URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Hoe tekst uit afbeelding extraheren met Aspose.OCR voor .NET](/ocr/nl/net/text-recognition/get-recognition-result/)
+- [Afbeeldingstekst extraheren in C# met taalkeuze met Aspose.OCR](/ocr/nl/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Afbeelding naar tekst converteren – OCR uitvoeren op afbeelding vanaf URL](/ocr/nl/net/ocr-optimization/perform-ocr-on-image-from-url/)

@@ -105,7 +105,7 @@ whisper‑large‑audio – 1580 MB – last used 2025-09-30 22:41:02
 
 如果你喜歡快速的視覺提示，下圖說明了從客戶端初始化到最終顯示的流程。
 
-![顯示 AsposeAI 客戶端資訊的流程圖](/images/how-to-display-info.png "如何顯示資訊圖示")
+
 
 *替代文字*：**如何顯示資訊** – AsposeAI 客戶端初始化、模型列舉與資訊顯示的示意圖。
 

@@ -200,6 +200,6 @@ Vyzkoušejte to na svých poznámkách, dolaďte předzpracování a nechte OCR 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Extrahování textu z obrázku pomocí Aspose OCR – krok za krokem](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Jak připravit obdélníky stránky pro OCR rozpoznávání textu v Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-- [Jak použít OCR – rozpoznat obrázek bez detekce textové oblasti](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
+- [Extrahování textu z obrázku pomocí Aspose OCR – krok za krokem](/ocr/cs/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Jak připravit obdélníky stránky pro OCR rozpoznávání textu v Aspose.OCR](/ocr/cs/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [Jak použít OCR – rozpoznat obrázek bez detekce textové oblasti](/ocr/cs/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)

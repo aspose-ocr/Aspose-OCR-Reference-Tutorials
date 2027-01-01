@@ -204,7 +204,7 @@ for file, txt in batch_results.items():
 
 如果你想在原始圖像上疊加 OCR 輸出，許多函式庫提供 `draw_boxes` 工具。以下是一個佔位圖像標籤——請將 `handwritten_ocr_result.png` 替換為你產生的截圖。
 
-![手寫 OCR 結果顯示辨識文字的邊框 – 將手寫筆記轉換為文字](/images/handwritten_ocr_result.png)
+
 
 ## 常見問題
 
@@ -247,6 +247,6 @@ A: `pytesseract` 在印刷文字上表現優異，但對草寫常有困難。提
 
 以下教學涵蓋與本指南緊密相關的主題，建立於本篇示範的技巧之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [使用 Aspose OCR 從圖像擷取文字 – 步驟指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [將圖像轉換為文字 – 從 URL 執行 OCR](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [使用 Aspose.OCR 依語言 OCR 圖像文字](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [使用 Aspose OCR 從圖像擷取文字 – 步驟指南](/ocr/zh-hant/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [將圖像轉換為文字 – 從 URL 執行 OCR](/ocr/zh-hant/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [使用 Aspose.OCR 依語言 OCR 圖像文字](/ocr/zh-hant/java/ocr-operations/perform-ocr-language-selection/)

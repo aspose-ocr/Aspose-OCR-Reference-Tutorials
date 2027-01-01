@@ -48,7 +48,7 @@ Dalam tutorial ini kita akan membahas **python ocr example** yang **convert pdf 
 
 ---
 
-![Diagram yang menggambarkan alur kerja extract pdf text OCR di Python.](extract-pdf-text-ocr.png "Diagram proses extract pdf text OCR")
+
 
 *Alt text: Diagram yang menggambarkan alur kerja extract pdf text OCR di Python.*
 
@@ -210,5 +210,5 @@ Jika Anda mengalami masalah, pastikan PDF memang berisi gambar raster (OCR beker
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Ekstrak Gambar Teks – Dasar-dasar OCR dengan Aspose.OCR untuk Java](/ocr/english/java/ocr-basics/)
-- [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Ekstrak Gambar Teks – Dasar-dasar OCR dengan Aspose.OCR untuk Java](/ocr/id/java/ocr-basics/)
+- [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/id/java/ocr-operations/perform-ocr-language-selection/)

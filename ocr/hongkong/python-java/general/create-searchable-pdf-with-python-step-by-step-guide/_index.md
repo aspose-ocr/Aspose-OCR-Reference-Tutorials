@@ -220,10 +220,10 @@ pdf_save_options.compression = "None"
 
 對 **how to run OCR** 在其他語言或框架有更多疑問嗎？歡迎在下方留言，祝編程愉快！
 
-![掃描影像 → OCR 引擎 → 可搜尋 PDF（create searchable pdf）流程圖](searchable-pdf-flow.png "建立可搜尋 PDF 流程圖")
+
 
 ## 接下來該學什麼？
 
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/zh-hant/net/text-recognition/recognize-pdf/)
+- [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/zh-hant/net/ocr-optimization/save-multipage-result-as-document/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/zh-hant/java/ocr-operations/perform-ocr-language-selection/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Python ile dakikalar içinde PDF'yi OCR'lamak – PDF'den metin çıkarmayı,
   PDF üzerinde OCR çalıştırmayı ve taranmış PDF metnini verimli bir şekilde dönüştürmeyi
   öğrenin.
-draft: false
 keywords:
 - how to OCR PDF
 - extract text from PDF
@@ -75,7 +75,7 @@ engine = ocr.OcrEngine()
 
 > **Pro ipucu:** Motoru başlatmak maliyetli değildir, ancak bir toplu işlemde onlarca PDF işliyorsanız aynı `engine` nesnesini yeniden kullanarak bellek tasarrufu sağlayabilirsiniz.
 
-![Diagram of the OCR pipeline illustrating how to OCR PDF](/images/ocr-pdf-workflow.png "How to OCR PDF workflow")
+
 
 ## Adım 2 – Doğru Dili Seçin (Run OCR on PDF)
 
@@ -200,6 +200,6 @@ Bu adımlar, herhangi bir taranmış PDF’yi aranabilir, düzenlenebilir içeri
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri içerir; böylece ek API özelliklerini öğrenebilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-- [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/tr/net/text-recognition/recognize-pdf/)
+- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/tr/java/ocr-operations/)
+- [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/tr/net/ocr-optimization/save-multipage-result-as-document/)

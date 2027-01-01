@@ -265,6 +265,6 @@ public class OcrDemo {
 
 以下教程涵盖与本指南技术密切相关的主题，构建在本教程演示的技巧之上。每个资源都包含完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何使用 Aspose.OCR 进行语言选择的图像文字 OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [如何使用 Aspose.OCR for Java 从 URL 提取图像文本](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [使用 Aspose OCR 识别图像文本 – 完整 Java OCR 教程](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [如何使用 Aspose.OCR 进行语言选择的图像文字 OCR](/ocr/zh/java/ocr-operations/perform-ocr-language-selection/)
+- [如何使用 Aspose.OCR for Java 从 URL 提取图像文本](/ocr/zh/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [使用 Aspose OCR 识别图像文本 – 完整 Java OCR 教程](/ocr/zh/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

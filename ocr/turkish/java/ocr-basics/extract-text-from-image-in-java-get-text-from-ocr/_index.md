@@ -76,7 +76,7 @@ Bu rehberin sonunda, Ukraynaca karakterler içeren bir JPEG (veya PNG) dosyasın
 
 ---
 
-![Java OCR motoru kullanarak görüntüden metin çıkarma akış diyagramı](/images/extract-text-from-image-java.png)
+
 
 *Alt text: Java OCR motoru kullanarak görüntüden metin çıkarma akış diyagramı.*
 
@@ -289,6 +289,6 @@ Java kullanarak **extract text from image** işlemi için ihtiyacınız olan her
 
 ## Related Tutorials
 
-- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/tr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/tr/java/ocr-operations/perform-ocr-language-selection/)
+- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/tr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

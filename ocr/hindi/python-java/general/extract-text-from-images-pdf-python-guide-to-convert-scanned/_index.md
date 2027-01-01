@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Python OCR का उपयोग करके इमेज़ PDF से टेक्स्ट निकालें। असिंक्रोनस बैच
   पहचान के साथ स्कैन किए गए दस्तावेज़ों को तेज़ी से टेक्स्ट में बदलना सीखें।
-draft: false
 keywords:
 - extract text from images pdf
 - convert scanned documents to text
@@ -202,5 +202,5 @@ if __name__ == "__main__":
 
 निम्नलिखित ट्यूटोरियल्स उन संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर करने में मदद करेंगे।
 
-- [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Extract Text from Images Using Aspose.OCR – Allowed Characters](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
+- [Extract Text from Images Using OCR Operation on Folders](/ocr/hi/net/ocr-configuration/ocr-operation-with-folder/)
+- [Extract Text from Images Using Aspose.OCR – Allowed Characters](/ocr/hi/java/advanced-ocr-techniques/specify-allowed-characters/)

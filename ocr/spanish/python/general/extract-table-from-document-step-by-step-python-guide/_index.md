@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-01-02
 description: Extrae una tabla de un documento usando Python. Aprende a leer tablas
   de PDF y a iterar las filas de la tabla con una solución limpia y reutilizable.
-draft: false
 keywords:
 - extract table from document
 - how to read tables from pdf

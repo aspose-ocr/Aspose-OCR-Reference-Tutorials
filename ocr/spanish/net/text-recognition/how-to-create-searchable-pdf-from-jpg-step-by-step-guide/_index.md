@@ -50,7 +50,7 @@ El proceso se puede reducir a tres pasos lógicos:
 
 A continuación desglosaremos cada paso, explicaremos *por qué* es importante y mostraremos el código exacto que necesitas.
 
-![Diagram illustrating the flow: JPG → OCR engine → searchable PDF](/images/create-searchable-pdf-flow.png "Diagram showing how to create searchable PDF from a JPG using OCR")
+
 *Texto alternativo: Diagrama que muestra el flujo: JPG → motor OCR → PDF buscable.*
 
 ## Paso 1: Instalar Aspose.OCR y configurar el proyecto

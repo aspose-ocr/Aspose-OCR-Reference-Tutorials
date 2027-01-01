@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: 使用 Aspose OCR 在 Java 中從圖片提取文字。了解如何快速且可靠地將圖片轉換為可搜尋的文字。
-draft: false
 keywords:
 - extract text from image using OCR
 - convert image to searchable text
@@ -257,6 +257,6 @@ A: 前置處理圖像：將 DPI 提升至 300 以上、加強對比度、去除�
 
 以下教學與本指南的技術緊密相關，提供完整程式碼範例與逐步說明，協助你精通更多 API 功能，並在專案中探索其他實作方式。
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/zh-hant/java/ocr-operations/perform-ocr-language-selection/)
+- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/zh-hant/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/zh-hant/java/ocr-operations/perform-ocr-detect-areas-mode/)

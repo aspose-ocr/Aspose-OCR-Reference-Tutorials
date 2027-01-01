@@ -242,4 +242,4 @@ If you’re ready for the next step, try feeding the same pipeline JPEG or TIFF 
 
 Got questions about edge cases, performance tuning, or licensing? Drop a comment or ping the Aspose community—happy coding!  
 
-![Extract text from PNG example](extract-text-png.png "Extract text from PNG using Aspose OCR")
+

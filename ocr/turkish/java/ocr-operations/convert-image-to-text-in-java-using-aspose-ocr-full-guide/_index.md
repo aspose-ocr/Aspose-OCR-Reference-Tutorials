@@ -221,6 +221,6 @@ Sorularınız mı var ya da işbirliği yapmayan zor bir görüntünüz mü var?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Java için Aspose.OCR ile tiff'ten metin çıkarma nasıl yapılır](/ocr/english/java/ocr-operations/recognize-tiff/)
-- [Aspose.OCR BufferedImage kullanarak Java'da Görüntüyü Metne Dönüştürme](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [Aspose.OCR Kullanarak Dil ile Görüntü Metnini OCR Yapma](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Java için Aspose.OCR ile tiff'ten metin çıkarma nasıl yapılır](/ocr/tr/java/ocr-operations/recognize-tiff/)
+- [Aspose.OCR BufferedImage kullanarak Java'da Görüntüyü Metne Dönüştürme](/ocr/tr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Aspose.OCR Kullanarak Dil ile Görüntü Metnini OCR Yapma](/ocr/tr/java/ocr-operations/perform-ocr-language-selection/)

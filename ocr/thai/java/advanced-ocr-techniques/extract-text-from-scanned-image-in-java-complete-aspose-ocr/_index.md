@@ -77,7 +77,7 @@ url: /th/java/advanced-ocr-techniques/extract-text-from-scanned-image-in-java-co
 
 เมื่อจบคุณจะสามารถ **สกัดข้อความจากภาพสแกน** ได้อย่างเชื่อถือได้, และคุณจะเข้าใจว่าการปรับจำนวนเธรดมีความสำคัญอย่างไรเมื่อคุณ *จดจำข้อความจาก tiff* ในสายการผลิต
 
-![extract text from scanned image example](example.png "Screenshot showing extracted text from a scanned TIFF image")
+
 
 ## ข้อกำหนดเบื้องต้น
 
@@ -253,6 +253,6 @@ A: ตรวจสอบว่าภาพไม่ได้เป็นสี�
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้. แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบต่าง ๆ ในโปรเจกต์ของคุณ
 
-- [วิธีจดจำ tiff ด้วย Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-tiff/)
-- [สกัดข้อความจากรูปภาพ – พื้นฐาน OCR ด้วย Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [สกัดข้อความจากภาพ Java ด้วยโหมดตรวจจับพื้นที่ของ Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [วิธีจดจำ tiff ด้วย Aspose.OCR for Java](/ocr/th/java/ocr-operations/recognize-tiff/)
+- [สกัดข้อความจากรูปภาพ – พื้นฐาน OCR ด้วย Aspose.OCR for Java](/ocr/th/java/ocr-basics/)
+- [สกัดข้อความจากภาพ Java ด้วยโหมดตรวจจับพื้นที่ของ Aspose.OCR](/ocr/th/java/ocr-operations/perform-ocr-detect-areas-mode/)

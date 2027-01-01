@@ -197,4 +197,4 @@ class Program
 
 若對效能、語言支援或錯誤處理有任何疑問，歡迎在下方留言。祝開發順利，玩得開心，將圖片變成純文字吧！  
 
-![how to use OCR diagram](ocr-process.png "Diagram showing the OCR workflow from image loading to text extraction")
+

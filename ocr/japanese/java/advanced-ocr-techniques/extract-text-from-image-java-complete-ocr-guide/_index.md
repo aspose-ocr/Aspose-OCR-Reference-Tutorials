@@ -202,7 +202,7 @@ public class LanguageOcrExample {
 
 ---
 
-![画像からテキストを抽出する Java の例](/images/ocr-sample.png "画像からテキストを抽出する Java の例")  
+  
 [画像からテキストを抽出する Java の例](/images/ocr-sample.png "画像からテキストを抽出する Java の例")
 
 *Happy coding! If you ran into any hiccups, feel free to drop a comment below.*

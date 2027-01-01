@@ -127,7 +127,7 @@ Nakonec vytiskněte extrahovaný text do konzole – nebo jej zapište do so
 
 Kompletní program je nyní spustitelný. Sestavte a spusťte jej a měli byste vidět čistý, čitelný text, i když původní obrázek byl zkosený a šumivý.
 
-![příklad jak opravit zkosení obrázku](/images/deskew-demo.png "Demo jak opravit zkosení obrázku pomocí Aspose OCR")
+
 
 *Screenshot výše ukazuje před‑ a po‑zpracování obrázku po opravení zkosení, ilustrující dopad předzpracovacího pipeline.*
 

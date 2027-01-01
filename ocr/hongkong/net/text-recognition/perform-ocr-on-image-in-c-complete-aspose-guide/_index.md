@@ -249,6 +249,6 @@ return Results.Json(ocrResult);
 
 以下教學與本指南緊密相關，能進一步擴充你的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，或探索替代實作方式。
 
-- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Extract Text from Image – Recognize Line with Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
+- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/zh-hant/net/text-recognition/get-result-as-json/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extract Text from Image – Recognize Line with Aspose.OCR](/ocr/zh-hant/net/image-and-drawing-recognition/recognize-line/)

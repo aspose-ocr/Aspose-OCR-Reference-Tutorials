@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: أضف مدقق إملائي إلى خط أنابيب الذكاء الاصطناعي الخاص بك وتعلم كيفية ضبط
   معالج ما بعد المعالجة، وإضافة ما بعد المعالجة، وتطبيق تدقيق إملائي في بايثون.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -203,6 +203,6 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [تحسين دقة OCR باستخدام التدقيق الإملائي في الصور](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
-- [معالجة OCR لاحقاً – الحصول على خيارات الأحرف](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [كيفية استخدام AspOCR: تمهيد فلاتر OCR للصور لـ .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [تحسين دقة OCR باستخدام التدقيق الإملائي في الصور](/ocr/ar/net/ocr-optimization/result-correction-with-spell-checking/)
+- [معالجة OCR لاحقاً – الحصول على خيارات الأحرف](/ocr/ar/net/text-recognition/get-choices-for-recognized-characters/)
+- [كيفية استخدام AspOCR: تمهيد فلاتر OCR للصور لـ .NET](/ocr/ar/net/ocr-optimization/preprocessing-filters-for-image/)

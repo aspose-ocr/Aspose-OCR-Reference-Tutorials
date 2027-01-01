@@ -40,7 +40,7 @@ url: /ar/python/general/perform-ocr-on-image-convert-handwritten-image-to-text/
 
 هذا كل شيء. لا خدمات خارجية، لا مفاتيح API، فقط محرك محلي يمكنه **perform OCR on image** للبيانات.
 
-![perform OCR on image screenshot](example.png)
+
 
 *نص بديل: لقطة شاشة لإجراء OCR على الصورة تُظهر محرر الشيفرة مع برنامج OCR.*
 

@@ -202,6 +202,6 @@ Bir sonraki meydan okumaya hazır mısınız? OCR motoruna bir fatura topluluğu
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.OCR kullanarak dil seçimiyle Görüntü Metni Çıkarma C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose OCR ile Çoklu Dillerde Metin Görüntüsü Tanıma](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Aspose.OCR for .NET Kullanarak Görüntüden Metin Çıkarma](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Aspose.OCR kullanarak dil seçimiyle Görüntü Metni Çıkarma C#](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose OCR ile Çoklu Dillerde Metin Görüntüsü Tanıma](/ocr/tr/net/ocr-settings/working-with-different-languages/)
+- [Aspose.OCR for .NET Kullanarak Görüntüden Metin Çıkarma](/ocr/tr/net/text-recognition/get-recognition-result/)

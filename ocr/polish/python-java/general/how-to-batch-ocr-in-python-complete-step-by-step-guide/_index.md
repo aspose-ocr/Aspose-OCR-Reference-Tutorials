@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Jak wykonywać OCR wsadowo w Pythonie. Naucz się przetwarzać OCR wielu
   obrazów, wyodrębniać tekst z plików PNG oraz konwertować obraz na tekst w pełnym
   samouczku OCR w Pythonie.
-draft: false
 keywords:
 - how to batch OCR
 - ocr multiple images
@@ -289,5 +289,5 @@ Wypróbuj go, dostosuj ustawienia języka i może nawet zamień `pyocr` na `pyte
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Wyodrębnij tekst z obrazów przy użyciu operacji OCR na folderach](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Jak wykonywać OCR wsadowo na obrazach z listą w Aspose.OCR dla .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
+- [Wyodrębnij tekst z obrazów przy użyciu operacji OCR na folderach](/ocr/pl/net/ocr-configuration/ocr-operation-with-folder/)
+- [Jak wykonywać OCR wsadowo na obrazach z listą w Aspose.OCR dla .NET](/ocr/pl/net/ocr-configuration/ocr-operation-with-list/)

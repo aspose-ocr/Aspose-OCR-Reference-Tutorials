@@ -48,7 +48,7 @@ In this guide we’ll walk through the whole pipeline: **load image for OCR**, e
 
 If you already have those, grab a cup of coffee and let’s dive in.
 
-![Workflow diagram showing how to perform OCR on image, extract text, and generate an EPUB file](perform-ocr-on-image-workflow.png "perform OCR on image workflow")
+
 
 ## Step 1: Load Image for OCR
 

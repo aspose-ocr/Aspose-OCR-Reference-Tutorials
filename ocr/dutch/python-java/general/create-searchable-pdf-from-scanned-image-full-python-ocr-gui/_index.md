@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Maak een doorzoekbare PDF met Python. Leer hoe je een gescande PNG kunt
   OCR’en, een gescande afbeelding‑PDF kunt converteren en binnen enkele minuten een
   doorzoekbare PDF krijgt.
-draft: false
 keywords:
 - create searchable pdf
 - convert scanned image pdf
@@ -267,6 +267,6 @@ Je zou een
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementaties in je eigen projecten te verkennen.
 
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/hongkong/java/ocr-operations/recognize-pdf/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/nl/net/text-recognition/recognize-pdf/)
+- [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/nl/net/ocr-optimization/save-multipage-result-as-document/)
+- [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/nl/java/ocr-operations/recognize-pdf/)

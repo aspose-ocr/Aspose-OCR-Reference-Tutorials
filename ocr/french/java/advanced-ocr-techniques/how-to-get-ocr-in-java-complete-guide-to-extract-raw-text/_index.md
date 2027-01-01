@@ -62,7 +62,7 @@ Nous utiliserons Aspose.OCR pour Java, mais les concepts s’appliquent à tout 
 
 Les prérequis sont minimes : Java 8+ installé, un IDE compatible Maven (IntelliJ, Eclipse ou VS Code), et une image d’exemple contenant des caractères manuscrits. Si l’un de ces éléments vous manque, téléchargez simplement le JDK depuis Oracle et l’image depuis votre téléphone — aucun problème.
 
-![Diagramme illustrant le flux de travail OCR, montrant comment obtenir le texte brut OCR à partir d'une image](/images/ocr-workflow.png){: .center alt="flux de travail de l'obtention du texte brut OCR"}
+
 
 ---
 
@@ -275,6 +275,6 @@ Essayez-les, et n’hésitez pas à poser vos questions dans les commentaires. B
 
 ## Tutoriels associés
 
-- [Comment OCR le texte d’une image avec la langue en utilisant Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extraire du texte d’une image Java avec Aspose.OCR en mode Détection des zones](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Reconnaître le texte d’une image avec Aspose OCR – Tutoriel complet OCR Java](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Comment OCR le texte d’une image avec la langue en utilisant Aspose.OCR](/ocr/fr/java/ocr-operations/perform-ocr-language-selection/)
+- [Extraire du texte d’une image Java avec Aspose.OCR en mode Détection des zones](/ocr/fr/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Reconnaître le texte d’une image avec Aspose OCR – Tutoriel complet OCR Java](/ocr/fr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

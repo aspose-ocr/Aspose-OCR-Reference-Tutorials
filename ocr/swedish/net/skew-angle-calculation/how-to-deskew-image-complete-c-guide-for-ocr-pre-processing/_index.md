@@ -127,7 +127,7 @@ Till sist, skriv ut den extraherade texten till konsolen—eller skriv den till 
 
 Det kompletta programmet är nu körbart. Bygg och kör det, så bör du se ren, läsbar text även om källbilden började som sned och brusig.
 
-![exempel på hur man snedkorrigerar bild](/images/deskew-demo.png "Demo av hur man snedkorrigerar bild med Aspose OCR")
+
 
 *Skärmbilden ovan visar före‑och‑efter av den snedkorrigerade bilden, vilket illustrerar effekten av förbehandlingspipeline:n.*
 

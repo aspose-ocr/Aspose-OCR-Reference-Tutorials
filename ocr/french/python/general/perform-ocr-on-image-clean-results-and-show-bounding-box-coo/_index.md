@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-28
 description: Effectuer une OCR sur l'image et obtenir du texte propre avec les coordonnées
   des boîtes englobantes. Apprenez comment extraire l'OCR, nettoyer l'OCR et afficher
   les résultats étape par étape.
-draft: false
 keywords:
 - perform OCR on image
 - how to extract OCR

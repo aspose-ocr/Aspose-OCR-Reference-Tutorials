@@ -240,4 +240,4 @@ Prêt pour le prochain défi ? Essayez d’ajouter une étape de **détection 
 
 Bon codage, et que vos images soient toujours parfaitement droites !
 
-![Illustration d’un document corrigé après redressement](deskewed_example.png "comment redresser une image")
+

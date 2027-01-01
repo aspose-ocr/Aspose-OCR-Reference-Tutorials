@@ -234,4 +234,4 @@ class JsonExportExample
 
 ---  
 
-![c# ocr 教程示意图](image.png "展示 OCR 流程的图示")
+

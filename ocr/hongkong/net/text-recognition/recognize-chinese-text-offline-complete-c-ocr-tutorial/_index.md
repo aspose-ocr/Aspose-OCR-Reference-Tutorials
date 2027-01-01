@@ -190,6 +190,6 @@ class OfflineExample
 
 ---
 
-![辨識中文文字範例](/images/recognize-chinese-text.png "顯示辨識中文文字輸出於主控台的螢幕截圖")
+
 
 ---

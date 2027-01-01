@@ -209,4 +209,4 @@ Jetzt können Sie selbstbewusst **recognize Chinese text** in jedem PNG oder JPE
 
 Haben Sie Fragen zu den OCR‑Einstellungen oder zum Umgang mit anderen Schriftsystemen? Hinterlassen Sie einen Kommentar – happy coding! 
 
-![Run OCR on image example](image.png "Run OCR on image example")
+

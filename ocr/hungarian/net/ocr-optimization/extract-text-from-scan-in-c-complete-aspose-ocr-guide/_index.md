@@ -127,7 +127,7 @@ Thank you for your business!
 
 Ha a kimenet összekuszálódott, ellenőrizd, hogy a kép útvonala helyes‑e, és hogy az előfeldolgozási beállítások engedélyezve vannak‑e. Gyakran egy apró elforgatás vagy erős zaj a felelős.
 
-![extract text from scan example](/images/ocr-example.png)
+
 
 *Alt text: képernyőképet mutat, amely az Aspose OCR használatával C#‑ban történő szöveg kinyerését ábrázolja szkennelésből*
 

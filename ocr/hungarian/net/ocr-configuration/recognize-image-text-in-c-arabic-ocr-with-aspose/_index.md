@@ -46,7 +46,7 @@ Mindent lefedünk, ami felmerülhet: miért kell kifejezetten betölteni az arab
 
 Más harmadik féltől származó eszközre nincs szükség; az Aspose mindent kezel a kép dekódolásától a nyelvi modell menedzsmentig.
 
-![recognize image text example](/images/recognize-image-text-arabic-receipt.png "Diagram showing recognize image text from an Arabic receipt")
+
 
 ## 1. lépés: A projekt beállítása és az Aspose OCR telepítése
 

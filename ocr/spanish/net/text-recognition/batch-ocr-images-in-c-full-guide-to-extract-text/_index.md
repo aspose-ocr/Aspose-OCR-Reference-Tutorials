@@ -160,4 +160,4 @@ Acabas de aprender cómo **OCR por lotes de imágenes** en C# usando Aspose.OCR,
 
 ¡Feliz codificación, y que tus lotes de OCR estén libres de errores!  
 
-![Diagrama del proceso de OCR por lotes de imágenes](batch-ocr-images-diagram.png "Flujo de trabajo de OCR por lotes de imágenes")
+

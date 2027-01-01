@@ -173,7 +173,7 @@ Wenn das Bild völlig leer ist, wird `ocrResult.Text` eine leere Zeichenkette se
 
 ## Visuelle Übersicht
 
-![Flussdiagramm zum Extrahieren von Text aus Bild](ocr_flow.png "Text aus Bild extrahieren")
+
 
 Das obige Diagramm veranschaulicht die Pipeline: **OCR‑Engine erstellen → Median‑Filter anwenden → Bild für OCR laden → OCR‑Erkennung ausführen → Text erhalten**. Es ist eine schnelle Referenz, die Sie sich an den Schreibtisch heften können.
 

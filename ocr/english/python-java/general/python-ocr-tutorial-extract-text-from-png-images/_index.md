@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Python OCR tutorial that shows you how to extract text PNG files, read
   text image, and recognize image text using a simple, license‑free engine.
-draft: false
 keywords:
 - python ocr tutorial
 - extract text png
@@ -249,7 +249,7 @@ You should see the recognized string printed and a file `sample_extracted.txt` c
 
 ## Visual Overview
 
-![Python OCR tutorial – load image for OCR and extract text from PNG](/images/python-ocr-flow.png)
+
 
 *Alt text:* *Python OCR tutorial diagram showing the flow from loading an image for OCR to extracting text PNG.*
 
@@ -269,5 +269,5 @@ Got questions or a tricky image you can’t crack? Drop a comment below, and let
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/net/ocr-optimization/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)

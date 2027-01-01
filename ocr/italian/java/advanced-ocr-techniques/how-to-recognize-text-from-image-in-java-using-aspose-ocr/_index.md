@@ -224,6 +224,6 @@ Sentiti libero di sperimentare con diverse qualità d'immagine, pacchetti lingui
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Preprocessare l'OCR di immagine in Java con Aspose OCR – Aumentare la precisione & estrarre testo](/ocr/english/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-- [Come usare l'OCR in Java – Riconoscere rapidamente il testo da un'immagine](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-recognize-text-from-image-quickly/)
-- [Riconoscere il testo da un'immagine con Aspose OCR – Guida completa Java](/ocr/english/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/)
+- [Preprocessare l'OCR di immagine in Java con Aspose OCR – Aumentare la precisione & estrarre testo](/ocr/it/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
+- [Come usare l'OCR in Java – Riconoscere rapidamente il testo da un'immagine](/ocr/it/java/ocr-operations/how-to-use-ocr-in-java-recognize-text-from-image-quickly/)
+- [Riconoscere il testo da un'immagine con Aspose OCR – Guida completa Java](/ocr/it/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/)

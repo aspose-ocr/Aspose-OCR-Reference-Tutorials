@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Η ομαδική επεξεργασία OCR σε Python γίνεται εύκολη. Μάθετε πώς να εξάγετε
   κείμενο από παρτίδα εικόνων και να κυριαρχήσετε στην εξαγωγή κειμένου από παρτίδα
   εικόνων με παράλληλα νήματα.
-draft: false
 keywords:
 - batch OCR processing
 - extract text from image batch
@@ -246,5 +246,5 @@ YOUR_DIRECTORY/page5.png → 845 characters recognized
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικό θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Επεξεργαστείτε OCR Εικόνες σε Παρτίδα με Λίστα στο Aspose.OCR για .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Εξαγωγή Κειμένου από Εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/english/net/ocr-optimization/)
+- [Πώς να Επεξεργαστείτε OCR Εικόνες σε Παρτίδα με Λίστα στο Aspose.OCR για .NET](/ocr/el/net/ocr-configuration/ocr-operation-with-list/)
+- [Εξαγωγή Κειμένου από Εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/el/net/ocr-optimization/)

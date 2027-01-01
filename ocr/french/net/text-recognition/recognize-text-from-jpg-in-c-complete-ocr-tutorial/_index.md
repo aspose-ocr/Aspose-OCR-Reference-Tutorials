@@ -47,7 +47,7 @@ dotnet add package Aspose.OCR
 
 Maintenant que les bases sont en place, plongeons dans le code.
 
-![exemple de reconnaissance de texte à partir d'un jpg](/images/recognize-text-from-jpg.png "Capture d'écran montrant la sortie console C# après la reconnaissance de texte d'un fichier JPG")
+
 
 ## Étape 1 – Activer le mode d'essai (ou appliquer votre licence)
 

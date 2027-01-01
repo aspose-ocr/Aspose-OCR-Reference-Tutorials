@@ -188,4 +188,4 @@ ocr_engine.language = ocr.Language.French  # Example for French invoices
 
 コーディングを楽しんで、抽出したテキストが常にきれいでありますように！  
 
-![画像からテキストを抽出する方法を示すワークフローダイアグラム](workflow.png){: .center-image alt="画像からテキストを抽出するワークフロー"}
+

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: इमेज को जल्दी से डेस्क्यू कैसे करें। OCR के लिए इमेज को प्रीप्रोसेस करना
   सीखें, इमेज की रोटेशन को सही करें, और Python के साथ स्कैन को टेक्स्ट में बदलें।
-draft: false
 keywords:
 - how to deskew image
 - preprocess image for ocr
@@ -51,7 +51,7 @@ url: /hi/python-java/general/how-to-deskew-image-complete-guide-for-ocr-preproce
 
 यदि आपके पास ये हैं, तो चलिए आगे बढ़ते हैं।
 
-![how to deskew image example](deskew_before_after.png){alt="how to deskew image – सुधार से पहले और बाद"}
+
 
 ## चरण 1: OCR इंजन सेट अप करें – Python का उपयोग करके इमेज को डेस्क्यू कैसे करें
 
@@ -212,6 +212,6 @@ show_comparison(raw_image, preprocessed)
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर करने में मदद करती हैं।
 
-- [AspOCR का उपयोग कैसे करें: .NET के लिए इमेज OCR फ़िल्टर को प्रीप्रोसेस करें](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Aspose.OCR का उपयोग करके भाषा चयन के साथ C# में इमेज टेक्स्ट निकालें](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [इमेज को OCR कैसे करें – OCR इमेज रिकग्निशन में इमेज पर OCR करें](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [AspOCR का उपयोग कैसे करें: .NET के लिए इमेज OCR फ़िल्टर को प्रीप्रोसेस करें](/ocr/hi/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Aspose.OCR का उपयोग करके भाषा चयन के साथ C# में इमेज टेक्स्ट निकालें](/ocr/hi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [इमेज को OCR कैसे करें – OCR इमेज रिकग्निशन में इमेज पर OCR करें](/ocr/hi/net/image-and-drawing-recognition/perform-ocr-on-image/)

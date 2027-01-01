@@ -172,7 +172,7 @@ if __name__ == "__main__":
 
 运行此脚本会在控制台打印提取的字符，并将其写入 `result.txt`。这就是您可以直接嵌入任何项目的完整 **python ocr tutorial**。
 
-![Python OCR 教程结果显示提取的文本](/images/python-ocr-result.png "Python OCR 教程截图")
+
 
 *上图展示了脚本处理示例 PNG 后的控制台输出。*
 

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: 'Rozpoznawanie tekstu z pliku PNG przy użyciu Pythona: krok po kroku
   przewodnik tworzenia silnika OCR w Pythonie, uruchamianie OCR na dokumencie technicznym
   i wyodrębnianie tekstu z obrazu dokumentu technicznego.'
-draft: false
 keywords:
 - recognize text from png
 - ocr image to text python
@@ -155,7 +155,7 @@ Total: $1,299.00
 ```
 
 > **Przykład obrazu**  
-> ![recognize text from png output](images/ocr_result.png)  
+>   
 > *Alt text:* *recognize text from png – przykładowy wynik OCR wyświetlony w konsoli.*
 
 Zrzut ekranu pokazuje czyste wyodrębnienie, w którym nasz własny słownik zapewnił integralność kodu produktu.
@@ -218,5 +218,5 @@ Poniżej znajduje się kompletny, gotowy do uruchomienia skrypt, który łączy 
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i eksplorować alternatywne podejścia w własnych projektach.
 
-- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/pl/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Convert Image to Text – Perform OCR on Image from URL](/ocr/pl/net/ocr-optimization/perform-ocr-on-image-from-url/)

@@ -49,7 +49,7 @@ url: /el/net/text-recognition/convert-pdf-searchable-in-c-complete-aspose-ocr-gu
 
 Αν λείπει κάτι, κατεβάστε το τώρα — διαφορετικά ο κώδικας δεν θα μεταγλωττιστεί.
 
-![convert pdf searchable example](convert-pdf-searchable.png){: .center alt="convert pdf searchable example"}
+
 
 ## Βήμα 1: Αρχικοποίηση του OCR Engine (η καρδιά του **convert pdf searchable**)
 

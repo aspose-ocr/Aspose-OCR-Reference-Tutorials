@@ -201,7 +201,7 @@ class SpellCheckDemo
 
 ## Görsel Genel Bakış (Resim Alt Metni)
 
-![Görüntü üzerinde OCR yapma, görüntüden metin çıkarma ve ardından yazım hatalı kelimeleri yazım önerileriyle tespit etme akışını gösteren diyagram](perform-ocr-on-image-flow.png)
+
 
 *Yukarıdaki diyagram uçtan uca akışı gösterir: görüntü → OCR motoru → ham metin → yazım denetleyici → öneriler.*
 
@@ -227,6 +227,6 @@ Herhangi bir sorunla karşılaşırsanız veya genişletme fikirleriniz varsa, a
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.OCR kullanarak dil seçimiyle Görüntü Metni Çıkarma C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose.OCR .NET ile Görüntüden Metin Çıkarma](/ocr/english/net/image-and-drawing-recognition/)
-- [Görüntüden Metin Çıkarma – Aspose.OCR for .NET ile OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
+- [Aspose.OCR kullanarak dil seçimiyle Görüntü Metni Çıkarma C#](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose.OCR .NET ile Görüntüden Metin Çıkarma](/ocr/tr/net/image-and-drawing-recognition/)
+- [Görüntüden Metin Çıkarma – Aspose.OCR for .NET ile OCR Optimizasyonu](/ocr/tr/net/ocr-optimization/)

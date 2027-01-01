@@ -226,4 +226,4 @@ dotnet run
 
 ---
 
-![Диаграмма, показывающая поток c# ocr tutorial, который загружает TIFF, обрабатывает изображение с помощью GPU, выполняет OCR и выводит текст](csharp-ocr-tutorial-diagram.png "c# ocr tutorial диаграмма – process image using GPU для извлечения текста из tiff")
+

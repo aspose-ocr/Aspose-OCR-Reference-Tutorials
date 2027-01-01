@@ -80,7 +80,7 @@ Készítünk egy kis Python programot, amely:
 
 Most, hogy az alapok megvannak, merüljünk el a kódban.
 
-![perform OCR on image example](image.png)
+
 
 ## perform OCR on image – Step 1: Initialise the OCR engine and load the image
 
@@ -264,5 +264,5 @@ A nyers és a tisztított kimeneteket a konzolra kell nyomtatni.
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Kép konvertálása szöveggé – OCR végrehajtása képen URL‑ről](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Kép konvertálása szöveggé – OCR végrehajtása képen URL‑ről](/ocr/hu/net/ocr-optimization/perform-ocr-on-image-from-url/)

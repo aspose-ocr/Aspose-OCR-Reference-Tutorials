@@ -39,7 +39,7 @@ Problemet är att de flesta utvecklare tar till ett synkront bibliotek och sedan
 
 > **Förutsättning**: Python 3.8+ och en Aspose OCR Cloud‑licensfil (`Aspose.OCR.Java.lic`). Inga andra tredjepartspaket krävs.
 
-![extrahera text från bild arbetsflöde](workflow.png){: .align-center alt="extrahera text från bild arbetsflöde"}
+
 
 ## Extrahera text från bild – Async OCR‑översikt
 

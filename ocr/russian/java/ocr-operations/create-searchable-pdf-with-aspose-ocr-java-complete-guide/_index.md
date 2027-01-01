@@ -212,6 +212,6 @@ public class SearchablePdfDemo {
 
 ## Связанные руководства
 
-- [Распознавание текста PDF – операции OCR с Aspose.OCR для Java](/ocr/english/java/ocr-operations/)
-- [OCR распознавание PDF‑документов в Aspose.OCR для Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [Как выполнить OCR PDF в .NET с Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [Распознавание текста PDF – операции OCR с Aspose.OCR для Java](/ocr/ru/java/ocr-operations/)
+- [OCR распознавание PDF‑документов в Aspose.OCR для Java](/ocr/ru/java/ocr-operations/recognize-pdf/)
+- [Как выполнить OCR PDF в .NET с Aspose.OCR](/ocr/ru/net/text-recognition/recognize-pdf/)

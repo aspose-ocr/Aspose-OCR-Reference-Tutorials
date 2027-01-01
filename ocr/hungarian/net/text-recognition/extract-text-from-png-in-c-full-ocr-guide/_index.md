@@ -243,4 +243,4 @@ Ha készen állsz a következő lépésre, próbáld ki ugyanazt a pipeline‑t 
 
 Van kérdésed a szélsőséges esetekkel, teljesítményhangolással vagy licenceléssel kapcsolatban? Írj kommentet vagy jelezd az Aspose közösségben – jó kódolást!  
 
-![Extract text from PNG example](extract-text-png.png "Extract text from PNG using Aspose OCR")
+

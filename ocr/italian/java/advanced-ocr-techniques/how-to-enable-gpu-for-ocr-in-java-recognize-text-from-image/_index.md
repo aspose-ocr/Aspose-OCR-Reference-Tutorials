@@ -94,7 +94,7 @@ Hai bisogno di una macchina con GPU abilitata, della libreria Aspose OCR per Jav
 
 > **Consiglio professionale:** sui laptop con grafica integrata e discreta, forza la JVM a usare la GPU discreta tramite il pannello di controllo del driver; altrimenti la libreria torna silenziosamente alla CPU.
 
-![how to enable gpu example](image.png "how to enable gpu example")
+
 [how to enable gpu example](image.png "how to enable gpu example")
 
 *Testo alternativo: esempio di come abilitare la gpu che mostra uno snippet di codice Java.*

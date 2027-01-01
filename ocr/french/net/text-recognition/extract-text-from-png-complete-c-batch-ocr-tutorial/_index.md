@@ -39,7 +39,7 @@ Dans ce tutoriel, nous allons parcourir une application console prête à l'empl
 
 C’est tout. Si vous avez déjà ces éléments, vous êtes prêt à démarrer.
 
-![extract text from png example](image.png "extract text from png demo screenshot")
+
 
 *Texte alternatif de l'image : « extraction de texte à partir de PNG avec OCR en C# par lots »*
 

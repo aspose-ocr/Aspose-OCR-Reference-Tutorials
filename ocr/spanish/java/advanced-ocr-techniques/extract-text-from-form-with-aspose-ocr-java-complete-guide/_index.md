@@ -243,6 +243,6 @@ Acabamos de demostrar cómo **extraer texto de un formulario** usando Aspose OCR
 
 ## Tutoriales relacionados
 
-- [Extraer imágenes de texto – Conceptos básicos de OCR con Aspose.OCR para Java](/ocr/english/java/ocr-basics/)
-- [Extraer texto de imagen Java con modo Detectar áreas de Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Cómo OCR texto de imagen con idioma usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Extraer imágenes de texto – Conceptos básicos de OCR con Aspose.OCR para Java](/ocr/es/java/ocr-basics/)
+- [Extraer texto de imagen Java con modo Detectar áreas de Aspose.OCR](/ocr/es/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Cómo OCR texto de imagen con idioma usando Aspose.OCR](/ocr/es/java/ocr-operations/perform-ocr-language-selection/)

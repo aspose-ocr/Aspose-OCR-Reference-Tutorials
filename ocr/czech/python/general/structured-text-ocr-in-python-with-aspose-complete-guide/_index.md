@@ -234,7 +234,7 @@ Pokud vás zajímá **how to OCR image** soubory hromadně, zvažte iteraci pře
 
 ---
 
-![Diagram of Structured OCR Pipeline – showing load image OCR, preprocessing, OCR engine, AI post‑processing, and output](/images/structured_ocr_pipeline.png "pipeline strukturovaného OCR")
+
 
 *Alt text obrázku: ilustrace pipeline strukturovaného OCR*  
 
@@ -250,5 +250,5 @@ Pokud narazíte na problém, zanechte komentář níže nebo se podívejte do of
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/cs/net/text-recognition/get-result-as-json/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/cs/java/ocr-operations/perform-ocr-language-selection/)

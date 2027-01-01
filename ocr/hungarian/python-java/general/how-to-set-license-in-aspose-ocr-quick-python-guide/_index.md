@@ -162,7 +162,7 @@ Pro tipp: tedd a `set_license` hívást egy saját `try/except` blokkba, ha meg 
 
 ## Vizuális összefoglaló
 
-![hogyan állítsuk be a licencet az Aspose OCR példában](/images/aspose-ocr-license.png "hogyan állítsuk be a licencet az Aspose OCR példában")
+
 
 *A képernyőkép azt mutatja, hogy a szkript sikeres aktiválás után a „License OK” üzenetet írja ki.*
 

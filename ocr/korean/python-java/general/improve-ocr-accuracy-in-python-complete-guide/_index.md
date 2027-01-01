@@ -302,6 +302,6 @@ python improve_ocr_accuracy.py
 
 다음 튜토리얼들은 이번 가이드에서 다룬 기술을 확장·심화할 수 있는 관련 주제들을 다룹니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [이미지에서 텍스트 추출 – Aspose.OCR for .NET을 활용한 OCR 최적화](/ocr/english/net/ocr-optimization/)
-- [다중 언어 이미지 텍스트 인식 – Aspose OCR for .NET](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [OCR 이미지 인식에서 임계값 설정 방법](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [이미지에서 텍스트 추출 – Aspose.OCR for .NET을 활용한 OCR 최적화](/ocr/ko/net/ocr-optimization/)
+- [다중 언어 이미지 텍스트 인식 – Aspose OCR for .NET](/ocr/ko/net/ocr-settings/working-with-different-languages/)
+- [OCR 이미지 인식에서 임계값 설정 방법](/ocr/ko/net/ocr-settings/set-threshold-value/)

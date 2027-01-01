@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Maak een ROI-polygon om OCR uit te voeren op het geselecteerde gebied.
   Leer hoe je meerdere regio's definieert, registreert en tekst extraheert met een
   Python OCR‑engine.
-draft: false
 keywords:
 - create roi polygon
 - ocr on selected area
@@ -199,7 +199,7 @@ Als je nieuwsgierig bent naar **ocr on selected area** voor complexere documente
 
 ### Visueel overzicht  
 
-![Diagram die twee ROI-polygonen op een voorbeeldafbeelding toont](roi_diagram.png){alt="voorbeeld van ROI-polygon maken dat twee geselecteerde gebieden toont"}
+
 
 ---  
 

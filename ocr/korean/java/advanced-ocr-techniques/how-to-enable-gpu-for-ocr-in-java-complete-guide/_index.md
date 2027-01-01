@@ -67,7 +67,7 @@ You’ll need the following items before you start:
 
 That’s it. No external services, no cloud credits, just your machine and the right driver stack.
 
-![GPU OCR 워크플로 – GPU 처리 활성화 방법](gpu-ocr-workflow.png)
+
 
 [GPU OCR 워크플로 – GPU 처리 활성화 방법](gpu-ocr-workflow.png)
 

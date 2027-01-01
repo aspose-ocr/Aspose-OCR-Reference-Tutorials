@@ -39,7 +39,7 @@ url: /ar/python/general/free-ai-resources-ocr-text-from-png-using-aspose-python/
 
 ---
 
-![رسم توضيحي لموارد الذكاء الاصطناعي المجانية يظهر حاسوبًا محمولًا يعالج صورة PNG](/images/free-ai-resources.png "موارد الذكاء الاصطناعي المجانية")
+
 
 ## موارد الذكاء الاصطناعي المجانية: استخدام Aspose OCR Python
 

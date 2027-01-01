@@ -237,4 +237,4 @@ Bon codage, et que vos pipelines OCR soient toujours précis !
 
 ---  
 
-![diagramme du tutoriel c# ocr](image.png "Diagram illustrating OCR flow")
+

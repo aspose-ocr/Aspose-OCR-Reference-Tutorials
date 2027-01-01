@@ -201,4 +201,4 @@ Mi a következő lépés? Próbáld ki a GPU flag kikapcsolását, hogy lásd a 
 
 Jó kódolást, és legyenek mindig olvasható nyugtáid!  
 
-![run OCR on image example](/images/run-ocr-on-image.png "run OCR on image – Java example")
+

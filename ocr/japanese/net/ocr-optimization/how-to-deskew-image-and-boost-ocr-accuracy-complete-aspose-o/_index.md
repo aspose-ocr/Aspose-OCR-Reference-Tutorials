@@ -285,10 +285,10 @@ A: もちろんです。パイプライン作成をメソッド化し、各フ�
 
 ---
 
-![Deskewed image example](deskewed_example.png){alt="Aspose OCR を使用した画像のデスクュー方法"}
+
 
 ## 関連チュートリアル
 
-- [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/ja/net/ocr-optimization/preprocessing-filters-for-image/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/ja/net/ocr-settings/set-threshold-value/)
+- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/ja/net/image-and-drawing-recognition/perform-ocr-on-image/)

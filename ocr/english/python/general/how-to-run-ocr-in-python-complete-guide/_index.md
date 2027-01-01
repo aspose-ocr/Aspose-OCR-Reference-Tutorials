@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: How to run OCR step‑by‑step and improve OCR accuracy with plain text
   OCR techniques. Learn a fast workflow for reliable text extraction.
-draft: false
 keywords:
 - how to run OCR
 - improve OCR accuracy
@@ -283,6 +283,6 @@ If you’re curious about the next steps, consider the following enhancements:
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
-- [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
+- [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/java/advanced-ocr-techniques/)
+- [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/net/text-recognition/ocr-detect-areas-mode/)

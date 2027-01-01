@@ -213,6 +213,6 @@ Most már alaposan érted, **hogyan korrigáljuk a kép dőlését**, és miért
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan használjuk az AspOCR-t: Kép OCR szűrők előfeldolgozása .NET-hez](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Dőlés szögének kiszámítása OCR kép előfeldolgozáshoz](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
-- [Hogyan állítsuk be a küszöbértéket OCR képfelismerésben](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Hogyan használjuk az AspOCR-t: Kép OCR szűrők előfeldolgozása .NET-hez](/ocr/hu/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Dőlés szögének kiszámítása OCR kép előfeldolgozáshoz](/ocr/hu/net/skew-angle-calculation/calculate-skew-angle/)
+- [Hogyan állítsuk be a küszöbértéket OCR képfelismerésben](/ocr/hu/net/ocr-settings/set-threshold-value/)

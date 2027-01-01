@@ -76,7 +76,7 @@ Töltsd be a képet, kapcsold be a GPU-t, és hívd a `recognize` metódust—ez
 
 Nincs Maven? Csak helyezd a JAR-t az osztályútvonalba.
 
-![How to enable GPU tutorial](gpu-ocr.png)
+
 
 [How to enable GPU tutorial](gpu-ocr.png)
 

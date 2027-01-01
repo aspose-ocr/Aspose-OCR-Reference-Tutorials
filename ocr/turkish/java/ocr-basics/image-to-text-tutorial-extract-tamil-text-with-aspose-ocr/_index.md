@@ -79,7 +79,7 @@ Aspose OCR **70+ dili** destekler, Tamil dahil, ve **5000 × 5000 px** boy
 
 Bu öğelerden herhangi biri size yabancı geliyorsa, aşağıdaki bölümler kısa açıklamalar içerir, böylece hızlıca ilerleyebilirsiniz.
 
-![image to text tutorial example](image-to-text.png)
+
 *Alt metin: “görüntüden metne eğitim örneği Aspose OCR Java kodunu gösteriyor”*
 
 ## Aspose OCR'yi Java projenize nasıl eklersiniz?

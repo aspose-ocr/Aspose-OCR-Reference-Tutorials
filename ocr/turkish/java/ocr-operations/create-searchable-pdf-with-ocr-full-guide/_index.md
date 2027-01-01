@@ -205,6 +205,6 @@ Sorularınız mı var, yoksa bir sorun mu fark ettiniz? Aşağıya yorum bırak�
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [PDF Metnini Tanıma – Aspose.OCR for Java ile OCR İşlemleri](/ocr/english/java/ocr-operations/)
-- [Aspose.OCR for Java'da PDF Belgelerini OCR ile Tanıma](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [Görüntüleri PDF C#'a Dönüştür – Çok Sayfalı OCR Sonucunu Kaydet](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
+- [PDF Metnini Tanıma – Aspose.OCR for Java ile OCR İşlemleri](/ocr/tr/java/ocr-operations/)
+- [Aspose.OCR for Java'da PDF Belgelerini OCR ile Tanıma](/ocr/tr/java/ocr-operations/recognize-pdf/)
+- [Görüntüleri PDF C#'a Dönüştür – Çok Sayfalı OCR Sonucunu Kaydet](/ocr/tr/net/ocr-optimization/save-multipage-result-as-document/)

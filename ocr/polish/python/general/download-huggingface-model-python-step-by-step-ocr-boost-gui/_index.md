@@ -43,7 +43,7 @@ To wszystko — bez ciężkich frameworków, bez sterowników specyficznych dla 
 
 Teraz zanurzmy się w rzeczywistą implementację.
 
-![download huggingface model python workflow](image.png "download huggingface model python diagram")
+
 
 ## Krok 1: Skonfiguruj silnik OCR i wybierz język  
 *(Tutaj zaczynamy **extract text from image python**.)*

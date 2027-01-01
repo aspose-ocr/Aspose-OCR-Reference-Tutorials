@@ -211,12 +211,12 @@ Give it a spin with your own photos, tweak the confidence threshold, and watch t
 
 If you hit any snags, drop a comment below or check Aspose’s official Java docs for the latest API tweaks. Happy coding, and may your scans always stay level! 
 
-![Диаграмма, иллюстрирующая автоматическое выравнивание наклонённого изображения перед извлечением OCR – процесс auto deskew image](auto-deskew-diagram.png "рабочий процесс auto deskew image")
+
 
 ## Что вам стоит изучить дальше?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Как вычислить угол наклона java с использованием Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
-- [Распознавание текста на изображении с Aspose OCR – Полный Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Извлечение текста из изображения Java с Aspose.OCR в режиме Detect Areas](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Как вычислить угол наклона java с использованием Aspose.OCR](/ocr/ru/java/ocr-basics/calculate-skew-angle/)
+- [Распознавание текста на изображении с Aspose OCR – Полный Java OCR Tutorial](/ocr/ru/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Извлечение текста из изображения Java с Aspose.OCR в режиме Detect Areas](/ocr/ru/java/ocr-operations/perform-ocr-detect-areas-mode/)

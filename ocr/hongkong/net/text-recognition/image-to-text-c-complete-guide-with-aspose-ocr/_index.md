@@ -257,6 +257,6 @@ class Program
 
 以下教學涵蓋與本指南緊密相關的主題，建立在本篇示範的技術之上。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [使用 Aspose.OCR 進行語言選擇的圖像文字提取 C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [如何使用 Aspose.OCR for .NET 從圖像提取文字](/ocr/english/net/text-recognition/get-recognition-result/)
-- [如何透過在 OCR 中準備矩形來提取圖像文字](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [使用 Aspose.OCR 進行語言選擇的圖像文字提取 C#](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [如何使用 Aspose.OCR for .NET 從圖像提取文字](/ocr/zh-hant/net/text-recognition/get-recognition-result/)
+- [如何透過在 OCR 中準備矩形來提取圖像文字](/ocr/zh-hant/net/ocr-optimization/prepare-rectangles/)

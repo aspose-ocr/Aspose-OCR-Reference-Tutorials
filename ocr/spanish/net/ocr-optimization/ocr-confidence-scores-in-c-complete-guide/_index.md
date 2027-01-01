@@ -248,6 +248,6 @@ Ahora tienes una solución sólida, de extremo a extremo, para obtener **OCR con
 
 ## ¿Qué deberías aprender a continuación?
 
-- [Extraer texto de imagen C# con selección de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Cómo obtener opciones de caracteres OCR para caracteres reconocidos en reconocimiento de imágenes](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [Cómo usar Aspose OCR para resultado JSON en reconocimiento de imágenes](/ocr/english/net/text-recognition/get-result-as-json/)
+- [Extraer texto de imagen C# con selección de idioma usando Aspose.OCR](/ocr/es/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Cómo obtener opciones de caracteres OCR para caracteres reconocidos en reconocimiento de imágenes](/ocr/es/net/text-recognition/get-choices-for-recognized-characters/)
+- [Cómo usar Aspose OCR para resultado JSON en reconocimiento de imágenes](/ocr/es/net/text-recognition/get-result-as-json/)

@@ -30,7 +30,7 @@ Vous vous êtes déjà demandé **comment effectuer l'OCR** sur un scan flou et 
 
 La bonne nouvelle ? En ajoutant quelques étapes de prétraitement intelligentes—**prétraiter l'image pour l'OCR**, **supprimer le bruit de l'image**, **redresser automatiquement l'image**, et **améliorer le contraste de l'image**—vous pouvez transformer un désordre en texte lisible en quelques secondes. Vous trouverez ci‑dessous un exemple C# prêt à l'emploi qui fait exactement cela, ainsi que le raisonnement derrière chaque filtre.
 
-![exemple de réalisation d'OCR](ocr-example.png "exemple de réalisation d'OCR")
+
 
 ## Ce que vous apprendrez
 

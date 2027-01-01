@@ -199,7 +199,7 @@ Zapisz to jako `Program.cs`, przywróć pakiety NuGet (`dotnet add package Aspos
 
 ## Podsumowanie wizualne
 
-![Przykład Aspose OCR GPU pokazujący wyjście konsoli z liczbą znaków](aspose-ocr-gpu-example.png "aspose ocr gpu")
+
 
 ## Podsumowanie
 

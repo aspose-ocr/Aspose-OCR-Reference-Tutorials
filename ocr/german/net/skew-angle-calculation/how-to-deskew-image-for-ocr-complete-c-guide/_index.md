@@ -240,4 +240,4 @@ Bereit für die nächste Herausforderung? Probieren Sie einen **Spracherkennungs
 
 Viel Spaß beim Coden, und mögen Ihre Bilder immer perfekt gerade sein! 
 
-![Illustration eines korrigierten Dokuments nach Entzerren](deskewed_example.png "wie man ein Bild entgeistert")
+

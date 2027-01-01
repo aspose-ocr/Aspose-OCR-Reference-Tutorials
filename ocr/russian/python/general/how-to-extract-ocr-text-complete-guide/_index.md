@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: Узнайте, как извлекать текст из OCR и повышать точность OCR с помощью
   постобработки ИИ. Легко очищайте OCR‑текст в Python с пошаговым примером.
-draft: false
 keywords:
 - how to extract OCR
 - improve OCR accuracy

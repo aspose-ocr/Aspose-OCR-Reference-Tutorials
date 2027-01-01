@@ -286,6 +286,6 @@ Máte nějaký tip, který byste chtěli sdílet—například OCR PDF nebo zpra
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto návodu. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Extrahovat text z obrázků pomocí OCR operace ve složkách](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Jak hromadně OCR obrázky pomocí seznamu v Aspose.OCR pro .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Jak extrahovat text ze ZIP archivů pomocí Aspose.OCR pro .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [Extrahovat text z obrázků pomocí OCR operace ve složkách](/ocr/cs/net/ocr-configuration/ocr-operation-with-folder/)
+- [Jak hromadně OCR obrázky pomocí seznamu v Aspose.OCR pro .NET](/ocr/cs/net/ocr-configuration/ocr-operation-with-list/)
+- [Jak extrahovat text ze ZIP archivů pomocí Aspose.OCR pro .NET](/ocr/cs/net/ocr-configuration/ocr-operation-with-archive/)

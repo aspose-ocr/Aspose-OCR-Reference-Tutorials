@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: 學習如何使用 Python OCR 辨識文字圖像、提取文字 PNG 檔案，並以穩健的錯誤處理列印辨識出的文字。
-draft: false
 keywords:
 - recognize text image
 - extract text png
@@ -238,5 +238,5 @@ Date: 2026‑06‑01
 
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何使用 Aspose OCR 從串流執行圖像文字抽取](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [將圖像轉換為文字 – 從 URL 執行 OCR](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [如何使用 Aspose OCR 從串流執行圖像文字抽取](/ocr/zh-hant/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [將圖像轉換為文字 – 從 URL 執行 OCR](/ocr/zh-hant/net/ocr-optimization/perform-ocr-on-image-from-url/)

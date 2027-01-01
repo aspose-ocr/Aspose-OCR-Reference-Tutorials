@@ -188,7 +188,7 @@ Se il motore OCR non riesce a trovare alcun testo, `ocrResult.getText()` restitu
 
 Tutte queste estensioni si basano sul modello di base appena mostrato: **caricare un'immagine per OCR**, configurare **come impostare l'OCR**, definire una regione, eseguire il motore e gestire il risultato.
 
-![Screenshot che mostra la ROI evidenziata su un modulo – esempio di caricare immagine per OCR](roi-screenshot.png "esempio di caricare immagine per OCR")
+
 
 *Testo alternativo immagine: caricare immagine per OCR – regione di interesse evidenziata su un modulo di esempio.*
 

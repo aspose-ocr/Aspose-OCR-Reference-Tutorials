@@ -249,6 +249,6 @@ foreach (var file in System.IO.Directory.GetFiles(folder, "*.jpg"))
 
 ## 接下来你应该学习什么？
 
-- [使用 Aspose.OCR 提取图像文本（C#）并选择语言](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [获取图像识别中已识别字符的 OCR 选项](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [在图像识别中使用 Aspose OCR 获取 JSON 结果](/ocr/english/net/text-recognition/get-result-as-json/)
+- [使用 Aspose.OCR 提取图像文本（C#）并选择语言](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [获取图像识别中已识别字符的 OCR 选项](/ocr/zh/net/text-recognition/get-choices-for-recognized-characters/)
+- [在图像识别中使用 Aspose OCR 获取 JSON 结果](/ocr/zh/net/text-recognition/get-result-as-json/)

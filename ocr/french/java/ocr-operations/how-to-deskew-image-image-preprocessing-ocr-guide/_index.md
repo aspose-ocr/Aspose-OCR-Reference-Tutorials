@@ -214,6 +214,6 @@ Vous avez maintenant une compréhension solide de **comment redresser une image*
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d’API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment utiliser AspOCR : filtres de prétraitement d’image OCR pour .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Calculer l’angle d’inclinaison pour le prétraitement d’image OCR](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
-- [Comment définir la valeur de seuil dans la reconnaissance d’image OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Comment utiliser AspOCR : filtres de prétraitement d’image OCR pour .NET](/ocr/fr/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Calculer l’angle d’inclinaison pour le prétraitement d’image OCR](/ocr/fr/net/skew-angle-calculation/calculate-skew-angle/)
+- [Comment définir la valeur de seuil dans la reconnaissance d’image OCR](/ocr/fr/net/ocr-settings/set-threshold-value/)

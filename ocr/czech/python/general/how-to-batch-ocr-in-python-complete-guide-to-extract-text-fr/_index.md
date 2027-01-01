@@ -196,5 +196,5 @@ A: Rozhodně. Nejprve převěďte každou PDF stránku na obrázek (např. pomoc
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční kódové příklady s podrobným vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [Extract Text from Images Using OCR Operation on Folders](/ocr/cs/net/ocr-configuration/ocr-operation-with-folder/)
+- [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/cs/net/ocr-configuration/ocr-operation-with-archive/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Darmowe zasoby AI prowadzą Cię przez wyodrębnianie tekstu z obrazu przy
   użyciu kodu Pythona z silnikiem OCR. Dowiedz się, jak załadować obraz do OCR, przeprowadzić
   post‑procesowanie i oczyścić wyniki OCR.
-draft: false
 keywords:
 - free ai resources
 - extract text image
@@ -297,5 +297,5 @@ Szczęśliwego kodowania i niech Twoje pipeline'y OCR będą zawsze dokładne i 
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak wyodrębnić tekst z obrazu z URL przy użyciu Aspose.OCR dla Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [Wyodrębnianie tekstu z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Jak wyodrębnić tekst z obrazu z URL przy użyciu Aspose.OCR dla Java](/ocr/pl/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Wyodrębnianie tekstu z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/pl/net/ocr-configuration/ocr-operation-with-language-selection/)

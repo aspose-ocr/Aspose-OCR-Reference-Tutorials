@@ -303,6 +303,6 @@ Sorularınız veya tuhaf bir kenar durumunuz mu var? Aşağıya yorum bırakın,
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Görüntüden Metin Çıkarma – Aspose.OCR for .NET ile OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
-- [Aspose OCR ile Çoklu Dillerde Metin Tanıma](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [OCR Görüntü Tanımasında Eşik Değeri Nasıl Ayarlanır](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Görüntüden Metin Çıkarma – Aspose.OCR for .NET ile OCR Optimizasyonu](/ocr/tr/net/ocr-optimization/)
+- [Aspose OCR ile Çoklu Dillerde Metin Tanıma](/ocr/tr/net/ocr-settings/working-with-different-languages/)
+- [OCR Görüntü Tanımasında Eşik Değeri Nasıl Ayarlanır](/ocr/tr/net/ocr-settings/set-threshold-value/)

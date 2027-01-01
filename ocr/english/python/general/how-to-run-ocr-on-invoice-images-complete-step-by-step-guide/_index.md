@@ -257,4 +257,4 @@ Next steps? Try extending the pipeline to **extract key fields** (invoice number
 
 Happy coding, and may your OCR results always be crystal‑clear! 
 
-![how to run OCR on an invoice image](ocr_invoice_example.png "how to run OCR on invoice")
+

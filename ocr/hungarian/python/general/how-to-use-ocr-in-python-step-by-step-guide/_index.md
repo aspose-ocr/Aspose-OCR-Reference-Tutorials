@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Hogyan használjuk az OCR-t Pythonban a képről szöveg felismerésére, a
   szöveg kinyerésére, a kép szöveggé alakítására, és az OCR szöveg AI utófeldolgozással
   történő tisztítására.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -229,4 +229,4 @@ Nyugodtan igazítsd a kódot a saját munkafolyamatodhoz, és engedd, hogy a tis
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy könnyedén elsajátíthasd az API‑k további funkcióit, és alternatív implementációs megközelítéseket fedezhess fel saját projektjeidben.
 
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/hu/net/ocr-optimization/)

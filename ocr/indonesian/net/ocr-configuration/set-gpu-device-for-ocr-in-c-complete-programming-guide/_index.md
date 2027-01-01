@@ -231,4 +231,4 @@ Siap untuk langkah selanjutnya? Cobalah bereksperimen dengan:
 
 Jangan ragu meninggalkan komentar jika Anda menemukan kendala, dan selamat coding!
 
-![Diagram yang menunjukkan cara mengatur perangkat GPU untuk pemrosesan OCR](set-gpu-device.png "set GPU device")
+

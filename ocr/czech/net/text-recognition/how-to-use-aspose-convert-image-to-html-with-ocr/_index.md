@@ -253,7 +253,7 @@ Od sem můžete:
 
 Vyzkoušejte to, upravte nastavení a uvidíte, jak snadno Aspose převádí obrázky na obsah připravený pro web. Pokud narazíte na problémy, zanechte komentář — šťastné kódování!  
 
-![Diagram showing OCR pipeline from image to HTML layout – how to use Aspose](/images/ocr-pipeline.png "how to use aspose")
+
 
 ---
 
@@ -261,6 +261,6 @@ Vyzkoušejte to, upravte nastavení a uvidíte, jak snadno Aspose převádí obr
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Extrahovat text z obrázku C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Převést obrázek na text – provést OCR na obrázku z URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [rozpoznat textový obrázek pomocí Aspose OCR pro více jazyků](/ocr/english/net/ocr-settings/working-with-different-languages/)
+- [Extrahovat text z obrázku C# s výběrem jazyka pomocí Aspose.OCR](/ocr/cs/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Převést obrázek na text – provést OCR na obrázku z URL](/ocr/cs/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [rozpoznat textový obrázek pomocí Aspose OCR pro více jazyků](/ocr/cs/net/ocr-settings/working-with-different-languages/)

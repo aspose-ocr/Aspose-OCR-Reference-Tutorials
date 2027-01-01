@@ -227,6 +227,6 @@ Probeer het, pas de beeld‑preprocessing aan, en laat de OCR‑engine het zware
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen te verkennen in je eigen projecten.
 
-- [herken tekst in afbeelding met Aspose OCR voor meerdere talen](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Tekst extraheren uit afbeelding – OCR‑optimalisatie met Aspose.OCR voor .NET](/ocr/english/net/ocr-optimization/)
-- [Tekst extraheren uit afbeelding – Regel herkennen met Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
+- [herken tekst in afbeelding met Aspose OCR voor meerdere talen](/ocr/nl/net/ocr-settings/working-with-different-languages/)
+- [Tekst extraheren uit afbeelding – OCR‑optimalisatie met Aspose.OCR voor .NET](/ocr/nl/net/ocr-optimization/)
+- [Tekst extraheren uit afbeelding – Regel herkennen met Aspose.OCR](/ocr/nl/net/image-and-drawing-recognition/recognize-line/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: كيفية التعرف الضوئي على النص في ملفات PDF باستخدام C# – تعلم تحويل PDF
   الممسوح ضوئياً، إنشاء PDF قابل للبحث، إضافة علامة مائية إلى PDF، واستخراج النص من
   PDF باستخدام سير عمل بسيط لمحرك OcrEngine.
-draft: false
 keywords:
 - how to ocr pdf
 - convert scanned pdf

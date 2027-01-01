@@ -72,7 +72,7 @@ In questo tutorial vedremo un esempio C# completamente funzionante che **recogni
 
 Se li hai, immergiamoci.
 
-![ocr protected pdf workflow](ocr-protected-pdf.png "ocr protected pdf workflow")
+
 
 ## PDF protetto da OCR: Configurare l'ambiente
 
@@ -278,6 +278,6 @@ Hai domande o ti sei imbattuto in un PDF strano? Lascia un commento qui sotto, e
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come fare OCR di PDF in .NET con Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Convertire immagini in PDF C# – Salva risultato OCR multipagina](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [Come eseguire OCR PDF in .NET con Aspose.OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)
+- [Come fare OCR di PDF in .NET con Aspose.OCR](/ocr/it/net/text-recognition/recognize-pdf/)
+- [Convertire immagini in PDF C# – Salva risultato OCR multipagina](/ocr/it/net/ocr-optimization/save-multipage-result-as-document/)
+- [Come eseguire OCR PDF in .NET con Aspose.OCR](/ocr/it/net/text-recognition/recognize-pdf/)

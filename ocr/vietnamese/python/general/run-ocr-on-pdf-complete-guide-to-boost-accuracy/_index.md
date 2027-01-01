@@ -188,7 +188,7 @@ Chú ý cách phiên bản AI‑enhanced đã sửa các lỗi nhầm lẫn ch�
 
 Dưới đây là một sơ đồ đơn giản mô tả luồng xử lý.
 
-![Sơ đồ mô tả các bước chạy OCR trên PDF và cải thiện độ chính xác OCR bằng một AI post‑processor](run-ocr-on-pdf-diagram.png)
+
 
 ---
 
@@ -250,6 +250,6 @@ Nếu bạn đã theo dõi đến đây, bạn đã có nền tảng vững ch�
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, mở rộng các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã nguồn hoàn chỉnh và giải thích chi tiết từng bước, giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách OCR PDF trong .NET với Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)
-- [.NET에서 Aspose.OCR을 사용하여 PDF OCR하는 방법](/ocr/korean/net/text-recognition/recognize-pdf/)
+- [Cách OCR PDF trong .NET với Aspose.OCR](/ocr/vi/net/text-recognition/recognize-pdf/)
+- [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/vi/net/text-recognition/recognize-pdf/)
+- [.NET에서 Aspose.OCR을 사용하여 PDF OCR하는 방법](/ocr/vi/net/text-recognition/recognize-pdf/)

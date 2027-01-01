@@ -74,7 +74,7 @@ url: /th/python/general/extract-text-from-image-in-python-full-ocr-guide/
 
 ---
 
-![Diagram showing the flow of extracting text from image using Python OCR](extract-text-from-image-python-ocr.png){alt="แผนผังการดึงข้อความจากรูปภาพด้วย Python OCR"}
+
 
 ## ดึงข้อความจากรูปภาพ – ขั้นตอน‑โดย‑ขั้นตอนด้วย Python OCR
 
@@ -248,6 +248,6 @@ python receipt_ocr.py
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑โดย‑ขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [How to extract table from image using Aspose.OCR for .NET](/ocr/english/net/text-recognition/recognize-table/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/th/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/th/net/ocr-optimization/)
+- [How to extract table from image using Aspose.OCR for .NET](/ocr/th/net/text-recognition/recognize-table/)

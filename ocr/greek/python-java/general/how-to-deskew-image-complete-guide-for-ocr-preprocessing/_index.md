@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Πώς να διορθώσετε γρήγορα την κλίση μιας εικόνας. Μάθετε να προεπεξεργάζεστε
   εικόνα για OCR, να διορθώνετε την περιστροφή της εικόνας και να μετατρέπετε το σκανάρισμα
   σε κείμενο με Python.
-draft: false
 keywords:
 - how to deskew image
 - preprocess image for ocr
@@ -53,7 +53,7 @@ url: /el/python-java/general/how-to-deskew-image-complete-guide-for-ocr-preproce
 
 Αν τα έχετε, ας ξεκινήσουμε.
 
-![how to deskew image example](deskew_before_after.png){alt="πώς να διορθώσετε την κλίση εικόνας – πριν και μετά τη διόρθωση"}
+
 
 ## Βήμα 1: Ρύθμιση της Μηχανής OCR – Πώς να Διορθώσετε την Κλίση Εικόνας Χρησιμοποιώντας Python
 
@@ -214,6 +214,6 @@ show_comparison(raw_image, preprocessed)
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Χρησιμοποιήσετε AspOCR: Φίλτρα OCR Προεπεξεργασίας Εικόνας για .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Πώς να Κάνετε OCR σε Εικόνα – Εκτέλεση OCR σε Εικόνα στην Αναγνώριση Εικόνας OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Πώς να Χρησιμοποιήσετε AspOCR: Φίλτρα OCR Προεπεξεργασίας Εικόνας για .NET](/ocr/el/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/el/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Πώς να Κάνετε OCR σε Εικόνα – Εκτέλεση OCR σε Εικόνα στην Αναγνώριση Εικόνας OCR](/ocr/el/net/image-and-drawing-recognition/perform-ocr-on-image/)

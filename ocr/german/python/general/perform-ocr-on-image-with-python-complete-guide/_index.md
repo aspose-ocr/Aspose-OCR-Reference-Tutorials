@@ -39,7 +39,7 @@ In diesem Tutorial führen wir Sie durch eine einzige, durchgängige Lösung, di
 
 Es werden keine zusätzlichen System‑Abhängigkeiten benötigt; die Aspose‑OCR‑Engine enthält alles, was Sie benötigen.
 
-![Beispiel für OCR auf Bild](image.png "Beispiel für die Durchführung von OCR auf einem Bild mit Aspose OCR und einem LLM‑Post‑Processor")
+
 
 *Bild‑Alt‑Text: “perform OCR on image – Aspose OCR output before and after AI cleaning”*
 

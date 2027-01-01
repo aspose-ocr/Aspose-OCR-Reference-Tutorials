@@ -216,4 +216,4 @@ Viel Spaß beim Coden und möge deine OCR‑Ergebnisse stets präzise sein! 🚀
 
 ---
 
-![Diagramm einer ocr preprocessing pipeline, das die Schritte zeigt: Bild laden → intelligentes Deskew → Rauschunterdrückung → OCR → Text ausgeben](ocr-preprocessing-pipeline.png "Diagramm der ocr preprocessing pipeline")
+

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Comment faire de l’OCR sur un PDF et créer des fichiers PDF recherchables
   à partir d’images avec Python. Apprenez à ajouter du texte recherchable et à convertir
   une image en PDF/A en quelques minutes.
-draft: false
 keywords:
 - how to ocr pdf
 - create searchable pdf
@@ -279,6 +279,6 @@ Testez-le avec vos propres factures, reçus ou contrats numérisés. Si vous ren
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment OCR un PDF en .NET avec Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Reconnaître le texte d’un PDF – Opérations OCR avec Aspose.OCR pour Java](/ocr/english/java/ocr-operations/)
-- [Convertir des images en PDF C# – Enregistrer le résultat OCR multi‑pages](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
+- [Comment OCR un PDF en .NET avec Aspose.OCR](/ocr/fr/net/text-recognition/recognize-pdf/)
+- [Reconnaître le texte d’un PDF – Opérations OCR avec Aspose.OCR pour Java](/ocr/fr/java/ocr-operations/)
+- [Convertir des images en PDF C# – Enregistrer le résultat OCR multi‑pages](/ocr/fr/net/ocr-optimization/save-multipage-result-as-document/)

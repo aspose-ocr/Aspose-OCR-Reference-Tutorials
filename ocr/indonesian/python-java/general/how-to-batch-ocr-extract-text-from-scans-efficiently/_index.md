@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Cara melakukan OCR batch pada dokumen Anda dan mengekstrak teks dari
   pemindaian menggunakan Python. Pelajari pemrosesan batch langkah demi langkah dengan
   OcrEngine untuk output JSON.
-draft: false
 keywords:
 - how to batch OCR
 - extract text from scans

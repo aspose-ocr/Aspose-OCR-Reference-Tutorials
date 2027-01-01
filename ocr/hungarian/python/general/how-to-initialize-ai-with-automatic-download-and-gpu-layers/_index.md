@@ -254,6 +254,6 @@ Ezek a témák mind a konfigurációs koncepciókra épülnek, erősítve az **a
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Gépi tanulási modellek listája Python‑ban – Gyors útmutató](/ocr/indonesian/python/general/list-machine-learning-models-with-python-quick-guide/)
-- [Kép kiegyenesítése – GPU‑gyorsított OCR útmutató](/ocr/english/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/)
-- [Szálak számának beállítása az OCR pontosságának javításához .NET‑ben](/ocr/english/net/ocr-settings/set-threads-count/)
+- Gépi tanulási modellek listája Python‑ban – Gyors útmutató
+- [Kép kiegyenesítése – GPU‑gyorsított OCR útmutató](/ocr/hu/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/)
+- [Szálak számának beállítása az OCR pontosságának javításához .NET‑ben](/ocr/hu/net/ocr-settings/set-threads-count/)

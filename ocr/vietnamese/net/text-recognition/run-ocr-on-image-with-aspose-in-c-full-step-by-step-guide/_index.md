@@ -162,7 +162,7 @@ Bây giờ bạn không chỉ **chạy OCR trên hình ảnh** mà còn tạo ra
 
 Dưới đây là ảnh chụp màn hình mẫu của đầu ra console.
 
-![Run OCR on image example output](example.png "Run OCR on image – console result showing recognized Hindi text")
+
 
 ---
 

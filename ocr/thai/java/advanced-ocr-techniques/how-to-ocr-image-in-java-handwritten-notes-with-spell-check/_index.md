@@ -299,7 +299,7 @@ A: ห่อขั้นตอน OCR ไว้ในลูป `for (File file :
 
 ---
 
-![ตัวอย่างการ OCR รูปภาพ](/images/ocr-handwritten-example.png "การ OCR รูปภาพของโน้ตลายมือ")
+
 
 **อัปเดตล่าสุด:** 2026-09-28  
 **ทดสอบด้วย:** Aspose OCR for Java 24.11  

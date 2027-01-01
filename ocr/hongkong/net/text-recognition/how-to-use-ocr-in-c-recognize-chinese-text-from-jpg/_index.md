@@ -280,10 +280,10 @@ namespace OcrChineseDemo
 
 ---
 
-![Screenshot of console output showing how to use OCR in C# to recognize Chinese text from a JPG image](ocr-chinese-demo.png "how to use OCR console output")
+
 
 ## 相關教學
 
-- [使用 Aspose.OCR 進行語言選擇的 C# 圖像文字提取](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [使用 Aspose OCR 識別多語言圖像文字](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [透過設定矩形在 OCR 中提取圖像文字](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [使用 Aspose.OCR 進行語言選擇的 C# 圖像文字提取](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [使用 Aspose OCR 識別多語言圖像文字](/ocr/zh-hant/net/ocr-settings/working-with-different-languages/)
+- [透過設定矩形在 OCR 中提取圖像文字](/ocr/zh-hant/net/ocr-optimization/prepare-rectangles/)

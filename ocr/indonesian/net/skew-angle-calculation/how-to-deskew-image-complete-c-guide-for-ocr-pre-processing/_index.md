@@ -128,7 +128,7 @@ Akhirnya, cetak teks yang diekstrak ke konsol—atau tulis ke file, basis data, 
 
 Program lengkap kini dapat dijalankan. Bangun dan jalankan, dan Anda akan melihat teks bersih yang dapat dibaca meskipun gambar sumbernya awalnya miring dan berisik.
 
-![how to deskew image example](/images/deskew-demo.png "Demo of how to deskew image using Aspose OCR")
+
 
 *Cuplikan layar di atas menampilkan before‑and‑after gambar yang telah dikoreksi kemiringannya, memperlihatkan dampak dari pipeline pra‑pemrosesan.*
 

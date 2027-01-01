@@ -39,7 +39,7 @@ url: /ru/net/ocr-optimization/remove-background-ocr-with-aspose-ocr-complete-gpu
 
 > **Требования** – .NET 6+ (или .NET Core 3.1+), Visual Studio 2022 (или любой IDE), NVIDIA GPU с поддержкой CUDA и лицензия Aspose.OCR для .NET. Если у вас ещё нет лицензии, вы можете запросить бесплатный временный ключ у Aspose.
 
-![пример удаления фона ocr](remove-background-ocr.png "удаление фона ocr"){: .align-center alt="удаление фона ocr"}
+
 
 ## Шаг 1: Удаление фона OCR – Инициализация GPU‑движка
 

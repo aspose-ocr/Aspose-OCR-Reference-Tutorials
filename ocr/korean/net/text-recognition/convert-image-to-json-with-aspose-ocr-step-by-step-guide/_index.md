@@ -44,7 +44,7 @@ url: /ko/net/text-recognition/convert-image-to-json-with-aspose-ocr-step-by-step
 
 ## Aspose OCR을 사용한 이미지 → JSON 변환
 
-![이미지를 JSON으로 변환 예시](image.png "이미지를 JSON으로 변환 예시")
+
 
 아래는 엔진 생성부터 파일 쓰기까지 모든 과정을 수행하는 **complete, self‑contained program**입니다. 각 블록에 주석이 달려 있어 *왜* 이렇게 하는지 확인할 수 있습니다.
 

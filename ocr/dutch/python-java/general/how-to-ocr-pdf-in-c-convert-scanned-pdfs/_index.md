@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Hoe PDF OCR'en in C# – leer gescande PDF's te converteren, doorzoekbare
   PDF's te maken, een watermerk aan PDF toe te voegen en tekst uit PDF te extraheren
   met een eenvoudige OcrEngine‑workflow.
-draft: false
 keywords:
 - how to ocr pdf
 - convert scanned pdf

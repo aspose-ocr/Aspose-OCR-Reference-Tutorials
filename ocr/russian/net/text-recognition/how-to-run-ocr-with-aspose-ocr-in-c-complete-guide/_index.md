@@ -41,7 +41,7 @@ url: /ru/net/text-recognition/how-to-run-ocr-with-aspose-ocr-in-c-complete-guide
 
 Дополнительная настройка не требуется; библиотека поставляется со всеми необходимыми OCR‑моделями.
 
-![Receipt image for OCR processing – how to run OCR](receipt.png)
+
 
 > *Alt text: Receipt image for OCR processing – how to run OCR*
 

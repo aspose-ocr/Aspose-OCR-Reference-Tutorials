@@ -253,6 +253,6 @@ engine.getPdfExportSettings().setImageQuality(80); // 0‑100
 
 以下教學涵蓋與本指南緊密相關的主題，建立在此處示範的技巧之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通其他 API 功能，並在專案中探索替代實作方式。
 
-- [辨識 PDF 文字 – Aspose.OCR for Java 的 OCR 操作](/ocr/english/java/ocr-operations/)
-- [在 Aspose.OCR for Java 中 OCR 辨識 PDF 文件](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [Aspose.OCR for Java 中的 PDF 文件 OCR 辨識（西班牙文）](/ocr/spanish/java/ocr-operations/recognize-pdf/)
+- [辨識 PDF 文字 – Aspose.OCR for Java 的 OCR 操作](/ocr/zh-hant/java/ocr-operations/)
+- [在 Aspose.OCR for Java 中 OCR 辨識 PDF 文件](/ocr/zh-hant/java/ocr-operations/recognize-pdf/)
+- [Aspose.OCR for Java 中的 PDF 文件 OCR 辨識（西班牙文）](/ocr/zh-hant/java/ocr-operations/recognize-pdf/)

@@ -209,7 +209,7 @@ Absolutamente. Configura `MaxDegreeOfParallelism` a `1` o `2`. El lote tardará 
 
 Si te gusta un diagrama rápido, imagina este flujo:
 
-![Flujo de creación de PDF buscable – muestra carpeta de entrada → preprocesamiento → OCR → salida PDF buscable](/images/ocr-workflow.png)
+
 
 *Texto alternativo de la imagen:* **Diagrama del flujo de creación de PDF buscable** – ilustra el procesamiento OCR por lotes, la conversión y los pasos de enderezado.
 

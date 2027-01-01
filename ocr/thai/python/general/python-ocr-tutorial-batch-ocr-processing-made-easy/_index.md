@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-03
 description: บทเรียน OCR ด้วย Python ที่แสดงวิธีโหลดไฟล์ภาพ PNG, แยกข้อความจากภาพ
   และแหล่งทรัพยากร AI ฟรีสำหรับการประมวลผล OCR แบบกลุ่ม
-draft: false
 keywords:
 - python ocr tutorial
 - batch ocr processing

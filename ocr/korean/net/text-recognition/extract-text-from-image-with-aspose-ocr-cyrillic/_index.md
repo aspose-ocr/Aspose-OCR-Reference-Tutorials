@@ -243,6 +243,6 @@ using (OcrEngine engine = new OcrEngine())
 
 ## 다음에 배울 내용
 
-- [Aspose.OCR를 사용한 언어 선택이 가능한 C# 이미지 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [다중 언어를 위한 Aspose OCR 이미지 텍스트 인식](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [.NET용 Aspose.OCR OCR 최적화 – 이미지에서 텍스트 추출](/ocr/english/net/ocr-optimization/)
+- [Aspose.OCR를 사용한 언어 선택이 가능한 C# 이미지 텍스트 추출](/ocr/ko/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [다중 언어를 위한 Aspose OCR 이미지 텍스트 인식](/ocr/ko/net/ocr-settings/working-with-different-languages/)
+- [.NET용 Aspose.OCR OCR 최적화 – 이미지에서 텍스트 추출](/ocr/ko/net/ocr-optimization/)

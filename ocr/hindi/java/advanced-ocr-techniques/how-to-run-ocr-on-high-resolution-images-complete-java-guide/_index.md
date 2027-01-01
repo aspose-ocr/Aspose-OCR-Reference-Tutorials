@@ -37,7 +37,7 @@ url: /hi/java/advanced-ocr-techniques/how-to-run-ocr-on-high-resolution-images-c
 
 **Prerequisites:** Java 11+ (या कोई भी नया JDK), एक OCR लाइब्रेरी जो `OcrEngine` एक्सपोज़ करती है (जैसे Tesseract‑Java या कोई कमर्शियल SDK), और एक TIFF फ़ाइल जिसे आप स्कैन करना चाहते हैं। अन्य कोई बाहरी टूल आवश्यक नहीं।
 
-![how to run OCR on high resolution TIFF image](ocr-highres.png)
+
 
 *छवि वैकल्पिक पाठ: how to run OCR on high resolution TIFF image*
 

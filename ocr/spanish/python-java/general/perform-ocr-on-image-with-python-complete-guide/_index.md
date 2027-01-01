@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Realiza OCR en una imagen con Python rápidamente. Aprende cómo cargar
   la imagen para OCR, extraer texto de un formulario escaneado y usar OCR para reconocer
   imágenes en Python.
-draft: false
 keywords:
 - perform OCR on image
 - load image for OCR
@@ -207,11 +207,11 @@ Hemos recorrido un ejemplo completo y listo para producción de cómo **realizar
 
 Ejecuta el script, ajusta los umbrales y observa cómo tus documentos se vuelven buscables en minutos. ¿Tienes preguntas o un formulario complicado que se niega a cooperar? Deja un comentario abajo y solucionemos el problema juntos. ¡Feliz codificación! 
 
-![Ejemplo de OCR en imagen](example.png "Ejemplo de OCR en imagen")
+
 
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo usar AspOCR: filtros de preprocesamiento de imagen OCR para .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Extraer texto de imagen C# con selección de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Cómo usar AspOCR: filtros de preprocesamiento de imagen OCR para .NET](/ocr/es/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Extraer texto de imagen C# con selección de idioma usando Aspose.OCR](/ocr/es/net/ocr-configuration/ocr-operation-with-language-selection/)

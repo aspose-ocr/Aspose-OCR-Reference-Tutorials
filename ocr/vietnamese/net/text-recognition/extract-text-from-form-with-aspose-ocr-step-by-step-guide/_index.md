@@ -61,7 +61,7 @@ Trước khi chúng ta bắt đầu viết mã, hãy chắc chắn môi trườn
 
 Đó là tất cả. Các phần còn lại của hướng dẫn giả định ba bước trên đã được thực hiện.
 
-![ví dụ trích xuất văn bản từ biểu mẫu](form-region.png "ví dụ trích xuất văn bản từ biểu mẫu")
+
 
 *Văn bản thay thế hình ảnh: ví dụ trích xuất văn bản từ biểu mẫu hiển thị một vùng được đánh dấu trên tài liệu đã quét.*
 

@@ -193,12 +193,12 @@ Kendi formlarınızla deneyin, koordinatları ayarlayın ve yakında taranmış 
 
 ---
 
-![Java OCR ROI example – recognize text in ROI](/images/ocr-roi-example.png){alt="Aspose OCR Java kullanarak ROI içinde metni tanıma"}
+
 
 ---
 
 ## Sonra Ne Öğrenmelisiniz?
 
-- [Aspose.OCR'da OCR Metin Tanıma için Sayfa Dikdörtgenlerini Nasıl Tanıyabilirsiniz](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-- [Aspose.OCR Detect Areas Modu ile Java'da Görüntüden Metin Çıkarma](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Görüntüyü Metne Dönüştür – Görüntüden Metni Tanı ve Metin Alanı Dikdörtgenlerini Al](/ocr/english/java/ocr-basics/get-rectangles-with-text-areas/)
+- [Aspose.OCR'da OCR Metin Tanıma için Sayfa Dikdörtgenlerini Nasıl Tanıyabilirsiniz](/ocr/tr/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [Aspose.OCR Detect Areas Modu ile Java'da Görüntüden Metin Çıkarma](/ocr/tr/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Görüntüyü Metne Dönüştür – Görüntüden Metni Tanı ve Metin Alanı Dikdörtgenlerini Al](/ocr/tr/java/ocr-basics/get-rectangles-with-text-areas/)

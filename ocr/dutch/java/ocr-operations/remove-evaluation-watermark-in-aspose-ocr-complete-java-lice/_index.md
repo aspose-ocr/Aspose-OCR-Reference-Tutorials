@@ -161,7 +161,7 @@ Deze hybride aanpak zorgt ervoor dat je applicatie nooit crasht door een ontbrek
 
 ## Afbeeldingsillustratie
 
-![Diagram dat laat zien hoe de Java‑app contact opneemt met de licentieserver om het .lic‑bestand op te halen en vervolgens OCR uitvoert zonder watermerk – verwijder evaluatiewatermerk flow](/images/remove-evaluation-watermark-diagram.png)
+
 
 *Alt‑tekst:* *verwijder evaluatiewatermerk diagram dat server‑gebaseerde licentie‑ophaling voor Aspose OCR Java illustreert.*
 

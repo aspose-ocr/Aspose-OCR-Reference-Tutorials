@@ -72,7 +72,7 @@ Wcześniejsze doświadczenie z Aspose nie jest wymagane; wystarczy podstawowa ko
 
 Jeśli wolisz szybki start, po prostu pobierz JAR ze strony Aspose i dodaj go do classpath.
 
-![Diagram przedstawiający przepływ OCR, który rozpoznaje tekst z obrazu i wyodrębnia treść techniczną](ocr-workflow.png){alt="diagram przepływu OCR, który rozpoznaje tekst z obrazu i wyodrębnia treść techniczną"}
+
 
 ## Krok 1: Zainicjalizuj silnik Aspose OCR
 
@@ -196,6 +196,6 @@ Dzięki tym pięciu krokom możesz zautomatyzować wprowadzanie danych ze schema
 
 ## Powiązane samouczki
 
-- [rozpoznawanie obrazu tekstowego z Aspose OCR – Pełny samouczek Java OCR](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Wyodrębnianie tekstu z obrazu Java z Aspose.OCR Tryb wykrywania obszarów](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Jak OCR-ować tekst obrazu z językiem przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [rozpoznawanie obrazu tekstowego z Aspose OCR – Pełny samouczek Java OCR](/ocr/pl/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Wyodrębnianie tekstu z obrazu Java z Aspose.OCR Tryb wykrywania obszarów](/ocr/pl/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Jak OCR-ować tekst obrazu z językiem przy użyciu Aspose.OCR](/ocr/pl/java/ocr-operations/perform-ocr-language-selection/)

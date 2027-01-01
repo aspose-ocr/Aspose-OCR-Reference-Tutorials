@@ -59,7 +59,7 @@ Python で **AsposeAI インスタンスを作成** したい方のために、�
 
 Aspose AI OCR Python ライブラリは OCR の統合をシンプルにしますが、多くの開発者が **AsposeAI の初期化** 方法や診断メッセージの取得方法に悩んでいます。以下のセクションでは、実行可能な完全なサンプル、各行が重要な理由の解説、そして一般的な落とし穴への対策を紹介します。
 
-![Python で AsposeAI インスタンスを作成するコード例](image.png "オプションのロギング付きで AsposeAI インスタンスを作成する Python コード")
+
 
 ## 必要なもの
 
@@ -197,4 +197,4 @@ OCR succeeded, detected text length: 42
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説付きの完全なコード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/ja/java/ocr-operations/perform-ocr-language-selection/)

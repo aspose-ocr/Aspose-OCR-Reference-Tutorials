@@ -182,7 +182,7 @@ Ha többoldalas könyvet dolgoztál fel, a konzol minden oldal tisztított szöv
 
 Alább egy gyors vizuális ábra a munkafolyamatról. Az alt szöveg szándékosan SEO‑barát.
 
-![hogyan OCR-elj pdf munkafolyamat diagram, amely mutatja az engine inicializálását, nyelv beállítását, renderelési opciókat, felismerést és szöveg kinyerést](/images/ocr-workflow.png)
+
 
 *A diagram nem szükséges a kód futtatásához, de segít a vizuális tanulóknak látni, hogy melyik lépés hova illeszkedik.*
 
@@ -204,6 +204,6 @@ Boldog kódolást, és legyenek a beolvasott dokumentumaid végre kereshetők!
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [PDF szöveg felismerése – OCR műveletek Aspose.OCR-rel Java-hoz](/ocr/english/java/ocr-operations/)
-- [Hogyan OCR-elj képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Hogyan OCR-elj PDF-et .NET-ben az Aspose.OCR-rel](/ocr/english/net/text-recognition/recognize-pdf/)
+- [PDF szöveg felismerése – OCR műveletek Aspose.OCR-rel Java-hoz](/ocr/hu/java/ocr-operations/)
+- [Hogyan OCR-elj képszöveget nyelvvel az Aspose.OCR használatával](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)
+- [Hogyan OCR-elj PDF-et .NET-ben az Aspose.OCR-rel](/ocr/hu/net/text-recognition/recognize-pdf/)

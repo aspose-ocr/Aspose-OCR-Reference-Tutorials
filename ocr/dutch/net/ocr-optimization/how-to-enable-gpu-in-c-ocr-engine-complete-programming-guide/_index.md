@@ -210,7 +210,7 @@ Klaar voor het volgende niveau? Probeer een batch afbeeldingen te verwerken via 
 
 Als je ergens vastloopt of ideeën hebt voor verbetering, laat dan een reactie achter – happy coding!  
 
-![how to enable gpu in OCR engine](/images/ocr-gpu-setup.png "Diagram showing GPU‑enabled OCR pipeline – how to enable gpu")
+
 
 ---
 
@@ -218,6 +218,6 @@ Als je ergens vastloopt of ideeën hebt voor verbetering, laat dan een reactie a
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [How to Use Aspose to Recognize Image from Stream in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/nl/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [How to Use Aspose to Recognize Image from Stream in OCR Image Recognition](/ocr/nl/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/nl/net/ocr-settings/set-threshold-value/)

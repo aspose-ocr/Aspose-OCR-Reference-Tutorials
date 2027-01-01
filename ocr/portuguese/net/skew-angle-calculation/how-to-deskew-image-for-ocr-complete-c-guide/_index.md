@@ -239,4 +239,4 @@ Pronto para o próximo desafio? Experimente adicionar uma etapa de **detecção 
 
 Feliz codificação, e que suas imagens estejam sempre perfeitamente retas! 
 
-![Ilustração de um documento corrigido após desinclinar](deskewed_example.png "como desinclinar imagem")
+

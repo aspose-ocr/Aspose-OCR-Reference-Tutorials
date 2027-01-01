@@ -157,7 +157,7 @@ LLM이 수행한 작업을 확인해 보세요:
 
 ## 🎨 Visual Overview (Run OCR on image Workflow)
 
-![이미지에서 OCR 실행 워크플로우](run_ocr_on_image_workflow.png "모델 다운로드부터 정제된 출력까지 이미지에서 OCR 실행 파이프라인을 보여주는 다이어그램")
+
 
 위 다이어그램은 전체 파이프라인을 요약합니다: **Hugging Face 모델 다운로드 → LLM 구성 → AI 초기화 → OCR 엔진 → AI 후처리기 → 정제된 OCR 텍스트**.
 

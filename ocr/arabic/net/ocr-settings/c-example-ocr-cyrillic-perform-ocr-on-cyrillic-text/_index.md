@@ -195,6 +195,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تنفيذ OCR في C# – التعرف على النص السيريالي باستخدام Aspose](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
-- [قراءة النص من PNG – استخراج النص السيريالي باستخدام Aspose OCR](/ocr/english/net/ocr-configuration/read-text-from-png-extract-cyrillic-text-with-aspose-ocr/)
-- [استخراج النص من صورة في C# – مثال كامل على Aspose OCR](/ocr/english/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-example/)
+- [كيفية تنفيذ OCR في C# – التعرف على النص السيريالي باستخدام Aspose](/ocr/ar/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
+- [قراءة النص من PNG – استخراج النص السيريالي باستخدام Aspose OCR](/ocr/ar/net/ocr-configuration/read-text-from-png-extract-cyrillic-text-with-aspose-ocr/)
+- [استخراج النص من صورة في C# – مثال كامل على Aspose OCR](/ocr/ar/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-example/)

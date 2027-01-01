@@ -207,7 +207,7 @@ Console.ReadKey();
 
 問題が発生したり改善アイデアがあればコメントを残してください—ハッピーコーディング！
 
-![OCR エンジンで GPU を有効にする方法](/images/ocr-gpu-setup.png "GPU が有効化された OCR パイプラインを示す図 – GPU を有効にする方法")
+
 
 ---
 
@@ -215,6 +215,6 @@ Console.ReadKey();
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした密接に関連するトピックをカバーしています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [画像を OCR する方法 – OCR 画像認識で画像に対して OCR を実行する](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [Aspose を使用してストリームから画像を認識する方法 – OCR 画像認識](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [OCR 画像認識で閾値を設定する方法](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [画像を OCR する方法 – OCR 画像認識で画像に対して OCR を実行する](/ocr/ja/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Aspose を使用してストリームから画像を認識する方法 – OCR 画像認識](/ocr/ja/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [OCR 画像認識で閾値を設定する方法](/ocr/ja/net/ocr-settings/set-threshold-value/)

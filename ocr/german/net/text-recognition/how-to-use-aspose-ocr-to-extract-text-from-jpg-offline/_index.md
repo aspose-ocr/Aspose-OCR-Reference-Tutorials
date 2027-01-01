@@ -232,6 +232,6 @@ Haben Sie Fragen zu Randfällen, Performance‑Optimierung oder zur Integration 
 
 ## Was sollten Sie als Nächstes lernen?
 
-- [Wie man Aspose verwendet, um ein Bild aus einem Stream in der OCR‑Bilderkennung zu erkennen](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Wie man Aspose OCR für JSON‑Ergebnisse in der Bilderkennung verwendet](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Bildtext in C# mit Sprachauswahl extrahieren mittels Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Wie man Aspose verwendet, um ein Bild aus einem Stream in der OCR‑Bilderkennung zu erkennen](/ocr/de/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Wie man Aspose OCR für JSON‑Ergebnisse in der Bilderkennung verwendet](/ocr/de/net/text-recognition/get-result-as-json/)
+- [Bildtext in C# mit Sprachauswahl extrahieren mittels Aspose.OCR](/ocr/de/net/ocr-configuration/ocr-operation-with-language-selection/)

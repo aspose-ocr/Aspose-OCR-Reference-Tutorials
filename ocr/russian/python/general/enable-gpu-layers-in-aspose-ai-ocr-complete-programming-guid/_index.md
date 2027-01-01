@@ -235,5 +235,5 @@ print("AI‑enhanced OCR:", ai_result.text)
 
 Следующие руководства охватывают тесно связанные темы, продолжающие техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Improve OCR Accuracy with Spell Checking in Images](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
-- [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
+- [Improve OCR Accuracy with Spell Checking in Images](/ocr/ru/net/ocr-optimization/result-correction-with-spell-checking/)
+- [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/ru/net/text-recognition/ocr-detect-areas-mode/)

@@ -49,7 +49,7 @@ Harici hizmetler yok, manuel kopyala‑yapıştır yok—sadece saf C# ve güven
 
 Eğer bunlardan herhangi birine sahip değilseniz, şimdi durup kurun; rehberin geri kalanı bunların zaten yüklü olduğunu varsayar.
 
-![Toplu OCR örneği](/images/how-to-batch-ocr.png "toplu ocr diyagramı")
+
 
 ## Adım 1: Aspose.OCR NuGet Paketini Yükleyin
 

@@ -119,7 +119,7 @@ Saat Anda menjalankan program, Anda akan melihat sesuatu seperti:
 
 Itulah momen **convert image to text** yang Anda tunggu.
 
-![c# OCR tutorial – contoh output teks yang dikenali](/images/ocr-sample-output.png)
+
 
 *Alt text: tutorial c# OCR menampilkan teks yang diekstrak dari gambar JPEG.*
 

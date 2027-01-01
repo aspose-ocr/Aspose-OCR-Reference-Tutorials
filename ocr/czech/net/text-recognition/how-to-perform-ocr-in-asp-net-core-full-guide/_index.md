@@ -151,7 +151,7 @@ Pokud obrázek neobsahuje žádné rozpoznatelné znaky, řetězec bude prázdn�
 
 Níže je zástupný snímek obrazovky, který ukazuje JSON odpověď, kterou obdržíte po úspěšném OCR požadavku.
 
-![Výsledek provádění OCR – snímek obrazovky JSON odpovědi zobrazující extrahovaný text](/images/ocr-result.png)
+
 
 *Alt text:* **snímek výsledku OCR ukazující extrahovaný text z obrázku**
 
@@ -226,6 +226,6 @@ Klidně experimentujte – vyměňte OCR engine, vyzkoušejte různé kroky pře
 
 ## Související tutoriály
 
-- [Jak OCR obrázek – Provést OCR na obrázku v OCR rozpoznávání obrázků](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [Jak použít Aspose k rozpoznání obrázku ze streamu v OCR rozpoznávání obrázků](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Jak nastavit prahovou hodnotu v OCR rozpoznávání obrázků](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Jak OCR obrázek – Provést OCR na obrázku v OCR rozpoznávání obrázků](/ocr/cs/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Jak použít Aspose k rozpoznání obrázku ze streamu v OCR rozpoznávání obrázků](/ocr/cs/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Jak nastavit prahovou hodnotu v OCR rozpoznávání obrázků](/ocr/cs/net/ocr-settings/set-threshold-value/)

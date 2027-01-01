@@ -169,7 +169,7 @@ except ocr.OcrError as e:
 
 Di seguito uno screenshot della fattura di esempio usata nella demo. Nota la leggera inclinazione—esattamente ciò che corregge `auto_skew`.
 
-![how to perform OCR on an invoice](/images/ocr-example.png)
+
 
 *Alt text:* come eseguire OCR su un’immagine di fattura che mostra la correzione automatica dell’inclinazione.
 

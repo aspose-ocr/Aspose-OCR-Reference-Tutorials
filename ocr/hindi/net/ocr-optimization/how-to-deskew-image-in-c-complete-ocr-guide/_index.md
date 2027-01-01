@@ -231,4 +231,4 @@ Aspose.OCR PDF पेजों को इमेज के रूप में �
 
 ---
 
-![how to deskew image example](/images/deskew-example.png "how to deskew image")
+

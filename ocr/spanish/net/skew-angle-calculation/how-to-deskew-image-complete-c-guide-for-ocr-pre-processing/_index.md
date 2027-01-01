@@ -129,7 +129,7 @@ Finalmente, imprime el texto extraído en la consola—o guárdalo en un archivo
 
 El programa completo ya está listo para ejecutarse. Compílalo y ejecútalo, y deberías ver texto limpio y legible aunque la imagen original estuviera inclinada y ruidosa.
 
-![how to deskew image example](/images/deskew-demo.png "Demo of how to deskew image using Aspose OCR")
+
 
 *La captura de pantalla anterior muestra un antes y después de la imagen corregida, ilustrando el impacto de la cadena de preprocesamiento.*
 

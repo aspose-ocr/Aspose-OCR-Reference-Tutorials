@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Python OCR oktatóanyag, amely megmutatja, hogyan lehet szöveget kinyerni
   PNG fájlokból, szöveges képet olvasni, és képszöveget felismerni egy egyszerű, licencdíjmentes
   motor segítségével.
-draft: false
 keywords:
 - python ocr tutorial
 - extract text png
@@ -251,7 +251,7 @@ Látni fogod a felismert karakterláncot a konzolon, és egy `sample_extracted.t
 
 ## Vizuális áttekintés
 
-![Python OCR tutorial – load image for OCR and extract text from PNG](/images/python-ocr-flow.png)
+
 
 *Alternatív szöveg:* *Python OCR tutorial diagram, amely bemutatja a folyamatot a kép betöltésétől OCR‑hez a szöveg PNG‑k kinyeréséig.*
 
@@ -269,5 +269,5 @@ Van kérdésed vagy egy nehéz képed, amit nem tudsz feloldani? Írj egy megjeg
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Szöveg kinyerése képből – OCR optimalizálás Aspose.OCR‑rel .NET‑hez](/ocr/english/net/ocr-optimization/)
-- [Hogyan OCR‑eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Szöveg kinyerése képből – OCR optimalizálás Aspose.OCR‑rel .NET‑hez](/ocr/hu/net/ocr-optimization/)
+- [Hogyan OCR‑eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)

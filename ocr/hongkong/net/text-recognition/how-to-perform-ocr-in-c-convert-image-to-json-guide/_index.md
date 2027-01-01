@@ -221,7 +221,7 @@ Console.WriteLine(plainText);
 
 此片段示範 **extract text image c#**，不含版面細節，適合快速搜尋或記錄。
 
-![展示 OCR 工作流程 – 如何執行 OCR、圖像轉 JSON 以及提取文字圖像 C#](/images/ocr-workflow.png "如何執行 OCR 工作流程")
+
 
 *圖片說明：「如何執行 OCR 工作流程圖，說明圖像轉 JSON 以及提取文字圖像 C#」*  
 *(此圖為佔位圖，發佈時請替換為實際流程圖。)*

@@ -212,4 +212,4 @@ Redo för nästa utmaning? Försök att mata in en fler‑sidig PDF i samma pipe
 
 Har du frågor eller ett märkligt specialfall? Lämna en kommentar, så felsöker vi tillsammans. Lycka till med kodandet!  
 
-![exempel på hur man deskewar bild](deskew-example.png "exempel på hur man deskewar bild")
+

@@ -321,6 +321,6 @@ Questo è tutto—ora hai una base solida
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci alternativi nei tuoi progetti.
 
-- [Estrai Testo da Immagine con Aspose OCR – Guida Passo‑Passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Estrai Testo da Immagini Usando l'Operazione OCR su Cartelle](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Come Eseguire OCR Batch su Immagini con Lista in Aspose.OCR per .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
+- [Estrai Testo da Immagine con Aspose OCR – Guida Passo‑Passo](/ocr/it/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Estrai Testo da Immagini Usando l'Operazione OCR su Cartelle](/ocr/it/net/ocr-configuration/ocr-operation-with-folder/)
+- [Come Eseguire OCR Batch su Immagini con Lista in Aspose.OCR per .NET](/ocr/it/net/ocr-configuration/ocr-operation-with-list/)

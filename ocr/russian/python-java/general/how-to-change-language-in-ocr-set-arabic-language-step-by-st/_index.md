@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Как быстро изменить язык в OCR‑движках. Узнайте, как установить арабский
   (ar) язык OCR с помощью простого кода и избежать распространённых ошибок.
-draft: false
 keywords:
 - how to change language
 - ocr language arabic
@@ -270,6 +270,6 @@ Current OCR language: ar
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в собственных проектах.
 
-- [Как выполнить OCR текста изображения с указанием языка с использованием Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Извлечение текста из изображения C# с выбором языка с использованием Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Как выполнить извлечение OCR – Конфигурация OCR](/ocr/english/net/ocr-configuration/)
+- [Как выполнить OCR текста изображения с указанием языка с использованием Aspose.OCR](/ocr/ru/java/ocr-operations/perform-ocr-language-selection/)
+- [Извлечение текста из изображения C# с выбором языка с использованием Aspose.OCR](/ocr/ru/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Как выполнить извлечение OCR – Конфигурация OCR](/ocr/ru/net/ocr-configuration/)

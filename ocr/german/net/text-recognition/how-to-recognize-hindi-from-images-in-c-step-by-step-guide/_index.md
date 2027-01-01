@@ -243,4 +243,4 @@ Wenn Ihnen dieser Leitfaden geholfen hat, geben Sie ihm einen Stern, teilen Sie 
 
 ---  
 
-![how to recognize hindi example](images/hindi_ocr_demo.png)
+

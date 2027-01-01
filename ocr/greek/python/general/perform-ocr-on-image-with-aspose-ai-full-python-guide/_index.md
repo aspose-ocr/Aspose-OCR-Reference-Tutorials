@@ -80,7 +80,7 @@ url: /el/python/general/perform-ocr-on-image-with-aspose-ai-full-python-guide/
 
 Τώρα που η βάση είναι έτοιμη, ας βουτήξουμε στον κώδικα.
 
-![perform OCR on image example](image.png)
+
 
 ## εκτέλεση OCR σε εικόνα – Βήμα 1: Αρχικοποίηση της μηχανής OCR και φόρτωση της εικόνας
 
@@ -260,5 +260,5 @@ python perform_ocr_on_image.py
 
 ## Τι Θα Μάθετε Στη Σειρά;
 
-- [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Μετατροπή Εικόνας σε Κείμενο – Εκτέλεση OCR σε Εικόνα από URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/el/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Μετατροπή Εικόνας σε Κείμενο – Εκτέλεση OCR σε Εικόνα από URL](/ocr/el/net/ocr-optimization/perform-ocr-on-image-from-url/)

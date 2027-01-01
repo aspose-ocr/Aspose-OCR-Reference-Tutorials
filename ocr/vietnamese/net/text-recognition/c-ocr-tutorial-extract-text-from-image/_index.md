@@ -116,7 +116,7 @@ Khi bạn chạy chương trình, bạn sẽ thấy một kết quả giống nh
 
 Đó là khoảnh khắc **convert image to text** mà bạn đang chờ đợi.
 
-![hướng dẫn OCR c# – mẫu đầu ra của văn bản đã nhận dạng](/images/ocr-sample-output.png)
+
 
 *Alt text: hướng dẫn OCR c# hiển thị văn bản đã trích xuất từ một hình ảnh JPEG.*
 

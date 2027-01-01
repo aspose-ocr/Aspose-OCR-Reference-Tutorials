@@ -224,6 +224,6 @@ class PreprocessDemo
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行扩展。每个资源都包含完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能并在项目中探索替代实现方法。
 
-- [使用 Aspose.OCR 进行语言选择的 C# 图像文本提取](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [在 .NET 中设置线程数以提升 OCR 准确率](/ocr/english/net/ocr-settings/set-threads-count/)
-- [计算 OCR 图像预处理的倾斜角度](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
+- [使用 Aspose.OCR 进行语言选择的 C# 图像文本提取](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [在 .NET 中设置线程数以提升 OCR 准确率](/ocr/zh/net/ocr-settings/set-threads-count/)
+- [计算 OCR 图像预处理的倾斜角度](/ocr/zh/net/skew-angle-calculation/calculate-skew-angle/)

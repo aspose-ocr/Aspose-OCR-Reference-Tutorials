@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Chạy OCR trên hình ảnh để trích xuất văn bản từ PNG và tạo PDF có thể
   tìm kiếm. Tìm hiểu cách nhận dạng hình ảnh văn bản và chuyển đổi PNG sang PDF trong
   vài phút.
-draft: false
 keywords:
 - run OCR on image
 - extract text from png
@@ -146,7 +146,7 @@ if __name__ == "__main__":
 
 Nếu bạn bỏ comment phần PDF, bạn sẽ còn có `article_searchable.pdf`, có thể mở bằng bất kỳ trình xem PDF nào và dùng hộp tìm **Ctrl + F** để nhanh chóng tìm từ khóa.
 
-![Ví dụ kết quả chạy OCR trên ảnh](example.png "Chạy OCR trên ảnh – kết quả hOCR và PDF")
+
 
 ## Cách Trích Xuất Văn Bản từ PNG Bằng OcrEngine
 

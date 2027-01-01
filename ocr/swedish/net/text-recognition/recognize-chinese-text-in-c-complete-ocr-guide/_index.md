@@ -39,7 +39,7 @@ I den här guiden går vi igenom hela processen: från att installera SDK:n till
 
 > **Proffstips:** Om du är på en ny maskin, kör `dotnet restore` efter att ha lagt till paketet för att säkerställa att alla beroenden laddas ner korrekt.
 
-![exempel på att känna igen kinesisk text](/images/ocr-chinese.png "Exempel på att känna igen kinesisk text från en JPG")
+
 
 *Bildens alt‑text: “igenkänna kinesisk text från en JPEG med Aspose.OCR”*
 

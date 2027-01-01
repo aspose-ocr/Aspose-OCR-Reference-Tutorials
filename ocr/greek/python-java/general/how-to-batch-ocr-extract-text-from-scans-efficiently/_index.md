@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Πώς να κάνετε ομαδική OCR τα έγγραφά σας και να εξάγετε κείμενο από σαρώσεις
   σε Python. Μάθετε βήμα‑βήμα την ομαδική επεξεργασία με το OcrEngine για έξοδο JSON.
-draft: false
 keywords:
 - how to batch OCR
 - extract text from scans

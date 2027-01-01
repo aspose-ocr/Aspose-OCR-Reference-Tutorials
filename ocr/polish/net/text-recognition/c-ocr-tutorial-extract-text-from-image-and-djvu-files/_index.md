@@ -243,4 +243,4 @@ Następnie możesz zbadać **jak wyodrębnić tekst** z PDF‑ów, zintegrować 
 
 Masz więcej pytań? Dodaj komentarz, wypróbuj kod na własnych dokumentach i powodzenia w kodowaniu! 
 
-![zrzut ekranu samouczka c# OCR pokazujący wyjście konsoli](/images/csharp-ocr-tutorial.png "c# OCR tutorial – przykład wyjścia konsoli")
+

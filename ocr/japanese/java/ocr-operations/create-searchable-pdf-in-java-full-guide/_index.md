@@ -209,7 +209,7 @@ Searchable PDF created.
 
 これらすべては Aspose のフルエント API により、メソッド呼び出し一つで実現できます。
 
-![create searchable pdf example](image.png "create searchable pdf example")
+
 
 *この図は、PNG が単一行の Java コードで検索可能かつ圧縮された PDF に変換される様子を示しています。*
 
@@ -225,6 +225,6 @@ Searchable PDF created.
 
 以下のチュートリアルは、本ガイドで示した手法を応用した密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [PDF テキスト認識 – Aspose.OCR for Java の OCR 操作](/ocr/english/java/ocr-operations/)
-- [Aspose.OCR for Java における PDF 文書の OCR 認識](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [Aspose.OCR を使用した .NET での PDF OCR 方法](/ocr/english/net/text-recognition/recognize-pdf/)
+- [PDF テキスト認識 – Aspose.OCR for Java の OCR 操作](/ocr/ja/java/ocr-operations/)
+- [Aspose.OCR for Java における PDF 文書の OCR 認識](/ocr/ja/java/ocr-operations/recognize-pdf/)
+- [Aspose.OCR を使用した .NET での PDF OCR 方法](/ocr/ja/net/text-recognition/recognize-pdf/)

@@ -39,7 +39,7 @@ W tym przewodniku pokażemy, jak **konwertować odręczne obrazy**, **wyodrębni
 
 To wszystko. Bez zewnętrznych usług, bez kluczy API, tylko lokalny silnik, który może **wykonać OCR na obrazie**.
 
-![perform OCR on image screenshot](example.png)
+
 
 *Alt text: zrzut ekranu przedstawiający kod w edytorze z skryptem OCR.*
 

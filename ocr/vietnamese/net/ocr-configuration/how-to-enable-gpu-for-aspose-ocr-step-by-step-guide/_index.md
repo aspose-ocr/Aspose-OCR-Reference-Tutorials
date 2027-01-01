@@ -118,7 +118,7 @@ var ocrEngine = new OcrEngine
 
 ### Tổng quan trực quan  
 
-![Sơ đồ cho thấy cách engine OCR chuyển tải công việc sang GPU khi “cách bật gpu” được thiết lập](/images/enable-gpu-diagram.png){: .center .responsive alt="cách bật gpu"}
+
 
 [Sơ đồ cho thấy cách engine OCR chuyển tải công việc sang GPU khi “cách bật gpu” được thiết lập](/images/enable-gpu-diagram.png)
 

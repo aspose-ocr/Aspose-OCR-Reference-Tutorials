@@ -258,4 +258,4 @@ Hemos cubierto **cómo ejecutar OCR** en imágenes de facturas de principio a fi
 
 ¡Feliz codificación, y que tus resultados de OCR siempre sean cristalinos!
 
-![cómo ejecutar OCR en una imagen de factura](ocr_invoice_example.png "cómo ejecutar OCR en una factura")
+

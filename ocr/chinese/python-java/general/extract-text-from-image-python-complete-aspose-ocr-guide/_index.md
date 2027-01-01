@@ -207,6 +207,6 @@ Aspose OCR 内置去倾斜和降噪功能，但对于严重退化的照片，你
 
 有其他使用场景或遇到问题？欢迎留言分享经验，让我们一起讨论。祝编码愉快！  
 
-![Extract text from image python example](/images/extract-text-from-image-python.png "Screenshot showing OCR output – extract text from image python")
+
 
 ---

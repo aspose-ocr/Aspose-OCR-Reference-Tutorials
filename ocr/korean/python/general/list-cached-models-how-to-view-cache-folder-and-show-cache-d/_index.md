@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: 캐시된 모델을 나열하고 컴퓨터에서 캐시 디렉터리를 빠르게 표시하는 방법을 배웁니다. 캐시 폴더를 확인하고 로컬 AI 모델 저장소를
   관리하는 단계가 포함됩니다.
-draft: false
 keywords:
 - list cached models
 - show cache directory

@@ -270,6 +270,6 @@ namespace ReceiptOcrDemo
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并在项目中探索替代实现方式。每篇资源都提供完整可运行的代码示例和逐步解释。
 
-- [从图像中提取文本 – 使用 Aspose.OCR 进行 .NET OCR 优化](/ocr/english/net/ocr-optimization/)
-- [如何使用 AspOCR：.NET 图像 OCR 预处理过滤器](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [使用 Aspose.OCR 进行语言选择的 C# 图像文字提取](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [从图像中提取文本 – 使用 Aspose.OCR 进行 .NET OCR 优化](/ocr/zh/net/ocr-optimization/)
+- [如何使用 AspOCR：.NET 图像 OCR 预处理过滤器](/ocr/zh/net/ocr-optimization/preprocessing-filters-for-image/)
+- [使用 Aspose.OCR 进行语言选择的 C# 图像文字提取](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)

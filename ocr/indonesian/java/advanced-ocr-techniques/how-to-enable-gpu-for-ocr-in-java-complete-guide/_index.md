@@ -69,7 +69,7 @@ Anda memerlukan item berikut sebelum memulai:
 
 Itu saja. Tidak ada layanan eksternal, tidak ada kredit cloud, hanya mesin Anda dan tumpukan driver yang tepat.
 
-![Alur kerja GPU OCR – cara mengaktifkan pemrosesan GPU](gpu-ocr-workflow.png)
+
 
 [Alur kerja GPU OCR – cara mengaktifkan pemrosesan GPU](gpu-ocr-workflow.png)
 

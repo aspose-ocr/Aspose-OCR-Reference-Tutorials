@@ -78,7 +78,7 @@ Ebben a tutorialban egy gyakorlati példán keresztül mutatjuk be, **hogyan el�
 
 Alább minden lépést részletezünk, elmagyarázzuk, **miért** fontos, és megmutatjuk a pontos kódot, amire szükséged lesz.
 
-![hogyan előfeldolgozzuk a képeket OCR-hez példa](image.png "hogyan előfeldolgozzuk a képeket OCR-hez példa")
+
 
 ## 1. lépés: OCR motor példány létrehozása
 
@@ -220,6 +220,6 @@ Boldog kódolást, és legyen az OCR‑ed mindig pontos!
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy további API‑funkciókat saját projektjeidben is könnyedén alkalmazhasd.
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/hu/net/ocr-settings/set-threshold-value/)
+- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/hu/net/image-and-drawing-recognition/perform-ocr-on-image/)

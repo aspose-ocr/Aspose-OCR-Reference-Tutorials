@@ -117,7 +117,7 @@ Lorsque vous exécutez le programme, vous devriez voir quelque chose comme :
 
 C’est le moment **convert image to text** que vous attendiez.
 
-![c# OCR tutorial – sample output of recognized text](/images/ocr-sample-output.png)
+
 
 *Texte alternatif : c# OCR tutorial montrant le texte extrait d’une image JPEG.*
 

@@ -43,7 +43,7 @@ Trong hướng dẫn này, chúng ta sẽ đi qua một kịch bản thực tế
 
 Nếu bạn đã có những thứ này, hãy bắt đầu—không có phần thừa, chỉ có mã thực tế.
 
-![python ocr tutorial example of table region](table_region_example.png){alt="ví dụ tutorial python ocr hiển thị vùng bảng"}
+
 
 ## Bước 1: Cài Đặt và Nhập Aspose OCR
 

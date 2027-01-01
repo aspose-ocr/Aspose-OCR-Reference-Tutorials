@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Bir OCR motorunda dili nasıl ayarlayacağınız ve görüntülerden el yazısı
   metni nasıl çıkaracağınız – görüntüyü metne dönüştürmek için adım adım öğretici.
-draft: false
 keywords:
 - how to set language
 - extract handwritten text
@@ -61,7 +61,7 @@ ocr_engine.recognize_handwritten = True
 
 > **Pro ipucu:** Birden fazla dilde belge işliyorsanız, dil başına ayrı bir motor örneği oluşturun ya da her çağrıdan önce dinamik olarak `ocr_engine.language`i değiştirin. Böylece kullanılmayan karakter setlerini yüklemenin getirdiği yükten kaçınırsınız.
 
-![Screenshot of OCR engine configuration showing how to set language](/images/ocr-set-language.png "How to set language on OCR engine")
+
 
 *Image alt text: “How to set language on OCR engine configuration screen.”*
 

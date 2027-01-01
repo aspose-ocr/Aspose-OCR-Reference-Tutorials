@@ -40,7 +40,7 @@ url: /zh-hant/python/general/download-huggingface-model-python-step-by-step-ocr-
 
 現在，讓我們深入實作細節。
 
-![下載 huggingface model python 工作流程](image.png "下載 huggingface model python 圖示")
+
 
 ## 步驟 1：設定 OCR 引擎並選擇語言  *(這裡我們開始 **extract text from image python**。)*
 

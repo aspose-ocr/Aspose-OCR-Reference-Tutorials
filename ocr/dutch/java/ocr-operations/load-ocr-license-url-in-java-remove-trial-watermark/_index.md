@@ -217,6 +217,6 @@ Veel plezier met coderen, en moge je OCR‑resultaten schoon en zonder watermerk
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe je licentie instelt en Aspose.OCR‑licentie verifieert in Java](/ocr/english/java/ocr-basics/set-license/)
-- [Hoe je tekst uit een afbeelding via URL extraheert met Aspose.OCR voor Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [Bereken schuine hoek met Aspose OCR Java – Volledige gids](/ocr/swedish/java/)
+- [Hoe je licentie instelt en Aspose.OCR‑licentie verifieert in Java](/ocr/nl/java/ocr-basics/set-license/)
+- [Hoe je tekst uit een afbeelding via URL extraheert met Aspose.OCR voor Java](/ocr/nl/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Bereken schuine hoek met Aspose OCR Java – Volledige gids](/ocr/nl/java/)

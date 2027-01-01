@@ -162,7 +162,7 @@ Jika output terlihat berantakan, periksa kembali bahwa gambar jelas dan bahasa t
 
 Di bawah ini diagram sederhana yang menggambarkan alur dari file gambar ke teks yang diekstrak.  
 
-![How to use OCR flow diagram – image to text conversion](/images/ocr-flow.png)
+
 
 *Alt text:* *Diagram alur cara menggunakan OCR yang menunjukkan konversi gambar ke teks dalam C#.*
 

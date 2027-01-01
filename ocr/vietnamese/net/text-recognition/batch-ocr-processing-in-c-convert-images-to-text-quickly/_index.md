@@ -285,6 +285,6 @@ Có một cách tiếp cận mới mà bạn muốn chia sẻ—có thể OCR PD
 
 Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, hoạt động với các giải thích từng bước để giúp bạn thành thạo các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Trích xuất văn bản từ hình ảnh bằng thao tác OCR trên thư mục](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Cách Batch OCR ảnh với List trong Aspose.OCR cho .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Cách trích xuất văn bản từ tệp ZIP bằng Aspose.OCR cho .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [Trích xuất văn bản từ hình ảnh bằng thao tác OCR trên thư mục](/ocr/vi/net/ocr-configuration/ocr-operation-with-folder/)
+- [Cách Batch OCR ảnh với List trong Aspose.OCR cho .NET](/ocr/vi/net/ocr-configuration/ocr-operation-with-list/)
+- [Cách trích xuất văn bản từ tệp ZIP bằng Aspose.OCR cho .NET](/ocr/vi/net/ocr-configuration/ocr-operation-with-archive/)

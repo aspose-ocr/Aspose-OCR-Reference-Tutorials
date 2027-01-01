@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Sửa lỗi OCR trong Python nhanh chóng. Tìm hiểu cách làm sạch OCR, cách
   làm sạch văn bản OCR, thay thế số 0 bằng O và áp dụng xử lý hậu kỳ OCR bằng Python.
-draft: false
 keywords:
 - fix OCR errors
 - how to clean OCR

@@ -227,4 +227,4 @@ Hãy thử với các tài liệu của riêng bạn, khám phá các ngôn ng�
 - **Làm sạch sau OCR** bằng biểu thức chính quy để chuẩn hoá ngày tháng, số tiền, hoặc ID.  
 - **Tích hợp với Azure Cognitive Services** nếu bạn cần OCR dựa trên đám mây với các tính năng bổ sung.  
 
-Bạn cứ để lại bình luận nếu gặp khó khăn, hoặc chia sẻ cách bạn mở rộng luồng công việc này. Chúc lập trình vui vẻ!   ![OCR result screenshot showing extracted text](/images/ocr-result.png){.align-center alt="kết quả OCR ví dụ"} 
+Bạn cứ để lại bình luận nếu gặp khó khăn, hoặc chia sẻ cách bạn mở rộng luồng công việc này. Chúc lập trình vui vẻ!    

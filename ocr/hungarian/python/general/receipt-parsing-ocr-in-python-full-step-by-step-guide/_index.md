@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: A nyugták feldolgozása OCR-rel Pythonban egyszerű – tanulja meg, hogyan
   lehet kinyerni a nyugta adatokat, betölteni a képet OCR-rel, és megtekinteni egy
   teljes Python OCR példát.
-draft: false
 keywords:
 - receipt parsing OCR
 - how to extract receipt
@@ -192,5 +192,5 @@ Boldog kódolást!
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan OCR‑eljünk képet – OCR képfelismerés végrehajtása](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [Hogyan használjuk az AspOCR‑t: Kép OCR szűrők előfeldolgozása .NET‑hez](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Hogyan OCR‑eljünk képet – OCR képfelismerés végrehajtása](/ocr/hu/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Hogyan használjuk az AspOCR‑t: Kép OCR szűrők előfeldolgozása .NET‑hez](/ocr/hu/net/ocr-optimization/preprocessing-filters-for-image/)

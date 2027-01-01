@@ -76,7 +76,7 @@ public class OcrDemo
 > **小技巧：** 如果你的文档只包含单一语言，请将标志限制为该语言。这可以将处理速度提升最高约 30 %。
 
 ### 图片 – 启用 OCR 的可视化概览  
-![Screenshot of OCR engine configuration showing how to enable OCR in C#](/images/enable-ocr-csharp.png)
+
 
 *Alt text: Diagram illustrating how to enable OCR in C# using Aspose.OCR.*
 

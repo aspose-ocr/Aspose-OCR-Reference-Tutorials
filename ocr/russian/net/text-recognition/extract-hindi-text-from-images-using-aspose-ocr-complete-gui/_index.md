@@ -78,7 +78,7 @@ url: /ru/net/text-recognition/extract-hindi-text-from-images-using-aspose-ocr-co
 
 > **Требования:** .NET 6.0 или новее, базовые знания C#, и изображение, содержащее символы хинди (например, `hindi-sample.png`). Предыдущий опыт работы с OCR не требуется.
 
-![extract hindi text example screenshot](image.png "Screenshot showing extracted Hindi text in console")
+
 
 ## Установка Aspose OCR и настройка проекта
 
@@ -202,6 +202,6 @@ Console.WriteLine(liveText);
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/ru/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [recognize text image with Aspose OCR for multiple languages](/ocr/ru/net/ocr-settings/working-with-different-languages/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/ru/net/ocr-optimization/)

@@ -79,7 +79,7 @@ Aspose.OCR hỗ trợ **50+ image formats**, có thể xử lý **multi‑hundre
 
 > **Pro tip:** Đặt tệp TIFF trong cùng thư mục với mã nguồn của bạn hoặc tham chiếu tới nó bằng đường dẫn tuyệt đối; công cụ sẽ tự xử lý việc lát ảnh nội bộ, vì vậy bạn không cần phải chia nhỏ hình ảnh thủ công.
 
-![Create OCR Engine Java](ocr-workflow.png){alt="Sơ đồ quy trình tạo OCR Engine Java"}  
+  
 [Quy trình tạo OCR Engine Java](ocr-workflow.png)
 
 ## Cách trích xuất văn bản từ TIFF trong Java?

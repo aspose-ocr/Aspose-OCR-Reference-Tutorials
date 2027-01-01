@@ -233,5 +233,5 @@ Total Amount: $1,250.00
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να αναγνωρίσετε κείμενο από εικόνα python με Aspose OCR](/ocr/english/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/)
-- [Free AI Resources: Πώς να εξαγάγετε κείμενο από μια εικόνα με μηχανή OCR σε](/ocr/english/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/)
+- [Πώς να αναγνωρίσετε κείμενο από εικόνα python με Aspose OCR](/ocr/el/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/)
+- Free AI Resources: Πώς να εξαγάγετε κείμενο από μια εικόνα με μηχανή OCR σε

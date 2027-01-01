@@ -36,7 +36,7 @@ url: /ja/net/text-recognition/how-to-use-ocr-in-c-extract-hindi-text-from-images
 
 以上だけです—追加の AI サービスやクラウドキーは不要で、ローカルライブラリだけで重い処理を行います。
 
-![Detect Hindi text from receipt](/images/hindi_ocr_example.png "OCR エンジンが領収書画像内のヒンディー語テキストを検出")
+
 
 *画像代替テキスト: Aspose.OCR を使用した C# で領収書からヒンディー語テキストを検出*
 

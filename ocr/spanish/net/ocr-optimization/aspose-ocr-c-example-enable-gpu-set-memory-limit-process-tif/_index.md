@@ -272,6 +272,6 @@ Estas extensiones mantienen el patrón central intacto mientras añaden valor pa
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Extraer Texto de Imagen Usando Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
-- [Extraer Texto de Imagen – Optimización OCR con Aspose.OCR para .NET](/ocr/english/net/ocr-optimization/)
-- [Extraer texto de imagen C# con selección de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extraer Texto de Imagen Usando Aspose.OCR .NET](/ocr/es/net/image-and-drawing-recognition/)
+- [Extraer Texto de Imagen – Optimización OCR con Aspose.OCR para .NET](/ocr/es/net/ocr-optimization/)
+- [Extraer texto de imagen C# con selección de idioma usando Aspose.OCR](/ocr/es/net/ocr-configuration/ocr-operation-with-language-selection/)

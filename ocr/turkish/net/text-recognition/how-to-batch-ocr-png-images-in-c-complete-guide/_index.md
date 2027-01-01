@@ -109,7 +109,7 @@ class Program
 
 > **Beklenen çıktı:** Her `image01.png` için tanınan karakterleri içeren bir `image01.txt` bulacaksınız. Konsol, her dosya yazıldıkça listeler.
 
-![Toplu OCR diyagramı](how-to-batch-ocr-diagram.png "C# kullanarak PNG görüntüleri toplu OCR nasıl yapılır gösteren diyagram")
+
 
 ---
 

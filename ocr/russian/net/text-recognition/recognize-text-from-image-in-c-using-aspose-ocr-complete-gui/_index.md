@@ -113,7 +113,7 @@ class AutoDownloadExample
 ```
 
 > **Image example**  
-> ![Sample PNG containing Cyrillic text used to recognize text from image](cyrillic_sample.png)
+> 
 
 Метод `OcrImage.FromFile` поддерживает PNG, JPEG, BMP и несколько других форматов. Если понадобится работать со `Stream` (например, из веб‑API), есть перегрузка, принимающая объекты `Stream`.
 
@@ -248,6 +248,6 @@ class AutoDownloadExample
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом гиде. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/ru/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [recognize text image with Aspose OCR for multiple languages](/ocr/ru/net/ocr-settings/working-with-different-languages/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/ru/net/ocr-optimization/)

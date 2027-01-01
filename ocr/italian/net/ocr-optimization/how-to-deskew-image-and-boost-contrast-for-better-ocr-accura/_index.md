@@ -252,4 +252,4 @@ Buon coding, e che i risultati OCR siano sempre cristallini!
 
 --- 
 
-![how to deskew image example](deskew_example.png)
+

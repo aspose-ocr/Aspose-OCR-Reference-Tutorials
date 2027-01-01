@@ -58,7 +58,7 @@ url: /zh/python/general/create-asposeai-instance-in-python-concise-ocr-guide/
 
 Aspose AI OCR Python 库让 OCR 集成变得简单，但许多开发者仍然想知道如何 **正确初始化 AsposeAI** 并捕获诊断信息。下面的章节提供完整、可运行的示例、每行代码的意义解释以及常见坑点的提示。
 
-![Create AsposeAI instance in Python code example](image.png "Python code that creates an AsposeAI instance with optional logging")
+
 
 ## 你需要准备的内容
 
@@ -196,4 +196,4 @@ OCR succeeded, detected text length: 42
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并在项目中探索替代实现方式。每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [使用 Aspose.OCR 进行语言选择的图像文字 OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [使用 Aspose.OCR 进行语言选择的图像文字 OCR](/ocr/zh/java/ocr-operations/perform-ocr-language-selection/)

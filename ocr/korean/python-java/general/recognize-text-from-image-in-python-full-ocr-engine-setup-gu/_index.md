@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Python OCR 엔진을 사용하여 이미지에서 텍스트를 인식합니다. OCR 엔진을 Python에 설정하고 클라우드 처리로 몇
   분 안에 이미지에서 텍스트를 추출하는 방법을 배워보세요.
-draft: false
 keywords:
 - recognize text from image
 - extract text from image
@@ -263,5 +263,5 @@ python ocr_demo.py
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Extract Text from Image – Recognize Line with Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Extract Text from Image – Recognize Line with Aspose.OCR](/ocr/ko/net/image-and-drawing-recognition/recognize-line/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/ko/net/ocr-optimization/prepare-rectangles/)

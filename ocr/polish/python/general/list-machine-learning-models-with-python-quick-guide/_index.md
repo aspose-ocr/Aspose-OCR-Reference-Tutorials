@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-01-02
 description: wyświetl modele uczenia maszynowego w Pythonie – dowiedz się, jak sprawdzić
   dostępne modele, przeglądać modele AI lokalnie oraz wymienić modele w Pythonie przy
   użyciu ai_engine_module.
-draft: false
 keywords:
 - list machine learning models
 - check available models
@@ -166,7 +166,7 @@ Nie jest to tak czytelne jak wersja wieloetapowa, ale pokazuje, że **list model
 
 ## Image illustration
 
-![list machine learning models diagram showing import → query → output flow](image.png "Diagram of the model‑listing process")
+
 
 *Alt text*: “diagram listowania modeli uczenia maszynowego ilustrujący kroki importu, zapytania i wyjścia”
 

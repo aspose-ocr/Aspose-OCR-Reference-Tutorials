@@ -79,7 +79,7 @@ Si vous devez **extraire du texte d'un PNG** rapidement et de manière fiable, v
 
 Si l'un de ces éléments vous manque, téléchargez le dernier JDK auprès d'Oracle ou d'AdoptOpenJDK et configurez un projet Maven simple — rien de compliqué.
 
-![recognize text from images diagram](image.png){alt="diagramme de reconnaissance de texte à partir d'images"}
+
 [diagramme de reconnaissance de texte à partir d'images](image.png)
 
 ## Définition de la bibliothèque Aspose OCR

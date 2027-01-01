@@ -77,7 +77,7 @@ Dobrá zpráva: s Aspose OCR pro Java můžete **rozpoznat text z tiff** soubor�
 
 Na konci budete schopni spolehlivě **extrahovat text ze skenovaného obrázku** a pochopíte, proč úprava počtu vláken má význam, když *rozpoznáváte text z tiff* v produkčním pipeline.
 
-![příklad extrahování textu ze skenovaného obrázku](example.png "Snímek obrazovky zobrazující extrahovaný text ze skenovaného TIFF obrázku")
+
 
 ## Požadavky
 
@@ -255,6 +255,6 @@ Vyzkoušejte tyto nápady a rychle proměníte horu skenovaných papírů na pro
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak rozpoznat tiff pomocí Aspose.OCR pro Java](/ocr/english/java/ocr-operations/recognize-tiff/)
-- [Extrahovat text z obrázků – Základy OCR s Aspose.OCR pro Java](/ocr/english/java/ocr-basics/)
-- [Extrahovat text z obrázku v Javě s Aspose.OCR Detekční režim oblastí](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Jak rozpoznat tiff pomocí Aspose.OCR pro Java](/ocr/cs/java/ocr-operations/recognize-tiff/)
+- [Extrahovat text z obrázků – Základy OCR s Aspose.OCR pro Java](/ocr/cs/java/ocr-basics/)
+- [Extrahovat text z obrázku v Javě s Aspose.OCR Detekční režim oblastí](/ocr/cs/java/ocr-operations/perform-ocr-detect-areas-mode/)

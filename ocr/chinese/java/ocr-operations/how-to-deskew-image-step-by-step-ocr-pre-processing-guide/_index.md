@@ -113,7 +113,7 @@ Total: $1,234.56
 
 下面是一个倾斜且有噪声的收据的微型预览。请注意倾斜——我们的代码会为你矫正它。
 
-![how to deskew image 示例](deskew-demo.png "how to deskew image 示例")
+
 
 *Alt 文本：how to deskew image – 前后处理对比。*
 

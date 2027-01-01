@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Lấy tọa độ hộp bao quanh từ hình ảnh bằng Python. Học cách trích xuất
   văn bản từ hình ảnh bằng Python với Aspose OCR và phân tích JSON trong vài phút.
-draft: false
 keywords:
 - get bounding box coordinates
 - extract text from image python
@@ -315,5 +315,5 @@ def box_to_rect(box):
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/vi/net/text-recognition/get-result-as-json/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/vi/net/ocr-optimization/prepare-rectangles/)

@@ -236,6 +236,6 @@ Redo för nästa utmaning? Försök kedja detta arbetsflöde med en automatisera
 
 ---
 
-![Create Excel from Image example](image.png "Create Excel from image - Aspose OCR output")
+
 
 *Bildtext: Den genererade Excel‑filen speglar den ursprungliga tabellen som fångats i PNG‑filen.*

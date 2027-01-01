@@ -188,7 +188,7 @@ Most a `batch_ocr()` a `safe_async_ocr`-t hívhatja, biztosítva, hogy egy rossz
 
 ## Vizuális áttekintés
 
-![Async OCR tutorial diagram](async-ocr-diagram.png){alt="Async OCR tutorial folyamatábra, amely bemutatja az async_ocr segédfüggvényt, az eseményciklust és az Aspose OCR motort"}
+
 
 A fenti diagram a folyamatot ábrázolja: az eseményciklus → `async_ocr` → `OcrEngine` → háttérszál → eredmény vissza a ciklusba.
 
@@ -226,5 +226,5 @@ Boldog kódolást, és legyen a szövegkinyerésed mindig gyors!
 
 ## Mit érdemes legközelebb megtanulni?
 
-- [Aspose OCR Bemutató – Optikai karakterfelismerés](/ocr/english/)
-- [Hogyan OCR-öljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR Bemutató – Optikai karakterfelismerés](/ocr/hu/)
+- [Hogyan OCR-öljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)

@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-07-15
 description: OCR結果をすぐに改善する方法。テキスト画像の抽出、OCRエラーの修正、シンプルなPythonポストプロセッサでOCR精度を向上させる方法を学びましょう。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -61,7 +61,7 @@ url: /ja/python/general/how-to-improve-ocr-complete-guide-to-boost-accuracy/
 
 **前提条件** – Python 3.8 以上、`pytesseract` などの OCR ライブラリ、そして `pyspellchecker` のようなスペルチェックパッケージが必要です。準備ができたら始めましょう。
 
-![OCR workflow diagram showing raw text, spell‑checker, and final output](/images/ocr-workflow.png){.center width=600px alt="エラー訂正のためのポストプロセッシングを含む OCR ワークフロー図"}
+
 
 ## 手順 1: OCR 画像を実行してテキストを抽出
 
@@ -303,5 +303,5 @@ if __name__ == "__main__":
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装を試したりするのに役立ちます。
 
-- [Aspose.OCR for .NET による OCR 最適化](/ocr/english/net/ocr-optimization/)
-- [OCR の領域検出モードで精度向上](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)
+- [Aspose.OCR for .NET による OCR 最適化](/ocr/ja/net/ocr-optimization/)
+- [OCR の領域検出モードで精度向上](/ocr/ja/net/text-recognition/ocr-detect-areas-mode/)

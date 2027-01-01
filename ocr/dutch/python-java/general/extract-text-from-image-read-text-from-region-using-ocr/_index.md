@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Tekst uit afbeelding halen met Python OCR. Leer hoe je een afbeelding
   laadt voor OCR, tekst uit een regio leest en tekst uit een factuur extraheert met
   een paar regels code.
-draft: false
 keywords:
 - extract text from image
 - read text from region
@@ -50,7 +50,7 @@ In deze tutorial lopen we een compleet, uitvoerbaar voorbeeld door dat laat zien
 
 Als je deze al hebt, prima—laten we beginnen. Zo niet, download dan de nieuwste Python van python.org en installeer het OCR‑pakket via `pip install your-ocr-lib`.
 
-![Voorbeeld van tekst uit afbeelding extraheren](extract-text-from-image.png "Tekst uit afbeelding – region‑gebaseerde OCR‑demo")
+
 
 *De afbeelding hierboven illustreert de regio (rode rechthoek) die we zullen targeten om **tekst uit afbeelding te extraheren**.*
 
@@ -249,5 +249,5 @@ Voel je vrij om te experimenteren
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Tekst uit afbeelding extraheren – OCR‑optimalisatie met Aspose.OCR voor .NET](/ocr/english/net/ocr-optimization/)
-- [Hoe tekst uit afbeelding extraheren door rechthoeken voor te bereiden in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Tekst uit afbeelding extraheren – OCR‑optimalisatie met Aspose.OCR voor .NET](/ocr/nl/net/ocr-optimization/)
+- [Hoe tekst uit afbeelding extraheren door rechthoeken voor te bereiden in OCR](/ocr/nl/net/ocr-optimization/prepare-rectangles/)

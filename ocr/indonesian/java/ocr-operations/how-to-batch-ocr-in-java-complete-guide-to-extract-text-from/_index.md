@@ -72,7 +72,7 @@ Tidak diperlukan pengalaman sebelumnya dengan Aspose—hanya instalasi Java dasa
 
 ---
 
-![Diagram illustrating how to batch OCR multiple image files](/images/batch-ocr-diagram.png "cara melakukan batch OCR")
+
 
 *Teks alt gambar: diagram cara melakukan batch OCR yang menunjukkan beberapa file gambar diproses bersama.*
 

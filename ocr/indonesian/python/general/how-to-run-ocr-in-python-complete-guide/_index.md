@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Cara menjalankan OCR langkah demi langkah dan meningkatkan akurasi OCR
   dengan teknik OCR teks biasa. Pelajari alur kerja cepat untuk ekstraksi teks yang
   andal.
-draft: false
 keywords:
 - how to run OCR
 - improve OCR accuracy
@@ -284,6 +284,6 @@ Jika Anda penasaran dengan langkah selanjutnya, pertimbangkan peningkatan beriku
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Cara Menggunakan OCR - Teknik Lanjutan dengan Aspose.OCR untuk Java](/ocr/english/java/advanced-ocr-techniques/)
-- [Tingkatkan Akurasi OCR – Mode Deteksi Area dalam OCR](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)
+- [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/id/java/ocr-operations/perform-ocr-language-selection/)
+- [Cara Menggunakan OCR - Teknik Lanjutan dengan Aspose.OCR untuk Java](/ocr/id/java/advanced-ocr-techniques/)
+- [Tingkatkan Akurasi OCR – Mode Deteksi Area dalam OCR](/ocr/id/net/text-recognition/ocr-detect-areas-mode/)

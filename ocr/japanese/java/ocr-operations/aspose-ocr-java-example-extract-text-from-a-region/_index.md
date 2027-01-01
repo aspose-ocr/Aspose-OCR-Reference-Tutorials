@@ -33,7 +33,7 @@ OCR をページ全体ではなく矩形に限定する理由が気になるか�
 
 それだけです。余計な OCR エンジンやネイティブバイナリは不要で、純粋に Java と Aspose だけです。
 
-![Aspose OCR Java の例 スクリーンショット](/images/aspose-ocr-java-example.png "領域抽出を示す Aspose OCR Java の例")
+
 
 ## Aspose OCR Java の例 – OCR エンジンの初期化
 

@@ -156,4 +156,4 @@ A: 準確度受圖像品質、字型與語言影響。為獲得最佳效果，�
 
 祝開發順利，願你的 OCR 批次處理無錯誤！  
 
-![Diagram of batch OCR images process](batch-ocr-images-diagram.png "Batch OCR images workflow")
+

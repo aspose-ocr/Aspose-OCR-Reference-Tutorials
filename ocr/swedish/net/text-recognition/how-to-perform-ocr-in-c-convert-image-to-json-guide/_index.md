@@ -224,7 +224,7 @@ Console.WriteLine(plainText);
 
 Detta kodsnutt demonstrerar **extract text image c#** utan layout‑detaljer—praktiskt för snabba sökningar eller loggning.
 
-![Diagram som visar OCR‑arbetsflöde – hur man utför OCR, konverterar bild till JSON och extraherar text från bild c#](/images/ocr-workflow.png "hur man utför OCR arbetsflöde")
+
 
 *Bildtext: "hur man utför OCR arbetsflöde diagram som illustrerar konvertering av bild till JSON och extrahering av text från bild c#"*  
 *(Bilden är en platshållare; ersätt med ett faktiskt diagram när du publicerar.)*

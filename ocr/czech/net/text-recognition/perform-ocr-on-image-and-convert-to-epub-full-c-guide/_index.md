@@ -49,7 +49,7 @@ V tomto průvodci projdeme celým procesem: **načtení obrázku pro OCR**, extr
 
 Pokud už máte vše připravené, dejte si šálek kávy a pojďme na to.
 
-![Diagram pracovního postupu ukazující, jak provést OCR na obrázku, extrahovat text a vygenerovat soubor EPUB](perform-ocr-on-image-workflow.png "pracovní postup OCR na obrázku")
+
 
 ## Krok 1: Načtení obrázku pro OCR
 

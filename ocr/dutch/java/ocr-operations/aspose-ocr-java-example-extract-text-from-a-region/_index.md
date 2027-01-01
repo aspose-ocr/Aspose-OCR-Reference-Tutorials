@@ -35,7 +35,7 @@ Je vraagt je misschien af waarom je OCR zou beperken tot een rechthoek in plaats
 
 Dat is alles. Geen extra OCR‑engines, geen native binaries, alleen pure Java en Aspose.
 
-![Aspose OCR Java voorbeeld screenshot](/images/aspose-ocr-java-example.png "Aspose OCR Java voorbeeld toont regio-extractie")
+
 
 ## Aspose OCR Java-voorbeeld – Initialiseer de OCR-engine
 

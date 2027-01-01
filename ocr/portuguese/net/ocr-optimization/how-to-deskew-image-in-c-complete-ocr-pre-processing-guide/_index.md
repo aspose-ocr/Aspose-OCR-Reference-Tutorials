@@ -63,7 +63,7 @@ Antes de começarmos, certifique‑se de ter:
 
 É só isso. Sem bibliotecas nativas extras, sem contêineres Docker — apenas código gerenciado puro.
 
-![Diagrama mostrando como desinclinar imagem, remover ruído, aumentar contraste e depois OCR](/images/ocr-pipeline.png "Fluxo de trabalho de como desinclinar imagem – etapas de pré‑processamento antes do OCR")
+
 
 *Texto alternativo da imagem: “Fluxo de trabalho de como desinclinar imagem ilustrando as etapas de pré‑processamento para OCR.”*
 
@@ -226,6 +226,6 @@ Bom código, e que seus resultados de OCR sejam cristalinos!
 
 ## Tutoriais Relacionados
 
-- [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/pt/net/ocr-optimization/preprocessing-filters-for-image/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/pt/net/ocr-optimization/prepare-rectangles/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/pt/net/ocr-settings/set-threshold-value/)

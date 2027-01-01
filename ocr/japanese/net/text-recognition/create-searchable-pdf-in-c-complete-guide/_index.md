@@ -253,4 +253,4 @@ namespace SearchablePdfDemo
 
 数千ファイル規模へのスケールや ASP.NET API への統合について質問があれば、コメントや GitHub でお気軽にお問い合わせください—Happy coding!
 
-![検索可能なPDFの例](/images/searchable-pdf.png "検索可能なPDFの例")
+

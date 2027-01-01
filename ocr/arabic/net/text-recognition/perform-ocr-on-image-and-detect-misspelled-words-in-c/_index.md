@@ -203,7 +203,7 @@ class SpellCheckDemo
 
 ## نظرة بصرية (نص بديل للصورة)
 
-![مخطط يوضح تدفق إجراء OCR على الصورة، استخراج النص من الصورة، ثم اكتشاف الكلمات المكتوبة بشكل خاطئ مع اقتراحات إملائية](perform-ocr-on-image-flow.png)
+
 
 *المخطط أعلاه يوضح خط الأنابيب من البداية إلى النهاية: صورة → محرك OCR → نص خام → مدقق إملائي → اقتراحات.*
 
@@ -229,6 +229,6 @@ class SpellCheckDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [استخراج نص الصورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [استخراج النص من الصورة باستخدام Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
-- [استخراج النص من الصورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/english/net/ocr-optimization/)
+- [استخراج نص الصورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/ar/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [استخراج النص من الصورة باستخدام Aspose.OCR .NET](/ocr/ar/net/image-and-drawing-recognition/)
+- [استخراج النص من الصورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/ar/net/ocr-optimization/)

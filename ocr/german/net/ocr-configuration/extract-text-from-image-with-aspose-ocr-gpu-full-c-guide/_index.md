@@ -41,7 +41,7 @@ Wir gehen ein komplettes, sofort ausführbares C#‑Beispiel durch, erklären, w
 
 > **Pro‑Tipp:** Wenn Sie sich nicht sicher sind, ob Ihre GPU verwendet wird, prüfen Sie den GPU‑Aktivitätsmonitor (z. B. NVIDIA‑SMI), während das OCR läuft. Sie sehen einen Anstieg der Speichernutzung, der dem von Ihnen gesetzten Limit entspricht.
 
-![Diagramm, das den Ablauf der Textextraktion aus einem Bild mit dem Aspose OCR GPU‑Engine zeigt](extract-text-from-image-aspose-ocr-gpu.png "Text aus Bild mit Aspose OCR GPU extrahieren")
+
 
 ## Schritt 1: Initialisieren der Aspose OCR‑Engine für GPU‑Verarbeitung
 

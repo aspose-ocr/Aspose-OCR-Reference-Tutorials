@@ -253,6 +253,6 @@ A: 必須，該引擎實作了 `IDisposable`。在實際應用中，請將其包
 
 以下教學涵蓋與本指南緊密相關的主題，建立在此處示範的技巧之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通其他 API 功能，並在專案中探索替代實作方式。
 
-- [如何使用 Aspose.OCR 以語言辨識影像文字](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [如何使用 Aspose.OCR for Java 從 URL 取得影像文字](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [如何使用 Aspose OCR 從串流執行影像文字擷取](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [如何使用 Aspose.OCR 以語言辨識影像文字](/ocr/zh-hant/java/ocr-operations/perform-ocr-language-selection/)
+- [如何使用 Aspose.OCR for Java 從 URL 取得影像文字](/ocr/zh-hant/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [如何使用 Aspose OCR 從串流執行影像文字擷取](/ocr/zh-hant/net/image-and-drawing-recognition/recognize-image-from-stream/)

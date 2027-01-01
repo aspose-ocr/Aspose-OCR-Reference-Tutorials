@@ -228,6 +228,6 @@ Hello World!
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose.OCR를 사용한 C# 이미지 텍스트 추출 및 언어 선택](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [다중 언어를 위한 Aspose OCR 이미지 텍스트 인식](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [이미지에서 텍스트 추출 – .NET용 Aspose.OCR OCR 최적화](/ocr/english/net/ocr-optimization/)
+- [Aspose.OCR를 사용한 C# 이미지 텍스트 추출 및 언어 선택](/ocr/ko/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [다중 언어를 위한 Aspose OCR 이미지 텍스트 인식](/ocr/ko/net/ocr-settings/working-with-different-languages/)
+- [이미지에서 텍스트 추출 – .NET용 Aspose.OCR OCR 최적화](/ocr/ko/net/ocr-optimization/)

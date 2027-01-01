@@ -114,7 +114,7 @@ class DeskewExample
 ```
 
 > **Görüntü örneği**  
-> ![görüntüyü düzeltme örneği](/images/deskew-example.png "görüntüyü düzeltme örneği")
+> 
 
 ### Neden Önce Deskew Filtresi?
 
@@ -275,6 +275,6 @@ Kendi belge setinizde deneyin, filtre parametrelerini ayarlayın ve OCR doğrulu
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece ek API özelliklerini öğrenebilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/tr/net/ocr-optimization/preprocessing-filters-for-image/)
+- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/tr/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/tr/net/ocr-settings/set-threshold-value/)

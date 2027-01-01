@@ -40,7 +40,7 @@ In diesem Leitfaden gehen wir den gesamten Prozess durch: von der Installation d
 
 > **Pro‑Tipp:** Wenn Sie auf einer frischen Maschine arbeiten, führen Sie nach dem Hinzufügen des Pakets `dotnet restore` aus, um sicherzustellen, dass alle Abhängigkeiten korrekt heruntergeladen werden.
 
-![recognize Chinese text example](/images/ocr-chinese.png "Beispiel für das Erkennen von chinesischem Text aus einem JPG")
+
 
 *Bild‑Alt‑Text: “Chinesischen Text aus einem JPEG mit Aspose.OCR erkennen”*
 

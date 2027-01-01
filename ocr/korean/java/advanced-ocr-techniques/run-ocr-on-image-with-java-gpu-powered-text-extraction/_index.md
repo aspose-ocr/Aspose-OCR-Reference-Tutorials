@@ -199,4 +199,4 @@ TOTAL           $8.30
 
 행복한 코딩 되시고, 영수증이 언제나 읽히길 바랍니다!  
 
-![run OCR on image example](/images/run-ocr-on-image.png "run OCR on image – Java example")
+

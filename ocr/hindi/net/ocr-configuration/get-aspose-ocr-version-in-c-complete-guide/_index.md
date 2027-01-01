@@ -280,6 +280,6 @@ namespace OcrVersionDemo
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API सुविधाओं में निपुण बनने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [Aspose.OCR for .NET के साथ OCR परिणाम कैसे प्राप्त करें](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Aspose.OCR का उपयोग करके भाषा चयन के साथ C# में इमेज टेक्स्ट निकालें](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose.OCR for .NET में सूची के साथ बैच OCR इमेज कैसे करें](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
+- [Aspose.OCR for .NET के साथ OCR परिणाम कैसे प्राप्त करें](/ocr/hi/net/text-recognition/get-recognition-result/)
+- [Aspose.OCR का उपयोग करके भाषा चयन के साथ C# में इमेज टेक्स्ट निकालें](/ocr/hi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose.OCR for .NET में सूची के साथ बैच OCR इमेज कैसे करें](/ocr/hi/net/ocr-configuration/ocr-operation-with-list/)

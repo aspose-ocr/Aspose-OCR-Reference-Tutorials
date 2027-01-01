@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: كيفية حذف الملفات في بايثون ومسح ذاكرة النموذج بسرعة. تعلم كيفية سرد
   ملفات الدليل في بايثون، وتصفية الملفات حسب الامتداد، وحذف الملف في بايثون بأمان.
-draft: false
 keywords:
 - how to delete files
 - clear model cache

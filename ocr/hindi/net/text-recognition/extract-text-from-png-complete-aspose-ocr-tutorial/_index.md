@@ -211,4 +211,4 @@ Thank you for your business!
 
 हैप्पी कोडिंग, और आपका OCR हमेशा स्पॉट‑ऑन रहे! 
 
-![PNG से टेक्स्ट निकालने का उदाहरण](/images/extract-text-from-png.png "PNG से टेक्स्ट निकालें – Aspose OCR डेमो")
+

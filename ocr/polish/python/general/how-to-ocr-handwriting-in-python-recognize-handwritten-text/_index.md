@@ -121,7 +121,7 @@ Meeting notes:
 - Review budget next week
 ```
 
-![przykładowy wynik OCR odręcznego tekstu](handwriting_ocr_result.png)
+
 
 *Tekst alternatywny obrazu: przykładowy wynik OCR odręcznego tekstu pokazujący rozpoznany tekst z odręcznej notatki.*
 
@@ -220,6 +220,6 @@ Now that you’ve learned **how to OCR handwriting**, consider these extensions:
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Wyodrębnianie tekstu z obrazów – Podstawy OCR z Aspose.OCR dla Java](/ocr/english/java/ocr-basics/)
-- [Jak rozpoznawać tekst na obrazie z językiem przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Jak wyodrębnić tekst z obrazu przygotowując prostokąty w OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Wyodrębnianie tekstu z obrazów – Podstawy OCR z Aspose.OCR dla Java](/ocr/pl/java/ocr-basics/)
+- [Jak rozpoznawać tekst na obrazie z językiem przy użyciu Aspose.OCR](/ocr/pl/java/ocr-operations/perform-ocr-language-selection/)
+- [Jak wyodrębnić tekst z obrazu przygotowując prostokąty w OCR](/ocr/pl/net/ocr-optimization/prepare-rectangles/)

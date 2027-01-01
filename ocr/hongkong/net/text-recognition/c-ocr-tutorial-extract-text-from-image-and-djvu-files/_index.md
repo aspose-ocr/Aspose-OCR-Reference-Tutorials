@@ -239,4 +239,4 @@ Hello World
 
 還有其他問題嗎？歡迎留言、在自己的文件上測試程式碼，祝開發愉快！ 
 
-![c# OCR tutorial screenshot showing console output](/images/csharp-ocr-tutorial.png "c# OCR tutorial – console output example")
+

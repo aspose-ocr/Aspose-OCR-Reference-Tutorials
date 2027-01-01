@@ -112,7 +112,7 @@ class DeskewExample
 ```
 
 > **ตัวอย่างภาพ**  
-> ![ตัวอย่างการทำให้ภาพไม่เอียง](/images/deskew-example.png "ตัวอย่างการทำให้ภาพไม่เอียง")
+> 
 
 ### ทำไมต้องใช้ Deskew Filter ก่อน?
 
@@ -273,6 +273,6 @@ Total: $1,250.00
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจกต์ของคุณ
 
-- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/th/net/ocr-optimization/preprocessing-filters-for-image/)
+- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/th/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/th/net/ocr-settings/set-threshold-value/)

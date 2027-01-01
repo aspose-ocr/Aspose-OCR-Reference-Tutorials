@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Futtass OCR-t a képen, hogy szöveget nyerj ki a PNG-ből, és kereshető
   PDF-et készíts. Tanuld meg, hogyan ismerj fel szöveges képet, és konvertáld a PNG-t
   PDF-be percek alatt.
-draft: false
 keywords:
 - run OCR on image
 - extract text from png
@@ -146,7 +146,7 @@ A **várt kimenet** egy UTF‑8‑kódolt `.hocr` fájl, amely nagyjából így 
 
 Ha feloldod a PDF szekciót, akkor egy `article_searchable.pdf` fájlt is kapsz, amelyet bármely PDF‑olvasóval megnyithatsz, és a **Ctrl + F** keresőmezővel azonnal megtalálhatod a szavakat.
 
-![OCR futtatása képen példakimenet](example.png "OCR futtatása képen – hOCR és PDF eredmények")
+
 
 ## Hogyan nyerjünk ki szöveget PNG‑ből az OcrEngine‑nel
 

@@ -211,4 +211,4 @@ Siap untuk tantangan berikutnya? Cobalah memperluas alur kerja untuk menangani P
 
 Punya pertanyaan atau gambar sulit yang masih tidak mau bekerja? Tinggalkan komentar di bawah, dan kami akan membantu memecahkan masalah bersama. Selamat coding! 
 
-![contoh cara mengoreksi kemiringan gambar](/images/deskew-example.png "Ilustrasi cara mengoreksi kemiringan gambar menggunakan Aspose OCR")
+

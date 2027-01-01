@@ -215,6 +215,6 @@ Máte otázky nebo potřebujete pomoci s nastavením paměti pro konkrétní har
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [Jak nastavit licenci a ověřit licenci Aspose.OCR v Javě](/ocr/english/java/ocr-basics/set-license/)
-- [Extrahování textu z obrázku v Javě s Aspose.OCR v režimu Detect Areas](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Převod obrázku na text v Javě pomocí Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Jak nastavit licenci a ověřit licenci Aspose.OCR v Javě](/ocr/cs/java/ocr-basics/set-license/)
+- [Extrahování textu z obrázku v Javě s Aspose.OCR v režimu Detect Areas](/ocr/cs/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Převod obrázku na text v Javě pomocí Aspose.OCR BufferedImage](/ocr/cs/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

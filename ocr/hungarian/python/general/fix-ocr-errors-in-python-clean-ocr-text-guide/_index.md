@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Javítsd gyorsan az OCR hibákat Pythonban. Tanuld meg, hogyan tisztítsd
   meg az OCR-t, hogyan tisztítsd meg az OCR‑szöveget, cseréld a nullát O‑ra, és alkalmazd
   a Python OCR utófeldolgozást.
-draft: false
 keywords:
 - fix OCR errors
 - how to clean OCR

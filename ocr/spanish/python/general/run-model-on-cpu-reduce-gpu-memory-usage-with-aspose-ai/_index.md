@@ -59,7 +59,7 @@ Cubriremos todo, desde la primera línea de código hasta validar que el modelo 
 
 Si te falta alguno de estos, instala primero el SDK; el resto del tutorial asume que la importación funciona.
 
-![Diagrama que ilustra cómo ejecutar modelo en cpu en lugar de gpu](run-model-on-cpu-diagram.png)
+
 
 ## Paso 1: Adjuntar el post‑procesador de corrección ortográfica (no se requieren configuraciones personalizadas)
 
@@ -200,6 +200,6 @@ Con estas técnicas puedes mantener tus pipelines de inferencia ligeras, evitar 
 
 Los tutoriales siguientes cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Tutorial de Aspose OCR – Reconocimiento Óptico de Caracteres](/ocr/english/)
-- [Extraer texto de una imagen con Aspose OCR – Guía paso a paso](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Cómo hacer OCR de texto en imágenes con idioma usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Tutorial de Aspose OCR – Reconocimiento Óptico de Caracteres](/ocr/es/)
+- [Extraer texto de una imagen con Aspose OCR – Guía paso a paso](/ocr/es/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Cómo hacer OCR de texto en imágenes con idioma usando Aspose.OCR](/ocr/es/java/ocr-operations/perform-ocr-language-selection/)

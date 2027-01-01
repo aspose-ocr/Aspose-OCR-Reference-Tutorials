@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-15
 description: Cara meningkatkan hasil OCR dengan cepat. Pelajari cara mengekstrak teks
   dari gambar, memperbaiki kesalahan OCR, dan meningkatkan akurasi OCR dengan post‑processor
   Python sederhana.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -65,7 +65,7 @@ Dalam tutorial ini kita akan melewati alur kerja praktis yang **mengekstrak data
 
 **Prasyarat** – Anda memerlukan Python 3.8+, perpustakaan OCR seperti `pytesseract`, dan paket pemeriksa ejaan seperti `pyspellchecker`. Jika sudah siap, mari kita mulai.
 
-![Diagram alur kerja OCR yang menunjukkan teks mentah, pemeriksa ejaan, dan output akhir](/images/ocr-workflow.png){.center width=600px alt="Diagram yang menunjukkan alur kerja OCR dengan post‑processing untuk koreksi kesalahan"}
+
 
 ## Langkah 1: Jalankan OCR pada Gambar dan Ekstrak Teks
 
@@ -307,5 +307,5 @@ Kami telah membahas resep lengkap, end‑to‑end untuk **bagaimana cara meningk
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/id/net/ocr-optimization/)
+- [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/id/net/text-recognition/ocr-detect-areas-mode/)

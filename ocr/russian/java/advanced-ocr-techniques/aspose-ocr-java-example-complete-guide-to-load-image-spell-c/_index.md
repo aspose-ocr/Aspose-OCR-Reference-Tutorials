@@ -72,7 +72,7 @@ public class AsposeOcrDemo {
 
 > **Почему это важно:** Вызов `setImage` является сердцем **загрузки изображения OCR**. Без корректного изображения движок нечего распознавать, и вы получите пустую строку или исключение.  
 
-![пример Aspose OCR Java загрузка изображения](image.png){alt="пример Aspose OCR Java загрузка изображения"}
+
 
 ---
 
@@ -178,6 +178,6 @@ The OCR engine has successfully recognized and corrected the content.
 
 ## Что вам стоит изучить дальше?
 
-- [Как установить лицензию и проверить лицензию Aspose.OCR в Java](/ocr/english/java/ocr-basics/set-license/)
-- [Как выполнять OCR текста изображения с указанием языка, используя Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Aspose OCR Java пример – Распознавание строк на изображениях](/ocr/english/java/advanced-ocr-techniques/recognize-lines/)
+- [Как установить лицензию и проверить лицензию Aspose.OCR в Java](/ocr/ru/java/ocr-basics/set-license/)
+- [Как выполнять OCR текста изображения с указанием языка, используя Aspose.OCR](/ocr/ru/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR Java пример – Распознавание строк на изображениях](/ocr/ru/java/advanced-ocr-techniques/recognize-lines/)

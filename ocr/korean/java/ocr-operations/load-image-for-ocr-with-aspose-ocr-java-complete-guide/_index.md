@@ -47,7 +47,7 @@ Java 애플리케이션에서 **OCR용 이미지를 로드**해야 하나요? �
 
 Aspose 사용 경험이 없어도 괜찮습니다. Java 호환 IDE와 작은 이미지 파일만 있으면 됩니다. 시작해볼까요?
 
-![OCR용 이미지를 로드하고 맞춤법 교정을 적용한 뒤 텍스트를 추출하는 흐름을 보여주는 다이어그램](load-image-ocr.png "OCR용 이미지 로드 다이어그램")
+
 
 ## Step 1 – OCR용 이미지 로드
 
@@ -163,6 +163,6 @@ Aspose OCR Java를 사용해 **OCR용 이미지 로드**부터 라이선스 적�
 
 ## 다음에 배울 내용
 
-- [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Aspose.OCR Detect Areas Mode로 이미지 텍스트 추출 (Java)](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Aspose.OCR BufferedImage를 이용한 Java 이미지 → 텍스트 변환](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR](/ocr/ko/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose.OCR Detect Areas Mode로 이미지 텍스트 추출 (Java)](/ocr/ko/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Aspose.OCR BufferedImage를 이용한 Java 이미지 → 텍스트 변환](/ocr/ko/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

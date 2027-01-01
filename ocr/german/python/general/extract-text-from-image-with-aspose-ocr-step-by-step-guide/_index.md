@@ -194,7 +194,7 @@ A: Verarbeiten Sie Bilder in Chargen, schreiben Sie jedes Ergebnis in eine Daten
 **Q: Gibt es eine Möglichkeit, das Rechtschreibprüfungs‑Wörterbuch anzupassen?**  
 A: Ja. Verwenden Sie `ai_processor.set_custom_dictionary(["Invoice", "VAT", "Subtotal"])` bevor Sie den Nachprozessor ausführen.
 
-![Text aus Bild extrahieren Beispiel](extract_text_image.png "Text aus Bild mit Aspose OCR extrahieren")
+
 
 ---
 

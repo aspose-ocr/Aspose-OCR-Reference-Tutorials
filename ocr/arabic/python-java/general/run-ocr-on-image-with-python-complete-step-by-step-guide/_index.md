@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: قم بتشغيل OCR على الصورة باستخدام بايثون وعرض درجات الثقة. تعلّم كيفية
   تصفية الكلمات ذات الثقة المنخفضة، وضبط العتبات، ومعالجة الحالات الخاصة.
-draft: false
 keywords:
 - run OCR on image
 - Python OCR tutorial
@@ -321,6 +321,6 @@ Low‑confidence word: 'imgae' (57.90%)
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [كيفية ضبط قيمة العتبة في التعرف على الصور باستخدام OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [كيفية استخدام Aspose OCR للحصول على نتيجة JSON في التعرف على الصور](/ocr/english/net/text-recognition/get-result-as-json/)
-- [استخراج النص من الصورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/english/net/ocr-optimization/)
+- [كيفية ضبط قيمة العتبة في التعرف على الصور باستخدام OCR](/ocr/ar/net/ocr-settings/set-threshold-value/)
+- [كيفية استخدام Aspose OCR للحصول على نتيجة JSON في التعرف على الصور](/ocr/ar/net/text-recognition/get-result-as-json/)
+- [استخراج النص من الصورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/ar/net/ocr-optimization/)

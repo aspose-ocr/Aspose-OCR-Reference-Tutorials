@@ -331,6 +331,6 @@ class Program
 
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
-- [كيفية استخراج جدول من صورة باستخدام Aspose.OCR لـ .NET](/ocr/english/net/text-recognition/recognize-table/)
-- [استخراج النص من الصورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/english/net/ocr-optimization/)
-- [كيفية استخراج النص من الصورة عن طريق إعداد المستطيلات في OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [كيفية استخراج جدول من صورة باستخدام Aspose.OCR لـ .NET](/ocr/ar/net/text-recognition/recognize-table/)
+- [استخراج النص من الصورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/ar/net/ocr-optimization/)
+- [كيفية استخراج النص من الصورة عن طريق إعداد المستطيلات في OCR](/ocr/ar/net/ocr-optimization/prepare-rectangles/)

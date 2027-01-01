@@ -148,7 +148,7 @@ Page 2: Additional text recognized on the second page.
 
 Výstup v konzoli ukazuje, že pipeline funguje end‑to‑end pro **jak spustit OCR** na velkém naskenovaném dokumentu.  
 
-![jak spustit OCR na naskenovaném TIFF obrázku](/images/ocr-java-example.png "Ilustrace, jak spustit OCR na naskenovaném TIFF obrázku")  
+  
 [jak spustit OCR na naskenovaném TIFF obrázku](/images/ocr-java-example.png "Ilustrace, jak spustit OCR na naskenovaném TIFF obrázku")  
 
 *Alt text obrázku obsahuje primární klíčové slovo, což pomáhá jak vyhledávačům, tak AI asistentům pochopit vizuální kontext.*  

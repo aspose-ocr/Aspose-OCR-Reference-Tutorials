@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Come correggere rapidamente l'inclinazione di un'immagine. Impara a pre‑processare
   l'immagine per OCR, correggere la rotazione dell'immagine e convertire la scansione
   in testo con Python.
-draft: false
 keywords:
 - how to deskew image
 - preprocess image for ocr
@@ -52,7 +52,7 @@ In questo tutorial percorreremo un esempio pratico, end‑to‑end, che **preela
 
 Se li hai, tuffiamoci.
 
-![how to deskew image example](deskew_before_after.png){alt="come correggere l'inclinazione dell'immagine – prima e dopo la correzione"}
+
 
 ## Passo 1: Configurare il Motore OCR – Come Correggere l'Inclinazione dell'Immagine con Python
 
@@ -213,6 +213,6 @@ Sentiti libero di lasciare un commento se incontri un problema, o condividi le t
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come Usare AspOCR: Filtri OCR di Pre‑elaborazione Immagine per .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Estrai testo da immagine C# con selezione della lingua usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Come Eseguire OCR su Immagine – Esegui OCR su Immagine nel Riconoscimento Immagini OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Come Usare AspOCR: Filtri OCR di Pre‑elaborazione Immagine per .NET](/ocr/it/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Estrai testo da immagine C# con selezione della lingua usando Aspose.OCR](/ocr/it/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Come Eseguire OCR su Immagine – Esegui OCR su Immagine nel Riconoscimento Immagini OCR](/ocr/it/net/image-and-drawing-recognition/perform-ocr-on-image/)

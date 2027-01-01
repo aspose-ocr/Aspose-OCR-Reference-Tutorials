@@ -227,4 +227,4 @@ class GpuDemo
 
 質問や問題があればコメントで教えてください。ハッピーコーディング！
 
-![GPU デバイスを設定して OCR 処理を行う方法を示す図](set-gpu-device.png "set GPU device")
+

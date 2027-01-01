@@ -116,7 +116,7 @@ Nếu đầu ra vẫn chứa các ký tự rối, hãy kiểm tra lại:
 
 Dưới đây là một bản xem trước nhỏ của một biên lai bị xoay và nhiễu. Hãy chú ý đến độ nghiêng—code của chúng tôi sẽ chỉnh thẳng cho bạn.
 
-![ví dụ cách deskew image](deskew-demo.png "cách deskew image")
+
 
 *Văn bản thay thế: cách deskew image – trước và sau khi xử lý.*
 

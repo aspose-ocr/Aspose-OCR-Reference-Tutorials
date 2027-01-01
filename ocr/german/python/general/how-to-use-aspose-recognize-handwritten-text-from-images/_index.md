@@ -177,4 +177,4 @@ Bereit für die nächste Herausforderung? Versuchen Sie, die OCR‑Ausgabe in ei
 
 ---
 
-![wie man Aspose OCR verwendet Beispiel](/images/aspose-ocr-handwriting.png "wie man Aspose OCR verwendet, um handschriftliche Notizen zu lesen")
+

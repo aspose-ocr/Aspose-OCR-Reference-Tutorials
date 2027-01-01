@@ -47,7 +47,7 @@ Zanim zaczniemy, upewnij się, że masz:
 
 To wszystko — bez pakietów NuGet, które łączą się z internetem w czasie działania.
 
-![Diagram showing offline OCR flow – how to create OCR engine without network calls](offline-ocr-diagram.png)
+
 
 *Tekst alternatywny obrazu: diagram tworzenia silnika OCR offline*
 

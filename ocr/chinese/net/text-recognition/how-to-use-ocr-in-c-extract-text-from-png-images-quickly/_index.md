@@ -223,4 +223,4 @@ Console.WriteLine("All pages saved to OcrOutput.txt");
 - **OCR 后清理**，使用正则表达式规范化日期、金额或 ID。  
 - **集成 Azure Cognitive Services**，如果需要基于云的 OCR 及额外功能。  
 
-如果遇到任何问题，欢迎留言，或分享你对该基本流程的扩展。祝编码愉快！   (Image: ![OCR result screenshot showing extracted text](/images/ocr-result.png){.align-center alt="如何使用 OCR 示例输出"} )
+如果遇到任何问题，欢迎留言，或分享你对该基本流程的扩展。祝编码愉快！   (Image:  )

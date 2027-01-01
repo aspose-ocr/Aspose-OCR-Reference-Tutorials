@@ -49,7 +49,7 @@ url: /ru/net/text-recognition/convert-pdf-searchable-in-c-complete-aspose-ocr-gu
 
 Если чего‑то не хватает, скачайте сейчас — иначе код не скомпилируется.
 
-![пример конвертации PDF в searchable](convert-pdf-searchable.png){: .center alt="пример конвертации PDF в searchable"}
+
 
 ## Шаг 1: Инициализация OCR‑движка (ядро **convert pdf searchable**)
 

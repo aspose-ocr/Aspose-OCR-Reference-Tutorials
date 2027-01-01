@@ -61,7 +61,7 @@ Voordat we beginnen, zorg dat je het volgende hebt:
 
 Dat is alles. Geen extra native libraries, geen Docker‑containers — alleen pure managed code.
 
-![Diagram die laat zien hoe een afbeelding recht te zetten, ruis te verwijderen, contrast te verhogen en vervolgens OCR uit te voeren](/images/ocr-pipeline.png "Workflow voor het rechtzetten van een afbeelding – preprocessingstappen vóór OCR")
+
 
 *Afbeeldingsalt‑tekst: “Workflow voor het rechtzetten van een afbeelding die preprocessingstappen voor OCR illustreert.”*
 
@@ -224,6 +224,6 @@ Veel plezier met coderen, en moge je OCR‑resultaten kristalhelder zijn!
 
 ## Gerelateerde tutorials
 
-- [Afbeelding OCR preprocessen met Aspose.OCR‑filters voor .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Hoe tekst uit afbeelding extraheren door rechthoeken voor OCR voor te bereiden](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Hoe drempelwaarde instellen in OCR‑beeldherkenning](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Afbeelding OCR preprocessen met Aspose.OCR‑filters voor .NET](/ocr/nl/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Hoe tekst uit afbeelding extraheren door rechthoeken voor OCR voor te bereiden](/ocr/nl/net/ocr-optimization/prepare-rectangles/)
+- [Hoe drempelwaarde instellen in OCR‑beeldherkenning](/ocr/nl/net/ocr-settings/set-threshold-value/)

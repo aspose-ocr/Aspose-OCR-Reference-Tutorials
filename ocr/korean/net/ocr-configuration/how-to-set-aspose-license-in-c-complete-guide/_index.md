@@ -94,7 +94,7 @@ url: /ko/net/ocr-configuration/how-to-set-aspose-license-in-c-complete-guide/
 
 > **Pro tip:** *Object Browser*를 열거나 빠른 콘솔 앱에서 `Assembly.GetExecutingAssembly().GetManifestResourceNames()`를 실행하여 모든 포함된 리소스를 나열합니다. 이렇게 하면 나중에 **retrieve manifest resource stream**을 할 때 오타를 방지할 수 있습니다.  
 > 
-> ![how to set aspose license in C# example](path/to/image.png "how to set aspose license in C# example")
+> 
 
 ## 런타임에 포함된 라이선스를 로드하는 방법
 

@@ -239,4 +239,4 @@ Probieren Sie es mit ein paar verschiedenen Fotos, spielen Sie mit dem Filter‑
 
 Viel Spaß beim Coden und möge Ihre OCR stets sauber lesen! 
 
-![preprocess image OCR example](/images/preprocess-image-ocr.png "preprocess image OCR – Vorher und Nachher Verarbeitung")
+

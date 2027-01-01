@@ -185,7 +185,7 @@ Ja. `RecognitionResult` innehåller `getConfidence()` som returnerar ett flyttal
 
 ## Visuell översikt
 
-![Run OCR on image example diagram](ocr_flow.png "Run OCR on image example diagram")
+
 
 Diagrammet ovan illustrerar flödet: **run OCR on image → language configuration → auto detect language OCR (optional) → extract text from PNG**.
 

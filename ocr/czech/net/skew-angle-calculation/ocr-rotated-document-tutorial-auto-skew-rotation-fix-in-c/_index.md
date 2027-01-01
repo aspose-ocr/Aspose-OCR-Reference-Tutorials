@@ -257,6 +257,6 @@ Máte otázky ohledně práce s PDF, více‑stránkovými TIFFy nebo integrace 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [ocr document mode – Detekce oblastí v OCR rozpoznávání obrazu](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
-- [Extrahování textu z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose OCR Tutorial – Optické rozpoznávání znaků](/ocr/english/)
+- [ocr document mode – Detekce oblastí v OCR rozpoznávání obrazu](/ocr/cs/net/text-recognition/ocr-detect-areas-mode/)
+- [Extrahování textu z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/cs/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose OCR Tutorial – Optické rozpoznávání znaků](/ocr/cs/)

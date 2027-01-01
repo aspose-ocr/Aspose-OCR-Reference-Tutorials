@@ -105,7 +105,7 @@ Trước khi chúng ta bắt đầu, hãy chắc chắn rằng bạn có:
 
 Đó là tất cả. Không có khung công tác bổ sung, không có phụ thuộc gốc nặng.
 
-![Ví dụ trích xuất văn bản từ hình ảnh Java](extract-text-from-image-java.png "ví dụ trích xuất văn bản từ hình ảnh java")
+
 
 Xem hình ảnh ví dụ: [Ví dụ trích xuất văn bản từ hình ảnh Java](extract-text-from-image-java.png "ví dụ trích xuất văn bản từ hình ảnh java")
 

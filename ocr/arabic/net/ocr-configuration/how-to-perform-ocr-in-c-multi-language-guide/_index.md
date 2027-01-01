@@ -228,4 +228,4 @@ Hindi: नमस्ते दुनिया! यह एक परीक्ष�
 
 برمجة سعيدة، ولتكن مغامرات استخراج النص خالية من الأخطاء!
 
-![how to perform OCR example](/images/ocr-demo.png "how to perform OCR example")
+

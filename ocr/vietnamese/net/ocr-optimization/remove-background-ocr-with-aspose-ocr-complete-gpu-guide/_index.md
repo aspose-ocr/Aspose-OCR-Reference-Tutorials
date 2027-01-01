@@ -37,7 +37,7 @@ Chúng tôi sẽ hướng dẫn từng bước những gì bạn cần: từ vi�
 
 > **Prerequisites** – .NET 6+ (hoặc .NET Core 3.1+), Visual Studio 2022 (hoặc bất kỳ IDE nào), một GPU NVIDIA hỗ trợ CUDA, và giấy phép Aspose.OCR cho .NET. Nếu bạn chưa có giấy phép, bạn có thể yêu cầu một khóa tạm thời miễn phí từ Aspose.
 
-![remove background ocr example](remove-background-ocr.png "remove background ocr"){: .align-center alt="remove background ocr"}
+
 
 ## Bước 1: Remove Background OCR – Khởi tạo Engine GPU
 

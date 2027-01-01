@@ -191,12 +191,12 @@ Hello
 
 还有其他问题吗？欢迎留言，尝试不同的限制设置，祝编码愉快！
 
-![显示如何在 Java 中创建 OCRConfig 对象的截图](/images/create-ocrconfig-object-java.png "创建 OCRConfig 对象 Java 示例")
+
 
 ## 接下来您应该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，均提供完整可运行的代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何在 Java 中设置和验证 Aspose.OCR 许可证](/ocr/english/java/ocr-basics/set-license/)
-- [使用 Aspose.OCR 检测区域模式在 Java 中从图像提取文本](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [在 Aspose.OCR for Java 中识别 PDF 文档的 OCR](/ocr/hongkong/java/ocr-operations/recognize-pdf/)
+- [如何在 Java 中设置和验证 Aspose.OCR 许可证](/ocr/zh/java/ocr-basics/set-license/)
+- [使用 Aspose.OCR 检测区域模式在 Java 中从图像提取文本](/ocr/zh/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [在 Aspose.OCR for Java 中识别 PDF 文档的 OCR](/ocr/zh/java/ocr-operations/recognize-pdf/)

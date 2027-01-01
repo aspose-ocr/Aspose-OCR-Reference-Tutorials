@@ -63,7 +63,7 @@ url: /ko/java/ocr-basics/how-to-perform-ocr-in-java-complete-guide-to-extract-te
 - 이미지를 처리하고 **이미지에서 텍스트 추출** 파일을 추출.
 - 인식된 문자열을 콘솔에 출력.
 
-![OCR 수행 예시](ocr-example.png "Java에서 OCR 수행 예시")
+
 
 ## 단계 1 – OCR 라이브러리 설치 및 임포트 (ocr in java)
 
@@ -230,6 +230,6 @@ for (File img : new File("batchFolder").listFiles()) {
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 동작 코드 예제를 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움을 줍니다.
 
-- [텍스트 이미지 추출 – Aspose.OCR for Java 기본](/ocr/english/java/ocr-basics/)
-- [Aspose.OCR BufferedImage를 사용한 Java 이미지 텍스트 변환](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [Aspose.OCR를 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [텍스트 이미지 추출 – Aspose.OCR for Java 기본](/ocr/ko/java/ocr-basics/)
+- [Aspose.OCR BufferedImage를 사용한 Java 이미지 텍스트 변환](/ocr/ko/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Aspose.OCR를 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/ko/java/ocr-operations/perform-ocr-language-selection/)

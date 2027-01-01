@@ -280,12 +280,12 @@ Nyní můžete tuto logiku vložit do větších aplikací — ať už jde o
 
 Máte otázky ohledně okrajových případů, nebo chcete sdílet zajímavé použití? Zanechte komentář níže. Šťastné kódování a užívejte si převod obrázků na prohledávatelný text!  
 
-![how to detect language from image](ocr-demo.png "Screenshot ukazující, jak detekovat jazyk z obrázku pomocí Python OCR")
+
 
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Extrahovat text z obrázku pomocí Aspose OCR — Krok za krokem](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Jak používat AspOCR: Předzpracování filtrů OCR pro .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Extrahovat text z obrázku pomocí Aspose OCR — Krok za krokem](/ocr/cs/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/cs/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Jak používat AspOCR: Předzpracování filtrů OCR pro .NET](/ocr/cs/net/ocr-optimization/preprocessing-filters-for-image/)

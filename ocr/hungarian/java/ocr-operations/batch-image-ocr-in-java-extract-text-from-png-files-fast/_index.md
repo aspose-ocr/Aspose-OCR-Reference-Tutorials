@@ -222,4 +222,4 @@ Készen állsz a következő lépésre? Próbáld ki a nyelvet franciára cseré
 
 Boldog kódolást, és legyen a szövegkinyerésed gyors és pontos! 
 
-![Diagram, amely párhuzamos OCR munkavállalókat mutat több PNG fájl kezelésére](/images/batch-ocr-diagram.png){: .center alt="Tömeges képes OCR feldolgozási diagram"}
+

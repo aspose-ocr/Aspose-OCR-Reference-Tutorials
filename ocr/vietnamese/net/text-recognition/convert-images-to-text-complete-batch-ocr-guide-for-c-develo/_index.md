@@ -180,7 +180,7 @@ Bây giờ ứng dụng của bạn **processes images OCR** theo thời gian th
 
 ## Tóm Tắt Trực Quan
 
-![convert images to text example](/images/convert-images-to-text.png "convert images to text workflow diagram")
+
 
 * *Sơ đồ trên minh họa luồng công việc từ đầu đến cuối: hình ảnh đến → batch OCR → tệp plain‑text.* 
 

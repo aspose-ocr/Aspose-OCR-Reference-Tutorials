@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Extrahieren Sie Text aus einem Bild mit OCR in Java und Aspose OCR. Erfahren
   Sie, wie Sie ein Bild schnell und zuverlässig in durchsuchbaren Text umwandeln.
-draft: false
 keywords:
 - extract text from image using OCR
 - convert image to searchable text
@@ -257,6 +257,6 @@ Viel Spaß beim Coden, und hinterlassen Sie gerne einen Kommentar, falls Sie auf
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Bildtext mit Sprache mittels Aspose.OCR OCR‑durchführt](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Bild in Text in Java mit Aspose.OCR BufferedImage konvertieren](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [Text aus Bild in Java mit Aspose.OCR Detect Areas Mode extrahieren](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Wie man Bildtext mit Sprache mittels Aspose.OCR OCR‑durchführt](/ocr/de/java/ocr-operations/perform-ocr-language-selection/)
+- [Bild in Text in Java mit Aspose.OCR BufferedImage konvertieren](/ocr/de/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Text aus Bild in Java mit Aspose.OCR Detect Areas Mode extrahieren](/ocr/de/java/ocr-operations/perform-ocr-detect-areas-mode/)

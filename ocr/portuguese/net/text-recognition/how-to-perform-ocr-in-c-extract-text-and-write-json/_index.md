@@ -38,7 +38,7 @@ Usaremos a biblioteca Aspose.OCR porque ela fornece confiança por símbolo pron
 
 É isso. Se você tem esses componentes, está pronto para começar.
 
-![Exemplo de como realizar OCR](ocr-example.png "Como realizar OCR em C#")
+
 
 *Texto alternativo da imagem: ilustração de como realizar OCR mostrando um aplicativo de console C# processando um PNG.*
 

@@ -131,7 +131,7 @@ Hello World
 
 Programmet gör exakt det som den ursprungliga fyrastegs‑snutten beskrev, men det lägger till felhantering, kommandoradsflexibilitet och tydliga kommentarer som förklarar varje fas i **convert image to text**‑pipen.
 
-![OCR‑pipeline som känner igen text‑PNG](/images/ocr-pipeline.png "OCR‑pipeline som känner igen text‑PNG‑filer")
+
 
 *Alt text:* *Diagram över en Java OCR‑pipeline som känner igen text‑PNG‑filer.*
 
@@ -206,6 +206,6 @@ I den här guiden har du lärt dig hur du **känner igen text PNG**‑bilder med
 
 De följande handledningarna täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Lär dig hur du känner igen text från PNG‑bilder med Aspose OCR i Java – Extrahera text effektivt](/ocr/english/java/ocr-operations/how-to-recognize-text-from-png-images-using-aspose-ocr-in-ja/)
-- [Batch‑bild‑OCR i Java – Extrahera text från PNG‑filer snabbt](/ocr/english/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-- [Extrahera text från bild – konvertera PNG till text i Java](/ocr/english/java/ocr-basics/extract-text-from-image-convert-png-to-text-in-java/)
+- [Lär dig hur du känner igen text från PNG‑bilder med Aspose OCR i Java – Extrahera text effektivt](/ocr/sv/java/ocr-operations/how-to-recognize-text-from-png-images-using-aspose-ocr-in-ja/)
+- [Batch‑bild‑OCR i Java – Extrahera text från PNG‑filer snabbt](/ocr/sv/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
+- [Extrahera text från bild – konvertera PNG till text i Java](/ocr/sv/java/ocr-basics/extract-text-from-image-convert-png-to-text-in-java/)

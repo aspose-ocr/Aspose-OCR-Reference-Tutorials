@@ -122,7 +122,7 @@ A maioria dos documentos digitalizados são PDFs de várias páginas, portanto p
 
 O arquivo resultante (`combined_searchable.pdf`) contém texto selecionável e pesquisável sob cada imagem de página — exatamente o que você precisa para **criar PDF pesquisável** a partir de fontes digitalizadas.
 
-![Exemplo de criação de PDF pesquisável](/images/create-searchable-pdf.png "exemplo de criação de pdf pesquisável")
+
 
 *Texto alternativo da imagem: exemplo de criação de PDF pesquisável mostrando um PDF combinado com texto pesquisável.*
 

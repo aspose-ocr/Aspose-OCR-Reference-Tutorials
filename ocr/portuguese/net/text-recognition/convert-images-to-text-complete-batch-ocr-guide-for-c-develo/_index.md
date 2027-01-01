@@ -179,7 +179,7 @@ Agora seu aplicativo **processa imagens OCR** em tempo real, transformando cada 
 
 ## Resumo Visual
 
-![exemplo de converter imagens em texto](/images/convert-images-to-text.png "diagrama de fluxo de converter imagens em texto")
+
 
 *O diagrama acima visualiza o fluxo de ponta a ponta: imagens de entrada → OCR em lote → arquivos de texto simples.*
 

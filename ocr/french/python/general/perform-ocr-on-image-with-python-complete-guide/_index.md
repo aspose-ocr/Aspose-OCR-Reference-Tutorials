@@ -42,7 +42,7 @@ Dans ce tutoriel, nous allons parcourir une solution unique, de bout en bout, qu
 
 Aucune dépendance système supplémentaire n'est requise ; le moteur Aspose OCR regroupe tout ce dont vous avez besoin.
 
-![perform OCR on image example](image.png "Example of performing OCR on image with Aspose OCR and an LLM post‑processor")
+
 
 *Texte alternatif de l'image : « perform OCR on image – sortie Aspose OCR avant et après le nettoyage IA »*
 

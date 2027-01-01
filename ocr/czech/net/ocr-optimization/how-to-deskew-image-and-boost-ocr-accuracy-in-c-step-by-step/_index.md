@@ -37,7 +37,7 @@ Pokud jste někdy nasměrovali fotoaparát telefonu na účtenku, ceduli nebo na
 
 Žádné složité nástroje třetích stran – jen knihovna Aspose.OCR a trochu znalostí C#.
 
-![Příklad jak narovnat obrázek](/images/deskew-demo.png "How to deskew image – original vs corrected")
+
 
 ---
 

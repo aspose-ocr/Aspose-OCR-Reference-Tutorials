@@ -174,6 +174,6 @@ public class Downloader {
 
 De följande handledningarna täcker närliggande ämnen som bygger vidare på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationssätt i dina egna projekt.
 
-- [How to Set Aspose OCR License and Verify It in Java](/ocr/english/java/ocr-basics/set-license/)
-- [How to Read Text from an Image in Java Using Aspose OCR – Complete Guide](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
-- [How to Enable OCR in Java – Step‑by‑Step Guide](/ocr/english/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/)
+- [How to Set Aspose OCR License and Verify It in Java](/ocr/sv/java/ocr-basics/set-license/)
+- [How to Read Text from an Image in Java Using Aspose OCR – Complete Guide](/ocr/sv/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
+- [How to Enable OCR in Java – Step‑by‑Step Guide](/ocr/sv/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/)

@@ -226,4 +226,4 @@ Et après ? Essayez d’intégrer cette vérification dans un pipeline OCR plu
 
 Si vous avez rencontré le moindre problème, laissez un commentaire ci‑dessous. Bon codage, et que vos exécutions OCR restent pleinement licenciées ! 
 
-![capture d’écran du drapeau de licence](/images/check-license-flag.png "capture d’écran du drapeau de licence dans la sortie console Aspose OCR")
+

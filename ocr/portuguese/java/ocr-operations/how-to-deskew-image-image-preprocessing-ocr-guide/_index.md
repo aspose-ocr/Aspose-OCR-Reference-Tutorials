@@ -213,6 +213,6 @@ Agora você tem uma compreensão sólida de **como desinclinar imagem** e por qu
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que expandem as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Como Usar AspOCR: Filtros de Pré‑processamento de Imagem OCR para .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Calcular Ângulo de Inclinação para Pré‑processamento de Imagem OCR](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
-- [Como Definir Valor de Limiar no Reconhecimento de Imagem OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Como Usar AspOCR: Filtros de Pré‑processamento de Imagem OCR para .NET](/ocr/pt/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Calcular Ângulo de Inclinação para Pré‑processamento de Imagem OCR](/ocr/pt/net/skew-angle-calculation/calculate-skew-angle/)
+- [Como Definir Valor de Limiar no Reconhecimento de Imagem OCR](/ocr/pt/net/ocr-settings/set-threshold-value/)

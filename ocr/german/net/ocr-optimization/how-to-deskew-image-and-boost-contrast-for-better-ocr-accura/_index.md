@@ -250,4 +250,4 @@ Viel Spaß beim Coden und mögen Ihre OCR‑Ergebnisse stets kristallklar sein!
 
 --- 
 
-![wie man Bild entneigt Beispiel](deskew_example.png)
+

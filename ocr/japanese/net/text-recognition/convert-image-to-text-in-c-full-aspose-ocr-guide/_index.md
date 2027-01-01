@@ -131,7 +131,7 @@ This is a sample image containing text.
 
 この出力は **画像をテキストに変換** に成功したことを示しています。コンソールには OCR エンジンが検出した正確な文字が表示され、さらに処理・保存・分析が可能です。
 
-![Convert image to text console output](convert-image-to-text.png){alt="サンプル画像から認識されたテキストを示す、画像をテキストに変換したコンソール出力"}
+
 
 ## 一般的なエッジケースの対処
 
@@ -252,6 +252,6 @@ class CompleteImageToText
 
 以下のチュートリアルは、本ガイドで示したテクニックを踏まえてさらに関連するトピックを深掘りします。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装を検討したりするのに役立ちます。
 
-- [Aspose.OCR for .NET を使用した画像からテキストを抽出する方法](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Aspose.OCR で言語選択付き画像テキスト抽出 C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose OCR を使用したストリームからの画像テキスト抽出の実装](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Aspose.OCR for .NET を使用した画像からテキストを抽出する方法](/ocr/ja/net/text-recognition/get-recognition-result/)
+- [Aspose.OCR で言語選択付き画像テキスト抽出 C#](/ocr/ja/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose OCR を使用したストリームからの画像テキスト抽出の実装](/ocr/ja/net/image-and-drawing-recognition/recognize-image-from-stream/)

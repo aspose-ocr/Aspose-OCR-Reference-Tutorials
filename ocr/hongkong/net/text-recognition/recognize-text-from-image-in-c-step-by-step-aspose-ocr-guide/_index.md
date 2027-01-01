@@ -238,6 +238,6 @@ public async Task<IActionResult> Ocr(IFormFile image)
 
 以下教學涵蓋與本指南技術緊密相關的主題，並提供完整可執行的程式碼範例與逐步說明，協助您精通其他 API 功能，並在專案中探索替代實作方式。
 
-- [使用 Aspose.OCR 以語言選擇擷取 C# 圖像文字](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [從圖像擷取文字 – 使用 Aspose.OCR 進行 .NET OCR 最佳化](/ocr/english/net/ocr-optimization/)
-- [如何使用 Aspose.OCR for .NET 擷取圖像文字](/ocr/english/net/text-recognition/get-recognition-result/)
+- [使用 Aspose.OCR 以語言選擇擷取 C# 圖像文字](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [從圖像擷取文字 – 使用 Aspose.OCR 進行 .NET OCR 最佳化](/ocr/zh-hant/net/ocr-optimization/)
+- [如何使用 Aspose.OCR for .NET 擷取圖像文字](/ocr/zh-hant/net/text-recognition/get-recognition-result/)

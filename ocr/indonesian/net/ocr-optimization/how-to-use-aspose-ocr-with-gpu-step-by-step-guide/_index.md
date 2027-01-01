@@ -31,7 +31,7 @@ Pernahkah Anda perlu memproses tumpukan faktur yang dipindai dalam sekejap, teta
 
 Anggap saja ini sebagai panduan singkat saat istirahat kopi—tanpa basa‑basi, hanya bagian yang dapat Anda salin‑tempel ke Visual Studio dan menyaksikan keajaibannya. Pada akhir tutorial Anda akan memiliki aplikasi konsol C# yang berdiri sendiri dan dapat dijalankan pada mesin Windows modern apa pun dengan GPU NVIDIA atau AMD.
 
-![cara menggunakan aspose OCR dengan GPU](/images/aspose-gpu-example.png)
+
 
 ## Apa yang Anda Butuhkan
 

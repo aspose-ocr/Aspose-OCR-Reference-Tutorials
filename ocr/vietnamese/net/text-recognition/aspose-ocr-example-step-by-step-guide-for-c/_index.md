@@ -250,6 +250,6 @@ Có câu hỏi về việc tinh chỉnh cài đặt nhận dạng hoặc tích h
 
 ## Các hướng dẫn liên quan
 
-- [Cách trích xuất bảng từ hình ảnh bằng Aspose.OCR cho .NET](/ocr/english/net/text-recognition/recognize-table/)
-- [Cách sử dụng Aspose OCR để nhận kết quả JSON trong nhận dạng ảnh](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Cách trích xuất bảng từ hình ảnh bằng Aspose.OCR cho .NET](/ocr/vi/net/text-recognition/recognize-table/)
+- [Cách sử dụng Aspose OCR để nhận kết quả JSON trong nhận dạng ảnh](/ocr/vi/net/text-recognition/get-result-as-json/)
+- [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/vi/net/ocr-configuration/ocr-operation-with-language-selection/)

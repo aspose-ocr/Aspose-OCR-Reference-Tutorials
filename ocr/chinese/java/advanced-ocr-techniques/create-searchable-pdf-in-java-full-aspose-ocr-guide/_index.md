@@ -258,6 +258,6 @@ public class FullFeatureDemo {
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在自己的项目中进一步掌握 API 功能并探索替代实现方案，每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [识别 PDF 文本 – Aspose.OCR for Java 的 OCR 操作](/ocr/english/java/ocr-operations/)
-- [在 Aspose.OCR for Java 中进行 PDF 文档的 OCR 识别](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [Reconocimiento OCR de documentos PDF en Aspose.OCR para Java](/ocr/spanish/java/ocr-operations/recognize-pdf/)
+- [识别 PDF 文本 – Aspose.OCR for Java 的 OCR 操作](/ocr/zh/java/ocr-operations/)
+- [在 Aspose.OCR for Java 中进行 PDF 文档的 OCR 识别](/ocr/zh/java/ocr-operations/recognize-pdf/)
+- [Reconocimiento OCR de documentos PDF en Aspose.OCR para Java](/ocr/zh/java/ocr-operations/recognize-pdf/)

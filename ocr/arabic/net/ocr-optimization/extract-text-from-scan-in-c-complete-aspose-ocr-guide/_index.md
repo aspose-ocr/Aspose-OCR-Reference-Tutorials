@@ -123,7 +123,7 @@ Thank you for your business!
 
 If the output looks garbled, double‑check that the image path is correct and that the preprocessing options are enabled. Often a subtle rotation or heavy noise is the culprit.
 
-![لقطة شاشة تُظهر استخراج النص من المسح الضوئي باستخدام Aspose OCR في C#](/images/ocr-example.png)
+
 
 ## الأخطاء الشائعة وكيفية تجنّبها
 

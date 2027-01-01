@@ -193,12 +193,12 @@ Most befejeztünk egy **aspose ocr java tutorial**‑t, amely végigvezet a lice
 
 Próbáld ki a kódot, kísérletezz különböző képekkel, és hagyd, hogy a helyesírási javító motor meglepjen. Van kérdésed vagy egy nehéz kép, ami nem működik? Írj egy megjegyzést alább – jó kódolást!  
 
-![Screenshot of OCR output in console – aspose ocr java tutorial](/images/ocr-console-output.png "aspose ocr java tutorial output")
+
 
 ## Mit tanulj meg legközelebb?
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan állíts be licencet és ellenőrizd az Aspose.OCR licencet Java-ban](/ocr/english/java/ocr-basics/set-license/)
-- [Szöveg kinyerése képekből – OCR alapok Aspose.OCR for Java-val](/ocr/english/java/ocr-basics/)
-- [Szöveg kinyerése képből Java-val Aspose.OCR Detect Areas mód használatával](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Hogyan állíts be licencet és ellenőrizd az Aspose.OCR licencet Java-ban](/ocr/hu/java/ocr-basics/set-license/)
+- [Szöveg kinyerése képekből – OCR alapok Aspose.OCR for Java-val](/ocr/hu/java/ocr-basics/)
+- [Szöveg kinyerése képből Java-val Aspose.OCR Detect Areas mód használatával](/ocr/hu/java/ocr-operations/perform-ocr-detect-areas-mode/)

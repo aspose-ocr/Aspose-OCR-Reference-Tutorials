@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: 创建 ROI 多边形以在选定区域运行 OCR。了解如何定义多个区域、注册它们，并使用 Python OCR 引擎提取文本。
-draft: false
 keywords:
 - create roi polygon
 - ocr on selected area
@@ -196,7 +196,7 @@ print(result)
 
 ### 可视化概览  
 
-![Diagram showing two ROI polygons on a sample image](roi_diagram.png){alt="创建 ROI 多边形示例，展示两个选定区域"}
+
 
 该图展示了两个矩形（蓝色和绿色）在底层图像上的映射，明确标示了 OCR 引擎将读取的区域。
 

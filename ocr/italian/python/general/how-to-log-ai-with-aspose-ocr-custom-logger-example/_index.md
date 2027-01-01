@@ -227,4 +227,4 @@ Buon coding, e che i tuoi log siano sempre chiari come i risultati OCR!
 
 ---
 
-![how to log ai screenshot](image.png "how to log ai example")
+

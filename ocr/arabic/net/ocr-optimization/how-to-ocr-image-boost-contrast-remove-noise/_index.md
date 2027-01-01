@@ -37,7 +37,7 @@ url: /ar/net/ocr-optimization/how-to-ocr-image-boost-contrast-remove-noise/
 
 هذا كل شيء. إذا كان لديك هذه المتطلبات، يمكننا القفز مباشرة إلى الكود.
 
-![how to ocr image example](/images/ocr-demo.png){alt="مثال على كيفية إجراء OCR على الصورة"}
+
 
 ## الخطوة 1: تهيئة محرك OCR – كيفية إجراء OCR على الصورة بشكل صحيح  
 

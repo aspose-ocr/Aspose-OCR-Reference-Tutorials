@@ -188,7 +188,7 @@ Ha az OCR motor nem talál szöveget, az `ocrResult.getText()` egy üres karakte
 
 Mindezek a kiterjesztések az általunk most bemutatott alapmintára épülnek: **load image for OCR**, konfiguráld a **how to set OCR** beállításokat, definiálj egy területet, futtasd a motort, és kezeld az eredményt.
 
-![Képernyőkép, amelyen a ROI ki van emelve egy űrlapon – load image for OCR példa](roi-screenshot.png "load image for OCR példa")
+
 
 *Kép alternatív szöveg: load image for OCR – kiemelt érdeklődési terület egy minta űrlapon.*
 

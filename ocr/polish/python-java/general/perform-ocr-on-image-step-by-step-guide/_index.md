@@ -40,7 +40,7 @@ Omówimy, jak **wczytać obraz do OCR**, jak **utworzyć silnik OCR**, oraz dlac
 
 Jeśli już to masz, świetnie – jesteś gotowy. Jeśli nie, pobierz Pythona ze strony python.org i uruchom polecenie pip; zajmie to tylko chwilę.
 
-![perform OCR on image example](/images/ocr-example.png)
+
 
 *Alt text: wykonaj OCR na obrazie – przykładowy wynik pokazujący wyodrębniony tekst.*
 

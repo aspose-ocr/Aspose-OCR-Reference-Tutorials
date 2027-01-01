@@ -249,4 +249,4 @@ Chúc lập trình vui vẻ, và hy vọng kết quả OCR của bạn luôn tro
 
 --- 
 
-![ví dụ cách chỉnh nghiêng ảnh](deskew_example.png)
+

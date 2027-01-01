@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: Hogyan töröljünk fájlokat Pythonban és gyorsan tisztítsuk a modell gyorsítótárát.
   Tanulja meg, hogyan listázhatja a könyvtár fájljait Pythonban, szűrheti a fájlokat
   kiterjesztés szerint, és biztonságosan törölheti a fájlokat Pythonban.
-draft: false
 keywords:
 - how to delete files
 - clear model cache

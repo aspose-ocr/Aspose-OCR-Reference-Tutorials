@@ -255,6 +255,6 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تجميع صور OCR باستخدام List في Aspose.OCR لـ .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [كيفية تعيين ترخيص Aspose OCR والتحقق منه في Java](/ocr/english/java/ocr-basics/set-license/)
-- [كيفية استخراج النص من صورة باستخدام Aspose.OCR لـ .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [كيفية تجميع صور OCR باستخدام List في Aspose.OCR لـ .NET](/ocr/ar/net/ocr-configuration/ocr-operation-with-list/)
+- [كيفية تعيين ترخيص Aspose OCR والتحقق منه في Java](/ocr/ar/java/ocr-basics/set-license/)
+- [كيفية استخراج النص من صورة باستخدام Aspose.OCR لـ .NET](/ocr/ar/net/text-recognition/get-recognition-result/)

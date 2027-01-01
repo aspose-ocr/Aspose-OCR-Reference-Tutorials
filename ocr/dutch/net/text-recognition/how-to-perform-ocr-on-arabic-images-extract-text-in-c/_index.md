@@ -41,7 +41,7 @@ In deze tutorial zie je een complete, uitvoerbare oplossing die **Arabische teks
 
 Dat is alles. Geen zware SDK's, geen cloud‑sleutels, alleen een paar regels C#.
 
-![hoe OCR uit te voeren op Arabisch bord](/images/arabic_sign.jpg)
+
 
 *Afbeeldingsalt‑tekst: hoe OCR uit te voeren op Arabisch bord*
 

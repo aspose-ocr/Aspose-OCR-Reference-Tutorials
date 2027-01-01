@@ -63,7 +63,7 @@ Ebben a bemutatóban végigvezetünk a teljes folyamaton: kép betöltése, OCR 
 
 Előzetes Aspose tapasztalat nem szükséges – csak egy működő Python 3 környezet és egy általad választott kép. Kezdjünk is bele.
 
-![Perform OCR on image example](image.png "Diagram showing OCR pipeline – perform OCR on image")
+
 
 ## 1. lépés – Az OCR motor inicializálása és a kép betöltése
 
@@ -234,5 +234,5 @@ Nyugodtan kísérletezz – cseréld le a képet, módosítsd a post‑processzo
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy további API‑funkciókat saját projektjeidben is könnyedén alkalmazhasd.
 
-- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
-- [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
+- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/hu/net/text-recognition/get-result-as-json/)
+- [recognize text image with Aspose OCR for multiple languages](/ocr/hu/net/ocr-settings/working-with-different-languages/)

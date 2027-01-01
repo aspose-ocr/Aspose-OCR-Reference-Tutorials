@@ -94,7 +94,7 @@ Oznacza to mniej poprawek w post‑procesingu i płynniejsze przepływy pracy, s
 
 Poniżej znajduje się pełny, gotowy do uruchomienia program.
 
-![Automatyczne wykrywanie języka na obrazie PNG z mieszanym językiem](/images/mixed-eng-rus.png "przykład automatycznego wykrywania języka")
+
 
 ## Jak dodać zależność java ocr Maven?
 Zależność Maven to krótki fragment XML, który informuje Maven, którą bibliotekę pobrać.  

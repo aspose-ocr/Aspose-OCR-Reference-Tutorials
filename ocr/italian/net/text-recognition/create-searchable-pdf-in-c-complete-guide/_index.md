@@ -254,4 +254,4 @@ Sentiti libero di modificare le `PdfExportOptions` (compressione, versione PDF, 
 
 Hai domande su come scalare questo a migliaia di file o integrarlo in un'API ASP.NET? Lascia un commento qui sotto o contattami su GitHub—buon coding!  
 
-![Create searchable PDF example](/images/searchable-pdf.png "Create searchable PDF example")
+

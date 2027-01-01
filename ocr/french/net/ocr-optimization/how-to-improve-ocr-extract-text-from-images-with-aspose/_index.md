@@ -192,4 +192,4 @@ N'hésitez pas à laisser un commentaire si vous rencontrez un problème, ou à 
 
 ---  
 
-![exemple d'amélioration de l'OCR](/images/aspose-ocr-example.png "amélioration de l'OCR – avant et après l'application du filtre")
+

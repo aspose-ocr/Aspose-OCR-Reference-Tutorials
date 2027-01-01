@@ -38,7 +38,7 @@ En este tutorial recorreremos una solución completa, de extremo a extremo. Al f
 
 Eso es todo. Si los tienes, podemos pasar directamente al código.
 
-![how to ocr image example](/images/ocr-demo.png){alt="ejemplo de cómo hacer OCR de imagen"}
+
 
 ## Paso 1: Inicializar el motor OCR – cómo hacer OCR de imagen correctamente  
 

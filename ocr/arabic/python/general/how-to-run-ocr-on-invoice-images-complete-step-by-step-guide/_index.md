@@ -242,4 +242,4 @@ model_cfg = AsposeAIModelConfig(
 
 برمجة سعيدة، ولتكن نتائج OCR دائمًا واضحة كالكريستال!
 
-![كيفية تشغيل OCR على صورة فاتورة](ocr_invoice_example.png "كيفية تشغيل OCR على الفاتورة")
+

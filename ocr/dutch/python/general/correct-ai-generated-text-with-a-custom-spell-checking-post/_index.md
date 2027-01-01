@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-15
 description: Corrigeer AI‑gegenereerde tekst onmiddellijk door spellingscontrole toe
   te passen in Python. Leer een herbruikbare post‑processor die LLM‑output opschoont.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -219,4 +219,4 @@ Voel je vrij om te experimenteren met de optionele instellingen, en deel je verb
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe OCR Afbeeldingstekst met Taal te Gebruiken met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Hoe OCR Afbeeldingstekst met Taal te Gebruiken met Aspose.OCR](/ocr/nl/java/ocr-operations/perform-ocr-language-selection/)

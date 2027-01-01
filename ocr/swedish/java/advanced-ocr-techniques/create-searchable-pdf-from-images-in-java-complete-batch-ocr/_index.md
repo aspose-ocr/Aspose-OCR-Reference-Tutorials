@@ -212,6 +212,6 @@ Om du stöter på problem, lämna en kommentar nedan eller kolla Aspose’s offi
 
 De följande handledningarna täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Känna igen PDF‑text – OCR‑operationer med Aspose.OCR för Java](/ocr/spanish/java/ocr-operations/)
-- [OCR‑igenkänning av PDF‑dokument i Aspose.OCR för Java](/ocr/spanish/java/ocr-operations/recognize-pdf/)
-- [Känn igen PDF‑text – OCR‑operationer med Aspose.OCR för Java](/ocr/english/java/ocr-operations/)
+- [Känna igen PDF‑text – OCR‑operationer med Aspose.OCR för Java](/ocr/sv/java/ocr-operations/)
+- [OCR‑igenkänning av PDF‑dokument i Aspose.OCR för Java](/ocr/sv/java/ocr-operations/recognize-pdf/)
+- [Känn igen PDF‑text – OCR‑operationer med Aspose.OCR för Java](/ocr/sv/java/ocr-operations/)

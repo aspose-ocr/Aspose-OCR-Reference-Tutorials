@@ -187,7 +187,7 @@ async def safe_async_ocr(image_path):
 
 ## ภาพรวมเชิงภาพ
 
-![Async OCR tutorial diagram](async-ocr-diagram.png){alt="แผนผังการสอน Async OCR แสดง async_ocr helper, event loop, และ Aspose OCR engine"}
+
 
 แผนภาพด้านบนแสดงภาพรวมของกระบวนการ: event loop → `async_ocr` → `OcrEngine` → background thread → ผลลัพธ์กลับสู่ลูป.  
 
@@ -225,5 +225,5 @@ async def safe_async_ocr(image_path):
 
 ## คุณควรเรียนรู้อะไรต่อไป?
 
-- [Aspose OCR Tutorial – การรู้จำอักขระด้วยแสง](/ocr/english/)
-- [วิธี OCR ข้อความในภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR Tutorial – การรู้จำอักขระด้วยแสง](/ocr/th/)
+- [วิธี OCR ข้อความในภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/th/java/ocr-operations/perform-ocr-language-selection/)

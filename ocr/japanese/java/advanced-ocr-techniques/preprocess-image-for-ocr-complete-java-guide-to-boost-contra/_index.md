@@ -203,7 +203,7 @@ Hello World!
         ImageIO.write(processed, "png", new File("processed.png"));
 ```
 
-![OCR 用画像前処理例](/images/ocr-preprocess-example.png "OCR 用画像前処理 – コントラスト強化前後")
+
 [OCR 用画像前処理例](/images/ocr-preprocess-example.png "OCR 用画像前処理 – コントラスト強化前後")
 
 *上の画像は、コントラストを強化しデノイズすることで、ぼやけたスキャンがクリーンで OCR 対応の画像になる様子を示しています。*

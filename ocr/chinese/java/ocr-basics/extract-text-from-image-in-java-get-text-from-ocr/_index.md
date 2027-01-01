@@ -72,7 +72,7 @@ url: /zh/java/ocr-basics/extract-text-from-image-in-java-get-text-from-ocr/
 
 ---
 
-![使用 Java OCR 引擎从图像提取文本的流程图](/images/extract-text-from-image-java.png)
+
 
 *Alt text: Java 中从图像提取文本过程的流程图*
 
@@ -285,6 +285,6 @@ public class FullDemo {
 
 ## 相关教程
 
-- [使用 Aspose OCR 识别图像文本 – 完整 Java OCR 教程](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [使用 Aspose.OCR 进行语言选择的图像文字 OCR 方法](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [使用 Aspose.OCR BufferedImage 将图像转换为文本（Java）](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [使用 Aspose OCR 识别图像文本 – 完整 Java OCR 教程](/ocr/zh/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [使用 Aspose.OCR 进行语言选择的图像文字 OCR 方法](/ocr/zh/java/ocr-operations/perform-ocr-language-selection/)
+- [使用 Aspose.OCR BufferedImage 将图像转换为文本（Java）](/ocr/zh/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

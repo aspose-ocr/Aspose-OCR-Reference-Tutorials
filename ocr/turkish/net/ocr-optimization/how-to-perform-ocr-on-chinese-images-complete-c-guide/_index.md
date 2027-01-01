@@ -85,7 +85,7 @@ var ocrEngine = new OcrEngine
 
 > **Pro ipucu:** Düşük ışıklı fotoğraflarla çalışıyorsanız, binarizasyondan önce bir `ContrastFilter` ekleyin. Örnek için zorunlu değil, ama sık sık baş ağrısını azaltır.
 
-![How to perform OCR pipeline diagram](ocr-pipeline.png "How to perform OCR pipeline diagram")  
+  
 
 > *Alt metin:* OCR işlem hattı diyagramı
 

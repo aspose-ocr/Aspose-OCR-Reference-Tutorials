@@ -199,7 +199,7 @@ for page, result in zip(tiff_image.pages, page_results):
     page.show()   # Opens the annotated page
 ```
 
-![Come usare OCR in Python – sovrapposizione OCR su una pagina TIFF](ocr_overlay_example.png)
+
 
 *Testo alternativo:* Come usare OCR in Python – sovrapposizione visiva del testo riconosciuto su una pagina TIFF.
 
@@ -237,6 +237,6 @@ Provalo con i tuoi libri scansionati, ricevute o immagini d'archivio—poi speri
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Estrai testo da immagine con Aspose OCR – Guida passo‑passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Come estrarre testo da tiff con Aspose.OCR per Java](/ocr/english/java/ocr-operations/recognize-tiff/)
-- [Come eseguire l'estrazione di testo da immagine da stream usando Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Estrai testo da immagine con Aspose OCR – Guida passo‑passo](/ocr/it/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Come estrarre testo da tiff con Aspose.OCR per Java](/ocr/it/java/ocr-operations/recognize-tiff/)
+- [Come eseguire l'estrazione di testo da immagine da stream usando Aspose OCR](/ocr/it/net/image-and-drawing-recognition/recognize-image-from-stream/)

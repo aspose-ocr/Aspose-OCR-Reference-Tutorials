@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Python kullanarak toplu OCR nasıl yapılır. Birden fazla resmi OCR'lamayı,
   PNG'den metin çıkarmayı ve tam bir Python OCR öğreticisiyle görüntüyü metne dönüştürmeyi
   öğrenin.
-draft: false
 keywords:
 - how to batch OCR
 - ocr multiple images
@@ -291,5 +291,5 @@ Biraz oynayın, dil ayarlarını değiştirin ve belki `pyocr` yerine `pytessera
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayalı olarak yakın ilişkili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
+- [Extract Text from Images Using OCR Operation on Folders](/ocr/tr/net/ocr-configuration/ocr-operation-with-folder/)
+- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/tr/net/ocr-configuration/ocr-operation-with-list/)

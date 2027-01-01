@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Jalankan OCR pada gambar menggunakan Python dan lihat skor kepercayaan.
   Pelajari cara memfilter kata dengan kepercayaan rendah, mengatur ambang batas, dan
   menangani kasus tepi.
-draft: false
 keywords:
 - run OCR on image
 - Python OCR tutorial
@@ -323,6 +323,6 @@ Kami baru saja **menjalankan OCR pada gambar** menggunakan Python, memeriksa kep
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menetapkan Nilai Ambang pada Pengakuan Gambar OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [Cara Menggunakan Aspose OCR untuk Hasil JSON dalam Pengakuan Gambar](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/english/net/ocr-optimization/)
+- [Cara Menetapkan Nilai Ambang pada Pengakuan Gambar OCR](/ocr/id/net/ocr-settings/set-threshold-value/)
+- [Cara Menggunakan Aspose OCR untuk Hasil JSON dalam Pengakuan Gambar](/ocr/id/net/text-recognition/get-result-as-json/)
+- [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/id/net/ocr-optimization/)

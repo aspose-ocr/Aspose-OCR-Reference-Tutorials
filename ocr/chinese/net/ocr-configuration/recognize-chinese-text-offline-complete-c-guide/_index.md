@@ -199,4 +199,4 @@ Aspose.OCR 能直接处理 PDF，但需要先使用 Aspose.PDF 库将页面栅�
 
 ---  
 
-![显示识别中文文本的控制台输出截图](/images/recognize-chinese-text-console.png "显示识别中文文本的控制台输出")
+

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: come eliminare file in Python e svuotare rapidamente la cache del modello.
   Impara a elencare i file di una directory in Python, filtrare i file per estensione
   e cancellare i file in Python in modo sicuro.
-draft: false
 keywords:
 - how to delete files
 - clear model cache

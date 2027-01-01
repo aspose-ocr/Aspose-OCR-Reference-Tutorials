@@ -225,6 +225,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [استخراج النص من صورة في C# – دليل Aspose OCR الكامل](/ocr/english/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-guide/)
-- [استخراج نص الصورة في C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [كيفية استخراج نص الصورة من تدفق باستخدام Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [استخراج النص من صورة في C# – دليل Aspose OCR الكامل](/ocr/ar/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-guide/)
+- [استخراج نص الصورة في C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/ar/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [كيفية استخراج نص الصورة من تدفق باستخدام Aspose OCR](/ocr/ar/net/image-and-drawing-recognition/recognize-image-from-stream/)

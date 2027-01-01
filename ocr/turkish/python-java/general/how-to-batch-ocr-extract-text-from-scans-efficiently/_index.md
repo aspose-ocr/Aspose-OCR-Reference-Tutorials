@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Belgelerinizi toplu OCR ile işleyip taramalardan metin çıkarmayı Python’da
   nasıl yapacağınızı öğrenin. JSON çıktısı için OcrEngine ile adım adım toplu işleme
   öğrenin.
-draft: false
 keywords:
 - how to batch OCR
 - extract text from scans

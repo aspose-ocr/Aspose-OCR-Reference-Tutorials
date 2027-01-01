@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Εκτελέστε OCR σε εικόνα γρήγορα με Python. Μάθετε πώς να αναγνωρίζετε
   κείμενο από PNG, να φορτώνετε εικόνα για OCR και να εξάγετε λέξεις από την εικόνα
   σε έναν οδηγό βήμα‑βήμα.
-draft: false
 keywords:
 - run OCR on image
 - recognize text from png
@@ -40,7 +40,7 @@ url: /el/python-java/general/run-ocr-on-image-complete-python-ocr-example/
 
 Αυτό είναι όλο. Χωρίς βαριές εξαρτήσεις, χωρίς εξωτερικές υπηρεσίες, μόνο καθαρό Python.
 
-![run OCR on image example showing a scanned invoice](/images/run-ocr-on-image.png)
+
 
 *Κείμενο alt: παράδειγμα εκτέλεσης OCR σε εικόνα – σκαναρισμένο τιμολόγιο σε επεξεργασία*
 

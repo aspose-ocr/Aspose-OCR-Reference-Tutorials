@@ -37,7 +37,7 @@ url: /ar/net/skew-angle-calculation/how-to-deskew-image-in-c-complete-guide-usin
 
 لا توجد أدوات طرف ثالث أخرى مطلوبة. المكتبة تتعامل مع تصحيح الإمالة، OCR، وحتى اكتشاف اللغة داخليًا.
 
-![مثال على كيفية تصحيح إمالة الصورة](/images/deskew-example.png "كيفية تصحيح إمالة الصورة باستخدام Aspose OCR")
+
 
 ## الخطوة 1: إعداد المشروع وتثبيت Aspose.OCR
 

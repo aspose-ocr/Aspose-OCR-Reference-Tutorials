@@ -200,7 +200,7 @@ for page, result in zip(tiff_image.pages, page_results):
     page.show()   # Opens the annotated page
 ```
 
-![How to use OCR in Python – OCR overlay on a TIFF page](ocr_overlay_example.png)
+
 
 *نص بديل:* كيفية استخدام OCR في بايثون – تغطية OCR على صفحة TIFF.
 
@@ -238,6 +238,6 @@ for page, result in zip(tiff_image.pages, page_results):
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [استخراج النص من صورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [كيفية استخراج النص من tiff باستخدام Aspose.OCR للـ Java](/ocr/english/java/ocr-operations/recognize-tiff/)
-- [كيفية تنفيذ استخراج نص الصورة من تدفق باستخدام Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [استخراج النص من صورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/ar/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [كيفية استخراج النص من tiff باستخدام Aspose.OCR للـ Java](/ocr/ar/java/ocr-operations/recognize-tiff/)
+- [كيفية تنفيذ استخراج نص الصورة من تدفق باستخدام Aspose OCR](/ocr/ar/net/image-and-drawing-recognition/recognize-image-from-stream/)

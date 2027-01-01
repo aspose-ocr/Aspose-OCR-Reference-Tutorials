@@ -194,6 +194,6 @@ Pokud máte zájem o extrahování textu z jiných formátů obrázků, stejný 
 
 ---
 
-![recognize chinese text example](/images/recognize-chinese-text.png "Screenshot showing recognize chinese text output in console")
+
 
 ---

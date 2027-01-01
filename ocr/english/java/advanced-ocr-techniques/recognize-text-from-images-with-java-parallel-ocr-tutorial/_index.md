@@ -82,7 +82,7 @@ By the end of this guide you’ll have a copy‑paste solution that you can adap
 
 If you’re missing any of these, grab the latest JDK from Oracle or AdoptOpenJDK and set up a simple Maven project—nothing fancy.
 
-![recognize text from images diagram](image.png){alt="recognize text from images diagram"}
+
 [recognize text from images diagram](image.png)
 
 ## Aspose OCR library definition

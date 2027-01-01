@@ -40,7 +40,7 @@ url: /ja/python/general/perform-ocr-on-image-with-python-complete-guide/
 
 追加のシステムレベルの依存関係は不要です；Aspose OCR エンジンが必要なものをすべてバンドルしています。
 
-![画像で OCR を実行する例](image.png "Aspose OCR と LLM ポストプロセッサを使用した画像 OCR 実行例")
+
 
 *画像の代替テキスト: “perform OCR on image – Aspose OCR output before and after AI cleaning”*
 

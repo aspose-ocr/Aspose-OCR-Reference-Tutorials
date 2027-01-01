@@ -39,7 +39,7 @@ Trong hướng dẫn này, chúng ta sẽ đi qua một ứng dụng console đ�
 
 Đó là tất cả. Nếu bạn đã có những thứ trên, bạn đã sẵn sàng bắt đầu.
 
-![ví dụ trích xuất văn bản từ png](image.png "ảnh chụp màn hình demo trích xuất văn bản từ png")
+
 
 *Văn bản thay thế ảnh: “trích xuất văn bản từ png bằng OCR batch C#”*
 

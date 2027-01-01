@@ -64,7 +64,7 @@ Förutsättningarna är minimala: Java 8+ installerat, en Maven‑kompatibel I
 
 ---
 
-![Diagram som illustrerar OCR‑arbetsflödet, visar hur man får OCR råtext från en bild](/images/ocr-workflow.png){: .center alt="hur man får OCR råtext arbetsflöde"}
+
 
 ---
 
@@ -277,6 +277,6 @@ Prova dem, och känn dig fri att lämna dina frågor i kommentarerna. Lycka till
 
 ## Relaterade handledningar
 
-- [Hur man OCR‑bilder med språk med Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extrahera text från bild Java med Aspose.OCR Detektera områden‑läge](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [känna igen textbild med Aspose OCR – Full Java OCR‑handledning](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Hur man OCR‑bilder med språk med Aspose.OCR](/ocr/sv/java/ocr-operations/perform-ocr-language-selection/)
+- [Extrahera text från bild Java med Aspose.OCR Detektera områden‑läge](/ocr/sv/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [känna igen textbild med Aspose OCR – Full Java OCR‑handledning](/ocr/sv/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

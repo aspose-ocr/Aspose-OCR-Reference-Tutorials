@@ -131,7 +131,7 @@ Vous avez maintenant réussi à **download ocr model**, à définir le répertoi
 
 Below is a simple diagram that shows the flow from configuration to a ready‑to‑use model.  
 
-![diagramme du flux de téléchargement du modèle ocr montrant la configuration, le téléchargement automatique et le chemin local](/images/download-ocr-model-flow.png)
+
 
 ## Variations courantes & comment les gérer
 

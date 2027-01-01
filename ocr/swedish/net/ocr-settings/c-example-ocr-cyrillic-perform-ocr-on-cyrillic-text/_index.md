@@ -194,6 +194,6 @@ Experimentera med olika bildkvaliteter och språkpaket för att finjustera noggr
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man utför OCR i C# – Känn igen kyrillisk text med Aspose](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
-- [läsa text från png – extrahera kyrillisk text med Aspose OCR](/ocr/english/net/ocr-configuration/read-text-from-png-extract-cyrillic-text-with-aspose-ocr/)
-- [Extrahera text från bild i C# – Komplett Aspose OCR‑exempel](/ocr/english/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-example/)
+- [Hur man utför OCR i C# – Känn igen kyrillisk text med Aspose](/ocr/sv/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
+- [läsa text från png – extrahera kyrillisk text med Aspose OCR](/ocr/sv/net/ocr-configuration/read-text-from-png-extract-cyrillic-text-with-aspose-ocr/)
+- [Extrahera text från bild i C# – Komplett Aspose OCR‑exempel](/ocr/sv/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-example/)

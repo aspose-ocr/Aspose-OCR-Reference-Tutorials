@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Wie man ein Bild schnell entneigt. Lernen Sie, das Bild für OCR vorzubereiten,
   die Bildrotation zu korrigieren und den Scan mit Python in Text umzuwandeln.
-draft: false
 keywords:
 - how to deskew image
 - preprocess image for ocr
@@ -52,7 +52,7 @@ Am Ende dieses Leitfadens können Sie:
 
 Wenn Sie das haben, legen wir los.
 
-![how to deskew image example](deskew_before_after.png){alt="how to deskew image – Vorher und nach Korrektur"}
+
 
 ## Schritt 1: OCR‑Engine einrichten – Wie man ein Bild mit Python deskewt
 
@@ -215,6 +215,6 @@ Hinterlassen Sie gern einen Kommentar, falls Sie auf ein Problem stoßen, oder t
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man AspOCR verwendet: Bild‑OCR‑Filter für .NET vorverarbeiten](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Bildtext in C# mit Sprachauswahl mittels Aspose.OCR extrahieren](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Wie man ein Bild OCRt – OCR auf Bild in der Bild‑ und Zeichenerkennung durchführen](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Wie man AspOCR verwendet: Bild‑OCR‑Filter für .NET vorverarbeiten](/ocr/de/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Bildtext in C# mit Sprachauswahl mittels Aspose.OCR extrahieren](/ocr/de/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Wie man ein Bild OCRt – OCR auf Bild in der Bild‑ und Zeichenerkennung durchführen](/ocr/de/net/image-and-drawing-recognition/perform-ocr-on-image/)

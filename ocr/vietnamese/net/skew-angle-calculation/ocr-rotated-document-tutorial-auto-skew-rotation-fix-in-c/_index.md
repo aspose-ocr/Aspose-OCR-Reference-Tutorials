@@ -254,6 +254,6 @@ Có câu hỏi về xử lý PDF, TIFF đa trang, hoặc tích hợp với Azure
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh kèm giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [chế độ tài liệu OCR – Chế độ Phát hiện Vùng trong Nhận dạng Ảnh OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
-- [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Hướng Dẫn Aspose OCR – Nhận dạng ký tự quang học](/ocr/english/)
+- [chế độ tài liệu OCR – Chế độ Phát hiện Vùng trong Nhận dạng Ảnh OCR](/ocr/vi/net/text-recognition/ocr-detect-areas-mode/)
+- [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/vi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Hướng Dẫn Aspose OCR – Nhận dạng ký tự quang học](/ocr/vi/)

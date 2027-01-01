@@ -186,4 +186,4 @@ Vi har precis visat hur man **extraherar text från bild** med Aspose OCR, och
 
 Prova det på dina egna skärmbilder, byt ut språkpaketet mot arabiska eller kinesiska, och se hur samma mönster fungerar över hela världen. Lycka till med kodandet, och må dina OCR‑resultat alltid vara kristallklara! 
 
-![Exempel på extrahering av text från bild](extract-text-from-image.png "Exempel på extrahering av text från bild")
+

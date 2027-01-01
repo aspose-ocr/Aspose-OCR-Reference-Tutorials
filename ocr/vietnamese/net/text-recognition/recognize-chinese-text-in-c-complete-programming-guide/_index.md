@@ -226,6 +226,6 @@ Bạn có thể tự do thử nghiệm các định dạng ảnh khác, điều 
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ code hoàn chỉnh kèm giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [nhận dạng văn bản ảnh với Aspose OCR cho nhiều ngôn ngữ](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Cách trích xuất văn bản từ ảnh bằng Aspose.OCR cho .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/vi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [nhận dạng văn bản ảnh với Aspose OCR cho nhiều ngôn ngữ](/ocr/vi/net/ocr-settings/working-with-different-languages/)
+- [Cách trích xuất văn bản từ ảnh bằng Aspose.OCR cho .NET](/ocr/vi/net/text-recognition/get-recognition-result/)

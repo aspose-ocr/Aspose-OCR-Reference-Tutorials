@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-01-12
 description: Извлечение текста из PDF с помощью OCR‑движка в Python – узнайте, как
   читать PDF с OCR, загружать изображение для OCR и получать структурированные результаты.
-draft: false
 keywords:
 - extract text from pdf
 - read pdf with ocr
@@ -40,7 +40,7 @@ url: /ru/python/general/extract-text-from-pdf-with-ocr-engine-python-step-by-ste
 
 ---
 
-![Диаграмма извлечения текста из PDF, показывающая шаги обработки OCR.](images/ocr_flow.png "диаграмма извлечения текста из pdf")
+
 
 *Текст альтернативного изображения: диаграмма извлечения текста из pdf, иллюстрирующая шаги обработки OCR.*
 

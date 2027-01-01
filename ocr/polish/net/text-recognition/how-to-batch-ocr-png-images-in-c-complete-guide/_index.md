@@ -109,7 +109,7 @@ class Program
 
 > **Oczekiwany wynik:** Dla każdego `image01.png` znajdziesz plik `image01.txt` zawierający rozpoznane znaki. Konsola wypisze każdy plik w miarę jego zapisywania.
 
-![How to batch OCR diagram](how-to-batch-ocr-diagram.png "Diagram illustrating how to batch OCR PNG images using C#")
+
 
 ---
 

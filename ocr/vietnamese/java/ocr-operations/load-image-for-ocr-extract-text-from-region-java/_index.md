@@ -207,7 +207,7 @@ public class RoiOcr {
 
 Lưu file Java, chạy `mvn compile exec:java -Dexec.mainClass=RoiOcr`, và bạn sẽ thấy giá trị đã trích xuất được in ra console.
 
-![Sơ đồ cho thấy cách tải ảnh để OCR và định nghĩa một vùng](/images/ocr-region-diagram.png "ví dụ tải ảnh để OCR")
+
 
 *Hình minh họa trên hiển thị hình chữ nhật (120, 340, 560, 80) trên một mẫu đơn mẫu.*
 
@@ -228,6 +228,6 @@ Lưu file Java, chạy `mvn compile exec:java -Dexec.mainClass=RoiOcr`, và bạ
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong bài viết này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ, kèm giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/vi/java/ocr-basics/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/vi/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/vi/java/ocr-operations/perform-ocr-language-selection/)

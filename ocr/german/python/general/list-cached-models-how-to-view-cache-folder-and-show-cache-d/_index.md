@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: Erfahren Sie, wie Sie zwischengespeicherte Modelle auflisten und das
   Cache‑Verzeichnis auf Ihrem Rechner schnell anzeigen können. Enthält Schritte zum
   Anzeigen des Cache‑Ordners und zur Verwaltung des lokalen KI‑Modellspeichers.
-draft: false
 keywords:
 - list cached models
 - show cache directory

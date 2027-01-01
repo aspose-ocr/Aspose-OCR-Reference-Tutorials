@@ -81,7 +81,7 @@ Az Aspose OCR **70+ nyelvet** támogat, köztük a tamilt, és képes **5000 �
 
 Ha bármelyik elem ismeretlen, az alábbi szakaszok rövid magyarázatokat tartalmaznak, hogy gyorsan fel tudj készülni.
 
-![image to text tutorial example](image-to-text.png)
+
 
 *Alt szöveg: “kép‑szöveg tutorial, amely az Aspose OCR Java kódot mutatja”*
 

@@ -31,7 +31,7 @@ Vous avez déjà eu besoin de traiter une pile de factures numérisées en un cl
 
 Considérez cela comme une marche‑à‑suivre pendant la pause café — pas de fioritures, juste les morceaux que vous pouvez copier‑coller dans Visual Studio et voir la magie opérer. À la fin, vous disposerez d’une application console C# autonome qui s’exécute sur n’importe quelle machine Windows moderne équipée d’un GPU NVIDIA ou AMD.
 
-![comment utiliser aspose OCR avec GPU](/images/aspose-gpu-example.png)
+
 
 ## Ce dont vous aurez besoin
 

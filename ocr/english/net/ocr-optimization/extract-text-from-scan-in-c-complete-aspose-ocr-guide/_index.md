@@ -125,7 +125,7 @@ Thank you for your business!
 
 If the output looks garbled, double‑check that the image path is correct and that the preprocessing options are enabled. Often a subtle rotation or heavy noise is the culprit.
 
-![extract text from scan example](/images/ocr-example.png)
+
 
 *Alt text: screenshot showing extract text from scan using Aspose OCR in C#*
 

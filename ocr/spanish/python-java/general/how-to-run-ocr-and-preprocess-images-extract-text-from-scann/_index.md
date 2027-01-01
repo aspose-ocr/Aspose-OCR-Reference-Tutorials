@@ -44,7 +44,7 @@ Al final tendrás un script autónomo que puedes ejecutar en cualquier archivo d
 
 Si estás usando una biblioteca OCR real como `pytesseract`, puedes sustituir `OcrEngine` por la clase correspondiente—todo lo demás permanece igual.
 
-![](how-to-run-ocr-example.png "ejemplo de cómo ejecutar OCR mostrando un formulario escaneado y el texto extraído")
+
 
 *Texto alternativo: cómo ejecutar OCR en un documento escaneado y ver el texto extraído.*
 

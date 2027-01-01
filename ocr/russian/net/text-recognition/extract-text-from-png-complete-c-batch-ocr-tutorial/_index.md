@@ -39,7 +39,7 @@ url: /ru/net/text-recognition/extract-text-from-png-complete-c-batch-ocr-tutoria
 
 Это всё. Если у вас уже есть всё перечисленное, вы готовы начинать.
 
-![пример извлечения текста из png](image.png "демонстрационный скриншот извлечения текста из png")
+
 
 *Image alt text: “extract text from png using C# batch OCR”*
 

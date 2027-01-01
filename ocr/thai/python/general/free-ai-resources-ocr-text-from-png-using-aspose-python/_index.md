@@ -39,7 +39,7 @@ url: /th/python/general/free-ai-resources-ocr-text-from-png-using-aspose-python/
 
 ---
 
-![ภาพแสดงแหล่งทรัพยากร AI ฟรีที่แสดงแล็ปท็อปกำลังประมวลผลภาพ PNG](/images/free-ai-resources.png "Free AI resources")
+
 
 ## แหล่งทรัพยากร AI ฟรี: การใช้ Aspose OCR Python
 

@@ -63,7 +63,7 @@ url: /ja/java/ocr-basics/how-to-perform-ocr-in-java-complete-guide-to-extract-te
 
 最後まで読むと、任意のプロジェクトにすぐに組み込んで実行できる、自己完結型の Java プログラムが手に入ります。
 
-![OCR 実行例](ocr-example.png "JavaでのOCR実行イラスト")
+
 
 ## ステップ 1 – OCR ライブラリのインストールとインポート (ocr in java)
 
@@ -230,6 +230,6 @@ for (File img : new File("batchFolder").listFiles()) {
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [画像からテキスト抽出 – Aspose.OCR for Java の OCR 基礎](/ocr/english/java/ocr-basics/)
-- [Aspose.OCR BufferedImage を使用した Java での画像からテキストへの変換](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [Aspose.OCR を使用した言語付き画像テキスト OCR の方法](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [画像からテキスト抽出 – Aspose.OCR for Java の OCR 基礎](/ocr/ja/java/ocr-basics/)
+- [Aspose.OCR BufferedImage を使用した Java での画像からテキストへの変換](/ocr/ja/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Aspose.OCR を使用した言語付き画像テキスト OCR の方法](/ocr/ja/java/ocr-operations/perform-ocr-language-selection/)

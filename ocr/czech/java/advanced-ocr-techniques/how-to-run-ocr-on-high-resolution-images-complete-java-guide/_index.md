@@ -37,7 +37,7 @@ V tomto tutoriálu projdeme načtení vysoce rozlišeného obrázku, zapnutí pa
 
 **Předpoklady:** Java 11+ (nebo jakýkoli aktuální JDK), OCR knihovna, která poskytuje `OcrEngine` (např. Tesseract‑Java nebo komerční SDK), a TIFF soubor, který chcete skenovat. Žádné další externí nástroje nejsou potřeba.
 
-![jak spustit OCR na vysoce rozlišeném TIFF obrázku](ocr-highres.png)
+
 
 *Alternativní text obrázku: jak spustit OCR na vysoce rozlišeném TIFF obrázku*
 

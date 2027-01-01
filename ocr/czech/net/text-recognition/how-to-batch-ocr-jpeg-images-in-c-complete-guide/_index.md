@@ -48,7 +48,7 @@ Na konci tohoto tutoriálu budete mít malou konzolovou aplikaci, která:
 
 Pokud vám něco z toho chybí, zastavte se teď a nainstalujte to; zbytek průvodce předpokládá, že je vše připravené.
 
-![Příklad hromadného OCR](/images/how-to-batch-ocr.png "diagram hromadného OCR")
+
 
 ## Krok 1: Instalace NuGet balíčku Aspose.OCR
 

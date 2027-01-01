@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Java OCRエンジンを使用して画像からテキストを認識します。画像からテキストを抽出する方法、OCR精度を向上させる方法、PNGファイルのOCR用に画像を前処理する方法を学びましょう。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -276,6 +276,6 @@ The following tutorials cover closely related topics that build on the technique
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加のAPI機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.OCRを使用した言語別画像テキストOCRの方法](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Aspose.OCR Detect Areas Modeで画像からテキストを抽出（Java）](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [image to text java: Aspose.OCRで画像をテキストに変換](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Aspose.OCRを使用した言語別画像テキストOCRの方法](/ocr/ja/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose.OCR Detect Areas Modeで画像からテキストを抽出（Java）](/ocr/ja/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [image to text java: Aspose.OCRで画像をテキストに変換](/ocr/ja/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

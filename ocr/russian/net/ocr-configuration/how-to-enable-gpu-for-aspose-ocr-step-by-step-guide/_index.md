@@ -121,7 +121,7 @@ var ocrEngine = new OcrEngine
 
 ### Визуальный обзор  
 
-![Диаграмма, показывающая, как OCR‑движок передаёт работу GPU, когда включено “how to enable gpu”](/images/enable-gpu-diagram.png){: .center .responsive alt="how to enable gpu"}
+
 
 [Диаграмма, показывающая, как OCR‑движок передаёт работу GPU, когда включено “how to enable gpu”](/images/enable-gpu-diagram.png)
 

@@ -37,7 +37,7 @@ url: /ja/python/general/free-ai-resources-ocr-text-from-png-using-aspose-python/
 
 ---
 
-![無料AIリソースのイラスト（PNG 画像を処理するラップトップ）](/images/free-ai-resources.png "無料AIリソース")
+
 
 ## 無料AIリソース: Aspose OCR Python の使用
 

@@ -36,7 +36,7 @@ url: /zh/net/ocr-configuration/how-to-disable-ocr-in-c-offline-aspose-ocr-guide/
 
 如果缺少语言包，请一次性从 Aspose 门户下载并解压到类似 `AsposeOCRResources` 的文件夹中。关闭自动下载功能后将不再进行任何下载。
 
-![如何离线禁用 OCR](/images/how-to-disable-ocr.png "如何离线禁用 OCR 插图")
+
 
 ## 第一步 – 创建 OCR 引擎实例  
 

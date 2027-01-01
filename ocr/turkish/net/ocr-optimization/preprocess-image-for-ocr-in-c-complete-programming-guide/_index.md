@@ -307,7 +307,7 @@ Artık sisteminizin herhangi bir bölümü—web API, arka plan servisi veya mas
 
 ## Görsel Genel Bakış (Resim)
 
-![OCR ön işleme boru hattını gösteren diyagram: giriş → binary threshold → denoise → OCR motoru → çıktı metni](preprocess-ocr-pipeline.png "OCR ön işleme boru hattı")
+
 
 *Alt metin:* *OCR ön işleme boru hattı illüstrasyonu*
 
@@ -332,6 +332,6 @@ Yukarıdaki adımları izlerseniz, gürültülü veya düşük kontrastlı belge
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [AspOCR Nasıl Kullanılır: .NET için Görüntü OCR Filtrelerini Ön İşleme](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [.NET'te OCR Görüntü Tanıma İçin Eşik Değerini Ayarlama](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [.NET için Aspose.OCR Kullanarak Görüntüden Metin Çıkarma](/ocr/english/net/text-recognition/get-recognition-result/)
+- [AspOCR Nasıl Kullanılır: .NET için Görüntü OCR Filtrelerini Ön İşleme](/ocr/tr/net/ocr-optimization/preprocessing-filters-for-image/)
+- [.NET'te OCR Görüntü Tanıma İçin Eşik Değerini Ayarlama](/ocr/tr/net/ocr-settings/set-threshold-value/)
+- [.NET için Aspose.OCR Kullanarak Görüntüden Metin Çıkarma](/ocr/tr/net/text-recognition/get-recognition-result/)

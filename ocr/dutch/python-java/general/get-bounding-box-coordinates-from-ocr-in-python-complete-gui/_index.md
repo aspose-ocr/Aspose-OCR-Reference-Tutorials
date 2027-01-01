@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Haal de coördinaten van de begrenzingskader uit afbeeldingen met Python.
   Leer in enkele minuten hoe je tekst uit een afbeelding kunt extraheren met Python,
   Aspose OCR en JSON-parsing.
-draft: false
 keywords:
 - get bounding box coordinates
 - extract text from image python
@@ -316,5 +316,5 @@ def box_to_rect(box):
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/nl/net/text-recognition/get-result-as-json/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/nl/net/ocr-optimization/prepare-rectangles/)

@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-12-03
 description: 学习如何列出本地 AI 模型、获取模型存储路径，并在几个简单步骤中验证 AI 引擎已初始化。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -270,5 +270,5 @@ INFO:root:AI engine ready for inference.
 
 以下教程涵盖与本指南技术紧密相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在自己的项目中探索替代实现方案。
 
-- [列出缓存模型 – 如何查看缓存文件夹并显示缓存目录](/ocr/english/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
-- [如何在 Python 中删除文件 – 清除模型缓存教程](/ocr/english/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)
+- [列出缓存模型 – 如何查看缓存文件夹并显示缓存目录](/ocr/zh/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
+- [如何在 Python 中删除文件 – 清除模型缓存教程](/ocr/zh/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)

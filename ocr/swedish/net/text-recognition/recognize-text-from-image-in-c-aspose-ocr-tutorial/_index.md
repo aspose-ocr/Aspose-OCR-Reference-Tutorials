@@ -120,7 +120,7 @@ Hello World
 
 Om bilden är suddig kommer du märka att den råa texten innehåller konstiga tecken, medan den stavningskontrollerade raden vanligtvis läses mer naturligt.
 
-![Diagram showing the flow to recognize text from image using Aspose OCR](/images/ocr-flow.png "recognize text from image workflow")
+
 
 *Observera att alt‑texten innehåller huvudnyckelordet, vilket hjälper både sök‑crawlers och skärmläsare.*
 

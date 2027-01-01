@@ -49,7 +49,7 @@ Trong hướng dẫn này chúng ta sẽ đi qua toàn bộ quy trình: **tải 
 
 Nếu bạn đã có những thứ này, hãy lấy một tách cà phê và bắt đầu thôi.
 
-![Sơ đồ quy trình cho việc thực hiện OCR trên hình ảnh, trích xuất văn bản và tạo tệp EPUB](perform-ocr-on-image-workflow.png "quy trình thực hiện OCR trên hình ảnh")
+
 
 ## Bước 1: Tải hình ảnh để OCR
 

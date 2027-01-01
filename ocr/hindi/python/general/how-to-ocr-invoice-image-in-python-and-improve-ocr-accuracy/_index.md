@@ -228,5 +228,5 @@ Total Amount: $1,250.00
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का पता लगाने में मदद करती हैं।
 
-- [Aspose OCR के साथ Python में इमेज से टेक्स्ट कैसे पहचानें](/ocr/english/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/)
-- [Free AI Resources: OCR इंजन के साथ इमेज से टेक्स्ट कैसे निकालें](/ocr/english/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/)
+- [Aspose OCR के साथ Python में इमेज से टेक्स्ट कैसे पहचानें](/ocr/hi/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/)
+- Free AI Resources: OCR इंजन के साथ इमेज से टेक्स्ट कैसे निकालें

@@ -49,7 +49,7 @@ W tym samouczku przeprowadzimy Cię przez **python ocr example**, które **conve
 
 ---
 
-![Diagram przepływu wyodrębniania tekstu PDF OCR](extract-pdf-text-ocr.png "Diagram procesu extract pdf text OCR")
+
 
 *Alt text: Diagram ilustrujący przepływ extract pdf text OCR w Pythonie.*
 
@@ -211,5 +211,5 @@ Jeśli napotkasz problemy, sprawdź ponownie, czy PDF rzeczywiście zawiera obra
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Wyodrębnianie tekstu z obrazów – podstawy OCR z Aspose.OCR dla Javy](/ocr/english/java/ocr-basics/)
-- [Jak wykonać OCR tekstu obrazu z językiem przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Wyodrębnianie tekstu z obrazów – podstawy OCR z Aspose.OCR dla Javy](/ocr/pl/java/ocr-basics/)
+- [Jak wykonać OCR tekstu obrazu z językiem przy użyciu Aspose.OCR](/ocr/pl/java/ocr-operations/perform-ocr-language-selection/)

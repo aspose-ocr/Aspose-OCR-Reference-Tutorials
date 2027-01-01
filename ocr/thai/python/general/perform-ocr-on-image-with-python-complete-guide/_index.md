@@ -39,7 +39,7 @@ url: /th/python/general/perform-ocr-on-image-with-python-complete-guide/
 
 ไม่ต้องการการพึ่งพาระดับระบบเพิ่มเติม; Aspose OCR engine มีทุกอย่างที่คุณต้องการรวมอยู่แล้ว.
 
-![perform OCR on image example](image.png "Example of performing OCR on image with Aspose OCR and an LLM post‑processor")
+
 
 *Image alt text: “perform OCR on image – ผลลัพธ์ Aspose OCR ก่อนและหลังการทำความสะอาดด้วย AI”*
 

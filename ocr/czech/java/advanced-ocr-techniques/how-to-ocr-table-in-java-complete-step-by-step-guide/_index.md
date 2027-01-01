@@ -224,12 +224,12 @@ Jste připraveni na další výzvu? Zkuste exportovat výsledek OCR do CSV, pře
 
 Šťastné kódování a neváhejte vložit své otázky nebo úspěšné příběhy do komentářů níže! 
 
-![příklad ocr tabulky](ocr-table-diagram.png "příklad ocr tabulky")
+
 
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětlením, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak rozpoznat obdélníky stránky pro OCR rozpoznávání textu v Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-- [Extrahovat text z obrázku v Javě s Aspose.OCR Detekce oblastí](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Rozpoznat textový obrázek s Aspose OCR – kompletní Java OCR tutoriál](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Jak rozpoznat obdélníky stránky pro OCR rozpoznávání textu v Aspose.OCR](/ocr/cs/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [Extrahovat text z obrázku v Javě s Aspose.OCR Detekce oblastí](/ocr/cs/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Rozpoznat textový obrázek s Aspose OCR – kompletní Java OCR tutoriál](/ocr/cs/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

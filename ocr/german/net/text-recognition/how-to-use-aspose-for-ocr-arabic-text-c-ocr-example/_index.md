@@ -208,7 +208,7 @@ Aspose OCR kann auf einem aus einer PDF extrahierten Bitmap arbeiten. Konvertier
 
 ## Visuelle Hilfe
 
-![how to use aspose OCR example](/images/aspose-ocr-arabic.png "how to use aspose OCR example – C# code screenshot")
+
 
 Der Screenshot oben zeigt die Konsolenausgabe nach dem Ausführen des vollständigen Beispiels. Der Alt‑Text enthält das primäre Schlüsselwort und erfüllt die SEO‑Anforderungen.
 

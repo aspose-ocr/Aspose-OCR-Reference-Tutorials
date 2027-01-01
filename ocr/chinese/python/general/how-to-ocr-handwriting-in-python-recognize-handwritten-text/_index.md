@@ -117,7 +117,7 @@ Meeting notes:
 - Review budget next week
 ```
 
-![how to ocr handwriting example output](handwriting_ocr_result.png)
+
 
 *图片说明：how to ocr handwriting example output，展示了从手写笔记中识别出的文本。*
 
@@ -216,6 +216,6 @@ if __name__ == "__main__":
 
 以下教程与本指南紧密相关，涵盖了进一步的 API 功能和替代实现思路，每篇都提供完整可运行的代码示例和逐步解释，帮助你在项目中灵活运用。
 
-- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/zh/java/ocr-basics/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/zh/java/ocr-operations/perform-ocr-language-selection/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/zh/net/ocr-optimization/prepare-rectangles/)

@@ -232,6 +232,6 @@ else
 
 ## Что изучать дальше?
 
-- [Как использовать Aspose для распознавания изображения из потока в OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Как использовать Aspose OCR для получения результата в формате JSON в распознавании изображений](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Извлечение текста из изображения C# с выбором языка с помощью Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Как использовать Aspose для распознавания изображения из потока в OCR Image Recognition](/ocr/ru/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Как использовать Aspose OCR для получения результата в формате JSON в распознавании изображений](/ocr/ru/net/text-recognition/get-result-as-json/)
+- [Извлечение текста из изображения C# с выбором языка с помощью Aspose.OCR](/ocr/ru/net/ocr-configuration/ocr-operation-with-language-selection/)

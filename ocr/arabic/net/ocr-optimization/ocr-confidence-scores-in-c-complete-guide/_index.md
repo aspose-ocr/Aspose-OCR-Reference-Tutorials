@@ -249,6 +249,6 @@ foreach (var file in System.IO.Directory.GetFiles(folder, "*.jpg"))
 
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
-- [استخراج نص الصورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [كيفية الحصول على خيارات أحرف OCR للأحرف المعترف بها في التعرف على الصور](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [كيفية استخدام Aspose OCR للحصول على نتيجة JSON في التعرف على الصور](/ocr/english/net/text-recognition/get-result-as-json/)
+- [استخراج نص الصورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/ar/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [كيفية الحصول على خيارات أحرف OCR للأحرف المعترف بها في التعرف على الصور](/ocr/ar/net/text-recognition/get-choices-for-recognized-characters/)
+- [كيفية استخدام Aspose OCR للحصول على نتيجة JSON في التعرف على الصور](/ocr/ar/net/text-recognition/get-result-as-json/)

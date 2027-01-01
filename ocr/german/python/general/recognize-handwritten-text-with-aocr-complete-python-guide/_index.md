@@ -264,6 +264,6 @@ Hast du weitere Fragen oder möchtest deine Ergebnisse teilen? Hinterlasse einen
 
 ## Was solltest du als Nächstes lernen?
 
-- [Text aus Bild mit Aspose OCR extrahieren – Schritt‑für‑Schritt‑Anleitung](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Wie man Text aus Bild extrahiert, indem man Rechtecke im OCR vorbereitet](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Text aus Bild Java mit Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Text aus Bild mit Aspose OCR extrahieren – Schritt‑für‑Schritt‑Anleitung](/ocr/de/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Wie man Text aus Bild extrahiert, indem man Rechtecke im OCR vorbereitet](/ocr/de/net/ocr-optimization/prepare-rectangles/)
+- [Text aus Bild Java mit Aspose.OCR Detect Areas Mode](/ocr/de/java/ocr-operations/perform-ocr-detect-areas-mode/)

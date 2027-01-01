@@ -252,7 +252,7 @@ System.IO.File.WriteAllText("receipt.json", ocrResult.Json);
 
 ## Visual Summary
 
-![convert image to json example](convert-image-to-json.png "convert image to json example")
+
 
 *このスクリーンショットは、デモ実行後のコンソール出力として表示される JSON ペイロードを示しています。*
 

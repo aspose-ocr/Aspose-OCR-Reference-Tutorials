@@ -70,7 +70,7 @@ Ebben az útmutatóban a lényegre térünk: megtanulod, hogyan **recognize text
 
 **Előfeltételek** – egy friss JDK (8+), Maven vagy Gradle a függőségkezeléshez, valamint egy GPU‑val felszerelt gép a megfelelő illesztőprogramokkal. Egyéb könyvtárak nem szükségesek; az Aspose.OCR mindent tartalmaz, amire szükséged van.
 
-![A GPU gyorsított OCR oktató munkafolyamatának diagramja](image.png "GPU gyorsított OCR oktató munkafolyamat")
+
 
 ---
 
@@ -248,6 +248,6 @@ Ha elakadsz, hagyj egy megjegyzést alább, vagy nézd meg az Aspose.OCR Java do
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [szöveg felismerése képen az Aspose OCR-rel – Teljes Java OCR oktató](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Kép konvertálása szöveggé Java-ban az Aspose.OCR BufferedImage használatával](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [Hogyan OCR-zzük a képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [szöveg felismerése képen az Aspose OCR-rel – Teljes Java OCR oktató](/ocr/hu/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Kép konvertálása szöveggé Java-ban az Aspose.OCR BufferedImage használatával](/ocr/hu/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Hogyan OCR-zzük a képszöveget nyelvvel az Aspose.OCR használatával](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)

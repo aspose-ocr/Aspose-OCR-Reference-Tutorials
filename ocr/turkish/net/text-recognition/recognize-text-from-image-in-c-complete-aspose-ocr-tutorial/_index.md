@@ -217,6 +217,6 @@ Bir sonraki meydan okumaya hazır mısınız? Görüntüleri paralel olarak topl
 
 ---
 
-![görüntüden metin tanıma](/images/ocr-sample.png "görüntüden metin tanıma örneği")
+
 
 ---

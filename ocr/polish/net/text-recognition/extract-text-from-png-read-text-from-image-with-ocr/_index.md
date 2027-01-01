@@ -230,7 +230,7 @@ namespace ReceiptOcrDemo
 
 Zapisz, uruchom `dotnet run` i zobacz zawartość paragonu wypisaną w konsoli.
 
-![wyodrębnianie tekstu z przykładu png](receipt.png "wyodrębnianie tekstu z przykładu png")
+
 
 *Powyższy obraz przedstawia przykładowy plik PNG paragonu, który kod może przetworzyć.*
 

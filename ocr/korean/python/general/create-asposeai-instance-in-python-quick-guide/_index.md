@@ -258,6 +258,6 @@ SDK에 `ping` 메서드가 없으면 객체 표현이 출력될 것이며, 이�
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose OCR로 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/swedish/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Aspose.OCR을 사용해 언어별 이미지 텍스트 OCR 방법](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Java용 Aspose.OCR으로 PDF 문서 OCR하는 방법](/ocr/english/java/ocr-operations/recognize-pdf/)
+- [Aspose OCR로 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/ko/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Aspose.OCR을 사용해 언어별 이미지 텍스트 OCR 방법](/ocr/ko/java/ocr-operations/perform-ocr-language-selection/)
+- [Java용 Aspose.OCR으로 PDF 문서 OCR하는 방법](/ocr/ko/java/ocr-operations/recognize-pdf/)

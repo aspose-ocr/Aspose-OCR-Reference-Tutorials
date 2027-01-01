@@ -262,6 +262,6 @@ Van kérdésed más nyelvekkel, teljesítményhangolással vagy Spring Boot inte
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra építenek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy a saját projektjeidben is elsajátíthasd az API további funkcióit és alternatív megvalósítási megközelítéseket.
 
-- [Hogyan OCR‑eljünk képszöveget nyelvvel az Aspose.OCR‑rel](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Szöveg kinyerése képből Java‑val az Aspose.OCR Detect Areas Mode használatával](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Kép konvertálása szöveggé Java‑ban az Aspose.OCR BufferedImage‑vel](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Hogyan OCR‑eljünk képszöveget nyelvvel az Aspose.OCR‑rel](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)
+- [Szöveg kinyerése képből Java‑val az Aspose.OCR Detect Areas Mode használatával](/ocr/hu/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Kép konvertálása szöveggé Java‑ban az Aspose.OCR BufferedImage‑vel](/ocr/hu/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

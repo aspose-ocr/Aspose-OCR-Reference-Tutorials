@@ -35,7 +35,7 @@ url: /zh/net/ocr-configuration/how-to-set-license-in-aspose-ocr-complete-c-guide
 
 无需额外的第三方库；所有内容都包含在 Aspose 包内。
 
-![How to set license illustration](image.png "How to set license")
+
 
 ## 第 1 步：安装 Aspose.OCR NuGet 包
 

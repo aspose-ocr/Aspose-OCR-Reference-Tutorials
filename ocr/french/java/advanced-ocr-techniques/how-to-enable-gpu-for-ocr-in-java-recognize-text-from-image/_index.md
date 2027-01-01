@@ -93,7 +93,7 @@ Vous avez besoin d'une machine équipée d'un GPU, de la bibliothèque Aspose OC
 
 > **Astuce :** Sur les ordinateurs portables disposant à la fois d'un graphique intégré et d'un GPU dédié, forcez la JVM à utiliser le GPU dédié via le panneau de contrôle du pilote ; sinon la bibliothèque revient silencieusement au CPU.
 
-![how to enable gpu example](image.png "how to enable gpu example")
+
 [how to enable gpu example](image.png "how to enable gpu example")
 
 *Texte alternatif : exemple d'activation du GPU montrant un extrait de code Java.*

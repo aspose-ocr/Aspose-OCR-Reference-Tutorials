@@ -309,7 +309,7 @@ Java에서 **how to OCR image to text**를 처음부터 끝까지 구현하는 �
 
 ---
 
-![손글씨 이미지 OCR 예시](/images/ocr-handwritten-example.png "손글씨 메모 이미지 OCR")
+
 
 **마지막 업데이트:** 2026-09-28  
 **테스트 환경:** Aspose OCR for Java 24.11  

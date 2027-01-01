@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: تعلم كيفية سرد النماذج المخزنة مؤقتًا وعرض دليل التخزين المؤقت على جهازك
   بسرعة. يتضمن خطوات لعرض مجلد التخزين المؤقت وإدارة تخزين نماذج الذكاء الاصطناعي
   المحلية.
-draft: false
 keywords:
 - list cached models
 - show cache directory

@@ -98,7 +98,7 @@ url: /ru/net/ocr-configuration/how-to-set-aspose-license-in-c-complete-guide/
 
 > **Pro tip:** Откройте *Object Browser* или выполните `Assembly.GetExecutingAssembly().GetManifestResourceNames()` в небольшом консольном приложении, чтобы вывести список всех встроенных ресурсов. Это поможет избежать опечаток при дальнейшем **получении потока ресурса манифеста**.  
 > 
-> ![пример установки лицензии aspose в C#](path/to/image.png "пример установки лицензии aspose в C#")
+> 
 
 ## Как загрузить встроенную лицензию во время выполнения
 

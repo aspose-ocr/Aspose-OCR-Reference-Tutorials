@@ -211,5 +211,5 @@ Als Nächstes erkunden Sie verwandte Themen wie die Bildvorverarbeitung mit **As
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man OCR auf einem Bild mit Aspose OCR und KI‑Post‑Processor in Python durchführt](/ocr/english/python/general/how-to-perform-ocr-on-image-using-aspose-ocr-and-ai-post-pro/)
-- [Wie man die Sprache in Aspose OCR mit Python festlegt – Vollständige Anleitung](/ocr/english/python-java/general/how-to-set-language-in-aspose-ocr-with-python-full-guide/)
+- [Wie man OCR auf einem Bild mit Aspose OCR und KI‑Post‑Processor in Python durchführt](/ocr/de/python/general/how-to-perform-ocr-on-image-using-aspose-ocr-and-ai-post-pro/)
+- [Wie man die Sprache in Aspose OCR mit Python festlegt – Vollständige Anleitung](/ocr/de/python-java/general/how-to-set-language-in-aspose-ocr-with-python-full-guide/)

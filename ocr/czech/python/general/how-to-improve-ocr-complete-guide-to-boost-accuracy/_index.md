@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-15
 description: Jak rychle zlepšit výsledky OCR. Naučte se extrahovat text z obrázku,
   opravovat chyby OCR a zvyšovat přesnost OCR pomocí jednoduchého postprocesoru v
   Pythonu.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -65,7 +65,7 @@ V tomto tutoriálu projdeme praktickým pracovním postupem, který **extrahuje 
 
 **Požadavky** – potřebujete Python 3.8+, OCR knihovnu jako `pytesseract` a balíček pro kontrolu pravopisu jako `pyspellchecker`. Pokud je máte, pojďme začít.
 
-![OCR workflow diagram showing raw text, spell‑checker, and final output](/images/ocr-workflow.png){.center width=600px alt="Diagram zobrazující pracovní postup OCR s post‑processingem pro opravu chyb"}
+
 
 ## Krok 1: Spustit OCR na obrázku a extrahovat text
 
@@ -307,5 +307,5 @@ Probrali jsme kompletní, end‑to‑end recept na **jak zlepšit OCR** výsledk
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich vlastních projektech.
 
-- [Extrahovat text z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
-- [Zlepšit přesnost OCR – režim detekce oblastí v OCR](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)
+- [Extrahovat text z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/cs/net/ocr-optimization/)
+- [Zlepšit přesnost OCR – režim detekce oblastí v OCR](/ocr/cs/net/text-recognition/ocr-detect-areas-mode/)

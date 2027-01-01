@@ -204,4 +204,4 @@ Klaar voor de volgende uitdaging? Probeer meerdere afbeeldingen te koppelen om e
 
 Heb je vragen over een specifiek bestandstype of heb je hulp nodig bij het afstemmen van de `ContrastBoost`‑waarde? Laat een reactie achter hieronder of ga naar de Aspose‑forums. Veel plezier met coderen, en moge je OCR altijd perfect zijn!  
 
-![Diagram dat de originele scheve afbeelding links toont en het rechtgezette, opgeschoonde resultaat rechts](deskew-diagram.png "Diagram dat de originele scheve afbeelding en het rechtgezette resultaat toont – voorbeeld hoe een afbeelding rechtzetten")
+

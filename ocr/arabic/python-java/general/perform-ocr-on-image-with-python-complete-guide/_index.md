@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: قم بتنفيذ التعرف الضوئي على الأحرف (OCR) على صورة في بايثون بسرعة. تعلم
   كيفية تحميل الصورة للتعرف الضوئي على الأحرف، استخراج النص من نموذج ممسوح ضوئياً،
   واستخدام OCR للتعرف على الصورة في بايثون.
-draft: false
 keywords:
 - perform OCR on image
 - load image for OCR
@@ -189,11 +189,11 @@ if __name__ == "__main__":
 
 جرّب السكريبت، عدّل العتبات، وشاهد مستنداتك تصبح قابلة للبحث في دقائق. هل لديك أسئلة أو نموذج صعب لا يتعاون؟ اترك تعليقًا أدناه، ولنحل المشكلة معًا. برمجة سعيدة! 
 
-![مثال على إجراء OCR على الصورة](example.png "إجراء OCR على الصورة")
+
 
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية استخدام AspOCR: تصفية معالجة الصورة OCR لـ .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [استخراج نص الصورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [كيفية استخدام AspOCR: تصفية معالجة الصورة OCR لـ .NET](/ocr/ar/net/ocr-optimization/preprocessing-filters-for-image/)
+- [استخراج نص الصورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/ar/net/ocr-configuration/ocr-operation-with-language-selection/)

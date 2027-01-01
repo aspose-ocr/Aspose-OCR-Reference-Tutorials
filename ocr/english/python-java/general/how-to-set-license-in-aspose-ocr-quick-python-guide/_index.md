@@ -160,7 +160,7 @@ Pro tip: wrap the `set_license` call in its own `try/except` block if you want t
 
 ## Visual Summary
 
-![how to set license in Aspose OCR example](/images/aspose-ocr-license.png "how to set license in Aspose OCR example")
+
 
 *The screenshot shows the script outputting “License OK” after a successful activation.*
 

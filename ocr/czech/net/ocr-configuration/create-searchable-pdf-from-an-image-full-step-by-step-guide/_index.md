@@ -74,7 +74,7 @@ V tomto tutoriálu projdeme přesně kroky k **convert image to PDF**, spustíme
 
 ---
 
-![Příklad vytvoření prohledávatelného PDF zobrazující obrázek faktury převedený na PDF s vrstvou skrytého textu](/images/create-searchable-pdf.png)
+
 
 ## Krok 1: Inicializace OCR engine – **how to ocr image**
 
@@ -230,6 +230,6 @@ Jste připraveni na další výzvu? Zkuste přidat vodoznaky, sloučit více pro
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [Jak OCR PDF v .NET s Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Převod obrázků na PDF C# – Uložit více stránek OCR výsledek](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [Jak OCR obrázek – Proveďte OCR na obrázku v rozpoznávání obrázků OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Jak OCR PDF v .NET s Aspose.OCR](/ocr/cs/net/text-recognition/recognize-pdf/)
+- [Převod obrázků na PDF C# – Uložit více stránek OCR výsledek](/ocr/cs/net/ocr-optimization/save-multipage-result-as-document/)
+- [Jak OCR obrázek – Proveďte OCR na obrázku v rozpoznávání obrázků OCR](/ocr/cs/net/image-and-drawing-recognition/perform-ocr-on-image/)

@@ -144,7 +144,7 @@ public class ThaiOcrDemo {
 }
 ```
 
-![画像のOCR実行例](image.png "画像のOCR実行例 – PNG からタイ語テキストを抽出する Java コード")
+
 
 ## 手順 5: よくあるバリエーションとエッジケース
 

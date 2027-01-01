@@ -214,7 +214,7 @@ Aspose OCR arbeitet mit Image‑Streams, daher müssen Sie jede PDF‑Seite zuer
 
 ## Visuelle Zusammenfassung
 
-![how to enable gpu for Java OCR engine](/images/gpu-ocr.png "Diagram showing GPU‑accelerated OCR pipeline")
+
 
 *Das Diagramm zeigt den Ablauf von Bild‑Laden → GPU‑aktiviertes OCR → Textextraktion.*
 

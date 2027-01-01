@@ -132,7 +132,7 @@ Thank you for your business!
 
 Çıktı bozuk görünüyorsa, orijinal görüntüyü tekrar kontrol edin—aşırı bulanıklık ya da aşırı karanlık ek ön işleme (ör. SharpenFilter) gerektirebilir.
 
-![görüntüyü eğik (deskew) nasıl düzeltebilirsiniz örnek](images/deskewed_example.png "görüntüyü eğik (deskew) nasıl düzeltebilirsiniz – işleme öncesi ve sonrası")
+
 
 *Yukarıdaki görsel, sol tarafta orijinal eğik taramayı, sağ tarafta ise düzeltilmiş, gürültüsü alınmış ve yüksek kontrastlı hâlini gösterir.*
 

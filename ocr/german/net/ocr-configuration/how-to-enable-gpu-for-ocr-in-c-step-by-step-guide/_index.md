@@ -195,4 +195,4 @@ Viel Spaß beim Coden und genießen Sie die zusätzliche Leistung, die GPU‑Bes
 
 ---
 
-![how to enable gpu illustration](gpu-ocr-diagram.png "how to enable gpu illustration")
+

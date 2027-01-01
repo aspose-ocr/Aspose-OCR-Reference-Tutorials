@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-03
 description: Python OCR tutoriál, který ukazuje, jak načíst PNG soubory obrázků, rozpoznat
   text z obrázku a využít bezplatné AI zdroje pro dávkové zpracování OCR.
-draft: false
 keywords:
 - python ocr tutorial
 - batch ocr processing

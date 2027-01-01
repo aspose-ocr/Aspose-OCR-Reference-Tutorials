@@ -238,6 +238,6 @@ John Doe
 
 ## 관련 튜토리얼
 
-- [이미지에서 텍스트 추출 – Aspose.OCR for Java OCR 기본](/ocr/english/java/ocr-basics/)
-- [Aspose.OCR Detect Areas 모드로 Java 이미지에서 텍스트 추출](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [이미지에서 텍스트 추출 – Aspose.OCR for Java OCR 기본](/ocr/ko/java/ocr-basics/)
+- [Aspose.OCR Detect Areas 모드로 Java 이미지에서 텍스트 추출](/ocr/ko/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/ko/java/ocr-operations/perform-ocr-language-selection/)

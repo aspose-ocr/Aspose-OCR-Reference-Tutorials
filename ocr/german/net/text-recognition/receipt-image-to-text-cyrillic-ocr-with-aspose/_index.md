@@ -114,7 +114,7 @@ OCR completed. Extracted text:
 
 Das ist das **Belegbild‑zu‑Text**‑Ergebnis, das Sie gesucht haben.
 
-![receipt image to text example](receipt-ocr-example.png "Example of a receipt image being converted to text")
+
 
 *Bild‑Alt‑Text: Belegbild‑zu‑Text‑Konvertierung, die kyrillische Zeichen zeigt, die von Aspose OCR extrahiert wurden.*
 

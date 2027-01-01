@@ -257,6 +257,6 @@ A: Aspose OCR은 깨끗한 300 DPI 스캔에서 95 % 이상의 정확도를 
 
 ## 다음에 배울 내용은?
 
-- [텍스트 이미지 추출 – Aspose.OCR for Java 기본 OCR](/ocr/english/java/ocr-basics/)
-- [Aspose.OCR 감지 영역 모드로 Java 이미지 텍스트 추출](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [텍스트 이미지 추출 – Aspose.OCR for Java 기본 OCR](/ocr/ko/java/ocr-basics/)
+- [Aspose.OCR 감지 영역 모드로 Java 이미지 텍스트 추출](/ocr/ko/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/ko/java/ocr-operations/perform-ocr-language-selection/)

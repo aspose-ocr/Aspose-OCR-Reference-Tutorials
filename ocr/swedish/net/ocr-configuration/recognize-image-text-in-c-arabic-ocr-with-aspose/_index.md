@@ -46,7 +46,7 @@ Vi kommer att täcka allt du kan fundera över: varför du bör ladda det arabis
 
 Inga andra tredjepartsverktyg krävs; Aspose hanterar allt från bilddekodning till hantering av språkmodeller.
 
-![exempel på att känna igen bildtext](/images/recognize-image-text-arabic-receipt.png "Diagram som visar igenkänning av bildtext från ett arabiskt kvitto")
+
 
 ## Steg 1: Ställ in projektet och installera Aspose OCR
 

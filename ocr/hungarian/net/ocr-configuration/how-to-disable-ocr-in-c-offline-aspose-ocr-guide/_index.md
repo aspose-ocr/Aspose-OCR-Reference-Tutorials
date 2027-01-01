@@ -40,7 +40,7 @@ Végigvezetünk egy teljes, azonnal futtatható példán, amely minden lépést 
 
 Ha hiányoznak a nyelvi csomagok, szerezd be őket egyszer az Aspose portálról, csomagold ki egy `AsposeOCRResources` nevű mappába, és már készen is vagy. Az automatikus letöltés letiltása után további letöltések nem fognak megtörténni.
 
-![Hogyan tiltsuk le az OCR-t offline](/images/how-to-disable-ocr.png "hogyan tiltsuk le az OCR illusztrációja")
+
 
 ## 1. lépés – Az OCR motor példányosítása  
 

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Tiền xử lý hình ảnh cho OCR nhằm cải thiện đáng kể độ chính xác của OCR
   bằng cách sử dụng Aspose OCR Java. Thực hiện theo hướng dẫn chi tiết từng bước.
-draft: false
 keywords:
 - preprocess image for OCR
 - improve OCR accuracy with preprocessing
@@ -167,7 +167,7 @@ Nếu vẫn còn ký tự lạ, hãy kiểm tra lại thứ tự các bộ lọc
 
 Dưới đây là sơ đồ mô tả cách ảnh chảy qua từng bộ lọc. Nó có thể giúp bạn giải thích quy trình cho đồng nghiệp hoặc nhúng vào tài liệu.
 
-![preprocess image for OCR pipeline diagram](pipeline.png "Diagram showing AutoDeskew → DenoiseMedian → ContrastStretch stages for preprocess image for OCR")
+
 
 *Alt text:* *Sơ đồ tiền xử lý hình ảnh cho OCR minh hoạ ba bộ lọc được áp dụng trước khi nhận dạng.*
 
@@ -227,6 +227,6 @@ Lưu lại dưới tên `PreprocessDemo.java`, thêm JAR Aspose OCR vào classpa
 
 ## Bạn nên học gì tiếp theo?
 
-- [Cách OCR Văn bản Hình ảnh với Ngôn ngữ Sử dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Trích xuất Văn bản từ Hình ảnh Java với Aspose.OCR Chế độ Phát hiện Khu vực](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Cách tính góc nghiêng java bằng Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
+- [Cách OCR Văn bản Hình ảnh với Ngôn ngữ Sử dụng Aspose.OCR](/ocr/vi/java/ocr-operations/perform-ocr-language-selection/)
+- [Trích xuất Văn bản từ Hình ảnh Java với Aspose.OCR Chế độ Phát hiện Khu vực](/ocr/vi/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Cách tính góc nghiêng java bằng Aspose.OCR](/ocr/vi/java/ocr-basics/calculate-skew-angle/)

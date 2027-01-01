@@ -243,4 +243,4 @@ Aspose.OCR สามารถประมวลผลแต่ละหน้า
 
 มีคำถามหรือพบกรณีขอบแปลกๆ? แสดงความคิดเห็นด้านล่าง; ฉันยินดีช่วยคุณปรับแต่ง workflow. โค้ดดิ้งให้สนุก, และขอให้ OCR ของคุณใสเหมือนคริสตัล!
 
-![Diagram showing the OCR preprocessing pipeline – extract text from image after noise reduction, adaptive threshold, and deskew](extract-text-from-image-ocr-pipeline.png)
+

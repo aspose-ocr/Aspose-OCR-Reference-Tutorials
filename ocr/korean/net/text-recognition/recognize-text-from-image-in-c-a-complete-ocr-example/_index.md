@@ -58,7 +58,7 @@ url: /ko/net/text-recognition/recognize-text-from-image-in-c-a-complete-ocr-exam
 
 ---
 
-![Aspose OCR을 사용한 이미지 텍스트 인식 워크플로우를 나타내는 다이어그램](/images/ocr-workflow.png "이미지 텍스트 인식 워크플로우 다이어그램")
+
 
 ## Step 1: Install Aspose.OCR NuGet Package
 
@@ -207,6 +207,6 @@ A: 먼저 PDF 페이지를 이미지로 변환(e.g., Aspose.PDF 사용)한 뒤 �
 
 다음 튜토리얼들은 이번 가이드에서 다룬 기술을 확장하여 더 다양한 API 기능을 마스터하고, 프로젝트에 적용할 수 있는 대체 구현 방법을 제공합니다.
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/ko/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [recognize text image with Aspose OCR for multiple languages](/ocr/ko/net/ocr-settings/working-with-different-languages/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/ko/net/text-recognition/get-recognition-result/)

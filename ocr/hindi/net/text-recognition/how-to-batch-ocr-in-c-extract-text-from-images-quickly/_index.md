@@ -38,7 +38,7 @@ url: /hi/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-images-qui
 
 कोई बाहरी सर्विस नहीं, कोई छिपी हुई कॉन्फ़िग फ़ाइल नहीं—सिर्फ शुद्ध C# कोड जिसे आप आज ही कंपाइल और रन कर सकते हैं।
 
-![बैच OCR प्रोसेसिंग फ्लो को दर्शाने वाला आरेख](/images/how-to-batch-ocr-flow.png "बैच OCR फ्लो आरेख")
+
 
 ## चरण 1: Aspose.OCR स्थापित करें और प्रोजेक्ट सेट‑अप करें
 

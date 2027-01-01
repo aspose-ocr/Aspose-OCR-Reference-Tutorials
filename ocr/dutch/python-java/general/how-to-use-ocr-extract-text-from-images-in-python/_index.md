@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Hoe OCR te gebruiken om tekst uit afbeeldingen te extraheren – een snelle
   gids voor het herkennen van tekst uit PNG‑bestanden en het laden van afbeeldingen
   voor OCR.
-draft: false
 keywords:
 - how to use OCR
 - extract text from image

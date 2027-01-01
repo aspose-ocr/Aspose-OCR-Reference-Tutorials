@@ -188,6 +188,6 @@ Estas extensiones se basan en los mismos conceptos centrales cubiertos en esta g
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Ejemplo de OCR en Java – Cargar imagen y reconocer texto con Aspose](/ocr/english/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/)
-- [OCR de imágenes por lotes en Java – Extraer texto de archivos PNG rápidamente](/ocr/english/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-- [Extraer texto de imagen java usando Aspose OCR – guía](/ocr/english/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)
+- [Ejemplo de OCR en Java – Cargar imagen y reconocer texto con Aspose](/ocr/es/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/)
+- [OCR de imágenes por lotes en Java – Extraer texto de archivos PNG rápidamente](/ocr/es/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
+- [Extraer texto de imagen java usando Aspose OCR – guía](/ocr/es/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)

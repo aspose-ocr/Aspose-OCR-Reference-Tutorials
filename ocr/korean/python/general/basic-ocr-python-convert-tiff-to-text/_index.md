@@ -82,7 +82,7 @@ Date: 2024-07-15
 
 문자 앞에 있는 *zeroes*를 보셨나요? 이는 나중에 정리할 전형적인 OCR 아티팩트입니다.
 
-![basic ocr python 워크플로우](/images/ocr-workflow.png "basic ocr python 워크플로우 다이어그램")
+
 
 ---
 

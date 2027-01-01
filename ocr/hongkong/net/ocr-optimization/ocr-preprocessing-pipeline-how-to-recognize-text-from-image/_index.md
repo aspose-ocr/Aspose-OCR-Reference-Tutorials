@@ -210,4 +210,4 @@ class PreprocessExample
 
 祝程式開發順利，願你的 OCR 結果永遠精準！🚀
 
-![ocr 前處理流程圖示，顯示步驟：載入影像 → 智慧校正 → 降噪 → OCR → 輸出文字](ocr-preprocessing-pipeline.png "ocr 前處理流程圖示")
+

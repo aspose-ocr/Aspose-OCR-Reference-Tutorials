@@ -186,4 +186,4 @@ Sekarang Anda dapat **convert image to PDF**, **recognize text from image**, dan
 
 Ada pertanyaan tentang kasus khusus, lisensi, atau penyetelan performa? Tinggalkan komentar di bawah, dan selamat coding! 
 
-![Diagram yang menggambarkan alur OCR – create searchable pdf](/images/ocr-pipeline.png "Diagram PDF yang dapat dicari")
+

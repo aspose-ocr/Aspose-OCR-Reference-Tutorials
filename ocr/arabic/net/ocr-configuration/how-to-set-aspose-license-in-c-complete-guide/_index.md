@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-08
 description: تعلم كيفية تعيين رخصة Aspose في C# عن طريق تضمين ملف .lic واسترجاع manifest
   resource stream، مما يتيح محرك OCR مرخص بالكامل.
-draft: false
 keywords:
 - set aspose license c#
 - c# read embedded resource
@@ -91,7 +91,7 @@ url: /ar/net/ocr-configuration/how-to-set-aspose-license-in-c-complete-guide/
 
 > **نصيحة احترافية:** افتح *Object Browser* أو نفّذ `Assembly.GetExecutingAssembly().GetManifestResourceNames()` في تطبيق وحدة تحكم سريع لتسرد جميع الموارد المضمنة. يساعدك ذلك على تجنب الأخطاء المطبعية عندما تقوم لاحقًا **باسترجاع تدفق مورد البيان**.  
 > 
-> ![مثال على كيفية تعيين رخصة Aspose في C#](path/to/image.png "مثال على كيفية تعيين رخصة Aspose في C#")
+> 
 
 ## كيفية تحميل الرخصة المضمنة أثناء التشغيل
 لتفعيل الرخصة، اقرأ تدفق المورد المضمن ومرره مباشرة إلى فئة `License` الخاصة بـ Aspose. هذا يتجنب كتابة الملف إلى القرص ويعمل عبر جميع أطر .NET.

@@ -214,7 +214,7 @@ These tweaks let you fine‑tune the balance between speed and memory consumptio
 
 ## Visual Overview
 
-![How to load model from hugging face diagram](image.png)
+
 
 *Alt text:* Diagram illustrating **how to load model from Hugging Face** using Aspose AI and where the GPU layers are applied.
 
@@ -249,6 +249,6 @@ Give it a spin,
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [How to Set Aspose OCR License and Verify It in Java](/ocr/english/java/ocr-basics/set-license/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [How to Set Aspose OCR License and Verify It in Java](/ocr/java/ocr-basics/set-license/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)

@@ -290,6 +290,6 @@ class Program
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose OCR AI ile Spell Check Processor Oluşturma – Tam Kılavuz](/ocr/english/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/)
-- [Aspose ile OCR Nasıl Çalıştırılır – Postprocessor Ekleme Tam Kılavuzu](/ocr/english/python/general/how-to-run-ocr-with-aspose-complete-guide-to-adding-a-postpr/)
-- [Aspose AI ile OCR Nasıl Çalıştırılır – Adım Adım Kılavuz](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
+- Aspose OCR AI ile Spell Check Processor Oluşturma – Tam Kılavuz
+- [Aspose ile OCR Nasıl Çalıştırılır – Postprocessor Ekleme Tam Kılavuzu](/ocr/tr/python/general/how-to-run-ocr-with-aspose-complete-guide-to-adding-a-postpr/)
+- [Aspose AI ile OCR Nasıl Çalıştırılır – Adım Adım Kılavuz](/ocr/tr/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)

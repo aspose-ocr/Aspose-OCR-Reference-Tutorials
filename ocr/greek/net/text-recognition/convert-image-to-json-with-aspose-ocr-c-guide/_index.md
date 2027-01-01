@@ -238,7 +238,7 @@ System.IO.File.WriteAllText("receipt.json", ocrResult.Json);
 
 ## Οπτική Σύνοψη
 
-![παράδειγμα μετατροπής εικόνας σε json](convert-image-to-json.png "παράδειγμα μετατροπής εικόνας σε json")
+
 
 *Το στιγμιότυπο δείχνει την έξοδο της κονσόλας του JSON payload μετά την εκτέλεση της επίδειξης.*
 

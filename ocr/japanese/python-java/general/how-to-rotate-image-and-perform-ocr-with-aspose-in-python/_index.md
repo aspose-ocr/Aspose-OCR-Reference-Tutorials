@@ -68,7 +68,7 @@ rotated_image = source_image.rotate_flip(RotateFlipType.ROTATE_90_CLOCKWISE)
 > **エッジケース:** 画像が 90°、180°、270° のどれで回転すべきか不明な場合は、`source_image.width` と `source_image.height` を比較するか、EXIF の向きタグを利用してください。Aspose の `rotate_flip` メソッドは `ROTATE_180` や `ROTATE_270_CLOCKWISE` もサポートしています。
 
 > **画像プレビュー（任意）:**  
-> ![画像回転の例](/assets/rotate-demo.png "画像を回転する – 回転前と回転後")
+> 
 
 ---
 

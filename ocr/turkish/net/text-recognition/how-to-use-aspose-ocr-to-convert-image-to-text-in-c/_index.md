@@ -233,4 +233,4 @@ Bir sonraki meydan okumaya hazır mısınız? Bu OCR çıktısını bir arama in
 
 Kodlamanın tadını çıkarın, ve görüntüleriniz her zaman kristal netliğinde olsun! 
 
-![Aspose OCR örneği nasıl kullanılır](/images/aspose-ocr-demo.png "Aspose OCR kullanımını gösteren konsol çıktısı ekran görüntüsü")
+

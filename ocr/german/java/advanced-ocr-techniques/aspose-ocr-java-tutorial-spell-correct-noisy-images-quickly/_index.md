@@ -191,12 +191,12 @@ Wir haben gerade ein **aspose ocr java tutorial** abgeschlossen, das Sie durch d
 
 Probieren Sie den Code aus, experimentieren Sie mit verschiedenen Bildern und lassen Sie die Rechtschreibkorrektur‑Engine Sie überraschen. Haben Sie Fragen oder ein kniffliges Bild, das nicht mitarbeiten will? Hinterlassen Sie unten einen Kommentar – happy coding!  
 
-![Screenshot of OCR output in console – aspose ocr java tutorial](/images/ocr-console-output.png "aspose ocr java tutorial output")
+
 
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Lizenz setzt und Aspose.OCR Lizenz in Java überprüft](/ocr/english/java/ocr-basics/set-license/)
-- [Text aus Bildern extrahieren – OCR‑Grundlagen mit Aspose.OCR für Java](/ocr/english/java/ocr-basics/)
-- [Text aus Bild in Java mit Aspose.OCR Detect Areas Mode extrahieren](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Wie man Lizenz setzt und Aspose.OCR Lizenz in Java überprüft](/ocr/de/java/ocr-basics/set-license/)
+- [Text aus Bildern extrahieren – OCR‑Grundlagen mit Aspose.OCR für Java](/ocr/de/java/ocr-basics/)
+- [Text aus Bild in Java mit Aspose.OCR Detect Areas Mode extrahieren](/ocr/de/java/ocr-operations/perform-ocr-detect-areas-mode/)

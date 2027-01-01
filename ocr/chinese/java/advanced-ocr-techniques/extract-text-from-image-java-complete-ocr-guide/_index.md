@@ -199,7 +199,7 @@ public class LanguageOcrExample {
 
 ---
 
-![从图像中提取文本 Java 示例](/images/ocr-sample.png "从图像中提取文本 Java 示例")  
+  
 [从图像中提取文本 Java 示例](/images/ocr-sample.png "从图像中提取文本 Java 示例")
 
 *祝编码愉快！如果遇到任何问题，欢迎在下方留言。*

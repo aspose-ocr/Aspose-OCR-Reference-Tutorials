@@ -185,7 +185,7 @@ In the beginning God created the heavens and the earth. Now the earth was formle
 
 Παρακάτω υπάρχει μια γρήγορη οπτική αναπαράσταση της ροής εργασίας. Το alt text είναι σκόπιμα φιλικό προς SEO.
 
-![διαγράφημα ροής ocr pdf που δείχνει την αρχικοποίηση του engine, τη ρύθμιση γλώσσας, τις επιλογές απόδοσης, την αναγνώριση και την εξαγωγή κειμένου](/images/ocr-workflow.png)
+
 
 *Το διάγραμμα δεν είναι απαραίτητο για την εκτέλεση του κώδικα, αλλά βοηθά τους οπτικούς μαθητές να καταλάβουν πού εντάσσεται κάθε βήμα.*
 
@@ -207,6 +207,6 @@ In the beginning God created the heavens and the earth. Now the earth was formle
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας projects.
 
-- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/el/java/ocr-operations/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/el/java/ocr-operations/perform-ocr-language-selection/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/el/net/text-recognition/recognize-pdf/)

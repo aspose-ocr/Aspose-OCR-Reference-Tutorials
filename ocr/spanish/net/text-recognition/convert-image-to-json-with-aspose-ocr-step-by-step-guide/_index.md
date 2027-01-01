@@ -44,7 +44,7 @@ En este tutorial recorreremos un ejemplo completo y listo‑para‑ejecutar en C
 
 ## Convert Image to JSON with Aspose OCR
 
-![convert image to json example](image.png "convert image to json example")
+
 
 A continuación tienes un **complete, self‑contained program** que hace todo, desde la creación del motor hasta la escritura del archivo. Cada bloque está anotado para que puedas ver *por qué* hacemos lo que hacemos.
 

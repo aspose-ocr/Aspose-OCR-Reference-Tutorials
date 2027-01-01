@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Как быстро исправить наклон изображения. Узнайте, как предобрабатывать
   изображение для OCR, корректировать вращение изображения и преобразовывать скан
   в текст с помощью Python.
-draft: false
 keywords:
 - how to deskew image
 - preprocess image for ocr
@@ -54,7 +54,7 @@ url: /ru/python-java/general/how-to-deskew-image-complete-guide-for-ocr-preproce
 
 Если всё это у вас есть, давайте начинать.
 
-![how to deskew image example](deskew_before_after.png){alt="как исправить наклон изображения – до и после коррекции"}
+
 
 ## Шаг 1: Настройка OCR‑движка – Как исправить наклон изображения с помощью Python
 
@@ -217,6 +217,6 @@ show_comparison(raw_image, preprocessed)
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом гайде. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/ru/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/ru/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/ru/net/image-and-drawing-recognition/perform-ocr-on-image/)

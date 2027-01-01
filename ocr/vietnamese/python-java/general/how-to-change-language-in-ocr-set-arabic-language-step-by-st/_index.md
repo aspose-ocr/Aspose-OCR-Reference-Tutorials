@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Cách thay đổi ngôn ngữ trong các công cụ OCR một cách nhanh chóng. Học
   cách thiết lập ngôn ngữ OCR tiếng Ả Rập (ar) bằng mã đơn giản và tránh các lỗi thường
   gặp.
-draft: false
 keywords:
 - how to change language
 - ocr language arabic
@@ -272,6 +272,6 @@ Bước tiếp theo? Hãy thử thêm hỗ trợ cho nhiều ngôn ngữ hơn, t
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách OCR Văn bản Hình ảnh với Ngôn ngữ Sử dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ sử dụng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Cách Trích xuất OCR – Cấu hình OCR](/ocr/english/net/ocr-configuration/)
+- [Cách OCR Văn bản Hình ảnh với Ngôn ngữ Sử dụng Aspose.OCR](/ocr/vi/java/ocr-operations/perform-ocr-language-selection/)
+- [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ sử dụng Aspose.OCR](/ocr/vi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Cách Trích xuất OCR – Cấu hình OCR](/ocr/vi/net/ocr-configuration/)

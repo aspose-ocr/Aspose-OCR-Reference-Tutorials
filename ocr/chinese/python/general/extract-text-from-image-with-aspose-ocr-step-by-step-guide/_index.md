@@ -192,7 +192,7 @@ A: 能。运行后处理器前调用 `ai_processor.set_custom_dictionary(["Invoi
 
 ---
 
-![从图像提取文本示例](extract_text_image.png "使用 Aspose OCR 从图像提取文本")
+
 
 ---
 

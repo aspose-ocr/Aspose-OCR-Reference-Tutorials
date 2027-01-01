@@ -210,6 +210,6 @@ python extract_pdf_ocr.py
 
 ---
 
-![PDF抽出例](images/ocr_flowchart.png){alt="PDF抽出ワークフローダイアグラム"}
+
 
 ---

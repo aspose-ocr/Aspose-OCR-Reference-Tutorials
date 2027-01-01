@@ -233,4 +233,4 @@ namespace AsposeOcrDemo
 
 Happy coding, और आपकी इमेजेस हमेशा क्रिस्टल क्लियर रहें! 
 
-![Aspose OCR का उपयोग करने का उदाहरण](/images/aspose-ocr-demo.png "Aspose OCR स्क्रीनशॉट जिसमें कंसोल आउटपुट दिखाया गया है")
+

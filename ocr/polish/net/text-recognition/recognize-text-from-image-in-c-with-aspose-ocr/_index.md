@@ -190,7 +190,7 @@ foreach (var path in images)
 
 Wszystkie te rozszerzenia wciąż opierają się na tym samym podstawowym schemacie: załaduj licencję, utwórz silnik, podaj obraz i odczytaj tekst.
 
-![Zrzut ekranu konsoli pokazujący rozpoznany tekst z obrazu](/images/ocr-result.png "zrzut ekranu wyniku rozpoznawania tekstu z obrazu")
+
 
 ## Zakończenie  
 

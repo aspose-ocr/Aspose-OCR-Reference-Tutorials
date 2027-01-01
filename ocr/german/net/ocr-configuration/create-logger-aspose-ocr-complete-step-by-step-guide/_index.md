@@ -277,6 +277,6 @@ Haben Sie Fragen zu Modellpfaden, Logger‑Integrationen oder Performance‑Opti
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Aspose OCR Tutorial – Optische Zeichenerkennung](/ocr/english/)
-- [Wie man Bildtext mit Sprache OCR‑t mit Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Bildtext in C# mit Sprachauswahl extrahieren mit Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose OCR Tutorial – Optische Zeichenerkennung](/ocr/de/)
+- [Wie man Bildtext mit Sprache OCR‑t mit Aspose.OCR](/ocr/de/java/ocr-operations/perform-ocr-language-selection/)
+- [Bildtext in C# mit Sprachauswahl extrahieren mit Aspose.OCR](/ocr/de/net/ocr-configuration/ocr-operation-with-language-selection/)

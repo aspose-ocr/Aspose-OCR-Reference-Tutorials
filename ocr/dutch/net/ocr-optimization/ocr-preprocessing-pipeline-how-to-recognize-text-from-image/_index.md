@@ -217,4 +217,4 @@ Veel programmeerplezier, en moge je OCR‑resultaten altijd accuraat zijn! 🚀
 
 ---
 
-![Diagram van een ocr preprocessing pipeline die stappen toont: afbeelding laden → slimme deskew → ruisreductie → OCR → tekst output](ocr-preprocessing-pipeline.png "ocr preprocessing pipeline diagram")
+

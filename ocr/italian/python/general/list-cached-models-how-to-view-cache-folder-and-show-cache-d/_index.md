@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: Impara come elencare i modelli nella cache e visualizzare rapidamente
   la directory della cache sul tuo computer. Include i passaggi per visualizzare la
   cartella della cache e gestire l'archiviazione locale dei modelli AI.
-draft: false
 keywords:
 - list cached models
 - show cache directory

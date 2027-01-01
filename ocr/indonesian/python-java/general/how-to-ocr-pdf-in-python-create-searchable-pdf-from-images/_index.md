@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Cara melakukan OCR pada PDF dan membuat file PDF yang dapat dicari dari
   gambar menggunakan Python. Pelajari cara menambahkan teks yang dapat dicari dan
   mengonversi gambar ke PDF/A dalam hitungan menit.
-draft: false
 keywords:
 - how to ocr pdf
 - create searchable pdf
@@ -277,6 +277,6 @@ Cobalah dengan faktur, kwitansi, atau kontrak pindai Anda sendiri. Jika Anda men
 
 Tutorial berikut mencakup topik‑topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara OCR PDF di .NET dengan Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Mengenali Teks PDF – Operasi OCR dengan Aspose.OCR untuk Java](/ocr/english/java/ocr-operations/)
-- [Mengonversi Gambar ke PDF C# – Simpan Hasil OCR Multi‑halaman](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
+- [Cara OCR PDF di .NET dengan Aspose.OCR](/ocr/id/net/text-recognition/recognize-pdf/)
+- [Mengenali Teks PDF – Operasi OCR dengan Aspose.OCR untuk Java](/ocr/id/java/ocr-operations/)
+- [Mengonversi Gambar ke PDF C# – Simpan Hasil OCR Multi‑halaman](/ocr/id/net/ocr-optimization/save-multipage-result-as-document/)

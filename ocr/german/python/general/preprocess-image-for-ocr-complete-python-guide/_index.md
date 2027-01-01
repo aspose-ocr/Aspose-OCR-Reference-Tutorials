@@ -181,7 +181,7 @@ Ein Ausschnitt der JSON könnte so aussehen:
 
 Unten sehen Sie ein Vorher‑Nachher‑Snapshot der Vorverarbeitungspipeline. Beachten Sie, wie der Kontrast ansteigt und das Rauschen verschwindet.
 
-![Preprocess image for OCR – original vs cleaned](/images/ocr_preprocess_example.png){: .align-center alt="preprocess image for OCR Beispiel"}
+
 
 *Wenn Sie neugierig sind:* Ersetzen Sie `ocrutil.preprocess` durch Ihre eigene OpenCV‑Routine und Sie folgen weiterhin derselben **preprocess image for OCR**‑Philosophie – Schwellenwert setzen, filtern und dann übergeben.
 
@@ -213,6 +213,6 @@ Viel Spaß beim Coden, und möge Ihr OCR‑Ergebnis stets klar sein!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Text aus Bild mit Aspose OCR extrahieren – Schritt‑für‑Schritt‑Anleitung](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Text aus Bild extrahieren – OCR‑Optimierung mit Aspose.OCR für .NET](/ocr/english/net/ocr-optimization/)
-- [Wie man den Schwellenwert in der OCR‑Bilderkennung festlegt](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Text aus Bild mit Aspose OCR extrahieren – Schritt‑für‑Schritt‑Anleitung](/ocr/de/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Text aus Bild extrahieren – OCR‑Optimierung mit Aspose.OCR für .NET](/ocr/de/net/ocr-optimization/)
+- [Wie man den Schwellenwert in der OCR‑Bilderkennung festlegt](/ocr/de/net/ocr-settings/set-threshold-value/)

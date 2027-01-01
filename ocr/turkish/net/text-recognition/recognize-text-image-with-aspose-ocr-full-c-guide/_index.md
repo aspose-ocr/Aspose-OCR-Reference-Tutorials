@@ -38,7 +38,7 @@ Hiç **metin görüntüsü tanıma** ihtiyacı duydunuz mu ama temiz sonuçlar v
 
 İyi haber? Aspose OCR ile sadece birkaç satır kod yazarak **metin görüntüsü tanıma** yapabilir, ardından anında **görüntüyü ePub’a dönüştürme**, **görüntüyü txt OCR** dosyasına kaydetme ve hatta **OCR Excel** tablolarını dışa aktarma işlemlerini gerçekleştirebilirsiniz. Hemen çalışan bir çözüme geçelim.
 
-![metin görüntüsü tanıma örneği](ocr_flow.png "metin görüntüsü tanıma örneği")
+
 
 ## Gerekenler
 
@@ -204,6 +204,6 @@ Deney yapmaktan çekinmeyin: farklı görüntü formatlarını deneyin, dil ayar
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/tr/net/text-recognition/get-recognition-result/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Convert Image to Text – Perform OCR on Image from URL](/ocr/tr/net/ocr-optimization/perform-ocr-on-image-from-url/)

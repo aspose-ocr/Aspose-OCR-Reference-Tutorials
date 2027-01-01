@@ -275,12 +275,12 @@ Aspose.OCR を使用した C# アプリケーションで **GPU OCR を有効化
 
 自由に試して、失敗しても構いません。その後このガイドに戻って復習してください。コーディングを楽しんで、OCR の実行がますます高速になることを願っています！ 
 
-![GPU OCR 有効化ワークフロー図](workflow.png "画像の読み込みからテキスト出力までの GPU OCR 有効化プロセスを示す図")
+
 
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法を応用した、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [画像からテキスト抽出 – Aspose.OCR for .NET による OCR 最適化](/ocr/english/net/ocr-optimization/)
-- [Aspose.OCR を使用した言語選択付き C# 画像テキスト抽出](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose.OCR .NET を使用した画像からのテキスト抽出](/ocr/english/net/image-and-drawing-recognition/)
+- [画像からテキスト抽出 – Aspose.OCR for .NET による OCR 最適化](/ocr/ja/net/ocr-optimization/)
+- [Aspose.OCR を使用した言語選択付き C# 画像テキスト抽出](/ocr/ja/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose.OCR .NET を使用した画像からのテキスト抽出](/ocr/ja/net/image-and-drawing-recognition/)

@@ -218,7 +218,7 @@ mvn compile exec:java -Dexec.mainClass=SpellCorrectExample
 
 ## Görsel Özet
 
-![Görüntü üzerinde OCR örneği](/images/ocr-example.png){alt="görüntü üzerinde OCR – imla düzeltme öncesi ve sonrası"}
+
 
 Ekran görüntüsü, solda gürültülü bir PNG ve sağda temiz, imla‑düzeltmeli çıktıyı gösteriyor.
 

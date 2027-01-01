@@ -42,7 +42,7 @@ A helyzet így van—a legtöbb fejlesztő szinkron könyvtárat használ, majd 
 
 ---
 
-![kép szövegének kinyerése munkafolyamat](workflow.png){: .align-center alt="kép szövegének kinyerése munkafolyamat"}
+
 
 ## Kép szövegének kinyerése – Aszinkron OCR áttekintés
 

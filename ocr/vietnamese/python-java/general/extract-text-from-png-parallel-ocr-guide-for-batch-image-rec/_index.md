@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Trích xuất văn bản từ PNG bằng Python và Aspose OCR. Tìm hiểu cách tải
   ảnh cho OCR, chạy OCR trên nhiều tệp và thực hiện OCR hàng loạt ảnh với nhận dạng
   ảnh song song.
-draft: false
 keywords:
 - extract text from png
 - ocr multiple files

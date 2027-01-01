@@ -62,7 +62,7 @@ Bu öğreticide, Aspose OCR for .NET kullanarak ham bir PNG'den doğrudan tam 
 
 Eğer bunlara sahipseniz, harika—hadi başlayalım.
 
-![Create searchable PDF example](image-create-searchable-pdf.png){alt="Aspose OCR kullanarak C#'ta aranabilir PDF oluşturma"}
+
 
 ## Aranabilir PDF Oluşturma – Adım‑Adım Genel Bakış
 
@@ -266,6 +266,6 @@ Deneyin, dil listesini ayarlayın ve PDF'lerinizin anında aranabilir hâle geld
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.OCR kullanarak dil seçimiyle C# görüntü metni çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose.OCR ile .NET'te PDF'yi OCR nasıl yaparız](/ocr/hindi/net/text-recognition/recognize-pdf/)
-- [.NET'te Aspose.OCR kullanarak PDF OCR nasıl yapılır](/ocr/hongkong/net/text-recognition/recognize-pdf/)
+- [Aspose.OCR kullanarak dil seçimiyle C# görüntü metni çıkarma](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose.OCR ile .NET'te PDF'yi OCR nasıl yaparız](/ocr/tr/net/text-recognition/recognize-pdf/)
+- [.NET'te Aspose.OCR kullanarak PDF OCR nasıl yapılır](/ocr/tr/net/text-recognition/recognize-pdf/)

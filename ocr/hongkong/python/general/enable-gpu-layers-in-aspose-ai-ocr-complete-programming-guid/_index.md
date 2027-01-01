@@ -235,5 +235,5 @@ print("AI‑enhanced OCR:", ai_result.text)
 
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [在影像中使用拼寫檢查提升 OCR 準確度](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
-- [提升 OCR 準確度 – 偵測區域模式](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
+- [在影像中使用拼寫檢查提升 OCR 準確度](/ocr/zh-hant/net/ocr-optimization/result-correction-with-spell-checking/)
+- [提升 OCR 準確度 – 偵測區域模式](/ocr/zh-hant/net/text-recognition/ocr-detect-areas-mode/)

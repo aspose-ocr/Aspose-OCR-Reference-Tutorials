@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Imprime JSON con formato legible en Python rápidamente y aprende cómo
   convertir JSON a dict o cargar una cadena JSON en Python para manipulación de datos.
   Tutorial paso a paso.
-draft: false
 keywords:
 - pretty print json python
 - convert json to dict
@@ -296,6 +296,6 @@ Verás el JSON con formato bonito, el tipo de diccionario, cada palabra con su c
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo usar Aspose OCR para obtener resultados JSON en reconocimiento de imágenes](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Cómo usar Aspose OCR para obtener resultados JSON en reconocimiento de imágenes](/ocr/spanish/net/text-recognition/get-result-as-json/)
-- [Cómo usar Aspose OCR para resultados JSON en reconocimiento de imágenes](/ocr/german/net/text-recognition/get-result-as-json/)
+- [Cómo usar Aspose OCR para obtener resultados JSON en reconocimiento de imágenes](/ocr/es/net/text-recognition/get-result-as-json/)
+- [Cómo usar Aspose OCR para obtener resultados JSON en reconocimiento de imágenes](/ocr/es/net/text-recognition/get-result-as-json/)
+- [Cómo usar Aspose OCR para resultados JSON en reconocimiento de imágenes](/ocr/es/net/text-recognition/get-result-as-json/)

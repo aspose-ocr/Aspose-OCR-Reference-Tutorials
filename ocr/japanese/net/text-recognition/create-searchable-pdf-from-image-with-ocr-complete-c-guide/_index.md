@@ -59,7 +59,7 @@ url: /ja/net/text-recognition/create-searchable-pdf-from-image-with-ocr-complete
 
 これらが揃っていれば、さあ始めましょう。
 
-![Create searchable PDF example](image-create-searchable-pdf.png){alt="Aspose OCR を使用して C# で検索可能な PDF を作成"}
+
 
 ## Create Searchable PDF – Step‑by‑Step Overview
 
@@ -261,6 +261,6 @@ Aspose OCR を使って画像から **create searchable PDF** を作成する�
 
 以下のチュートリアルは、本ガイドで示した手法に密接に関連するトピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、追加の API 機能をマスターしたり、独自プロジェクトで代替実装を検討したりするのに役立ちます。
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose.OCR के साथ .NET में PDF को OCR कैसे करें](/ocr/hindi/net/text-recognition/recognize-pdf/)
-- [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/ja/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose.OCR के साथ .NET में PDF को OCR कैसे करें](/ocr/ja/net/text-recognition/recognize-pdf/)
+- [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/ja/net/text-recognition/recognize-pdf/)

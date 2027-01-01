@@ -61,7 +61,7 @@ url: /ar/net/ocr-optimization/preprocess-image-for-ocr-complete-aspose-c-guide/
 
 لا تحتاج إلى خبرة سابقة مع Aspose؛ فقط خلفية أساسية في C# وVisual Studio (أو بيئة التطوير المفضلة لديك). لنبدأ.
 
-![مثال على معالجة الصورة للتعرف الضوئي على الأحرف](preprocess-ocr.png "معالجة الصورة للتعرف الضوئي على الأحرف")
+
 
 ## الخطوة 1: إعداد محرك Aspose.OCR – معالجة الصورة للتعرف الضوئي على الأحرف
 
@@ -217,6 +217,6 @@ class Program
 
 ## دروس ذات صلة
 
-- [معالجة صورة OCR باستخدام فلاتر Aspose.OCR لـ .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [استخراج النص من الصورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/english/net/ocr-optimization/)
-- [استخراج نص الصورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [معالجة صورة OCR باستخدام فلاتر Aspose.OCR لـ .NET](/ocr/ar/net/ocr-optimization/preprocessing-filters-for-image/)
+- [استخراج النص من الصورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/ar/net/ocr-optimization/)
+- [استخراج نص الصورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/ar/net/ocr-configuration/ocr-operation-with-language-selection/)

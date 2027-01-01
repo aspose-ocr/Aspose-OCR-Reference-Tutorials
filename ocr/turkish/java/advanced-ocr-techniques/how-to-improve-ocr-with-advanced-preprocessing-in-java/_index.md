@@ -200,6 +200,6 @@ Java'da **OCR'ı nasıl iyileştirirsiniz** sorusunun tam yanıtını, deskew, d
 
 OCR ipuçlarıyla ilgili daha fazla sorunuz varsa ya da bunu daha büyük bir uygulamaya entegre etmeniz gerekiyorsa, aşağıya yorum bırakın. Mutlu kodlamalar!  
 
-![OCR ön işleme nasıl iyileştirilir](/images/ocr-preprocess-example.png "ocr nasıl iyileştirilir")
+
 
 ---

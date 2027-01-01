@@ -73,7 +73,7 @@ Nem szükséges előzetes tapasztalat az Aspose‑szal — csak egy alap Jav
 
 ---
 
-![Diagram, amely bemutatja, hogyan lehet kötegelt OCR-t alkalmazni több képfájlra](/images/batch-ocr-diagram.png "hogyan kötegelt OCR")
+
 
 *Kép alternatív szöveg: hogyan kötegelt OCR diagram, amely több képfájlt mutat, amelyek együtt kerülnek feldolgozásra.*
 

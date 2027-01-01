@@ -174,6 +174,6 @@ public class Downloader {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικά θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να ορίσετε την άδεια Aspose OCR και να την επαληθεύσετε σε Java](/ocr/english/java/ocr-basics/set-license/)
-- [Πώς να διαβάσετε κείμενο από εικόνα σε Java χρησιμοποιώντας Aspose OCR – Πλήρης Οδηγός](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
-- [Πώς να ενεργοποιήσετε το OCR σε Java – Οδηγός βήμα‑βήμα](/ocr/english/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/)
+- [Πώς να ορίσετε την άδεια Aspose OCR και να την επαληθεύσετε σε Java](/ocr/el/java/ocr-basics/set-license/)
+- [Πώς να διαβάσετε κείμενο από εικόνα σε Java χρησιμοποιώντας Aspose OCR – Πλήρης Οδηγός](/ocr/el/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
+- [Πώς να ενεργοποιήσετε το OCR σε Java – Οδηγός βήμα‑βήμα](/ocr/el/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/)

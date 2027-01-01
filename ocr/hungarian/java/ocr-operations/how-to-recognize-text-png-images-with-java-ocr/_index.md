@@ -132,7 +132,7 @@ Hello World
 
 A program pontosan azt csinálja, amit az eredeti négylépéses kódrészlet leír, de hibakezelést, parancssori rugalmasságot és világos megjegyzéseket ad hozzá, amelyek magyarázzák a **convert image to text** folyamat minden szakaszát.
 
-![OCR pipeline recognizing text PNG](/images/ocr-pipeline.png "OCR pipeline that recognizes text PNG files")
+
 
 *Alt text:* *Diagram of a Java OCR pipeline that recognizes text PNG files.*
 
@@ -205,6 +205,6 @@ Ebben az útmutatóban megtanultad, hogyan **recognize text PNG** képeket haszn
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Tanuld meg, hogyan ismerj fel szöveget PNG képekből Java‑ban az Aspose OCR segítségével – Hatékony szövegkinyerés](/ocr/english/java/ocr-operations/how-to-recognize-text-from-png-images-using-aspose-ocr-in-ja/)
-- [Kötegelt kép OCR Java‑ban – Szöveg gyors kinyerése PNG fájlokból](/ocr/english/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-- [Szöveg kinyerése képből – PNG konvertálása szöveggé Java‑ban](/ocr/english/java/ocr-basics/extract-text-from-image-convert-png-to-text-in-java/)
+- [Tanuld meg, hogyan ismerj fel szöveget PNG képekből Java‑ban az Aspose OCR segítségével – Hatékony szövegkinyerés](/ocr/hu/java/ocr-operations/how-to-recognize-text-from-png-images-using-aspose-ocr-in-ja/)
+- [Kötegelt kép OCR Java‑ban – Szöveg gyors kinyerése PNG fájlokból](/ocr/hu/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
+- [Szöveg kinyerése képből – PNG konvertálása szöveggé Java‑ban](/ocr/hu/java/ocr-basics/extract-text-from-image-convert-png-to-text-in-java/)

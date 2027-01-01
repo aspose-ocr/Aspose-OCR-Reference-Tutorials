@@ -39,7 +39,7 @@ url: /ru/net/ocr-configuration/how-to-disable-ocr-in-c-offline-aspose-ocr-guide/
 
 Если у вас нет языковых пакетов, скачайте их один раз с портала Aspose, распакуйте в папку, например `AsposeOCRResources`, и всё готово. После отключения авто‑загрузки дальнейших загрузок не будет.
 
-![Как отключить OCR офлайн](/images/how-to-disable-ocr.png "иллюстрация как отключить OCR")
+
 
 ## Шаг 1 – Создание экземпляра OCR Engine  
 

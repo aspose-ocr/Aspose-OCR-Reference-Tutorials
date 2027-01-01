@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: 使用 Java OCR 引擎識別圖像中的文字。了解如何從圖像提取文字、提升 OCR 準確度，以及對 PNG 檔案進行 OCR 前的圖像預處理。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -215,6 +215,6 @@ try (Stream<Path> files = Files.list(dir)) {
 
 以下教學與本指南緊密相關，能進一步深化你所學的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [image to text java: Convert Image to Text with Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/zh-hant/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/zh-hant/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [image to text java: Convert Image to Text with Aspose.OCR](/ocr/zh-hant/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

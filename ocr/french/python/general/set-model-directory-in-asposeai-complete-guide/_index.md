@@ -247,6 +247,6 @@ N'hésitez pas à expérimenter, à casser des choses, puis à appliquer les con
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment définir la licence et vérifier la licence Aspose.OCR en Java](/ocr/english/java/ocr-basics/set-license/)
-- [Définir le nombre de threads pour améliorer la précision OCR en .NET](/ocr/english/net/ocr-settings/set-threads-count/)
-- [Comment définir la valeur de seuil dans la reconnaissance d'image OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Comment définir la licence et vérifier la licence Aspose.OCR en Java](/ocr/fr/java/ocr-basics/set-license/)
+- [Définir le nombre de threads pour améliorer la précision OCR en .NET](/ocr/fr/net/ocr-settings/set-threads-count/)
+- [Comment définir la valeur de seuil dans la reconnaissance d'image OCR](/ocr/fr/net/ocr-settings/set-threshold-value/)

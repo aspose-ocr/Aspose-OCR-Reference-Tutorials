@@ -212,4 +212,4 @@ Siap untuk langkah selanjutnya? Coba ganti PNG dengan kwitansi yang dipindai, ta
 
 Selamat coding, semoga OCR Anda selalu tepat! 
 
-![Ekstrak teks dari contoh png](/images/extract-text-from-png.png "ekstrak teks dari png – demo Aspose OCR")
+

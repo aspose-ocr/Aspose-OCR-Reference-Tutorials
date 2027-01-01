@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Como corrigir a inclinação de imagens rapidamente. Aprenda a pré-processar
   imagens para OCR, corrigir a rotação da imagem e converter digitalizações em texto
   com Python.
-draft: false
 keywords:
 - how to deskew image
 - preprocess image for ocr
@@ -54,7 +54,7 @@ Ao final deste guia você será capaz de:
 
 Se você tem tudo isso, vamos começar.
 
-![exemplo de como desinclinar imagem](deskew_before_after.png){alt="como desinclinar imagem – antes e depois da correção"}
+
 
 ## Etapa 1: Configurar o Motor OCR – Como Desinclinar Imagem Usando Python
 
@@ -217,6 +217,6 @@ Sinta‑se à vontade para deixar um comentário se encontrar algum obstáculo, 
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Como Usar AspOCR: Filtros de Pré‑processamento de Imagem para OCR em .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Extrair Texto de Imagem em C# com Seleção de Idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Como Fazer OCR em Imagem – Realizar OCR em Imagem no Reconhecimento de Imagem OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Como Usar AspOCR: Filtros de Pré‑processamento de Imagem para OCR em .NET](/ocr/pt/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Extrair Texto de Imagem em C# com Seleção de Idioma usando Aspose.OCR](/ocr/pt/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Como Fazer OCR em Imagem – Realizar OCR em Imagem no Reconhecimento de Imagem OCR](/ocr/pt/net/image-and-drawing-recognition/perform-ocr-on-image/)

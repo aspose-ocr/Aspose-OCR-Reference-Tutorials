@@ -278,12 +278,12 @@ Következő lépésként gondold át a bővítést:
 
 Nyugodtan kísérletezz, próbálj ki új dolgokat, majd térj vissza ehhez az útmutatóhoz egy gyors frissítésért. Boldog kódolást, és legyenek a OCR futásaid egyre gyorsabbak!
 
-![enable GPU OCR workflow diagram](workflow.png "Diagram illustrating the enable GPU OCR process from image loading to text output")
+
 
 ## Mit érdemes még megtanulni?
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Kép szövegének kinyerése – OCR optimalizálás Aspose.OCR for .NET használatával](/ocr/english/net/ocr-optimization/)
-- [Kép szövegének kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Kép szövegének kinyerése Aspose.OCR .NET használatával](/ocr/english/net/image-and-drawing-recognition/)
+- [Kép szövegének kinyerése – OCR optimalizálás Aspose.OCR for .NET használatával](/ocr/hu/net/ocr-optimization/)
+- [Kép szövegének kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Kép szövegének kinyerése Aspose.OCR .NET használatával](/ocr/hu/net/image-and-drawing-recognition/)

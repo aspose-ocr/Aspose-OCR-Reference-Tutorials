@@ -98,7 +98,7 @@ Das Einbetten eliminiert die Notwendigkeit, eine separate Lizenzdatei zu verteil
 
 > **Pro Tipp:** Öffnen Sie den *Object Browser* oder führen Sie `Assembly.GetExecutingAssembly().GetManifestResourceNames()` in einer schnellen Konsolen‑App aus, um alle eingebetteten Ressourcen aufzulisten. Das hilft Ihnen, Tippfehler zu vermeiden, wenn Sie später den **Manifest‑Ressourcen‑Stream abrufen**.  
 > 
-> ![Beispiel zum Setzen der Aspose-Lizenz in C#](path/to/image.png "Beispiel zum Setzen der Aspose-Lizenz in C#")
+> 
 
 ## Wie man die eingebettete Lizenz zur Laufzeit lädt
 

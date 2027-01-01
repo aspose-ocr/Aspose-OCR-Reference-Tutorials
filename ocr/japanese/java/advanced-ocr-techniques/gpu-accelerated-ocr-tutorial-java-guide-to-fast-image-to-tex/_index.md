@@ -66,7 +66,7 @@ Ever wondered how to **gpu accelerated ocr tutorial** your Java app so it reads 
 
 **Prerequisites** – 最近の JDK (8 以上)、依存関係管理のための Maven または Gradle、そして適切なドライバーがインストールされた GPU 対応マシンが必要です。他のライブラリは不要です；Aspose.OCR が必要なものはすべてバンドルしています。
 
-![gpu accelerated ocr tutorial ワークフローの図](image.png "gpu accelerated ocr tutorial workflow")
+
 
 ---
 
@@ -232,6 +232,6 @@ java -cp ".:path/to/aspose-ocr.jar" GpuOcrDemo
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Aspose OCR で画像テキストを認識 – 完全 Java OCR チュートリアル](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Aspose.OCR BufferedImage を使用した Java での画像からテキストへの変換](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [Aspose.OCR を使用した言語別画像テキスト OCR の方法](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR で画像テキストを認識 – 完全 Java OCR チュートリアル](/ocr/ja/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Aspose.OCR BufferedImage を使用した Java での画像からテキストへの変換](/ocr/ja/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Aspose.OCR を使用した言語別画像テキスト OCR の方法](/ocr/ja/java/ocr-operations/perform-ocr-language-selection/)

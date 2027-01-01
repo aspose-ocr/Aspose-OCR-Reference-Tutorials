@@ -107,7 +107,7 @@ Di balik layar, perpustakaan membuat lapisan teks tak terlihat yang selaras deng
 
 Jalankan program, lalu buka `french_invoice_searchable.pdf`. Coba cari kata yang Anda tahu ada di faktur (misalnya, “Total”). Jika sorotan muncul di tempat yang tepat, Anda telah berhasil **create searchable pdf**.  
 
-![Contoh PDF yang dapat dicari](example.png)<!-- alt text includes primary keyword -->
+<!-- alt text includes primary keyword -->
 
 ### Output yang diharapkan
 

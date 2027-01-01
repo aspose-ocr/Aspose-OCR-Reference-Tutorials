@@ -197,6 +197,6 @@ Searchable PDF generated without evaluation watermark.
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方式。
 
-- [如何在 .NET 中使用 Aspose.OCR 对 PDF 进行 OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [将图像转换为 PDF C# – 保存多页 OCR 结果](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [在 Aspose.OCR for Java 中识别 PDF 文档的 OCR](/ocr/english/java/ocr-operations/recognize-pdf/)
+- [如何在 .NET 中使用 Aspose.OCR 对 PDF 进行 OCR](/ocr/zh/net/text-recognition/recognize-pdf/)
+- [将图像转换为 PDF C# – 保存多页 OCR 结果](/ocr/zh/net/ocr-optimization/save-multipage-result-as-document/)
+- [在 Aspose.OCR for Java 中识别 PDF 文档的 OCR](/ocr/zh/java/ocr-operations/recognize-pdf/)

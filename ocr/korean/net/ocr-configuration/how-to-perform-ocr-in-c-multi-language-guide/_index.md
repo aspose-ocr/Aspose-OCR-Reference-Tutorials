@@ -228,4 +228,4 @@ Hindi: नमस्ते दुनिया! यह एक परीक्ष�
 
 행복한 코딩 되시고, 텍스트 추출 모험이 오류 없이 진행되길 바랍니다! 
 
-![OCR 수행 예시](/images/ocr-demo.png "how to perform OCR example")
+

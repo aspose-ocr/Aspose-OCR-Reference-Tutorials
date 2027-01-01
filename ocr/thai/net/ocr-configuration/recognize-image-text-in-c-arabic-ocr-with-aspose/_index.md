@@ -44,7 +44,7 @@ url: /th/net/ocr-configuration/recognize-image-text-in-c-arabic-ocr-with-aspose/
 
 ไม่ต้องใช้เครื่องมือของบุคคลที่สามอื่นใด; Aspose ดูแลทุกอย่างตั้งแต่การถอดรหัสภาพจนถึงการจัดการโมเดลภาษา
 
-![ตัวอย่างการจดจำข้อความในภาพ](/images/recognize-image-text-arabic-receipt.png "แผนภาพแสดงการจดจำข้อความในภาพจากใบเสร็จภาษาอาหรับ")
+
 
 ## ขั้นตอนที่ 1: ตั้งค่าโปรเจกต์และติดตั้ง Aspose OCR
 

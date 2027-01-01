@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Görüntüyü hızlıca eğriltmeyi düzeltme. OCR için görüntüyü ön işleme,
   görüntü dönüşünü düzeltme ve taramayı Python ile metne dönüştürmeyi öğrenin.
-draft: false
 keywords:
 - how to deskew image
 - preprocess image for ocr
@@ -51,7 +51,7 @@ Bu öğreticide, **OCR için görüntüyü ön işleme** yapan, döndürmeyi dü
 
 Eğer bunlara sahipseniz, başlayalım.
 
-![how to deskew image example](deskew_before_after.png){alt="görüntüyü eğriltmeyi düzeltme – düzeltme öncesi ve sonrası"}
+
 
 ## Adım 1: OCR Motorunu Kurun – Python Kullanarak Görüntüyü Eğriltmeyi Düzeltme
 
@@ -212,6 +212,6 @@ Bir sorunla karşılaşırsanız yorum bırakmaktan çekinmeyin ya da özellikle
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [AspOCR Nasıl Kullanılır: .NET için Görüntü OCR Filtrelerini Ön İşleme](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Aspose.OCR Kullanarak C# ile Görüntü Metni Çıkarma ve Dil Seçimi](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Görüntüyü OCR Yapma – OCR Görüntü Tanıma’da Görüntü Üzerinde OCR Gerçekleştirme](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [AspOCR Nasıl Kullanılır: .NET için Görüntü OCR Filtrelerini Ön İşleme](/ocr/tr/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Aspose.OCR Kullanarak C# ile Görüntü Metni Çıkarma ve Dil Seçimi](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Görüntüyü OCR Yapma – OCR Görüntü Tanıma’da Görüntü Üzerinde OCR Gerçekleştirme](/ocr/tr/net/image-and-drawing-recognition/perform-ocr-on-image/)

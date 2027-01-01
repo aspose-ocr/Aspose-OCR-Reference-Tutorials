@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: 學習如何提取 OCR 文字，並透過 AI 後處理提升 OCR 準確度。使用 Python 以逐步範例輕鬆清理 OCR 文字。
-draft: false
 keywords:
 - how to extract OCR
 - improve OCR accuracy

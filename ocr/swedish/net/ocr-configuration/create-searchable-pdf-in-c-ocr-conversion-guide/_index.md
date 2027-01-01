@@ -46,7 +46,7 @@ Om du funderar *varför man ska bry sig om en sökbar PDF*, tänk på det som at
 
 ---
 
-![Exempel på skapad sökbar PDF](image.png "Skärmbild som visar en sökbar PDF skapad med Aspose OCR")
+
 
 ## Steg 1 – Installera Aspose OCR för .NET  
 

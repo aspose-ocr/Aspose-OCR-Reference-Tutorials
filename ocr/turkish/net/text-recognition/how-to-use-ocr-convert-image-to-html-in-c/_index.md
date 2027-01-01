@@ -39,7 +39,7 @@ Başka formatlar için **görüntüden metin çıkarma** merakınız varsa, ayn�
 
 ---
 
-![Diagram illustrating how to use OCR to convert image to HTML](/images/ocr-process.png){alt="OCR kullanarak görüntüyü HTML'e dönüştürme diyagramı"}
+
 
 ## Adım 1: Projeyi Kurun ve OCR Kütüphanesini Ekleyin
 

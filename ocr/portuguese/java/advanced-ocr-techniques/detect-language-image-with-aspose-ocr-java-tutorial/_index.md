@@ -149,7 +149,7 @@ Feliz codificação, e que seus pipelines de OCR sejam sempre precisos!
 
 ---
 
-![exemplo de imagem de detecção de idioma](detect-language-image.png "exemplo de imagem de detecção de idioma")
+
 [exemplo de imagem de detecção de idioma](detect-language-image.png "exemplo de imagem de detecção de idioma")
 
 **Última atualização:** 2026-12-29  

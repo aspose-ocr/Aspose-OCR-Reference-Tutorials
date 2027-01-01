@@ -290,6 +290,6 @@ PDF işleme, toplu işlem veya GPU ayarları hakkında sorularınız mı var? Yo
 
 ## İlgili Eğitimler
 
-- [Aspose.OCR .NET ile Görüntüden Metin Çıkarma](/ocr/english/net/image-and-drawing-recognition/)
-- [Aspose.OCR .NET için OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
-- [Aspose.OCR ile Dil Seçimi Kullanarak C#’ta Görüntü Metni Çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose.OCR .NET ile Görüntüden Metin Çıkarma](/ocr/tr/net/image-and-drawing-recognition/)
+- [Aspose.OCR .NET için OCR Optimizasyonu](/ocr/tr/net/ocr-optimization/)
+- [Aspose.OCR ile Dil Seçimi Kullanarak C#’ta Görüntü Metni Çıkarma](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)

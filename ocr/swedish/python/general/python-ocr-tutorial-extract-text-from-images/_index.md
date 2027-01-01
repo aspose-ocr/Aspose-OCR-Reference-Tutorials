@@ -45,7 +45,7 @@ Denna **python ocr tutorial** guidar dig genom varje steg—laddar en bild för 
 
 > **Pro tip:** Om du redan använder ett virtualenv, aktivera det nu. Det håller dina beroenden organiserade och undviker versionskonflikter.
 
-![Python OCR-handledning skärmdump som visar igenkänd text](path/to/ocr_example.png "Python OCR-handledning – visning av extraherad ren text")
+
 
 ## Steg 1 – Installera Aspose OCR Cloud SDK
 

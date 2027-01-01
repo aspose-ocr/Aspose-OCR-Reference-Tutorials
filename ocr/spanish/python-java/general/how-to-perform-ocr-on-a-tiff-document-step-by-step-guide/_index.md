@@ -45,7 +45,7 @@ Sin servicios externos, sin claves de nube — solo código local que se ejecuta
 
 ---
 
-![cómo realizar OCR en un documento TIFF – vista previa del texto extraído](/images/ocr-example.png "cómo realizar OCR en un documento TIFF")
+
 
 *Texto alternativo de la imagen: cómo realizar OCR en un documento TIFF – vista previa del texto extraído.*
 

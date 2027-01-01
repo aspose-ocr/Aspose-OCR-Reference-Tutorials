@@ -139,7 +139,7 @@ Jeśli wynik zawiera niechciane symbole, sprawdź ponownie, czy włączyłeś w�
 
 Jeśli wolisz szybki diagram przepływu, zobacz obraz poniżej.
 
-![Diagram przepływu poprawy dokładności OCR](/images/ocr-accuracy-flow.png "Diagram pokazujący kroki poprawy dokładności OCR")
+
 
 ## Zaawansowane wskazówki, aby dalej **poprawić dokładność OCR**
 

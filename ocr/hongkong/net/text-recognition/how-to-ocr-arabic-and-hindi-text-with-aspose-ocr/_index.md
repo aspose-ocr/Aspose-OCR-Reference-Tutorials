@@ -30,7 +30,7 @@ url: /zh-hant/net/text-recognition/how-to-ocr-arabic-and-hindi-text-with-aspose-
 
 ---
 
-![how to ocr arabic example](/images/arabic-ocr-sample.png "how to ocr arabic – sample Arabic sign")
+
 
 *Image alt text:* **how to ocr arabic – sample Arabic sign**  
 

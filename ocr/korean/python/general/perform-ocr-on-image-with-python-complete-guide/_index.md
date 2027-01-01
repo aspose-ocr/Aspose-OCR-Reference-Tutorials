@@ -41,7 +41,7 @@ url: /ko/python/general/perform-ocr-on-image-with-python-complete-guide/
 
 추가적인 시스템 수준 의존성은 필요하지 않습니다; Aspose OCR 엔진이 필요한 모든 것을 포함하고 있습니다.
 
-![perform OCR on image example](image.png "Example of performing OCR on image with Aspose OCR and an LLM post‑processor")
+
 
 *Image alt text: “perform OCR on image – Aspose OCR 출력 전후 AI 정리”*
 

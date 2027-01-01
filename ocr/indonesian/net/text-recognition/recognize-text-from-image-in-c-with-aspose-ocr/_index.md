@@ -190,7 +190,7 @@ foreach (var path in images)
 
 Semua ekstensi tersebut masih mengandalkan pola inti yang sama: memuat lisensi, membuat engine, memberi gambar, dan membaca teks.
 
-![Tangkapan layar konsol yang menampilkan teks yang dikenali dari gambar](/images/ocr-result.png "screenshot hasil mengenali teks dari gambar")
+
 
 ## Kesimpulan  
 

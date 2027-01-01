@@ -57,7 +57,7 @@ Ti sei mai chiesto **come eseguire OCR** su una fattura scannerizzata senza dove
 
 In questo tutorial vedrai esattamente **come eseguire OCR** usando la libreria Aspose.OCR, imparerai **come impostare la lingua**, scoprirai il modo migliore per **caricare l'immagine OCR**, e otterrai uno snippet pronto all'uso che **converte PNG in JSON**. Alla fine, avrai una soluzione solida, pronta per la produzione, che potrai inserire in qualsiasi progetto .NET.
 
-![Diagramma che illustra come eseguire OCR con Aspose.OCR in C#](ocr-flow.png "come eseguire OCR")
+
 
 ## Cosa imparerai
 
@@ -221,6 +221,6 @@ Buon coding, e che la tua estrazione di testo sia sempre accurata!
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come usare Aspose OCR per ottenere risultati JSON nel riconoscimento di immagini](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Estrai testo da immagine C# con selezione della lingua usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Come estrarre testo da immagine usando Aspose.OCR per .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Come usare Aspose OCR per ottenere risultati JSON nel riconoscimento di immagini](/ocr/it/net/text-recognition/get-result-as-json/)
+- [Estrai testo da immagine C# con selezione della lingua usando Aspose.OCR](/ocr/it/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Come estrarre testo da immagine usando Aspose.OCR per .NET](/ocr/it/net/text-recognition/get-recognition-result/)

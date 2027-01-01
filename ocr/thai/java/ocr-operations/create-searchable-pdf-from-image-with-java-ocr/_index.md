@@ -104,7 +104,7 @@ Aspose ทำขั้นตอนนี้ง่ายดาย: `recognizeToPd
 ```
 
 รันโปรแกรม, จากนั้นเปิด `french_invoice_searchable.pdf`. ลองค้นหาคำที่คุณรู้ว่ามีในใบแจ้งหนี้ (เช่น “Total”). หากการไฮไลท์ไปที่ตำแหน่งที่ถูกต้อง, คุณได้ **create searchable pdf** อย่างสำเร็จ.  
-![ตัวอย่างการสร้าง PDF ที่สามารถค้นหาได้](example.png)<!-- alt text includes primary keyword -->
+<!-- alt text includes primary keyword -->
 
 ### ผลลัพธ์ที่คาดหวัง
 

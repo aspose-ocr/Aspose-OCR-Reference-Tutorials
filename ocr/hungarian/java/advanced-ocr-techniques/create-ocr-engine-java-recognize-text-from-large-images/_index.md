@@ -80,7 +80,7 @@ Aspose.OCR **50+ képformátumot** támogat, képes **több száz oldalas TIFF-e
 
 > **Pro tipp:** Helyezze a TIFF fájlt ugyanabba a könyvtárba, ahol a forráskódja van, vagy hivatkozzon rá abszolút úttal; a motor belsőleg kezeli a csempézést, így nem kell saját maga felosztania a képet.
 
-![Create OCR Engine Java workflow](ocr-workflow.png){alt="OCR motor Java munkafolyamat diagram"}  
+  
 [OCR motor Java munkafolyamat](ocr-workflow.png)
 
 ## Hogyan nyerjünk ki szöveget TIFF-ből Java-ban?

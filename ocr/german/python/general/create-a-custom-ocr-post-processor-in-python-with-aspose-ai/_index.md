@@ -206,4 +206,4 @@ Diese Erweiterungen bauen auf derselben `Aspose OCR AI`‑Grundlage auf, die Sie
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [OCR‑Nachbearbeitung – Zeichenoptionen erhalten](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
+- [OCR‑Nachbearbeitung – Zeichenoptionen erhalten](/ocr/de/net/text-recognition/get-choices-for-recognized-characters/)

@@ -179,4 +179,4 @@ Mi a következő lépés? Próbálj meg egy köteg PDF‑et feldolgozni, kísér
 
 Van kérdésed az **Aspose OCR async**‑ról, vagy segítségre van szükséged a kódod testreszabásához? Írj egy megjegyzést alább, és jó kódolást kívánunk! 
 
-![Screenshot of console output showing async OCR completed and text length](/images/async-ocr-output.png "async OCR console result")
+

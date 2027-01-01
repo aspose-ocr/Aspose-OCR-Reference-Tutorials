@@ -32,7 +32,7 @@ Ever wondered **how to ocr arabic** characters that flow right‑to‑left, whil
 
 ---
 
-![아랍어 OCR 예시](/images/arabic-ocr-sample.png "아랍어 OCR – 샘플 아랍어 표지판")
+
 
 *이미지 대체 텍스트:* **how to ocr arabic – sample Arabic sign**  
 

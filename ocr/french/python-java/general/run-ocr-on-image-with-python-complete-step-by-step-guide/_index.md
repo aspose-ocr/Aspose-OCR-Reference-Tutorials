@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Exécutez la reconnaissance optique de caractères (OCR) sur une image
   avec Python et consultez les scores de confiance. Apprenez à filtrer les mots à
   faible confiance, à définir des seuils et à gérer les cas limites.
-draft: false
 keywords:
 - run OCR on image
 - Python OCR tutorial
@@ -323,6 +323,6 @@ Nous venons d’**exécuter l'OCR sur image** avec Python, d’inspecter la conf
 
 Les tutoriels suivants abordent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment définir la valeur du seuil dans la reconnaissance d'image OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [Comment utiliser Aspose OCR pour obtenir un résultat JSON dans la reconnaissance d'image](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Extraire du texte d'une image – Optimisation OCR avec Aspose.OCR pour .NET](/ocr/english/net/ocr-optimization/)
+- [Comment définir la valeur du seuil dans la reconnaissance d'image OCR](/ocr/fr/net/ocr-settings/set-threshold-value/)
+- [Comment utiliser Aspose OCR pour obtenir un résultat JSON dans la reconnaissance d'image](/ocr/fr/net/text-recognition/get-result-as-json/)
+- [Extraire du texte d'une image – Optimisation OCR avec Aspose.OCR pour .NET](/ocr/fr/net/ocr-optimization/)

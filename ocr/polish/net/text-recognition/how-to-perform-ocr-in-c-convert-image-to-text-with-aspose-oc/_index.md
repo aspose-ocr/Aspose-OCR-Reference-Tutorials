@@ -224,10 +224,10 @@ Co dalej? Spróbuj podać silnikowi pliki PDF (przez konwersję każdej strony n
 
 Śmiało zostaw komentarz, jeśli napotkasz problem lub odkryjesz sprytny trik — powodzenia w kodowaniu!
 
-![Przykład wykonania OCR](/images/ocr-example.png "Jak wykonać OCR w C# – przegląd wizualny")
+
 
 ## Powiązane samouczki
 
-- [Wyodrębnij tekst z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Konwertuj obraz na tekst – wykonaj OCR na obrazie z URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Jak wykonać OCR obrazu – wykonaj OCR na obrazie w rozpoznawaniu obrazów OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Wyodrębnij tekst z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/pl/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Konwertuj obraz na tekst – wykonaj OCR na obrazie z URL](/ocr/pl/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Jak wykonać OCR obrazu – wykonaj OCR na obrazie w rozpoznawaniu obrazów OCR](/ocr/pl/net/image-and-drawing-recognition/perform-ocr-on-image/)

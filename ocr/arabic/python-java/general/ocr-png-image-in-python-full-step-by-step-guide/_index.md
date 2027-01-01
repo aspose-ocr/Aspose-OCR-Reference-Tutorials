@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: التعرف الضوئي على الأحرف (OCR) لصورة PNG باستخدام بايثون – تعلم كيفية
   استخراج النص من الصورة، تشغيل مثال OCR بايثون، وحتى قراءة النص اليوناني القديم بسهولة.
-draft: false
 keywords:
 - ocr png image
 - extract text from image
@@ -320,5 +320,5 @@ digits = pytesseract.image_to_string(img, lang=self.lang, config='outputbase dig
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/ar/net/ocr-settings/set-threshold-value/)
+- [recognize text image with Aspose OCR for multiple languages](/ocr/ar/net/ocr-settings/working-with-different-languages/)

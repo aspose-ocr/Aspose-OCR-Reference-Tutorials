@@ -203,4 +203,4 @@ These extensions build on the same `Aspose OCR AI` foundation you’ve just set 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
+- [OCR Post Processing – Get Character Choices](/ocr/net/text-recognition/get-choices-for-recognized-characters/)

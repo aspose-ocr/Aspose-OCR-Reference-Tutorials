@@ -195,7 +195,7 @@ Určitě. Nastavte `MaxDegreeOfParallelism` na `1` nebo `2`. Batch bude trvat d�
 
 Pokud máte rádi rychlý diagram, představte si tento tok:
 
-![Workflow pro vytvoření prohledávatelného PDF – ukazuje vstupní složku → předzpracování → OCR → výstup prohledávatelného PDF](/images/ocr-workflow.png)
+
 
 *Image alt text:* **Diagram workflowu pro vytvoření prohledávatelného PDF** – ilustruje dávkové zpracování OCR, konverzi a kroky deskew.
 

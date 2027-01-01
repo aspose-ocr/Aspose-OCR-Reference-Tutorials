@@ -43,7 +43,7 @@ No extra system‑level dependencies are required; the Aspose OCR engine bundles
 
 ---
 
-![perform OCR on image example](image.png "Example of performing OCR on image with Aspose OCR and an LLM post‑processor")
+
 
 *Image alt text: “perform OCR on image – Aspose OCR output before and after AI cleaning”*
 

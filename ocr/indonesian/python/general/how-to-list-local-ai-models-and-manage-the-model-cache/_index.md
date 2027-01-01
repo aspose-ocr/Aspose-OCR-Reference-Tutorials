@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-12-03
 description: Pelajari cara menampilkan daftar model AI lokal, mengambil jalur penyimpanan
   model, dan memverifikasi bahwa mesin AI telah diinisialisasi dalam beberapa langkah
   sederhana.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -274,5 +274,5 @@ Silakan sesuaikan skrip dengan lingkungan Anda, bereksperimen dengan fitur SDK t
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [list cached models – cara melihat folder cache dan menampilkan direktori cache](/ocr/english/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
-- [cara menghapus file di Python – tutorial membersihkan cache model](/ocr/english/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)
+- [list cached models – cara melihat folder cache dan menampilkan direktori cache](/ocr/id/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
+- [cara menghapus file di Python – tutorial membersihkan cache model](/ocr/id/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)

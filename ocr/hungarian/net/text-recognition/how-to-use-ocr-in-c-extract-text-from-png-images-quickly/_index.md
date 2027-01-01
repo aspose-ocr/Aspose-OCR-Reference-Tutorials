@@ -228,4 +228,4 @@ Próbáld ki a saját dokumentumaiddal, kísérletezz különböző nyelvekkel, 
 - **Post‑OCR tisztítás** reguláris kifejezésekkel a dátumok, összegek vagy azonosítók normalizálásához.  
 - **Integrálás Azure Cognitive Services‑szel** ha felhőalapú OCR‑ra és extra funkciókra van szükséged.  
 
-Nyugodtan hagyj megjegyzést, ha elakadsz, vagy oszd meg, hogyan bővítetted ezt az alapfolyamatot. Boldog kódolást!   (Image: ![OCR result screenshot showing extracted text](/images/ocr-result.png){.align-center alt="OCR használati példa kimenete"} )
+Nyugodtan hagyj megjegyzést, ha elakadsz, vagy oszd meg, hogyan bővítetted ezt az alapfolyamatot. Boldog kódolást!   (Image:  )

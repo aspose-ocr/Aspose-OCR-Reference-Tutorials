@@ -227,4 +227,4 @@ Selamat coding, semoga log Anda selalu sejelas hasil OCR Anda!
 
 ---
 
-![tangkapan layar cara mencatat ai](image.png "contoh cara mencatat ai")
+

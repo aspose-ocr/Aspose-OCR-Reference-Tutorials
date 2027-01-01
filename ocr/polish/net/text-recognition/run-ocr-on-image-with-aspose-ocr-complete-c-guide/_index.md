@@ -107,7 +107,7 @@ Total: $1,234.56
 
 Dokładna treść będzie zależała od obrazu, który podasz, ale powinieneś zobaczyć ładnie sformatowany blok tekstu zamiast bełkotu.
 
-![Diagram showing the OCR pipeline – run OCR on image, preprocess, load, recognize](/images/ocr-pipeline.png "run OCR on image pipeline diagram")
+
 
 ### Dlaczego każdy krok jest ważny
 

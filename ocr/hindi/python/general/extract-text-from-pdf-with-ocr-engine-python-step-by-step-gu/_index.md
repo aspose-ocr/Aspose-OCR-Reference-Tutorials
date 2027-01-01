@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-01-12
 description: OCR इंजन Python का उपयोग करके PDF से टेक्स्ट निकालें – सीखें कि OCR के
   साथ PDF कैसे पढ़ें, OCR के लिए इमेज लोड करें, और संरचित परिणाम प्राप्त करें।
-draft: false
 keywords:
 - extract text from pdf
 - read pdf with ocr
@@ -40,7 +40,7 @@ url: /hi/python/general/extract-text-from-pdf-with-ocr-engine-python-step-by-ste
 
 ---
 
-![OCR इंजन द्वारा PDF प्रोसेसिंग और संरचित टेक्स्ट आउटपुट दिखाता आरेख।](images/ocr_flow.png "PDF से टेक्स्ट निकालने का आरेख")
+
 
 *Image alt text: OCR प्रोसेसिंग चरणों को दर्शाता PDF से टेक्स्ट निकालने का आरेख।*
 

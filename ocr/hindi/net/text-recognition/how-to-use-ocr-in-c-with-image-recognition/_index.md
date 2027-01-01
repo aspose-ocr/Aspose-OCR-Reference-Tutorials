@@ -176,6 +176,6 @@ class Program
 
 निम्नलिखित ट्यूटोरियल्स उन निकट‑संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑बद्ध व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में निपुण बनने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर करने में मदद करती हैं।
 
-- [C# में Windows.Media.Ocr का उपयोग करके टेक्स्ट इमेज को पहचानें – पूर्ण OCR गाइड](/ocr/english/net/text-recognition/recognize-text-image-in-c-full-ocr-guide/)
-- [C# में OCR का उपयोग कैसे करें – इमेज से असिंक्रोनस रूप से टेक्स्ट निकालें](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-asynchronously/)
-- [C# में OCR का उपयोग कैसे करें – Aspose OCR के साथ इमेज से टेक्स्ट निकालें](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-with-aspose-ocr/)
+- [C# में Windows.Media.Ocr का उपयोग करके टेक्स्ट इमेज को पहचानें – पूर्ण OCR गाइड](/ocr/hi/net/text-recognition/recognize-text-image-in-c-full-ocr-guide/)
+- [C# में OCR का उपयोग कैसे करें – इमेज से असिंक्रोनस रूप से टेक्स्ट निकालें](/ocr/hi/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-asynchronously/)
+- [C# में OCR का उपयोग कैसे करें – Aspose OCR के साथ इमेज से टेक्स्ट निकालें](/ocr/hi/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-with-aspose-ocr/)

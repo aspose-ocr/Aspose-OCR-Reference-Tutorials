@@ -196,7 +196,7 @@ class Program
 
 ## 可视化概览
 
-![Aspose OCR GPU 示例，显示带字符计数的控制台输出](aspose-ocr-gpu-example.png "aspose ocr gpu")
+
 
 ## 结论
 

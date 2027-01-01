@@ -69,7 +69,7 @@ Trong hướng dẫn này, chúng ta sẽ đi qua toàn bộ quy trình: tải �
 
 Nếu đã có những thứ trên, hãy bắt đầu—không có phần thừa, chỉ có giải pháp hoạt động mà bạn có thể sao chép‑dán.
 
-![how to perform OCR example diagram](ocr_flow.png)
+
 
 ## Cách Thực Hiện OCR trên Biên Lai – Tổng Quan
 
@@ -238,5 +238,5 @@ Chúc lập trình vui vẻ, và hy vọng các biên lai của bạn luôn đ�
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/vi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/vi/net/ocr-optimization/preprocessing-filters-for-image/)

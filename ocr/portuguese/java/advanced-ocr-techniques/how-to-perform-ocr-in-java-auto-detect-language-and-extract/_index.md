@@ -262,4 +262,4 @@ Lembre‑se, a chave para um **auto detect language OCR** fluido é deixar o mot
 
 Tem um cenário que não foi abordado aqui? Deixe um comentário e vamos solucionar juntos. Feliz codificação!  
 
-![exemplo de como realizar OCR](/images/ocr-demo.png "Captura de tela mostrando como realizar OCR com Aspose OCR em Java")
+

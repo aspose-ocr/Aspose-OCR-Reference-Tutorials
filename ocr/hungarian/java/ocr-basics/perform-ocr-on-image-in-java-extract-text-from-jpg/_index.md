@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Végezzen OCR-t képen Java-val néhány sor kóddal. Tanulja meg, hogyan
   töltsön be képet OCR-hez, hogyan nyerjen ki szöveget a képből, és hogyan ismerje
   fel hatékonyan a JPG-ből származó szöveget.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -228,6 +228,6 @@ Itt van a teljes program, amelyet beilleszthetsz az `OcrDemo.java`‑ba. Fordít
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [szöveg felismerése képen Aspose OCR‑rel – Teljes Java OCR oktatóanyag](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Szöveg kinyerése képből Java‑val Aspose.OCR Detect Areas móddal](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Hogyan OCR‑eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [szöveg felismerése képen Aspose OCR‑rel – Teljes Java OCR oktatóanyag](/ocr/hu/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Szöveg kinyerése képből Java‑val Aspose.OCR Detect Areas móddal](/ocr/hu/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Hogyan OCR‑eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)

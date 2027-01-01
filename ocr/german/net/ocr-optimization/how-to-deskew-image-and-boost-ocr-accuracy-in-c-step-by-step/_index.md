@@ -37,7 +37,7 @@ Wenn Sie jemals mit dem Handy‑Kamera auf einen Kassenbon, ein Schild oder ein 
 
 Keine ausgefallenen Drittanbieter‑Tools nötig – nur die Aspose.OCR‑Bibliothek und ein wenig C#‑Know‑how.
 
-![Beispiel zum Entneigen des Bildes](/images/deskew-demo.png "Wie man ein Bild entneigt – Original vs korrigiert")
+
 
 ---
 

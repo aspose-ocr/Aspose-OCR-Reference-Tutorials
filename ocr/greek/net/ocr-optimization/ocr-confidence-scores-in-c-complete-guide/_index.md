@@ -252,6 +252,6 @@ foreach (var file in System.IO.Directory.GetFiles(folder, "*.jpg"))
 
 ## Τι Θα Μάθετε Στη Σειρά Επόμενη;
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Get OCR Character Choices for Recognized Characters in Image Recognition](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/el/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Get OCR Character Choices for Recognized Characters in Image Recognition](/ocr/el/net/text-recognition/get-choices-for-recognized-characters/)
+- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/el/net/text-recognition/get-result-as-json/)

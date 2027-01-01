@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-03
 description: Baca file biner Java untuk memuat lisensi Aspose OCR. Pelajari penggunaan
   FileInputStream, penanganan data biner, dan tips praktis dalam panduan langkah demi
   langkah ini.
-draft: false
 keywords:
 - read binary file java
 - Java FileInputStream

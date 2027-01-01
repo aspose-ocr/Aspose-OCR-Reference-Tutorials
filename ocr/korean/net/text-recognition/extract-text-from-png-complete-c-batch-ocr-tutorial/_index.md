@@ -37,7 +37,7 @@ PNG 파일에서 **텍스트를 추출**해야 하는데 어디서 시작해야 
 
 이것만 있으면 준비 완료입니다.
 
-![extract text from png example](image.png "extract text from png demo screenshot")
+
 
 *이미지 대체 텍스트: “C# 배치 OCR을 사용해 PNG에서 텍스트 추출”*
 

@@ -106,7 +106,7 @@ Onder de motorkap maakt de bibliotheek een onzichtbare tekstlaag die uitgelijnd 
 ```
 
 Voer het programma uit en open vervolgens `french_invoice_searchable.pdf`. Probeer te zoeken naar een woord waarvan je weet dat het in de factuur voorkomt (bijv. “Total”). Als de markering op de juiste plek terechtkomt, heb je succesvol **create searchable pdf** voltooid.  
-![Create searchable PDF example](example.png)<!-- alt text includes primary keyword -->
+<!-- alt text includes primary keyword -->
 
 ### Expected output
 

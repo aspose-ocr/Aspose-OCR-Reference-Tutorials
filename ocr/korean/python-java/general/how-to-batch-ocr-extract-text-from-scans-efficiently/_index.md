@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Python에서 문서를 일괄 OCR하고 스캔에서 텍스트를 추출하는 방법. OcrEngine을 사용한 단계별 일괄 처리와 JSON
   출력 방법을 배워보세요.
-draft: false
 keywords:
 - how to batch OCR
 - extract text from scans

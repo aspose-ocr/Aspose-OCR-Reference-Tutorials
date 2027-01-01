@@ -201,7 +201,7 @@ public class OcrController : ControllerBase
 
 ## Οπτική Επισκόπηση
 
-![Διάγραμμα ροής μετατροπής ocr multi page pdf](/images/ocr-multi-page-pdf-flow.png "ροή μετατροπής ocr multi page pdf")
+
 
 *Το διάγραμμα δείχνει: Φόρτωση PDF → Ορισμός εξόδου HTML → Recognize → Αποθήκευση HTML ανά σελίδα.*
 

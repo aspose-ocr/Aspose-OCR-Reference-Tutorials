@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: 使用 Python 與 Aspose OCR 從 PNG 提取文字。了解如何載入圖像進行 OCR、對多個檔案執行 OCR，以及使用平行圖像辨識實現批次
   OCR 圖片。
-draft: false
 keywords:
 - extract text from png
 - ocr multiple files

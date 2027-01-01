@@ -78,7 +78,7 @@ url: /ru/python-java/general/how-to-preprocess-images-for-ocr-complete-python-gu
 
 Ниже мы разберём каждый шаг, объясним **почему** он важен и покажем точный код, который вам нужен.
 
-![как предобрабатывать изображения для OCR пример](image.png "как предобрабатывать изображения для OCR пример")
+
 
 ## Шаг 1: Создать экземпляр OCR‑движка
 
@@ -220,6 +220,6 @@ Die schnelle braune Füchsin springt über den faulen Hund.
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом пособии. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогая вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/ru/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/ru/net/ocr-settings/set-threshold-value/)
+- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/ru/net/image-and-drawing-recognition/perform-ocr-on-image/)

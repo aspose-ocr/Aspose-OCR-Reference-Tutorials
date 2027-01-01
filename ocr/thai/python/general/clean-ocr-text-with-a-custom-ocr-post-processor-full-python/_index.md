@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: เรียนรู้วิธีทำความสะอาดข้อความ OCR ด้วยตัวประมวลผลหลัง OCR ใน Python
   โค้ดแบบขั้นตอนต่อขั้นตอน คำอธิบาย และเคล็ดลับเพื่อให้ได้ผลลัพธ์ JSON ที่มีโครงสร้างเชื่อถือได้
-draft: false
 keywords:
 - clean OCR text
 - OCR post processor
@@ -238,5 +238,5 @@ print("Structured JSON:", structured_result.text)
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจคของคุณ
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [How to Recognize Page Rectangles for OCR Text Recognition in Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/th/java/ocr-operations/perform-ocr-language-selection/)
+- [How to Recognize Page Rectangles for OCR Text Recognition in Aspose.OCR](/ocr/th/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)

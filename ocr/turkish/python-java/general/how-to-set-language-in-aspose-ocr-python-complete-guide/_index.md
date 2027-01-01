@@ -156,7 +156,7 @@ Bu ipuçları, giriş verileri mükemmel olmasa bile OCR hattınızı sağlam tu
 
 ## Görsel Referans
 
-![how to set language in Aspose OCR example](image.png "Screenshot showing how to set language in Aspose OCR Python example")
+
 
 *Alt metin:* **dili nasıl ayarlarsınız** ekran görüntüsü, Python IDE'sinde dil özelliği atamasını gösterir.
 

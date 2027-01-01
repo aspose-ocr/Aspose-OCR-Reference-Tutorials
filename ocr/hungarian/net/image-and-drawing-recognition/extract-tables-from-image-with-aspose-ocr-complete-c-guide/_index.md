@@ -331,6 +331,6 @@ Most mutattuk meg, hogyan
 
 ## Mit érdemes még megtanulni?
 
-- [Hogyan lehet táblázatot kinyerni képről Aspose.OCR for .NET használatával](/ocr/english/net/text-recognition/recognize-table/)
-- [Szöveg kinyerése képről – OCR optimalizálás Aspose.OCR for .NET segítségével](/ocr/english/net/ocr-optimization/)
-- [Hogyan lehet szöveget kinyerni képről téglalapok előkészítésével az OCR-ben](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Hogyan lehet táblázatot kinyerni képről Aspose.OCR for .NET használatával](/ocr/hu/net/text-recognition/recognize-table/)
+- [Szöveg kinyerése képről – OCR optimalizálás Aspose.OCR for .NET segítségével](/ocr/hu/net/ocr-optimization/)
+- [Hogyan lehet szöveget kinyerni képről téglalapok előkészítésével az OCR-ben](/ocr/hu/net/ocr-optimization/prepare-rectangles/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-12-03
 description: Узнайте, как вывести список локальных ИИ‑моделей, получить путь к их
   хранилищу и проверить, что ИИ‑движок инициализирован, за несколько простых шагов.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -273,5 +273,5 @@ INFO:root:AI engine ready for inference.
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [list cached models – how to view cache folder and show cache directory](/ocr/english/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
-- [how to delete files in Python – clear model cache tutorial](/ocr/english/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)
+- [list cached models – how to view cache folder and show cache directory](/ocr/ru/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
+- [how to delete files in Python – clear model cache tutorial](/ocr/ru/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)

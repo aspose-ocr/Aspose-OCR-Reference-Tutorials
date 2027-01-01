@@ -175,4 +175,4 @@ Se ti incuriosisce il passo successivo, prova a sostituire l'output ePub con un 
 
 Hai domande su un formato immagine specifico, o vuoi vedere un esempio di ePub multi‑pagina? Lascia un commento, sarò felice di aiutarti. Buon coding e divertiti a trasformare immagini in libri!  
 
-![esempio di OCR immagine](/images/ocr-image-to-epub.png)
+

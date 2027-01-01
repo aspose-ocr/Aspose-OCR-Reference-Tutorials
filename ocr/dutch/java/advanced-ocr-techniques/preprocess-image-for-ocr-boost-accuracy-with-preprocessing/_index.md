@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Voorverwerk afbeelding voor OCR om de OCR‑nauwkeurigheid drastisch te
   verbeteren met voorbewerking met Aspose OCR Java. Volg een volledige stap‑voor‑stap‑handleiding.
-draft: false
 keywords:
 - preprocess image for OCR
 - improve OCR accuracy with preprocessing
@@ -165,7 +165,7 @@ Als je nog steeds vreemde tekens krijgt, controleer dan de filtervolgorde—soms
 
 Hieronder staat een schema van hoe de afbeelding door elk filter stroomt. Het kan je helpen het proces uit te leggen aan teamgenoten of in documentatie op te nemen.
 
-![preprocess image for OCR pipeline diagram](pipeline.png "Diagram dat de AutoDeskew → DenoiseMedian → ContrastStretch fasen toont voor preprocess image for OCR")
+
 
 *Alt‑tekst:* *preprocess image for OCR diagram dat de drie filters illustreert die vóór herkenning worden toegepast.*
 
@@ -225,6 +225,6 @@ Sla dit op als `PreprocessDemo.java`, voeg de Aspose OCR JAR toe aan je classpat
 
 ## Wat moet je hierna leren?
 
-- [Hoe OCR‑beeldtekst met taal te gebruiken met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Tekst extraheren uit afbeelding Java met Aspose.OCR Detect Areas-modus](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Hoe de scheefstandhoek te berekenen in Java met Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
+- [Hoe OCR‑beeldtekst met taal te gebruiken met Aspose.OCR](/ocr/nl/java/ocr-operations/perform-ocr-language-selection/)
+- [Tekst extraheren uit afbeelding Java met Aspose.OCR Detect Areas-modus](/ocr/nl/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Hoe de scheefstandhoek te berekenen in Java met Aspose.OCR](/ocr/nl/java/ocr-basics/calculate-skew-angle/)

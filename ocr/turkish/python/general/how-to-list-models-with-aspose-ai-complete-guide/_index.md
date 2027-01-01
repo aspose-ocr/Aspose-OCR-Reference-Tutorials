@@ -272,6 +272,6 @@ Aspose AI kullanarak **modelleri listeleme** konusunda, **auto download**'u etki
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalarla birlikte tam çalışan kod örnekleri içerir; böylece ek API özelliklerini öğrenebilir ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Aspose.OCR for .NET'te Liste ile OCR Görüntülerini Toplu İşleme](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Aspose OCR Lisansını Ayarlama ve Java'da Doğrulama](/ocr/english/java/ocr-basics/set-license/)
-- [Aspose.OCR for .NET ile Görüntüden Metin Çıkarma](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Aspose.OCR for .NET'te Liste ile OCR Görüntülerini Toplu İşleme](/ocr/tr/net/ocr-configuration/ocr-operation-with-list/)
+- [Aspose OCR Lisansını Ayarlama ve Java'da Doğrulama](/ocr/tr/java/ocr-basics/set-license/)
+- [Aspose.OCR for .NET ile Görüntüden Metin Çıkarma](/ocr/tr/net/text-recognition/get-recognition-result/)

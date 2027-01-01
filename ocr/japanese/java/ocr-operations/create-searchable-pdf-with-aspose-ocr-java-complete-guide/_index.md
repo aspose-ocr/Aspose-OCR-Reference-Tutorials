@@ -230,6 +230,6 @@ OCR の別の利用シーンや特定画像のトラブルシューティング�
 
 ## 関連チュートリアル
 
-- [PDF テキスト認識 – Aspose.OCR for Java の OCR 操作](/ocr/english/java/ocr-operations/)
-- [Aspose.OCR for Java で PDF 文書を OCR で認識](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [.NET で Aspose.OCR を使って PDF を OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [PDF テキスト認識 – Aspose.OCR for Java の OCR 操作](/ocr/ja/java/ocr-operations/)
+- [Aspose.OCR for Java で PDF 文書を OCR で認識](/ocr/ja/java/ocr-operations/recognize-pdf/)
+- [.NET で Aspose.OCR を使って PDF を OCR](/ocr/ja/net/text-recognition/recognize-pdf/)

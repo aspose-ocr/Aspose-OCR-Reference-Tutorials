@@ -177,7 +177,7 @@ Her şey doğru bağlandıysa, tanınan karakterlerin bir dizesi konsola yazdır
 
 ## Görsel Genel Bakış (İsteğe Bağlı)
 
-![Aspose OCR model yapılandırma iş akışını gösteren diyagram](image.png)
+
 
 *Diyagram, içe aktarma → yapılandırma → motor başlatma → OCR yürütme akışını gösterir ve otomatik indirme adımını vurgular.*
 
@@ -225,6 +225,6 @@ Bu konular, az önce oluşturduğumuz temelin üzerine inşa edilir ve hepsi bur
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/tr/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/tr/net/text-recognition/get-recognition-result/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)

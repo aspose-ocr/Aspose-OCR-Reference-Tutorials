@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: キャッシュされたモデルの一覧表示方法と、マシン上のキャッシュディレクトリをすばやく表示する方法を学びましょう。キャッシュフォルダの確認手順とローカルAIモデルのストレージ管理が含まれています。
-draft: false
 keywords:
 - list cached models
 - show cache directory

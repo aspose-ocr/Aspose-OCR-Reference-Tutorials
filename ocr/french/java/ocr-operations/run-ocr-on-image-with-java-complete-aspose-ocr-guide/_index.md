@@ -187,7 +187,7 @@ Oui. `RecognitionResult` contient `getConfidence()` qui renvoie un flottant entr
 
 ## Vue d'ensemble visuelle
 
-![Diagramme d'exemple d'exécution d'OCR sur une image](ocr_flow.png "Diagramme d'exemple d'exécution d'OCR sur une image")
+
 
 Le diagramme ci‑dessus illustre le flux : **exécuter l'OCR sur une image → configuration de la langue → auto detect language OCR (optionnel) → extraire le texte du PNG**.
 

@@ -200,7 +200,7 @@ Vyzkoušejte jej s různými jazyky, zkuste dávkové zpracování nebo jej prop
 
 ---
 
-![příklad extrahování textu z obrázku v Javě](/images/ocr-sample.png "příklad extrahování textu z obrázku v Javě")  
+  
 [příklad extrahování textu z obrázku v Javě](/images/ocr-sample.png "příklad extrahování textu z obrázku v Javě")
 
 *Šťastné kódování! Pokud narazíte na nějaké potíže, neváhejte zanechat komentář níže.*

@@ -93,7 +93,7 @@ Trong hướng dẫn này, bạn sẽ khám phá **cách sử dụng một ví d
 
 Bạn cũng sẽ học khi nào điều chỉnh số lượng luồng để đạt hiệu suất tối ưu, cách xử lý các PDF được mã hoá, và tại sao cách tiếp cận này lý tưởng cho việc chuyển đổi tài liệu PDF đã quét thành các kho lưu trữ có thể tìm kiếm.
 
-![cách sử dụng OCR với Aspose OCR Java](/images/ocr-parallel.png "Minh họa xử lý OCR song song trong Java – cách sử dụng OCR")
+
 [cách sử dụng OCR với Aspose OCR Java](/images/ocr-parallel.png "Minh họa xử lý OCR song song trong Java – cách sử dụng OCR")
 
 ## Câu trả lời nhanh

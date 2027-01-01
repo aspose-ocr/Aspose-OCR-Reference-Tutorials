@@ -314,7 +314,7 @@ Masz pytania dotyczące konkretnego przypadku brzegowego lub chcesz podzielić s
 
 ---
 
-![how to OCR image example](/images/ocr-handwritten-example.png "how to OCR image of handwritten notes")
+
 
 **Ostatnia aktualizacja:** 2026-09-28  
 **Testowano z:** Aspose OCR for Java 24.11  

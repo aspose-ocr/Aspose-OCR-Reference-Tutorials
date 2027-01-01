@@ -119,7 +119,7 @@ var ocrEngine = new OcrEngine
 
 ### Görsel genel bakış  
 
-![“GPU'yu nasıl etkinleştiririz” ayarlandığında OCR motorunun işi GPU'ya nasıl devrettiğini gösteren diyagram](/images/enable-gpu-diagram.png){: .center .responsive alt="GPU'yu nasıl etkinleştiririz"}
+
 
 [“GPU'yu nasıl etkinleştiririz” ayarlandığında OCR motorunun işi GPU'ya nasıl devrettiğini gösteren diyagram](/images/enable-gpu-diagram.png)
 

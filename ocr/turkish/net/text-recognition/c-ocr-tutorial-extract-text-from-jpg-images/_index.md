@@ -37,7 +37,7 @@ Bu rehberde **recognize text from jpg** dosyalarından metni nasıl tanıyacağ�
 
 Hepsi bu. Ağır bağımlılıklar, harici hizmetler yok ve kesinlikle gizemli yapılandırma dosyaları da yok.
 
-![c# OCR tutorial diagram](ocr-diagram.png "c# OCR tutorial diagram")
+
 
 ## Adım 1: OCR Paketini Yükleyin
 

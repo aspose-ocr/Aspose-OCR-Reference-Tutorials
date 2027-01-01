@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Aspose OCR AI를 사용하여 맞춤법 검사 프로세서를 만들고, 모델을 설정하고 후처리를 실행하여 몇 분 안에 교정된 텍스트를
   가져오는 방법을 배우세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -298,6 +298,6 @@ This is an example
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하여 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방식을 탐색할 수 있도록 돕습니다.
 
-- [이미지에서 맞춤법 검사로 OCR 정확도 향상](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
-- [Aspose.OCR을 사용한 언어 선택 이미지 텍스트 추출 (C#)](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose.OCR for .NET을 사용한 이미지 텍스트 추출 방법](/ocr/english/net/text-recognition/get-recognition-result/)
+- [이미지에서 맞춤법 검사로 OCR 정확도 향상](/ocr/ko/net/ocr-optimization/result-correction-with-spell-checking/)
+- [Aspose.OCR을 사용한 언어 선택 이미지 텍스트 추출 (C#)](/ocr/ko/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose.OCR for .NET을 사용한 이미지 텍스트 추출 방법](/ocr/ko/net/text-recognition/get-recognition-result/)

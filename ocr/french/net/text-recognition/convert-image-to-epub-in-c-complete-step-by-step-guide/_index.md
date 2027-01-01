@@ -302,6 +302,6 @@ Bon codage, et que vos conversions ePub soient rapides et impeccables !
 
 ## Que devriez‑vous apprendre ensuite ?
 
-- [Extraire le texte d'une image en C# avec sélection de langue utilisant Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Extraire du texte d'une image avec Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
-- [Extraire du texte d'une image – Optimisation OCR avec Aspose.OCR pour .NET](/ocr/english/net/ocr-optimization/)
+- [Extraire le texte d'une image en C# avec sélection de langue utilisant Aspose.OCR](/ocr/fr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extraire du texte d'une image avec Aspose.OCR .NET](/ocr/fr/net/image-and-drawing-recognition/)
+- [Extraire du texte d'une image – Optimisation OCR avec Aspose.OCR pour .NET](/ocr/fr/net/ocr-optimization/)

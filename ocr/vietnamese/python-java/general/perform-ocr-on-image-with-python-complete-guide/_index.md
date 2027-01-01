@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Thực hiện OCR trên hình ảnh trong Python một cách nhanh chóng. Tìm hiểu
   cách tải hình ảnh cho OCR, trích xuất văn bản từ mẫu quét và sử dụng OCR để nhận
   dạng hình ảnh trong Python.
-draft: false
 keywords:
 - perform OCR on image
 - load image for OCR
@@ -209,11 +209,11 @@ Chúng ta đã đi qua một ví dụ hoàn chỉnh, sẵn sàng cho môi trư�
 
 Hãy chạy script, điều chỉnh ngưỡng, và xem tài liệu của bạn trở nên có thể tìm kiếm trong vài phút. Có câu hỏi hay mẫu tài liệu khó chịu? Để lại bình luận bên dưới, chúng ta cùng giải quyết. Chúc lập trình vui vẻ! 
 
-![Perform OCR on image example](example.png "Perform OCR on image")
+
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã nguồn hoạt động đầy đủ với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/vi/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/vi/net/ocr-configuration/ocr-operation-with-language-selection/)

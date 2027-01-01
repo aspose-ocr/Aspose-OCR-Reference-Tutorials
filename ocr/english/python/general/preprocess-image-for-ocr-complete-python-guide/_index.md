@@ -182,7 +182,7 @@ A snippet of the JSON might look like this:
 
 Below is a before‑and‑after snapshot of the preprocessing pipeline. Notice how the contrast spikes and the noise disappears.
 
-![Preprocess image for OCR – original vs cleaned](/images/ocr_preprocess_example.png){: .align-center alt="preprocess image for OCR example"}
+
 
 *If you’re curious:* Swap out `ocrutil.preprocess` with your own OpenCV routine and you’ll still be following the same **preprocess image for OCR** philosophy—threshold, filter, then feed.
 
@@ -214,6 +214,6 @@ Happy coding, and may your OCR results be ever crisp!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/net/ocr-optimization/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/net/ocr-settings/set-threshold-value/)

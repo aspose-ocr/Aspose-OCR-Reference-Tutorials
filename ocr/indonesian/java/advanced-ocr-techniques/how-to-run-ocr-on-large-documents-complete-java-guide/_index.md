@@ -148,7 +148,7 @@ Page 2: Additional text recognized on the second page.
 
 Output konsol menunjukkan bahwa pipeline berfungsi end‑to‑end untuk **menjalankan OCR** pada dokumen yang dipindai besar.  
 
-![cara menjalankan OCR pada gambar TIFF yang dipindai](/images/ocr-java-example.png "Ilustrasi cara menjalankan OCR pada gambar TIFF yang dipindai")  
+  
 
 [cara menjalankan OCR pada gambar TIFF yang dipindai](/images/ocr-java-example.png "Ilustrasi cara menjalankan OCR pada gambar TIFF yang dipindai")  
 

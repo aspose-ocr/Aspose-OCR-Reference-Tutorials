@@ -229,12 +229,12 @@ public class TableOcrDemo {
 
 ขอให้เขียนโค้ดสนุกนะครับ และอย่าลังเลที่จะฝากคำถามหรือเรื่องราวความสำเร็จของคุณในคอมเมนต์ด้านล่าง!
 
-![ตัวอย่างการ OCR ตาราง](ocr-table-diagram.png "ตัวอย่างการ OCR ตาราง")
+
 
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [วิธีการจดจำสี่เหลี่ยมหน้าเพื่อ OCR Text Recognition ใน Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-- [สกัดข้อความจากภาพ Java ด้วย Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [วิธีการจดจำสี่เหลี่ยมหน้าเพื่อ OCR Text Recognition ใน Aspose.OCR](/ocr/th/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [สกัดข้อความจากภาพ Java ด้วย Aspose.OCR Detect Areas Mode](/ocr/th/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/th/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

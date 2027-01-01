@@ -194,4 +194,4 @@ Klaar voor de volgende uitdaging? Probeer dit te combineren met **extract text f
 
 Als je tegen een probleem aanloopt of een slimme optimalisatie wilt delen, laat dan een reactie achter. Happy coding!  
 
-![voorbeeld van hoe OCR Arabisch](arabic-ocr-example.png){alt="voorbeeld van hoe OCR Arabisch"}
+

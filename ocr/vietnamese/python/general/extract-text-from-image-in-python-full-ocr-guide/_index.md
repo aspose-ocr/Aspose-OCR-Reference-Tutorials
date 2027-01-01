@@ -76,7 +76,7 @@ Không cần kinh nghiệm trước về OCR; chỉ cần một môi trường P
 
 ---
 
-![Diagram showing the flow of extracting text from image using Python OCR](extract-text-from-image-python-ocr.png){alt="lưu đồ trích xuất văn bản từ hình ảnh bằng OCR Python"}
+
 
 ## Trích xuất Văn bản từ Hình ảnh – Hướng dẫn OCR Python Từng Bước
 
@@ -250,6 +250,6 @@ Có câu hỏi hoặc gặp khó khăn? Để lại bình luận bên dưới, v
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ cùng các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [How to extract table from image using Aspose.OCR for .NET](/ocr/english/net/text-recognition/recognize-table/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/vi/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/vi/net/ocr-optimization/)
+- [How to extract table from image using Aspose.OCR for .NET](/ocr/vi/net/text-recognition/recognize-table/)

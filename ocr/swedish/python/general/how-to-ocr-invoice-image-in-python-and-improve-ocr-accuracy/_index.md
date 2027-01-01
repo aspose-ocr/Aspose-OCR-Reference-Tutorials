@@ -228,5 +228,5 @@ Lycka till med kodandet, och njut av förbättrad pålitlighet i fakturabehandli
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man känner igen text från bild i Python med Aspose OCR](/ocr/english/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/)
-- [Free AI Resources: Hur man extraherar text från en bild med en OCR‑motor i](/ocr/english/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/)
+- [Hur man känner igen text från bild i Python med Aspose OCR](/ocr/sv/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/)
+- Free AI Resources: Hur man extraherar text från en bild med en OCR‑motor i

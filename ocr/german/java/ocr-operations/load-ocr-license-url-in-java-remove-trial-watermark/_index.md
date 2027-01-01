@@ -227,6 +227,6 @@ Viel Spaß beim Coden, und möge Ihr OCR‑Ergebnis sauber und ohne Wasserzeiche
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man die Lizenz setzt und die Aspose.OCR‑Lizenz in Java überprüft](/ocr/english/java/ocr-basics/set-license/)
-- [Wie man Text aus einem Bild von einer URL mit Aspose.OCR für Java extrahiert](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [Berechnen Sie den Schrägwinkel mit Aspose OCR Java – Vollständige Anleitung](/ocr/swedish/java/)
+- [Wie man die Lizenz setzt und die Aspose.OCR‑Lizenz in Java überprüft](/ocr/de/java/ocr-basics/set-license/)
+- [Wie man Text aus einem Bild von einer URL mit Aspose.OCR für Java extrahiert](/ocr/de/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Berechnen Sie den Schrägwinkel mit Aspose OCR Java – Vollständige Anleitung](/ocr/de/java/)

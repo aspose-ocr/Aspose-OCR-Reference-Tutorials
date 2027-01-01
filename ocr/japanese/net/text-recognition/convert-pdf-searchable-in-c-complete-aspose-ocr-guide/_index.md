@@ -45,7 +45,7 @@ url: /ja/net/text-recognition/convert-pdf-searchable-in-c-complete-aspose-ocr-gu
 
 これらのいずれかが欠けている場合は、今すぐ入手してください—そうしないとコードはコンパイルできません。
 
-![convert pdf searchable example](convert-pdf-searchable.png){: .center alt="検索可能なPDF変換例"}
+
 
 ## ステップ1: OCRエンジンの初期化（**convert pdf searchable**の核心）
 

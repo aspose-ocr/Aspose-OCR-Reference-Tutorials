@@ -47,7 +47,7 @@ In deze tutorial lopen we een **python ocr example** door die **convert pdf to t
 
 ---
 
-![Diagram van extract pdf text OCR workflow](extract-pdf-text-ocr.png "Diagram van extract pdf text OCR proces")
+
 
 *Alt‑tekst: Diagram dat de extract pdf text OCR workflow in Python illustreert.*
 
@@ -209,5 +209,5 @@ Als je problemen ondervindt, controleer dan of de PDF daadwerkelijk rasterafbeel
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Tekst uit afbeeldingen extraheren – OCR‑basis met Aspose.OCR voor Java](/ocr/english/java/ocr-basics/)
-- [Hoe OCR‑tekst van afbeelding met taal te gebruiken met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Tekst uit afbeeldingen extraheren – OCR‑basis met Aspose.OCR voor Java](/ocr/nl/java/ocr-basics/)
+- [Hoe OCR‑tekst van afbeelding met taal te gebruiken met Aspose.OCR](/ocr/nl/java/ocr-operations/perform-ocr-language-selection/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-15
 description: Python에서 맞춤법 검사를 적용해 AI가 생성한 텍스트를 즉시 교정하세요. LLM 출력물을 정리하는 재사용 가능한 후처리기를
   배워보세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -218,4 +218,4 @@ if __name__ == "__main__":
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 확장하거나 연관된 주제를 다룹니다. 각 자료는 완전한 코드 예시와 단계별 설명을 제공해 추가 API 기능을 마스터하고 다양한 구현 방식을 탐색할 수 있도록 돕습니다.
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/ko/java/ocr-operations/perform-ocr-language-selection/)

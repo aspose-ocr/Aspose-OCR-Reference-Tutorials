@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Python OCR‑handledning som visar hur du extraherar text från PNG‑filer,
   läser textbilder och känner igen bildtext med en enkel, licensfri motor.
-draft: false
 keywords:
 - python ocr tutorial
 - extract text png
@@ -249,7 +249,7 @@ Du bör se den igenkända strängen skrivas ut och en fil `sample_extracted.txt`
 
 ## Visuell översikt
 
-![Python OCR tutorial – load image for OCR and extract text from PNG](/images/python-ocr-flow.png)
+
 
 *Alt text:* *Python OCR‑handledningsdiagram som visar flödet från att ladda en bild för OCR till att extrahera text PNG.*
 
@@ -269,5 +269,5 @@ Har du frågor eller en knepig bild du inte kan knäcka? Lämna en kommentar ned
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Extrahera text från bild – OCR‑optimering med Aspose.OCR för .NET](/ocr/english/net/ocr-optimization/)
-- [Hur man OCR‑bilder med språk med Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Extrahera text från bild – OCR‑optimering med Aspose.OCR för .NET](/ocr/sv/net/ocr-optimization/)
+- [Hur man OCR‑bilder med språk med Aspose.OCR](/ocr/sv/java/ocr-operations/perform-ocr-language-selection/)

@@ -260,6 +260,6 @@ A: `recognize()` 只回傳純文字，但 Aocr 亦提供 `recognize_with_boxes()
 
 ## 接下來該學什麼？
 
-- [使用 Aspose OCR 從圖像提取文字 – 步驟指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [如何透過在 OCR 中準備矩形來提取圖像文字](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [使用 Aspose.OCR 偵測區域模式在 Java 中提取圖像文字](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [使用 Aspose OCR 從圖像提取文字 – 步驟指南](/ocr/zh-hant/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [如何透過在 OCR 中準備矩形來提取圖像文字](/ocr/zh-hant/net/ocr-optimization/prepare-rectangles/)
+- [使用 Aspose.OCR 偵測區域模式在 Java 中提取圖像文字](/ocr/zh-hant/java/ocr-operations/perform-ocr-detect-areas-mode/)

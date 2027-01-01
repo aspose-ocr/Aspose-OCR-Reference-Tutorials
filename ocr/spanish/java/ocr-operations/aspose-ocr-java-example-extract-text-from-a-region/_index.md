@@ -35,7 +35,7 @@ Quizá se pregunte por qué molestarse en restringir el OCR a un rectángulo en 
 
 Eso es todo. Sin motores OCR adicionales, sin binarios nativos, solo Java puro y Aspose.
 
-![Aspose OCR Java example screenshot](/images/aspose-ocr-java-example.png "Aspose OCR Java example showing region extraction")
+
 
 ## Ejemplo de Aspose OCR Java – Inicializar el motor OCR
 

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-01-02
 description: list machine learning models in Python – learn how to check available
   models, view ai models locally, and list models with python using ai_engine_module.
-draft: false
 keywords:
 - list machine learning models
 - check available models
@@ -165,7 +165,7 @@ It’s not as readable as the multi‑step version, but it demonstrates that **l
 
 ## Image illustration
 
-![list machine learning models diagram showing import → query → output flow](image.png "Diagram of the model‑listing process")
+
 
 *Alt text*: “list machine learning models diagram illustrating import, query, and output steps”
 

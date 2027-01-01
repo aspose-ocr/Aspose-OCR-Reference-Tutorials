@@ -244,4 +244,4 @@ Provalo con alcune foto diverse, gioca con il raggio del filtro e osserva l'accu
 
 Buon coding, e che il tuo OCR legga sempre correttamente! 
 
-![esempio di preprocessamento OCR immagine](/images/preprocess-image-ocr.png "preprocess OCR immagine – prima e dopo l'elaborazione")
+

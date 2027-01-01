@@ -222,4 +222,4 @@ Klaar voor de volgende stap? Probeer de taal te wijzigen naar Frans, experimente
 
 Happy coding, en moge je tekst‑extractie snel en accuraat zijn! 
 
-![Diagram showing parallel OCR workers handling multiple PNG files](/images/batch-ocr-diagram.png){: .center alt="Batch image OCR verwerkingsdiagram"}
+

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Εκπαιδευτικό σε Python OCR που δείχνει πώς να αναγνωρίζετε κείμενο εικόνας,
   να εκτελείτε OCR υψηλής ανάλυσης και να εξάγετε ισπανικό κείμενο χρησιμοποιώντας
   OCR επιταχυμένο με GPU.
-draft: false
 keywords:
 - python ocr tutorial
 - recognize image text
@@ -285,5 +285,5 @@ print(final_text)
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε σε πρόσθετα χαρακτηριστικά API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Κάνετε OCR Κειμένου σε Εικόνα με Γλώσσα Χρησιμοποιώντας Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Πώς να Αναγνωρίσετε Ορθογώνια Σελίδας για Αναγνώριση Κειμένου OCR στο Aspose.OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Πώς να Κάνετε OCR Κειμένου σε Εικόνα με Γλώσσα Χρησιμοποιώντας Aspose.OCR](/ocr/el/java/ocr-operations/perform-ocr-language-selection/)
+- [Πώς να Αναγνωρίσετε Ορθογώνια Σελίδας για Αναγνώριση Κειμένου OCR στο Aspose.OCR](/ocr/el/net/ocr-optimization/prepare-rectangles/)

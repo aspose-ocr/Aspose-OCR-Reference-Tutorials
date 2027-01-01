@@ -217,4 +217,4 @@ Buon coding, e che i tuoi risultati OCR siano sempre precisi! 🚀
 
 ---
 
-![Diagramma di un pipeline di pre‑elaborazione OCR che mostra i passaggi: carica immagine → correzione intelligente → riduzione del rumore → OCR → testo di output](ocr-preprocessing-pipeline.png "diagramma del pipeline di pre‑elaborazione OCR")
+

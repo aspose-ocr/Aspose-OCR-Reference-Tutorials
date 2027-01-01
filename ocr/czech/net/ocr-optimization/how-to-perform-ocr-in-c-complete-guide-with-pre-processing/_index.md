@@ -29,7 +29,7 @@ Už jste se někdy zamysleli **jak provádět OCR** na rozmazaném, nakloněném
 
 Dobrá zpráva? Přidáním několika chytrých předzpracovatelských kroků—**preprocess image for OCR**, **remove noise from image**, **auto deskew image** a **boost image contrast**—můžete během sekund proměnit nepořádek v čitelný text. Níže najdete připravený C# příklad, který přesně to dělá, plus vysvětlení každého filtru.
 
-![how to perform OCR example](ocr-example.png "how to perform OCR example")
+
 
 ## Co se naučíte
 

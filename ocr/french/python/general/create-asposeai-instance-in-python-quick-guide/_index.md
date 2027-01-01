@@ -260,6 +260,6 @@ Des questions sur les configurations personnalisées ou la journalisation avanc�
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d’API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Extraire du texte d’une image avec Aspose OCR – Guide étape par étape](/ocr/swedish/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Comment OCR le texte d’une image avec langue en utilisant Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Comment OCR des documents PDF avec Aspose.OCR pour Java](/ocr/english/java/ocr-operations/recognize-pdf/)
+- [Extraire du texte d’une image avec Aspose OCR – Guide étape par étape](/ocr/fr/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Comment OCR le texte d’une image avec langue en utilisant Aspose.OCR](/ocr/fr/java/ocr-operations/perform-ocr-language-selection/)
+- [Comment OCR des documents PDF avec Aspose.OCR pour Java](/ocr/fr/java/ocr-operations/recognize-pdf/)

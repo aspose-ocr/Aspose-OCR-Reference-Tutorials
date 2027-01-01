@@ -238,7 +238,7 @@ java -cp ".:aspose-ocr-23.12.jar" SpellCorrectionTutorial
 
 ---
 
-![Improve OCR accuracy example](/images/ocr-example.png){alt="提升 OCR 准确率的截图，展示已纠正的多语言文本"}
+
 
 ---
 

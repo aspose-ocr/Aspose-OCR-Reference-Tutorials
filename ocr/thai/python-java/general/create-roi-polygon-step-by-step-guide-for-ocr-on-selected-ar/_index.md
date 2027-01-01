@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: สร้างโพลิกอน ROI เพื่อรัน OCR บนพื้นที่ที่เลือก เรียนรู้วิธีกำหนดหลายพื้นที่
   ลงทะเบียนและดึงข้อความด้วยเครื่องมือ OCR ของ Python.
-draft: false
 keywords:
 - create roi polygon
 - ocr on selected area
@@ -198,7 +198,7 @@ print(result)
 
 ### ภาพรวมเชิงภาพ  
 
-![Diagram showing two ROI polygons on a sample image](roi_diagram.png){alt="ตัวอย่างการสร้าง ROI polygon แสดงสองพื้นที่ที่เลือก"}
+
 
 แผนภาพแสดงว่า rectangle สองอัน (สีน้ำเงินและสีเขียว) ตรงกับภาพพื้นฐานอย่างไร, เน้นส่วนที่ OCR เอนจินจะอ่าน.
 

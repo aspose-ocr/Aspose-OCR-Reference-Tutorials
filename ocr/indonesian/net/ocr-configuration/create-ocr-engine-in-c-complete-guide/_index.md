@@ -252,6 +252,6 @@ Cobalah hal tersebut, dan Anda akan memiliki fondasi OCR yang kuat siap untuk ap
 
 ## Tutorial Terkait
 
-- [Cara Mengekstrak OCR – Konfigurasi OCR](/ocr/english/net/ocr-configuration/)
-- [Cara Mendapatkan Hasil OCR dengan Aspose.OCR untuk .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Cara OCR PDF di .NET dengan Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [Cara Mengekstrak OCR – Konfigurasi OCR](/ocr/id/net/ocr-configuration/)
+- [Cara Mendapatkan Hasil OCR dengan Aspose.OCR untuk .NET](/ocr/id/net/text-recognition/get-recognition-result/)
+- [Cara OCR PDF di .NET dengan Aspose.OCR](/ocr/id/net/text-recognition/recognize-pdf/)

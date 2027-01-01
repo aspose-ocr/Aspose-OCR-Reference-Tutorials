@@ -253,6 +253,6 @@ public class GpuOcrDemo {
 
 ## دروس ذات صلة
 
-- [استخراج نص من الصور – أساسيات OCR مع Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [استخراج نص من صورة Java باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [كيفية OCR نص الصورة باستخدام اللغة مع Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [استخراج نص من الصور – أساسيات OCR مع Aspose.OCR for Java](/ocr/ar/java/ocr-basics/)
+- [استخراج نص من صورة Java باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [كيفية OCR نص الصورة باستخدام اللغة مع Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-language-selection/)

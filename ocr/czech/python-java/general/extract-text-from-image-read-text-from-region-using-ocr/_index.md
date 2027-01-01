@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Extrahujte text z obrázku pomocí Python OCR. Naučte se, jak načíst obrázek
   pro OCR, přečíst text z oblasti a extrahovat text z faktury pomocí několika řádků
   kódu.
-draft: false
 keywords:
 - extract text from image
 - read text from region
@@ -51,7 +51,7 @@ Pokud už máte vše připravené, skvěle – pojďme na to. Pokud ne, stáhně
 
 ---
 
-![Příklad extrakce textu z obrázku](extract-text-from-image.png "Extrahování textu z obrázku – ukázka OCR podle oblasti")
+
 
 *Obrázek výše ilustruje oblast (červený obdélník), na kterou se zaměříme pro **extrahování textu z obrázku**.*
 
@@ -250,5 +250,5 @@ Klidně experimentujte
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/cs/net/ocr-optimization/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/cs/net/ocr-optimization/prepare-rectangles/)

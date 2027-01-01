@@ -46,7 +46,7 @@ Bonne nouvelle ? Avec seulement quelques lignes de Python et un pipeline de pr
 
 Si vous utilisez une vraie bibliothèque OCR comme `pytesseract`, vous pouvez remplacer `OcrEngine` par la classe appropriée — tout le reste reste identique.
 
-![](how-to-run-ocr-example.png "exemple d'exécution de l'OCR montrant un formulaire numérisé et le texte extrait")
+
 
 *Texte alternatif : comment exécuter l'OCR sur un document numérisé et visualiser le texte extrait.*
 

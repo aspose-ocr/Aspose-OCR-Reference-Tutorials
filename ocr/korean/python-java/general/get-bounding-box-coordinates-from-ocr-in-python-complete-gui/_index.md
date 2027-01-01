@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Python을 사용하여 이미지에서 경계 상자 좌표를 가져옵니다. Aspose OCR과 JSON 파싱을 활용해 몇 분 안에 이미지에서
   텍스트를 추출하는 방법을 배워보세요.
-draft: false
 keywords:
 - get bounding box coordinates
 - extract text from image python
@@ -314,5 +314,5 @@ def box_to_rect(box):
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 추가 API 기능을 마스터하고 다양한 구현 방식을 탐색할 수 있도록 단계별 코드 예제를 제공합니다.
 
-- [이미지 인식에서 JSON 결과를 사용하기 위한 Aspose OCR 활용법](/ocr/english/net/text-recognition/get-result-as-json/)
-- [OCR에서 사각형을 준비해 이미지에서 텍스트 추출하기](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [이미지 인식에서 JSON 결과를 사용하기 위한 Aspose OCR 활용법](/ocr/ko/net/text-recognition/get-result-as-json/)
+- [OCR에서 사각형을 준비해 이미지에서 텍스트 추출하기](/ocr/ko/net/ocr-optimization/prepare-rectangles/)

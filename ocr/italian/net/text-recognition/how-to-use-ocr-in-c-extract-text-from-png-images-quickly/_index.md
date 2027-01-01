@@ -228,4 +228,4 @@ Provalo con i tuoi documenti, sperimenta con lingue diverse, e magari collega l'
 - **Pulizia post‑OCR** usando espressioni regolari per normalizzare date, importi o ID.  
 - **Integra con Azure Cognitive Services** se ti serve OCR basato su cloud con funzionalità aggiuntive.  
 
-Sentiti libero di lasciare un commento se incontri problemi, o condividi come hai esteso questo flusso di base. Buon coding!   (Image: ![OCR result screenshot showing extracted text](/images/ocr-result.png){.align-center alt="esempio di output di come usare OCR"} )
+Sentiti libero di lasciare un commento se incontri problemi, o condividi come hai esteso questo flusso di base. Buon coding!   (Image:  )

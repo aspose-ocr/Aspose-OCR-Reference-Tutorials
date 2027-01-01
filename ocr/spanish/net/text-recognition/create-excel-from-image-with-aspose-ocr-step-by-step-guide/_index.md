@@ -236,6 +236,6 @@ Pruébalo con algunas capturas de pantalla de ejemplo—quizá un recibo de vent
 
 ---
 
-![Ejemplo de crear Excel a partir de una imagen](image.png "Crear Excel a partir de una imagen - Salida de Aspose OCR")
+
 
 *Leyenda de la imagen: El archivo Excel generado refleja la tabla original capturada en el PNG.*

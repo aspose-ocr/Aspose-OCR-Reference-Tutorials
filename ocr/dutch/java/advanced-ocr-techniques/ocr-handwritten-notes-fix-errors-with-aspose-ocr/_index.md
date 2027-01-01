@@ -252,7 +252,7 @@ Je hebt nu een complete, end‑to‑end oplossing voor **notities omzetten naar 
 
 Voel je vrij om het voorbeeld aan te passen, je eigen woordenboeken toe te voegen, en je ervaringen te delen in de reacties. Happy coding!
 
-![Schermafbeelding die gecorrigeerde OCR-uitvoer voor handgeschreven notities toont](/images/ocr_handwritten_notes_result.png "ocr handgeschreven notities output")
+
 
 ---
 

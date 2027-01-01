@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Πώς να ορίσετε τη γλώσσα σε μια μηχανή OCR και να εξάγετε χειρόγραφο
   κείμενο από εικόνες – βήμα‑βήμα οδηγός για τη μετατροπή εικόνας σε κείμενο.
-draft: false
 keywords:
 - how to set language
 - extract handwritten text
@@ -61,7 +61,7 @@ ocr_engine.recognize_handwritten = True
 
 > **Συμβουλή:** Αν επεξεργάζεστε έγγραφα σε πολλαπλές γλώσσες, δημιουργήστε ξεχωριστό engine ανά γλώσσα ή αλλάξτε δυναμικά το `ocr_engine.language` πριν από κάθε κλήση. Αυτό αποφεύγει το κόστος φόρτωσης αχρησιμοποίητων συνόλων χαρακτήρων.
 
-![Screenshot of OCR engine configuration showing how to set language](/images/ocr-set-language.png "How to set language on OCR engine")
+
 
 *Image alt text: “Πώς να ορίσετε τη γλώσσα στην οθόνη ρύθμισης του OCR engine.”*
 

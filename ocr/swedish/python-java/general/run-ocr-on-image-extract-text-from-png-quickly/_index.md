@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Kör OCR på bilden för att extrahera text från PNG och skapa en sökbar
   PDF. Lär dig hur du känner igen text i en bild och konverterar PNG till PDF på några
   minuter.
-draft: false
 keywords:
 - run OCR on image
 - extract text from png
@@ -144,7 +144,7 @@ Den **förväntade utdata** är en UTF‑8‑kodad `.hocr`‑fil som ser ut unge
 
 Om du avkommenterar PDF‑avsnittet får du även `article_searchable.pdf`, som du kan öppna i vilken PDF‑visare som helst och använda **Ctrl + F**‑sökfältet för att omedelbart hitta ord.
 
-![Exempel på OCR på bild resultat](example.png "Kör OCR på bild – hOCR- och PDF-resultat")
+
 
 ## Hur du extraherar text från PNG med OcrEngine
 

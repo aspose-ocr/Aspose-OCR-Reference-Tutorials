@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: 在您的 AI 流程中加入拼寫檢查器，並學習如何設定後處理器、加入後處理，以及在 Python 中應用拼寫檢查。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -198,6 +198,6 @@ if __name__ == "__main__":
 
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [提升影像 OCR 準確度：使用拼字檢查](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
-- [OCR 後處理 – 取得字元選項](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [如何使用 AspOCR：為 .NET 影像 OCR 進行前置過濾](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [提升影像 OCR 準確度：使用拼字檢查](/ocr/zh-hant/net/ocr-optimization/result-correction-with-spell-checking/)
+- [OCR 後處理 – 取得字元選項](/ocr/zh-hant/net/text-recognition/get-choices-for-recognized-characters/)
+- [如何使用 AspOCR：為 .NET 影像 OCR 進行前置過濾](/ocr/zh-hant/net/ocr-optimization/preprocessing-filters-for-image/)

@@ -40,7 +40,7 @@ url: /hi/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-with-a
 
 बस इतना ही। यदि आपने ये बिंदु चेक कर लिए हैं, तो आप शुरू करने के लिए तैयार हैं।
 
-![OCR वर्कफ़्लो दिखाने वाला आरेख – OCR का उपयोग करके छवि से टेक्स्ट निकालना](/images/ocr-workflow.png)
+
 
 ## चरण 1: Aspose.OCR स्थापित करें और नेमस्पेस जोड़ें
 

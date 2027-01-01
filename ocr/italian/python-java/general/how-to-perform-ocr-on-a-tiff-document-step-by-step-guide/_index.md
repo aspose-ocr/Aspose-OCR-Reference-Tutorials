@@ -43,7 +43,7 @@ In questo tutorial ti guideremo attraverso tutto ciò che devi sapere: dall'inst
 
 Nessun servizio esterno, nessuna chiave cloud—solo codice locale che si esegue in pochi secondi.
 
-![esempio di come eseguire OCR](/images/ocr-example.png "come eseguire OCR su un documento TIFF")
+
 
 *Testo alternativo dell'immagine: come eseguire OCR su un documento TIFF – anteprima del testo estratto.*
 

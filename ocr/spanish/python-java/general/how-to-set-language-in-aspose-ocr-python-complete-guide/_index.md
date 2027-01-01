@@ -157,7 +157,7 @@ Si ves los códigos exactos que agregaste al diccionario, has dominado con éxit
 
 ## Referencia visual
 
-![cómo establecer el idioma en Aspose OCR ejemplo](image.png "Captura de pantalla que muestra cómo establecer el idioma en el ejemplo de Aspose OCR Python")
+
 
 *Texto alternativo:* **how to set language** captura de pantalla que ilustra la asignación de la propiedad de idioma en un IDE de Python.
 

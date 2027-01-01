@@ -153,7 +153,7 @@ The default spell‑corrector works well for everyday English, but you might nee
 
 ## Visual Overview (Optional)
 
-![aspose ocr java example 처리 단계 를 보여주는 OCR 흐름도](/images/ocr-flow.png){alt="aspose ocr java example 흐름"}
+
 
 이 다이어그램은 네 단계 파이프라인을 보여줍니다: 구성 → 엔진 초기화 → 이미지 인식 → 교정된 출력.
 
@@ -177,6 +177,6 @@ The default spell‑corrector works well for everyday English, but you might nee
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 다양한 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose OCR로 텍스트 이미지 인식 – 전체 Java OCR 튜토리얼](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Aspose.OCR Detect Areas 모드로 이미지에서 텍스트 추출 (Java)](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Aspose.OCR BufferedImage를 사용하여 Java에서 이미지 → 텍스트 변환](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Aspose OCR로 텍스트 이미지 인식 – 전체 Java OCR 튜토리얼](/ocr/ko/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Aspose.OCR Detect Areas 모드로 이미지에서 텍스트 추출 (Java)](/ocr/ko/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Aspose.OCR BufferedImage를 사용하여 Java에서 이미지 → 텍스트 변환](/ocr/ko/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

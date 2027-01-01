@@ -230,7 +230,7 @@ foreach (string file in Directory.GetFiles(folderPath, "*.jpg"))
 
 如果你想在文章中加入可视化提示，可以嵌入控制台输出的截图：
 
-![c# OCR 教程控制台输出显示提取的文本](/images/ocr-console.png)
+
 
 ## 常见问题与边缘情况
 

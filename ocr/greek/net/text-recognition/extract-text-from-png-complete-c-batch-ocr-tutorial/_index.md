@@ -39,7 +39,7 @@ url: /el/net/text-recognition/extract-text-from-png-complete-c-batch-ocr-tutoria
 
 Αυτό είναι όλο. Αν τα έχεις ήδη, είσαι έτοιμος να ξεκινήσεις.
 
-![εξαγωγή κειμένου από png παράδειγμα](image.png "εξαγωγή κειμένου από png επίδειξη στιγμιότυπο")
+
 
 *Κείμενο alt εικόνας: “εξαγωγή κειμένου από png χρησιμοποιώντας C# batch OCR”*
 

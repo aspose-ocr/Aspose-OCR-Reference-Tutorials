@@ -78,7 +78,7 @@ url: /ar/python-java/general/how-to-preprocess-images-for-ocr-complete-python-gu
 
 فيما يلي نُفصِّل كل خطوة، نشرح **لماذا** هي مهمة، ونُظهر الشيفرة الدقيقة التي تحتاجها.
 
-![مثال على كيفية معالجة الصور قبل OCR](image.png "مثال على كيفية معالجة الصور قبل OCR")
+
 
 ## الخطوة 1: إنشاء كائن محرك OCR
 
@@ -220,6 +220,6 @@ Die schnelle braune Füchsin springt über den faulen Hund.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شاملة مع شيفرات تعمل بالكامل وشروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/ar/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/ar/net/ocr-settings/set-threshold-value/)
+- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/ar/net/image-and-drawing-recognition/perform-ocr-on-image/)

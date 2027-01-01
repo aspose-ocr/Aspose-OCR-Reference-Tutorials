@@ -177,6 +177,6 @@ Kodu kendi kullanım senaryonuza göre uyarlamaktan çekinmeyin, iyi kodlamalar!
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Windows.Media.Ocr'ı kullanarak C#'ta metin görüntüsü tanıma – Tam OCR Rehberi](/ocr/english/net/text-recognition/recognize-text-image-in-c-full-ocr-guide/)
-- [C#'ta OCR Kullanımı – Görüntüden Metni Asenkron Olarak Çıkarma](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-asynchronously/)
-- [C#'ta OCR Kullanımı – Aspose OCR ile Görüntüden Metin Çıkarma](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-with-aspose-ocr/)
+- [Windows.Media.Ocr'ı kullanarak C#'ta metin görüntüsü tanıma – Tam OCR Rehberi](/ocr/tr/net/text-recognition/recognize-text-image-in-c-full-ocr-guide/)
+- [C#'ta OCR Kullanımı – Görüntüden Metni Asenkron Olarak Çıkarma](/ocr/tr/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-asynchronously/)
+- [C#'ta OCR Kullanımı – Aspose OCR ile Görüntüden Metin Çıkarma](/ocr/tr/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-with-aspose-ocr/)

@@ -74,7 +74,7 @@ Trong hướng dẫn này chúng ta sẽ đi qua các bước chính xác để 
 
 ---
 
-![Create searchable PDF example showing an invoice image turned into a PDF with hidden text layer](/images/create-searchable-pdf.png)
+
 
 ## Bước 1: Khởi tạo OCR Engine – **how to ocr image**
 
@@ -230,6 +230,6 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử thêm watermark, hợp nh�
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong bài viết này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/vi/net/text-recognition/recognize-pdf/)
+- [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/vi/net/ocr-optimization/save-multipage-result-as-document/)
+- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/vi/net/image-and-drawing-recognition/perform-ocr-on-image/)

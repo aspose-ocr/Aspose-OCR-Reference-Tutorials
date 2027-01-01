@@ -37,7 +37,7 @@ url: /ko/net/ocr-optimization/how-to-ocr-image-boost-contrast-remove-noise/
 
 그게 전부입니다. 준비가 되셨다면 바로 코드로 넘어갑니다.
 
-![how to ocr image example](/images/ocr-demo.png){alt="이미지 OCR 예시"}
+
 
 ## Step 1: OCR 엔진 초기화 – 이미지 OCR을 올바르게 수행하기  
 

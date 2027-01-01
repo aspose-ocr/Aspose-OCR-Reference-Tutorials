@@ -40,7 +40,7 @@ url: /ko/net/text-recognition/how-to-create-epub-from-images-in-c-step-by-step-g
 
 ---
 
-![스캔 이미지에서 ePub 만들기](/images/how-to-create-epub.png "Aspose OCR을 사용하여 스캔 이미지에서 ePub 만들기")
+
 
 ## 1단계 – 프로젝트 설정 및 Aspose.OCR 설치
 

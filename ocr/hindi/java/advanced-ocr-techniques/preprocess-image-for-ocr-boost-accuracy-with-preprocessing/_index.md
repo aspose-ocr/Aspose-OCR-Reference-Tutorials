@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Aspose OCR Java का उपयोग करके इमेज को प्रीप्रोसेस करें और प्रीप्रोसेसिंग
   के माध्यम से OCR की सटीकता को नाटकीय रूप से सुधारें। एक पूर्ण चरण‑दर‑चरण गाइड का
   पालन करें।
-draft: false
 keywords:
 - preprocess image for OCR
 - improve OCR accuracy with preprocessing
@@ -168,7 +168,7 @@ This is a sample text line for OCR testing.
 
 नीचे एक स्कीमैटिक है कि इमेज प्रत्येक फ़िल्टर से कैसे गुजरती है। यह आपके टीममेट्स को प्रक्रिया समझाने या दस्तावेज़ में एम्बेड करने में मदद कर सकता है।
 
-![preprocess image for OCR पाइपलाइन आरेख](pipeline.png "AutoDeskew → DenoiseMedian → ContrastStretch चरणों को दिखाने वाला आरेख preprocess image for OCR के लिए")
+
 
 *Alt text:* *preprocess image for OCR आरेख जो पहचान से पहले लागू किए गए तीन फ़िल्टरों को दर्शाता है।*
 
@@ -228,6 +228,6 @@ public class PreprocessDemo {
 
 ## आगे आप क्या सीखें?
 
-- [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट OCR कैसे करें](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Aspose.OCR डिटेक्ट एरिया मोड के साथ जावा में इमेज से टेक्स्ट निकालें](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Aspose.OCR का उपयोग करके जावा में स्क्यू एंगल कैसे गणना करें](/ocr/english/java/ocr-basics/calculate-skew-angle/)
+- [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट OCR कैसे करें](/ocr/hi/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose.OCR डिटेक्ट एरिया मोड के साथ जावा में इमेज से टेक्स्ट निकालें](/ocr/hi/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Aspose.OCR का उपयोग करके जावा में स्क्यू एंगल कैसे गणना करें](/ocr/hi/java/ocr-basics/calculate-skew-angle/)

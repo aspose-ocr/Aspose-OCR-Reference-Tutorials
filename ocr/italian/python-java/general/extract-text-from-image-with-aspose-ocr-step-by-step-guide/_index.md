@@ -192,4 +192,4 @@ Pronto per il passo successivo? Prova a integrare questo script in un'API Flask 
 
 Buon coding, e che il tuo testo estratto sia sempre pulito!  
 
-![Workflow diagram showing how to extract text from image using Aspose OCR](workflow.png){: .center-image alt="Workflow to extract text from image using Aspose OCR"}
+

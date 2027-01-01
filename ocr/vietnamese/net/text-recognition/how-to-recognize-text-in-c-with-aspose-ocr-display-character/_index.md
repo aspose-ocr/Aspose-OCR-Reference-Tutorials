@@ -150,7 +150,7 @@ Evaluation limit remaining: 9873
 
 Các số của bạn sẽ khác nhau tùy vào nội dung ảnh và hạn ngạch hiện tại, nhưng cấu trúc vẫn giống nhau.
 
-![how to recognize text example](ocr-screenshot.png "how to recognize text example")
+
 
 ## Câu Hỏi Thường Gặp & Trường Hợp Cạnh
 

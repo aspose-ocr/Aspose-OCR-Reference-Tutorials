@@ -45,7 +45,7 @@ url: /zh/java/ocr-operations/load-image-for-ocr-with-aspose-ocr-java-complete-gu
 
 不需要任何 Aspose 经验，只需一个兼容 Java 的 IDE 和一张小图片。让我们开始吧。
 
-![展示加载图像进行 OCR、应用拼写纠正并检索文本流程的图示](load-image-ocr.png "加载图像进行 OCR 图示")
+
 
 ## 第一步 – 加载图像进行 OCR
 
@@ -161,6 +161,6 @@ for (String path : imagePaths) {
 
 ## 接下来你应该学习什么？
 
-- [使用 Aspose.OCR 进行语言 OCR 图像文本](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [使用 Aspose.OCR 检测区域模式从 Java 图像中提取文本](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [使用 Aspose.OCR BufferedImage 将图像转换为 Java 文本](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [使用 Aspose.OCR 进行语言 OCR 图像文本](/ocr/zh/java/ocr-operations/perform-ocr-language-selection/)
+- [使用 Aspose.OCR 检测区域模式从 Java 图像中提取文本](/ocr/zh/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [使用 Aspose.OCR BufferedImage 将图像转换为 Java 文本](/ocr/zh/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

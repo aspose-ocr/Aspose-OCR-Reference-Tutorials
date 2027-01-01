@@ -92,7 +92,7 @@ url: /el/java/advanced-ocr-techniques/automatic-language-detection-in-java-ocr-s
 
 Παρακάτω είναι το πλήρες, έτοιμο προς εκτέλεση πρόγραμμα.
 
-![Αυτόματη ανίχνευση γλώσσας σε PNG με μεικτή γλώσσα](/images/mixed-eng-rus.png "παράδειγμα αυτόματης ανίχνευσης γλώσσας")
+
 
 ## Πώς να προσθέσετε την java ocr maven dependency;
 Η εξάρτηση Maven είναι ένα σύντομο απόσπασμα XML που λέει στο Maven ποια βιβλιοθήκη να κατεβάσει.  

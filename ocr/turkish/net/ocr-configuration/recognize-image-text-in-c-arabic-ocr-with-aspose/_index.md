@@ -46,7 +46,7 @@ Neden Arapça dilini açıkça yüklemeniz gerektiği, isteğe bağlı dil‑mod
 
 Başka bir üçüncü‑taraf aracı gerekmez; Aspose görüntü çözümlemeden dil‑modeli yönetimine kadar her şeyi halleder.
 
-![recognize image text example](/images/recognize-image-text-arabic-receipt.png "Diagram showing recognize image text from an Arabic receipt")
+
 
 ## Adım 1: Projeyi Oluşturun ve Aspose OCR'ı Yükleyin
 

@@ -39,7 +39,7 @@ url: /zh-hant/net/text-recognition/how-to-use-aspose-ocr-to-recognize-chinese-te
 
 就這些——沒有其他需求。讓我們開始吧。
 
-![如何使用 Aspose OCR 範例](/images/how-to-use-aspose-ocr.png "如何使用 Aspose OCR 範例")
+
 
 ## 步驟 1：安裝 Aspose.OCR NuGet 套件
 

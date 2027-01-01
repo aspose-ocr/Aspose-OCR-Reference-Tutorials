@@ -162,7 +162,7 @@ Pro‑tip: plaats de `set_license`‑aanroep in een eigen `try/except`‑blok al
 
 ## Visuele samenvatting
 
-![hoe licentie instellen in Aspose OCR voorbeeld](/images/aspose-ocr-license.png "hoe licentie instellen in Aspose OCR voorbeeld")
+
 
 *De screenshot toont het script dat “License OK” afdrukt na een succesvolle activatie.*
 

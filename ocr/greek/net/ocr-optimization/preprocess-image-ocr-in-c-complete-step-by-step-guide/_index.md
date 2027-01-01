@@ -240,4 +240,4 @@ class PreprocessExample
 
 Καλός κώδικας, και εύχομαι το OCR σας πάντα να διαβάζει καθαρά! 
 
-![παράδειγμα προεπεξεργασίας OCR εικόνας](/images/preprocess-image-ocr.png "preprocess image OCR – πριν και μετά την επεξεργασία")
+

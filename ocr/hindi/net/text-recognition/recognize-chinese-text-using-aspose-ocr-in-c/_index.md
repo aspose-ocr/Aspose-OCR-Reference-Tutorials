@@ -251,4 +251,4 @@ Parallel.ForEach(imageFiles, file =>
 
 --- 
 
-![Diagram showing OCR flow to recognize chinese text](ocr-flow.png)
+

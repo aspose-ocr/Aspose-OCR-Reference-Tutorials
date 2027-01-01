@@ -200,7 +200,7 @@ for page, result in zip(tiff_image.pages, page_results):
     page.show()   # Opens the annotated page
 ```
 
-![How to use OCR in Python – OCR overlay on a TIFF page](ocr_overlay_example.png)
+
 
 *Alternatív szöveg:* How to use OCR in Python – a felismert szöveg vizuális átfedése egy TIFF oldalon.
 
@@ -238,6 +238,6 @@ Próbáld ki a saját beolvasott könyveiddel, számláiddal vagy archivált ké
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Szöveg kinyerése képből Aspose OCR‑rel – Lépésről‑lépésre útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Hogyan nyerjünk ki szöveget TIFF‑ből Aspose.OCR Java‑val](/ocr/english/java/ocr-operations/recognize-tiff/)
-- [Hogyan végezzünk képszöveg‑kinyerést stream‑ből Aspose OCR használatával](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Szöveg kinyerése képből Aspose OCR‑rel – Lépésről‑lépésre útmutató](/ocr/hu/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Hogyan nyerjünk ki szöveget TIFF‑ből Aspose.OCR Java‑val](/ocr/hu/java/ocr-operations/recognize-tiff/)
+- [Hogyan végezzünk képszöveg‑kinyerést stream‑ből Aspose OCR használatával](/ocr/hu/net/image-and-drawing-recognition/recognize-image-from-stream/)

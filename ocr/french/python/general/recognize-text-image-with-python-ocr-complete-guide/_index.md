@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Apprenez à reconnaître les images de texte avec l'OCR Python, à extraire
   le texte des fichiers PNG et à afficher le texte reconnu avec une gestion d’erreurs
   robuste.
-draft: false
 keywords:
 - recognize text image
 - extract text png
@@ -241,5 +241,5 @@ Essayez-le avec vos propres captures d'écran, jouez avec le prétraitement d'im
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment effectuer l'extraction de texte d'image depuis un flux avec Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Convertir une image en texte – Effectuer l'OCR sur une image depuis une URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Comment effectuer l'extraction de texte d'image depuis un flux avec Aspose OCR](/ocr/fr/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Convertir une image en texte – Effectuer l'OCR sur une image depuis une URL](/ocr/fr/net/ocr-optimization/perform-ocr-on-image-from-url/)

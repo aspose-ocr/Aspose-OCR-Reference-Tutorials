@@ -207,7 +207,7 @@ Aspose OCR có thể làm việc trên bitmap được trích xuất từ PDF. �
 
 ## Hình minh hoạ
 
-![how to use aspose OCR example](/images/aspose-ocr-arabic.png "how to use aspose OCR example – C# code screenshot")
+
 
 Ảnh chụp màn hình trên cho thấy đầu ra console sau khi chạy ví dụ đầy đủ.
 

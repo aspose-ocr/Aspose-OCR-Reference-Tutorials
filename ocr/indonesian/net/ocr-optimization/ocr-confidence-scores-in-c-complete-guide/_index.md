@@ -252,6 +252,6 @@ Selamat coding, dan semoga confidence scores Anda selalu tinggi!
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Cara Mendapatkan Pilihan Karakter OCR untuk Karakter yang Diakui dalam Pengenalan Gambar](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [Cara Menggunakan Aspose OCR untuk Hasil JSON dalam Pengenalan Gambar](/ocr/english/net/text-recognition/get-result-as-json/)
+- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/id/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Cara Mendapatkan Pilihan Karakter OCR untuk Karakter yang Diakui dalam Pengenalan Gambar](/ocr/id/net/text-recognition/get-choices-for-recognized-characters/)
+- [Cara Menggunakan Aspose OCR untuk Hasil JSON dalam Pengenalan Gambar](/ocr/id/net/text-recognition/get-result-as-json/)

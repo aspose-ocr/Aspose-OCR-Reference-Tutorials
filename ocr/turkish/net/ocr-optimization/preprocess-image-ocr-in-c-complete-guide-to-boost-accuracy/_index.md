@@ -180,4 +180,4 @@ Kendi gürültülü taramalarınızla deneyin—filtre parametrelerini ayarlayı
 
 Kodlamaktan keyif alın, ve OCR'ınız her zaman kristal gibi net olsun! 
 
-![görüntü OCR ön işleme örneği](/images/ocr-preprocess-example.png "OCR ön işleme adımlarının illüstrasyonu")
+

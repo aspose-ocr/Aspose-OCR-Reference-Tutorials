@@ -189,7 +189,7 @@ Beachten Sie, wie die KI‑verbesserte Version die Verwechslungen von Null‑Buc
 
 Unten finden Sie ein einfaches Diagramm, das den Ablauf skizziert. Der Alt‑Text enthält das Haupt‑Keyword zur SEO‑Erfüllung.
 
-![Diagram showing steps to run OCR on PDF and improve OCR accuracy with an AI post‑processor](run-ocr-on-pdf-diagram.png)
+
 
 ---
 
@@ -251,6 +251,6 @@ Wenn Sie mitgearbeitet haben, besitzen Sie nun eine solide Grundlage für den Au
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man PDF in .NET mit Aspose.OCR OCRt](/ocr/english/net/text-recognition/recognize-pdf/)
-- [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)
-- [.NET에서 Aspose.OCR을 사용하여 PDF OCR하는 방법](/ocr/korean/net/text-recognition/recognize-pdf/)
+- [Wie man PDF in .NET mit Aspose.OCR OCRt](/ocr/de/net/text-recognition/recognize-pdf/)
+- [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/de/net/text-recognition/recognize-pdf/)
+- [.NET에서 Aspose.OCR을 사용하여 PDF OCR하는 방법](/ocr/de/net/text-recognition/recognize-pdf/)

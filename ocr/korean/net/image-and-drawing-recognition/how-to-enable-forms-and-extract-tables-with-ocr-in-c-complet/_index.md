@@ -201,7 +201,7 @@ A: 예. 평가판 라이선스는 월 100페이지로 제한되며, 정식 라�
 
 다음으로 샘플 이미지를 다중 페이지 청구서 PDF로 교체하고, `ocrEngine.Config.AutoRotate` 를 실험하거나 추출된 데이터를 데이터베이스에 파이프라인으로 연결해 보세요. 이러한 확장은 **detect tables OCR** 및 **use OCR C#** 를 프로덕션 환경에서 마스터하는 데 도움이 됩니다.
 
-![how to enable forms with OCR C#](image.png)
+
 [how to enable forms with OCR C#](image.png)
 
 ---

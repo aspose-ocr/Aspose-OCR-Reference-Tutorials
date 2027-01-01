@@ -91,7 +91,7 @@ url: /ar/java/advanced-ocr-techniques/automatic-language-detection-in-java-ocr-s
 
 فيما يلي البرنامج الكامل الجاهز للتنفيذ.
 
-![الكشف التلقائي عن اللغة في صورة PNG متعددة اللغات](/images/mixed-eng-rus.png "مثال على الكشف التلقائي عن اللغة")
+
 
 ## كيف تضيف java ocr maven dependency؟
 اعتماد Maven هو مقطع XML قصير يخبر Maven أي مكتبة يجب تنزيلها.  

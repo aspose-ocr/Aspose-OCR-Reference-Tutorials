@@ -75,7 +75,7 @@ url: /zh-hant/java/advanced-ocr-techniques/recognize-text-from-images-with-java-
 
 如果您缺少上述任一項，請從 Oracle 或 AdoptOpenJDK 下載最新的 JDK，並建立一個簡單的 Maven 專案——不需要任何花俏的設定。
 
-![辨識影像文字示意圖](image.png){alt="辨識影像文字示意圖"}
+
 [辨識影像文字示意圖](image.png)
 
 ## Aspose OCR 函式庫說明

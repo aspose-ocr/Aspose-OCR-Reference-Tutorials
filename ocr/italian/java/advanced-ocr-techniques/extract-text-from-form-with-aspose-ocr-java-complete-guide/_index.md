@@ -244,6 +244,6 @@ Qual è il prossimo passo? Prova ad ampliare la ROI per catturare più campi, sp
 
 ## Tutorial correlati
 
-- [Estrai immagini di testo – Nozioni di base OCR con Aspose.OCR per Java](/ocr/english/java/ocr-basics/)
-- [Estrai testo da immagine Java con Aspose.OCR modalità rilevamento aree](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Come fare OCR su testo immagine con lingua usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Estrai immagini di testo – Nozioni di base OCR con Aspose.OCR per Java](/ocr/it/java/ocr-basics/)
+- [Estrai testo da immagine Java con Aspose.OCR modalità rilevamento aree](/ocr/it/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Come fare OCR su testo immagine con lingua usando Aspose.OCR](/ocr/it/java/ocr-operations/perform-ocr-language-selection/)

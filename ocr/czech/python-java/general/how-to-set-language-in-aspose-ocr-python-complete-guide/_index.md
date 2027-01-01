@@ -154,7 +154,7 @@ Pokud vidíte přesně kódy, které jste přidali do slovníku, úspěšně jst
 
 ## Vizuální reference
 
-![jak nastavit jazyk v Aspose OCR příklad](image.png "Snímek obrazovky ukazující nastavení jazyka v Aspose OCR Python příkladu")
+
 
 *Alt text:* **jak nastavit jazyk** snímek obrazovky ilustrující přiřazení vlastnosti jazyka v Python IDE.
 

@@ -173,7 +173,7 @@ Pokud je obrázek zcela prázdný, `ocrResult.Text` bude prázdný řetězec –
 
 ## Vizualní přehled
 
-![Extrahování textu z obrázku – diagram toku](ocr_flow.png "Extrahování textu z obrázku")
+
 
 Diagram výše ilustruje pipeline: **vytvořit OCR engine → aplikovat mediánový filtr → načíst obrázek pro OCR → spustit OCR rozpoznávání → získat text**. Jedná se o rychlou referenci, kterou si můžete připnout na stůl.
 

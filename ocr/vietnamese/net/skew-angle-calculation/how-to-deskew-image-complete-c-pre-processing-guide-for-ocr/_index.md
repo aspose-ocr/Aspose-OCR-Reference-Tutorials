@@ -130,7 +130,7 @@ Thank you for your business!
 
 Nếu kết quả bị rối, hãy kiểm tra lại ảnh gốc—độ mờ quá mức hoặc quá tối có thể cần thêm bước tiền xử lý (ví dụ: `SharpenFilter`).
 
-![how to deskew image example](images/deskewed_example.png "how to deskew image – before and after processing")
+
 
 *Hình trên cho thấy ảnh quét nghiêng ban đầu ở phía trái và phiên bản đã chỉnh, giảm nhiễu, tăng độ tương phản ở phía phải.*
 

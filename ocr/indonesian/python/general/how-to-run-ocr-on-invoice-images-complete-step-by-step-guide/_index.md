@@ -257,4 +257,4 @@ Langkah selanjutnya? Coba perluas pipeline untuk **mengekstrak bidang kunci** (n
 
 Selamat coding, semoga hasil OCR Anda selalu jernih! 
 
-![cara menjalankan OCR pada gambar faktur](ocr_invoice_example.png "cara menjalankan OCR pada faktur")
+

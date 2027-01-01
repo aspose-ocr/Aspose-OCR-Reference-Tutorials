@@ -236,4 +236,4 @@ Pamatujte, klíč k plynulému **auto detect language OCR** je nechat engine roz
 
 Máte scénář, který zde není pokryt? Zanechte komentář a pojďme to společně vyřešit. Šťastné programování!  
 
-![příklad provádění OCR](/images/ocr-demo.png "Snímek obrazovky ukazující, jak provádět OCR s Aspose OCR v Javě")
+

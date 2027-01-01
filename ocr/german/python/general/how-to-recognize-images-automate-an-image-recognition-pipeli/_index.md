@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Wie man Bilder schnell mit Python erkennt. Lernen Sie eine Bilderkennungspipeline,
   Stapelverarbeitung und automatisieren Sie die Bilderkennung mithilfe von KI.
-draft: false
 keywords:
 - how to recognize images
 - image recognition pipeline
@@ -38,7 +38,7 @@ In diesem Tutorial gehen wir ein vollständiges, ausführbares Beispiel durch, d
 
 > **Voraussetzungen:** Python 3.8+, Grundkenntnisse von Funktionen und Schleifen sowie ein paar Bilddateien (oder Pfade), die Sie verarbeiten möchten. Für das Kernbeispiel sind keine externen Bibliotheken nötig, wir erwähnen jedoch, wo Sie echte KI‑SDKs einbinden könnten.
 
-![Diagramm, wie man Bilder in einer Stapel‑Verarbeitungspipeline erkennt](pipeline.png "Diagramm, wie man Bilder erkennt")
+
 
 ## Schritt 1: Bilder stapeln – Wie man Bilder effizient stapelt
 

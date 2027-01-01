@@ -76,7 +76,7 @@ url: /th/python-java/general/how-to-preprocess-images-for-ocr-complete-python-gu
 
 ด้านล่างเราจะอธิบายแต่ละขั้นตอน แสดง **ทำไม** จึงสำคัญ และแสดงโค้ดที่คุณต้องใช้อย่างแม่นยำ
 
-![ตัวอย่างการเตรียมภาพสำหรับ OCR](image.png "ตัวอย่างการเตรียมภาพสำหรับ OCR")
+
 
 ## ขั้นตอนที่ 1: สร้างอินสแตนซ์ของ OCR Engine
 
@@ -218,6 +218,6 @@ Happy coding, and may your OCR be ever accurate!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [สกัดข้อความจากรูปภาพด้วย C# พร้อมเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [วิธีตั้งค่าค่าธรณีใน OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [วิธี OCR รูปภาพ – ทำ OCR บนรูปภาพใน OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [สกัดข้อความจากรูปภาพด้วย C# พร้อมเลือกภาษาโดยใช้ Aspose.OCR](/ocr/th/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [วิธีตั้งค่าค่าธรณีใน OCR Image Recognition](/ocr/th/net/ocr-settings/set-threshold-value/)
+- [วิธี OCR รูปภาพ – ทำ OCR บนรูปภาพใน OCR Image Recognition](/ocr/th/net/image-and-drawing-recognition/perform-ocr-on-image/)

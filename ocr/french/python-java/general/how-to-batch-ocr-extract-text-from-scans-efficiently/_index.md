@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Comment effectuer une OCR par lots de vos documents et extraire le texte
   des numérisations en Python. Apprenez le traitement par lots étape par étape avec
   OcrEngine pour une sortie JSON.
-draft: false
 keywords:
 - how to batch OCR
 - extract text from scans

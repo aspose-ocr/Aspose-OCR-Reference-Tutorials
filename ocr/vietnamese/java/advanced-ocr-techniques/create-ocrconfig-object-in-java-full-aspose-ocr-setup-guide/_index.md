@@ -195,12 +195,12 @@ Các bước tiếp theo hợp lý là khám phá các gói ngôn ngữ (`ocrCon
 
 Có thêm câu hỏi? Hãy để lại bình luận, thử nghiệm với các giới hạn khác nhau, và chúc bạn lập trình vui vẻ!
 
-![Ảnh chụp màn hình cho thấy cách tạo đối tượng OCRConfig trong Java](/images/create-ocrconfig-object-java.png "ví dụ tạo OCRConfig object Java")
+
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Đặt License và Xác Minh License Aspose.OCR trong Java](/ocr/english/java/ocr-basics/set-license/)
-- [Trích Xuất Văn Bản từ Hình Ảnh Java với Chế Độ Phát Hiện Vùng của Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [OCR Nhận Dạng Tài Liệu PDF trong Aspose.OCR cho Java](/ocr/hongkong/java/ocr-operations/recognize-pdf/)
+- [Cách Đặt License và Xác Minh License Aspose.OCR trong Java](/ocr/vi/java/ocr-basics/set-license/)
+- [Trích Xuất Văn Bản từ Hình Ảnh Java với Chế Độ Phát Hiện Vùng của Aspose.OCR](/ocr/vi/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [OCR Nhận Dạng Tài Liệu PDF trong Aspose.OCR cho Java](/ocr/vi/java/ocr-operations/recognize-pdf/)

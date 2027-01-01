@@ -43,7 +43,7 @@ Tutto ciò funziona con l'ultima versione del pacchetto NuGet Aspose.OCR .NET 
 
 ---
 
-![Esempio di correzione dell'inclinazione dell'immagine](/images/deskew-example.png "come correggere l'inclinazione dell'immagine")
+
 
 *L'immagine sopra mostra un documento scansionato prima e dopo la correzione dell'inclinazione.*
 

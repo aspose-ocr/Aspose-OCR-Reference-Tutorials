@@ -62,7 +62,7 @@ Al final entenderás **por qué** cada paso es importante, cómo manejar casos l
 
 > **Requisitos previos** – .NET 6+ (o .NET Framework 4.7+), el paquete NuGet Aspose.OCR y una máquina con GPU habilitada si deseas ver el aumento de velocidad. No se requiere hardware especial; el código simplemente usará la CPU cuando no se detecte una GPU.
 
-![Diagrama de procesamiento Aspose OCR GPU mostrando la conmutación a CPU](/images/aspose-ocr-gpu-diagram.png){: .align-center alt="aspose ocr gpu"}
+
 
 ## Paso 1: Habilitar la aceleración GPU (Opcional)
 
@@ -231,6 +231,6 @@ Siéntete libre de experimentar—la aceleración GPU destaca sobre todo en TIFF
 
 ## Tutoriales Relacionados
 
-- [Extraer texto de imagen – Optimización OCR con Aspose.OCR para .NET](/ocr/english/net/ocr-optimization/)
-- [Cómo extraer texto de imagen preparando rectángulos en OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Extraer texto de imagen – Reconocer línea con Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
+- [Extraer texto de imagen – Optimización OCR con Aspose.OCR para .NET](/ocr/es/net/ocr-optimization/)
+- [Cómo extraer texto de imagen preparando rectángulos en OCR](/ocr/es/net/ocr-optimization/prepare-rectangles/)
+- [Extraer texto de imagen – Reconocer línea con Aspose.OCR](/ocr/es/net/image-and-drawing-recognition/recognize-line/)

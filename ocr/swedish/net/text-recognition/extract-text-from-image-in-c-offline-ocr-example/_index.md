@@ -41,7 +41,7 @@ Ingen förkunskap om Aspose krävs; bara ett .NET 6 (eller senare) SDK och Vis
 
 ---
 
-![Extrahera text från bild med Aspose OCR på ett passfoto](/images/ocr-passport.jpg "extrahera text från bild")
+
 
 ## Steg 1: Ställ in projektet för att extrahera text från bild
 

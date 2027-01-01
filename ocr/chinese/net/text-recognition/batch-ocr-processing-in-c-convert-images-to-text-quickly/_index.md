@@ -281,6 +281,6 @@ connection.Execute(
 
 以下教程涵盖与本指南技术紧密相关的主题，构建在已演示的技巧之上。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [使用 OCR 操作在文件夹中提取图像文本](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [如何在 Aspose.OCR for .NET 中使用列表批量 OCR 图像](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [如何使用 Aspose.OCR for .NET 从 ZIP 存档中提取文本](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [使用 OCR 操作在文件夹中提取图像文本](/ocr/zh/net/ocr-configuration/ocr-operation-with-folder/)
+- [如何在 Aspose.OCR for .NET 中使用列表批量 OCR 图像](/ocr/zh/net/ocr-configuration/ocr-operation-with-list/)
+- [如何使用 Aspose.OCR for .NET 从 ZIP 存档中提取文本](/ocr/zh/net/ocr-configuration/ocr-operation-with-archive/)

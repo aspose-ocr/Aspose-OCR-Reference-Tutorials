@@ -263,6 +263,6 @@ dotnet run
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικά θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να εκτελέσετε OCR σε C# – Αναγνώριση κυριλλικού κειμένου με Aspose](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
-- [Πώς να κατεβάσετε πόρους OCR και να αναγνωρίσετε κείμενο από εικόνα σε C#](/ocr/english/net/text-recognition/how-to-download-ocr-resources-and-recognize-text-from-image/)
-- [Πώς να κατεβάσετε το μοντέλο Aspose.OCR και να εξάγετε κείμενο από PNG σε C#](/ocr/english/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)
+- [Πώς να εκτελέσετε OCR σε C# – Αναγνώριση κυριλλικού κειμένου με Aspose](/ocr/el/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
+- [Πώς να κατεβάσετε πόρους OCR και να αναγνωρίσετε κείμενο από εικόνα σε C#](/ocr/el/net/text-recognition/how-to-download-ocr-resources-and-recognize-text-from-image/)
+- [Πώς να κατεβάσετε το μοντέλο Aspose.OCR και να εξάγετε κείμενο από PNG σε C#](/ocr/el/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)

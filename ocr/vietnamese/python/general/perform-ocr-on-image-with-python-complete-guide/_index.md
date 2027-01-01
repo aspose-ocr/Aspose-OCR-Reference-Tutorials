@@ -43,7 +43,7 @@ Không cần các phụ thuộc hệ thống bổ sung; engine Aspose OCR đã b
 
 ---
 
-![thực hiện OCR trên hình ảnh ví dụ](image.png "Ví dụ thực hiện OCR trên hình ảnh với Aspose OCR và bộ xử lý sau LLM")
+
 
 *Văn bản thay thế hình ảnh: “perform OCR on image – Kết quả Aspose OCR trước và sau khi làm sạch bằng AI”*
 

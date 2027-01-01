@@ -213,6 +213,6 @@ Masz teraz solidne pojęcie o **jak prostować obraz** i dlaczego każdy krok pr
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak używać AspOCR: Filtry przetwarzania obrazu OCR dla .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Obliczanie kąta przechylenia dla przetwarzania obrazu OCR](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
-- [Jak ustawić wartość progową w rozpoznawaniu obrazu OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Jak używać AspOCR: Filtry przetwarzania obrazu OCR dla .NET](/ocr/pl/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Obliczanie kąta przechylenia dla przetwarzania obrazu OCR](/ocr/pl/net/skew-angle-calculation/calculate-skew-angle/)
+- [Jak ustawić wartość progową w rozpoznawaniu obrazu OCR](/ocr/pl/net/ocr-settings/set-threshold-value/)

@@ -252,6 +252,6 @@ Probeer die uit, en je hebt een robuuste OCR‑basis klaar voor elke applicatie.
 
 ## Gerelateerde tutorials
 
-- [Hoe OCR te extraheren – OCR-configuratie](/ocr/english/net/ocr-configuration/)
-- [Hoe OCR-resultaten te krijgen met Aspose.OCR voor .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Hoe PDF OCR'en in .NET met Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [Hoe OCR te extraheren – OCR-configuratie](/ocr/nl/net/ocr-configuration/)
+- [Hoe OCR-resultaten te krijgen met Aspose.OCR voor .NET](/ocr/nl/net/text-recognition/get-recognition-result/)
+- [Hoe PDF OCR'en in .NET met Aspose.OCR](/ocr/nl/net/text-recognition/recognize-pdf/)

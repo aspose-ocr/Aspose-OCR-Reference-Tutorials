@@ -39,7 +39,7 @@ url: /hi/net/text-recognition/how-to-use-ocr-convert-image-to-html-in-c/
 
 ---
 
-![Diagram illustrating how to use OCR to convert image to HTML](/images/ocr-process.png){alt="OCR का उपयोग करके इमेज को HTML में बदलने की प्रक्रिया का चित्रण"}
+
 
 ## Step 1: Set Up the Project and Add the OCR Library
 

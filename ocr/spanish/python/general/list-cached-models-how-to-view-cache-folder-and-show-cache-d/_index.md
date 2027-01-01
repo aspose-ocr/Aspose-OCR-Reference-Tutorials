@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: Aprende a listar los modelos en caché y a mostrar rápidamente el directorio
   de caché en tu máquina. Incluye pasos para ver la carpeta de caché y gestionar el
   almacenamiento local de modelos de IA.
-draft: false
 keywords:
 - list cached models
 - show cache directory

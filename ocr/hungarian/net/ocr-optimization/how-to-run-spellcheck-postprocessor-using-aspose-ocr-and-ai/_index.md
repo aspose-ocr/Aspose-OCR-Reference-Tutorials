@@ -288,6 +288,6 @@ Ha olyan kivételt kap, mint a `ModelNotFoundException`, ellenőrizze, hogy a `D
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Helyesírás‑ellenőrző processzor létrehozása Aspose OCR AI‑val – Teljes útmutató](/ocr/english/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/)
-- [Hogyan futtassuk az OCR-t az Aspose‑szal – Teljes útmutató a postprocesszor hozzáadásához](/ocr/english/python/general/how-to-run-ocr-with-aspose-complete-guide-to-adding-a-postpr/)
-- [hogyan futtassuk az OCR-t az Aspose AI‑val – Lépésről‑lépésre útmutató](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
+- Helyesírás‑ellenőrző processzor létrehozása Aspose OCR AI‑val – Teljes útmutató
+- [Hogyan futtassuk az OCR-t az Aspose‑szal – Teljes útmutató a postprocesszor hozzáadásához](/ocr/hu/python/general/how-to-run-ocr-with-aspose-complete-guide-to-adding-a-postpr/)
+- [hogyan futtassuk az OCR-t az Aspose AI‑val – Lépésről‑lépésre útmutató](/ocr/hu/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)

@@ -171,6 +171,6 @@ Ezek a témák természetesen ugyanazt a **Aspose OCR Cloud SDK**-t használják
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan OCR-eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Hogyan nyerjünk ki szöveget képből URL-ről az Aspose.OCR Java verziójával](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [Kép szövegének kinyerése Aspose OCR-rel – Lépés‑ről‑lépésre útmutató](/ocr/swedish/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Hogyan OCR-eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)
+- [Hogyan nyerjünk ki szöveget képből URL-ről az Aspose.OCR Java verziójával](/ocr/hu/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Kép szövegének kinyerése Aspose OCR-rel – Lépés‑ről‑lépésre útmutató](/ocr/hu/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)

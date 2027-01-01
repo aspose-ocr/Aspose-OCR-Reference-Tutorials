@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Extrahujte text z obrázků a PDF pomocí Python OCR. Naučte se, jak rychle
   převést naskenované dokumenty na text pomocí asynchronního dávkového rozpoznávání.
-draft: false
 keywords:
 - extract text from images pdf
 - convert scanned documents to text
@@ -202,5 +202,5 @@ Máte nějaký tip, který byste chtěli sdílet — třeba OCR na ručně p
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, aby vám pomohly zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Extrahování textu z obrázků pomocí OCR operace ve složkách](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Extrahování textu z obrázků pomocí Aspose.OCR – povolené znaky](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
+- [Extrahování textu z obrázků pomocí OCR operace ve složkách](/ocr/cs/net/ocr-configuration/ocr-operation-with-folder/)
+- [Extrahování textu z obrázků pomocí Aspose.OCR – povolené znaky](/ocr/cs/java/advanced-ocr-techniques/specify-allowed-characters/)

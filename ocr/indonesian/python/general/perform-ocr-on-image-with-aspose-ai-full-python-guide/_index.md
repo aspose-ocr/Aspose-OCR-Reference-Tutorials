@@ -82,7 +82,7 @@ Tanpa layanan eksternal, tanpa kunci API—hanya beberapa baris Python dan kekua
 
 Sekarang dasar sudah siap, mari kita selami kode.
 
-![perform OCR on image example](image.png)
+
 
 ## melakukan OCR pada gambar – Langkah 1: Inisialisasi mesin OCR dan memuat gambar
 
@@ -264,5 +264,5 @@ Anda akan melihat output mentah dan bersih dicetak ke konsol.
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Konversi Gambar ke Teks – Lakukan OCR pada Gambar dari URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/id/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Konversi Gambar ke Teks – Lakukan OCR pada Gambar dari URL](/ocr/id/net/ocr-optimization/perform-ocr-on-image-from-url/)

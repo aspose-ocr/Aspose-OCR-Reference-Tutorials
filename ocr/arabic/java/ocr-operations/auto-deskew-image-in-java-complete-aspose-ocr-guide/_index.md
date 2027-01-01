@@ -208,12 +208,12 @@ Thank you for your business!
 
 إذا واجهت أي مشاكل، اترك تعليقًا أدناه أو راجع وثائق Aspose الرسمية لـ Java للحصول على أحدث تعديلات API. ترميز سعيد، ولتظل مسحاتك دائمًا مستوية! 
 
-![مخطط يوضح التصحيح التلقائي للميل لصورة مائلة قبل استخراج OCR – عملية auto deskew image](auto-deskew-diagram.png "auto deskew image workflow")
+
 
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية حساب زاوية الميل في Java باستخدام Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
-- [التعرف على نص الصورة باستخدام Aspose OCR – دليل Java OCR كامل](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [استخراج النص من صورة Java باستخدام Aspose.OCR وضع اكتشاف المناطق](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [كيفية حساب زاوية الميل في Java باستخدام Aspose.OCR](/ocr/ar/java/ocr-basics/calculate-skew-angle/)
+- [التعرف على نص الصورة باستخدام Aspose OCR – دليل Java OCR كامل](/ocr/ar/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [استخراج النص من صورة Java باستخدام Aspose.OCR وضع اكتشاف المناطق](/ocr/ar/java/ocr-operations/perform-ocr-detect-areas-mode/)

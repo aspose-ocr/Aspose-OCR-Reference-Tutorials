@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Δωρεάν πόροι AI σας καθοδηγούν στην εξαγωγή κειμένου από μια εικόνα χρησιμοποιώντας
   κώδικα Python με μηχανή OCR. Μάθετε πώς να φορτώνετε OCR εικόνας, να κάνετε μεταεπεξεργασία
   και να καθαρίζετε το OCR.
-draft: false
 keywords:
 - free ai resources
 - extract text image
@@ -297,5 +297,5 @@ Hello World On 2026
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές υλοποιήσεις στα δικά σας έργα.
 
-- [Πώς να εξάγετε κείμενο από εικόνα από URL χρησιμοποιώντας Aspose.OCR για Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [Εξαγωγή κειμένου από εικόνα σε C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Πώς να εξάγετε κείμενο από εικόνα από URL χρησιμοποιώντας Aspose.OCR για Java](/ocr/el/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Εξαγωγή κειμένου από εικόνα σε C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/el/net/ocr-configuration/ocr-operation-with-language-selection/)

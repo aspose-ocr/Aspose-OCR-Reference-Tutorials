@@ -70,7 +70,7 @@ url: /zh/net/text-recognition/extract-text-from-png-with-aspose-ocr-complete-c-g
 
 ---
 
-![Diagram of OCR workflow – extract text from png](/images/ocr-workflow.png "Diagram illustrating how a PNG image is processed and converted to text using Aspose OCR")
+
 
 *图片替代文字：“使用 Aspose OCR 在 C# 中提取 PNG 文本的流程图”。*
 
@@ -236,6 +236,6 @@ Console.WriteLine("Text saved to extracted_text.txt");
 
 以下教程与本指南紧密相关，帮助你在实际项目中进一步掌握 API 功能并探索替代实现方式，每篇都提供完整可运行的代码示例和逐步解释。
 
-- [使用 Aspose.OCR 进行语言选择的 C# 图像文字提取](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [通过在 OCR 中准备矩形区域来提取图像文字](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [将图像转换为文字 – 从 URL 执行 OCR](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [使用 Aspose.OCR 进行语言选择的 C# 图像文字提取](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [通过在 OCR 中准备矩形区域来提取图像文字](/ocr/zh/net/ocr-optimization/prepare-rectangles/)
+- [将图像转换为文字 – 从 URL 执行 OCR](/ocr/zh/net/ocr-optimization/perform-ocr-on-image-from-url/)

@@ -153,7 +153,7 @@ Tento hybridní přístup zajišťuje, že se vaše aplikace nikdy nezhroutí kv
 
 ## Ilustrace obrázku
 
-![Diagram ukazující, jak Java aplikace kontaktuje licenční server pro stažení souboru .lic a poté spouští OCR bez vodotisku – průběh odstraňování vodotisku hodnocení](/images/remove-evaluation-watermark-diagram.png)
+
 
 *Alt text:* *diagram odstraňování vodotisku hodnocení ilustrující získávání licence ze serveru pro Aspose OCR Java.*
 

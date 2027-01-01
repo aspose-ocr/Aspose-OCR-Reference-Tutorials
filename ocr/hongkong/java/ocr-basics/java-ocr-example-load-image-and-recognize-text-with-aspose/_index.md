@@ -220,6 +220,6 @@ A: 有。`result.getWords()` 會回傳集合，其中每個 `OcrWord` 都有 `ge
 
 以下教學涵蓋與本指南技術密切相關的主題，並在此基礎上延伸。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在專案中探索替代實作方式。
 
-- [使用 Aspose OCR 識別影像文字 – 完整 Java OCR 教程](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [使用 Aspose.OCR 偵測區域模式從影像提取文字（Java）](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [使用 Aspose.OCR BufferedImage 在 Java 中將影像轉換為文字](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [使用 Aspose OCR 識別影像文字 – 完整 Java OCR 教程](/ocr/zh-hant/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [使用 Aspose.OCR 偵測區域模式從影像提取文字（Java）](/ocr/zh-hant/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [使用 Aspose.OCR BufferedImage 在 Java 中將影像轉換為文字](/ocr/zh-hant/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

@@ -69,7 +69,7 @@ Je hebt de volgende items nodig voordat je begint:
 
 Dat is alles. Geen externe services, geen cloud‑credits, alleen je machine en de juiste driver‑stack.
 
-![GPU OCR workflow – hoe GPU-verwerking in te schakelen](gpu-ocr-workflow.png)
+
 
 [GPU OCR workflow – hoe GPU-verwerking in te schakelen](gpu-ocr-workflow.png)
 

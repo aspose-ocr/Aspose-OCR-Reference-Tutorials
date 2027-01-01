@@ -91,7 +91,7 @@ url: /ko/java/advanced-ocr-techniques/how-to-use-ocr-in-java-extract-text-from-p
 
 또한 최적 성능을 위해 스레드 수를 조정해야 할 시점, 암호화된 PDF를 처리하는 방법, 그리고 이 접근 방식이 스캔된 PDF 문서를 검색 가능한 아카이브로 변환하는 데 왜 이상적인지 배울 수 있습니다.
 
-![how to use OCR with Aspose OCR Java](/images/ocr-parallel.png "Illustration of parallel OCR processing in Java – how to use OCR")
+
 [how to use OCR with Aspose OCR Java](/images/ocr-parallel.png "Illustration of parallel OCR processing in Java – how to use OCR")
 
 ## 빠른 답변

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: herken tekst van afbeelding met Java OCR‑engine. Leer hoe je tekst uit
   een afbeelding kunt extraheren, de OCR‑nauwkeurigheid kunt verbeteren en de afbeelding
   kunt voorbewerken voor OCR op PNG‑bestanden.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -218,6 +218,6 @@ Als we alles samenvoegen, hier is een zelfstandige klasse die je kunt kopiëren�
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe OCR‑afbeeldingstekst met taal te gebruiken met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Tekst uit afbeelding extraheren in Java met Aspose.OCR Detect Areas‑modus](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [afbeelding naar tekst java: Afbeelding naar tekst converteren met Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Hoe OCR‑afbeeldingstekst met taal te gebruiken met Aspose.OCR](/ocr/nl/java/ocr-operations/perform-ocr-language-selection/)
+- [Tekst uit afbeelding extraheren in Java met Aspose.OCR Detect Areas‑modus](/ocr/nl/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [afbeelding naar tekst java: Afbeelding naar tekst converteren met Aspose.OCR](/ocr/nl/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

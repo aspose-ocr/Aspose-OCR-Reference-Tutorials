@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Dodaj sprawdzacz pisowni do swojego potoku AI i dowiedz się, jak ustawić
   postprocesor, dodać postprocessing oraz zastosować sprawdzanie pisowni w Pythonie.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -203,6 +203,6 @@ Eksperymentuj z różnymi konfiguracjami i podziel się swoimi odkryciami ze spo
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Popraw dokładność OCR przy użyciu sprawdzania pisowni na obrazach](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
-- [Post Processing OCR – Uzyskaj wybory znaków](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [Jak używać AspOCR: Preprocess Image OCR Filters dla .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Popraw dokładność OCR przy użyciu sprawdzania pisowni na obrazach](/ocr/pl/net/ocr-optimization/result-correction-with-spell-checking/)
+- [Post Processing OCR – Uzyskaj wybory znaków](/ocr/pl/net/text-recognition/get-choices-for-recognized-characters/)
+- [Jak używać AspOCR: Preprocess Image OCR Filters dla .NET](/ocr/pl/net/ocr-optimization/preprocessing-filters-for-image/)

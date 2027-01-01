@@ -304,6 +304,6 @@ Haben Sie Fragen oder einen ungewöhnlichen Sonderfall? Hinterlassen Sie einen K
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Text aus Bild extrahieren – OCR-Optimierung mit Aspose.OCR für .NET](/ocr/english/net/ocr-optimization/)
-- [Textbild erkennen mit Aspose OCR für mehrere Sprachen](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Wie man den Schwellenwert in der OCR-Bilderkennung festlegt](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Text aus Bild extrahieren – OCR-Optimierung mit Aspose.OCR für .NET](/ocr/de/net/ocr-optimization/)
+- [Textbild erkennen mit Aspose OCR für mehrere Sprachen](/ocr/de/net/ocr-settings/working-with-different-languages/)
+- [Wie man den Schwellenwert in der OCR-Bilderkennung festlegt](/ocr/de/net/ocr-settings/set-threshold-value/)

@@ -171,7 +171,7 @@ Processamento em lote é um cenário real comum quando você precisa **extrair t
 
 Abaixo está uma captura de tela diminuta da saída do console. O texto alternativo contém a palavra‑chave principal, atendendo ao requisito de SEO.
 
-![exemplo de reconhecer texto png](path/to/console_screenshot.png "Saída do console após executar o script OCR – reconhecer texto png")
+
 
 ---
 

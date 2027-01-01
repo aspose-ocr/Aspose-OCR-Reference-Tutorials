@@ -173,4 +173,4 @@ Nächste Schritte? Versuchen Sie, das JSON in einen Suchindex zu speisen, kombin
 
 Fragen zu Sonderfällen oder Performance‑Optimierungen? Hinterlassen Sie einen Kommentar unten – happy coding!
 
-![Text aus Bild Demo](/images/ocr-demo.png "Diagramm, das zeigt, wie Aspose OCR Text aus Bild erkennt")
+

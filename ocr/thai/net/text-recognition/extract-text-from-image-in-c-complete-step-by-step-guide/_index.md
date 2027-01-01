@@ -126,7 +126,7 @@ Aspose OCR มาพร้อม core ที่เบา; language pack จะ
 
 นั่นคือกระบวนการทั้งหมด—**extract text from image**, **convert image to text**, **read receipt image**, **recognize russian text**, และ **recognize text from file**—ทั้งหมดถูกรวมไว้ในแอปคอนโซลที่เรียบร้อย
 
-![ตัวอย่างการดึงข้อความจากรูปภาพ](/images/ocr-receipt-example.png "ตัวอย่างการดึงข้อความจากรูปภาพโดยใช้ Aspose OCR")
+
 
 ---
 

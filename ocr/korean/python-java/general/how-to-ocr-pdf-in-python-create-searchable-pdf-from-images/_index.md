@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Python을 사용하여 PDF를 OCR하고 이미지에서 검색 가능한 PDF 파일을 만드는 방법. 몇 분 안에 검색 가능한 텍스트를
   추가하고 이미지를 PDF/A로 변환하는 방법을 배워보세요.
-draft: false
 keywords:
 - how to ocr pdf
 - create searchable pdf
@@ -276,6 +276,6 @@ if __name__ == "__main__":
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하며, 밀접하게 연관된 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-- [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/ko/net/text-recognition/recognize-pdf/)
+- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/ko/java/ocr-operations/)
+- [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/ko/net/ocr-optimization/save-multipage-result-as-document/)

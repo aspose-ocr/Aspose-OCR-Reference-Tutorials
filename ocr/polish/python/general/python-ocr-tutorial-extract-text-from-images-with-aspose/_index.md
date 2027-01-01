@@ -176,7 +176,7 @@ if __name__ == "__main__":
 
 Uruchomienie tego skryptu wypisuje wyodrębnione znaki w konsoli i zapisuje je do `result.txt`. To kompletny **python ocr tutorial**, który możesz wstawić do dowolnego projektu.
 
-![Wynik tutorialu Python OCR pokazujący wyodrębniony tekst](/images/python-ocr-result.png "Zrzut ekranu tutorialu Python OCR")
+
 
 *Powyższy obraz wizualizuje wyjście konsoli po przetworzeniu przykładowego PNG przez skrypt.*
 

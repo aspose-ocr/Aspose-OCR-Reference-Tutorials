@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-06
 description: Trích xuất văn bản từ hình ảnh bằng Aspose OCR trong C#. Tìm hiểu cách
   chuyển đổi JPG sang văn bản, thiết lập ngôn ngữ OCR và đọc văn bản từ JPG một cách
   hiệu quả.
-draft: false
 keywords:
 - extract text from image
 - convert jpg to text

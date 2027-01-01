@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Získejte souřadnice ohraničujícího rámečku z obrázků pomocí Pythonu.
   Naučte se během několika minut extrahovat text z obrázku v Pythonu pomocí Aspose
   OCR a parsování JSON.
-draft: false
 keywords:
 - get bounding box coordinates
 - extract text from image python
@@ -279,5 +279,5 @@ Níže je kompletní, spustitelný příklad, který kombinuje všechny kroky. U
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak použít Aspose OCR pro JSON výsledek při rozpoznávání obrázku](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Jak extrahovat text z obrázku přípravou obdélníků v OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Jak použít Aspose OCR pro JSON výsledek při rozpoznávání obrázku](/ocr/cs/net/text-recognition/get-result-as-json/)
+- [Jak extrahovat text z obrázku přípravou obdélníků v OCR](/ocr/cs/net/ocr-optimization/prepare-rectangles/)

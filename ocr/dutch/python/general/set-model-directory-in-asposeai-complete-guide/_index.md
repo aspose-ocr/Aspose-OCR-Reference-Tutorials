@@ -243,6 +243,6 @@ Voel je vrij om te experimenteren, dingen kapot te maken, en vervolgens de boven
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe je een licentie instelt en de Aspose.OCR‑licentie verifieert in Java](/ocr/english/java/ocr-basics/set-license/)
-- [Aantal threads instellen om OCR‑nauwkeurigheid te verbeteren in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
-- [Hoe je een drempelwaarde instelt in OCR‑afbeeldingsherkenning](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Hoe je een licentie instelt en de Aspose.OCR‑licentie verifieert in Java](/ocr/nl/java/ocr-basics/set-license/)
+- [Aantal threads instellen om OCR‑nauwkeurigheid te verbeteren in .NET](/ocr/nl/net/ocr-settings/set-threads-count/)
+- [Hoe je een drempelwaarde instelt in OCR‑afbeeldingsherkenning](/ocr/nl/net/ocr-settings/set-threshold-value/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Cách sử dụng OCR để trích xuất văn bản từ hình ảnh – hướng dẫn nhanh
   về nhận dạng văn bản từ các tệp PNG và tải hình ảnh cho OCR.
-draft: false
 keywords:
 - how to use OCR
 - extract text from image

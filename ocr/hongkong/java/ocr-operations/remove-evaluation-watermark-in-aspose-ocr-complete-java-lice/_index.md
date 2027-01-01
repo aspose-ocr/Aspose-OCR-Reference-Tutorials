@@ -159,7 +159,7 @@ try {
 
 ## 圖示說明
 
-![示意圖說明 Java 應用程式如何聯繫授權伺服器取得 .lic 檔案，然後執行無浮水印的 OCR – 移除評估浮水印流程](/images/remove-evaluation-watermark-diagram.png)
+
 
 *Alt text:* *移除評估浮水印圖示，說明基於伺服器的 Aspose OCR Java 授權取得流程。*
 

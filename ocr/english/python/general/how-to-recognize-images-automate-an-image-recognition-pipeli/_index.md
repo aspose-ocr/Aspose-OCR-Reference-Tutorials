@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: How to recognize images quickly with Python. Learn an image recognition
   pipeline, batch processing, and automate image recognition using AI.
-draft: false
 keywords:
 - how to recognize images
 - image recognition pipeline
@@ -37,7 +37,7 @@ In this tutorial we’ll walk through a complete, runnable example that shows **
 
 > **Prerequisites:** Python 3.8+, basic familiarity with functions and loops, and a handful of image files (or paths) you want to process. No external libraries are required for the core example, but we’ll mention where you could plug in real AI SDKs.
 
-![Diagram of how to recognize images in a batch processing pipeline](pipeline.png "How to recognize images diagram")
+
 
 ## Step 1: Batch Your Images – How to Batch Images Efficiently
 

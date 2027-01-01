@@ -244,4 +244,4 @@ Készen állsz a következő lépésre? Próbálj ki más nyelvet, kísérletezz
 
 Van kérdésed, vagy találtál egy szokatlan széljegyet? Írj kommentet alább; szívesen segítek finomhangolni a munkafolyamatot. Boldog kódolást, és legyen az OCR‑ed mindig kristálytiszta!
 
-![Diagram showing the OCR preprocessing pipeline – extract text from image after noise reduction, adaptive threshold, and deskew](extract-text-from-image-ocr-pipeline.png)
+

@@ -213,6 +213,6 @@ Passi successivi? Prova a cambiare la modalità predefinita del motore con un’
 
 ---
 
-![how to extract pdf example](images/ocr_flowchart.png){alt="how to extract pdf workflow diagram"}
+
 
 ---

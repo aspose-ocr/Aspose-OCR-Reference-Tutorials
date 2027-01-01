@@ -101,7 +101,7 @@ Aspose OCR supporta **oltre 50 formati di immagine** (PNG, JPEG, TIFF, BMP, GIF,
 - Un file immagine da elaborare – per questa guida useremo `noisy‑scan.png` posizionato in una cartella chiamata `YOUR_DIRECTORY`.  
 - Un IDE decente (IntelliJ IDEA, Eclipse o VS Code) – qualsiasi va bene, ma IntelliJ semplifica la gestione di Maven.  
 
-![Estrarre testo da immagine esempio Java](extract-text-from-image-java.png "estrarre testo da immagine esempio java")
+
 
 Vedi l'immagine di esempio: [Estrarre testo da immagine esempio Java](extract-text-from-image-java.png "estrarre testo da immagine esempio java")
 

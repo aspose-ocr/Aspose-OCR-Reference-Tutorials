@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-06
 description: Εξαγωγή κειμένου από εικόνα χρησιμοποιώντας το Aspose OCR σε C#. Μάθετε
   πώς να μετατρέπετε JPG σε κείμενο, να ορίζετε τη γλώσσα OCR και να διαβάζετε κείμενο
   από JPG αποδοτικά.
-draft: false
 keywords:
 - extract text from image
 - convert jpg to text

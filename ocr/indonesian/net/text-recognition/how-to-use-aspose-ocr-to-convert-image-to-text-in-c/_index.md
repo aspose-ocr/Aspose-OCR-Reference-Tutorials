@@ -233,4 +233,4 @@ Siap untuk tantangan berikutnya? Coba sambungkan output OCR ini ke indeks pencar
 
 Selamat coding, semoga gambar Anda selalu jernih!
 
-![How to use Aspose OCR example](/images/aspose-ocr-demo.png "how to use aspose OCR screenshot showing console output")
+

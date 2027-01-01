@@ -231,4 +231,4 @@ Prêt pour l’étape suivante ? Essayez d’expérimenter avec :
 
 N’hésitez pas à laisser un commentaire si vous rencontrez des difficultés, et bon codage !
 
-![Diagramme montrant comment définir le périphérique GPU pour le traitement OCR](set-gpu-device.png "définir le périphérique GPU")
+

@@ -62,7 +62,7 @@ Prerequisites are minimal: Java 8+ installed, a Maven‑compatible IDE (Intell
 
 ---
 
-![Diagram illustrating the OCR workflow, showing how to get OCR raw text from an image](/images/ocr-workflow.png){: .center alt="how to get OCR raw text workflow"}
+
 
 ---
 

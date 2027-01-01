@@ -277,6 +277,6 @@ Bon codage, et que vos jeux de caractères soient toujours complets !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Spécifier les caractères autorisés OCR – Utilisation d’Aspose.OCR pour .NET](/ocr/english/net/ocr-settings/specify-allowed-characters/)
-- [Comment OCR du texte d’image avec langue en utilisant Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Post‑traitement OCR – Obtenir les choix de caractères](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
+- [Spécifier les caractères autorisés OCR – Utilisation d’Aspose.OCR pour .NET](/ocr/fr/net/ocr-settings/specify-allowed-characters/)
+- [Comment OCR du texte d’image avec langue en utilisant Aspose.OCR](/ocr/fr/java/ocr-operations/perform-ocr-language-selection/)
+- [Post‑traitement OCR – Obtenir les choix de caractères](/ocr/fr/net/text-recognition/get-choices-for-recognized-characters/)

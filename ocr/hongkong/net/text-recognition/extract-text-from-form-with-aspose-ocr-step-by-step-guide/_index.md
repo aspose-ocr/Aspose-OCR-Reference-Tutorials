@@ -58,7 +58,7 @@ url: /zh-hant/net/text-recognition/extract-text-from-form-with-aspose-ocr-step-b
 
 完成以上三步即可。接下來的教學皆假設這些步驟已完成。
 
-![extract text from form example](form-region.png "extract text from form example")
+
 
 *Image alt text: extract text from form example showing a highlighted region on a scanned document.*
 

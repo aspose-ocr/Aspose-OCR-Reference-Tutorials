@@ -207,7 +207,7 @@ Execute o programa com `dotnet run` e você verá o texto árabe impresso no con
 
 Abaixo está uma captura de tela placeholder que ilustra a saída do console. O **texto alternativo** inclui a palavra‑chave principal para conformidade SEO.
 
-![convert image to text example – console showing Arabic OCR result](convert-image-to-text-example.png)
+
 
 ---
 

@@ -49,7 +49,7 @@ I den här guiden går vi igenom hela pipeline: **ladda bild för OCR**, extrahe
 
 Om du redan har dem, ta en kopp kaffe och låt oss dyka in.
 
-![Arbetsflödesdiagram som visar hur man utför OCR på bild, extraherar text och genererar en EPUB‑fil](perform-ocr-on-image-workflow.png "utför OCR på bild arbetsflöde")
+
 
 ## Steg 1: Ladda bild för OCR
 

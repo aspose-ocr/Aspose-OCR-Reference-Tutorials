@@ -148,7 +148,7 @@ public class ThaiOcrDemo {
 }
 ```
 
-![exemple d'exécution OCR sur image](image.png "exemple d'exécution OCR sur image – code Java extrayant du texte thaï à partir d'un PNG")
+
 
 ## Étape 5 : Variations courantes et cas limites
 

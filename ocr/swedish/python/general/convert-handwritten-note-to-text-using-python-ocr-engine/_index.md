@@ -207,7 +207,7 @@ Detta kodsnutt visar hur du **extraherar text från bild med OCR** för en hel k
 
 Om du gillar att se OCR‑utdata överlagrad på originalbilden, erbjuder många bibliotek en `draw_boxes`‑funktion. Nedan är en platshållar‑bildtagg—byt ut `handwritten_ocr_result.png` mot din genererade skärmdump.
 
-![Handskriven OCR-resultat som visar avgränsningsrutor runt igenkända ord – konvertera handskriven anteckning till text](/images/handwritten_ocr_result.png)
+
 
 *Alt‑text innehåller huvudnyckelordet för SEO.*
 
@@ -252,6 +252,6 @@ Happy coding, and may your notes become instantly searchable!
 
 De följande handledningarna täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Extrahera text från bild med Aspose OCR – steg‑för‑steg guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Konvertera bild till text – utför OCR på bild från URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Hur man OCR‑ar bildtext med språk med Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Extrahera text från bild med Aspose OCR – steg‑för‑steg guide](/ocr/sv/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Konvertera bild till text – utför OCR på bild från URL](/ocr/sv/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Hur man OCR‑ar bildtext med språk med Aspose.OCR](/ocr/sv/java/ocr-operations/perform-ocr-language-selection/)

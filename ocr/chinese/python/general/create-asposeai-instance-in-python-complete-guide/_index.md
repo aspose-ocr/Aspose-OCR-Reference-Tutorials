@@ -217,6 +217,6 @@ if __name__ == "__main__":
 
 以下教程与本指南紧密相关，进一步扩展了本篇演示的技术。每篇资源都提供完整可运行的代码示例以及逐步解释，帮助你掌握更多 API 功能并在项目中探索不同实现方式。
 
-- [如何提取 OCR – OCR 配置](/ocr/english/net/ocr-configuration/)
-- [使用 Aspose.OCR 的 C# 图像文字提取并选择语言](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [在文件夹上使用 OCR 操作提取图像文字](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
+- [如何提取 OCR – OCR 配置](/ocr/zh/net/ocr-configuration/)
+- [使用 Aspose.OCR 的 C# 图像文字提取并选择语言](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [在文件夹上使用 OCR 操作提取图像文字](/ocr/zh/net/ocr-configuration/ocr-operation-with-folder/)

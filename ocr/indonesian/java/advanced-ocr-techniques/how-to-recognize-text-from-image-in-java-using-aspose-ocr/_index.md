@@ -226,6 +226,6 @@ Silakan bereksperimen dengan kualitas gambar, paket bahasa, dan pengaturan peran
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Pra‑proses OCR Gambar di Java dengan Aspose OCR – Tingkatkan Akurasi & Ekstrak Teks](/ocr/english/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-- [Cara Menggunakan OCR di Java – Mengenali Teks dari Gambar dengan Cepat](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-recognize-text-from-image-quickly/)
-- [Mengenali Teks dari Gambar dengan Aspose OCR – Panduan Java Lengkap](/ocr/english/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/)
+- [Pra‑proses OCR Gambar di Java dengan Aspose OCR – Tingkatkan Akurasi & Ekstrak Teks](/ocr/id/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
+- [Cara Menggunakan OCR di Java – Mengenali Teks dari Gambar dengan Cepat](/ocr/id/java/ocr-operations/how-to-use-ocr-in-java-recognize-text-from-image-quickly/)
+- [Mengenali Teks dari Gambar dengan Aspose OCR – Panduan Java Lengkap](/ocr/id/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/)

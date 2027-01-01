@@ -250,4 +250,4 @@ Nächste Schritte? Versuchen Sie, die Pipeline zu erweitern, um **extract key fi
 
 Viel Spaß beim Programmieren, und möge Ihr OCR‑Ergebnis stets kristallklar sein!
 
-![wie man OCR auf einem Rechnungsbild ausführt](ocr_invoice_example.png "wie man OCR auf Rechnung ausführt")
+

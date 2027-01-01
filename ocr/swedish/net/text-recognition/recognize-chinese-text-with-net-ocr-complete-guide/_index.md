@@ -226,6 +226,6 @@ Prova det, justera bildförbehandlingen, och låt OCR‑motorn göra det tunga a
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [känna igen text i bild med Aspose OCR för flera språk](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Extrahera text från bild – OCR‑optimering med Aspose.OCR för .NET](/ocr/english/net/ocr-optimization/)
-- [Extrahera text från bild – Känna igen rad med Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
+- [känna igen text i bild med Aspose OCR för flera språk](/ocr/sv/net/ocr-settings/working-with-different-languages/)
+- [Extrahera text från bild – OCR‑optimering med Aspose.OCR för .NET](/ocr/sv/net/ocr-optimization/)
+- [Extrahera text från bild – Känna igen rad med Aspose.OCR](/ocr/sv/net/image-and-drawing-recognition/recognize-line/)

@@ -198,7 +198,7 @@ class BatchExample
 
 ## สรุปภาพรวม
 
-![extract text images example](images/ocr-batch.png){alt="extract text images example"}
+
 
 แผนภาพแสดงกระบวนการ: **ไฟล์ PNG → คอลเลกชัน ImageStream → OcrEngine (max parallelism) → ผลลัพธ์ OCR → คอนโซล / ที่เก็บข้อมูลต่อไป**  
 

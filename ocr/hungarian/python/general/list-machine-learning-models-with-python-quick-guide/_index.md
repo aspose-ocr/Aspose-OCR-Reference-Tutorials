@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-01-02
 description: Listázd a gépi tanulási modelleket Pythonban – tanuld meg, hogyan ellenőrizheted
   a rendelkezésre álló modelleket, tekintheted meg az AI modelleket helyben, és listázhatod
   a modelleket Pythonban az ai_engine_module használatával.
-draft: false
 keywords:
 - list machine learning models
 - check available models
@@ -165,7 +165,7 @@ Nem olyan olvasható, mint a többlépéses változat, de bemutatja, hogy a **mo
 
 ## Képillusztráció
 
-![gépi tanulási modellek diagramja, amely bemutatja az import → lekérdezés → kimenet folyamatot](image.png "A modell‑listázási folyamat diagramja")
+
 
 *Alt szöveg*: “gépi tanulási modellek diagram, amely bemutatja az import, lekérdezés és kimenet lépéseit”
 

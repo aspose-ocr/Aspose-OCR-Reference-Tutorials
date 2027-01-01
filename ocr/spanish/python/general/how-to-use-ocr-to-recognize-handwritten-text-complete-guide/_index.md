@@ -133,7 +133,7 @@ else:
 
 A continuación hay una imagen de marcador de posición que ilustra el flujo de trabajo — desde una nota fotografiada hasta texto limpio.
 
-![how to use OCR on a handwritten note image](/images/handwritten_ocr_flow.png "how to use OCR on a handwritten note image")
+
 
 ## Script completo y ejecutable
 

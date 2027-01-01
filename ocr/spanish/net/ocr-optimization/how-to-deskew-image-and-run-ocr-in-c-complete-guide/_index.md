@@ -43,7 +43,7 @@ Todo esto funciona con la última versión del paquete NuGet Aspose.OCR .NET (
 
 ---
 
-![Ejemplo de cómo enderezar una imagen](/images/deskew-example.png "cómo enderezar una imagen")
+
 
 *La imagen de arriba muestra un documento escaneado antes y después de enderezarlo.*
 

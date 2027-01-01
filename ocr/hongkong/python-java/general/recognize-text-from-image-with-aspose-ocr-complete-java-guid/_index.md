@@ -201,6 +201,6 @@ import java.io.File;
 
 祝開發順利！若遇到任何問題，歡迎在下方留言，我們一起排除故障。 
 
-![在主控台顯示 OCR 結果的螢幕截圖 – 辨識影像文字](/images/ocr_console_result.png "辨識影像文字範例")
+
 
 ---

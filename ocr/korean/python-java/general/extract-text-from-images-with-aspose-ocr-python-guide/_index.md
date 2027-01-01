@@ -39,7 +39,7 @@ url: /ko/python-java/general/extract-text-from-images-with-aspose-ocr-python-gui
 
 끝까지 진행하면 필요에 따라 **이미지에서 텍스트를 추출**할 수 있는 재사용 가능한 스크립트를 얻게 됩니다—데이터 입력 자동화, 문서 색인화, 혹은 하위 NLP 파이프라인에 데이터를 공급하는 데 완벽합니다.
 
-![이미지에서 텍스트 추출 예시](/images/ocr-extract-text.png "이미지에서 텍스트 추출")
+
 
 *이미지 대체 텍스트: “Python에서 Aspose OCR을 사용한 이미지 텍스트 추출”*
 

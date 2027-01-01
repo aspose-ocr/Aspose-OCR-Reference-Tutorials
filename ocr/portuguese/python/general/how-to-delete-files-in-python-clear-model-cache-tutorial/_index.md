@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: como excluir arquivos em Python e limpar o cache do modelo rapidamente.
   aprenda a listar arquivos de diretório em Python, filtrar arquivos por extensão
   e excluir arquivos em Python com segurança.
-draft: false
 keywords:
 - how to delete files
 - clear model cache

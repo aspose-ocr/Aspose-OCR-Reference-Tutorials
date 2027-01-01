@@ -44,7 +44,7 @@ Khi hoàn thành, bạn sẽ có một script tự chứa mà bạn có thể ch
 
 Nếu bạn đang dùng một thư viện OCR thực tế như `pytesseract`, bạn có thể thay `OcrEngine` bằng lớp thích hợp — mọi thứ còn lại vẫn giữ nguyên.
 
-![](how-to-run-ocr-example.png "ví dụ cách chạy OCR hiển thị một mẫu quét và văn bản đã trích xuất")
+
 
 *Alt text: cách chạy OCR trên một tài liệu quét và xem văn bản đã trích xuất.*
 

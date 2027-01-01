@@ -226,4 +226,4 @@ Tiếp theo bạn có thể thử:
 
 Đừng ngại để lại bình luận nếu bạn gặp khó khăn hoặc phát hiện cách tối ưu thông minh. Chúc bạn lập trình vui vẻ và tận hưởng những PDF có thể tìm kiếm ngay lập tức!
 
-![Lưu đồ tạo PDF có thể tìm kiếm hiển thị engine OCR → cấu hình ngôn ngữ → tùy chọn lưu PDF → đầu ra PDF có thể tìm kiếm](create-searchable-pdf-flow.png)
+

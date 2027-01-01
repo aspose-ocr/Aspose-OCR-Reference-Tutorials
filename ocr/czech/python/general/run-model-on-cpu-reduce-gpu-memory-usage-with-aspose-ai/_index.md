@@ -58,7 +58,7 @@ Probereme vše od úplně prvního řádku kódu až po ověření, že model sk
 
 Pokud vám něco chybí, nejprve nainstalujte SDK; zbytek tutoriálu předpokládá, že import funguje.
 
-![Diagram illustrating how to run model on cpu instead of gpu](run-model-on-cpu-diagram.png)
+
 
 ## Krok 1: Připojte post‑processor pro kontrolu pravopisu (žádná vlastní nastavení nejsou potřeba)
 
@@ -199,6 +199,6 @@ Máte otázky ohledně konkrétní architektury modelu nebo potřebujete pomoc s
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Aspose OCR Tutorial – Optické rozpoznávání znaků](/ocr/english/)
-- [Extrahujte text z obrázku pomocí Aspose OCR – krok za krokem](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Jak OCR obrázkový text s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR Tutorial – Optické rozpoznávání znaků](/ocr/cs/)
+- [Extrahujte text z obrázku pomocí Aspose OCR – krok za krokem](/ocr/cs/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Jak OCR obrázkový text s jazykem pomocí Aspose.OCR](/ocr/cs/java/ocr-operations/perform-ocr-language-selection/)

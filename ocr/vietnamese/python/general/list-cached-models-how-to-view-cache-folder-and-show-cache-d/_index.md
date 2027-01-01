@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: Tìm hiểu cách liệt kê các mô hình đã được lưu trong bộ nhớ đệm và nhanh
   chóng hiển thị thư mục bộ nhớ đệm trên máy của bạn. Bao gồm các bước để xem thư
   mục bộ nhớ đệm và quản lý lưu trữ mô hình AI cục bộ.
-draft: false
 keywords:
 - list cached models
 - show cache directory

@@ -241,4 +241,4 @@ If you found this guide helpful, give it a star, share it with a teammate, or di
 
 ---  
 
-![how to recognize hindi example](images/hindi_ocr_demo.png)
+

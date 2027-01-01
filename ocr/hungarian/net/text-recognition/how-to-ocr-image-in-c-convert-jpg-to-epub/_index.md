@@ -175,4 +175,4 @@ Ha kíváncsi vagy a következő logikus lépésre, próbáld meg az ePub kimene
 
 Van kérdésed egy adott képfájlformátummal kapcsolatban, vagy szeretnél egy többoldalas ePub példát látni? Írj egy megjegyzést, és szívesen segítek. Boldog kódolást, és élvezd a képek könyvekké alakítását!  
 
-![how to OCR image example](/images/ocr-image-to-epub.png)
+

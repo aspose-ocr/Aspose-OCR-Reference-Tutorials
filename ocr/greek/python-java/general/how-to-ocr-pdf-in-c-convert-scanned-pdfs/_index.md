@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Πώς να κάνετε OCR PDF σε C# – μάθετε να μετατρέπετε σαρωμένα PDF, να
   δημιουργείτε PDF με δυνατότητα αναζήτησης, να προσθέτετε υδατογράφημα σε PDF και
   να εξάγετε κείμενο από PDF με μια απλή ροή εργασίας OcrEngine.
-draft: false
 keywords:
 - how to ocr pdf
 - convert scanned pdf

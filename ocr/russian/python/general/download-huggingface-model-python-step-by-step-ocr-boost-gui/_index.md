@@ -41,7 +41,7 @@ url: /ru/python/general/download-huggingface-model-python-step-by-step-ocr-boost
 
 А теперь давайте погрузимся в реальную реализацию.
 
-![download huggingface model python workflow](image.png "download huggingface model python diagram")
+
 
 ## Шаг 1: Настройте OCR‑движок и выберите язык  
 *(Здесь мы начинаем **extract text from image python**.)*

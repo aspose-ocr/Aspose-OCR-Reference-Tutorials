@@ -297,6 +297,6 @@ A: Kesinlikle. `aocr` çağrılarını `pytesseract.image_to` ile değiştirin.
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Aspose.OCR ile .NET'te PDF OCR Nasıl Yapılır](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Aspose OCR Kullanarak Akıştan Görüntü Metni Çıkarma Nasıl Yapılır](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Java için Aspose.OCR ile URL'den Görüntü Metni Çıkarma](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Aspose.OCR ile .NET'te PDF OCR Nasıl Yapılır](/ocr/tr/net/text-recognition/recognize-pdf/)
+- [Aspose OCR Kullanarak Akıştan Görüntü Metni Çıkarma Nasıl Yapılır](/ocr/tr/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Java için Aspose.OCR ile URL'den Görüntü Metni Çıkarma](/ocr/tr/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

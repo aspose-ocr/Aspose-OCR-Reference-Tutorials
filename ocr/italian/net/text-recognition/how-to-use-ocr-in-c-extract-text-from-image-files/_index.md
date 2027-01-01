@@ -200,4 +200,4 @@ Pronto per il passo successivo? Prova a convertire una pagina PDF in immagine, s
 
 Se hai domande su prestazioni, supporto linguistico o gestione degli errori, lascia un commento qui sotto. Buona programmazione e divertiti a trasformare quelle foto in testo semplice!  
 
-![how to use OCR diagram](ocr-process.png "Diagram showing the OCR workflow from image loading to text extraction")
+

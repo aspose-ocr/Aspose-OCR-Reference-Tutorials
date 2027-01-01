@@ -107,7 +107,7 @@ Recognized Cyrillic text:
 
 Ez a teljes **képet szöveggé konvertálás** folyamat az Aspose OCR használatával.
 
-![Képernyőkép a konzol kimenetéről, amely a felismert cirill szöveget mutat](/images/ocr-output.png "hogyan olvassuk el a cirill eredmény")
+
 
 ## Hogyan futtassunk OCR‑t képfájlokon valós projektekben
 

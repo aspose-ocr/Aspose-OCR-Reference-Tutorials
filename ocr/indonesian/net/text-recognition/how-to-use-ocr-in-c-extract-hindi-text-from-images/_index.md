@@ -40,7 +40,7 @@ Dalam tutorial ini kami akan membahas contoh lengkap yang siap‑jalan yang **ex
 
 Itu saja—tidak ada layanan AI tambahan, tidak ada kunci cloud, hanya perpustakaan lokal yang melakukan pekerjaan berat.
 
-![Deteksi teks Hindi dari struk](/images/hindi_ocr_example.png "Mesin OCR mendeteksi teks Hindi dalam gambar struk")
+
 
 *Teks alt gambar: Deteksi teks Hindi dari struk menggunakan Aspose.OCR di C#.*
 

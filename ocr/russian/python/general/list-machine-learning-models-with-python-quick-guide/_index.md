@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-01-02
 description: список моделей машинного обучения в Python – узнайте, как проверить доступные
   модели, просмотреть AI‑модели локально и вывести список моделей с помощью Python,
   используя ai_engine_module.
-draft: false
 keywords:
 - list machine learning models
 - check available models
@@ -166,7 +166,7 @@ It’s not as readable as the multi‑step version, but it demonstrates that **l
 
 ## Image illustration
 
-![list machine learning models diagram showing import → query → output flow](image.png "Diagram of the model‑listing process")
+
 
 *Alt text*: “Диаграмма процесса перечисления моделей машинного обучения, показывающая шаги импорт → запрос → вывод”
 

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Vytvořte ROI polygon pro spuštění OCR na vybrané oblasti. Naučte se,
   jak definovat více oblastí, zaregistrovat je a extrahovat text pomocí OCR enginu
   v Pythonu.
-draft: false
 keywords:
 - create roi polygon
 - ocr on selected area
@@ -199,7 +199,7 @@ Pokud vás zajímá **ocr on selected area** pro složitější dokumenty –�
 
 ### Vizuální přehled  
 
-![Diagram showing two ROI polygons on a sample image](roi_diagram.png){alt="příklad vytvoření ROI polygonu ukazující dvě vybrané oblasti"}
+
 
 Diagram ilustruje, jak se dva obdélníky (modrý a zelený) mapují na podkladový obrázek a přesně ukazují, co OCR engine přečte.
 

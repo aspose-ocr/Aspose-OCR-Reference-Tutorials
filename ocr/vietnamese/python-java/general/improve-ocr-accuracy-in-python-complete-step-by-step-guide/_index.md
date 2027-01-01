@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Cải thiện độ chính xác OCR với Python bằng cách tiền xử lý hình ảnh cho
   OCR. Tìm hiểu cách trích xuất văn bản từ các tệp hình ảnh, nhận dạng văn bản từ
   PNG và nâng cao kết quả.
-draft: false
 keywords:
 - improve OCR accuracy
 - preprocess image for OCR
@@ -62,7 +62,7 @@ Không cần thư viện bên ngoài nào ngoài OCR SDK, nhưng bạn sẽ cầ
 
 ---
 
-![Sơ đồ minh họa các bước cải thiện độ chính xác OCR trong Python](image.png "Quy trình cải thiện độ chính xác OCR")
+
 
 *Văn bản thay thế: sơ đồ quy trình cải thiện độ chính xác OCR minh họa các bước tiền xử lý và nhận dạng.*
 
@@ -244,5 +244,5 @@ Có câu hỏi về một loại hình ảnh cụ thể hoặc muốn biết cá
 
 ## Bạn nên học gì tiếp theo?
 
-- [Trích xuất Văn bản từ Hình ảnh – Tối ưu hóa OCR với Aspose.OCR cho .NET](/ocr/english/net/ocr-optimization/)
-- [Cách Trích xuất Văn bản từ Hình ảnh bằng cách Chuẩn bị Các Hình chữ nhật trong OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Trích xuất Văn bản từ Hình ảnh – Tối ưu hóa OCR với Aspose.OCR cho .NET](/ocr/vi/net/ocr-optimization/)
+- [Cách Trích xuất Văn bản từ Hình ảnh bằng cách Chuẩn bị Các Hình chữ nhật trong OCR](/ocr/vi/net/ocr-optimization/prepare-rectangles/)

@@ -225,7 +225,7 @@ Eğer çıktı bozuk görünüyorsa, kaynak görüntünün 30°'den fazla dönd�
 
 ## Görsel Örnek (Görsel Yardım)
 
-![how to deskew image örneği](/images/deskew-example.png)
+
 
 *Resim, 12° döndürülmüş, gürültülü bir taramanın deskew ve temizlenmiş öncesi/sonrası görüntüsünü gösterir.*
 

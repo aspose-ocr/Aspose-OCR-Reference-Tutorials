@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Εξαγωγή κειμένου από tiff χρησιμοποιώντας το Aspose OCR Java σε παράλληλη
   ρύθμιση επεξεργασίας OCR. Αυτό το σύντομο παράδειγμα Aspose OCR Java δείχνει πώς
   να ενισχύσετε την απόδοση με πολυπυρήνια νήματα.
-draft: false
 keywords:
 - extract text from tiff
 - aspose ocr java example
@@ -53,7 +53,7 @@ url: /el/java/advanced-ocr-techniques/extract-text-from-tiff-using-aspose-ocr-ja
 
 Αν έχετε καλύψει αυτά τα βασικά, ας βουτήξουμε.
 
-![Extract text from tiff using Aspose OCR Java – parallel processing diagram](image.png "Diagram illustrating how parallel OCR processing extracts text from tiff files")
+
 
 ## Βήμα 1: Ρυθμίστε το έργο σας – το πιο γρήγορο παράδειγμα Aspose OCR Java
 
@@ -161,6 +161,6 @@ ocrEngine.setEnableStreaming(true);
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/el/java/ocr-basics/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/el/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/el/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

@@ -36,7 +36,7 @@ url: /el/java/ocr-operations/aspose-ocr-java-example-extract-text-from-a-region/
 
 Αυτό είναι όλο. Χωρίς επιπλέον μηχανές OCR, χωρίς εγγενή δυαδικά αρχεία, μόνο καθαρή Java και Aspose.
 
-![Στιγμιότυπο παραδείγματος Aspose OCR Java](/images/aspose-ocr-java-example.png "Παράδειγμα Aspose OCR Java που δείχνει εξαγωγή περιοχής")
+
 
 ## Παράδειγμα Aspose OCR Java – Αρχικοποίηση της Μηχανής OCR
 

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: OCR gambar PNG dengan Python – pelajari cara mengekstrak teks dari gambar,
   jalankan contoh OCR Python, dan bahkan baca teks bahasa Yunani kuno dengan mudah.
-draft: false
 keywords:
 - ocr png image
 - extract text from image
@@ -317,5 +317,5 @@ Kami telah mengambil cuplikan sederhana dan mengubahnya menjadi alur kerja **ocr
 
 Tutorial berikut mencakup topik yang sangat terkait yang dibangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengatur Nilai Ambang pada Pengenalan Gambar OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [mengenali teks gambar dengan Aspose OCR untuk banyak bahasa](/ocr/english/net/ocr-settings/working-with-different-languages/)
+- [Cara Mengatur Nilai Ambang pada Pengenalan Gambar OCR](/ocr/id/net/ocr-settings/set-threshold-value/)
+- [mengenali teks gambar dengan Aspose OCR untuk banyak bahasa](/ocr/id/net/ocr-settings/working-with-different-languages/)

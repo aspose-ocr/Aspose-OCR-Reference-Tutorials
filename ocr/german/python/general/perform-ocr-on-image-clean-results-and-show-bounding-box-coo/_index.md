@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-28
 description: Führen Sie OCR auf einem Bild durch und erhalten Sie bereinigten Text
   mit Koordinaten der Begrenzungsrahmen. Lernen Sie, wie man OCR extrahiert, OCR bereinigt
   und die Ergebnisse Schritt für Schritt anzeigt.
-draft: false
 keywords:
 - perform OCR on image
 - how to extract OCR

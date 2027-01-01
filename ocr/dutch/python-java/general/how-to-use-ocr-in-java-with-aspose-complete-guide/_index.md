@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Leer hoe je OCR in Java met Aspose kunt gebruiken. Deze stapsgewijze
   gids behandelt automatisch kantelen van afbeeldingen, automatische taalherkenning
   en het eenvoudig extraheren van tekst uit afbeeldingen.
-draft: false
 keywords:
 - how to use OCR
 - auto language detection
@@ -263,12 +263,12 @@ Vragen of resultaten om te delen? Laat een reactie achter of stuur me een berich
 
 ---
 
-![How to use OCR in Java example](/images/ocr-java-example.png "How to use OCR in Java – Aspose demo screenshot")
+
 
 ## Wat kun je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe OCR‑afbeeldingstekst met taal te gebruiken met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Tekst uit afbeelding extraheren in Java met Aspose.OCR Detect Areas‑modus](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Hoe OCR te gebruiken – Geavanceerde technieken met Aspose.OCR voor Java](/ocr/english/java/advanced-ocr-techniques/)
+- [Hoe OCR‑afbeeldingstekst met taal te gebruiken met Aspose.OCR](/ocr/nl/java/ocr-operations/perform-ocr-language-selection/)
+- [Tekst uit afbeelding extraheren in Java met Aspose.OCR Detect Areas‑modus](/ocr/nl/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Hoe OCR te gebruiken – Geavanceerde technieken met Aspose.OCR voor Java](/ocr/nl/java/advanced-ocr-techniques/)

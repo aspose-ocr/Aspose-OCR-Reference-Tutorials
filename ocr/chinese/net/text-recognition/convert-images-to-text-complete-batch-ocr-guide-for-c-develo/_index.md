@@ -175,7 +175,7 @@ Console.ReadLine();
 
 ## 可视化概览
 
-![convert images to text example](/images/convert-images-to-text.png "convert images to text workflow diagram")
+
 
 *上图展示了端到端的流程：进入的图像 → 批量 OCR → 纯文本文件。*
 

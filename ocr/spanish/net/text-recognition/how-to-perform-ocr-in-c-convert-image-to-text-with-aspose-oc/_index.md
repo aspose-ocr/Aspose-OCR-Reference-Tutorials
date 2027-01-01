@@ -226,10 +226,10 @@ Ahora sabes **cómo realizar OCR** en C# usando Aspose OCR, desde la instalaci
 
 ¡No dudes en dejar un comentario si te encuentras con algún obstáculo o descubres un truco ingenioso—feliz codificación!
 
-![Ejemplo de cómo realizar OCR](/images/ocr-example.png "Cómo realizar OCR en C# – vista visual")
+
 
 ## Tutoriales Relacionados
 
-- [Extraer texto de imagen en C# con selección de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Convertir Imagen a Texto – Realizar OCR en Imagen desde URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Cómo OCR Imagen – Realizar OCR en Imagen en Reconocimiento de Imagen OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Extraer texto de imagen en C# con selección de idioma usando Aspose.OCR](/ocr/es/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Convertir Imagen a Texto – Realizar OCR en Imagen desde URL](/ocr/es/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Cómo OCR Imagen – Realizar OCR en Imagen en Reconocimiento de Imagen OCR](/ocr/es/net/image-and-drawing-recognition/perform-ocr-on-image/)

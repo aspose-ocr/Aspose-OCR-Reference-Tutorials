@@ -61,7 +61,7 @@ url: /hi/net/ocr-optimization/preprocess-image-for-ocr-complete-aspose-c-guide/
 
 Aspose का कोई पूर्व अनुभव आवश्यक नहीं है; बस बुनियादी C# पृष्ठभूमि और Visual Studio (या आपका पसंदीदा IDE) चाहिए। चलिए शुरू करते हैं।
 
-![OCR के लिए इमेज प्रीप्रोसेस उदाहरण](preprocess-ocr.png "OCR के लिए इमेज प्रीप्रोसेस")
+
 
 ## चरण 1: Aspose.OCR इंजन सेट अप करें – OCR के लिए इमेज प्रीप्रोसेस
 
@@ -217,6 +217,6 @@ class Program
 
 ## संबंधित ट्यूटोरियल
 
-- [.NET के लिए Aspose.OCR फ़िल्टर के साथ इमेज OCR प्रीप्रोसेस](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [इमेज से टेक्स्ट निकालें – .NET के लिए Aspose.OCR के साथ OCR ऑप्टिमाइज़ेशन](/ocr/english/net/ocr-optimization/)
-- [Aspose.OCR का उपयोग करके भाषा चयन के साथ C# में इमेज टेक्स्ट निकालें](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [.NET के लिए Aspose.OCR फ़िल्टर के साथ इमेज OCR प्रीप्रोसेस](/ocr/hi/net/ocr-optimization/preprocessing-filters-for-image/)
+- [इमेज से टेक्स्ट निकालें – .NET के लिए Aspose.OCR के साथ OCR ऑप्टिमाइज़ेशन](/ocr/hi/net/ocr-optimization/)
+- [Aspose.OCR का उपयोग करके भाषा चयन के साथ C# में इमेज टेक्स्ट निकालें](/ocr/hi/net/ocr-configuration/ocr-operation-with-language-selection/)

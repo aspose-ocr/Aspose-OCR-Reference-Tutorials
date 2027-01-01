@@ -199,7 +199,7 @@ Mentsd el `Program.cs` néven, állítsd vissza a NuGet csomagokat (`dotnet add 
 
 ## Vizuális összefoglaló
 
-![Aspose OCR GPU példa, amely a konzol kimenetét mutatja karakter számmal](aspose-ocr-gpu-example.png "aspose ocr gpu")
+
 
 ## Összegzés
 

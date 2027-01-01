@@ -204,7 +204,7 @@ public class RoiOcr {
 
 Java 파일을 저장하고 `mvn compile exec:java -Dexec.mainClass=RoiOcr` 명령을 실행하면 콘솔에 추출된 값이 출력됩니다.
 
-![OCR을 위한 이미지 로드 및 영역 정의를 보여주는 다이어그램](/images/ocr-region-diagram.png "OCR 이미지 로드 예시")
+
 
 *위 일러스트는 샘플 양식 위에 사각형 (120, 340, 560, 80)을 시각화한 것입니다.*
 
@@ -225,6 +225,6 @@ Java 파일을 저장하고 `mvn compile exec:java -Dexec.mainClass=RoiOcr` 명�
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 단계별 설명과 완전한 코드 예제를 제공해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 도와줍니다.
 
-- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/ko/java/ocr-basics/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/ko/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/ko/java/ocr-operations/perform-ocr-language-selection/)

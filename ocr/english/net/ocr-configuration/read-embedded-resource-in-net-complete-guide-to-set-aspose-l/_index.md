@@ -208,7 +208,7 @@ string json = await reader.ReadToEndAsync();
 
 ## Visual Overview
 
-![Diagram illustrating how to read embedded resource and set Aspose license](read-embedded-resource-diagram.png)
+
 
 *Alt text:* read embedded resource – diagram showing embedding, retrieving with GetManifestResourceStream, and applying Aspose license.
 

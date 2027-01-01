@@ -217,5 +217,5 @@ print("AI‑enhanced OCR:", ai_result.text)
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจคของคุณ.
 
-- [ปรับปรุงความแม่นยำ OCR ด้วยการตรวจสอบการสะกดในรูปภาพ](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
-- [ปรับปรุงความแม่นยำ OCR – โหมดตรวจจับพื้นที่ใน OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
+- [ปรับปรุงความแม่นยำ OCR ด้วยการตรวจสอบการสะกดในรูปภาพ](/ocr/th/net/ocr-optimization/result-correction-with-spell-checking/)
+- [ปรับปรุงความแม่นยำ OCR – โหมดตรวจจับพื้นที่ใน OCR](/ocr/th/net/text-recognition/ocr-detect-areas-mode/)

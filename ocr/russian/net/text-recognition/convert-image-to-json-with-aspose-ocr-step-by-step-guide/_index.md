@@ -40,7 +40,7 @@ url: /ru/net/text-recognition/convert-image-to-json-with-aspose-ocr-step-by-step
 
 ## Конвертировать изображение в JSON с Aspose OCR
 
-![пример конвертации изображения в json](image.png "пример конвертации изображения в json")
+
 
 Ниже представлен **complete, self‑contained program**, который делает всё от создания движка до записи файла. Каждый блок аннотирован, чтобы вы могли увидеть *почему* мы делаем то, что делаем.
 

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Java OCR 엔진을 사용하여 이미지에서 텍스트를 인식합니다. 이미지에서 텍스트를 추출하는 방법, OCR 정확도를 향상시키는
   방법, 그리고 PNG 파일에 대한 OCR을 위한 이미지 전처리 방법을 배워보세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -216,6 +216,6 @@ Putting everything together, here’s a self‑contained class you can copy‑pa
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Aspose.OCR 감지 영역 모드로 Java에서 이미지 텍스트 추출](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [image to text java: Aspose.OCR로 이미지 텍스트 변환](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/ko/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose.OCR 감지 영역 모드로 Java에서 이미지 텍스트 추출](/ocr/ko/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [image to text java: Aspose.OCR로 이미지 텍스트 변환](/ocr/ko/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

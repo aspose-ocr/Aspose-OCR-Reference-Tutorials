@@ -256,7 +256,7 @@ Teraz masz trwały plik, który możesz przekazać do innych usług.
 
 ## Podsumowanie wizualne
 
-![przykład konwersji obrazu do json](convert-image-to-json.png "przykład konwersji obrazu do json")
+
 
 *Zrzut ekranu pokazuje wyjściowy JSON po uruchomieniu demonstracji.*
 

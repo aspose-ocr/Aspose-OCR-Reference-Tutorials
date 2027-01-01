@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: Erfahren Sie, wie Sie OCR‑Text extrahieren und die OCR‑Genauigkeit mit
   KI‑Nachbearbeitung verbessern. Bereinigen Sie OCR‑Text einfach in Python mit einem
   Schritt‑für‑Schritt‑Beispiel.
-draft: false
 keywords:
 - how to extract OCR
 - improve OCR accuracy

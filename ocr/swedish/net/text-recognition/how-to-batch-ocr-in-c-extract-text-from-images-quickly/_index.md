@@ -38,7 +38,7 @@ I den här handledningen går vi igenom ett komplett, färdigt‑att‑köra exe
 
 Inga externa tjänster, inga dolda konfigurationsfiler—bara ren C#‑kod som du kan kompilera och köra idag.
 
-![Diagram som illustrerar hur batch-OCR‑processflödet ser ut](/images/how-to-batch-ocr-flow.png "diagram för batch-OCR‑flöde")
+
 
 ## Steg 1: Installera Aspose.OCR och sätt upp projektet
 

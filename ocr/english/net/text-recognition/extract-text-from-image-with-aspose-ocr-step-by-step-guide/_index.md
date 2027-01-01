@@ -171,7 +171,7 @@ If the image is completely blank, `ocrResult.Text` will be an empty string—not
 
 ## Visual Overview
 
-![Extract text from image flow diagram](ocr_flow.png "Extract text from image")
+
 
 The diagram above illustrates the pipeline: **create OCR engine → apply median filter → load image for OCR → run OCR recognition → get text**. It’s a quick reference you can pin to your desk.
 

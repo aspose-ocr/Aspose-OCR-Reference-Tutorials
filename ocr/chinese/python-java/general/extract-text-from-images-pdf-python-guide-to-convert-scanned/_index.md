@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: 使用 Python OCR 从图像 PDF 中提取文本。了解如何使用异步批量识别快速将扫描文档转换为文本。
-draft: false
 keywords:
 - extract text from images pdf
 - convert scanned documents to text
@@ -198,5 +198,5 @@ if __name__ == "__main__":
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在已有技巧之上进一步深入。每篇资源都提供完整可运行的代码示例，并配有逐步解释，助你掌握更多 API 功能并探索在项目中的替代实现方式。
 
-- [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Extract Text from Images Using Aspose.OCR – Allowed Characters](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
+- [Extract Text from Images Using OCR Operation on Folders](/ocr/zh/net/ocr-configuration/ocr-operation-with-folder/)
+- [Extract Text from Images Using Aspose.OCR – Allowed Characters](/ocr/zh/java/advanced-ocr-techniques/specify-allowed-characters/)

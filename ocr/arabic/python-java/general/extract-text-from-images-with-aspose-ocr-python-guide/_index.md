@@ -41,7 +41,7 @@ url: /ar/python-java/general/extract-text-from-images-with-aspose-ocr-python-gui
 
 ---
 
-![مثال على استخراج النص من الصور](/images/ocr-extract-text.png "استخراج النص من الصور")
+
 
 *نص بديل للصورة: “استخراج النص من الصور باستخدام Aspose OCR في بايثون”*
 

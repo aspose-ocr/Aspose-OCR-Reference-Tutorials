@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Python으로 몇 분 안에 PDF OCR하기 – PDF에서 텍스트를 추출하고, PDF에 OCR을 적용하며, 스캔된 PDF
   텍스트를 효율적으로 변환하는 방법을 배워보세요.
-draft: false
 keywords:
 - how to OCR PDF
 - extract text from PDF
@@ -74,7 +74,7 @@ engine = ocr.OcrEngine()
 
 > **Pro tip:** 엔진 초기화는 비용이 적지만, 배치로 수십 개의 PDF를 처리할 계획이라면 동일한 `engine` 객체를 재사용하여 메모리를 절약하세요.
 
-![OCR 파이프라인 다이어그램 – PDF를 OCR 하는 방법을 보여줍니다](/images/ocr-pdf-workflow.png "PDF를 OCR 하는 방법 워크플로우")
+
 
 ## Step 2 – Pick the Right Language (Run OCR on PDF)
 
@@ -199,6 +199,6 @@ for pdf_path in pdf_folder.glob("*.pdf"):
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하며, 밀접하게 연관된 주제를 다룹니다. 각 리소스에는 완전한 작동 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 탐색할 수 있도록 돕습니다.
 
-- [.NET에서 Aspose.OCR을 사용한 PDF OCR 방법](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Java용 Aspose.OCR으로 PDF 텍스트 인식 – OCR 작업](/ocr/english/java/ocr-operations/)
-- [이미지를 PDF C# 로 변환 – 다중 페이지 OCR 결과 저장](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
+- [.NET에서 Aspose.OCR을 사용한 PDF OCR 방법](/ocr/ko/net/text-recognition/recognize-pdf/)
+- [Java용 Aspose.OCR으로 PDF 텍스트 인식 – OCR 작업](/ocr/ko/java/ocr-operations/)
+- [이미지를 PDF C# 로 변환 – 다중 페이지 OCR 결과 저장](/ocr/ko/net/ocr-optimization/save-multipage-result-as-document/)

@@ -83,7 +83,7 @@ print(ocr_result.text[:200])  # Show first 200 characters for sanity check
 
 `ocr_result.text` 속성에는 사진에서 추출된 원시 문자열이 들어 있습니다. 이 단계에서 구두점이 떠돌아다니거나, 줄 바꿈이 이상하거나, 몇몇 맞춤법 오류가 보일 수 있습니다—바로 우리가 해결하려는 문제입니다.
 
-![convert image to text workflow](image.png){alt="이미지를 텍스트로 변환 워크플로우 다이어그램"}
+
 
 ---
 

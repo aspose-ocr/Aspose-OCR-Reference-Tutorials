@@ -37,7 +37,7 @@ url: /th/net/text-recognition/c-ocr-tutorial-extract-text-from-jpg-images/
 
 แค่นั้นเอง ไม่มีการพึ่งพาที่หนักหน่วง ไม่มีบริการภายนอก และแน่นอนว่าไม่มีไฟล์การตั้งค่าลึกลับ
 
-![c# OCR tutorial diagram](ocr-diagram.png "c# OCR tutorial diagram")
+
 
 ## ขั้นตอนที่ 1: ติดตั้งแพคเกจ OCR
 

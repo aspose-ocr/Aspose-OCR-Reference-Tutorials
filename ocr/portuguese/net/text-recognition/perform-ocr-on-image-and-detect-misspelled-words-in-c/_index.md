@@ -203,7 +203,7 @@ class SpellCheckDemo
 
 ## Visão Geral Visual (Texto Alternativo da Imagem)
 
-![Diagrama mostrando o fluxo para executar OCR em imagem, extrair texto de imagem e depois detectar palavras com erro de ortografia com sugestões de correção](perform-ocr-on-image-flow.png)
+
 
 *O diagrama acima ilustra o pipeline de ponta a ponta: imagem → motor OCR → texto bruto → verificador ortográfico → sugestões.*
 
@@ -229,6 +229,6 @@ Se você encontrou algum obstáculo ou tem ideias para extensões, deixe um come
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Extrair texto de imagem C# com seleção de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Extrair Texto de Imagem Usando Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
-- [Extrair Texto de Imagem – Otimização de OCR com Aspose.OCR para .NET](/ocr/english/net/ocr-optimization/)
+- [Extrair texto de imagem C# com seleção de idioma usando Aspose.OCR](/ocr/pt/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extrair Texto de Imagem Usando Aspose.OCR .NET](/ocr/pt/net/image-and-drawing-recognition/)
+- [Extrair Texto de Imagem – Otimização de OCR com Aspose.OCR para .NET](/ocr/pt/net/ocr-optimization/)

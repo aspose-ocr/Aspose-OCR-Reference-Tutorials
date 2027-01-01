@@ -91,7 +91,7 @@ url: /zh/java/advanced-ocr-techniques/how-to-use-ocr-in-java-extract-text-from-p
 
 您还将学习何时调整线程数以获得最佳性能、如何处理加密 PDF，以及为何此方法非常适合将扫描的 PDF 文档转换为可搜索的存档。
 
-![如何使用 Aspose OCR Java 进行 OCR](/images/ocr-parallel.png "Java 中并行 OCR 处理的示例 – 如何使用 OCR")
+
 [如何使用 Aspose OCR Java 进行 OCR](/images/ocr-parallel.png "Java 中并行 OCR 处理的示例 – 如何使用 OCR")
 
 ## 快速答案

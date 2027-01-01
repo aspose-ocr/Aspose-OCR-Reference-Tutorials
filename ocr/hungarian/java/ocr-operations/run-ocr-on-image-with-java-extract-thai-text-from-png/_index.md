@@ -147,7 +147,7 @@ public class ThaiOcrDemo {
 }
 ```
 
-![OCR futtatása képen példa](image.png "OCR futtatása képen példa – Java kód thai szöveg kinyerésére PNG‑ból")
+
 
 ## 5. lépés: Gyakori variációk és széljegyek
 

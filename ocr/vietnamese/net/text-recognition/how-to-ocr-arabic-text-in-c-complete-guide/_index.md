@@ -69,7 +69,7 @@ Trong tutorial này chúng ta sẽ đi qua một ví dụ hoàn chỉnh có th�
 
 Không cần bất kỳ engine OCR hay công cụ bên ngoài nào; Aspose.OCR sẽ tự động tải dữ liệu ngôn ngữ tiếng Ả Rập lần đầu khi bạn chạy mã.
 
-![Ví dụ cách OCR tiếng Ả Rập](/images/how-to-ocr-arabic.png "ví dụ cách OCR tiếng Ả Rập")
+
 
 *Văn bản thay thế ảnh: ví dụ cách OCR tiếng Ả Rập hiển thị kết quả console của văn bản tiếng Ả Rập đã được nhận dạng.*
 
@@ -245,6 +245,6 @@ Có thêm câu hỏi về việc nhận dạng văn bản từ tệp PNG, xử l
 
 ## Các Tutorial Liên quan
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/vi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [recognize text image with Aspose OCR for multiple languages](/ocr/vi/net/ocr-settings/working-with-different-languages/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/vi/net/ocr-optimization/prepare-rectangles/)

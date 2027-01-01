@@ -193,12 +193,12 @@ Další logické kroky jsou prozkoumat jazykové balíčky (`ocrConfig.setLangua
 
 Máte další otázky? Zanechte komentář, experimentujte s různými limity a šťastné programování! 
 
-![Snímek obrazovky ukazující, jak vytvořit OCRConfig objekt v Javě](/images/create-ocrconfig-object-java.png "příklad vytvoření OCRConfig objektu v Javě")
+
 
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak nastavit licenci a ověřit Aspose.OCR licenci v Javě](/ocr/english/java/ocr-basics/set-license/)
-- [Extrahování textu z obrázku v Javě s Aspose.OCR režimem Detekce oblastí](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Rozpoznávání PDF dokumentů v Aspose.OCR pro Java](/ocr/hongkong/java/ocr-operations/recognize-pdf/)
+- [Jak nastavit licenci a ověřit Aspose.OCR licenci v Javě](/ocr/cs/java/ocr-basics/set-license/)
+- [Extrahování textu z obrázku v Javě s Aspose.OCR režimem Detekce oblastí](/ocr/cs/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Rozpoznávání PDF dokumentů v Aspose.OCR pro Java](/ocr/cs/java/ocr-operations/recognize-pdf/)

@@ -48,7 +48,7 @@ In diesem Tutorial führen wir Sie durch ein praxisnahes **Aspose OCR Java Beisp
 
 ---
 
-![Diagramm, das die OCR-Pipeline – Erkennen von Text aus Bild – zeigt](ocr-pipeline.png)
+
 
 *Alt-Text: Diagramm, das die Schritte zum Erkennen von Text aus Bild mit Aspose OCR veranschaulicht.*
 

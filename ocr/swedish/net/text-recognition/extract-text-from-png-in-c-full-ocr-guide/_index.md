@@ -242,4 +242,4 @@ Om du är redo för nästa steg, prova att köra samma pipeline på JPEG‑ elle
 
 Har du frågor om kantfall, prestandaoptimering eller licensiering? Lämna en kommentar eller kontakta Aspose‑communityn – lycka till med kodningen!  
 
-![Extrahera text från PNG-exempel](extract-text-png.png "Extrahera text från PNG med Aspose OCR")
+

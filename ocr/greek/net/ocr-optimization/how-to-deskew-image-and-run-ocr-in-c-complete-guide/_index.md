@@ -43,7 +43,7 @@ url: /el/net/ocr-optimization/how-to-deskew-image-and-run-ocr-in-c-complete-guid
 
 ---
 
-![Παράδειγμα Διόρθωσης Κλίσης Εικόνας](/images/deskew-example.png "πώς να διορθώσετε την κλίση μιας εικόνας")
+
 
 *Η παραπάνω εικόνα δείχνει ένα σαρωμένο έγγραφο πριν και μετά τη διόρθωση κλίσης.*
 

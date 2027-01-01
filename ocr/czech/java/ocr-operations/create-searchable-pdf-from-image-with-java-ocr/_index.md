@@ -107,7 +107,7 @@ Pod povrchem knihovna vytvoří neviditelnou textovou vrstvu, která se slaďuje
 
 Spusťte program, poté otevřete `french_invoice_searchable.pdf`. Zkuste vyhledat slovo, o kterém víte, že se na faktuře vyskytuje (např. „Total“). Pokud se zvýraznění objeví na správném místě, úspěšně jste **create searchable pdf**.  
 
-![Vytvořit prohledávatelný PDF příklad](example.png)<!-- alt text includes primary keyword -->
+<!-- alt text includes primary keyword -->
 
 ### Očekávaný výstup
 

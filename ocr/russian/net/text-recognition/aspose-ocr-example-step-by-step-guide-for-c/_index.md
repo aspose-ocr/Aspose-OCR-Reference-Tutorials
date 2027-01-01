@@ -249,6 +249,6 @@ namespace AsposeOcrDemo
 
 ## Связанные руководства
 
-- [Как извлечь таблицу из изображения с помощью Aspose.OCR для .NET](/ocr/english/net/text-recognition/recognize-table/)
-- [Как использовать Aspose OCR для получения результата в JSON при распознавании изображений](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Извлечение текста из изображения на C# с выбором языка с помощью Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Как извлечь таблицу из изображения с помощью Aspose.OCR для .NET](/ocr/ru/net/text-recognition/recognize-table/)
+- [Как использовать Aspose OCR для получения результата в JSON при распознавании изображений](/ocr/ru/net/text-recognition/get-result-as-json/)
+- [Извлечение текста из изображения на C# с выбором языка с помощью Aspose.OCR](/ocr/ru/net/ocr-configuration/ocr-operation-with-language-selection/)

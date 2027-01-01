@@ -188,4 +188,4 @@ Artık kendi uygulamalarınızda **görüntüyü PDF'e dönüştürme**, **gör�
 
 Kenar durumları, lisanslama veya performans ayarlarıyla ilgili sorularınız mı var? Aşağıya yorum bırakın, iyi kodlamalar! 
 
-![Diagram illustrating OCR pipeline – create searchable pdf](/images/ocr-pipeline.png "Create searchable PDF diagram")
+

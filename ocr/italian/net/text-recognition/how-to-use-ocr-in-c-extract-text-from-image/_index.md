@@ -144,7 +144,7 @@ dotnet run
 
 Se vedi caratteri coreani simili a quelli dell'immagine, congratulazioni—hai padroneggiato **come utilizzare OCR** con Aspose.OCR!
 
-![how to use OCR example diagram](image.png)
+
 
 *Testo alternativo immagine: diagramma di esempio su come utilizzare OCR che mostra il flusso dal caricamento di un'immagine alla stampa del testo riconosciuto.*
 

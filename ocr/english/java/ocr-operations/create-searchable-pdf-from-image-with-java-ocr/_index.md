@@ -105,7 +105,7 @@ Under the hood, the library creates an invisible text layer that aligns with the
 
 Run the program, then open `french_invoice_searchable.pdf`. Try searching for a word you know appears in the invoice (e.g., “Total”). If the highlight lands on the right spot, you’ve successfully **create searchable pdf**.  
 
-![Create searchable PDF example](example.png)<!-- alt text includes primary keyword -->
+<!-- alt text includes primary keyword -->
 
 ### Expected output
 

@@ -38,7 +38,7 @@ I den här handledningen går vi igenom hela processen: från att installera bib
 
 Inga andra tredjepartsverktyg krävs. Biblioteket hanterar räta upp, OCR och till och med språkdetection internt.
 
-![exempel på hur man räta upp bild](/images/deskew-example.png "hur man räta upp bild med Aspose OCR")
+
 
 ## Steg 1: Ställ in projektet och installera Aspose.OCR
 

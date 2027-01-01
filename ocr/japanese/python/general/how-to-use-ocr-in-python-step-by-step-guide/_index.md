@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: PythonでOCRを使用して画像からテキストを認識し、テキストを抽出し、画像をテキストに変換し、AIによるポストプロセッシングでOCRテキストをクリーンアップする方法
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -225,4 +225,4 @@ AI ポストプロセッサが誤読された文字を修正し、余計な改�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説付きの完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [画像からテキスト抽出 – Aspose.OCR for .NET による OCR 最適化](/ocr/english/net/ocr-optimization/)
+- [画像からテキスト抽出 – Aspose.OCR for .NET による OCR 最適化](/ocr/ja/net/ocr-optimization/)

@@ -54,7 +54,7 @@ implementation 'com.aspose:aspose-ocr:23.9'
 
 Now that the prerequisites are out of the way, let’s dive into the code.
 
-![Create searchable PDF illustration showing a scanned document turning into searchable text](/images/create-searchable-pdf.png)
+
 
 *Image alt text: create searchable pdf illustration*
 

@@ -122,7 +122,7 @@ De meeste gescande documenten zijn multi‑page PDF's, dus moeten we de afzonder
 
 Het resulterende bestand (`combined_searchable.pdf`) bevat selecteerbare, doorzoekbare tekst onder elke pagina‑afbeelding—precies wat je nodig hebt om **zoekbare PDF te maken** van gescande bronnen.
 
-![Voorbeeld van zoekbare PDF maken](/images/create-searchable-pdf.png "voorbeeld van zoekbare pdf")
+
 
 *Afbeeldings‑alt‑tekst: voorbeeld van zoekbare pdf toont een gecombineerde PDF met doorzoekbare tekst.*
 

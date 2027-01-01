@@ -46,7 +46,7 @@ Omówimy wszystko, co może Cię zainteresować: dlaczego warto załadować jęz
 
 Nie są potrzebne żadne inne narzędzia zewnętrzne; Aspose obsługuje wszystko, od dekodowania obrazu po zarządzanie modelem językowym.
 
-![przykład rozpoznawania tekstu na obrazie](/images/recognize-image-text-arabic-receipt.png "Diagram przedstawiający rozpoznawanie tekstu na obrazie z arabskim paragonem")
+
 
 ## Krok 1: Przygotowanie projektu i instalacja Aspose OCR
 

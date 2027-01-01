@@ -38,7 +38,7 @@ url: /zh/net/text-recognition/create-searchable-pdf-from-scanned-image-c-guide/
 
 就这些——无需额外库，也不需要复杂配置。准备好了吗？让我们开始吧。
 
-![创建可搜索 PDF 示例](create-searchable-pdf.png "创建可搜索 PDF 示例")
+
 
 ## 第一步 – 初始化 OCR 引擎（创建可搜索 PDF）
 

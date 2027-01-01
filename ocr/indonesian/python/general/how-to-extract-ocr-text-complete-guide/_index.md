@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: Pelajari cara mengekstrak teks OCR dan meningkatkan akurasi OCR dengan
   pemrosesan pasca‑AI. Bersihkan teks OCR dengan mudah di Python menggunakan contoh
   langkah‑demi‑langkah.
-draft: false
 keywords:
 - how to extract OCR
 - improve OCR accuracy

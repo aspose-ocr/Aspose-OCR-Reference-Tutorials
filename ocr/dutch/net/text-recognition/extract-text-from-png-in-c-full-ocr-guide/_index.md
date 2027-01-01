@@ -243,4 +243,4 @@ Als je klaar bent voor de volgende stap, probeer dan dezelfde pijplijn te gebrui
 
 Heb je vragen over randgevallen, prestatie‑optimalisatie, of licenties? Laat een reactie achter of ping de Aspose‑community—happy coding!  
 
-![Voorbeeld van tekst extraheren uit PNG](extract-text-png.png "Tekst extraheren uit PNG met Aspose OCR")
+

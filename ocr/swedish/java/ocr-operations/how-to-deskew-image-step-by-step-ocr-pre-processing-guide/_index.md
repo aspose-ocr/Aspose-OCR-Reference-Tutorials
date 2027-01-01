@@ -120,7 +120,7 @@ Om utskriften fortfarande innehåller förvrängda tecken, dubbelkolla:
 
 Nedan är en liten förhandsgranskning av ett roterat, brusigt kvitto. Lägg märke till lutningen – vår kod kommer att räta upp den åt dig.
 
-![exempel på hur man deskew‑ar bild](deskew-demo.png "exempel på hur man deskew‑ar bild")
+
 
 *Alt‑text: hur man deskew‑ar bild – före och efter bearbetning.*
 

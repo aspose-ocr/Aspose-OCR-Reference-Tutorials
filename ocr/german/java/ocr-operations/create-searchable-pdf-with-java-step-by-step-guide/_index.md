@@ -55,7 +55,7 @@ implementation 'com.aspose:aspose-ocr:23.9'
 
 Jetzt, wo die Voraussetzungen erledigt sind, tauchen wir in den Code ein.
 
-![Durchsuchbare PDF‑Illustration, die ein gescanntes Dokument in durchsuchbaren Text verwandelt](/images/create-searchable-pdf.png)
+
 
 *Bild‑Alt‑Text: Durchsuchbare PDF‑Illustration*
 

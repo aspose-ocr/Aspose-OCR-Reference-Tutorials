@@ -239,4 +239,4 @@ C’est la recette complète pour transformer n'importe quelle image prise en ch
 
 N'hésitez pas à expérimenter avec différents formats d'image, à ajuster les paramètres de prétraitement, ou à chaîner ce code avec d'autres bibliothèques Aspose. Si vous rencontrez un problème, laissez un commentaire ci‑dessous — bon codage !  
 
-![exemple d'extraction de texte d'image](/images/ocr-example.png)
+

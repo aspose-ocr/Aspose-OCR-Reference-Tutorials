@@ -38,7 +38,7 @@ Dalam tutorial ini kami akan membimbing Anda melalui solusi lengkap dari awal hi
 
 Itu saja. Jika Anda sudah memiliki semua itu, kita bisa langsung masuk ke kode.
 
-![contoh cara ocr gambar](/images/ocr-demo.png){alt="contoh cara ocr gambar"}
+
 
 ## Langkah 1: Inisialisasi OCR Engine – cara ocr gambar dengan benar  
 

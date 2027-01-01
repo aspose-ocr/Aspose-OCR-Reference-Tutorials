@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Python ile görüntüde OCR'yi hızlıca çalıştırın. PNG'den metin tanımayı,
   OCR için görüntüyü yüklemeyi ve görüntüden kelimeleri çıkarmayı adım adım öğrenin.
-draft: false
 keywords:
 - run OCR on image
 - recognize text from png
@@ -39,7 +39,7 @@ Başlamadan önce şunların yüklü olduğundan emin olun:
 
 Hepsi bu. Ağır bağımlılıklar, harici servisler yok, sadece saf Python.
 
-![run OCR on image example showing a scanned invoice](/images/run-ocr-on-image.png)
+
 
 *Alt metin: run OCR on image örneği – işlenen taranmış fatura*
 

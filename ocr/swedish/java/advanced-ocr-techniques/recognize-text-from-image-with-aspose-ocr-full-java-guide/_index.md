@@ -212,7 +212,7 @@ Från och med nu kan du utforska:
 
 Prova stegen, experimentera med konfigurationsalternativen, så kommer du snabbt att se hur mycket tid du sparar jämfört med att bygga en OCR‑pipeline från grunden. Lycka till med kodandet!
 
-![Diagram som visar OCR‑arbetsflöde för att extrahera text från bild](/images/ocr-workflow.png "igenkänna text från bildarbetsflöde")
+
 
 ---
 

@@ -49,7 +49,7 @@ Antes de profundizar, asegúrate de contar con lo siguiente:
 
 Si falta alguno de estos, consíguelo ahora; de lo contrario el código no compilará.
 
-![convert pdf searchable example](convert-pdf-searchable.png){: .center alt="convert pdf searchable example"}
+
 
 ## Paso 1: Inicializar el motor OCR (el corazón de **convert pdf searchable**)
 

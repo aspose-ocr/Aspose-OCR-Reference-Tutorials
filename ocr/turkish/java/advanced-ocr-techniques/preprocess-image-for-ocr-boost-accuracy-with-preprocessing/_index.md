@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Aspose OCR Java kullanarak ön işleme ile OCR doğruluğunu büyük ölçüde
   artırmak için görüntüyü ön işleyin. Tam bir adım‑adım kılavuzu izleyin.
-draft: false
 keywords:
 - preprocess image for OCR
 - improve OCR accuracy with preprocessing
@@ -165,7 +165,7 @@ Hâlâ garip karakterler alıyorsanız, filtre sırasını iki kez kontrol edin�
 
 Aşağıda, görüntünün her filtre üzerinden nasıl aktığını gösteren bir şema bulunuyor. Bu, süreci ekip arkadaşlarınıza açıklamanıza ya da dokümantasyona eklemenize yardımcı olabilir.
 
-![preprocess image for OCR diyagramı](pipeline.png "AutoDeskew → DenoiseMedian → ContrastStretch aşamalarını gösteren diyagram")
+
 
 *Alt metin:* *preprocess image for OCR diyagramı, tanıma öncesinde uygulanan üç filtreyi gösterir.*
 
@@ -225,6 +225,6 @@ Bunu `PreprocessDemo.java` olarak kaydedin, Aspose OCR JAR dosyasını sınıf y
 
 ## Sonra Ne Öğrenmelisiniz?
 
-- [Aspose.OCR Kullanarak Dil ile Görüntü Metnini OCR Yapma](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Aspose.OCR Detect Areas Modu ile Java'da Görüntüden Metin Çıkarma](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Aspose.OCR Kullanarak Java'da Eğrilik Açısını Hesaplama](/ocr/english/java/ocr-basics/calculate-skew-angle/)
+- [Aspose.OCR Kullanarak Dil ile Görüntü Metnini OCR Yapma](/ocr/tr/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose.OCR Detect Areas Modu ile Java'da Görüntüden Metin Çıkarma](/ocr/tr/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Aspose.OCR Kullanarak Java'da Eğrilik Açısını Hesaplama](/ocr/tr/java/ocr-basics/calculate-skew-angle/)

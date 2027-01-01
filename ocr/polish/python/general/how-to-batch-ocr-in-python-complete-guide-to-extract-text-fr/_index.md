@@ -195,5 +195,5 @@ A: Oczywiście. Najpierw skonwertuj każdą stronę PDF na obraz (np. przy użyc
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu wraz z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [Extract Text from Images Using OCR Operation on Folders](/ocr/pl/net/ocr-configuration/ocr-operation-with-folder/)
+- [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/pl/net/ocr-configuration/ocr-operation-with-archive/)

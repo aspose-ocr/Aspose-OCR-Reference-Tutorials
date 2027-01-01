@@ -188,4 +188,4 @@ Ora puoi **convertire immagine in PDF**, **riconoscere testo da immagine**, e **
 
 Hai domande su casi limite, licenze o ottimizzazioni delle prestazioni? Lascia un commento qui sotto, e buona programmazione! 
 
-![Diagram illustrating OCR pipeline – create searchable pdf](/images/ocr-pipeline.png "Diagramma per creare PDF ricercabile")
+

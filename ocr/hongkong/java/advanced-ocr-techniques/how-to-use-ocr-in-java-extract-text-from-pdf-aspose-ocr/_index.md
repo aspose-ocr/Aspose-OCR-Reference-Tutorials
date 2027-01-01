@@ -90,7 +90,7 @@ url: /zh-hant/java/advanced-ocr-techniques/how-to-use-ocr-in-java-extract-text-f
 在本教學中，你將了解 **如何使用 Aspose OCR Java 範例**，將掃描的 PDF 轉換為可搜尋、機器可讀的文字。無論你只有單一多頁檔案或是一批受密碼保護的 PDF，以下步驟將示範如何設定 OCR 引擎、啟用平行處理，並僅用幾行 Java 程式碼取得合併的輸出。  
 你還會學習何時調整執行緒數量以獲得最佳效能、如何處理加密的 PDF，以及為何此方法非常適合將掃描的 PDF 文件轉換為可搜尋的檔案庫。
 
-![如何使用 Aspose OCR Java 進行 OCR](/images/ocr-parallel.png "Java 中平行 OCR 處理示意圖 – 如何使用 OCR")
+
 [如何使用 Aspose OCR Java 進行 OCR](/images/ocr-parallel.png "Java 中平行 OCR 處理示意圖 – 如何使用 OCR")
 
 ## 快速回答

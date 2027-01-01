@@ -109,7 +109,7 @@ This is an offline test.
 
 If the output is empty, double‑check the `ResourcesPath` and make sure the language module (e.g., `English`) is present.
 
-![使用 Aspose OCR 识别图像中的文本](/images/offline_ocr_demo.png "使用 Aspose OCR 识别图像中的文本")
+
 
 *上图显示了从 PNG 提取文本后的控制台输出。*
 

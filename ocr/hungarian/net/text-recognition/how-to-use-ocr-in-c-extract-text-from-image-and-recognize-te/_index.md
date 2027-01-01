@@ -49,7 +49,7 @@ Ezért ez az útmutató lépésről‑lépésre mutatja be, hogyan **nyerjünk k
 
 ---
 
-![Diagram showing OCR process on a photo](path/to/ocr-diagram.png "Diagram showing OCR process on a photo")
+
 
 ## Hogyan használjunk OCR‑t: Motor beállítása
 

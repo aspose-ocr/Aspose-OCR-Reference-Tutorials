@@ -62,7 +62,7 @@ Kami juga akan membahas praktik terbaik **batch image to text conversion**, sehi
 
 Itu saja. Tidak ada layanan eksternal, tidak ada kunci API, hanya C# murni dan Aspose.
 
-![Tangkapan layar file TIFF yang sedang diproses dan file teks hasilnya](/images/ocr-result.png "Hasil OCR menampilkan output TIFF yang dikonversi ke teks")
+
 
 *(Teks Alt: Tangkapan layar yang menunjukkan output TIFF yang dikonversi ke teks di layar)*
 
@@ -189,6 +189,6 @@ Cobalah, sesuaikan paralelisme, dan mulailah memasukkan file teks yang baru dibu
 
 ## Tutorial Terkait
 
-- [Ekstrak Teks dari Gambar Menggunakan Operasi OCR pada Folder](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/english/net/ocr-optimization/)
-- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Ekstrak Teks dari Gambar Menggunakan Operasi OCR pada Folder](/ocr/id/net/ocr-configuration/ocr-operation-with-folder/)
+- [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/id/net/ocr-optimization/)
+- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/id/net/ocr-configuration/ocr-operation-with-language-selection/)

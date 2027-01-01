@@ -70,7 +70,7 @@ Aspose OCR 是一個 Java 函式庫，能在圖像檔案中辨識印刷與手寫
 
 ---
 
-![說明如何批次 OCR 多個圖像檔案](/images/batch-ocr-diagram.png "如何批次 OCR")
+
 
 *圖片說明文字：顯示多個圖像檔案一起處理的批次 OCR 圖示。*
 

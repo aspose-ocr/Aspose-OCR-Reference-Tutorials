@@ -107,7 +107,7 @@ Total: $1,234.56
 
 सटीक सामग्री आपके द्वारा फीड की गई इमेज पर निर्भर करेगी, लेकिन आपको गड़बड़ी की जगह एक अच्छी तरह फॉर्मेटेड टेक्स्ट ब्लॉक दिखना चाहिए।
 
-![Diagram showing the OCR pipeline – run OCR on image, preprocess, load, recognize](/images/ocr-pipeline.png "run OCR on image pipeline diagram")
+
 
 ### प्रत्येक चरण क्यों महत्वपूर्ण है
 

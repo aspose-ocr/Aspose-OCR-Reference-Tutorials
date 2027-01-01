@@ -224,7 +224,7 @@ if __name__ == "__main__":
 
 ## Визуальный обзор
 
-![Load image OCR diagram showing engine creation, error handling, and text extraction](load_image_ocr_diagram.png "Load image OCR workflow")
+
 
 *Alt text: диаграмма загрузки OCR изображения, иллюстрирующая шаги создания OCR‑движка, загрузку изображения, обработку ошибок и извлечение текста.*
 

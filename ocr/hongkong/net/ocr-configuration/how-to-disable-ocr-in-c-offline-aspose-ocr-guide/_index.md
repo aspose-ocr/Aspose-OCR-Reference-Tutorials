@@ -36,7 +36,7 @@ url: /zh-hant/net/ocr-configuration/how-to-disable-ocr-in-c-offline-aspose-ocr-g
 
 如果缺少語言套件，請從 Aspose 入口網站下載一次，解壓縮到類似 `AsposeOCRResources` 的資料夾，即可完成設定。停用自動下載功能後，將不會再有任何下載發生。
 
-![如何離線停用 OCR](/images/how-to-disable-ocr.png "如何停用 OCR 示意圖")
+
 
 ## 步驟 1 – 建立 OCR 引擎實例  
 

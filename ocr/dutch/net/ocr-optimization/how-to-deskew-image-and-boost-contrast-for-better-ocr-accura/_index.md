@@ -249,4 +249,4 @@ Veel programmeerplezier, en moge je OCR‑resultaten altijd kristalhelder zijn!
 
 ---
 
-![how to deskew image example](deskew_example.png)
+

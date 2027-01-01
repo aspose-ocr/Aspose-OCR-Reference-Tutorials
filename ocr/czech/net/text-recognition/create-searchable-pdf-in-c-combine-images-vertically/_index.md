@@ -122,7 +122,7 @@ Většina naskenovaných dokumentů jsou vícestránkové PDF, takže musíme sp
 
 Výsledný soubor (`combined_searchable.pdf`) obsahuje vybratelný, prohledávatelný text pod každým obrázkem stránky – přesně to, co potřebujete k **vytvoření prohledávatelného PDF** ze skenovaných zdrojů.
 
-![Příklad vytvoření prohledávatelného PDF](/images/create-searchable-pdf.png "příklad vytvoření prohledávatelného PDF")
+
 
 *Alt text obrázku: příklad vytvoření prohledávatelného PDF ukazující kombinované PDF s prohledávatelným textem.*
 

@@ -143,7 +143,7 @@ Pokud výstup vypadá poškozeně, zkontrolujte, že váš vlastní slovník a s
 
 ## Vizualizovaný přehled
 
-![how to run OCR diagram](ocr-workflow.png){alt="how to run OCR diagram"}
+
 
 Diagram výše ilustruje tok od načtení obrázku po získání čistého textu a zdůrazňuje, kde můžete vložit vlastní slovníky a sady znaků.
 

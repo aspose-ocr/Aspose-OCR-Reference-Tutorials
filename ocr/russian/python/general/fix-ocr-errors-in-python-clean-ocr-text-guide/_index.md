@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Быстро исправляйте ошибки OCR в Python. Узнайте, как очистить OCR, как
   очистить текст OCR, заменить ноль на O и применить постобработку OCR в Python.
-draft: false
 keywords:
 - fix OCR errors
 - how to clean OCR

@@ -275,6 +275,6 @@ A: aocr에는 `ARABIC` enum이 포함되어 있습니다. 문자 리스트에 �
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 확장하는 관련 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공해 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하도록 도와줍니다.
 
-- [Aspose.OCR for .NET을 사용한 OCR 허용 문자 지정](/ocr/english/net/ocr-settings/specify-allowed-characters/)
-- [Aspose.OCR을 이용한 언어별 이미지 텍스트 OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [OCR 후처리 – 인식 문자 선택지 가져오기](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
+- [Aspose.OCR for .NET을 사용한 OCR 허용 문자 지정](/ocr/ko/net/ocr-settings/specify-allowed-characters/)
+- [Aspose.OCR을 이용한 언어별 이미지 텍스트 OCR](/ocr/ko/java/ocr-operations/perform-ocr-language-selection/)
+- [OCR 후처리 – 인식 문자 선택지 가져오기](/ocr/ko/net/text-recognition/get-choices-for-recognized-characters/)

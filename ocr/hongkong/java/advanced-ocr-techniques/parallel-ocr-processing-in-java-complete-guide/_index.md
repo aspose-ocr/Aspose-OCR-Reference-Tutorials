@@ -208,6 +208,6 @@ Page 2: Another line appears here.
 
 ## 相關教學
 
-- [使用 Aspose OCR 識別文字圖像 – 完整 Java OCR 教學](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [擷取文字圖像 – Aspose.OCR for Java OCR 基礎](/ocr/english/java/ocr-basics/)
-- [使用 Aspose.OCR BufferedImage 在 Java 中將影像轉換為文字](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [使用 Aspose OCR 識別文字圖像 – 完整 Java OCR 教學](/ocr/zh-hant/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [擷取文字圖像 – Aspose.OCR for Java OCR 基礎](/ocr/zh-hant/java/ocr-basics/)
+- [使用 Aspose.OCR BufferedImage 在 Java 中將影像轉換為文字](/ocr/zh-hant/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

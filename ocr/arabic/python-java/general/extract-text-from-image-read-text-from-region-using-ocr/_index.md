@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: استخراج النص من الصورة باستخدام OCR في بايثون. تعلم كيفية تحميل الصورة
   للـ OCR، قراءة النص من منطقة معينة، واستخراج النص من الفاتورة ببضع أسطر من الشيفرة.
-draft: false
 keywords:
 - extract text from image
 - read text from region
@@ -50,7 +50,7 @@ url: /ar/python-java/general/extract-text-from-image-read-text-from-region-using
 
 إذا كان لديك كل ذلك، رائع—لنبدأ. إذا لم يكن كذلك، احصل على أحدث نسخة من بايثون من python.org وقم بتثبيت حزمة OCR عبر `pip install your-ocr-lib`.
 
-![مثال على استخراج النص من الصورة](extract-text-from-image.png "استخراج النص من الصورة – عرض OCR القائم على المنطقة")
+
 
 *الصورة أعلاه توضح المنطقة (المستطيل الأحمر) التي سنستهدفها **لاستخراج النص من الصورة**.*
 
@@ -249,5 +249,5 @@ for name, rect in fields.items():
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [استخراج النص من الصورة – تحسين OCR مع Aspose.OCR لـ .NET](/ocr/english/net/ocr-optimization/)
-- [كيفية استخراج النص من الصورة بإعداد مستطيلات في OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [استخراج النص من الصورة – تحسين OCR مع Aspose.OCR لـ .NET](/ocr/ar/net/ocr-optimization/)
+- [كيفية استخراج النص من الصورة بإعداد مستطيلات في OCR](/ocr/ar/net/ocr-optimization/prepare-rectangles/)

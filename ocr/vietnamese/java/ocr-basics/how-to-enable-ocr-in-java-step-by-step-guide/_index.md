@@ -72,7 +72,7 @@ Trong hướng dẫn này chúng tôi sẽ đi qua một giải pháp thực t�
 
 Đó là tất cả. Không có framework nặng, không có dịch vụ bên ngoài, chỉ Java thuần và Aspose.
 
-![ví dụ cách bật OCR](/images/ocr-example.png "Minh họa cho thấy cách bật OCR trong Java")  
+  
 [ví dụ cách bật OCR](/images/ocr-example.png "Minh họa cho thấy cách bật OCR trong Java")
 
 ## Lớp AsposeOCR

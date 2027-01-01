@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: 批次 OCR 處理在 Python 中變得輕鬆。學習如何從圖像批次提取文字，並以平行執行緒掌握批次圖像文字提取。
-draft: false
 keywords:
 - batch OCR processing
 - extract text from image batch
@@ -241,5 +241,5 @@ YOUR_DIRECTORY/page5.png → 845 characters recognized
 
 以下教學與本指南的技巧緊密相關，能進一步深化你的能力。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-list/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/zh-hant/net/ocr-optimization/)

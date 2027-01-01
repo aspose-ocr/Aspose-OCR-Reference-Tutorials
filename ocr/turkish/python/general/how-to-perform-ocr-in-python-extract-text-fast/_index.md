@@ -165,7 +165,7 @@ except ocr.OcrError as e:
 
 Aşağıda demoda kullandığımız örnek faturanın ekran görüntüsü var. Hafif eğimi fark edin—tam da `auto_skew`'in düzelttiği şey.
 
-![otomatik eğim düzeltmesi gösteren bir fatura görüntüsü üzerinde OCR nasıl yapılır](/images/ocr-example.png)
+
 
 *Alt metin:* otomatik eğim düzeltmesi gösteren bir fatura görüntüsü üzerinde OCR nasıl yapılır.
 

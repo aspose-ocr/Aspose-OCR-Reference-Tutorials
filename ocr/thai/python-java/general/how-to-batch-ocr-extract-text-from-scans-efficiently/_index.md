@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: วิธีทำ OCR เอกสารเป็นชุดและดึงข้อความจากสแกนใน Python เรียนรู้การประมวลผลเป็นชุดแบบขั้นตอนด้วย
   OcrEngine เพื่อรับผลลัพธ์เป็น JSON
-draft: false
 keywords:
 - how to batch OCR
 - extract text from scans

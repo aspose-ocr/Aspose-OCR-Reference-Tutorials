@@ -67,7 +67,7 @@ url: /ko/net/text-recognition/how-to-ocr-arabic-text-in-c-complete-guide/
 
 추가 OCR 엔진이나 외부 도구는 필요하지 않습니다; Aspose.OCR은 코드를 처음 실행할 때 아랍어 언어 데이터를 자동으로 다운로드합니다.
 
-![아랍어 OCR 예시](/images/how-to-ocr-arabic.png "아랍어 OCR 예시")
+
 
 *이미지 대체 텍스트: 아랍어 OCR 예시로, 인식된 아랍어 텍스트가 콘솔에 출력된 모습을 보여줍니다.*
 
@@ -243,6 +243,6 @@ PNG 파일에서 텍스트를 인식하거나, 다른 오른쪽‑왼쪽 언어�
 
 ## Related Tutorials
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/ko/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [recognize text image with Aspose OCR for multiple languages](/ocr/ko/net/ocr-settings/working-with-different-languages/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/ko/net/ocr-optimization/prepare-rectangles/)

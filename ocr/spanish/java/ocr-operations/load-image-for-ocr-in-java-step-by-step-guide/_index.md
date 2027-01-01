@@ -187,7 +187,7 @@ Si el motor OCR no pudo encontrar texto, `ocrResult.getText()` devolverá una ca
 
 Todas estas extensiones se basan en el patrón central que acabamos de cubrir: **cargar imagen para OCR**, configurar **cómo configurar OCR**, definir una región, ejecutar el motor y manejar el resultado.
 
-![Captura de pantalla que muestra ROI resaltada en un formulario – ejemplo de cargar imagen para OCR](roi-screenshot.png "ejemplo de cargar imagen para OCR")
+
 
 *Texto alternativo de la imagen: cargar imagen para OCR – región de interés resaltada en un formulario de ejemplo.*
 

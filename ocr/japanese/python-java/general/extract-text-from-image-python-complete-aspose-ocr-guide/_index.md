@@ -209,6 +209,6 @@ Aspose OCR には自動デスキューやノイズ除去機能がありますが
 
 別のユースケースや問題に直面したらコメントでシェアしてください。皆で情報を共有し、会話を続けましょう。Happy coding!  
 
-![画像からテキストを抽出する Python の例](/images/extract-text-from-image-python.png "OCR 出力を示すスクリーンショット – 画像からテキストを抽出する Python")
+
 
 ---

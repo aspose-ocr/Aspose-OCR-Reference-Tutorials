@@ -211,6 +211,6 @@ Další kroky? Vyzkoušejte přepnutí výchozího režimu enginu na nastavení 
 
 ---
 
-![how to extract pdf example](images/ocr_flowchart.png){alt="diagram pracovního postupu jak extrahovat PDF"}
+
 
 ---

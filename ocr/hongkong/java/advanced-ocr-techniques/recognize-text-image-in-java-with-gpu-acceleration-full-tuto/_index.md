@@ -246,6 +246,6 @@ Aspose.OCR 亦支援 OpenCL，可在多數 AMD 顯示卡上運作。若未偵測
 
 ## 相關教學
 
-- [提取文字影像 – Aspose.OCR for Java OCR 基礎](/ocr/english/java/ocr-basics/)
-- [使用 Aspose.OCR 偵測區域模式從影像提取文字（Java）](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [如何使用 Aspose.OCR 以語言辨識影像文字](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [提取文字影像 – Aspose.OCR for Java OCR 基礎](/ocr/zh-hant/java/ocr-basics/)
+- [使用 Aspose.OCR 偵測區域模式從影像提取文字（Java）](/ocr/zh-hant/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [如何使用 Aspose.OCR 以語言辨識影像文字](/ocr/zh-hant/java/ocr-operations/perform-ocr-language-selection/)

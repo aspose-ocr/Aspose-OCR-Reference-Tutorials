@@ -287,10 +287,10 @@ Unutmayın, güvenilir OCR'ın anahtarı iyi kaynak materyaldir: net yazı tiple
 
 Sorularınız veya işbirliği yapmayan zor bir görüntünüz var mı? Aşağıya yorum bırakın, iyi kodlamalar!  
 
-![ocr russian text example](ocr-russian-example.png){alt="ocr russian text example"}
+
 
 ## İlgili Öğreticiler
 
-- [Aspose.OCR kullanarak dil seçimiyle C#'ta görüntü metni çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose OCR ile çoklu dillerde metin görüntüsü tanıma](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Aspose.OCR .NET kullanarak Görüntüden Metin Çıkarma](/ocr/english/net/image-and-drawing-recognition/)
+- [Aspose.OCR kullanarak dil seçimiyle C#'ta görüntü metni çıkarma](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose OCR ile çoklu dillerde metin görüntüsü tanıma](/ocr/tr/net/ocr-settings/working-with-different-languages/)
+- [Aspose.OCR .NET kullanarak Görüntüden Metin Çıkarma](/ocr/tr/net/image-and-drawing-recognition/)

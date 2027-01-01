@@ -158,4 +158,4 @@ Nächste Schritte? Versuchen Sie, eine einfache UI mit WinForms oder WPF hinzuzu
 
 Viel Spaß beim Programmieren und möge Ihre OCR‑Charge fehlerfrei sein!  
 
-![Diagramm des Batch-OCR-Bilder-Prozesses](batch-ocr-images-diagram.png "Batch-OCR-Bilder-Workflow")
+

@@ -91,7 +91,7 @@ Aspose OCR supports **70+ languages** and can automatically switch between the
 
 ด้านล่างเป็นโปรแกรมเต็มที่พร้อมรัน.
 
-![การตรวจจับภาษาที่อัตโนมัติบน PNG ที่มีหลายภาษา](/images/mixed-eng-rus.png "ตัวอย่างการตรวจจับภาษาที่อัตโนมัติ")
+
 
 ## วิธีเพิ่ม java ocr maven dependency?
 The Maven dependency is a short XML snippet that tells Maven which library to download.  

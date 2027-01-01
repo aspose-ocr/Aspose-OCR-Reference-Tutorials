@@ -211,4 +211,4 @@ Gotowy na kolejne wyzwanie? Spróbuj rozszerzyć pipeline, aby obsługiwał wiel
 
 Masz pytania lub trudny obraz, który wciąż nie współpracuje? Dodaj komentarz poniżej, a wspólnie rozwiążemy problem. Szczęśliwego kodowania! 
 
-![how to deskew image example](/images/deskew-example.png "Illustration of how to deskew image using Aspose OCR")
+

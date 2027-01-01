@@ -250,9 +250,9 @@ ocr_engine.setLanguage(Language.Latin | Language.Cyrillic)
 
 संभावनाएँ उतनी ही विस्तृत हैं जितनी दस्तावेज़ जिन्हें आपको डिजिटल बनाना है। कोई कठिन इमेज है जो सहयोग नहीं कर रही? कमेंट करें, हम साथ में ट्रबलशूट करेंगे। Happy coding! 
 
-![इमेज से टेक्स्ट पहचानने का उदाहरण](/images/ocr_example.png "इमेज से टेक्स्ट पहचानें – Aspose OCR आउटपुट")
+
 
 ## आगे आप क्या सीख सकते हैं?
 
-- [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [recognize text image with Aspose OCR for multiple languages](/ocr/hi/net/ocr-settings/working-with-different-languages/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/hi/net/ocr-settings/set-threshold-value/)

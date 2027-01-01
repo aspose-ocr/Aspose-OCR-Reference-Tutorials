@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Pythonで検索可能なPDFを作成する。スキャンしたPNGのOCR方法、スキャン画像PDFの変換方法を学び、数分で検索可能なPDFを取得する。
-draft: false
 keywords:
 - create searchable pdf
 - convert scanned image pdf
@@ -264,6 +264,6 @@ python create_searchable_pdf.py
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした関連トピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、追加のAPI機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.OCR を使用した .NET での PDF OCR 方法](/ocr/english/net/text-recognition/recognize-pdf/)
-- [C# で画像を PDF に変換 – マルチページ OCR 結果の保存](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [Java 用 Aspose.OCR で PDF 文書を OCR 認識](/ocr/hongkong/java/ocr-operations/recognize-pdf/)
+- [Aspose.OCR を使用した .NET での PDF OCR 方法](/ocr/ja/net/text-recognition/recognize-pdf/)
+- [C# で画像を PDF に変換 – マルチページ OCR 結果の保存](/ocr/ja/net/ocr-optimization/save-multipage-result-as-document/)
+- [Java 用 Aspose.OCR で PDF 文書を OCR 認識](/ocr/ja/java/ocr-operations/recognize-pdf/)

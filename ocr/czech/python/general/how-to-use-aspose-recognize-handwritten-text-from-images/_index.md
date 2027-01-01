@@ -175,4 +175,4 @@ Jste připraveni na další výzvu? Zkuste předat výstup OCR do prohledávatel
 
 ---
 
-![how to use aspose OCR example](/images/aspose-ocr-handwriting.png "how to use aspose OCR to read handwritten notes")
+

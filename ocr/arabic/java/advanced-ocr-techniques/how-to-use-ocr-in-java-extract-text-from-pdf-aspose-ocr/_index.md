@@ -93,7 +93,7 @@ url: /ar/java/advanced-ocr-techniques/how-to-use-ocr-in-java-extract-text-from-p
 
 ستتعلم أيضاً متى يجب تعديل عدد الخيوط لتحقيق الأداء الأمثل، كيفية التعامل مع ملفات PDF المشفرة، ولماذا يعتبر هذا النهج مثالياً لتحويل مستندات PDF الممسوحة ضوئياً إلى أرشيفات قابلة للبحث.
 
-![كيفية استخدام OCR مع Aspose OCR Java](/images/ocr-parallel.png "توضيح لمعالجة OCR المتوازية في Java – كيفية استخدام OCR")
+
 [كيفية استخدام OCR مع Aspose OCR Java](/images/ocr-parallel.png "توضيح لمعالجة OCR المتوازية في Java – كيفية استخدام OCR")
 
 ## إجابات سريعة

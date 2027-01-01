@@ -232,6 +232,6 @@ Có câu hỏi về các trường hợp cạnh, tối ưu hiệu năng, hoặc 
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-- [Cách Sử Dụng Aspose Để Nhận Diện Hình Ảnh Từ Stream Trong Nhận Diện Ảnh OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Cách Sử Dụng Aspose OCR Để Lấy Kết Quả JSON Trong Nhận Diện Ảnh](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Trích Xuất Văn Bản Ảnh C# Với Lựa Chọn Ngôn Ngữ Sử Dụng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Cách Sử Dụng Aspose Để Nhận Diện Hình Ảnh Từ Stream Trong Nhận Diện Ảnh OCR](/ocr/vi/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Cách Sử Dụng Aspose OCR Để Lấy Kết Quả JSON Trong Nhận Diện Ảnh](/ocr/vi/net/text-recognition/get-result-as-json/)
+- [Trích Xuất Văn Bản Ảnh C# Với Lựa Chọn Ngôn Ngữ Sử Dụng Aspose.OCR](/ocr/vi/net/ocr-configuration/ocr-operation-with-language-selection/)

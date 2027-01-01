@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: OCR di immagini PNG con Python – impara come estrarre il testo dall’immagine,
   esegui un esempio di OCR in Python e leggi facilmente anche testi in greco antico.
-draft: false
 keywords:
 - ocr png image
 - extract text from image
@@ -305,5 +305,5 @@ Abbiamo preso uno snippet semplice e lo abbiamo trasformato in un flusso di lavo
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come Impostare il Valore di Soglia nel Riconoscimento OCR di Immagini](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [Riconosci testo immagine con Aspose OCR per più lingue](/ocr/english/net/ocr-settings/working-with-different-languages/)
+- [Come Impostare il Valore di Soglia nel Riconoscimento OCR di Immagini](/ocr/it/net/ocr-settings/set-threshold-value/)
+- [Riconosci testo immagine con Aspose OCR per più lingue](/ocr/it/net/ocr-settings/working-with-different-languages/)

@@ -41,7 +41,7 @@ url: /ko/python-java/general/how-to-perform-ocr-on-a-tiff-document-step-by-step-
 
 외부 서비스나 클라우드 키가 필요 없습니다—몇 초 안에 실행되는 로컬 코드만 있습니다.
 
-![TIFF 문서에서 OCR 수행 방법](/images/ocr-example.png "TIFF 문서에서 OCR 수행 방법")
+
 
 *이미지 대체 텍스트: TIFF 문서에서 OCR 수행 방법 – 추출된 텍스트 미리보기.*
 

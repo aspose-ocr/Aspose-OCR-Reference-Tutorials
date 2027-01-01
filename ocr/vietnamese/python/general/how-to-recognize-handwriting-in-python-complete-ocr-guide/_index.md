@@ -188,7 +188,7 @@ if __name__ == "__main__":
 
 ## Tóm Tắt Hình Ảnh
 
-![how to recognize handwriting example output](/images/handwriting_ocr_output.png)
+
 
 *Alt text:* ví dụ kết quả cách nhận diện viết tay hiển thị văn bản đã trích xuất từ một ảnh hỗn hợp viết tay.
 
@@ -206,6 +206,6 @@ Sẵn sàng cho thử thách tiếp theo? Hãy đưa đầu ra vào một bộ p
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Trích xuất văn bản từ hình ảnh với Aspose OCR – Hướng dẫn từng bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Cách thực hiện trích xuất văn bản hình ảnh từ luồng bằng Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Trích xuất văn bản từ hình ảnh – Tối ưu hoá OCR với Aspose.OCR cho .NET](/ocr/english/net/ocr-optimization/)
+- [Trích xuất văn bản từ hình ảnh với Aspose OCR – Hướng dẫn từng bước](/ocr/vi/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Cách thực hiện trích xuất văn bản hình ảnh từ luồng bằng Aspose OCR](/ocr/vi/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Trích xuất văn bản từ hình ảnh – Tối ưu hoá OCR với Aspose.OCR cho .NET](/ocr/vi/net/ocr-optimization/)

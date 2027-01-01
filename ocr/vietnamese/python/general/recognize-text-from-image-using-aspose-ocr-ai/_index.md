@@ -263,12 +263,12 @@ Sẵn sàng cho bước tiếp theo? Hãy thử thay thế mô hình Qwen bằng
 
 Chúc lập trình vui vẻ, và hy vọng kết quả OCR của bạn luôn trong sáng như pha lê!  
 
-![Ảnh chụp màn hình console Python hiển thị kết quả OCR được cải thiện](/images/ocr_output.png){alt="Ảnh chụp màn hình cho thấy cách nhận dạng văn bản từ hình ảnh bằng Aspose OCR"}
+
 
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ code hoàn chỉnh kèm giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Trích xuất văn bản từ hình ảnh bằng Aspose OCR – Hướng dẫn từng bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Chuyển đổi hình ảnh thành văn bản – Thực hiện OCR trên hình ảnh từ URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Trích xuất văn bản hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Trích xuất văn bản từ hình ảnh bằng Aspose OCR – Hướng dẫn từng bước](/ocr/vi/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Chuyển đổi hình ảnh thành văn bản – Thực hiện OCR trên hình ảnh từ URL](/ocr/vi/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Trích xuất văn bản hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/vi/net/ocr-configuration/ocr-operation-with-language-selection/)

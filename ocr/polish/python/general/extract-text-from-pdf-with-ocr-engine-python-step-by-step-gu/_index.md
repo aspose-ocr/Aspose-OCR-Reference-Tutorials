@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-01-12
 description: Wyodrębnij tekst z PDF przy użyciu silnika OCR w Pythonie – dowiedz się,
   jak odczytywać PDF za pomocą OCR, wczytywać obraz do OCR i uzyskać strukturalne
   wyniki.
-draft: false
 keywords:
 - extract text from pdf
 - read pdf with ocr
@@ -43,7 +43,7 @@ Pod koniec tego poradnika będziesz mieć skrypt, który niezawodnie **wyodrębn
 
 ---
 
-![Diagram przedstawiający przetwarzanie PDF przez silnik OCR i generowanie tekstu strukturalnego.](images/ocr_flow.png "diagram wyodrębniania tekstu z pdf")
+
 
 *Tekst alternatywny obrazu: diagram wyodrębniania tekstu z pdf ilustrujący kroki przetwarzania OCR.*
 

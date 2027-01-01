@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Học cách nhận dạng hình ảnh văn bản bằng OCR Python, trích xuất các tệp
   PNG chứa văn bản và in ra văn bản đã nhận dạng với xử lý lỗi mạnh mẽ.
-draft: false
 keywords:
 - recognize text image
 - extract text png
@@ -240,5 +240,5 @@ Hãy thử với các screenshot của bạn, chơi với tiền xử lý ảnh,
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách thực hiện Trích xuất Văn bản từ Hình ảnh từ Stream bằng Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Chuyển Đổi Hình ảnh sang Văn bản – Thực hiện OCR trên Hình ảnh từ URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Cách thực hiện Trích xuất Văn bản từ Hình ảnh từ Stream bằng Aspose OCR](/ocr/vi/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Chuyển Đổi Hình ảnh sang Văn bản – Thực hiện OCR trên Hình ảnh từ URL](/ocr/vi/net/ocr-optimization/perform-ocr-on-image-from-url/)

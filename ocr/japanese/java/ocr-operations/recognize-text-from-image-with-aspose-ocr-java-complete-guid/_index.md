@@ -45,7 +45,7 @@ url: /ja/java/ocr-operations/recognize-text-from-image-with-aspose-ocr-java-comp
 
 ---
 
-![OCR パイプライン図 – 画像からテキストを認識する](ocr-pipeline.png)
+
 
 *Alt text: Aspose OCR を使用して画像からテキストを認識する手順を示す図です。*
 

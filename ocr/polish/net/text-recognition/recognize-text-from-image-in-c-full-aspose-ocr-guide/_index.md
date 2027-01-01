@@ -173,4 +173,4 @@ Co dalej? Spróbuj wprowadzić JSON do indeksu wyszukiwania, połączyć go z wy
 
 Masz pytania dotyczące przypadków brzegowych lub optymalizacji wydajności? zostaw komentarz poniżej — powodzenia w kodowaniu! 
 
-![demo rozpoznawania tekstu z obrazu](/images/ocr-demo.png "Diagram pokazujący, jak Aspose OCR rozpoznaje tekst z obrazu")
+

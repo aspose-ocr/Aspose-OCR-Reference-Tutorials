@@ -114,7 +114,7 @@ OCR completed. Extracted text:
 
 Esse é o resultado de **imagem de recibo para texto** que você procurava.
 
-![exemplo de imagem de recibo para texto](receipt-ocr-example.png "Exemplo de uma imagem de recibo sendo convertida em texto")
+
 
 *Texto alternativo da imagem: conversão de imagem de recibo para texto mostrando caracteres cirílicos extraídos pelo Aspose OCR.*
 

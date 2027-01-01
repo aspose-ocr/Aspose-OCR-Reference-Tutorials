@@ -43,7 +43,7 @@ pip install aocr
 
 Questo è tutto. Nessun framework pesante, nessun servizio esterno, solo puro Python.
 
-![Risultato OCR ad alta fiducia – come estrarre OCR da una ricevuta](/images/ocr-high-confidence.png)
+
 
 *Testo alternativo dell'immagine: come estrarre OCR da una ricevuta usando Python OCR*
 

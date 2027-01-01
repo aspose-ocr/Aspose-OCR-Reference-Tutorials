@@ -42,7 +42,7 @@ Le problème—la plupart des développeurs utilisent une bibliothèque synchron
 
 ---
 
-![flux de travail d'extraction de texte d'image](workflow.png){: .align-center alt="flux de travail d'extraction de texte d'image"}
+
 
 ## Extraire du texte d'une image – Vue d'ensemble de l'OCR asynchrone
 

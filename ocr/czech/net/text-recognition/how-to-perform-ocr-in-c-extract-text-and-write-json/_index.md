@@ -38,7 +38,7 @@ Použijeme knihovnu Aspose.OCR, protože poskytuje důvěryhodnost na úrovni je
 
 To je vše. Pokud máte tyto součásti, můžete začít.
 
-![Jak provést OCR příklad](ocr-example.png "How to perform OCR in C#")
+
 
 *Text obrázku: ilustrace jak provést OCR ukazující C# konzolovou aplikaci zpracovávající PNG.*
 

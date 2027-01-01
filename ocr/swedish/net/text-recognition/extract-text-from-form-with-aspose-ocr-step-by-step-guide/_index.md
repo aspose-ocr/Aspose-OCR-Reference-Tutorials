@@ -60,7 +60,7 @@ Innan vi dyker ner i koden, låt oss se till att miljön är redo. Stegen är av
 
 Det är allt. Resten av handledningen förutsätter att dessa tre steg är klara.
 
-![exempel på extrahering av text från formulär](form-region.png "exempel på extrahering av text från formulär")
+
 
 *Bildtext: exempel på extrahering av text från formulär som visar ett markerat område på ett skannat dokument.*
 

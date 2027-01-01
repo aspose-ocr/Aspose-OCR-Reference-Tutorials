@@ -185,4 +185,4 @@ Nu kan du **konvertera bild till PDF**, **läsa av text från bild**, och **gene
 
 Har du frågor om edge cases, licensiering eller prestandaoptimering? lämna en kommentar nedan, och lycka till med kodandet! 
 
-![Diagram illustrating OCR pipeline – create searchable pdf](/images/ocr-pipeline.png "Create searchable PDF diagram")
+

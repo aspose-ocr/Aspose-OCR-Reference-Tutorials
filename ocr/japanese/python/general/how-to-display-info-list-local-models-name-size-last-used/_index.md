@@ -105,7 +105,7 @@ whisper‑large‑audio – 1580 MB – last used 2025-09-30 22:41:02
 
 If you prefer a quick visual cue, the diagram below illustrates the flow from client initialization to final display.  
 
-![AsposeAI クライアントから情報を表示する方法を示す図](/images/how-to-display-info.png "情報を表示する方法の図")
+
 
 *Alt text*: **情報の表示方法** – AsposeAI クライアントの初期化、モデル一覧取得、情報表示の概略図。
 

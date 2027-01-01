@@ -146,7 +146,7 @@ class OfflineModeTutorial
 
 프로그램을 실행(`dotnet run` 명령 또는 Visual Studio에서 F5)하고 콘솔 출력을 확인하세요. 모든 것이 올바르게 연결되었다면 **extract text from image**를 클라우드에 전혀 보내지 않고 수행한 것입니다.
 
-![Extract text from image using Aspose OCR offline mode](extract-text-image.png)
+
 
 *Image alt text: “extract text from image using Aspose OCR offline mode”*  
 

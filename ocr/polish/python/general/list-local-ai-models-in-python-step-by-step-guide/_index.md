@@ -246,6 +246,6 @@ Teraz wiesz, jak **wyświetlić listę lokalnych modeli AI** w Pythonie, zweryfi
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [lista modeli uczenia maszynowego w Pythonie – szybki przewodnik](/ocr/english/python/general/list-machine-learning-models-with-python-quick-guide/)
-- [lista modeli uczenia maszynowego w Pythonie – szybki przewodnik](/ocr/hungarian/python/general/list-machine-learning-models-with-python-quick-guide/)
-- [lista modeli uczenia maszynowego w Pythonie – szybki przewodnik](/ocr/spanish/python/general/list-machine-learning-models-with-python-quick-guide/)
+- lista modeli uczenia maszynowego w Pythonie – szybki przewodnik
+- lista modeli uczenia maszynowego w Pythonie – szybki przewodnik
+- lista modeli uczenia maszynowego w Pythonie – szybki przewodnik

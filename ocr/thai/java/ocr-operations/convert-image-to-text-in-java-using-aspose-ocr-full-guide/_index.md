@@ -219,6 +219,6 @@ System.out.println("Text saved to " + outputPath);
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ทางเลือกในโครงการของคุณ.
 
-- [วิธีดึงข้อความจาก tiff ด้วย Aspose.OCR สำหรับ Java](/ocr/english/java/ocr-operations/recognize-tiff/)
-- [แปลงรูปภาพเป็นข้อความใน Java ด้วย Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [วิธี OCR ข้อความรูปภาพด้วยภาษาด้วย Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [วิธีดึงข้อความจาก tiff ด้วย Aspose.OCR สำหรับ Java](/ocr/th/java/ocr-operations/recognize-tiff/)
+- [แปลงรูปภาพเป็นข้อความใน Java ด้วย Aspose.OCR BufferedImage](/ocr/th/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [วิธี OCR ข้อความรูปภาพด้วยภาษาด้วย Aspose.OCR](/ocr/th/java/ocr-operations/perform-ocr-language-selection/)

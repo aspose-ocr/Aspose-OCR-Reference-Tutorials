@@ -39,7 +39,7 @@ url: /ru/python/general/perform-ocr-on-image-convert-handwritten-image-to-text/
 
 Вот и всё. Никаких внешних сервисов, никаких API‑ключей, только локальный движок, который может **perform OCR on image** данные.
 
-![perform OCR on image скриншот, показывающий редактор кода с OCR‑скриптом.](example.png)
+
 
 *Alt text: perform OCR on image скриншот, показывающий редактор кода с OCR‑скриптом.*
 

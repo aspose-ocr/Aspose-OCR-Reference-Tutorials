@@ -76,7 +76,7 @@ Er is geen voorafgaande ervaring met OCR vereist; alleen een basis‑Python‑in
 
 ---
 
-![Diagram dat de stroom van tekstextractie uit een afbeelding met Python OCR toont](extract-text-from-image-python-ocr.png){alt="diagram dat de stroom van tekstextractie uit een afbeelding met Python OCR toont"}
+
 
 ## Tekst uit afbeelding – Stap‑voor‑stap Python OCR
 
@@ -250,6 +250,6 @@ Vragen of een probleem? Laat een reactie achter, en happy coding!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Tekst uit afbeelding extraheren met Aspose OCR – Stap‑voor‑stap gids](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Tekst uit afbeelding – OCR‑optimalisatie met Aspose.OCR voor .NET](/ocr/english/net/ocr-optimization/)
-- [Hoe een tabel uit een afbeelding te extraheren met Aspose.OCR voor .NET](/ocr/english/net/text-recognition/recognize-table/)
+- [Tekst uit afbeelding extraheren met Aspose OCR – Stap‑voor‑stap gids](/ocr/nl/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Tekst uit afbeelding – OCR‑optimalisatie met Aspose.OCR voor .NET](/ocr/nl/net/ocr-optimization/)
+- [Hoe een tabel uit een afbeelding te extraheren met Aspose.OCR voor .NET](/ocr/nl/net/text-recognition/recognize-table/)

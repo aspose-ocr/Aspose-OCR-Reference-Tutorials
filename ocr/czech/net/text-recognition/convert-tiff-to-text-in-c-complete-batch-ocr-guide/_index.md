@@ -62,7 +62,7 @@ Také se dotkneme nejlepších postupů pro **hromadný převod obrázku na text
 
 A to je vše. Žádné externí služby, žádné API klíče, jen čistý C# a Aspose.
 
-![Snímek obrazovky TIFF souboru, který se zpracovává, a výsledného textového souboru](/images/ocr-result.png "Výsledek OCR zobrazující převod TIFF na text")
+
 
 *(Alt text: Snímek obrazovky ukazující převod TIFF na text na obrazovce)*
 
@@ -189,6 +189,6 @@ Vyzkoušejte to, upravte paralelismus a začněte zavádět nově vytvořené te
 
 ## Související tutoriály
 
-- [Extrahovat text z obrázků pomocí OCR operace ve složkách](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Extrahovat text z obrázku — optimalizace OCR s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
-- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extrahovat text z obrázků pomocí OCR operace ve složkách](/ocr/cs/net/ocr-configuration/ocr-operation-with-folder/)
+- [Extrahovat text z obrázku — optimalizace OCR s Aspose.OCR pro .NET](/ocr/cs/net/ocr-optimization/)
+- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/cs/net/ocr-configuration/ocr-operation-with-language-selection/)

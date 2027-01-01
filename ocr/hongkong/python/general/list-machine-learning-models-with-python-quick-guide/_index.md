@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-01-02
 description: 在 Python 中列出機器學習模型 – 了解如何檢查可用模型、本地查看 AI 模型，以及使用 ai_engine_module 以 Python
   列出模型。
-draft: false
 keywords:
 - list machine learning models
 - check available models
@@ -164,7 +164,7 @@ import ai_engine_module as ai_engine; print("Models:", ai_engine.list_local())
 
 ## 圖像說明
 
-![列出機器學習模型圖示，展示匯入 → 查詢 → 輸出流程](image.png "模型列舉流程圖")
+
 
 *替代文字*：「列出機器學習模型圖示，說明匯入、查詢與輸出步驟」
 

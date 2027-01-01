@@ -128,7 +128,7 @@ Uruchomienie programu powinno wyświetlić coś w rodzaju:
 
 To hindi-owska fraza „Hello World” wyodrębniona z obrazu — dowód, że **pobrałeś zasoby OCR**, skonfigurowałeś silnik i **rozpoznałeś tekst z obrazu**.
 
-![Diagram pobierania zasobów OCR](images/ocr-download-diagram.png "Diagram pobierania zasobów OCR")
+
 
 *Tekst alternatywny obrazu: Diagram pobierania zasobów OCR do przetwarzania offline.*
 

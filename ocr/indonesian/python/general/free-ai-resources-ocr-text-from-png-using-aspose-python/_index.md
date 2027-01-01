@@ -41,7 +41,7 @@ Tidak ada langganan berbayar, tidak ada biaya tersembunyi—hanya sumber daya AI
 
 ---
 
-![Ilustrasi sumber daya AI gratis yang menampilkan laptop memproses gambar PNG](/images/free-ai-resources.png "Free AI resources")
+
 
 ## Sumber Daya AI Gratis: Menggunakan Aspose OCR Python
 

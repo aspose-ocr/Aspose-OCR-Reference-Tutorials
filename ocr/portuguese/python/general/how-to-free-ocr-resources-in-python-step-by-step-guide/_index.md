@@ -252,4 +252,4 @@ Pronto para o próximo desafio? Experimente substituir o modelo padrão da Aspos
 
 Tem perguntas ou uma dica inteligente? Deixe um comentário, compartilhe sua experiência e vamos manter a comunidade OCR em movimento. Feliz codificação! 
 
-![Diagrama mostrando como liberar recursos ocr após o processamento](image.png)
+

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Ismerje fel a szöveget a képről Java OCR motorral. Tanulja meg, hogyan
   lehet szöveget kinyerni a képből, javítani az OCR pontosságát, és előfeldolgozni
   a képet OCR-hez PNG fájlok esetén.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -218,6 +218,6 @@ Az összes elemet egyesítve, itt egy önálló osztály, amelyet be tudsz máso
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan OCR-eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Szöveg kinyerése képről Java-val az Aspose.OCR Detect Areas móddal](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [image to text java: Kép konvertálása szöveggé az Aspose.OCR-rel](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Hogyan OCR-eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)
+- [Szöveg kinyerése képről Java-val az Aspose.OCR Detect Areas móddal](/ocr/hu/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [image to text java: Kép konvertálása szöveggé az Aspose.OCR-rel](/ocr/hu/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

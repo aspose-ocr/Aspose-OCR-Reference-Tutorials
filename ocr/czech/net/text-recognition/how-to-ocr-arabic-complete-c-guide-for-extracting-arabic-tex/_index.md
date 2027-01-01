@@ -204,7 +204,7 @@ Vyzkoušejte to na vlastních obrázcích, pohrávejte si s DPI a experimentujte
 
 ---
 
-![Screenshot showing how to OCR Arabic output in console](/images/ocr-arabic-output.png "příklad OCR arabštiny v konzoli")
+
 
 *Alt text obrázku: příklad výstupu OCR arabštiny v konzoli*
 

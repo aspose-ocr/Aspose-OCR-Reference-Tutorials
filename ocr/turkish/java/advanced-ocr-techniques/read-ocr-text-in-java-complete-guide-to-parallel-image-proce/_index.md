@@ -79,7 +79,7 @@ Sonunda, JPEG, PNG, TIFF veya desteklenen herhangi bir formatta **OCR metni okuy
 
 Eğer bunlardan herhangi biri size yabancı geliyorsa, burada durup eksik parçayı edinin. Kılavuzun geri kalanı bunların hazır olduğunu varsayar.
 
-![Paralel olarak birden fazla görüntüden OCR metni okuma diyagramı](read-ocr-text-diagram.png)
+
 
 *Görsel alt metni: Paralel olarak birden fazla görüntüden OCR metni okuma diyagramı.*
 
@@ -306,6 +306,6 @@ Eğer bir sorunla karşılaşırsanız, aşağıya yorum bırakın ya da daha de
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım‑adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Görüntülerden Metin Çıkarma – Aspose.OCR for Java ile OCR Temelleri](/ocr/english/java/ocr-basics/)
-- [Aspose.OCR Detect Areas Modu ile Java’da Görüntüden Metin Çıkarma](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Aspose.OCR Kullanarak Dil ile Görüntü Metnini OCR Yapma](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Görüntülerden Metin Çıkarma – Aspose.OCR for Java ile OCR Temelleri](/ocr/tr/java/ocr-basics/)
+- [Aspose.OCR Detect Areas Modu ile Java’da Görüntüden Metin Çıkarma](/ocr/tr/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Aspose.OCR Kullanarak Dil ile Görüntü Metnini OCR Yapma](/ocr/tr/java/ocr-operations/perform-ocr-language-selection/)

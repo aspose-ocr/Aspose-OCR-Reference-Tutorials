@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Jak ustawić język w silniku OCR i wyodrębnić odręczny tekst z obrazów
   – krok po kroku tutorial konwertujący obraz na tekst.
-draft: false
 keywords:
 - how to set language
 - extract handwritten text
@@ -60,7 +60,7 @@ ocr_engine.recognize_handwritten = True
 
 > **Pro tip:** Jeśli przetwarzasz dokumenty w wielu językach, utwórz osobny silnik dla każdego języka lub dynamicznie zmieniaj `ocr_engine.language` przed każdym wywołaniem. To eliminuje narzut związany z ładowaniem nieużywanych zestawów znaków.
 
-![Screenshot of OCR engine configuration showing how to set language](/images/ocr-set-language.png "How to set language on OCR engine")
+
 
 *Tekst alternatywny obrazu: „Jak ustawić język w ekranie konfiguracji silnika OCR.”*
 

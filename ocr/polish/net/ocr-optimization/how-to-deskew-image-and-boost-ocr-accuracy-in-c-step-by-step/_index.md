@@ -37,7 +37,7 @@ Jeśli kiedykolwiek skierowałeś aparat telefonu na paragon, znak lub zeskanowa
 
 Nie potrzebujesz żadnych wymyślnych narzędzi zewnętrznych — wystarczy biblioteka Aspose.OCR i odrobina znajomości C#.
 
-![Przykład prostowania obrazu](/images/deskew-demo.png "Prostowanie obrazu – oryginalny vs poprawiony")
+
 
 ---
 

@@ -141,7 +141,7 @@ Console.WriteLine(ocrResult);
 
 Εάν προτιμάτε ένα γρήγορο διάγραμμα της ροής, δείτε την εικόνα παρακάτω. Το κείμενο alt περιλαμβάνει τη βασική μας λέξη-κλειδί, ικανοποιώντας τις απαιτήσεις SEO.
 
-![Improve OCR accuracy flow diagram](/images/ocr-accuracy-flow.png "Diagram showing steps to improve OCR accuracy")
+
 
 ## Προηγμένες Συμβουλές για περαιτέρω **βελτίωση της ακρίβειας OCR**
 

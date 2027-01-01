@@ -192,6 +192,6 @@ class OfflineExample
 
 ---
 
-![recognize chinese text example](/images/recognize-chinese-text.png "Screenshot showing recognize chinese text output in console")
+
 
 ---

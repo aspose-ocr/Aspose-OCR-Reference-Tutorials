@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-28
 description: Lakukan OCR pada gambar dan dapatkan teks bersih dengan koordinat kotak
   pembatas. Pelajari cara mengekstrak OCR, membersihkan OCR, dan menampilkan hasil
   langkah demi langkah.
-draft: false
 keywords:
 - perform OCR on image
 - how to extract OCR

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: 如何在几分钟内使用 Python 对 PDF 进行 OCR——学习从 PDF 中提取文本、对 PDF 进行 OCR，以及高效转换扫描 PDF
   文本。
-draft: false
 keywords:
 - how to OCR PDF
 - extract text from PDF
@@ -74,7 +74,7 @@ engine = ocr.OcrEngine()
 
 > **小贴士：** 初始化引擎的开销很小，但如果你计划批量处理数十个 PDF，重复使用同一个 `engine` 对象可以节省内存。
 
-![OCR 流程图，展示如何对 PDF 进行 OCR](/images/ocr-pdf-workflow.png "如何对 PDF 进行 OCR 工作流")
+
 
 ## 第二步 – 选择正确的语言（对 PDF 运行 OCR）
 
@@ -199,6 +199,6 @@ for pdf_path in pdf_folder.glob("*.pdf"):
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并探索项目中的替代实现方式。每篇资源都提供完整可运行的代码示例和逐步解释。
 
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-- [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/zh/net/text-recognition/recognize-pdf/)
+- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/zh/java/ocr-operations/)
+- [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/zh/net/ocr-optimization/save-multipage-result-as-document/)

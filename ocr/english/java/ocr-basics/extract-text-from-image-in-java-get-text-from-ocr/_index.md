@@ -72,7 +72,7 @@ By the end of this guide you’ll have a self‑contained program that reads a J
 
 ---
 
-![Diagram showing the flow of extracting text from image using Java OCR engine](/images/extract-text-from-image-java.png)
+
 
 *Alt text: Flow diagram of extract text from image process in Java.*
 

@@ -233,4 +233,4 @@ Pronto per la prossima sfida? Prova a collegare questo output OCR a un indice di
 
 Buon coding, e che le tue immagini siano sempre cristalline! 
 
-![How to use Aspose OCR example](/images/aspose-ocr-demo.png "how to use aspose OCR screenshot showing console output")
+

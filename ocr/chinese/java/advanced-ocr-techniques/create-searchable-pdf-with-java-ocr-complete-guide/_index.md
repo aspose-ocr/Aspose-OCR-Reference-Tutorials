@@ -230,6 +230,6 @@ mvn compile exec:java -Dexec.mainClass="com.example.ocr.QuickDemo"
 
 ## 相关教程
 
-- [识别 PDF 文本 – Aspose.OCR for Java 的 OCR 操作](/ocr/english/java/ocr-operations/)
-- [在 Aspose.OCR for Java 中 OCR 识别 PDF 文档](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [如何在 .NET 中使用 Aspose.OCR OCR PDF](/ocr/english/net/text-recognition/recognize-pdf/)
+- [识别 PDF 文本 – Aspose.OCR for Java 的 OCR 操作](/ocr/zh/java/ocr-operations/)
+- [在 Aspose.OCR for Java 中 OCR 识别 PDF 文档](/ocr/zh/java/ocr-operations/recognize-pdf/)
+- [如何在 .NET 中使用 Aspose.OCR OCR PDF](/ocr/zh/net/text-recognition/recognize-pdf/)

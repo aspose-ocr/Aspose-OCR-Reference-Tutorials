@@ -47,7 +47,7 @@ url: /ar/net/ocr-configuration/how-to-create-ocr-engine-in-c-offline-setup-guide
 
 هذا كل شيء—بدون حزم NuGet تتصل بالإنترنت أثناء التشغيل.
 
-![مخطط يوضح تدفق OCR غير المتصل – كيفية إنشاء محرك OCR دون استدعاءات شبكة](offline-ocr-diagram.png)
+
 
 *نص بديل الصورة: مخطط كيفية إنشاء محرك OCR غير متصل*
 

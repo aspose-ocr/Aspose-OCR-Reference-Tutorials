@@ -195,6 +195,6 @@ Chúc lập trình vui vẻ, và hy vọng các pipeline OCR của bạn luôn c
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh với hướng dẫn chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách OCR Văn bản Hình ảnh với Ngôn ngữ Sử dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Trích xuất Văn bản từ Hình ảnh Sử dụng Aspose.OCR – Ký tự cho phép](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
-- [Cách trích xuất văn bản từ hình ảnh qua URL bằng Aspose.OCR cho Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Cách OCR Văn bản Hình ảnh với Ngôn ngữ Sử dụng Aspose.OCR](/ocr/vi/java/ocr-operations/perform-ocr-language-selection/)
+- [Trích xuất Văn bản từ Hình ảnh Sử dụng Aspose.OCR – Ký tự cho phép](/ocr/vi/java/advanced-ocr-techniques/specify-allowed-characters/)
+- [Cách trích xuất văn bản từ hình ảnh qua URL bằng Aspose.OCR cho Java](/ocr/vi/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

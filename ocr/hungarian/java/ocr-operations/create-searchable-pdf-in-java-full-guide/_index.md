@@ -213,7 +213,7 @@ Most, hogy már tudod, **hogyan tömörítsd a pdf képeket** és **hogyan konve
 
 Ezek mind csak egy metódushívásra vannak, köszönhetően az Aspose folyékony API‑jának.
 
-![kereshető pdf példája](image.png "kereshető pdf példája")
+
 
 *Az illusztráció egy PNG‑t mutat, amely egyetlen Java kódsorral kereshető, tömörített PDF‑vé alakul.*
 
@@ -229,6 +229,6 @@ Boldog kódolást, és legyenek a PDF‑jeid mindig kereshetők és örömtően 
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [PDF szöveg felismerése – OCR műveletek Aspose.OCR for Java-val](/ocr/english/java/ocr-operations/)
-- [OCR PDF dokumentumok felismerése Aspose.OCR for Java-ban](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [Hogyan OCR‑elj PDF-et .NET-ben az Aspose.OCR-rel](/ocr/english/net/text-recognition/recognize-pdf/)
+- [PDF szöveg felismerése – OCR műveletek Aspose.OCR for Java-val](/ocr/hu/java/ocr-operations/)
+- [OCR PDF dokumentumok felismerése Aspose.OCR for Java-ban](/ocr/hu/java/ocr-operations/recognize-pdf/)
+- [Hogyan OCR‑elj PDF-et .NET-ben az Aspose.OCR-rel](/ocr/hu/net/text-recognition/recognize-pdf/)

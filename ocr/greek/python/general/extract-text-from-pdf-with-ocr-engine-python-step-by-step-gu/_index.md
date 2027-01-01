@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-01-12
 description: Εξαγωγή κειμένου από PDF χρησιμοποιώντας τη μηχανή OCR Python – μάθετε
   πώς να διαβάζετε PDF με OCR, να φορτώνετε εικόνα για OCR και να λαμβάνετε δομημένα
   αποτελέσματα.
-draft: false
 keywords:
 - extract text from pdf
 - read pdf with ocr
@@ -41,7 +41,7 @@ url: /el/python/general/extract-text-from-pdf-with-ocr-engine-python-step-by-ste
 
 ---
 
-![Διάγραμμα που δείχνει τη μηχανή OCR να επεξεργάζεται ένα PDF και να παράγει δομημένο κείμενο.](images/ocr_flow.png "διάγραμμα εξαγωγής κειμένου από pdf")
+
 
 *Image alt text: διάγραμμα εξαγωγής κειμένου από pdf που απεικονίζει τα βήματα επεξεργασίας OCR.*
 

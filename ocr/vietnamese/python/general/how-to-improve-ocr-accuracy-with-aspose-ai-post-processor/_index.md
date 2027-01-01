@@ -293,6 +293,6 @@ Trong tutorial này, bạn đã học cách **cải thiện độ chính xác OC
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích chi tiết từng bước, giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cải thiện độ chính xác OCR với Aspose OCR & AI Post‑Processor](/ocr/english/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/)
-- [cách cải thiện OCR với Aspose OCR & AI – Hướng dẫn từng bước](/ocr/english/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide/)
-- [Tăng cường độ chính xác OCR với Aspose OCR – Hướng dẫn Python đầy đủ](/ocr/english/python-java/general/improve-ocr-accuracy-with-aspose-ocr-complete-python-guide/)
+- [Cải thiện độ chính xác OCR với Aspose OCR & AI Post‑Processor](/ocr/vi/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/)
+- [cách cải thiện OCR với Aspose OCR & AI – Hướng dẫn từng bước](/ocr/vi/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide/)
+- [Tăng cường độ chính xác OCR với Aspose OCR – Hướng dẫn Python đầy đủ](/ocr/vi/python-java/general/improve-ocr-accuracy-with-aspose-ocr-complete-python-guide/)

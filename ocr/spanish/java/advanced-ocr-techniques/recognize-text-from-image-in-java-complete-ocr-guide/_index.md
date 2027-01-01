@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Reconocer texto de una imagen usando el motor OCR de Java. Aprende cómo
   extraer texto de una imagen, mejorar la precisión del OCR y preprocesar la imagen
   para OCR en archivos PNG.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -218,6 +218,6 @@ Juntando todo, aquí tienes una clase autónoma que puedes copiar y pegar en un 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo hacer OCR de texto de imagen con idioma usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extraer texto de una imagen Java con Aspose.OCR modo detección de áreas](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [imagen a texto java: Convertir imagen a texto con Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Cómo hacer OCR de texto de imagen con idioma usando Aspose.OCR](/ocr/es/java/ocr-operations/perform-ocr-language-selection/)
+- [Extraer texto de una imagen Java con Aspose.OCR modo detección de áreas](/ocr/es/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [imagen a texto java: Convertir imagen a texto con Aspose.OCR](/ocr/es/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

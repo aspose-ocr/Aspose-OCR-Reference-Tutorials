@@ -271,6 +271,6 @@ public class OcrDemo {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบอื่นในโครงการของคุณ.
 
-- [วิธี OCR ข้อความภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [วิธีดึงข้อความจากภาพจาก URL โดยใช้ Aspose.OCR สำหรับ Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [การจดจำข้อความภาพด้วย Aspose OCR – บทแนะนำ Java OCR ฉบับเต็ม](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [วิธี OCR ข้อความภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/th/java/ocr-operations/perform-ocr-language-selection/)
+- [วิธีดึงข้อความจากภาพจาก URL โดยใช้ Aspose.OCR สำหรับ Java](/ocr/th/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [การจดจำข้อความภาพด้วย Aspose OCR – บทแนะนำ Java OCR ฉบับเต็ม](/ocr/th/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

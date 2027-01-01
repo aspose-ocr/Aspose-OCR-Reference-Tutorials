@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: 了解如何使用 OCR 感兴趣区域加载图像进行 OCR，并从矩形中提取文本，完美适用于识别发票上的金额。
-draft: false
 keywords:
 - ocr region of interest
 - extract text from rectangle
@@ -220,6 +220,6 @@ Amount: 1,245.67
 
 ## 接下来你应该学习什么？
 
-- [通过在 OCR 中准备矩形来提取图像文本](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [使用 Aspose.OCR 检测区域模式在 Java 中提取图像文本](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [提取图像文本 – 使用 Aspose.OCR for .NET 进行 OCR 优化](/ocr/english/net/ocr-optimization/)
+- [通过在 OCR 中准备矩形来提取图像文本](/ocr/zh/net/ocr-optimization/prepare-rectangles/)
+- [使用 Aspose.OCR 检测区域模式在 Java 中提取图像文本](/ocr/zh/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [提取图像文本 – 使用 Aspose.OCR for .NET 进行 OCR 优化](/ocr/zh/net/ocr-optimization/)

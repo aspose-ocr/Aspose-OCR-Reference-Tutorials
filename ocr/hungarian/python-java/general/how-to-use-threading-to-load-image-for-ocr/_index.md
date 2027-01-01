@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Hogyan használjunk szálakat a kép betöltéséhez OCR-hez Pythonban. Tanulja
   meg az aszinkron OCR feldolgozást visszahívásokkal, háttérszálakkal és képek betöltésével
   néhány lépésben.
-draft: false
 keywords:
 - how to use threading
 - load image for OCR

@@ -209,7 +209,7 @@ Jste připraveni na další úroveň? Zkuste zpracovat dávku obrázků pomocí 
 
 Pokud narazíte na problémy nebo máte nápady na vylepšení, zanechte komentář – šťastné kódování!  
 
-![jak povolit gpu v OCR enginu](/images/ocr-gpu-setup.png "Diagram ukazující GPU‑povolený OCR pipeline – jak povolit gpu")
+
 
 ---
 
@@ -217,6 +217,6 @@ Pokud narazíte na problémy nebo máte nápady na vylepšení, zanechte koment�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak provést OCR obrázku – Proveďte OCR na obrázku v OCR rozpoznávání obrazu](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [Jak použít Aspose k rozpoznání obrázku ze streamu v OCR rozpoznávání obrazu](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Jak nastavit prahovou hodnotu v OCR rozpoznávání obrazu](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Jak provést OCR obrázku – Proveďte OCR na obrázku v OCR rozpoznávání obrazu](/ocr/cs/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Jak použít Aspose k rozpoznání obrázku ze streamu v OCR rozpoznávání obrazu](/ocr/cs/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Jak nastavit prahovou hodnotu v OCR rozpoznávání obrazu](/ocr/cs/net/ocr-settings/set-threshold-value/)

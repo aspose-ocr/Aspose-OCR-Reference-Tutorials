@@ -120,7 +120,7 @@ Hello World
 
 Se l’immagine è sfocata, noterai che il testo grezzo contiene caratteri strani, mentre la linea con correzione ortografica solitamente risulta più naturale.
 
-![Diagramma che mostra il flusso per riconoscere testo da immagine usando Aspose OCR](/images/ocr-flow.png "flusso di lavoro per riconoscere testo da immagine")
+
 
 *Nota che il testo alternativo include la parola chiave principale, aiutando sia i crawler di ricerca sia i lettori di schermo.*
 

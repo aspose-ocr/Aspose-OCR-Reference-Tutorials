@@ -239,4 +239,4 @@ Ez a teljes recept bármely támogatott kép – beleértve a DJVU‑t – keres
 
 Nyugodtan kísérletezz különböző képformátumokkal, finomítsd az előfeldolgozási beállításokat, vagy láncold össze ezt a kódot más Aspose könyvtárakkal. Ha elakadsz, írj egy megjegyzést alább – jó kódolást!  
 
-![példa képről szöveg kinyerése](/images/ocr-example.png)
+

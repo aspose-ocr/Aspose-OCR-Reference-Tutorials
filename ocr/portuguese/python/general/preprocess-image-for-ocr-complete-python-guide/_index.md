@@ -180,7 +180,7 @@ Um trecho do JSON pode parecer com isto:
 
 Abaixo está uma captura antes‑e‑depois do pipeline de pré‑processamento. Observe como o contraste aumenta e o ruído desaparece.
 
-![Preprocess image for OCR – original vs cleaned](/images/ocr_preprocess_example.png){: .align-center alt="exemplo de preprocess image for OCR"}
+
 
 *Se você está curioso:* Troque `ocrutil.preprocess` pela sua própria rotina OpenCV e ainda seguirá a mesma filosofia de **preprocess image for OCR**—limiar, filtro, então alimentar.
 
@@ -212,6 +212,6 @@ Feliz codificação, e que seus resultados de OCR sejam sempre nítidos!
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Extrair Texto de Imagem com Aspose OCR – Guia Passo a Passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Extrair Texto de Imagem – Otimização OCR com Aspose.OCR para .NET](/ocr/english/net/ocr-optimization/)
-- [Como Definir Valor de Limiar no Reconhecimento de Imagem OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Extrair Texto de Imagem com Aspose OCR – Guia Passo a Passo](/ocr/pt/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Extrair Texto de Imagem – Otimização OCR com Aspose.OCR para .NET](/ocr/pt/net/ocr-optimization/)
+- [Como Definir Valor de Limiar no Reconhecimento de Imagem OCR](/ocr/pt/net/ocr-settings/set-threshold-value/)

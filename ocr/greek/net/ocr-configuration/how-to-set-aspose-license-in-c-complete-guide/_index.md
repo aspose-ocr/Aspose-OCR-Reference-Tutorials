@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-08
 description: Μάθετε πώς να ορίσετε την άδεια Aspose σε C# ενσωματώνοντας το αρχείο
   .lic και ανακτώντας το manifest resource stream, ενεργοποιώντας μια πλήρως αδειοδοτημένη
   OCR engine.
-draft: false
 keywords:
 - set aspose license c#
 - c# read embedded resource
@@ -96,7 +96,7 @@ url: /el/net/ocr-configuration/how-to-set-aspose-license-in-c-complete-guide/
 
 > **Συμβουλή:** Ανοίξτε το *Object Browser* ή εκτελέστε `Assembly.GetExecutingAssembly().GetManifestResourceNames()` σε μια γρήγορη εφαρμογή κονσόλας για να εμφανίσετε όλους τους ενσωματωμένους πόρους. Αυτό σας βοηθά να αποφύγετε τυπογραφικά λάθη όταν αργότερα **ανακτήσετε τη ροή πόρου manifest**.  
 > 
-> ![πώς να ορίσετε την άδεια aspose σε C# παράδειγμα](path/to/image.png "πώς να ορίσετε την άδεια aspose σε C# παράδειγμα")
+> 
 
 ## Πώς να φορτώσετε την ενσωματωμένη άδεια κατά το χρόνο εκτέλεσης
 

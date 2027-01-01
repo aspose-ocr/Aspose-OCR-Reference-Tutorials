@@ -213,4 +213,4 @@ Thank you for your business!
 
 Καλό προγραμματισμό, και εύχομαι το OCR σας να είναι πάντα ακριβές! 
 
-![Extract text from png example](/images/extract-text-from-png.png "extract text from png – Aspose OCR demo")
+

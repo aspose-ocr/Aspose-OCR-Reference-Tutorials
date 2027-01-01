@@ -55,7 +55,7 @@ Ha valamelyik hiányzik, szerezd be most—nincs értelme tovább olvasni, csak 
 
 Ennyi. A kód szándékosan apró, mégis bemutatja a legjobb gyakorlatokat, mint például az explicit nyelvválasztás, a megfelelő erőforrás‑felszabadítás és a hibakezelés a leggyakoribb szélső esetekhez.
 
-![How to use OCR in C# example](/images/how-to-use-ocr-csharp.png "Illustration of how to use OCR in C# to extract text from scans")
+
 
 ## 1. lépés: Az OCR motor inicializálása (Hogyan használjunk OCR-t)
 

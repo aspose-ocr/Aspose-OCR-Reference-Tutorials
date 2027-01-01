@@ -38,7 +38,7 @@ V tomto tutoriálu projdeme kompletním, připraveným příkladem, který **ext
 
 To je vše—žádné další AI služby, žádné cloudové klíče, jen lokální knihovna, která udělá těžkou práci.
 
-![Detekovat hindský text z účtenky](/images/hindi_ocr_example.png "OCR engine detekující hindský text na obrázku účtenky")
+
 
 *Text obrázku: Detekovat hindský text z účtenky pomocí Aspose.OCR v C#.*
 

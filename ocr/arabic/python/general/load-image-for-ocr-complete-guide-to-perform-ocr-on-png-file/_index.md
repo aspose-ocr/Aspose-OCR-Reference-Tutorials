@@ -62,7 +62,7 @@ url: /ar/python/general/load-image-for-ocr-complete-guide-to-perform-ocr-on-png-
 
 لا تحتاج إلى خبرة سابقة مع `aocr`؛ فقط تثبيت Python 3 يعمل وصورة تريد قراءتها. لنبدأ.
 
-![مثال تحميل صورة لإجراء OCR](assets/load-image-ocr.png "توضيح تحميل صورة لإجراء OCR في Python")
+
 
 ## المتطلبات المسبقة
 
@@ -241,6 +241,6 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم استعراضها في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [استخراج النص من الصورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [كيفية إجراء OCR على صورة – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [استخراج النص من الصورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/english/net/ocr-optimization/)
+- [استخراج النص من الصورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/ar/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [كيفية إجراء OCR على صورة – Perform OCR on Image in OCR Image Recognition](/ocr/ar/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [استخراج النص من الصورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/ar/net/ocr-optimization/)

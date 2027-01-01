@@ -47,7 +47,7 @@ dotnet add package Aspose.OCR
 
 ---
 
-![Voorbeeld van hoe een afbeelding rechtzetten](/images/deskew-example.png "how to deskew image")
+
 
 *Alt‑tekst: how to deskew image – vóór en na verwerking*
 

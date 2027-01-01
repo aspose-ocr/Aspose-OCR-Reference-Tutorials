@@ -37,7 +37,7 @@ url: /th/python/general/how-to-recognize-handwriting-in-python-full-tutorial/
 
 ถ้าคุณเตรียมสิ่งเหล่านี้พร้อมแล้ว, มาเริ่มกันเลย
 
-![ตัวอย่างการจดจำลายมือ](/images/handwritten-sample.jpg "ตัวอย่างการจดจำลายมือ")
+
 
 *(ข้อความแทนภาพ: “ตัวอย่างการจดจำลายมือที่แสดงโน้ตสแกนลายมือ”)*
   

@@ -63,7 +63,7 @@ Trong hướng dẫn này, chúng ta sẽ đi qua toàn bộ quy trình: tải h
 
 Không cần kinh nghiệm trước với Aspose—chỉ cần một môi trường Python 3 hoạt động và một hình ảnh bạn chọn. Hãy bắt đầu.
 
-![Ví dụ thực hiện OCR trên hình ảnh](image.png "Sơ đồ cho thấy quy trình OCR – thực hiện OCR trên hình ảnh")
+
 
 ## Bước 1 – Khởi tạo Engine OCR và Tải Hình Ảnh của Bạn
 
@@ -234,5 +234,5 @@ Hãy thoải mái thử nghiệm—thay đổi hình ảnh, điều chỉnh cài
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách sử dụng Aspose OCR để nhận Kết quả JSON trong Nhận dạng Hình ảnh](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Nhận dạng văn bản trong hình ảnh với Aspose OCR cho nhiều ngôn ngữ](/ocr/english/net/ocr-settings/working-with-different-languages/)
+- [Cách sử dụng Aspose OCR để nhận Kết quả JSON trong Nhận dạng Hình ảnh](/ocr/vi/net/text-recognition/get-result-as-json/)
+- [Nhận dạng văn bản trong hình ảnh với Aspose OCR cho nhiều ngôn ngữ](/ocr/vi/net/ocr-settings/working-with-different-languages/)

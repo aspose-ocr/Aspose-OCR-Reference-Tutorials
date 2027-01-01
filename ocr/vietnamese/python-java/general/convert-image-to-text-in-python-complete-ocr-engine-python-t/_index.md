@@ -176,6 +176,6 @@ Dưới đây là script hoàn chỉnh, sẵn sàng chạy, kết hợp tất c�
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Trích Xuất Văn Bản Từ Ảnh bằng Aspose OCR – Hướng Dẫn Từng Bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Chuyển Đổi Hình Ảnh Thành Văn Bản – Thực Hiện OCR trên Ảnh từ URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Cách Trích Xuất Văn Bản Từ Ảnh bằng Việc Chuẩn Bị Hình Chữ Nhật trong OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Trích Xuất Văn Bản Từ Ảnh bằng Aspose OCR – Hướng Dẫn Từng Bước](/ocr/vi/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Chuyển Đổi Hình Ảnh Thành Văn Bản – Thực Hiện OCR trên Ảnh từ URL](/ocr/vi/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Cách Trích Xuất Văn Bản Từ Ảnh bằng Việc Chuẩn Bị Hình Chữ Nhật trong OCR](/ocr/vi/net/ocr-optimization/prepare-rectangles/)

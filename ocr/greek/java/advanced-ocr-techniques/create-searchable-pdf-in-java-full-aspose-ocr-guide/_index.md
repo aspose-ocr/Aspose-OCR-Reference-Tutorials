@@ -263,6 +263,6 @@ public class FullFeatureDemo {
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Αναγνώριση Κειμένου PDF – Λειτουργίες OCR με Aspose.OCR για Java](/ocr/english/java/ocr-operations/)
-- [OCR Αναγνώριση Εγγράφων PDF στο Aspose.OCR για Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [OCR Αναγνώριση εγγράφων PDF στο Aspose.OCR για Java](/ocr/spanish/java/ocr-operations/recognize-pdf/)
+- [Αναγνώριση Κειμένου PDF – Λειτουργίες OCR με Aspose.OCR για Java](/ocr/el/java/ocr-operations/)
+- [OCR Αναγνώριση Εγγράφων PDF στο Aspose.OCR για Java](/ocr/el/java/ocr-operations/recognize-pdf/)
+- [OCR Αναγνώριση εγγράφων PDF στο Aspose.OCR για Java](/ocr/el/java/ocr-operations/recognize-pdf/)

@@ -40,7 +40,7 @@ In questo tutorial percorreremo un esempio completo, pronto‑da‑eseguire, che
 
 È tutto—nessun servizio AI aggiuntivo, nessuna chiave cloud, solo una libreria locale che fa il lavoro pesante.
 
-![Rileva testo Hindi dalla ricevuta](/images/hindi_ocr_example.png "Motore OCR che rileva testo Hindi in un'immagine di ricevuta")
+
 
 *Testo alternativo dell'immagine: Rileva testo Hindi dalla ricevuta usando Aspose.OCR in C#.*
 

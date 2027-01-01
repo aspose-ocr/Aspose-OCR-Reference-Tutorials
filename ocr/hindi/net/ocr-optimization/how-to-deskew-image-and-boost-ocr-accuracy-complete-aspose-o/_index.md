@@ -287,10 +287,10 @@ A: बिल्कुल। पाइपलाइन निर्माण क�
 
 ---
 
-![Deskewed image example](deskewed_example.png){alt="Aspose OCR का उपयोग करके छवि को deskew कैसे करें"}
+
 
 ## संबंधित ट्यूटोरियल
 
-- [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/hi/net/ocr-optimization/preprocessing-filters-for-image/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/hi/net/ocr-settings/set-threshold-value/)
+- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/hi/net/image-and-drawing-recognition/perform-ocr-on-image/)

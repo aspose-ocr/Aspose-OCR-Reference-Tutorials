@@ -107,7 +107,7 @@ YOUR_DIRECTORY/doc3.tif: Shipping Manifest – Batch 07 – Items:
 
 上面的程式碼會印出簡短的預覽，當你有數十個檔案，只想確認 OCR 是否真的抓到文字時，這非常方便。
 
-![how to batch OCR preview](/images/batch-ocr-preview.png "Illustration of how to batch OCR results in console")
+
 
 > **邊緣案例：** 若 `result.Text` 為空，回呼仍會被觸發。你可能需要記錄警告或將檔案移至「needs‑review」資料夾。這樣可避免在 **批次文字提取** 時悄悄遺失資料。
 

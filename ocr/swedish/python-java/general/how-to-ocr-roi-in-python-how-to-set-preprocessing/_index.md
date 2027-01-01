@@ -43,7 +43,7 @@ Om du redan har detta, bra—låt oss hoppa rakt in i koden.
 
 ---
 
-![hur man OCR ROI-diagram som visar ROI-rutor på en fakturabild](ocr-roi.png "Exempel på hur man OCR ROI")
+
 
 *Alt text: hur man OCR ROI-diagram som visar ROI-rutor på en fakturabild*
 

@@ -174,4 +174,4 @@ Nếu muốn bước tiếp, hãy thử thay đổi đầu ra ePub thành PDF (`
 
 Có câu hỏi về định dạng ảnh cụ thể, hoặc muốn xem ví dụ ePub đa trang? Hãy để lại bình luận, mình sẽ sẵn sàng hỗ trợ. Chúc bạn lập trình vui vẻ và tận hưởng việc biến hình ảnh thành sách!  
 
-![how to OCR image example](/images/ocr-image-to-epub.png)
+

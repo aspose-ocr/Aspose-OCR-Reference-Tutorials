@@ -127,7 +127,7 @@ Son olarak, çıkarılan metni konsola yazdırın—veya bir dosyaya, veritaban�
 
 Tam program artık çalıştırılabilir. Derleyip çalıştırın; kaynak resim çarpık ve gürültülü olsa bile temiz, okunabilir bir metin görmelisiniz.
 
-![how to deskew image örneği](/images/deskew-demo.png "Aspose OCR kullanarak how to deskew image demo")
+
 
 *Yukarıdaki ekran görüntüsü, çarpıtmayı düzeltilmiş görüntünün ön‑ve‑son halini göstererek ön‑işleme hattının etkisini ortaya koyar.*
 

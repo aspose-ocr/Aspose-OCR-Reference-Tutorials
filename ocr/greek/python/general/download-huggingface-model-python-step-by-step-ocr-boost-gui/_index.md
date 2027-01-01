@@ -42,7 +42,7 @@ url: /el/python/general/download-huggingface-model-python-step-by-step-ocr-boost
 
 Τώρα, ας βουτήξουμε στην πραγματική υλοποίηση.
 
-![ροή εργασίας download huggingface model python](image.png "διαγράφημα download huggingface model python")
+
 
 ## Βήμα 1: Ρύθμιση της Μηχανής OCR και Επιλογή Γλώσσας  
 *(Εδώ ξεκινάμε να **extract text from image python**.)*

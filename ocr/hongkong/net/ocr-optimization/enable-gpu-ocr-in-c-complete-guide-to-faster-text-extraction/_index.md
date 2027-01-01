@@ -295,7 +295,7 @@ A: 可啟動多個 `OcrEngine` 實例，分別綁定不同的 `GpuDeviceId`（�
 
 ---
 
-![啟用 GPU OCR 工作流程圖](workflow.png "說明從載入影像到文字輸出之 enable GPU OCR 流程的圖示")
+
 
 ---
 
@@ -303,6 +303,6 @@ A: 可啟動多個 `OcrEngine` 實例，分別綁定不同的 `GpuDeviceId`（�
 
 以下教學與本指南示範的技巧密切相關，提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能並探索其他實作方式。
 
-- [從影像擷取文字 – 使用 Aspose.OCR for .NET 進行 OCR 最佳化](/ocr/english/net/ocr-optimization/)
-- [使用 Aspose.OCR 的語言選擇功能在 C# 中擷取影像文字](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [使用 Aspose.OCR .NET 從影像擷取文字](/ocr/english/net/image-and-drawing-recognition/)
+- [從影像擷取文字 – 使用 Aspose.OCR for .NET 進行 OCR 最佳化](/ocr/zh-hant/net/ocr-optimization/)
+- [使用 Aspose.OCR 的語言選擇功能在 C# 中擷取影像文字](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [使用 Aspose.OCR .NET 從影像擷取文字](/ocr/zh-hant/net/image-and-drawing-recognition/)

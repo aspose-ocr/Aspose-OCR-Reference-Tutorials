@@ -205,7 +205,7 @@ Każdy z nich opiera się na tych samych podstawowych koncepcjach, które omówi
 
 Below is a simple diagram of the data flow.
 
-![Diagram przedstawiający wejście obrazu → silnik Aspose OCR → wyjście DOCX (create docx from image)](ocr-flow.png "Przepływ OCR – create docx from image")
+
 
 ---
 

@@ -201,4 +201,4 @@ Volgende stappen? Probeer de GPU‑vlag uit te schakelen om het prestatieverschi
 
 Veel plezier met coderen, en moge je bonnetjes altijd leesbaar zijn!  
 
-![OCR op afbeelding voorbeeld](/images/run-ocr-on-image.png "OCR op afbeelding – Java voorbeeld")
+

@@ -39,7 +39,7 @@ url: /th/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-with-a
 
 เท่านี้เอง หากคุณทำเครื่องหมายครบแล้ว คุณพร้อมที่จะเริ่มได้แล้ว.
 
-![Diagram showing OCR workflow – how to use OCR to extract text from an image](/images/ocr-workflow.png)
+
 
 ## ขั้นตอนที่ 1: ติดตั้ง Aspose.OCR และเพิ่ม Namespaces
 

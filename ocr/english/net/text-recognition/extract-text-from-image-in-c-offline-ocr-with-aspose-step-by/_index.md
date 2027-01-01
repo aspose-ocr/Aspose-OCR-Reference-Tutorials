@@ -220,7 +220,7 @@ Each of these extensions builds on the same core pattern we just covered: downlo
 
 Below is a simple flow diagram that summarizes the offline OCR pipeline.  
 
-![Extract text from image flow diagram showing download → configure → load image → recognize → output](/images/ocr-flow.png)
+
 
 *Image alt text:* *Extract text from image – offline OCR pipeline illustration.*
 

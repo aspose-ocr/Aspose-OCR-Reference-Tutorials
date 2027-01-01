@@ -62,7 +62,7 @@ Wenn Sie eine **AsposeAI‑Instanz** in Python **erstellen** möchten, führt Si
 
 Die Aspose AI OCR Python‑Bibliothek macht die OCR‑Integration unkompliziert, doch viele Entwickler fragen sich, wie man **AsposeAI** korrekt **initialisiert** und Diagnosemeldungen erfasst. In den nachfolgenden Abschnitten erhalten Sie ein vollständiges, ausführbares Beispiel, Erklärungen, warum jede Zeile wichtig ist, und Tipps zu häufigen Stolperfallen.
 
-![Beispielcode zum Erstellen einer AsposeAI‑Instanz in Python](image.png "Python‑Code, der eine AsposeAI‑Instanz mit optionalem Logging erstellt")
+
 
 ## Was Sie benötigen
 
@@ -200,4 +200,4 @@ Fehlt die Datei oder wird das Bild nicht unterstützt, gibt der Logger eine Warn
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [Wie man Bildtext mit Sprache mittels Aspose.OCR OCR‑t](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Wie man Bildtext mit Sprache mittels Aspose.OCR OCR‑t](/ocr/de/java/ocr-operations/perform-ocr-language-selection/)

@@ -40,7 +40,7 @@ url: /ar/python/general/download-huggingface-model-python-step-by-step-ocr-boost
 
 الآن، لنغوص في التنفيذ الفعلي.
 
-![سير عمل تحميل نموذج HuggingFace بايثون](image.png "مخطط تحميل نموذج HuggingFace بايثون")
+
 
 ## الخطوة 1: إعداد محرك OCR واختيار اللغة  
 *(هنا نبدأ بـ **extract text from image python**.)*

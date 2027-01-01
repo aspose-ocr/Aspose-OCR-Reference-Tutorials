@@ -193,7 +193,7 @@ C: Görüntüleri parçalar halinde işleyin, her sonucu bir veritabanına veya 
 **S: Yazım denetimi sözlüğünü özelleştirmenin bir yolu var mı?**  
 C: Evet. Post‑processor’ı çalıştırmadan önce `ai_processor.set_custom_dictionary(["Invoice", "VAT", "Subtotal"])` kullanarak özel bir sözlük ekleyin.
 
-![Görüntüden metin çıkarma örneği](extract_text_image.png "Aspose OCR ile görüntüden metin çıkarma")
+
 
 ---
 

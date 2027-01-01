@@ -59,7 +59,7 @@ Trong hướng dẫn này, chúng tôi sẽ dẫn bạn qua mọi thứ cần th
 
 Không cần kinh nghiệm trước với `aocr`; chỉ cần một cài đặt Python 3 hoạt động và một hình ảnh bạn muốn đọc. Hãy bắt đầu.
 
-![ví dụ tải ảnh cho OCR](assets/load-image-ocr.png "Minh họa việc tải ảnh cho OCR trong Python")
+
 
 ## Yêu Cầu Trước
 
@@ -238,6 +238,6 @@ Chúc lập trình vui vẻ, và chúc các pipeline OCR của bạn luôn khôn
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu hoạt động đầy đủ với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/vi/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/vi/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/vi/net/ocr-optimization/)

@@ -117,7 +117,7 @@ class Program
 
 Αυτή είναι η στιγμή **convert image to text** που περιμένατε.
 
-![c# OCR tutorial – δείγμα εξόδου αναγνωρισμένου κειμένου](/images/ocr-sample-output.png)
+
 
 *Alt text: c# OCR tutorial – δείγμα εξόδου αναγνωρισμένου κειμένου.*
 

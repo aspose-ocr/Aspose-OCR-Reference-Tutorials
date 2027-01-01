@@ -67,7 +67,7 @@ url: /zh-hant/net/text-recognition/batch-ocr-processing-in-c-complete-guide-to-e
 
 如果上述條件皆已符合，讓我們開始吧。
 
-![說明批次 OCR 處理流程的圖示](batch-ocr-workflow.png "批次 OCR 處理流程")
+
 
 ## 步驟 1：透過 NuGet 安裝 Aspose.OCR
 
@@ -262,6 +262,6 @@ ocrBatchProcessor.OnError += (sender, args) =>
 
 以下教學與本指南的技術緊密相關，提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，或在專案中探索其他實作方式。
 
-- [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [Extract Text from Images Using OCR Operation on Folders](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-folder/)
+- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-list/)
+- [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-archive/)

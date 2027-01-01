@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: 画像にOCRを実行してPNGからテキストを抽出し、検索可能なPDFを生成します。数分でテキスト画像の認識方法とPNGからPDFへの変換方法を学びましょう。
-draft: false
 keywords:
 - run OCR on image
 - extract text from png
@@ -143,7 +143,7 @@ if __name__ == "__main__":
 
 PDF セクションのコメントアウトを外すと、`article_searchable.pdf` も生成されます。この PDF は任意のビューアで開き、**Ctrl + F** の検索ボックスで単語を即座に見つけることができます。
 
-![画像で OCR を実行した例の出力](example.png "画像で OCR – hOCR と PDF の結果")
+
 
 ## OcrEngine を使って PNG からテキストを抽出する方法
 

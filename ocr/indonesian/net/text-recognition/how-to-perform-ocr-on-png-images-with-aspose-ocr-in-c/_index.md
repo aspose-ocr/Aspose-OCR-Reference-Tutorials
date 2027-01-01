@@ -307,6 +307,6 @@ Dalam tutorial ini Anda belajar **how to perform OCR** pada file PNG menggunakan
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode kerja lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengunduh Model Aspose.OCR dan Mengekstrak Teks dari PNG di C#](/ocr/english/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)
-- [Cara Melakukan OCR di C# – Mengenali Teks Cyrillic dengan Aspose](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
-- [Cara Batch OCR di C# – Cara Cepat Mengekstrak Teks dari File PNG](/ocr/english/net/ocr-optimization/how-to-batch-ocr-in-c-fast-way-to-extract-text-png-files/)
+- [Cara Mengunduh Model Aspose.OCR dan Mengekstrak Teks dari PNG di C#](/ocr/id/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)
+- [Cara Melakukan OCR di C# – Mengenali Teks Cyrillic dengan Aspose](/ocr/id/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
+- [Cara Batch OCR di C# – Cara Cepat Mengekstrak Teks dari File PNG](/ocr/id/net/ocr-optimization/how-to-batch-ocr-in-c-fast-way-to-extract-text-png-files/)

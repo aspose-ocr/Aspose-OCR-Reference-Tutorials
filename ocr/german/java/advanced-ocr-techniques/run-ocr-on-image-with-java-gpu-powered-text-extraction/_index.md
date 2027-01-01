@@ -201,4 +201,4 @@ Nächste Schritte? Schalte das GPU‑Flag aus, um den Leistungsunterschied zu se
 
 Viel Spaß beim Coden, und mögen deine Bons immer lesbar sein!  
 
-![run OCR on image example](/images/run-ocr-on-image.png "run OCR on image – Java example")
+

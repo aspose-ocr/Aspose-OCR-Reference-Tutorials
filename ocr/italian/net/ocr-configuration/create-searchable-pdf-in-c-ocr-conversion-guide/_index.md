@@ -47,7 +47,7 @@ Se ti chiedi *perché preoccuparsi di un PDF ricercabile*, pensa a trasformare u
 
 ---
 
-![Esempio di creazione PDF ricercabile](image.png "Screenshot che mostra un PDF ricercabile creato con Aspose OCR")
+
 
 ## Passo 1 – Installa Aspose OCR per .NET  
 

@@ -38,7 +38,7 @@ Dalam panduan ini kami akan menunjukkan cara **mengenali teks dari file jpg**, m
 
 Itu saja. Tanpa ketergantungan berat, tanpa layanan eksternal, dan tentu saja tanpa file konfigurasi misterius.
 
-![diagram tutorial c# OCR](ocr-diagram.png "diagram tutorial c# OCR")
+
 
 ## Langkah 1: Instal Paket OCR
 

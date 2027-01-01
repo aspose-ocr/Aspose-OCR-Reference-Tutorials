@@ -69,7 +69,7 @@ Dans ce tutoriel, nous allons parcourir un exemple fonctionnel qui **reconnaît 
 
 Aucun moteur OCR supplémentaire ou outil externe n’est requis ; Aspose.OCR télécharge automatiquement les données de langue arabe la première fois que vous exécutez le code.
 
-![How to OCR Arabic example](/images/how-to-ocr-arabic.png "how to OCR Arabic example")
+
 
 *Texte alternatif de l’image : exemple d’OCR arabe montrant la sortie console du texte arabe reconnu.*
 
@@ -245,6 +245,6 @@ Vous avez d’autres questions sur la reconnaissance de texte à partir de fichi
 
 ## Tutoriels associés
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/fr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [recognize text image with Aspose OCR for multiple languages](/ocr/fr/net/ocr-settings/working-with-different-languages/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/fr/net/ocr-optimization/prepare-rectangles/)

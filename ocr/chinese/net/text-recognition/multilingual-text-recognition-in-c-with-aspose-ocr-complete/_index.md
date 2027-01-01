@@ -234,4 +234,4 @@ class Program
 
 ---
 
-![展示多语言文本识别流程的图表 – 加载图像，设置语言，运行 OCR，获取文本](/images/multilingual-ocr-flow.png "Multilingual text recognition flow diagram")
+

@@ -84,7 +84,7 @@ In the beginning God created the heavens and the earth.
 
 बस इतना ही—आपका पहला सफल **extract text from DJVU** ऑपरेशन।
 
-![OCR उपयोग का उदाहरण](/images/ocr-demo.png "C# कंसोल ऐप में OCR उपयोग दिखाने वाला स्क्रीनशॉट")
+
 
 *Alt text: “how to use OCR” स्क्रीनशॉट कंसोल आउटपुट का.*
 

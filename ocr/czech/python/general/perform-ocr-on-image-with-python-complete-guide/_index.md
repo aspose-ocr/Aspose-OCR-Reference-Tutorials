@@ -41,7 +41,7 @@ V tomto tutoriálu projdeme jedním, end‑to‑end řešením, které **downloa
 
 Žádné další systémové závislosti nejsou vyžadovány; Aspose OCR engine obsahuje vše, co potřebujete.
 
-![provedení OCR na obrázku příklad](image.png "Příklad provádění OCR na obrázku s Aspose OCR a post‑procesorem LLM")
+
 
 *Text obrázku: “perform OCR on image – Aspose OCR output before and after AI cleaning”*
 

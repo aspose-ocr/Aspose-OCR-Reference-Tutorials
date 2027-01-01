@@ -227,4 +227,4 @@ Pruébalo con tus propios documentos, experimenta con diferentes idiomas y quiz�
 - **Limpieza post‑OCR** usando expresiones regulares para normalizar fechas, montos o IDs.  
 - **Integrar con Azure Cognitive Services** si necesitas OCR basado en la nube con características adicionales.  
 
-¡No dudes en dejar un comentario si encuentras algún problema, o compartir cómo has ampliado este flujo básico. ¡Feliz codificación!   (Image: ![Captura de pantalla del resultado OCR mostrando el texto extraído](/images/ocr-result.png){.align-center alt="ejemplo de salida de cómo usar OCR"} )
+¡No dudes en dejar un comentario si encuentras algún problema, o compartir cómo has ampliado este flujo básico. ¡Feliz codificación!   (Image:  )

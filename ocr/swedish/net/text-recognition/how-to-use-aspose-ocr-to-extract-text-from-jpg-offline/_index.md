@@ -230,6 +230,6 @@ Har du frågor om kantfall, prestandaoptimering eller integration med andra Aspo
 
 ## Vad bör du lära dig härnäst?
 
-- [Hur du använder Aspose för att känna igen bild från ström i OCR‑bildigenkänning](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Hur du använder Aspose OCR för JSON‑resultat i bildigenkänning](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Extrahera bildtext i C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Hur du använder Aspose för att känna igen bild från ström i OCR‑bildigenkänning](/ocr/sv/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Hur du använder Aspose OCR för JSON‑resultat i bildigenkänning](/ocr/sv/net/text-recognition/get-result-as-json/)
+- [Extrahera bildtext i C# med språkval med Aspose.OCR](/ocr/sv/net/ocr-configuration/ocr-operation-with-language-selection/)

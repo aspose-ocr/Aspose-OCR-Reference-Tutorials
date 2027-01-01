@@ -230,4 +230,4 @@ namespace AsposeOcrDemo
 
 コーディングを楽しんで、画像が常にクリアでありますように！
 
-![Aspose OCR の使用例](/images/aspose-ocr-demo.png "Aspose OCR の使用例（コンソール出力を示すスクリーンショット）")
+

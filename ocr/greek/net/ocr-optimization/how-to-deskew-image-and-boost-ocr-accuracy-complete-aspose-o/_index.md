@@ -275,10 +275,10 @@ A: Απόλυτα. Τοποθετήστε τη δημιουργία της αλ�
 
 ---
 
-![Deskewed image example](deskewed_example.png){alt="πώς να διορθώσετε την κλίση της εικόνας χρησιμοποιώντας Aspose OCR"}
+
 
 ## Σχετικά Tutorials
 
-- [Προεπεξεργασία OCR εικόνας με φίλτρα Aspose.OCR για .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Πώς να ορίσετε την τιμή κατωφλίου στην αναγνώριση OCR εικόνας](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [Πώς να κάνετε OCR σε εικόνα – Εκτέλεση OCR σε εικόνα στην αναγνώριση OCR εικόνας](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Προεπεξεργασία OCR εικόνας με φίλτρα Aspose.OCR για .NET](/ocr/el/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Πώς να ορίσετε την τιμή κατωφλίου στην αναγνώριση OCR εικόνας](/ocr/el/net/ocr-settings/set-threshold-value/)
+- [Πώς να κάνετε OCR σε εικόνα – Εκτέλεση OCR σε εικόνα στην αναγνώριση OCR εικόνας](/ocr/el/net/image-and-drawing-recognition/perform-ocr-on-image/)

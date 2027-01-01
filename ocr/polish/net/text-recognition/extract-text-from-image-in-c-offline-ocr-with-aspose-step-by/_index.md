@@ -206,7 +206,7 @@ Każde z tych rozszerzeń opiera się na tym samym podstawowym wzorcu, który w�
 
 Poniżej znajduje się prosty diagram przepływu podsumowujący pipeline OCR offline.  
 
-![Extract text from image flow diagram showing download → configure → load image → recognize → output](/images/ocr-flow.png)
+
 
 *Image alt text:* *Wyodrębnić tekst z obrazu – ilustracja pipeline OCR offline.*
 

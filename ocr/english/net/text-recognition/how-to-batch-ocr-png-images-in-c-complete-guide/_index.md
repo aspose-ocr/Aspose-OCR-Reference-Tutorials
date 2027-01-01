@@ -107,7 +107,7 @@ class Program
 
 > **Expected output:** For every `image01.png` you’ll find an `image01.txt` containing the recognized characters. The console will list each file as it’s written.
 
-![How to batch OCR diagram](how-to-batch-ocr-diagram.png "Diagram illustrating how to batch OCR PNG images using C#")
+
 
 ---
 

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-03
 description: Python OCR ट्यूटोरियल जो दिखाता है कि PNG इमेज फ़ाइलें कैसे लोड करें,
   छवि से टेक्स्ट पहचानें और बैच OCR प्रोसेसिंग के लिए मुफ्त AI संसाधन प्रदान करता
   है।
-draft: false
 keywords:
 - python ocr tutorial
 - batch ocr processing

@@ -217,6 +217,6 @@ Ha bármilyen problémába ütköztél, vagy van ötleted a fejlesztésre, hagyj
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Szöveg kinyerése képből Aspose OCR-rel – Lépésről‑lépésre útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Hogyan nyerjünk ki szöveget képből téglalapok előkészítésével OCR-ben](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Hogyan használjuk az AspOCR-t: Kép előfeldolgozása OCR szűrőkkel .NET-hez](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Szöveg kinyerése képből Aspose OCR-rel – Lépésről‑lépésre útmutató](/ocr/hu/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Hogyan nyerjünk ki szöveget képből téglalapok előkészítésével OCR-ben](/ocr/hu/net/ocr-optimization/prepare-rectangles/)
+- [Hogyan használjuk az AspOCR-t: Kép előfeldolgozása OCR szűrőkkel .NET-hez](/ocr/hu/net/ocr-optimization/preprocessing-filters-for-image/)

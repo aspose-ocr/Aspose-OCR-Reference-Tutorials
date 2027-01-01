@@ -40,7 +40,7 @@ Percorreremo un esempio completo, pronto‑da‑eseguire, che mostra ogni passag
 
 Se ti mancano i language pack, scaricali una volta dal portale Aspose, estraili in una cartella come `AsposeOCRResources` e sei pronto. Nessun ulteriore download avverrà una volta disabilitata la funzione di auto‑download.
 
-![Come disabilitare OCR offline](/images/how-to-disable-ocr.png "illustrazione su come disabilitare OCR")
+
 
 ## Passo 1 – Crea l'istanza del motore OCR  
 

@@ -331,6 +331,6 @@ class Program
 
 ## คุณควรเรียนรู้อะไรต่อไป?
 
-- [วิธีแยกตารางจากรูปภาพด้วย Aspose.OCR สำหรับ .NET](/ocr/english/net/text-recognition/recognize-table/)
-- [แยกข้อความจากรูปภาพ – การปรับแต่ง OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-optimization/)
-- [วิธีแยกข้อความจากรูปภาพโดยการเตรียมสี่เหลี่ยมใน OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [วิธีแยกตารางจากรูปภาพด้วย Aspose.OCR สำหรับ .NET](/ocr/th/net/text-recognition/recognize-table/)
+- [แยกข้อความจากรูปภาพ – การปรับแต่ง OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/th/net/ocr-optimization/)
+- [วิธีแยกข้อความจากรูปภาพโดยการเตรียมสี่เหลี่ยมใน OCR](/ocr/th/net/ocr-optimization/prepare-rectangles/)

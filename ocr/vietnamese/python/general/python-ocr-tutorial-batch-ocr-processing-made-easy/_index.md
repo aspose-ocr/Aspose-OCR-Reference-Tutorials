@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-03
 description: Hướng dẫn OCR bằng Python, cho thấy cách tải tệp ảnh PNG, nhận dạng văn
   bản từ hình ảnh và các tài nguyên AI miễn phí cho xử lý OCR hàng loạt.
-draft: false
 keywords:
 - python ocr tutorial
 - batch ocr processing

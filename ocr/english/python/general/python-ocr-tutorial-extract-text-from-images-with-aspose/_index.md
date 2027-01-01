@@ -174,7 +174,7 @@ if __name__ == "__main__":
 
 Running this script prints the extracted characters to the console and writes them to `result.txt`. That’s the complete **python ocr tutorial** you can drop into any project.
 
-![Python OCR tutorial result showing extracted text](/images/python-ocr-result.png "Python OCR tutorial screenshot")
+
 
 *The image above visualizes the console output after the script processes a sample PNG.*
 

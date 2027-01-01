@@ -125,7 +125,7 @@ class PreprocessDemo
 
 Je jedna věc přidat filtr; je to druhá věc vidět efekt. Níže je jednoduchá ilustrace před a po (nahraďte vlastními snímky při testování).
 
-![Diagram of preprocess image for OCR pipeline](image.png){alt="Diagram of preprocess image for OCR pipeline"}
+
 
 Na levé straně je zobrazený surový, šumný sken, zatímco pravá strana ukazuje stejný obrázek po **zvýšení kontrastu obrázku**, **odstranění šumu ze skenovaného obrázku** a deskewování. Všimněte si, jak se znaky stávají ostrými a oddělenými – přesně to, co OCR engine potřebuje.
 
@@ -169,6 +169,6 @@ Máte obtížný obrázek, který stále odmítá spolupracovat? Napište koment
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/cs/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/cs/net/ocr-optimization/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/cs/net/text-recognition/get-recognition-result/)

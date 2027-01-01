@@ -193,12 +193,12 @@ Probeer het met je eigen formulieren, pas de coördinaten aan, en al snel automa
 
 ---
 
-![Java OCR ROI example – recognize text in ROI](/images/ocr-roi-example.png){alt="tekst in ROI herkennen met Aspose OCR Java"}
+
 
 ---
 
 ## Wat moet je hierna leren?
 
-- [Hoe pagina‑rechthoeken te herkennen voor OCR‑tekstherkenning in Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-- [Tekst extraheren uit afbeelding Java met Aspose.OCR Detect Areas‑modus](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Afbeelding naar tekst converteren – Tekst herkennen uit afbeelding en tekst‑gebied‑rechthoeken ophalen](/ocr/english/java/ocr-basics/get-rectangles-with-text-areas/)
+- [Hoe pagina‑rechthoeken te herkennen voor OCR‑tekstherkenning in Aspose.OCR](/ocr/nl/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [Tekst extraheren uit afbeelding Java met Aspose.OCR Detect Areas‑modus](/ocr/nl/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Afbeelding naar tekst converteren – Tekst herkennen uit afbeelding en tekst‑gebied‑rechthoeken ophalen](/ocr/nl/java/ocr-basics/get-rectangles-with-text-areas/)

@@ -247,5 +247,5 @@ Masz pytania lub zauważyłeś problem z konkretnym typem pliku? zostaw komentar
 
 ## Co warto nauczyć się dalej?
 
-- [Wyodrębnij tekst z obrazów przy użyciu operacji OCR na folderach](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Wyodrębnij tekst z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Wyodrębnij tekst z obrazów przy użyciu operacji OCR na folderach](/ocr/pl/net/ocr-configuration/ocr-operation-with-folder/)
+- [Wyodrębnij tekst z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/pl/net/ocr-configuration/ocr-operation-with-language-selection/)

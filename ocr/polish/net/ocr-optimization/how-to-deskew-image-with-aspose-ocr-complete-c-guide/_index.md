@@ -203,4 +203,4 @@ Gotowy na kolejny wyzwanie? Spróbuj połączyć wiele obrazów, aby stworzyć w
 
 Masz pytania dotyczące konkretnego typu pliku lub potrzebujesz pomocy przy dostosowywaniu wartości `ContrastBoost`? Dodaj komentarz poniżej lub odwiedź fora Aspose. Szczęśliwego kodowania i niech Twoje OCR zawsze będzie na najwyższym poziomie!  
 
-![Diagram przedstawiający oryginalny przechylony obraz po lewej i wyprostowany, wyczyszczony wynik po prawej](deskew-diagram.png "Diagram przedstawiający oryginalny przechylony obraz i wyprostowany wynik – przykład jak wyprostować obraz")
+

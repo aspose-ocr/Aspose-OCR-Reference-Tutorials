@@ -73,7 +73,7 @@ I den här guiden går vi igenom ett färdigt exempel som inte bara **känner ig
 
 Inga externa tjänster, ingen dold magi—bara ren Python‑kod som du kan slänga in i en `.py`‑fil och köra.
 
-![Diagram of recognize text from png workflow](workflow.png){alt="flödesdiagram för känna igen text från png"}
+
 
 ## Förutsättningar
 
@@ -303,6 +303,6 @@ Vi har just gått igenom ett komplett, produktionsklart arbetsflöde för att **
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra fler API‑funktioner och utforska alternativa implementeringssätt i dina egna projekt.
 
-- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/sv/net/ocr-configuration/ocr-operation-with-list/)
+- [Extract Text from Images Using OCR Operation on Folders](/ocr/sv/net/ocr-configuration/ocr-operation-with-folder/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/sv/java/ocr-operations/perform-ocr-language-selection/)

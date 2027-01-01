@@ -62,7 +62,7 @@ url: /ru/net/text-recognition/convert-tiff-to-text-in-c-complete-batch-ocr-guide
 
 Вот и всё. Никаких внешних сервисов, никаких API‑ключей, только чистый C# и Aspose.
 
-![Скриншот обработки TIFF‑файла и полученного текстового файла](/images/ocr-result.png "Результат OCR, показывающий вывод конвертированного TIFF в текст")
+
 
 *(Alt text: Скриншот, показывающий конвертированный TIFF в текстовый вывод на экране)*
 
@@ -189,6 +189,6 @@ Aspose.OCR поддерживает десятки языков. Если вы �
 
 ## Связанные руководства
 
-- [Извлечение текста из изображений с помощью OCR‑операции в папках](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Извлечение текста из изображения — оптимизация OCR с Aspose.OCR для .NET](/ocr/english/net/ocr-optimization/)
-- [Извлечение текста из изображения C# с выбором языка с помощью Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Извлечение текста из изображений с помощью OCR‑операции в папках](/ocr/ru/net/ocr-configuration/ocr-operation-with-folder/)
+- [Извлечение текста из изображения — оптимизация OCR с Aspose.OCR для .NET](/ocr/ru/net/ocr-optimization/)
+- [Извлечение текста из изображения C# с выбором языка с помощью Aspose.OCR](/ocr/ru/net/ocr-configuration/ocr-operation-with-language-selection/)

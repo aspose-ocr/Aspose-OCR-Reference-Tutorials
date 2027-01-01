@@ -186,7 +186,7 @@ Evet. `RecognitionResult` içinde `getConfidence()` bulunur ve her tanınan sat�
 
 ## Görsel Genel Bakış
 
-![Run OCR on image example diagram](ocr_flow.png "Run OCR on image example diagram")
+
 
 Yukarıdaki diyagram akışı gösterir: **run OCR on image → language configuration → auto detect language OCR (optional) → extract text from PNG**.
 

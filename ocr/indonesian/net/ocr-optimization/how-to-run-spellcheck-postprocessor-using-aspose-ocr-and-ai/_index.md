@@ -291,6 +291,6 @@ Jika Anda menemui pengecualian seperti `ModelNotFoundException`, periksa kembali
 
 Tutorial berikut mencakup topik terkait yang erat dengan teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Buat Processor Pemeriksaan Ejaan dengan Aspose OCR AI – Panduan Lengkap](/ocr/english/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/)
-- [Cara Menjalankan OCR dengan Aspose – Panduan Lengkap Menambahkan Postprocessor](/ocr/english/python/general/how-to-run-ocr-with-aspose-complete-guide-to-adding-a-postpr/)
-- [cara menjalankan OCR dengan Aspose AI – Panduan Langkah‑demi‑Langkah](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
+- Buat Processor Pemeriksaan Ejaan dengan Aspose OCR AI – Panduan Lengkap
+- [Cara Menjalankan OCR dengan Aspose – Panduan Lengkap Menambahkan Postprocessor](/ocr/id/python/general/how-to-run-ocr-with-aspose-complete-guide-to-adding-a-postpr/)
+- [cara menjalankan OCR dengan Aspose AI – Panduan Langkah‑demi‑Langkah](/ocr/id/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)

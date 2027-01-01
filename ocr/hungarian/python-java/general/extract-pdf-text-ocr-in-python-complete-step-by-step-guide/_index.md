@@ -46,7 +46,7 @@ Ebben az útmutatóban egy **python ocr example**-et mutatunk be, amely **conver
 
 > **Előfeltételek:** Python 3.8+ telepítve, alapvető ismeretek a pip‑ről, és egy PDF fájl, amelyet feldolgozni szeretnél. Korábbi OCR tapasztalat nem szükséges.
 
-![PDF szöveg OCR munkafolyamat diagram](extract-pdf-text-ocr.png "Az extract pdf text OCR folyamat diagramja")
+
 
 *Alt szöveg: Diagram, amely bemutatja az extract pdf text OCR munkafolyamatát Pythonban.*
 
@@ -208,5 +208,5 @@ Ha problémába ütközöl, ellenőrizd újra, hogy a PDF valóban raszteres ké
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Képek szövegének kinyerése – OCR alapok Aspose.OCR Java‑val](/ocr/english/java/ocr-basics/)
-- [Hogyan OCR‑eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Képek szövegének kinyerése – OCR alapok Aspose.OCR Java‑val](/ocr/hu/java/ocr-basics/)
+- [Hogyan OCR‑eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)

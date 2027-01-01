@@ -83,7 +83,7 @@ print(ocr_result.text[:200])  # Show first 200 characters for sanity check
 
 The `ocr_result.text` property contains the raw string extracted from the picture. At this stage you’ll probably notice stray punctuation, line‑break quirks, or even a few misspelled words—exactly the problem we set out to solve.
 
-![convert image to text workflow](image.png){alt="convert image to text workflow diagram"}
+
 
 ---
 

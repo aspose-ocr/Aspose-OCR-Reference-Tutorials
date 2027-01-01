@@ -256,6 +256,6 @@ Experimentujte s různými zdroji vstupu – PDF, Word soubory nebo čisté 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [OCR Post Processing – Získání možností znaků](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [Jak provést OCR textu z obrázku s výběrem jazyka pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Jak vypočítat OCR pomocí Aspose.OCR pro .NET](/ocr/english/net/)
+- [OCR Post Processing – Získání možností znaků](/ocr/cs/net/text-recognition/get-choices-for-recognized-characters/)
+- [Jak provést OCR textu z obrázku s výběrem jazyka pomocí Aspose.OCR](/ocr/cs/java/ocr-operations/perform-ocr-language-selection/)
+- [Jak vypočítat OCR pomocí Aspose.OCR pro .NET](/ocr/cs/net/)

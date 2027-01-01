@@ -254,4 +254,4 @@ Prêt pour le prochain défi ? Essayez de remplacer le modèle Aspose par défau
 
 Des questions ou une astuce à partager ? Laissez un commentaire, partagez votre expérience, et continuons à faire vibrer la communauté OCR. Bon codage ! 
 
-![Diagramme montrant comment libérer les ressources OCR après le traitement](image.png)
+

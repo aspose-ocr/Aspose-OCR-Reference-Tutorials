@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-01-02
 description: lijst machine learning-modellen in Python – leer hoe je beschikbare modellen
   kunt controleren, AI-modellen lokaal kunt bekijken en modellen kunt opsommen met
   Python via ai_engine_module.
-draft: false
 keywords:
 - list machine learning models
 - check available models
@@ -167,7 +167,7 @@ Het is minder leesbaar dan de meer‑stappen‑versie, maar toont aan dat **mode
 
 ## Afbeeldingsillustratie
 
-![list machine learning models diagram showing import → query → output flow](image.png "Diagram of the model‑listing process")
+
 
 *Alt‑tekst*: “diagram dat het import‑, query‑ en output‑proces van het opsommen van machine learning‑modellen illustreert”
 

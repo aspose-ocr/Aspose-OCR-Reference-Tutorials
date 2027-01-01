@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-12-03
 description: Erfahren Sie, wie Sie lokale KI‑Modelle auflisten, den Speicherort des
   Modells abrufen und überprüfen, ob die KI‑Engine initialisiert ist – in wenigen
   einfachen Schritten.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -274,5 +274,5 @@ Passen Sie das Skript an Ihre Umgebung an, experimentieren Sie mit zusätzlichen
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Features zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [list cached models – how to view cache folder and show cache directory](/ocr/english/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
-- [how to delete files in Python – clear model cache tutorial](/ocr/english/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)
+- [list cached models – how to view cache folder and show cache directory](/ocr/de/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
+- [how to delete files in Python – clear model cache tutorial](/ocr/de/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)

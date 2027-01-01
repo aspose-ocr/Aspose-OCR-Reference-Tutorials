@@ -183,4 +183,4 @@ Todos esses se baseiam no mesmo padrão central que abordamos: carregar, reconhe
 
 *Pronto para transformar seus arquivos escaneados em PDFs pesquisáveis? Pegue o código, aponte para suas imagens e deixe o Aspose fazer o trabalho pesado. Boa codificação!*
 
-![Exemplo de PDF pesquisável](/images/create-searchable-pdf.png "Ilustração de um PDF pesquisável gerado a partir de uma imagem")
+

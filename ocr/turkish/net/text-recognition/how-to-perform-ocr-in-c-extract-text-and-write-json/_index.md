@@ -38,7 +38,7 @@ Aspose.OCR kütüphanesini kullanacağız çünkü kutudan çıkar çıkmaz semb
 
 Hepsi bu. Bu parçalar elinizdeyse, hazırsınız.
 
-![OCR Nasıl Yapılır örneği](ocr-example.png "C#'ta OCR Nasıl Yapılır")
+
 
 *Görsel alt metni: C# konsol uygulamasının bir PNG işlediğini gösteren OCR nasıl yapılır illüstrasyonu.*
 

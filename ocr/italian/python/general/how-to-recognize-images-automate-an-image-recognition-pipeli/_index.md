@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Come riconoscere rapidamente le immagini con Python. Impara una pipeline
   di riconoscimento delle immagini, l'elaborazione batch e automatizza il riconoscimento
   delle immagini usando l'IA.
-draft: false
 keywords:
 - how to recognize images
 - image recognition pipeline
@@ -41,7 +41,7 @@ In questo tutorial percorreremo un esempio completo e funzionante che mostra **c
 
 > **Prerequisiti:** Python 3.8+, familiarità di base con funzioni e cicli, e una manciata di file immagine (o percorsi) da elaborare. Non sono richieste librerie esterne per l'esempio base, ma indicheremo dove potresti collegare SDK AI reali.
 
-![Diagramma di come riconoscere le immagini in una pipeline di elaborazione batch](pipeline.png "Diagramma di come riconoscere le immagini")
+
 
 ## Passo 1: Batch delle Tue Immagini – Come Batchare le Immagini Efficientemente
 

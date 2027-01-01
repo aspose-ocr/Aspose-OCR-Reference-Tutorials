@@ -109,7 +109,7 @@ class Program
 
 > **Output previsto:** Per ogni `image01.png` troverai un `image01.txt` contenente i caratteri riconosciuti. La console elencherà ogni file man mano che viene scritto.
 
-![Diagramma di come eseguire OCR batch](how-to-batch-ocr-diagram.png "Diagramma che illustra come eseguire OCR batch di immagini PNG usando C#")
+
 
 ---
 

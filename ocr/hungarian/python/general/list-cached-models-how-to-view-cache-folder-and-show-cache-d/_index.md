@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: Tanulja meg, hogyan listázhatja a gyorsítótárazott modelleket, és hogyan
   jelenítheti meg gyorsan a gyorsítótár könyvtárát a gépén. Tartalmaz lépéseket a
   gyorsítótár mappa megtekintéséhez és a helyi AI modell tárolás kezeléséhez.
-draft: false
 keywords:
 - list cached models
 - show cache directory

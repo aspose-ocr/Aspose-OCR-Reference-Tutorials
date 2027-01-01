@@ -177,4 +177,4 @@ Langkah selanjutnya? Coba proses batch PDF, bereksperimen dengan bahasa lain (`O
 
 Ada pertanyaan tentang **Aspose OCR async** atau butuh bantuan menyesuaikan kode untuk kasus spesifik Anda? Tinggalkan komentar di bawah, dan selamat coding! 
 
-![Screenshot of console output showing async OCR completed and text length](/images/async-ocr-output.png "async OCR console result")
+

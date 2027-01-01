@@ -128,7 +128,7 @@ Beim Ausführen des Programms sollte etwa Folgendes ausgegeben werden:
 
 Das ist der Hindi‑Satz „Hello World“, der aus dem Bild extrahiert wurde – ein Beweis dafür, dass Sie **OCR‑Ressourcen erfolgreich heruntergeladen**, die Engine konfiguriert und **Text aus Bild** erkannt haben.
 
-![How to download OCR resources diagram](images/ocr-download-diagram.png "How to download OCR resources")
+
 
 *Bild‑Alt‑Text: How to download OCR resources for offline processing.*
 

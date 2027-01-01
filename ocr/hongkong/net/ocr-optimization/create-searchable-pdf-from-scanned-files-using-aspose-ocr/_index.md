@@ -222,4 +222,4 @@ A: 載入 PDF 後呼叫 `ocrEngine.ExtractText();` 即可取得純文字字串�
 
 如有任何問題或發現巧妙的調整方式，歡迎留言討論。祝開發順利，享受即時可搜尋的 PDF 吧！
 
-![Create searchable PDF flowchart showing OCR engine → language config → PDF save options → searchable PDF output](create-searchable-pdf-flow.png)
+

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Cách thực hiện OCR từng bước và cải thiện độ chính xác của OCR bằng các
   kỹ thuật OCR văn bản thuần. Tìm hiểu quy trình nhanh chóng để trích xuất văn bản
   đáng tin cậy.
-draft: false
 keywords:
 - how to run OCR
 - improve OCR accuracy
@@ -284,6 +284,6 @@ Nếu bạn muốn khám phá các bước tiếp theo, hãy cân nhắc các c�
 
 Các tutorial sau đây liên quan chặt chẽ tới các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã nguồn hoàn chỉnh và giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
-- [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/vi/java/ocr-operations/perform-ocr-language-selection/)
+- [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/vi/java/advanced-ocr-techniques/)
+- [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/vi/net/text-recognition/ocr-detect-areas-mode/)

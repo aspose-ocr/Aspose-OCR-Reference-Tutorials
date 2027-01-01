@@ -244,6 +244,6 @@ Voel je vrij om de code aan te passen aan jouw specifieke SDK of uit te breiden 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [lijst machine learning-modellen met Python – Snelle gids](/ocr/english/python/general/list-machine-learning-models-with-python-quick-guide/)
-- [lijst machine learning-modellen met Python – Snelle gids](/ocr/hungarian/python/general/list-machine-learning-models-with-python-quick-guide/)
-- [lijst machine learning-modellen met Python – Snelle gids](/ocr/spanish/python/general/list-machine-learning-models-with-python-quick-guide/)
+- lijst machine learning-modellen met Python – Snelle gids
+- lijst machine learning-modellen met Python – Snelle gids
+- lijst machine learning-modellen met Python – Snelle gids

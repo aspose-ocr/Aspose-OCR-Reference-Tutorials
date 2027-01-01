@@ -238,4 +238,4 @@ Ahora tienes un sólido **c# ocr tutorial** que muestra cómo **extraer texto im
 
 ---  
 
-![diagrama del tutorial c# ocr](image.png "Diagrama que ilustra el flujo OCR")
+

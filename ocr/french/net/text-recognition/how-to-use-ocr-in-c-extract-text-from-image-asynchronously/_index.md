@@ -199,7 +199,7 @@ Toutes ces extensions reposent toujours sur les étapes essentielles que nous av
 
 ## Résumé visuel
 
-![exemple d’utilisation de l’OCR](/images/ocr-example.png "exemple d’utilisation de l’OCR en C# avec Aspose OCR")
+
 
 *Le diagramme ci‑dessus illustre le flux depuis le chargement d’une image jusqu’à la réception du texte reconnu.*
 

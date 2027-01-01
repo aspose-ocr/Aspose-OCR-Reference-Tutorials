@@ -205,7 +205,7 @@ Hãy thử với những ảnh của bạn, điều chỉnh DPI, và thử nghi�
 
 ---
 
-![Screenshot showing how to OCR Arabic output in console](/images/ocr-arabic-output.png "ví dụ OCR tiếng Ả Rập")
+
 
 *Văn bản thay thế hình ảnh: ví dụ đầu ra OCR tiếng Ả Rập trong console*
 

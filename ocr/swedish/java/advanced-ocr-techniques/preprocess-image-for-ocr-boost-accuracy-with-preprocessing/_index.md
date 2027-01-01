@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Förbehandla bild för OCR för att dramatiskt förbättra OCR‑noggrannheten
   med förbehandling med Aspose OCR Java. Följ en komplett steg‑för‑steg‑guide.
-draft: false
 keywords:
 - preprocess image for OCR
 - improve OCR accuracy with preprocessing
@@ -167,7 +167,7 @@ Om du fortfarande får konstiga tecken, dubbelkolla filterordningen – ibland g
 
 Nedan är ett schematiskt diagram som visar hur bilden flödar genom varje filter. Det kan hjälpa dig att förklara processen för kollegor eller bädda in det i dokumentation.
 
-![förbehandla bild för OCR pipeline diagram](pipeline.png "Diagram som visar AutoDeskew → DenoiseMedian → ContrastStretch steg för förbehandla bild för OCR")
+
 
 *Alt‑text:* *Diagram som illustrerar de tre filtren som appliceras innan igenkänning i förbehandla bild för OCR.*
 
@@ -227,6 +227,6 @@ Spara detta som `PreprocessDemo.java`, lägg till Aspose OCR‑JAR‑filen i din
 
 ## Vad bör du lära dig härnäst?
 
-- [Hur man OCR‑avläser bildtext med språk med Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extrahera text från bild i Java med Aspose.OCR Detect Areas‑läge](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Hur man beräknar snedvridningsvinkel i Java med Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
+- [Hur man OCR‑avläser bildtext med språk med Aspose.OCR](/ocr/sv/java/ocr-operations/perform-ocr-language-selection/)
+- [Extrahera text från bild i Java med Aspose.OCR Detect Areas‑läge](/ocr/sv/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Hur man beräknar snedvridningsvinkel i Java med Aspose.OCR](/ocr/sv/java/ocr-basics/calculate-skew-angle/)

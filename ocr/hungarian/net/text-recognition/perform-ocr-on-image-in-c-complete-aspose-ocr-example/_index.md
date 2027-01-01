@@ -50,7 +50,7 @@ Valaha szükséged volt már **képen OCR végrehajtására** C# konzolalkalmaz�
 
 Ebben az útmutatóban végigvezetünk egy teljes **aspose ocr example** példán, amely betölti a képet, kinyeri a karaktereket, formázza az eredményt szépen formázott JSON‑ként, és végül **save json file c#** a lemezre menti. A végére egy önálló programod lesz, amelyet bármely .NET projektbe beilleszthetsz.
 
-![Kép OCR végrehajtása példa](perform-ocr-on-image.png "Képernyőkép, amely az OCR eredményt mutatja – perform ocr on image")
+
 
 ## Mit fogsz elérni
 
@@ -269,6 +269,6 @@ Próbáld ki, finomítsd a nyelvi beállításokat, és figyeld, hogyan javul az
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépés‑ről‑lépésre magyarázatokkal, hogy segítsenek további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeidben.
 
-- [Hogyan használjuk az Aspose OCR‑t JSON eredményhez képfelismerésben](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Hogyan végezzünk képszöveg-kivonást streamből az Aspose OCR segítségével](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Hogyan használjuk az Aspose OCR‑t JSON eredményhez képfelismerésben](/ocr/hu/net/text-recognition/get-result-as-json/)
+- [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Hogyan végezzünk képszöveg-kivonást streamből az Aspose OCR segítségével](/ocr/hu/net/image-and-drawing-recognition/recognize-image-from-stream/)

@@ -258,6 +258,6 @@ Haben Sie Fragen zum Umgang mit PDFs, mehrseitigen TIFFs oder zur Integration mi
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [ocr-Dokumentmodus – Erkennungsbereiche-Modus in OCR-Bilderkennung](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
-- [Bildtext in C# extrahieren mit Sprachauswahl mittels Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose OCR Tutorial – Optische Zeichenerkennung](/ocr/english/)
+- [ocr-Dokumentmodus – Erkennungsbereiche-Modus in OCR-Bilderkennung](/ocr/de/net/text-recognition/ocr-detect-areas-mode/)
+- [Bildtext in C# extrahieren mit Sprachauswahl mittels Aspose.OCR](/ocr/de/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose OCR Tutorial – Optische Zeichenerkennung](/ocr/de/)

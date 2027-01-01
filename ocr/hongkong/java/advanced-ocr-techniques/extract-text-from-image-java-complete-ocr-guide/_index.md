@@ -201,7 +201,7 @@ public class LanguageOcrExample {
 
 ---
 
-![從影像中提取文字 Java 範例](/images/ocr-sample.png "從影像中提取文字 Java")  
+  
 [從影像中提取文字 Java 範例](/images/ocr-sample.png "從影像中提取文字 Java")
 
 *祝程式開發愉快！若遇到任何問題，歡迎在下方留言。*

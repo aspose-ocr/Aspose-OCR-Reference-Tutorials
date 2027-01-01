@@ -163,7 +163,7 @@ try {
 
 ## Image Illustration
 
-![Diagram showing how the Java app contacts the licensing server to fetch the .lic file and then runs OCR without a watermark – remove evaluation watermark flow](/images/remove-evaluation-watermark-diagram.png)
+
 
 *Alt text:* *Aspose OCR Java के लिए सर्वर‑आधारित लाइसेंस प्राप्ति को दर्शाते हुए मूल्यांकन वॉटरमार्क हटाने की प्रक्रिया का चित्रण।*
 

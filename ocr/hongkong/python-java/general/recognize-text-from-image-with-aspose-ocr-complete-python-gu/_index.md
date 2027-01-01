@@ -247,11 +247,11 @@ ocr_engine.setLanguage(Language.Latin | Language.Cyrillic)
 
 只要有需要數位化的文件，可能性就無限。遇到難辨識的圖像嗎？留下評論，我們一起排除問題。祝開發順利！
 
-![recognize text from image example](/images/ocr_example.png "recognize text from image – Aspose OCR output")
+
 
 ## 接下來該學什麼？
 
 以下教學與本篇內容緊密相關，能進一步深化你對 API 功能的掌握，並探索在實際專案中的其他實作方式。
 
-- [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [recognize text image with Aspose OCR for multiple languages](/ocr/zh-hant/net/ocr-settings/working-with-different-languages/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/zh-hant/net/ocr-settings/set-threshold-value/)

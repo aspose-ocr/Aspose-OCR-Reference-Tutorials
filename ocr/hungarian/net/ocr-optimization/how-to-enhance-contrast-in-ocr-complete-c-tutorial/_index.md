@@ -220,7 +220,7 @@ Minden `OcrEngine` példány független, így több motor indítható külön sz
 
 ## Vizuális összefoglaló
 
-![hogyan növelhető a kontraszt az OCR előfeldolgozásában](/images/ocr-contrast-pipeline.png "Ábra a képfeldolgozó csővezetékről, amely növeli a kontrasztot, eltávolítja a zajt, és előkészíti a képet OCR-hez")
+
 
 *A diagram a nyers bemenettől → deskew → denoise → contrast boost → binarization → OCR folyamatot mutatja.*
 

@@ -161,7 +161,7 @@ Tip profesional: bungkus pemanggilan `set_license` dalam blok `try/except` terpi
 
 ## Ringkasan Visual
 
-![cara mengatur lisensi di Aspose OCR contoh](/images/aspose-ocr-license.png "cara mengatur lisensi di Aspose OCR contoh")
+
 
 *Screenshot menunjukkan skrip mencetak “License OK” setelah aktivasi berhasil.*
 

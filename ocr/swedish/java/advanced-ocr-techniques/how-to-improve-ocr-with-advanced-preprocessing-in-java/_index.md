@@ -194,6 +194,6 @@ Vi har gått igenom hela svaret på **hur man förbättrar OCR** i Java genom at
 
 Har du fler frågor om OCR‑knep eller behöver hjälp med att integrera detta i en större applikation? Lämna en kommentar nedan, och lycka till med kodandet!
 
-![Hur man förbättrar OCR-förbehandling](/images/ocr-preprocess-example.png "hur man förbättrar ocr")
+
 
 ---

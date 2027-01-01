@@ -187,4 +187,4 @@ Teraz môžete **previesť obrázok na PDF**, **rozpoznať text z obrázku** a *
 
 Máte otázky ohľadom okrajových prípadov, licencovania alebo ladenia výkonu? Napíšte komentár nižšie a šťastné kódovanie! 
 
-![Diagram illustrating OCR pipeline – create searchable pdf](/images/ocr-pipeline.png "Diagram vytvářející prohledávatelné PDF")
+

@@ -42,7 +42,7 @@ Ecco il punto: la maggior parte degli sviluppatori ricorre a una libreria sincro
 
 ---
 
-![estrazione testo da immagine workflow](workflow.png){: .align-center alt="flusso di lavoro per estrarre testo da immagine"}
+
 
 ## Estrarre Testo da Immagine – Panoramica Async OCR
 

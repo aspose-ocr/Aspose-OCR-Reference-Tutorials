@@ -182,7 +182,7 @@ JSON 예시는 다음과 같습니다:
 
 아래는 전처리 파이프라인 전후를 비교한 스냅샷입니다. 대비가 크게 상승하고 노이즈가 사라진 것을 확인하세요.
 
-![Preprocess image for OCR – original vs cleaned](/images/ocr_preprocess_example.png){: .align-center alt="OCR 전처리 예시"}
+
 
 *궁금하다면:* `ocrutil.preprocess`를 직접 만든 OpenCV 루틴으로 교체해도 동일한 **preprocess image for OCR** 철학—임계값 설정, 필터링, 그리고 엔진에 전달—을 따르게 됩니다.
 
@@ -214,6 +214,6 @@ Python으로 **preprocess image for OCR**—자동 회전, 이진화, 노이즈 
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 한 관련 주제를 다룹니다. 각 리소스는 완전한 코드 예시와 단계별 설명을 제공해 추가 API 기능을 마스터하고, 프로젝트에 다양한 구현 방식을 적용할 수 있도록 도와줍니다.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/ko/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/ko/net/ocr-optimization/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/ko/net/ocr-settings/set-threshold-value/)

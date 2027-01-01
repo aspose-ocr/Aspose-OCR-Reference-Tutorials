@@ -78,7 +78,7 @@ url: /hi/java/advanced-ocr-techniques/recognize-text-from-images-with-java-paral
 
 यदि आपके पास इनमें से कोई भी नहीं है, तो Oracle या AdoptOpenJDK से नवीनतम JDK प्राप्त करें और एक सरल Maven प्रोजेक्ट सेट अप करें—कुछ भी जटिल नहीं।
 
-![recognize text from images diagram](image.png){alt="छवियों से पाठ पहचानने का आरेख"}
+
 [छवियों से पाठ पहचानने का आरेख](image.png)
 
 ## Aspose OCR लाइब्रेरी परिभाषा

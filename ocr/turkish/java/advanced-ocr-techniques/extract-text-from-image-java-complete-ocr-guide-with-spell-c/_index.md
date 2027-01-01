@@ -105,7 +105,7 @@ Başlamadan önce, şunların olduğundan emin olun:
 
 Hepsi bu. Ekstra çerçeve yok, ağır yerel bağımlılıklar yok.
 
-![Görüntüden metin çıkarma Java örneği](extract-text-from-image-java.png "Görüntüden metin çıkarma Java örneği")
+
 
 Örnek görüntüyü görün: [Görüntüden metin çıkarma Java örneği](extract-text-from-image-java.png "Görüntüden metin çıkarma Java örneği")
 

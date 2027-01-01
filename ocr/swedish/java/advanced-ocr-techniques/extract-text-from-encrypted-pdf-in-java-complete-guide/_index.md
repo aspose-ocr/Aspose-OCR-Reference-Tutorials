@@ -60,7 +60,7 @@ I den här handledningen kommer du att se exakt hur du **konverterar PDF till te
 
 Om du redan har dessa bitar, toppen—låt oss dyka ner.
 
-![extrahera text från krypterad pdf Java exempel](image.png)  
+  
 *Alt text: extrahera text från krypterad pdf Java exempel som visar kodsnutt och utdata*
 
 ## Steg 1: Använd din Aspose OCR‑licens  
@@ -225,6 +225,6 @@ Om du är nyfiken på andra sätt att **konvertera PDF till text i Java**, kolla
 
 ## Vad bör du lära dig härnäst?
 
-- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/sv/java/ocr-operations/)
+- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/sv/java/ocr-basics/)
+- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/sv/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

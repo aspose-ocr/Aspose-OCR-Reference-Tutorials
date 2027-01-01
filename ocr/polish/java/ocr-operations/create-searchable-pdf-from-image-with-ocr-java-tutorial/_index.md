@@ -186,4 +186,4 @@ Teraz możesz **konwertować obraz na PDF**, **rozpoznawać tekst z obrazu** i *
 
 Masz pytania dotyczące przypadków brzegowych, licencjonowania lub optymalizacji wydajności? zostaw komentarz poniżej i powodzenia w kodowaniu! 
 
-![Diagram ilustrujący potok OCR – tworzenie przeszukiwalnego pdf](/images/ocr-pipeline.png "Create searchable PDF diagram")
+

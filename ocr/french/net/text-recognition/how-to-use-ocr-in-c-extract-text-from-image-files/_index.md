@@ -200,4 +200,4 @@ Prêt pour l’étape suivante ? Essayez de convertir une page PDF en image, e
 
 Si vous avez des questions sur la performance, le support des langues ou la gestion des erreurs, n’hésitez pas à laisser un commentaire ci‑dessous. Bon codage, et profitez de la transformation de vos images en texte brut !  
 
-![diagramme d'utilisation de l'OCR](ocr-process.png "Diagramme montrant le flux de travail OCR depuis le chargement de l'image jusqu'à l'extraction du texte")
+

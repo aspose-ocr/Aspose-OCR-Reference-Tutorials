@@ -228,4 +228,4 @@ Probeer het met je eigen documenten, experimenteer met verschillende talen, en k
 - **Post‑OCR‑opschoning** met reguliere expressies om datums, bedragen of ID's te normaliseren.  
 - **Integreren met Azure Cognitive Services** als je cloud‑gebaseerde OCR met extra functies nodig hebt.  
 
-Voel je vrij om een reactie achter te laten als je ergens tegenaan loopt, of deel hoe je deze basisstroom hebt uitgebreid. Veel plezier met coderen!   (Image: ![OCR‑resultaat‑screenshot die geëxtraheerde tekst toont](/images/ocr-result.png){.align-center alt="voorbeeldoutput van hoe OCR te gebruiken"} )
+Voel je vrij om een reactie achter te laten als je ergens tegenaan loopt, of deel hoe je deze basisstroom hebt uitgebreid. Veel plezier met coderen!   (Image:  )

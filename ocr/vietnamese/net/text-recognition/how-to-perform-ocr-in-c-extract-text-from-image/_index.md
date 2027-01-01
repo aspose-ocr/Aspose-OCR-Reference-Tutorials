@@ -244,4 +244,4 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử đổi ngôn ngữ sang ti�
 
 Có câu hỏi hoặc hình ảnh khó chịu không hợp? Để lại bình luận bên dưới, chúng ta cùng giải quyết. Chúc bạn lập trình vui vẻ!  
 
-![how to perform OCR example](images/ocr-example.png "how to perform OCR example")
+

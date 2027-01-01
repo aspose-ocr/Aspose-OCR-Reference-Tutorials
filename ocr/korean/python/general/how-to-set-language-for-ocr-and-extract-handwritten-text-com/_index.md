@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: OCR 엔진에서 언어를 설정하고 이미지에서 손글씨 텍스트를 추출하는 방법 – 이미지에서 텍스트로 변환하는 단계별 튜토리얼.
-draft: false
 keywords:
 - how to set language
 - extract handwritten text
@@ -59,7 +59,7 @@ ocr_engine.recognize_handwritten = True
 
 > **프로 팁:** 여러 언어의 문서를 처리해야 한다면 언어당 별도의 엔진을 인스턴스화하거나 각 호출 전에 `ocr_engine.language` 를 동적으로 전환하세요. 이렇게 하면 사용하지 않는 문자 집합을 로드하는 오버헤드를 피할 수 있습니다.
 
-![OCR 엔진 구성 화면에서 언어 설정 방법을 보여주는 스크린샷](/images/ocr-set-language.png "OCR 엔진에서 언어를 설정하는 방법")
+
 
 *이미지 대체 텍스트: “OCR 엔진 구성 화면에서 언어를 설정하는 방법.”*
 

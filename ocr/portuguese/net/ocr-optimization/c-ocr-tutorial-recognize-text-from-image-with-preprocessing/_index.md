@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-01-09
 description: Tutorial de OCR em C# que mostra como reconhecer texto a partir de imagem
   e pré‑processar a imagem para OCR usando filtros Aspose.OCR – guia passo a passo.
-draft: false
 keywords:
 - c# ocr tutorial
 - recognize text from image
@@ -96,7 +96,7 @@ ocrEngine.Filters.Add(new ContrastBoostFilter { Level = 1.5 });
 Se você incorporar uma imagem, certifique‑se de que o texto alternativo contenha a palavra‑chave principal:
 
 ```markdown
-![c# ocr tutorial preprocessing example](/images/ocr-preprocess.png)
+
 ```
 
 ## Etapa 4: Reconhecer Texto de Imagem – o momento da verdade

@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: 如何快速校正图像倾斜。学习为 OCR 预处理图像、纠正图像旋转，并使用 Python 将扫描件转换为文本。
-draft: false
 keywords:
 - how to deskew image
 - preprocess image for ocr
@@ -50,7 +50,7 @@ url: /zh/python-java/general/how-to-deskew-image-complete-guide-for-ocr-preproce
 
 如果你满足以上条件，下面开始吧。
 
-![如何去倾斜图像示例](deskew_before_after.png){alt="如何去倾斜图像 – 校正前后对比"}
+
 
 ## 步骤 1：设置 OCR 引擎 – 使用 Python 去倾斜图像
 
@@ -213,6 +213,6 @@ show_comparison(raw_image, preprocessed)
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在项目中进一步扩展 API 功能并探索替代实现方式，每篇都提供完整可运行的代码示例和逐步解释。
 
-- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/zh/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/zh/net/image-and-drawing-recognition/perform-ocr-on-image/)

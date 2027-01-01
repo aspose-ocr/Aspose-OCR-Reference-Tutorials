@@ -59,7 +59,7 @@ In deze tutorial lopen we je stap voor stap alles door wat je nodig hebt om **pe
 
 Ervaring met `aocr` is niet vereist; alleen een werkende Python 3‑installatie en een afbeelding die je wilt lezen. Laten we beginnen.
 
-![voorbeeld van afbeelding laden voor OCR](assets/load-image-ocr.png "Illustratie van het laden van een afbeelding voor OCR in Python")
+
 
 ## Vereisten
 
@@ -238,6 +238,6 @@ Veel plezier met coderen, en moge je OCR‑pipelines altijd foutloos zijn!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Tekst Extracten uit Afbeelding met Aspose OCR – Stapsgewijze Gids](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Hoe een Afbeelding OCR‑en – OCR op Afbeelding Uitvoeren in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [Tekst Extracten uit Afbeelding – OCR‑optimalisatie met Aspose.OCR voor .NET](/ocr/english/net/ocr-optimization/)
+- [Tekst Extracten uit Afbeelding met Aspose OCR – Stapsgewijze Gids](/ocr/nl/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Hoe een Afbeelding OCR‑en – OCR op Afbeelding Uitvoeren in OCR Image Recognition](/ocr/nl/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Tekst Extracten uit Afbeelding – OCR‑optimalisatie met Aspose.OCR voor .NET](/ocr/nl/net/ocr-optimization/)

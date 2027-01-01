@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-15
 description: Korrigiere KI‑generierten Text sofort, indem du Rechtschreibprüfung in
   Python anwendest. Lerne einen wiederverwendbaren Nachbearbeiter kennen, der LLM‑Ausgaben
   bereinigt.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -221,4 +221,4 @@ Fühlen Sie sich frei, mit den optionalen Einstellungen zu experimentieren und I
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Bildtext mit Sprache mittels Aspose.OCR OCR‑verarbeitet](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Wie man Bildtext mit Sprache mittels Aspose.OCR OCR‑verarbeitet](/ocr/de/java/ocr-operations/perform-ocr-language-selection/)

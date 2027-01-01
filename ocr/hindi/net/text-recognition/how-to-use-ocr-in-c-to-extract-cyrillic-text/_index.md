@@ -171,6 +171,6 @@ class Program
 
 निम्नलिखित ट्यूटोरियल्स उन संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में निपुण बनने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर करने में मदद करती हैं।
 
-- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [How to Extract OCR Text in C# – Complete Step‑by‑Step Guide](/ocr/english/net/text-recognition/how-to-extract-ocr-text-in-c-complete-step-by-step-guide/)
-- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
+- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/hi/net/ocr-optimization/preprocessing-filters-for-image/)
+- [How to Extract OCR Text in C# – Complete Step‑by‑Step Guide](/ocr/hi/net/text-recognition/how-to-extract-ocr-text-in-c-complete-step-by-step-guide/)
+- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/hi/net/text-recognition/get-result-as-json/)

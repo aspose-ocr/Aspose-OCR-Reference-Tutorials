@@ -46,7 +46,7 @@ dotnet add package Aspose.OCR
 
 Temel hazırlıklar tamam, şimdi koda dalalım.
 
-![JPG'den metin tanıma örneği](/images/recognize-text-from-jpg.png "JPG dosyasından metin tanıdıktan sonra C# konsol çıktısını gösteren ekran görüntüsü")
+
 
 ## Adım 1 – Deneme Modunu Etkinleştirin (veya Lisansınızı Uygulayın)
 

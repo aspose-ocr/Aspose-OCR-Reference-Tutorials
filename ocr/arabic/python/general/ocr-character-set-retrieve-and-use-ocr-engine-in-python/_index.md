@@ -154,7 +154,7 @@ def plot_character_grid(chars, title="OCR Character Set"):
 plot_character_grid(latin_chars, title="Latin OCR Character Set")
 ```
 
-> **Image alt text:** ![مخطط مجموعة أحرف OCR](ocr_character_set.png){alt="نظرة عامة على مجموعة أحرف OCR"}
+> **Image alt text:** 
 
 المخطط ليس ضروريًا للحل الأساسي، لكنه يوضح كيف يمكنك **use OCR engine** للبيانات الوصفية بعيدًا عن الطباعة العادية.
 
@@ -227,6 +227,6 @@ def plot_character_grid(chars, title="OCR Character Set"):
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
-- [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Aspose OCR Tutorial – Optical Character Recognition](/ocr/ar/)
+- [OCR Post Processing – Get Character Choices](/ocr/ar/net/text-recognition/get-choices-for-recognized-characters/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/ar/net/ocr-settings/set-threshold-value/)

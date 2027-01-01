@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Jak nastavit jazyk v OCR enginu a extrahovat ručně psaný text z obrázků
   – krok za krokem tutoriál pro převod obrázku na text.
-draft: false
 keywords:
 - how to set language
 - extract handwritten text
@@ -60,7 +60,7 @@ ocr_engine.recognize_handwritten = True
 
 > **Tip:** Pokud zpracováváte dokumenty v několika jazycích, vytvořte samostatný engine pro každý jazyk nebo dynamicky přepínejte `ocr_engine.language` před každým voláním. Tím se vyhnete režii načítání nepoužívaných sad znaků.
 
-![Snímek obrazovky konfigurace OCR enginu ukazující, jak nastavit jazyk](/images/ocr-set-language.png "Jak nastavit jazyk na OCR engine")
+
 
 *Text obrázku: “Jak nastavit jazyk na konfigurační obrazovce OCR enginu.”*
 

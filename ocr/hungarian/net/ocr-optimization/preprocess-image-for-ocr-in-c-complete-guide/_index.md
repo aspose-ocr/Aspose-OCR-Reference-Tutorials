@@ -126,7 +126,7 @@ class PreprocessDemo
 
 Egy szűrő hozzáadása már egy dolog; a hatás látása már egy másik. Az alábbi egyszerű elő‑ és utó‑illusztráció (cseréld ki a saját képernyőképeidre a tesztelés során).
 
-![Az OCR előfeldolgozási képpipeline diagramja](image.png){alt="Az OCR előfeldolgozási képpipeline diagramja"}
+
 
 A bal oldal a nyers, zajos beolvasást mutatja, míg a jobb oldal ugyanazt a képet jeleníti meg a **enhance image contrast**, **remove noise from scanned image** és a deskew után. Vedd észre, hogy a karakterek élesek és elkülönülnek — pontosan ezre van szüksége az OCR motorának.
 
@@ -170,6 +170,6 @@ Van egy nehéz képed, ami még mindig nem működik? Írj egy megjegyzést, és
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan használjuk az AspOCR‑t: Kép OCR szűrők előfeldolgozása .NET‑hez](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Szöveg kinyerése képből – OCR optimalizálás Aspose.OCR-rel .NET‑hez](/ocr/english/net/ocr-optimization/)
-- [Hogyan nyerjünk ki szöveget képből az Aspose.OCR .NET‑el](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Hogyan használjuk az AspOCR‑t: Kép OCR szűrők előfeldolgozása .NET‑hez](/ocr/hu/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Szöveg kinyerése képből – OCR optimalizálás Aspose.OCR-rel .NET‑hez](/ocr/hu/net/ocr-optimization/)
+- [Hogyan nyerjünk ki szöveget képből az Aspose.OCR .NET‑el](/ocr/hu/net/text-recognition/get-recognition-result/)

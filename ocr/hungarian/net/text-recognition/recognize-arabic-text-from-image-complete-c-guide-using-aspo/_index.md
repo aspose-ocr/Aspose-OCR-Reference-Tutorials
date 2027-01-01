@@ -290,6 +290,6 @@ Boldog kódolást!
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [szöveg felismerése képről több nyelvhez az Aspose OCR-rel](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Hogyan nyerjünk ki szöveget képről az Aspose.OCR .NET‑hez használva](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [szöveg felismerése képről több nyelvhez az Aspose OCR-rel](/ocr/hu/net/ocr-settings/working-with-different-languages/)
+- [Hogyan nyerjünk ki szöveget képről az Aspose.OCR .NET‑hez használva](/ocr/hu/net/text-recognition/get-recognition-result/)

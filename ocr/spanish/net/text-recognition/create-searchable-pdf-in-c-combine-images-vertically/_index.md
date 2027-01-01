@@ -121,7 +121,7 @@ La mayoría de los documentos escaneados son PDFs de varias páginas, por lo que
 
 El archivo resultante (`combined_searchable.pdf`) contiene texto seleccionable y buscable debajo de cada imagen de página—exactamente lo que necesitas para **create searchable PDF** a partir de fuentes escaneadas.
 
-![Ejemplo de crear PDF buscable](/images/create-searchable-pdf.png "ejemplo de crear pdf buscable")
+
 
 *Texto alternativo de la imagen: ejemplo de crear pdf buscable que muestra un PDF combinado con texto buscable.*
 

@@ -43,7 +43,7 @@ url: /ru/net/ocr-optimization/how-to-use-ocr-in-c-extract-text-from-images-with-
 
 > **Требования:** .NET 6+ (или .NET Framework 4.7.2) и совместимый GPU. Если у вас нет GPU, код автоматически переключится в режим CPU.
 
-![Как использовать OCR с ускорением GPU в C#](ocr-gpu.png "пример использования OCR с показом использования GPU")
+
 
 *Image alt text: как использовать OCR иллюстрация с ускорением GPU*
 

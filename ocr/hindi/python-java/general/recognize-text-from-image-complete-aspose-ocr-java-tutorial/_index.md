@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Aspose OCR के साथ छवि से टेक्स्ट को पहचानना और JPEG से टेक्स्ट निकालना
   सीखें। OCR की सटीकता सुधारने और OCR के लिए छवि लोड करने के लिए चरण‑दर‑चरण गाइड।
-draft: false
 keywords:
 - recognize text from image
 - extract text from jpeg
@@ -37,7 +37,7 @@ url: /hi/python-java/general/recognize-text-from-image-complete-aspose-ocr-java-
 
 कोई अतिरिक्त नेटिव लाइब्रेरी नहीं, कोई क्लाउड कुंजी नहीं—सिर्फ शुद्ध Java।
 
-![Aspose OCR का उपयोग करके छवि से टेक्स्ट पहचानें](image.png)
+
 
 *Alt text: Aspose OCR का उपयोग करके छवि से टेक्स्ट पहचानें*
 

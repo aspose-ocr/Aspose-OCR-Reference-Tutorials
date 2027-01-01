@@ -213,6 +213,6 @@ The quick brown fox jumps over the lazy dog.
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 동작 코드를 제공하여 추가 API 기능을 숙달하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Java에서 OCR 사용 방법 – 맞춤법 교정으로 이미지에서 텍스트 추출](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-image-with-spell-co/)
-- [Aspose OCR을 사용한 Java 이미지 텍스트 변환 – 전체 가이드](/ocr/english/java/ocr-operations/convert-image-to-text-in-java-using-aspose-ocr-full-guide/)
-- [Java에서 OCR을 위한 GPU 활성화 방법 – 이미지에서 텍스트 추출](/ocr/english/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
+- [Java에서 OCR 사용 방법 – 맞춤법 교정으로 이미지에서 텍스트 추출](/ocr/ko/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-image-with-spell-co/)
+- [Aspose OCR을 사용한 Java 이미지 텍스트 변환 – 전체 가이드](/ocr/ko/java/ocr-operations/convert-image-to-text-in-java-using-aspose-ocr-full-guide/)
+- [Java에서 OCR을 위한 GPU 활성화 방법 – 이미지에서 텍스트 추출](/ocr/ko/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)

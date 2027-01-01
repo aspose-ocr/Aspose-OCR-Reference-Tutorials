@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: معالجة الصورة مسبقًا للتعرف الضوئي على الأحرف (OCR) واستخراج النص من
   المستند الممسوح باستخدام بايثون. دليل خطوة بخطوة مع الشيفرة الكاملة.
-draft: false
 keywords:
 - preprocess image for OCR
 - recognize text from scanned document
@@ -253,5 +253,5 @@ Happy coding, and may your OCR always be crisp!
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك الخاصة.
 
-- [استخراج النص من الصورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/english/net/ocr-optimization/)
-- [كيفية استخدام AspOCR: مرشحات معالجة الصورة لـ OCR في .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [استخراج النص من الصورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/ar/net/ocr-optimization/)
+- [كيفية استخدام AspOCR: مرشحات معالجة الصورة لـ OCR في .NET](/ocr/ar/net/ocr-optimization/preprocessing-filters-for-image/)

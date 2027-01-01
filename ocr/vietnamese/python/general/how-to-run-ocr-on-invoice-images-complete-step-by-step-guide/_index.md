@@ -242,4 +242,4 @@ Bước tiếp theo? Hãy thử mở rộng pipeline để **trích xuất các 
 
 Chúc lập trình vui vẻ, và hy vọng kết quả OCR của bạn luôn rõ ràng như pha lê!
 
-![cách chạy OCR trên hình ảnh hoá đơn](ocr_invoice_example.png "cách chạy OCR trên hoá đơn")
+

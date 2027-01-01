@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Python 批量 OCR 教程，展示如何使用 Tesseract 和 pathlib 对 PNG 图像文件夹进行多线程 OCR。学习在
   Python 中快速批量图像 OCR。
-draft: false
 keywords:
 - python batch ocr tutorial
 - multithreaded OCR in Python
@@ -227,7 +227,7 @@ Output folder set to YOUR_DIRECTORY/ocr_results
 
 有问题吗？欢迎在下方留言，祝编码愉快！
 
-![python batch ocr tutorial 处理多个 PNG 文件并行的工作流图](/images/python-batch-ocr-workflow.png){.center width=600 alt="python batch ocr tutorial 工作流"}
+
 
 ---
 
@@ -235,6 +235,6 @@ Output folder set to YOUR_DIRECTORY/ocr_results
 
 以下教程涵盖与本指南紧密相关的主题，基于本教程展示的技术。每个资源都包含完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能并在自己的项目中探索替代实现方式。
 
-- [Aspose OCR 教程 – 光学字符识别](/ocr/english/)
-- [如何在 Aspose.OCR for .NET 中使用列表批量 OCR 图像](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [使用 Aspose.OCR 提取图像文本（C#）并选择语言](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose OCR 教程 – 光学字符识别](/ocr/zh/)
+- [如何在 Aspose.OCR for .NET 中使用列表批量 OCR 图像](/ocr/zh/net/ocr-configuration/ocr-operation-with-list/)
+- [使用 Aspose.OCR 提取图像文本（C#）并选择语言](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)

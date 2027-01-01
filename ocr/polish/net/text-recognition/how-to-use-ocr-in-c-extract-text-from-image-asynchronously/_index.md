@@ -197,7 +197,7 @@ Wszystkie te rozszerzenia wciąż opierają się na podstawowych krokach, które
 
 ## Podsumowanie wizualne
 
-![how to use OCR example](/images/ocr-example.png "how to use OCR in C# with Aspose OCR")
+
 
 *Diagram powyżej ilustruje przepływ od załadowania obrazu do otrzymania rozpoznanego tekstu.*
 

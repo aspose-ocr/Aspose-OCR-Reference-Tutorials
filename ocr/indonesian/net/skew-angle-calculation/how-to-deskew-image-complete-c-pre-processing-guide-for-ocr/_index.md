@@ -134,7 +134,7 @@ Thank you for your business!
 
 Jika output terlihat berantakan, periksa kembali gambar asli—blur berlebih atau kegelapan ekstrem mungkin memerlukan pra‑pemrosesan tambahan (mis., SharpenFilter).
 
-![contoh cara mengoreksi kemiringan gambar](images/deskewed_example.png "cara mengoreksi kemiringan gambar – sebelum dan sesudah pemrosesan")
+
 
 *Gambar di atas menunjukkan pemindaian miring asli di sebelah kiri dan versi yang telah dikoreksi, dibersihkan noise, dan berkontras tinggi di sebelah kanan.*
 

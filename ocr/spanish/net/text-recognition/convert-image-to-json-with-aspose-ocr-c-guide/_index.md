@@ -256,7 +256,7 @@ Así tendrás un archivo persistente que puedes enviar a otros servicios.
 
 ## Resumen Visual
 
-![convert image to json example](convert-image-to-json.png "convert image to json example")
+
 
 *La captura muestra la salida de consola del payload JSON después de ejecutar la demostración.*
 

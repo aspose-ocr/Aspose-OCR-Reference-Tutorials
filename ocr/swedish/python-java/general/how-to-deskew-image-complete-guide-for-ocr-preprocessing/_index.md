@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Hur man räta upp en bild snabbt. Lär dig förbehandla bilden för OCR,
   korrigera bildrotation och konvertera skanningen till text med Python.
-draft: false
 keywords:
 - how to deskew image
 - preprocess image for ocr
@@ -52,7 +52,7 @@ När du är klar med guiden kan du:
 
 Om du har detta, låt oss dyka ner.
 
-![exempel på hur man deskewar bild](deskew_before_after.png){alt="hur man deskewar bild – före och efter korrigering"}
+
 
 ## Steg 1: Ställ in OCR-motorn – Hur man deskewar bild med Python
 
@@ -215,6 +215,6 @@ Känn dig fri att lämna en kommentar om du stöter på problem, eller dela dina
 
 De följande handledningarna täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man använder AspOCR: Förbehandla bild‑OCR‑filter för .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Hur man OCR‑ar bild – Utför OCR på bild i OCR‑bildigenkänning](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Hur man använder AspOCR: Förbehandla bild‑OCR‑filter för .NET](/ocr/sv/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/sv/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Hur man OCR‑ar bild – Utför OCR på bild i OCR‑bildigenkänning](/ocr/sv/net/image-and-drawing-recognition/perform-ocr-on-image/)

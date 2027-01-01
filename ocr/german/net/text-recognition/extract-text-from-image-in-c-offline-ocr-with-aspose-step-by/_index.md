@@ -220,7 +220,7 @@ All diese Erweiterungen bauen auf dem gleichen Kernmuster auf, das wir gerade be
 
 Unten sehen Sie ein einfaches Flussdiagramm, das die Offline‑OCR‑Pipeline zusammenfasst.  
 
-![Extract text from image flow diagram showing download → configure → load image → recognize → output](/images/ocr-flow.png)
+
 
 *Bild‑Alt‑Text:* *Diagramm zum Extrahieren von Text aus einem Bild – Offline‑OCR‑Pipeline‑Illustration.*
 

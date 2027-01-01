@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Hogyan végezz kötegelt OCR-t a dokumentumaidon és nyerj ki szöveget a
   beolvasott képekből Pythonban. Tanulj meg lépésről‑lépésre kötegelt feldolgozást
   az OcrEngine segítségével JSON kimenethez.
-draft: false
 keywords:
 - how to batch OCR
 - extract text from scans

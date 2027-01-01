@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: Как быстро удалять файлы в Python и очищать кэш модели. Узнайте, как
   перечислять файлы в директории с помощью Python, фильтровать их по расширению и
   безопасно удалять файлы в Python.
-draft: false
 keywords:
 - how to delete files
 - clear model cache

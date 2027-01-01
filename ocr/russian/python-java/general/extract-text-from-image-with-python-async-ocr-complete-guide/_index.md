@@ -44,7 +44,7 @@ url: /ru/python-java/general/extract-text-from-image-with-python-async-ocr-compl
 
 ---
 
-![рабочий процесс извлечения текста из изображения](workflow.png){: .align-center alt="рабочий процесс извлечения текста из изображения"}
+
 
 ## Извлечение текста из изображения – Обзор Async OCR
 

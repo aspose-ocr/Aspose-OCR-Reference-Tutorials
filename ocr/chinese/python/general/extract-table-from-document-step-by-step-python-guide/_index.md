@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-01-02
 description: 使用 Python 从文档中提取表格。学习如何从 PDF 中读取表格并使用简洁、可复用的方案遍历表格行。
-draft: false
 keywords:
 - extract table from document
 - how to read tables from pdf

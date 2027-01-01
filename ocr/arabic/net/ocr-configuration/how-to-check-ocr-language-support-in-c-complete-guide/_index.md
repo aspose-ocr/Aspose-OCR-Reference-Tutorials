@@ -96,7 +96,7 @@ url: /ar/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-g
 
 لا حاجة إلى وثائق خارجية—فقط انسخ‑الصق الشيفرة وبعض النصائح العملية.
 
-![How to check OCR language support diagram](image.png "Diagram showing how to check OCR language support in a C# console app")
+
 [How to check OCR language support diagram](image.png "Diagram showing how to check OCR language support in a C# console app")
 
 ## إجابات سريعة

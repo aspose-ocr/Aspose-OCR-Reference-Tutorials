@@ -196,7 +196,7 @@ A: Да. Используйте `ai_processor.set_custom_dictionary(["Invoice", 
 
 ---
 
-![Пример извлечения текста из изображения](extract_text_image.png "Извлечение текста из изображения с помощью Aspose OCR")
+
 
 ---
 

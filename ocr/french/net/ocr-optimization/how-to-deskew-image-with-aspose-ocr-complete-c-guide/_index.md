@@ -204,4 +204,4 @@ Prêt pour le prochain défi ? Essayez d’enchaîner plusieurs images pour cr
 
 Des questions sur un type de fichier spécifique ou besoin d’aide pour ajuster la valeur `ContrastBoost` ? Laissez un commentaire ci‑dessous ou rendez‑vous sur les forums Aspose. Bon codage, et que votre OCR soit toujours parfait !
 
-![Diagramme montrant l'image originale inclinée à gauche et le résultat redressé et nettoyé à droite](deskew-diagram.png "Diagramme montrant l'image originale inclinée et le résultat redressé – exemple de comment redresser une image")
+

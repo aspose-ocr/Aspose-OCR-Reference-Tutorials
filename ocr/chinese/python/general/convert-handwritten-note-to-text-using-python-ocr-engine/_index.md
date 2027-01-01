@@ -204,7 +204,7 @@ for file, txt in batch_results.items():
 
 如果想在原图上看到 OCR 输出的叠加效果，许多库提供 `draw_boxes` 实用函数。下面是占位图像标签——请将 `handwritten_ocr_result.png` 替换为你生成的截图。
 
-![手写 OCR 结果显示识别单词的边界框 – 将手写笔记转换为文本](/images/handwritten_ocr_result.png)
+
 
 ## 常见问答
 
@@ -247,6 +247,6 @@ for file, txt in batch_results.items():
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在项目中进一步扩展 API 功能并尝试替代实现方式，每篇都提供完整可运行的代码示例和逐步解释。
 
-- [使用 Aspose OCR 提取图像文本 – 步骤指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [将图像转换为文本 – 从 URL 执行 OCR](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [使用 Aspose.OCR 按语言 OCR 图像文本](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [使用 Aspose OCR 提取图像文本 – 步骤指南](/ocr/zh/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [将图像转换为文本 – 从 URL 执行 OCR](/ocr/zh/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [使用 Aspose.OCR 按语言 OCR 图像文本](/ocr/zh/java/ocr-operations/perform-ocr-language-selection/)

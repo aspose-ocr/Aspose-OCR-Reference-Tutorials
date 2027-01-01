@@ -80,7 +80,7 @@ Bu rehberin sonunda, herhangi bir görüntü‑tabanlı metin çıkarma iş akı
 
 Eğer bunlardan birini eksikse, Oracle ya da AdoptOpenJDK'den en yeni JDK'yı indirin ve basit bir Maven projesi kurun—karmaşık bir şey gerekmez.
 
-![görüntülerden metin tanıma diyagramı](image.png){alt="görüntülerden metin tanıma diyagramı"}
+
 [görüntülerden metin tanıma diyagramı](image.png)
 
 ## Aspose OCR kütüphanesi tanımı

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Töltse be az OCR licencet azonnal, és tanulja meg, hogyan alkalmazza
   a frissített licencet vagy állítsa be a licencfájlt Python‑alkalmazásában. Gyors,
   megbízható OCR beállítás.
-draft: false
 keywords:
 - load OCR license
 - apply updated license
@@ -198,6 +198,6 @@ Boldog kódolást, és legyen az OCR‑d mindig licencelt!
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan állíts be Aspose OCR licencet és ellenőrizd Java-ban](/ocr/english/java/ocr-basics/set-license/)
-- [Hogyan OCR-elj képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Hogyan nyerj ki szöveget TIFF-ből Aspose.OCR Java-hoz](/ocr/english/java/ocr-operations/recognize-tiff/)
+- [Hogyan állíts be Aspose OCR licencet és ellenőrizd Java-ban](/ocr/hu/java/ocr-basics/set-license/)
+- [Hogyan OCR-elj képszöveget nyelvvel az Aspose.OCR használatával](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)
+- [Hogyan nyerj ki szöveget TIFF-ből Aspose.OCR Java-hoz](/ocr/hu/java/ocr-operations/recognize-tiff/)

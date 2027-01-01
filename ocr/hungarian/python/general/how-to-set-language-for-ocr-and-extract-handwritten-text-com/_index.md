@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Hogyan állítsuk be a nyelvet egy OCR motorban, és hogyan nyerjünk ki
   kézírásos szöveget képekből – lépésről lépésre útmutató a kép szöveggé konvertálásához.
-draft: false
 keywords:
 - how to set language
 - extract handwritten text
@@ -61,7 +61,7 @@ ocr_engine.recognize_handwritten = True
 
 > **Pro tipp:** Ha több nyelven dolgozol, hozz létre külön motor példányt nyelvenként, vagy dinamikusan állítsd át a `ocr_engine.language`‑t minden hívás előtt. Ez elkerüli a nem használt karakterkészletek betöltésének többletterhelését.
 
-![OCR motor konfigurációjának képernyőképe, amely megmutatja, hogyan állítsuk be a nyelvet](/images/ocr-set-language.png "Hogyan állítsuk be a nyelvet az OCR motoron")
+
 
 *Kép alternatív szövege: „Hogyan állítsuk be a nyelvet az OCR motor konfigurációs képernyőjén.”*
 

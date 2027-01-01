@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Hướng dẫn OCR bằng Python cho thấy cách nhận dạng văn bản trong hình
   ảnh, thực hiện OCR độ phân giải cao và trích xuất văn bản tiếng Tây Ban Nha bằng
   OCR tăng tốc GPU.
-draft: false
 keywords:
 - python ocr tutorial
 - recognize image text
@@ -285,5 +285,5 @@ print(final_text)
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách OCR Văn Bản Ảnh Với Ngôn Ngữ Sử Dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Cách Nhận Dạng Các Hình Chữ Nhật Trang Để Nhận Diện Văn Bản OCR Trong Aspose.OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Cách OCR Văn Bản Ảnh Với Ngôn Ngữ Sử Dụng Aspose.OCR](/ocr/vi/java/ocr-operations/perform-ocr-language-selection/)
+- [Cách Nhận Dạng Các Hình Chữ Nhật Trang Để Nhận Diện Văn Bản OCR Trong Aspose.OCR](/ocr/vi/net/ocr-optimization/prepare-rectangles/)

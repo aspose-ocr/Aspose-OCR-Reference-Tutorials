@@ -168,7 +168,7 @@ except ocr.OcrError as e:
 
 Poniżej zrzut ekranu przykładowej faktury użytej w demonstracji. Zauważ niewielkie nachylenie – dokładnie to, co naprawia `auto_skew`.
 
-![jak wykonać OCR na fakturze](/images/ocr-example.png)
+
 
 *Tekst alternatywny:* jak wykonać OCR na obrazie faktury pokazując automatyczną korekcję pochylenia.
 

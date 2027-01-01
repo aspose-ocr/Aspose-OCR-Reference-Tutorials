@@ -105,7 +105,7 @@ Aspose는 이 단계를 매우 간단하게 만들어 줍니다: `recognizeToPdf
 
 프로그램을 실행한 뒤 `french_invoice_searchable.pdf`를 열어 보세요. 청구서에 포함된 단어(예: “Total”)를 검색해 보세요. 하이라이트가 정확한 위치에 나타난다면 **create searchable pdf**에 성공한 것입니다.  
 
-![Create searchable PDF 예시](example.png)<!-- alt text includes primary keyword -->
+<!-- alt text includes primary keyword -->
 
 ### 예상 출력
 

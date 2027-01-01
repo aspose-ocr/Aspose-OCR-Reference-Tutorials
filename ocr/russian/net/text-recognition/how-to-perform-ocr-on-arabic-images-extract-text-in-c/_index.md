@@ -40,7 +40,7 @@ url: /ru/net/text-recognition/how-to-perform-ocr-on-arabic-images-extract-text-i
 
 Вот и всё. Никаких тяжёлых SDK, без облачных ключей, только несколько строк C#.
 
-![как выполнять OCR на арабском знаке](/images/arabic_sign.jpg)
+
 
 *Текст альтернативы изображения: как выполнять OCR на арабском знаке*
 

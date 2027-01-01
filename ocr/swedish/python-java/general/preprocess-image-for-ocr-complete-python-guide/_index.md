@@ -261,7 +261,7 @@ def batch_extract(folder: str):
 
 ## Visuell sammanfattning
 
-![exempel på förbehandling av bild för OCR](/images/ocr_preprocess_example.png "Diagram som visar pipeline för förbehandling av bild för OCR: deskew → binarize → denoise → OCR engine")
+
 
 *Diagrammet illustrerar varje steg i **preprocess image for OCR**‑arbetsflödet, från råskanning till slutligt textutdata.*
 
@@ -279,6 +279,6 @@ Lycka till med kodandet, och må dina OCR‑resultat alltid vara kristallklara!
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Extrahera text från bild med Aspose OCR – steg‑för‑steg‑guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Beräkna snedvinkel för OCR‑bildförbehandling](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
-- [Hur man ställer in tröskelvärde i OCR‑bildigenkänning](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Extrahera text från bild med Aspose OCR – steg‑för‑steg‑guide](/ocr/sv/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Beräkna snedvinkel för OCR‑bildförbehandling](/ocr/sv/net/skew-angle-calculation/calculate-skew-angle/)
+- [Hur man ställer in tröskelvärde i OCR‑bildigenkänning](/ocr/sv/net/ocr-settings/set-threshold-value/)

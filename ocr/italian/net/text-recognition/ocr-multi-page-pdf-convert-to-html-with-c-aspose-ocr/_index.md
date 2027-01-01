@@ -203,7 +203,7 @@ Ora qualsiasi client può inviare un PDF con POST e ricevere un array di stringh
 
 Di seguito è riportato uno schema del flusso (la keyword principale appare nel testo alternativo per SEO):
 
-![diagramma di flusso di conversione ocr multi page pdf](/images/ocr-multi-page-pdf-flow.png "diagramma di flusso di conversione ocr multi page pdf")
+
 
 *Il diagramma mostra: Carica PDF → Imposta output HTML → Recognize → Salva HTML per pagina.*
 

@@ -216,7 +216,7 @@ ocrEngine.LoadImage("temp.png");
 
 ## 視覺總結
 
-![如何提升 OCR 前處理的對比度](/images/ocr-contrast-pipeline.png "說明提升對比度、去除雜訊並為 OCR 準備影像的影像處理流程圖")
+
 
 *此圖示顯示從原始輸入 → 去除傾斜 → 去雜訊 → 提升對比度 → 二值化 → OCR 的流程。*
 

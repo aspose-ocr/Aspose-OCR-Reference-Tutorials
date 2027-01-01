@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: دورة تعليمية في Python للتعرف الضوئي على الأحرف توضح كيفية التعرف على
   نص الصورة، وإجراء OCR عالي الدقة واستخراج النص الإسباني باستخدام OCR المعجل بوحدة
   معالجة الرسومات.
-draft: false
 keywords:
 - python ocr tutorial
 - recognize image text
@@ -286,5 +286,5 @@ print(final_text)
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [كيفية التعرف على نص الصورة باستخدام اللغة مع Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [كيفية التعرف على مستطيلات الصفحة لتعرف نص OCR في Aspose.OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [كيفية التعرف على نص الصورة باستخدام اللغة مع Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-language-selection/)
+- [كيفية التعرف على مستطيلات الصفحة لتعرف نص OCR في Aspose.OCR](/ocr/ar/net/ocr-optimization/prepare-rectangles/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-12-03
 description: Leer hoe je lokale AI-modellen kunt opsommen, het opslagpad van het model
   kunt ophalen en kunt verifiëren dat de AI-engine is geïnitialiseerd in een paar
   eenvoudige stappen.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -274,5 +274,5 @@ Voel je vrij het script aan te passen aan jouw omgeving, extra SDK‑functies te
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑features onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [lijst gecachte modellen – hoe cache‑map bekijken en cache‑directory tonen](/ocr/english/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
-- [hoe bestanden verwijderen in Python – tutorial cache‑model wissen](/ocr/english/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)
+- [lijst gecachte modellen – hoe cache‑map bekijken en cache‑directory tonen](/ocr/nl/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
+- [hoe bestanden verwijderen in Python – tutorial cache‑model wissen](/ocr/nl/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)

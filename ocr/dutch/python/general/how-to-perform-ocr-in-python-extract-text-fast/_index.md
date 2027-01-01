@@ -169,7 +169,7 @@ except ocr.OcrError as e:
 
 Hieronder zie je een screenshot van de voorbeeldfactuur die we in de demo hebben gebruikt. Let op de lichte kanteling – precies wat `auto_skew` corrigeert.
 
-![how to perform OCR on an invoice](/images/ocr-example.png)
+
 
 *Alt text:* how to perform OCR on an invoice image showing automatic skew correction.
 

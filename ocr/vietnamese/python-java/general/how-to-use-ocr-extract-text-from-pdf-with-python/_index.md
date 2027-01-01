@@ -217,6 +217,6 @@ Tiếp theo là gì? Hãy thử đưa văn bản đã trích xuất vào một p
 
 Chúc lập trình vui vẻ, và chúc các PDF của bạn luôn có thể tìm kiếm được! 
 
-![ví dụ cách sử dụng OCR](/images/ocr_workflow.png "cách sử dụng OCR")
+
 
 ---

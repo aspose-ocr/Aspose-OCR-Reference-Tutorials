@@ -41,7 +41,7 @@ Hepsi bu—ağır çerçeveler yok, hızlandırmak istemediğiniz sürece GPU‑
 
 Şimdi, gerçek uygulamaya dalalım.
 
-![download huggingface model python workflow](image.png "download huggingface model python diagram")
+
 
 ## Adım 1: OCR Motorunu Kurun ve Bir Dil Seçin  
 *(Burada **extract text from image python** işlemine başlıyoruz.)*

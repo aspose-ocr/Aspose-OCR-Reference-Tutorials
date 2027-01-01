@@ -220,4 +220,4 @@ A: Ναι—απλώς πακετάρετε το JAR με τη βιβλιοθή�
 
 Καλό κώδικα, και η εξαγωγή κειμένου σας να είναι γρήγορη και ακριβής! 
 
-![Diagram showing parallel OCR workers handling multiple PNG files](/images/batch-ocr-diagram.png){: .center alt="Διάγραμμα επεξεργασίας παράλληλου OCR για πολλαπλά αρχεία PNG"}
+

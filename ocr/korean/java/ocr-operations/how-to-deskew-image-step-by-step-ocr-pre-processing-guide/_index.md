@@ -118,7 +118,7 @@ Total: $1,234.56
 
 아래는 회전되고 노이즈가 섞인 영수증의 작은 미리보기입니다. 기울기가 보이죠—코드가 이를 바로 잡아 줍니다.
 
-![how to deskew image example](deskew-demo.png "how to deskew image")
+
 
 *Alt text: 이미지 기울기 보정 전후 비교.*
 

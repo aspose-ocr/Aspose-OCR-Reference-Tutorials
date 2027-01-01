@@ -39,7 +39,7 @@ In diesem Tutorial führen wir Sie durch den gesamten Prozess: von der Installat
 
 Weitere Drittanbieter‑Tools sind nicht nötig. Die Bibliothek übernimmt Entneigung, OCR und sogar die Spracherkennung intern.
 
-![Beispiel für Bildentneigung](/images/deskew-example.png "Bildentneigung mit Aspose OCR")
+
 
 ## Schritt 1: Projekt einrichten und Aspose.OCR installieren
 

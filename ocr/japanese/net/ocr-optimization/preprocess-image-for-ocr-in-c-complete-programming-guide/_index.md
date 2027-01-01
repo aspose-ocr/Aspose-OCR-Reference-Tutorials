@@ -304,7 +304,7 @@ public static string PreprocessAndRecognize(string imagePath, double threshold =
 
 ## ビジュアル概要（画像）
 
-![OCR 用画像前処理パイプラインの図: 入力 → バイナリ閾値 → デノイズ → OCR エンジン → 出力テキスト](preprocess-ocr-pipeline.png "OCR 用画像前処理パイプライン")
+
 
 *Alt text:* *OCR 用画像前処理パイプラインのイラスト*
 
@@ -329,6 +329,6 @@ C# で **preprocess image for OCR** をゼロから実装しました：カス�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースは、完全な動作コード例とステップバイステップの解説を含み、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [AspOCR の使い方：.NET 用画像 OCR フィルタの前処理](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [OCR 画像認識で閾値を設定する方法](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [Aspose.OCR for .NET を使用して画像からテキストを抽出する方法](/ocr/english/net/text-recognition/get-recognition-result/)
+- [AspOCR の使い方：.NET 用画像 OCR フィルタの前処理](/ocr/ja/net/ocr-optimization/preprocessing-filters-for-image/)
+- [OCR 画像認識で閾値を設定する方法](/ocr/ja/net/ocr-settings/set-threshold-value/)
+- [Aspose.OCR for .NET を使用して画像からテキストを抽出する方法](/ocr/ja/net/text-recognition/get-recognition-result/)

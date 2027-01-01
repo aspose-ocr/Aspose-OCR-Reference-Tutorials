@@ -261,7 +261,7 @@ def batch_extract(folder: str):
 
 ## Görsel Özet
 
-![OCR için görüntü ön işleme örneği](/images/ocr_preprocess_example.png "OCR için görüntü ön işleme boru hattını gösteren diyagram: deskew → binarize → denoise → OCR engine")
+
 
 *Diyagram, ham taramadan son metin çıktısına kadar **preprocess image for OCR** iş akışının her aşamasını gösterir.*
 
@@ -279,6 +279,6 @@ Bir sonraki meydan okumaya hazır mısınız? Dil modelini Arapça’ya değişt
 
 Bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsayan aşağıdaki öğreticiler bulunmaktadır. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı eksiksiz çalışan kod örnekleri içerir.
 
-- [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [OCR Görüntü Ön İşleme için Eğim Açısını Hesaplama](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
-- [OCR Görüntü Tanıma’da Eşik Değerini Nasıl Ayarlarsınız](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/tr/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [OCR Görüntü Ön İşleme için Eğim Açısını Hesaplama](/ocr/tr/net/skew-angle-calculation/calculate-skew-angle/)
+- [OCR Görüntü Tanıma’da Eşik Değerini Nasıl Ayarlarsınız](/ocr/tr/net/ocr-settings/set-threshold-value/)

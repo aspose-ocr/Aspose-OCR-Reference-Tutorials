@@ -42,7 +42,7 @@ A realidade é que a maioria dos desenvolvedores recorre a uma biblioteca síncr
 
 ---
 
-![extract text from image workflow](workflow.png){: .align-center alt="fluxo de extração de texto de imagem"}
+
 
 ## Extrair Texto de Imagem – Visão Geral do Async OCR
 

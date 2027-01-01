@@ -203,7 +203,7 @@ public class OcrController : ControllerBase
 
 Aşağıda akışın şematik bir gösterimi (anahtar kelime SEO için alt metinde yer alıyor):
 
-![ocr çok sayfalı pdf dönüşüm akış diyagramı](/images/ocr-multi-page-pdf-flow.png "ocr multi page pdf conversion flow")
+
 
 *Diyagram şu adımları gösterir: PDF Yükle → HTML çıktısını ayarla → Tanı → Sayfa‑sayfa HTML kaydet.*
 

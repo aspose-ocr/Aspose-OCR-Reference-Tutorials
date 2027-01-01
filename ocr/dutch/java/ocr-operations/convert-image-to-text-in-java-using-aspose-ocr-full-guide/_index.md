@@ -222,6 +222,6 @@ Heb je vragen of een lastige afbeelding die niet wil meewerken? Laat een reactie
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe tekst uit tiff extraheren met Aspose.OCR voor Java](/ocr/english/java/ocr-operations/recognize-tiff/)
-- [Afbeelding naar Tekst Converteren in Java met Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [Hoe OCR‑afbeeldingstekst met taal gebruiken met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Hoe tekst uit tiff extraheren met Aspose.OCR voor Java](/ocr/nl/java/ocr-operations/recognize-tiff/)
+- [Afbeelding naar Tekst Converteren in Java met Aspose.OCR BufferedImage](/ocr/nl/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Hoe OCR‑afbeeldingstekst met taal gebruiken met Aspose.OCR](/ocr/nl/java/ocr-operations/perform-ocr-language-selection/)

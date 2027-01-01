@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: OCR metnini nasıl çıkaracağınızı ve AI sonrası işleme ile OCR doğruluğunu
   nasıl artıracağınızı öğrenin. Python'da adım adım bir örnekle OCR metnini kolayca
   temizleyin.
-draft: false
 keywords:
 - how to extract OCR
 - improve OCR accuracy

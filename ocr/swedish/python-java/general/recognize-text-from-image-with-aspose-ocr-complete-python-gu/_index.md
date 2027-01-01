@@ -250,11 +250,11 @@ Härifrån kan du:
 
 Möjligheterna är lika breda som de dokument du behöver digitalisera. Har du en knepig bild som vägrar samarbeta? Lämna en kommentar så felsöker vi tillsammans. Lycka till med kodandet! 
 
-![exempel på att känna igen text från bild](/images/ocr_example.png "känna igen text från bild – Aspose OCR‑utdata")
+
 
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [recognize text image with Aspose OCR for multiple languages](/ocr/sv/net/ocr-settings/working-with-different-languages/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/sv/net/ocr-settings/set-threshold-value/)

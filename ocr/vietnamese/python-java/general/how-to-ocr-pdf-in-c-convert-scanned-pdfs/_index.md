@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Cách OCR PDF trong C# – học cách chuyển đổi PDF đã quét, tạo PDF có thể
   tìm kiếm, thêm watermark vào PDF và trích xuất văn bản từ PDF bằng quy trình OcrEngine
   đơn giản.
-draft: false
 keywords:
 - how to ocr pdf
 - convert scanned pdf

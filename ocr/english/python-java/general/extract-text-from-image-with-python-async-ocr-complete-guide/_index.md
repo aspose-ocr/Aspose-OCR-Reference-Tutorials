@@ -40,7 +40,7 @@ Here's the thing—most developers reach for a synchronous library, then stare a
 
 ---
 
-![extract text from image workflow](workflow.png){: .align-center alt="extract text from image workflow"}
+
 
 ## Extract Text from Image – Async OCR Overview
 

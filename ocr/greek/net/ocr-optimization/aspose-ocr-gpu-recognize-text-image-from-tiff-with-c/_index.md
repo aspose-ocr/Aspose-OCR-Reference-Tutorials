@@ -63,7 +63,7 @@ url: /el/net/ocr-optimization/aspose-ocr-gpu-recognize-text-image-from-tiff-with
 
 > **Προαπαιτούμενα** – .NET 6+ (ή .NET Framework 4.7+), το πακέτο NuGet Aspose.OCR, και ένα μηχάνημα με ενεργό GPU αν θέλετε να δείτε την επιτάχυνση. Δεν απαιτείται ειδικό υλικό· ο κώδικας θα χρησιμοποιήσει απλώς τον CPU όταν δεν εντοπιστεί GPU.
 
-![Διάγραμμα επεξεργασίας Aspose OCR GPU που δείχνει εναλλακτική CPU](/images/aspose-ocr-gpu-diagram.png){: .align-center alt="aspose ocr gpu"}
+
 
 ## Βήμα 1: Ενεργοποίηση Επιτάχυνσης GPU (Προαιρετικό)
 
@@ -232,6 +232,6 @@ namespace AsposeOcrGpuDemo
 
 ## Σχετικά Μαθήματα
 
-- [Εξαγωγή Κειμένου από Εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/english/net/ocr-optimization/)
-- [Πώς να Εξάγετε Κείμενο από Εικόνα Προετοιμάζοντας Ορθογώνια στο OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Εξαγωγή Κειμένου από Εικόνα – Αναγνώριση Γραμμής με Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
+- [Εξαγωγή Κειμένου από Εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/el/net/ocr-optimization/)
+- [Πώς να Εξάγετε Κείμενο από Εικόνα Προετοιμάζοντας Ορθογώνια στο OCR](/ocr/el/net/ocr-optimization/prepare-rectangles/)
+- [Εξαγωγή Κειμένου από Εικόνα – Αναγνώριση Γραμμής με Aspose.OCR](/ocr/el/net/image-and-drawing-recognition/recognize-line/)

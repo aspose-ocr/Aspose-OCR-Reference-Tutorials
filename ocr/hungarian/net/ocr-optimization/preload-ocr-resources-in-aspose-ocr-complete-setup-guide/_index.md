@@ -256,6 +256,6 @@ Ha bármilyen problémába ütközöl, hagyj egy megjegyzést alább – jó kó
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan OCR‑eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Hogyan nyerjünk ki szöveget egy URL‑ről képen keresztül az Aspose.OCR for Java‑val](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [Hogyan végezzünk képszöveg‑kivonást stream‑ből az Aspose OCR‑rel](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Hogyan OCR‑eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)
+- [Hogyan nyerjünk ki szöveget egy URL‑ről képen keresztül az Aspose.OCR for Java‑val](/ocr/hu/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Hogyan végezzünk képszöveg‑kivonást stream‑ből az Aspose OCR‑rel](/ocr/hu/net/image-and-drawing-recognition/recognize-image-from-stream/)

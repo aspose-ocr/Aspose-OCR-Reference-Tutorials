@@ -231,4 +231,4 @@ Miłego kodowania i niech wyniki OCR będą krystalicznie czyste!
 
 --- 
 
-![how to deskew image example](/images/deskew-example.png "how to deskew image")
+

@@ -297,6 +297,6 @@ A: インポート行を実際のパッケージ名に置き換えてくださ�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを取り上げています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [リストを使用した Aspose.OCR for .NET のバッチ OCR 画像処理](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Aspose.OCR を使用した言語選択付き画像テキスト抽出（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose.OCR for .NET を使用した ZIP アーカイブからのテキスト抽出](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [リストを使用した Aspose.OCR for .NET のバッチ OCR 画像処理](/ocr/ja/net/ocr-configuration/ocr-operation-with-list/)
+- [Aspose.OCR を使用した言語選択付き画像テキスト抽出（C#）](/ocr/ja/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose.OCR for .NET を使用した ZIP アーカイブからのテキスト抽出](/ocr/ja/net/ocr-configuration/ocr-operation-with-archive/)

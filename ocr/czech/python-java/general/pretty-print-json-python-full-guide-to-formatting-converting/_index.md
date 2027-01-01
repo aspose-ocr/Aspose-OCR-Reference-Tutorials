@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Rychle pěkně naformátujte JSON v Pythonu a naučte se, jak převést JSON
   na dict nebo načíst JSON řetězec v Pythonu pro manipulaci s daty. Krok za krokem
   tutoriál.
-draft: false
 keywords:
 - pretty print json python
 - convert json to dict
@@ -297,6 +297,6 @@ Uvidíte hezky formátovaný JSON, typ slovníku, každé slovo se skórem dův�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční kódové příklady s krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak použít Aspose OCR pro JSON výsledek při rozpoznávání obrazu](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Jak používat Aspose OCR pro získání JSON výsledků při rozpoznávání obrázků](/ocr/spanish/net/text-recognition/get-result-as-json/)
-- [Jak používat Aspose OCR pro JSON‑výsledky při rozpoznávání obrázků](/ocr/german/net/text-recognition/get-result-as-json/)
+- [Jak použít Aspose OCR pro JSON výsledek při rozpoznávání obrazu](/ocr/cs/net/text-recognition/get-result-as-json/)
+- [Jak používat Aspose OCR pro získání JSON výsledků při rozpoznávání obrázků](/ocr/cs/net/text-recognition/get-result-as-json/)
+- [Jak používat Aspose OCR pro JSON‑výsledky při rozpoznávání obrázků](/ocr/cs/net/text-recognition/get-result-as-json/)

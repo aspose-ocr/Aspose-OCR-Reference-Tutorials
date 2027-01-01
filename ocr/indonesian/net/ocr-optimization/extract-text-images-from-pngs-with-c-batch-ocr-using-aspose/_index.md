@@ -199,7 +199,7 @@ Simpan sebagai `BatchExample.cs`, jalankan `dotnet run`, dan saksikan konsol And
 
 ## Ringkasan Visual
 
-![extract text images example](images/ocr-batch.png){alt="contoh ekstrak gambar teks"}
+
 
 Diagram menunjukkan alur: **File PNG → koleksi ImageStream → OcrEngine (max parallelism) → hasil OCR → Konsol / penyimpanan downstream**.
 

@@ -260,6 +260,6 @@ Console.WriteLine("📝 Text extracted to .txt file.");
 
 Следующие учебные материалы охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как выполнить OCR PDF в .NET с Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Конвертация изображений в PDF C# – Сохранение многостраничного результата OCR](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [Распознавание текста PDF – OCR‑операции с Aspose.OCR для Java](/ocr/english/java/ocr-operations/)
+- [Как выполнить OCR PDF в .NET с Aspose.OCR](/ocr/ru/net/text-recognition/recognize-pdf/)
+- [Конвертация изображений в PDF C# – Сохранение многостраничного результата OCR](/ocr/ru/net/ocr-optimization/save-multipage-result-as-document/)
+- [Распознавание текста PDF – OCR‑операции с Aspose.OCR для Java](/ocr/ru/java/ocr-operations/)

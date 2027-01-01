@@ -184,7 +184,7 @@ OCR エンジンがテキストを検出できなかった場合、`ocrResult.ge
 
 これらすべては、今回学んだコアパターン **「OCR用画像をロード」→「OCR設定方法」→「ROI 定義」→「エンジン実行」→「結果処理」** に基づいて構築できます。
 
-![Screenshot showing ROI highlighted on a form – load image for OCR example](roi-screenshot.png "load image for OCR example")
+
 
 *画像代替テキスト: OCR用画像をロード – サンプルフォーム上でハイライトされた関心領域。*
 

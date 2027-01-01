@@ -238,4 +238,4 @@ Ready for the next challenge? Try adding a **language detection** step, or exper
 
 Happy coding, and may your images always be perfectly straight! 
 
-![Illustration of a corrected document after deskewing](deskewed_example.png "how to deskew image")
+

@@ -233,7 +233,7 @@ Chạy bài kiểm tra này sẽ cho bạn sự chắc chắn rằng pipeline tr
 
 Nếu bạn thích nhìn thấy mọi thứ dưới dạng đồ họa, đây là sơ đồ nhanh của quy trình:
 
-![Apply Aspose OCR License in Java](apply-aspose-ocr-license.png "Apply Aspose OCR License in Java")
+
 
 *Alt text: Áp dụng giấy phép Aspose OCR trong Java – sơ đồ hiển thị việc tải giấy phép sau đó xử lý OCR mà không có watermark.*
 
@@ -253,6 +253,6 @@ Bây giờ bạn có thể tích hợp Aspose OCR vào bất kỳ dự án Java 
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách thiết lập giấy phép và xác minh Aspose.OCR License trong Java](/ocr/english/java/ocr-basics/set-license/)
-- [Nhận dạng văn bản từ hình ảnh với Aspose OCR – Hướng dẫn OCR Java đầy đủ](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Tính góc nghiêng với Aspose OCR Java – Hướng dẫn đầy đủ](/ocr/english/java/)
+- [Cách thiết lập giấy phép và xác minh Aspose.OCR License trong Java](/ocr/vi/java/ocr-basics/set-license/)
+- [Nhận dạng văn bản từ hình ảnh với Aspose OCR – Hướng dẫn OCR Java đầy đủ](/ocr/vi/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Tính góc nghiêng với Aspose OCR Java – Hướng dẫn đầy đủ](/ocr/vi/java/)

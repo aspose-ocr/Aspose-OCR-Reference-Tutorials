@@ -73,7 +73,7 @@ Ebben az útmutatóban egy teljesen működő C# példán keresztül vezetünk v
 
 Ha ezek megvannak, merüljünk el benne.
 
-![ocr protected pdf workflow](ocr-protected-pdf.png "ocr protected pdf workflow")
+
 
 ## OCR védett PDF: A környezet beállítása
 
@@ -279,6 +279,6 @@ Van kérdésed vagy egy szeszélyes PDF‑el akadtál el? Hagyj megjegyzést al�
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan OCR PDF-et .NET-ben az Aspose.OCR használatával](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Képek PDF-be konvertálása C# – Többoldalas OCR eredmény mentése](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [Hogyan használjuk az Aspose.OCR-t PDF OCR-hez .NET-ben](/ocr/hongkong/net/text-recognition/recognize-pdf/)
+- [Hogyan OCR PDF-et .NET-ben az Aspose.OCR használatával](/ocr/hu/net/text-recognition/recognize-pdf/)
+- [Képek PDF-be konvertálása C# – Többoldalas OCR eredmény mentése](/ocr/hu/net/ocr-optimization/save-multipage-result-as-document/)
+- [Hogyan használjuk az Aspose.OCR-t PDF OCR-hez .NET-ben](/ocr/hu/net/text-recognition/recognize-pdf/)

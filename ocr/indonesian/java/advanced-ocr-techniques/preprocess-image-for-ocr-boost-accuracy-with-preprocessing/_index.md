@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Pra‑proses gambar untuk OCR guna secara dramatis meningkatkan akurasi
   OCR dengan pra‑pemrosesan menggunakan Aspose OCR Java. Ikuti panduan lengkap langkah
   demi langkah.
-draft: false
 keywords:
 - preprocess image for OCR
 - improve OCR accuracy with preprocessing
@@ -166,7 +166,7 @@ Jika Anda masih mendapatkan karakter aneh, periksa kembali urutan filter—kadan
 
 Di bawah ini adalah skema bagaimana gambar mengalir melalui setiap filter. Ini dapat membantu Anda menjelaskan proses kepada rekan tim atau menyematkannya dalam dokumentasi.
 
-![diagram pipeline preprocess image for OCR](pipeline.png "Diagram yang menunjukkan tahap AutoDeskew → DenoiseMedian → ContrastStretch untuk preprocess image for OCR")
+
 
 *Alt text:* *diagram preprocess image for OCR yang menggambarkan tiga filter yang diterapkan sebelum pengenalan.*
 
@@ -226,6 +226,6 @@ Simpan ini sebagai `PreprocessDemo.java`, tambahkan Aspose OCR JAR ke classpath 
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-- [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Ekstrak Teks dari Gambar Java dengan Aspose.OCR Mode Deteksi Area](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Cara menghitung sudut kemiringan java menggunakan Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
+- [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/id/java/ocr-operations/perform-ocr-language-selection/)
+- [Ekstrak Teks dari Gambar Java dengan Aspose.OCR Mode Deteksi Area](/ocr/id/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Cara menghitung sudut kemiringan java menggunakan Aspose.OCR](/ocr/id/java/ocr-basics/calculate-skew-angle/)

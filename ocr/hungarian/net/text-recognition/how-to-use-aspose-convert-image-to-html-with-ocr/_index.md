@@ -247,7 +247,7 @@ Innen tovább:
 
 Próbáld ki, finomítsd a beállításokat, és nézd meg, milyen könnyedén alakítja át az Aspose a képeket web‑kész tartalommá. Ha elakadsz, írj egy megjegyzést – jó programozást!
 
-![Diagram, amely bemutatja az OCR csővezetékét a képről HTML elrendezésre – hogyan használjuk az Aspose‑t](/images/ocr-pipeline.png "hogyan használjuk az aspose")
+
 
 ---
 
@@ -255,6 +255,6 @@ Próbáld ki, finomítsd a beállításokat, és nézd meg, milyen könnyedén a
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépés‑ről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Kép konvertálása szöveggé – OCR végrehajtása URL‑ről származó képen](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Szöveg felismerése képen az Aspose OCR‑rel több nyelvhez](/ocr/english/net/ocr-settings/working-with-different-languages/)
+- [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Kép konvertálása szöveggé – OCR végrehajtása URL‑ről származó képen](/ocr/hu/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Szöveg felismerése képen az Aspose OCR‑rel több nyelvhez](/ocr/hu/net/ocr-settings/working-with-different-languages/)

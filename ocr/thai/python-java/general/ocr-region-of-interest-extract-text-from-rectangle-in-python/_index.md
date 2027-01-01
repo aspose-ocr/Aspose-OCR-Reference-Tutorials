@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: เรียนรู้วิธีใช้พื้นที่สนใจของ OCR เพื่อโหลดภาพสำหรับ OCR และดึงข้อความจากสี่เหลี่ยม
   เหมาะอย่างยิ่งสำหรับการจดจำจำนวนเงินในใบแจ้งหนี้
-draft: false
 keywords:
 - ocr region of interest
 - extract text from rectangle
@@ -221,6 +221,6 @@ Amount: 1,245.67
 
 ## คุณควรเรียนรู้อะไรต่อไป?
 
-- [วิธีดึงข้อความจากรูปภาพโดยการเตรียมสี่เหลี่ยมใน OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [ดึงข้อความจากรูปภาพด้วย Java และ Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [ดึงข้อความจากรูปภาพ – การปรับแต่ง OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-optimization/)
+- [วิธีดึงข้อความจากรูปภาพโดยการเตรียมสี่เหลี่ยมใน OCR](/ocr/th/net/ocr-optimization/prepare-rectangles/)
+- [ดึงข้อความจากรูปภาพด้วย Java และ Aspose.OCR Detect Areas Mode](/ocr/th/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [ดึงข้อความจากรูปภาพ – การปรับแต่ง OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/th/net/ocr-optimization/)

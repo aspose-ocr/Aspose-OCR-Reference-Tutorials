@@ -35,7 +35,7 @@ url: /zh-hant/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-image
 
 不需要外部服務、也不需要隱藏的設定檔——只有純粹的 C# 程式碼，今天就能編譯執行。
 
-![說明批次 OCR 處理流程的圖示](/images/how-to-batch-ocr-flow.png "批次 OCR 流程圖示")
+
 
 ## 步驟 1：安裝 Aspose.OCR 並建立專案
 

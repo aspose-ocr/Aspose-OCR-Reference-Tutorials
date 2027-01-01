@@ -168,7 +168,7 @@ except ocr.OcrError as e:
 
 فيما يلي لقطة شاشة للفاتورة النموذجية التي استخدمناها في العرض. لاحظ الميل الطفيف — وهو ما يُصححه `auto_skew`.
 
-![how to perform OCR on an invoice](/images/ocr-example.png)
+
 
 *النص البديل:* كيفية تنفيذ OCR على صورة فاتورة تُظهر تصحيح الميل التلقائي.
 

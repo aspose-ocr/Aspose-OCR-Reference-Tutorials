@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-01-12
 description: Python’da görüntüleri hızlı bir şekilde toplu OCR yapma ve JPEG dosyalarından
   metin çıkarma. Tam çalışan bir örnekle adım adım toplu işleme öğrenin.
-draft: false
 keywords:
 - how to batch OCR images
 - extract text from JPEG files

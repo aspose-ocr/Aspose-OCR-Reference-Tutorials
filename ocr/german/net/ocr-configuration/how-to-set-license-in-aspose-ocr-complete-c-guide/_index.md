@@ -39,7 +39,7 @@ Haben Sie schon einmal versucht, einen OCR‑Job auszuführen, nur um ein „Eva
 
 Keine zusätzlichen Drittanbieter‑Bibliotheken sind erforderlich; alles befindet sich im Aspose‑Paket.
 
-![Wie man Lizenz festlegt Illustration](image.png "Wie man Lizenz festlegt")
+
 
 ## Schritt 1: Installieren des Aspose.OCR NuGet‑Pakets
 

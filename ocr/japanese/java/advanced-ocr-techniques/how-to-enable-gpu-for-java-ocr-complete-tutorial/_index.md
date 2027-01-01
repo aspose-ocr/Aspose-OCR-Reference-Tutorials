@@ -211,7 +211,7 @@ Aspose OCR works with image streams, so you’ll need to rasterize each PDF page
 
 ## Visual Summary
 
-![GPU を有効化した Java OCR エンジン](/images/gpu-ocr.png "GPU 加速 OCR パイプラインの図解")
+
 
 *The diagram illustrates the flow from image loading → GPU‑enabled OCR → text extraction.*
 

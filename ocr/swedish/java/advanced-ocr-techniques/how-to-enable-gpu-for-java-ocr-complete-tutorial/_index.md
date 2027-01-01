@@ -213,7 +213,7 @@ Aspose OCR arbetar med bild‑strömmar, så du måste rasterisera varje PDF‑s
 
 ## Visuell sammanfattning
 
-![how to enable gpu for Java OCR engine](/images/gpu-ocr.png "Diagram showing GPU‑accelerated OCR pipeline")
+
 
 *Diagrammet illustrerar flödet från bildladdning → GPU‑aktiverad OCR → textutvinning.*
 

@@ -38,7 +38,7 @@ Chúng ta sẽ đi qua một ví dụ hoàn chỉnh, sẵn sàng chạy, thể h
 
 Nếu bạn chưa có các gói ngôn ngữ, hãy tải chúng từ cổng thông tin Aspose một lần, giải nén vào thư mục như `AsposeOCRResources`, và bạn đã sẵn sàng. Không có tải xuống nào khác sẽ xảy ra sau khi bạn đã tắt tính năng tự động tải xuống.
 
-![Cách vô hiệu hóa OCR offline](/images/how-to-disable-ocr.png "hình minh họa cách vô hiệu hóa OCR")
+
 
 ## Bước 1 – Tạo Instance của OCR Engine  
 

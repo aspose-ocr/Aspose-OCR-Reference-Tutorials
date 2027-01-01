@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: แหล่งข้อมูล AI ฟรีแนะนำขั้นตอนการดึงข้อความจากภาพด้วยโค้ด Python ของเครื่องมือ
   OCR. เรียนรู้การโหลดภาพสำหรับ OCR, การประมวลผลต่อ, และการทำความสะอาดผลลัพธ์ OCR.
-draft: false
 keywords:
 - free ai resources
 - extract text image
@@ -295,5 +295,5 @@ Hello World On 2026
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [วิธีดึงข้อความจากภาพจาก URL ด้วย Aspose.OCR สำหรับ Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [ดึงข้อความจากภาพด้วย C# พร้อมการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [วิธีดึงข้อความจากภาพจาก URL ด้วย Aspose.OCR สำหรับ Java](/ocr/th/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [ดึงข้อความจากภาพด้วย C# พร้อมการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/th/net/ocr-configuration/ocr-operation-with-language-selection/)

@@ -61,7 +61,7 @@ Trước khi bắt đầu, hãy chắc chắn bạn có:
 
 Đó là tất cả. Không cần thư viện gốc bổ sung, không cần container Docker—chỉ cần mã quản lý thuần túy.
 
-![Sơ đồ mô tả quy trình định khử ảnh, loại bỏ nhiễu, tăng độ tương phản, rồi OCR](/images/ocr-pipeline.png "Quy trình định khử ảnh – các bước tiền xử lý trước OCR")
+
 
 *Văn bản thay thế ảnh: “Quy trình định khử ảnh minh họa các bước tiền xử lý cho OCR.”*
 
@@ -224,6 +224,6 @@ Chúc lập trình vui vẻ, và hy vọng kết quả OCR của bạn luôn tro
 
 ## Các Tutorial Liên Quan
 
-- [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/vi/net/ocr-optimization/preprocessing-filters-for-image/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/vi/net/ocr-optimization/prepare-rectangles/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/vi/net/ocr-settings/set-threshold-value/)

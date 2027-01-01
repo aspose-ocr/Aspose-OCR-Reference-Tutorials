@@ -250,6 +250,6 @@ if (engine == null)
 
 ## 相關教學
 
-- [如何提取 OCR – OCR 配置](/ocr/english/net/ocr-configuration/)
-- [如何使用 Aspose.OCR for .NET 取得 OCR 結果](/ocr/english/net/text-recognition/get-recognition-result/)
-- [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [如何提取 OCR – OCR 配置](/ocr/zh-hant/net/ocr-configuration/)
+- [如何使用 Aspose.OCR for .NET 取得 OCR 結果](/ocr/zh-hant/net/text-recognition/get-recognition-result/)
+- [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/zh-hant/net/text-recognition/recognize-pdf/)

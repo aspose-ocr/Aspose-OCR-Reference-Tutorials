@@ -127,7 +127,7 @@ class OfflineOcrDemo
 
 यह इमेज से निकाला गया हिंदी वाक्य “Hello World” है—प्रमाण कि आपने सफलतापूर्वक **OCR संसाधन डाउनलोड** किए, इंजन को कॉन्फ़िगर किया, और **इमेज से टेक्स्ट पहचान** ली है।
 
-![ऑफ़लाइन प्रोसेसिंग के लिए OCR संसाधन डाउनलोड कैसे करें चित्र](images/ocr-download-diagram.png "ऑफ़लाइन प्रोसेसिंग के लिए OCR संसाधन डाउनलोड कैसे करें")
+
 
 *Image alt text: How to download OCR resources for offline processing.*
 

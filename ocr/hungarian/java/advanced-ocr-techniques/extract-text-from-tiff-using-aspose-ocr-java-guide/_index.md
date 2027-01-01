@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Szöveg kinyerése TIFF fájlból az Aspose OCR Java segítségével párhuzamos
   OCR feldolgozási környezetben. Ez a tömör Aspose OCR Java példa bemutatja, hogyan
   lehet a teljesítményt többmagos szálazással növelni.
-draft: false
 keywords:
 - extract text from tiff
 - aspose ocr java example
@@ -53,7 +53,7 @@ A lényeg: az Aspose OCR for Java képes kihasználni a géped minden logikai 
 
 Ha ezek az alapok rendben vannak, merüljünk el.
 
-![Szöveg kinyerése tiff fájlokból Aspose OCR Java – párhuzamos feldolgozási diagram](image.png "Diagram, amely bemutatja, hogyan nyer ki szöveget a párhuzamos OCR feldolgozás tiff fájlokból")
+
 
 ## 1. lépés: Projekt beállítása – a leggyorsabb Aspose OCR Java példa
 
@@ -161,6 +161,6 @@ Az egyfájlos demo nagyszerű a tanuláshoz, de a termelés gyakran kötegelt fe
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Képek szövegének kinyerése – OCR alapok Aspose.OCR for Java‑val](/ocr/english/java/ocr-basics/)
-- [Képből szöveg kinyerése Java‑val az Aspose.OCR Detect Areas Mode‑val](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Hogyan nyerjünk ki szöveget képből URL‑ről az Aspose.OCR for Java‑val](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Képek szövegének kinyerése – OCR alapok Aspose.OCR for Java‑val](/ocr/hu/java/ocr-basics/)
+- [Képből szöveg kinyerése Java‑val az Aspose.OCR Detect Areas Mode‑val](/ocr/hu/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Hogyan nyerjünk ki szöveget képből URL‑ről az Aspose.OCR for Java‑val](/ocr/hu/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

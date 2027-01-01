@@ -260,12 +260,12 @@ Thank you for your business!
 
 祝编码愉快，愿你的 OCR 结果始终清晰如晶！  
 
-![展示增强 OCR 输出的 Python 控制台截图](/images/ocr_output.png){alt="展示如何使用 Aspose OCR 识别图像文本的截图"}
+
 
 ## 接下来你应该学习什么？
 
 以下教程涵盖与本指南技术密切相关的主题，构建在所示技巧之上。每个资源都提供完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [使用 Aspose OCR 从图像提取文本 – 步骤指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [将图像转换为文本 – 从 URL 执行 OCR](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [使用 Aspose.OCR 的语言选择提取图像文本（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [使用 Aspose OCR 从图像提取文本 – 步骤指南](/ocr/zh/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [将图像转换为文本 – 从 URL 执行 OCR](/ocr/zh/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [使用 Aspose.OCR 的语言选择提取图像文本（C#）](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)

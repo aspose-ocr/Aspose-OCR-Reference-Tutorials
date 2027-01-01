@@ -143,7 +143,7 @@ Observera hur LLM:n har:
 
 ## 🎨 Visuell översikt (Kör OCR på bild‑arbetsflöde)
 
-![Run OCR on image workflow](run_ocr_on_image_workflow.png "Diagram showing the run OCR on image pipeline from model download to cleaned output")
+
 
 Diagrammet ovan sammanfattar hela pipeline:n: **ladda ner Hugging Face-modell → konfigurera LLM → initiera AI → OCR‑motor → AI‑postprocessor → ren OCR‑text**.
 

@@ -228,7 +228,7 @@ foreach (string file in Directory.GetFiles(folderPath, "*.jpg"))
 
 Se você gostaria de um indicativo visual no artigo, pode incorporar uma captura de tela da saída do console:
 
-![saída do console do tutorial c# OCR mostrando texto extraído](/images/ocr-console.png)
+
 
 *O texto alternativo inclui a palavra‑chave principal para atender ao SEO.*
 

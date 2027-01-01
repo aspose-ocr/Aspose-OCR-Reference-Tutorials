@@ -110,7 +110,7 @@ whisper‑large‑audio – 1580 MB – last used 2025-09-30 22:41:02
 
 Pokud dáváte přednost rychlému vizuálnímu náhledu, diagram níže znázorňuje tok od inicializace klienta po finální výpis.  
 
-![Diagram ukazující, jak zobrazit informace z AsposeAI klienta](/images/how-to-display-info.png "diagram jak zobrazit informace")
+
 
 *Alt text*: **jak zobrazit informace** – schéma inicializace AsposeAI klienta, výpisu modelů a zobrazení informací.
 

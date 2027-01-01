@@ -195,7 +195,7 @@ A: Có. Dùng `ai_processor.set_custom_dictionary(["Invoice", "VAT", "Subtotal"]
 
 ---
 
-![Ví dụ trích xuất văn bản từ hình ảnh](extract_text_image.png "Trích xuất văn bản từ hình ảnh với Aspose OCR")
+
 
 ---
 

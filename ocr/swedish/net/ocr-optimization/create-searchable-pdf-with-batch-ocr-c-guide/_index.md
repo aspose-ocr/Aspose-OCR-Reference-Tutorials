@@ -209,7 +209,7 @@ Absolut. Sätt `MaxDegreeOfParallelism` till `1` eller `2`. Batchen tar längre 
 
 Om du gillar ett snabbt diagram, föreställ dig detta flöde:
 
-![Skapa sökbar pdf arbetsflöde – visar inmatningsmapp → förbehandling → OCR → sökbar PDF-utdata](/images/ocr-workflow.png)
+
 
 *Bild alt‑text:* **Skapa sökbar pdf arbetsflödesdiagram** – illustrerar batch OCR‑behandling, konvertering och räta‑upp‑steg.
 

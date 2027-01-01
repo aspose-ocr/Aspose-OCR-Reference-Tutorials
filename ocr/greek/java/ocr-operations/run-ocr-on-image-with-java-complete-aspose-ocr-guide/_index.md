@@ -186,7 +186,7 @@ java -Dfile.encoding=UTF-8 -cp "libs/*" LanguageExample
 
 ## Οπτική Επισκόπηση
 
-![Διάγραμμα παραδείγματος εκτέλεσης OCR σε εικόνα](ocr_flow.png "Διάγραμμα παραδείγματος εκτέλεσης OCR σε εικόνα")
+
 
 Το παραπάνω διάγραμμα απεικονίζει τη ροή: **run OCR on image → language configuration → auto detect language OCR (optional) → extract text from PNG**.
 

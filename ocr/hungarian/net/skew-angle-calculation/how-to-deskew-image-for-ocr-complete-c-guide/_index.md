@@ -240,4 +240,4 @@ Készen állsz a következő kihívásra? Próbáld ki a **nyelvfelismerés** l�
 
 Boldog kódolást, és legyenek a képeid mindig tökéletesen egyenesek! 
 
-![Illustration of a corrected document after deskewing](deskewed_example.png "how to deskew image")
+

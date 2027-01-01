@@ -243,4 +243,4 @@ Készen állsz a következő kihívásra? Próbáld meg a nyelvet angolra cseré
 
 Van kérdésed vagy egy nehéz kép, ami nem működik? Írj egy megjegyzést alább, és oldjuk meg együtt. Boldog kódolást!  
 
-![how to perform OCR example](images/ocr-example.png "how to perform OCR example")
+

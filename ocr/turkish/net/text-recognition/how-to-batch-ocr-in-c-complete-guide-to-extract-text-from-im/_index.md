@@ -109,7 +109,7 @@ YOUR_DIRECTORY/doc3.tif: Shipping Manifest – Batch 07 – Items:
 
 Yukarıdaki kod parçası kısa bir önizleme yazdırır; bu, onlarca dosyanız olduğunda OCR'un gerçekten metin yakalayıp yakalamadığını doğrulamak için kullanışlıdır.
 
-![toplu OCR önizlemesi](/images/batch-ocr-preview.png "Konsolda toplu OCR sonuçlarının nasıl göründüğünün illüstrasyonu")
+
 
 > **Kenar durumu:** `result.Text` boş ise, geri çağırma yine tetiklenir. Bir uyarı kaydetmek veya dosyayı “inceleme‑gerekiyor” klasörüne taşımak isteyebilirsiniz. Bu, **toplu metin çıkarma** sırasında veriyi sessizce kaybetmemenizi sağlar.
 

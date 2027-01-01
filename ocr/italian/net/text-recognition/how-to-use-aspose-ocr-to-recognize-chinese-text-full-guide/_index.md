@@ -44,7 +44,7 @@ Prima di immergerti, assicurati di avere:
 
 Questo è tutto—nulla di più. Iniziamo.
 
-![Come utilizzare l'esempio Aspose OCR](/images/how-to-use-aspose-ocr.png "come utilizzare l'esempio Aspose OCR")
+
 
 ## Passo 1: Installa il pacchetto NuGet Aspose.OCR
 

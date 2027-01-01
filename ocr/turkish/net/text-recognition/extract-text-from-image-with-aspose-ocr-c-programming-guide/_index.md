@@ -185,4 +185,4 @@ Aspose OCR ile **görüntüden metin çıkarma** nasıl yapılır gösterdik; 
 
 Kendi ekran görüntülerinizde deneyin, dil paketini Arapça ya da Çince ile değiştirin ve aynı desenin dünya çapında nasıl çalıştığını görün. Mutlu kodlamalar, ve OCR sonuçlarınız her zaman kristal gibi berrak olsun! 
 
-![Görüntüden metin çıkarma örneği](extract-text-from-image.png "Görüntüden metin çıkarma örneği")
+

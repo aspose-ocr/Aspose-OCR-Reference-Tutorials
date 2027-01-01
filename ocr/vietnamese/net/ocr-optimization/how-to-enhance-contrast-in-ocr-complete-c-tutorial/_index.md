@@ -218,7 +218,7 @@ Mỗi thể hiện `OcrEngine` là độc lập, vì vậy bạn có thể khở
 
 ## Tóm Tắt Hình Ảnh
 
-![cách tăng độ tương phản trong tiền xử lý OCR](/images/ocr-contrast-pipeline.png "Minh hoạ pipeline xử lý ảnh tăng độ tương phản, loại bỏ nhiễu, và chuẩn bị ảnh cho OCR")
+
 
 *Sơ đồ cho thấy luồng xử lý từ đầu vào thô → deskew → denoise → tăng độ tương phản → binarization → OCR.*
 

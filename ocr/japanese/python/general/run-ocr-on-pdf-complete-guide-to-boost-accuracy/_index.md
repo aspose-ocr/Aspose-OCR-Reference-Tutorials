@@ -187,7 +187,7 @@ AI 強化版がゼロ文字の混同（`Inv0ice` → `Invoice`）や余計な `@
 
 以下はフローを示すシンプルな図です。
 
-![PDFでOCRを実行し、AIポストプロセッサでOCR精度を向上させる手順を示す図](run-ocr-on-pdf-diagram.png)
+
 
 ---
 
@@ -249,6 +249,6 @@ ocr_engine.language = aocr.Language.French  # or aocr.Language.Spanish, etc.
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能習得や別実装アプローチの探索に役立ちます。
 
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)
-- [.NET에서 Aspose.OCR을 사용하여 PDF OCR하는 방법](/ocr/korean/net/text-recognition/recognize-pdf/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/ja/net/text-recognition/recognize-pdf/)
+- [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/ja/net/text-recognition/recognize-pdf/)
+- [.NET에서 Aspose.OCR을 사용하여 PDF OCR하는 방법](/ocr/ja/net/text-recognition/recognize-pdf/)

@@ -195,4 +195,4 @@ Jste připraveni na další krok? Zkuste propojit tento OCR pipeline s databáz�
 
 ---
 
-![ilustrace jak povolit GPU](gpu-ocr-diagram.png "ilustrace jak povolit GPU")
+

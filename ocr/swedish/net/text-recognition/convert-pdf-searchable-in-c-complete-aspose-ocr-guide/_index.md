@@ -49,7 +49,7 @@ Innan vi dyker ner, se till att du har följande:
 
 Om någon av dessa saknas, hämta dem nu – annars kommer koden inte att kompilera.
 
-![convert pdf searchable example](convert-pdf-searchable.png){: .center alt="convert pdf searchable example"}
+
 
 ## Steg 1: Initiera OCR‑motorn (hjärtat i **convert pdf searchable**)
 

@@ -196,6 +196,6 @@ Tem dúvidas sobre escalabilidade, licenciamento ou manipulação de PDFs? Deixe
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Como fazer OCR em lote de imagens com lista no Aspose.OCR para .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Extrair Texto de Imagens Usando Operação OCR em Pastas](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Extrair texto de imagem C# com seleção de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Como fazer OCR em lote de imagens com lista no Aspose.OCR para .NET](/ocr/pt/net/ocr-configuration/ocr-operation-with-list/)
+- [Extrair Texto de Imagens Usando Operação OCR em Pastas](/ocr/pt/net/ocr-configuration/ocr-operation-with-folder/)
+- [Extrair texto de imagem C# com seleção de idioma usando Aspose.OCR](/ocr/pt/net/ocr-configuration/ocr-operation-with-language-selection/)

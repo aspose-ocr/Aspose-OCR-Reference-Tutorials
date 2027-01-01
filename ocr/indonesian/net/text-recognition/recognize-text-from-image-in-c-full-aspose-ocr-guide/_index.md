@@ -173,4 +173,4 @@ Langkah selanjutnya? Coba masukkan JSON ke dalam indeks pencarian, gabungkan den
 
 Ada pertanyaan tentang kasus tepi atau penyetelan kinerja? Tinggalkan komentar di bawah—selamat coding! 
 
-![demo mengenali teks dari gambar](/images/ocr-demo.png "Diagram yang menunjukkan bagaimana Aspose OCR mengenali teks dari gambar")
+

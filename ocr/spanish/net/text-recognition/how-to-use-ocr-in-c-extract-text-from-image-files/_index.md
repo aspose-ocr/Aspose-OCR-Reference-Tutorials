@@ -200,4 +200,4 @@ Acabamos de cubrir **cómo usar OCR** en C# de principio a fin: instalar la bibl
 
 Si tienes preguntas sobre rendimiento, soporte de idiomas o manejo de errores, no dudes en dejar un comentario abajo. ¡Feliz codificación y disfruta convirtiendo esas imágenes en texto plano!  
 
-![how to use OCR diagram](ocr-process.png "Diagram showing the OCR workflow from image loading to text extraction")
+

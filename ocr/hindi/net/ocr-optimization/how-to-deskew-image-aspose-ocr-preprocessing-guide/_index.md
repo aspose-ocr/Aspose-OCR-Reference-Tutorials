@@ -212,4 +212,4 @@ class PreprocessDemo
 
 कोई सवाल या अजीब एज केस? कमेंट करें, और मिलकर ट्रबलशूट करें। Happy coding!  
 
-![how to deskew image example](deskew-example.png "how to deskew image example")
+

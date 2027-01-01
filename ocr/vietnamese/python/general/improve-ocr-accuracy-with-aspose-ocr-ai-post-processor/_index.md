@@ -290,6 +290,6 @@ Nếu bạn gặp bất kỳ khó khăn nào — chẳng hạn ảnh không tả
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Trích xuất Văn bản từ Hình ảnh – Tối ưu hoá OCR với Aspose.OCR cho .NET](/ocr/english/net/ocr-optimization/)
-- [Cải thiện Độ chính xác OCR với Kiểm tra Chính tả trong Hình ảnh](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
-- [Cải thiện Độ chính xác OCR – Chế độ Phát hiện Vùng trong OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
+- [Trích xuất Văn bản từ Hình ảnh – Tối ưu hoá OCR với Aspose.OCR cho .NET](/ocr/vi/net/ocr-optimization/)
+- [Cải thiện Độ chính xác OCR với Kiểm tra Chính tả trong Hình ảnh](/ocr/vi/net/ocr-optimization/result-correction-with-spell-checking/)
+- [Cải thiện Độ chính xác OCR – Chế độ Phát hiện Vùng trong OCR](/ocr/vi/net/text-recognition/ocr-detect-areas-mode/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: ดึงข้อความจากรูปภาพด้วย Python OCR. เรียนรู้วิธีโหลดรูปภาพสำหรับ OCR,
   อ่านข้อความจากพื้นที่, และดึงข้อความจากใบแจ้งหนี้ด้วยไม่กี่บรรทัดของโค้ด.
-draft: false
 keywords:
 - extract text from image
 - read text from region
@@ -48,7 +48,7 @@ url: /th/python-java/general/extract-text-from-image-read-text-from-region-using
 
 หากคุณมีทั้งหมดแล้ว เยี่ยม—มาเริ่มกันเลย หากยังไม่มี ให้ดาวน์โหลด Python เวอร์ชันล่าสุดจาก python.org และติดตั้งแพ็กเกจ OCR ผ่าน `pip install your-ocr-lib`
 
-![Extract text from image example](extract-text-from-image.png "Extract text from image – region based OCR demo")
+
 
 *รูปด้านบนแสดงพื้นที่ (สี่เหลี่ยมสีแดง) ที่เราจะมุ่งเป้าเพื่อ **extract text from image**.*
 
@@ -247,5 +247,5 @@ for name, rect in fields.items():
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [ดึงข้อความจากรูปภาพ – การปรับแต่ง OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-optimization/)
-- [วิธีดึงข้อความจากรูปภาพโดยเตรียมสี่เหลี่ยมใน OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [ดึงข้อความจากรูปภาพ – การปรับแต่ง OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/th/net/ocr-optimization/)
+- [วิธีดึงข้อความจากรูปภาพโดยเตรียมสี่เหลี่ยมใน OCR](/ocr/th/net/ocr-optimization/prepare-rectangles/)

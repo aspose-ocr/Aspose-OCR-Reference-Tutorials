@@ -93,7 +93,7 @@ url: /hi/java/advanced-ocr-techniques/how-to-use-ocr-in-java-extract-text-from-p
 
 आप यह भी जानेंगे कि इष्टतम प्रदर्शन के लिए थ्रेड काउंट कब समायोजित करें, एन्क्रिप्टेड PDF को कैसे संभालें, और यह तरीका स्कैन किए गए PDF दस्तावेज़ों को खोज योग्य अभिलेखों में बदलने के लिए क्यों आदर्श है।
 
-![how to use OCR with Aspose OCR Java](/images/ocr-parallel.png "Illustration of parallel OCR processing in Java – how to use OCR")
+
 [how to use OCR with Aspose OCR Java](/images/ocr-parallel.png "Illustration of parallel OCR processing in Java – how to use OCR")
 
 ## त्वरित उत्तर

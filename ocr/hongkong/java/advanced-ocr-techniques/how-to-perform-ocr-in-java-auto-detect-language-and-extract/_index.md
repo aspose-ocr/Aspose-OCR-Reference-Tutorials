@@ -234,4 +234,4 @@ java -cp ".:aspose-ocr-23.10.jar" AutoDetectDemo
 
 有未涵蓋的情境嗎？留下評論，我們一起來排除問題。祝開發愉快！  
 
-![how to perform OCR example](/images/ocr-demo.png "Screenshot showing how to perform OCR with Aspose OCR in Java")
+

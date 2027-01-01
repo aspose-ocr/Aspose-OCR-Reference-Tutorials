@@ -200,7 +200,7 @@ class BatchExample
 
 ## Οπτική Σύνοψη
 
-![παράδειγμα εξαγωγής κειμένου από εικόνες](images/ocr-batch.png){alt="παράδειγμα εξαγωγής κειμένου από εικόνες"}
+
 
 Το διάγραμμα δείχνει τη ροή: **Αρχεία PNG → Συλλογή ImageStream → OcrEngine (max parallelism) → Αποτελέσματα OCR → Κονσόλα / downstream αποθήκευση**.
 

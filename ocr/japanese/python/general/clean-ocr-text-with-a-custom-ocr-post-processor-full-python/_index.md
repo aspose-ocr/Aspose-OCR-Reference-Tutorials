@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: PythonでOCRポストプロセッサを使用してOCRテキストをクリーンアップする方法を学びましょう。ステップバイステップのコード、解説、信頼性の高い構造化JSON出力のためのヒントを提供します。
-draft: false
 keywords:
 - clean OCR text
 - OCR post processor
@@ -253,5 +253,5 @@ print("Structured JSON:", structured_result.text)
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、追加の API 機能をマスターしたり、別の実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
 
-- [Aspose.OCR で言語を指定して画像テキストを OCR する方法](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Aspose.OCR で OCR テキスト認識用にページ矩形を認識する方法](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [Aspose.OCR で言語を指定して画像テキストを OCR する方法](/ocr/ja/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose.OCR で OCR テキスト認識用にページ矩形を認識する方法](/ocr/ja/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)

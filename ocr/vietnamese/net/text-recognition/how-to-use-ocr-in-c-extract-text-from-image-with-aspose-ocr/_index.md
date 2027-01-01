@@ -41,7 +41,7 @@ Chúng ta sẽ bao phủ mọi thứ từ việc cài đặt gói NuGet đến t
 
 Đó là tất cả. Nếu bạn đã có những mục trên, bạn đã sẵn sàng bắt đầu.
 
-![Diagram showing OCR workflow – how to use OCR to extract text from an image](/images/ocr-workflow.png)
+
 
 ## Bước 1: Cài đặt Aspose.OCR và Thêm Namespaces
 

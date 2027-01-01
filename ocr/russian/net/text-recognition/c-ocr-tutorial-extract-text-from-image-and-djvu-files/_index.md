@@ -243,4 +243,4 @@ Hello World
 
 Есть вопросы? Оставьте комментарий, попробуйте код на своих документах и happy coding! 
 
-![c# OCR tutorial скриншот, показывающий вывод в консоли](/images/csharp-ocr-tutorial.png "c# OCR tutorial – пример вывода в консоли")
+

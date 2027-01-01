@@ -45,7 +45,7 @@ In this guide we’ll walk through a real‑world scenario: reading a table from
 
 If you’ve got those, let’s dive in—no fluff, just actionable code.
 
-![python ocr tutorial example of table region](table_region_example.png){alt="python ocr tutorial example showing table region"}
+
 
 ## Step 1: Install and Import Aspose OCR
 

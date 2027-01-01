@@ -226,6 +226,6 @@ public class CloudLicenseDemo {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تعيين الرخصة والتحقق من رخصة Aspose.OCR في جافا](/ocr/english/java/ocr-basics/set-license/)
-- [كيفية استخراج النص من صورة عبر URL باستخدام Aspose.OCR لجافا](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [حساب الزاوية المائلة باستخدام Aspose OCR Java – دليل كامل](/ocr/swedish/java/)
+- [كيفية تعيين الرخصة والتحقق من رخصة Aspose.OCR في جافا](/ocr/ar/java/ocr-basics/set-license/)
+- [كيفية استخراج النص من صورة عبر URL باستخدام Aspose.OCR لجافا](/ocr/ar/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [حساب الزاوية المائلة باستخدام Aspose OCR Java – دليل كامل](/ocr/ar/java/)

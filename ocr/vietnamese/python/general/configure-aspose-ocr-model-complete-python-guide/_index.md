@@ -176,7 +176,7 @@ Nếu mọi thứ được kết nối đúng, bạn sẽ nhận được một 
 
 ## Tổng quan trực quan (Tùy chọn)
 
-![Sơ đồ mô tả quy trình cấu hình mô hình aspose ocr](image.png)
+
 
 *Bản đồ minh họa luồng từ import → cấu hình → khởi tạo engine → thực thi OCR, nhấn mạnh bước tải tự động.*
 
@@ -224,6 +224,6 @@ Mỗi chủ đề trên dựa trên nền tảng chúng ta vừa xây dựng, v�
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã nguồn đầy đủ và các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/vi/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/vi/net/text-recognition/get-recognition-result/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/vi/net/ocr-configuration/ocr-operation-with-language-selection/)

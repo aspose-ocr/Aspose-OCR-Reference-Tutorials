@@ -219,6 +219,6 @@ Apa selanjutnya? Cobalah mengalirkan teks yang diekstrak ke pipeline bahasa alam
 
 Selamat coding, semoga PDF Anda selalu dapat dicari! 
 
-![contoh cara menggunakan OCR](/images/ocr_workflow.png "cara menggunakan OCR")
+
 
 ---

@@ -230,7 +230,7 @@ namespace ReceiptOcrDemo
 
 Speichern, `dotnet run` ausführen, und Sie sehen den Inhalt der Quittung in der Konsole.
 
-![extract text from png example](receipt.png "extract text from png example")
+
 
 *Das obige Bild zeigt ein Beispiel‑Quittungs‑PNG, das der Code verarbeiten kann.*
 

@@ -38,7 +38,7 @@ url: /ko/net/text-recognition/how-to-ocr-arabic-in-c-complete-programming-guide/
 
 이것만 있으면 됩니다. 별도의 OCR 엔진이나 네이티브 DLL 없이 NuGet 하나만 추가하면 됩니다.
 
-![아랍어 OCR 예시](/images/ocr-arabic.png "아랍어 OCR 스크린샷")
+
 
 ## Step 1 – Aspose.OCR NuGet 패키지 설치
 

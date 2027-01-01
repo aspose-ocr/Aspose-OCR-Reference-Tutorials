@@ -199,6 +199,6 @@ Hãy thử với các ghi chú của bạn, điều chỉnh các bước tiền 
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Trích xuất Văn bản từ Ảnh với Aspose OCR – Hướng dẫn Từng bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Cách Nhận dạng Hình chữ nhật Trang cho Nhận dạng Văn bản OCR trong Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-- [Cách Sử dụng OCR - Nhận dạng Ảnh mà không cần Phát hiện Vùng Văn bản](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
+- [Trích xuất Văn bản từ Ảnh với Aspose OCR – Hướng dẫn Từng bước](/ocr/vi/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Cách Nhận dạng Hình chữ nhật Trang cho Nhận dạng Văn bản OCR trong Aspose.OCR](/ocr/vi/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [Cách Sử dụng OCR - Nhận dạng Ảnh mà không cần Phát hiện Vùng Văn bản](/ocr/vi/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)

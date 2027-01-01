@@ -231,4 +231,4 @@ Další kroky? Zkuste vyměnit `MedianDenoiseFilter` za `GaussianDenoiseFilter` 
 
 --- 
 
-![příklad deskew obrázku](/images/deskew-example.png "příklad deskew obrázku")
+

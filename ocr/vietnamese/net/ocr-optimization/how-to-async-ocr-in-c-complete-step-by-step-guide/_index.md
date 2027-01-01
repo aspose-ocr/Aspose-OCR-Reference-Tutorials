@@ -179,4 +179,4 @@ Bước tiếp theo? Hãy thử xử lý một loạt PDF, thử nghiệm các n
 
 Có câu hỏi về **Aspose OCR async** hoặc cần trợ giúp tùy chỉnh mã cho trường hợp cụ thể của bạn? Hãy để lại bình luận bên dưới, chúc bạn lập trình vui vẻ! 
 
-![Screenshot of console output showing async OCR completed and text length](/images/async-ocr-output.png "async OCR console result")
+

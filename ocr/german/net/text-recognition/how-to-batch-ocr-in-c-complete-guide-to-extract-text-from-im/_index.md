@@ -111,7 +111,7 @@ YOUR_DIRECTORY/doc3.tif: Shipping Manifest – Batch 07 – Items:
 
 Das obige Snippet gibt eine kurze Vorschau aus, was praktisch ist, wenn Sie Dutzende von Dateien haben und nur prüfen wollen, ob das OCR tatsächlich Text erkennt.
 
-![how to batch OCR preview](/images/batch-ocr-preview.png "Illustration of how to batch OCR results in console")
+
 
 > **Randfall:** Wenn `result.Text` leer ist, wird der Callback trotzdem ausgelöst. Sie könnten eine Warnung protokollieren oder die Datei in einen „needs‑review“-Ordner verschieben. So stellen Sie sicher, dass Sie während der **stapelten Text‑Extraktion** keine Daten stillschweigend verlieren.
 

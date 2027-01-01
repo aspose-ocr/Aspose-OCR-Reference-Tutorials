@@ -38,7 +38,7 @@ url: /hi/net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-in-c-st
 
 कोई जटिल थर्ड‑पार्टी टूल्स नहीं—सिर्फ Aspose.OCR लाइब्रेरी और थोड़ा C# ज्ञान।
 
-![इमेज को डेस्क्यू करने का उदाहरण](/images/deskew-demo.png "इमेज को डेस्क्यू – मूल बनाम सुधारा गया")
+
 
 ---
 

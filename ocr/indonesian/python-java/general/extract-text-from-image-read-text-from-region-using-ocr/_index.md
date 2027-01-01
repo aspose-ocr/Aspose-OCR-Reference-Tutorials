@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Ekstrak teks dari gambar menggunakan Python OCR. Pelajari cara memuat
   gambar untuk OCR, membaca teks dari area tertentu, dan mengekstrak teks dari faktur
   dengan beberapa baris kode.
-draft: false
 keywords:
 - extract text from image
 - read text from region
@@ -52,7 +52,7 @@ Jika Anda sudah memiliki semua itu, bagus—mari kita mulai. Jika belum, unduh P
 
 ---
 
-![Contoh ekstrak teks dari gambar](extract-text-from-image.png "Ekstrak teks dari gambar – demo OCR berbasis wilayah")
+
 
 *Gambar di atas menggambarkan wilayah (persegi merah) yang akan kita targetkan untuk **mengekstrak teks dari gambar**.*
 
@@ -251,5 +251,5 @@ Silakan bereksperimen
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/english/net/ocr-optimization/)
-- [Cara Mengekstrak Teks dari Gambar dengan Menyiapkan Persegi di OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/id/net/ocr-optimization/)
+- [Cara Mengekstrak Teks dari Gambar dengan Menyiapkan Persegi di OCR](/ocr/id/net/ocr-optimization/prepare-rectangles/)

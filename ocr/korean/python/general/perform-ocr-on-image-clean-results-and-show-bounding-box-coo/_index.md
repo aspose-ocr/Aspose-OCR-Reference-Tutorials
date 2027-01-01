@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-28
 description: 이미지에 OCR을 수행하고 경계 상자 좌표와 함께 정제된 텍스트를 얻습니다. OCR 추출, OCR 정제 및 결과 표시를 단계별로
   배우세요.
-draft: false
 keywords:
 - perform OCR on image
 - how to extract OCR

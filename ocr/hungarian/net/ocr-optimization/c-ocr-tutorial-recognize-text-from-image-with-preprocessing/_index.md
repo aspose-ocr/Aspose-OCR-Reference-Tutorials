@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-01-09
 description: c# OCR oktatóanyag, amely bemutatja, hogyan lehet szöveget felismerni
   képről, és hogyan előfeldolgozni a képet OCR-hez az Aspose.OCR szűrők használatával
   – lépésről lépésre útmutató.
-draft: false
 keywords:
 - c# ocr tutorial
 - recognize text from image
@@ -99,7 +99,7 @@ ocrEngine.Filters.Add(new ContrastBoostFilter { Level = 1.5 });
 Ha beágyazol egy képet, győződj meg róla, hogy az alt szöveg tartalmazza az elsődleges kulcsszót:
 
 ```markdown
-![c# ocr tutorial preprocessing example](/images/ocr-preprocess.png)
+
 ```
 
 ## 4. lépés: Szöveg felismerése képről – a döntő pillanat

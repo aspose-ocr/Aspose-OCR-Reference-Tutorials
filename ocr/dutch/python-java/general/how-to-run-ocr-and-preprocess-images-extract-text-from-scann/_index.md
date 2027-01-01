@@ -45,7 +45,7 @@ Aan het einde heb je een zelfstandige script die je op elk afbeeldingsbestand ku
 
 Als je een echte OCR‑bibliotheek zoals `pytesseract` gebruikt, kun je `OcrEngine` vervangen door de juiste klasse — alles blijft verder gelijk.
 
-![](how-to-run-ocr-example.png "voorbeeld van hoe OCR uit te voeren, met een gescand formulier en de geëxtraheerde tekst")
+
 
 *Alt text: hoe OCR uit te voeren op een gescand document en de geëxtraheerde tekst bekijken.*
 

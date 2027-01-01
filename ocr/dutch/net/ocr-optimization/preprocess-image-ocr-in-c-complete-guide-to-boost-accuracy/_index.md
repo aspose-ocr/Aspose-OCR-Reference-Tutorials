@@ -181,4 +181,4 @@ Probeer het met je eigen ruisige scans – pas de filterparameters aan, voeg eve
 
 Happy coding, and may your OCR always be crystal clear! 
 
-![preprocess image OCR example](/images/ocr-preprocess-example.png "Illustratie van preprocessingsstappen voor OCR")
+

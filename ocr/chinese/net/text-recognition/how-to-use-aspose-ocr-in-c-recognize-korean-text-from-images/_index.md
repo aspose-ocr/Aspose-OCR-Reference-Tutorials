@@ -64,7 +64,7 @@ var image = Image.Load(imagePath);
 
 如果文件不在可执行文件同一文件夹下，请相应调整路径。`Image.Load` 调用会 **convert image text** 为 OCR 引擎可理解的内部表示。
 
-![如何使用 aspose OCR 示例](/images/aspose-ocr-korean.png "如何使用 aspose OCR 识别韩文文本")
+
 
 *图片替代文字：“展示韩文街道标志的 how to use aspose OCR example”。*
 

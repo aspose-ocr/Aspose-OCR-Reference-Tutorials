@@ -165,7 +165,7 @@ def ocr_folder(folder_path: str, output_folder: str):
 
 في الأسفل لقطة شاشة صغيرة لمخرجات وحدة التحكم. نص الـ alt يحتوي على الكلمة المفتاحية الأساسية، لتلبية متطلبات تحسين محركات البحث.
 
-![مثال recognize text png](path/to/console_screenshot.png "مخرجات وحدة التحكم بعد تشغيل سكريبت OCR – recognize text png")
+
 
 ---
 

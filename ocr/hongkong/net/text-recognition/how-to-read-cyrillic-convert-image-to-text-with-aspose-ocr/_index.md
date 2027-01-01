@@ -103,7 +103,7 @@ Recognized Cyrillic text:
 
 這就是使用 Aspose OCR 完整的 **將圖像轉換為文字** 流程。
 
-![顯示辨識出西里爾文字的主控台輸出截圖](/images/ocr-output.png "如何讀取西里爾字母結果")
+
 
 ## 在實際專案中執行圖像 OCR 的方法
 

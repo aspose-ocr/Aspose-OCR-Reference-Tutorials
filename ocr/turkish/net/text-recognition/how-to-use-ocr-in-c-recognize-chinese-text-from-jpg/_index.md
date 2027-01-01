@@ -281,10 +281,10 @@ Performans ayarı, lisanslama veya OCR'yi bir web servisine entegre etme hakkın
 
 ---
 
-![C#'ta OCR kullanarak JPG görüntüsünden Çince metin tanıma gösteren konsol çıktısının ekran görüntüsü](ocr-chinese-demo.png "OCR konsol çıktısını nasıl kullanılır")
+
 
 ## İlgili Öğreticiler
 
-- [Aspose.OCR kullanarak dil seçimiyle Görüntü Metni Çıkarma C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose OCR ile çoklu dillerde metin görüntüsü tanıma](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [OCR'de Dikdörtgen Hazırlayarak Görüntüden Metin Çıkarma](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Aspose.OCR kullanarak dil seçimiyle Görüntü Metni Çıkarma C#](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose OCR ile çoklu dillerde metin görüntüsü tanıma](/ocr/tr/net/ocr-settings/working-with-different-languages/)
+- [OCR'de Dikdörtgen Hazırlayarak Görüntüden Metin Çıkarma](/ocr/tr/net/ocr-optimization/prepare-rectangles/)

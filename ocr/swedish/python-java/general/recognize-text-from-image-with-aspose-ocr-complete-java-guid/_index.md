@@ -205,6 +205,6 @@ Vad blir nästa steg? Prova att mata in den extraherade texten i en naturlig spr
 
 Lycklig kodning! Om du stött på några problem, lämna gärna en kommentar nedan—låt oss felsöka tillsammans.
 
-![Screenshot of OCR result in console – recognize text from image](/images/ocr_console_result.png "recognize text from image example")
+
 
 ---

@@ -148,7 +148,7 @@ Page 2: Additional text recognized on the second page.
 
 A konzol kimenet azt mutatja, hogy a csővezeték vég‑ponttól‑végig működik a **how to run OCR** nagy beolvasott dokumentum esetén.  
 
-![how to run OCR on a scanned TIFF image](/images/ocr-java-example.png "Illustration of how to run OCR on a scanned TIFF image")  
+  
 
 [how to run OCR on a scanned TIFF image](/images/ocr-java-example.png "Illustration of how to run OCR on a scanned TIFF image")  
 

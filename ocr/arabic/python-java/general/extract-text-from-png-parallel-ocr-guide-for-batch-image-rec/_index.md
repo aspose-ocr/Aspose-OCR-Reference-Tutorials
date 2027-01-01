@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: استخراج النص من ملفات PNG باستخدام بايثون و Aspose OCR. تعلّم كيفية تحميل
   الصورة للتعرف الضوئي على الأحرف، تشغيل OCR على ملفات متعددة، وتحقيق معالجة دفعة
   من الصور باستخدام التعرف المتوازي على الصور.
-draft: false
 keywords:
 - extract text from png
 - ocr multiple files

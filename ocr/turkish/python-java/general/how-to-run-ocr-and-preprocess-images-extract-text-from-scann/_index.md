@@ -46,7 +46,7 @@ Sonunda, herhangi bir görüntü dosyası üzerinde çalıştırabileceğiniz ve
 
 Gerçek bir OCR kütüphanesi olan `pytesseract` kullanıyorsanız, `OcrEngine` sınıfını uygun sınıfla değiştirebilirsiniz—diğer her şey aynı kalır.
 
-![](how-to-run-ocr-example.png "OCR nasıl çalıştırılır örneği: taranmış bir form ve çıkarılan metin")
+
 
 *Alt metin: OCR nasıl çalıştırılır bir taranmış belgede ve çıkarılan metni görüntüleme.*
 

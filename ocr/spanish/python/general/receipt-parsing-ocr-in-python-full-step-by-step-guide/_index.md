@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Análisis de recibos con OCR en Python hecho fácil – aprende cómo extraer
   datos de recibos, cargar OCR de imágenes y ver un ejemplo completo de OCR en Python.
-draft: false
 keywords:
 - receipt parsing OCR
 - how to extract receipt
@@ -199,5 +199,5 @@ Siéntete libre de experimentar: prueba diferentes motores OCR, ajusta el prepro
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo Hacer OCR a una Imagen – Realizar OCR en Imagen en Reconocimiento de Imagen OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [Cómo Usar AspOCR: Preprocesar Filtros OCR de Imagen para .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Cómo Hacer OCR a una Imagen – Realizar OCR en Imagen en Reconocimiento de Imagen OCR](/ocr/es/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Cómo Usar AspOCR: Preprocesar Filtros OCR de Imagen para .NET](/ocr/es/net/ocr-optimization/preprocessing-filters-for-image/)

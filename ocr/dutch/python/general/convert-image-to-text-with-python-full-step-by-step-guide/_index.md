@@ -85,7 +85,7 @@ print(ocr_result.text[:200])  # Show first 200 characters for sanity check
 
 De eigenschap `ocr_result.text` bevat de ruwe string die uit de afbeelding is gehaald. Op dit moment zul je waarschijnlijk losse interpunctie, vreemde regeleinden of zelfs een paar spelfouten opmerken — precies het probleem dat we willen oplossen.
 
-![convert image to text workflow](image.png){alt="convert image to text workflow diagram"}
+
 
 ---
 

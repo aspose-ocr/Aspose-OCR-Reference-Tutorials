@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Cómo hacer OCR de PDF en C# – aprende a convertir PDF escaneado, crear
   PDF buscable, añadir marca de agua al PDF y extraer texto del PDF con un flujo de
   trabajo simple de OcrEngine.
-draft: false
 keywords:
 - how to ocr pdf
 - convert scanned pdf

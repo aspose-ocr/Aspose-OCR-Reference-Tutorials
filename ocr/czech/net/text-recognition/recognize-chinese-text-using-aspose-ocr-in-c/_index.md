@@ -229,4 +229,4 @@ Dále můžete chtít **extract text from image** PDF, experimentovat s detekcí
 
 Šťastné programování, a pokud narazíte na problém, nezapomeňte dvakrát zkontrolovat, že je čínský jazykový balíček skutečně nainstalován. To je nejčastější překážka, když poprvé zkoušíte **rozpoznat čínský text** offline.  
 
-![Diagram showing OCR flow to recognize chinese text](ocr-flow.png)
+

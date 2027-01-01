@@ -114,7 +114,7 @@ OCR completed. Extracted text:
 
 To jest wynik **obraz paragonu na tekst**, którego szukałeś.
 
-![receipt image to text example](receipt-ocr-example.png "Example of a receipt image being converted to text")
+
 
 *Tekst alternatywny obrazu: konwersja obrazu paragonu na tekst pokazująca znaki cyrylicą wyodrębnione przez Aspose OCR.*
 

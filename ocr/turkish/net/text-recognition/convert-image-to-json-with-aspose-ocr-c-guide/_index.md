@@ -238,7 +238,7 @@ Artık diğer servislere gönderebileceğiniz kalıcı bir dosyanız var.
 
 ## Görsel Özet
 
-![convert image to json example](convert-image-to-json.png "convert image to json example")
+
 
 *Ekran görüntüsü, demoyu çalıştırdıktan sonra JSON yükünün konsol çıktısını gösterir.*
 

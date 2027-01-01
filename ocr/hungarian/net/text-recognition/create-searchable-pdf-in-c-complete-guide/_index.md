@@ -254,4 +254,4 @@ Nyugodtan módosítsd a `PdfExportOptions`‑t (tömörítés, PDF verzió, stb.
 
 Van kérdésed a több ezer fájlra való skálázással vagy az ASP.NET API‑ba való integrálással kapcsolatban? Hagyj kommentet alább vagy jelezz a GitHub‑on – jó kódolást!
 
-![Kereshető PDF példa](/images/searchable-pdf.png "Kereshető PDF példa")
+

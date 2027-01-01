@@ -50,7 +50,7 @@ Dalam panduan ini kami akan menelusuri seluruh alur: **memuat gambar untuk OCR**
 
 Jika Anda sudah memiliki semua itu, siapkan secangkir kopi dan mari mulai.
 
-![Diagram alur menunjukkan cara melakukan OCR pada gambar, mengekstrak teks, dan menghasilkan file EPUB](perform-ocr-on-image-workflow.png "workflow melakukan OCR pada gambar")
+
 
 ## Langkah 1: Memuat Gambar untuk OCR
 

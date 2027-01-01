@@ -63,7 +63,7 @@ url: /zh-hant/java/ocr-basics/how-to-perform-ocr-in-java-complete-guide-to-extra
 
 完成後，你將擁有一個獨立的 Java 程式，可直接放入任何專案並立即執行。
 
-![如何執行 OCR 範例](ocr-example.png "如何在 Java 中執行 OCR 示意圖")
+
 
 ## 步驟 1 – 安裝並匯入 OCR 函式庫（ocr in java）
 
@@ -230,6 +230,6 @@ for (File img : new File("batchFolder").listFiles()) {
 
 以下教學涵蓋與本指南緊密相關的主題，建立在此處示範的技巧之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [提取圖像文字 – Aspose.OCR for Java 基礎](/ocr/english/java/ocr-basics/)
-- [在 Java 中使用 Aspose.OCR BufferedImage 將圖像轉換為文字](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [使用 Aspose.OCR 以語言 OCR 圖像文字](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [提取圖像文字 – Aspose.OCR for Java 基礎](/ocr/zh-hant/java/ocr-basics/)
+- [在 Java 中使用 Aspose.OCR BufferedImage 將圖像轉換為文字](/ocr/zh-hant/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [使用 Aspose.OCR 以語言 OCR 圖像文字](/ocr/zh-hant/java/ocr-operations/perform-ocr-language-selection/)

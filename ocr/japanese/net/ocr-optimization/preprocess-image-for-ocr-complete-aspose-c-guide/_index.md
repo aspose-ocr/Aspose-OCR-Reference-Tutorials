@@ -57,7 +57,7 @@ url: /ja/net/ocr-optimization/preprocess-image-for-ocr-complete-aspose-c-guide/
 
 Aspose の事前知識は不要です。C# の基本と Visual Studio（またはお好みの IDE）があれば始められます。さあ、始めましょう。
 
-![OCR 用画像前処理の例](preprocess-ocr.png "OCR 用画像前処理")
+
 
 ## Step 1: Aspose.OCR エンジンのセットアップ – Preprocess Image for OCR
 
@@ -213,6 +213,6 @@ class Program
 
 ## 関連チュートリアル
 
-- [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/ja/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/ja/net/ocr-optimization/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/ja/net/ocr-configuration/ocr-operation-with-language-selection/)

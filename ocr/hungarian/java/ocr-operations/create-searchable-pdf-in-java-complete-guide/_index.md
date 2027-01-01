@@ -52,7 +52,7 @@ Ebben a tutorialban egy gyakorlati példán keresztül mutatjuk be az Aspose OCR
 
 Ha ezek megvannak, vágjunk bele.
 
-![Kereshető PDF munkafolyamat – Java OCR PDF konverzió](/images/create-searchable-pdf-workflow.png "Diagram showing the steps to create searchable PDF with Aspose OCR")
+
 
 ## 1. lépés: Aspose OCR függőség hozzáadása
 
@@ -221,6 +221,6 @@ Van kérdésed, vagy szeretnél saját trükköket megosztani? Írj egy megjegyz
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [PDF szöveg felismerése – OCR műveletek Aspose.OCR for Java‑val](/ocr/english/java/ocr-operations/)
-- [PDF dokumentumok OCR‑os felismerése Aspose.OCR for Java‑ban](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [Hogyan OCR‑ozz PDF‑et .NET‑ben az Aspose.OCR‑val](/ocr/english/net/text-recognition/recognize-pdf/)
+- [PDF szöveg felismerése – OCR műveletek Aspose.OCR for Java‑val](/ocr/hu/java/ocr-operations/)
+- [PDF dokumentumok OCR‑os felismerése Aspose.OCR for Java‑ban](/ocr/hu/java/ocr-operations/recognize-pdf/)
+- [Hogyan OCR‑ozz PDF‑et .NET‑ben az Aspose.OCR‑val](/ocr/hu/net/text-recognition/recognize-pdf/)

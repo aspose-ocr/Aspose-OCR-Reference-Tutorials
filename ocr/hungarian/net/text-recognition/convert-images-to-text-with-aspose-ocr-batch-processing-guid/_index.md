@@ -197,6 +197,6 @@ Van kérdésed a skálázással, licenceléssel vagy a PDF‑ek kezelésével ka
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan batch‑elj OCR képeket listával az Aspose.OCR for .NET-ben](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Szöveg kinyerése képekből OCR művelettel mappákon](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Hogyan batch‑elj OCR képeket listával az Aspose.OCR for .NET-ben](/ocr/hu/net/ocr-configuration/ocr-operation-with-list/)
+- [Szöveg kinyerése képekből OCR művelettel mappákon](/ocr/hu/net/ocr-configuration/ocr-operation-with-folder/)
+- [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Muat lisensi OCR secara instan dan pelajari cara menerapkan lisensi yang
   diperbarui atau mengatur file lisensi dalam aplikasi Python Anda. Pengaturan OCR
   yang cepat dan handal.
-draft: false
 keywords:
 - load OCR license
 - apply updated license
@@ -197,6 +197,6 @@ Selamat coding, dan semoga OCR Anda selalu berlisensi!
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengatur Lisensi Aspose OCR dan Memverifikasinya di Java](/ocr/english/java/ocr-basics/set-license/)
-- [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Cara mengekstrak teks dari tiff dengan Aspose.OCR untuk Java](/ocr/english/java/ocr-operations/recognize-tiff/)
+- [Cara Mengatur Lisensi Aspose OCR dan Memverifikasinya di Java](/ocr/id/java/ocr-basics/set-license/)
+- [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/id/java/ocr-operations/perform-ocr-language-selection/)
+- [Cara mengekstrak teks dari tiff dengan Aspose.OCR untuk Java](/ocr/id/java/ocr-operations/recognize-tiff/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: πώς να διαγράψετε αρχεία σε Python και να καθαρίσετε γρήγορα τη λανθάνουσα
   μνήμη του μοντέλου. Μάθετε να καταγράφετε τα αρχεία ενός καταλόγου σε Python, να
   φιλτράρετε αρχεία κατά επέκταση και να διαγράφετε αρχεία σε Python με ασφάλεια.
-draft: false
 keywords:
 - how to delete files
 - clear model cache

@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-01-09
 description: C# OCR 教程，展示如何使用 Aspose.OCR 过滤器识别图像中的文本并对图像进行 OCR 预处理——一步一步的指南。
-draft: false
 keywords:
 - c# ocr tutorial
 - recognize text from image
@@ -95,7 +95,7 @@ ocrEngine.Filters.Add(new ContrastBoostFilter { Level = 1.5 });
 如果嵌入图像，请确保 alt 文本包含主要关键词：
 
 ```markdown
-![c# ocr tutorial preprocessing example](/images/ocr-preprocess.png)
+
 ```
 
 ## 第四步：从图像中识别文本 – 真正的考验

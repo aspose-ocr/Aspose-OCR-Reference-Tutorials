@@ -41,7 +41,7 @@ url: /ja/net/ocr-optimization/how-to-use-ocr-in-c-extract-text-from-images-with-
 
 ---
 
-![how to use OCR illustration with GPU acceleration](ocr-gpu.png "how to use OCR example showing GPU usage")
+
 
 *画像代替テキスト: GPU 加速を使用した OCR のイラスト*
 

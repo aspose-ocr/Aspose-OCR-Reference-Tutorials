@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Az ingyenes AI források végigvezetnek a képről szöveg kinyerésének folyamatán
   egy OCR motor Python kódjával. Tanulja meg, hogyan töltse be a képet OCR-rel, hogyan
   végezzen utófeldolgozást, és hogyan tisztítsa meg az OCR eredményt.
-draft: false
 keywords:
 - free ai resources
 - extract text image
@@ -298,5 +298,5 @@ Boldog kódolást, és legyen az OCR csővezetékeid mindig pontos és erőforr�
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/hu/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)

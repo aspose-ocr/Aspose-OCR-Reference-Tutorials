@@ -232,4 +232,4 @@ Boldog kódolást, és legyen az OCR eredményed kristálytiszta!
 
 --- 
 
-![hogyan korrigáljuk a kép dőlését példa](/images/deskew-example.png "hogyan korrigáljuk a kép dőlését")
+

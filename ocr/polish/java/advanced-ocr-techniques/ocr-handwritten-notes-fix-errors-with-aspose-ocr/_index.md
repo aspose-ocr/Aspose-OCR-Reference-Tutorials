@@ -252,7 +252,7 @@ Masz teraz kompletną, kompleksową rozwiązanie do **konwertowania notatek na t
 
 Śmiało modyfikuj przykład, dodawaj własne słowniki i dziel się doświadczeniami w komentarzach. Szczęśliwego kodowania!
 
-![Zrzut ekranu pokazujący poprawiony wynik OCR dla ręcznych notatek](/images/ocr_handwritten_notes_result.png "wynik OCR ręcznych notatek")
+
 
 ---
 

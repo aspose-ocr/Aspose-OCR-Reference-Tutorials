@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: استخراج النص من ملفات TIFF باستخدام Aspose OCR Java في إعداد معالجة OCR
   متوازٍ. يوضح هذا المثال المختصر لـ Aspose OCR Java كيفية تعزيز الأداء باستخدام الخيوط
   متعددة النوى.
-draft: false
 keywords:
 - extract text from tiff
 - aspose ocr java example
@@ -52,7 +52,7 @@ url: /ar/java/advanced-ocr-techniques/extract-text-from-tiff-using-aspose-ocr-ja
 
 إذا كنت قد غطيت هذه الأساسيات، فلنغوص في التفاصيل.
 
-![استخراج النص من TIFF باستخدام Aspose OCR Java – مخطط المعالجة المتوازية](image.png "مخطط يوضح كيف أن معالجة OCR المتوازية تستخرج النص من ملفات TIFF")
+
 
 ## الخطوة 1: إعداد مشروعك – أسرع مثال Aspose OCR Java
 
@@ -160,6 +160,6 @@ ocrEngine.setEnableStreaming(true);
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [استخراج النص من الصور – أساسيات OCR مع Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [استخراج النص من صورة Java باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [كيفية استخراج النص من صورة عبر URL باستخدام Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [استخراج النص من الصور – أساسيات OCR مع Aspose.OCR for Java](/ocr/ar/java/ocr-basics/)
+- [استخراج النص من صورة Java باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [كيفية استخراج النص من صورة عبر URL باستخدام Aspose.OCR for Java](/ocr/ar/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

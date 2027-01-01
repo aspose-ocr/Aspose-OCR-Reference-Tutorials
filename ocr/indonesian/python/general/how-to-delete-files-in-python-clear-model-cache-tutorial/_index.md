@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: Cara menghapus file di Python dan membersihkan cache model dengan cepat.
   Pelajari cara menampilkan daftar file direktori di Python, memfilter file berdasarkan
   ekstensi, dan menghapus file di Python dengan aman.
-draft: false
 keywords:
 - how to delete files
 - clear model cache

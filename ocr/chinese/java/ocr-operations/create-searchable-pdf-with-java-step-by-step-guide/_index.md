@@ -52,7 +52,7 @@ implementation 'com.aspose:aspose-ocr:23.9'
 
 前置条件搞定后，让我们进入代码实现。
 
-![Create searchable PDF illustration showing a scanned document turning into searchable text](/images/create-searchable-pdf.png)
+
 
 *图片替代文字：创建可搜索 PDF 的示意图，展示扫描文档转化为可搜索文本的过程*
 

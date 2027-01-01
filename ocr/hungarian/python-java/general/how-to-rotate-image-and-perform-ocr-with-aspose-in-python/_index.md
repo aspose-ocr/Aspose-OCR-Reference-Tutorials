@@ -72,7 +72,7 @@ rotated_image = source_image.rotate_flip(RotateFlipType.ROTATE_90_CLOCKWISE)
 > **Különleges eset:** Ha nem vagy biztos benne, hogy a képnek 90°, 180° vagy 270°-os fordításra van-e szüksége, ellenőrizheted a `source_image.width` és `source_image.height` értékeket, vagy használhatod az `exif` orientációs címkéket. Az Aspose `rotate_flip` metódusa támogatja a `ROTATE_180` és `ROTATE_270_CLOCKWISE` opciókat is.
 
 > **Image preview (optional):**  
-> ![hogyan forgassunk képet példa](/assets/rotate-demo.png "Hogyan forgassunk képet – forgatás előtti és utáni állapot")
+> 
 
 ---
 

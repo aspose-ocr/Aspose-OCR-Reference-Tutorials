@@ -252,7 +252,7 @@ Anda sekarang memiliki solusi lengkap end‑to‑end untuk **mengubah catatan me
 
 Silakan sesuaikan contoh, tambahkan kamus Anda sendiri, dan bagikan pengalaman Anda di komentar. Selamat coding!
 
-![Screenshot showing corrected OCR output for handwritten notes](/images/ocr_handwritten_notes_result.png "ocr handwritten notes output")
+
 
 ---
 

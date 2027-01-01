@@ -42,7 +42,7 @@ También cubriremos el “cómo” y el “por qué” detrás de cada paso, de 
 
 Al final de esta guía podrás **ejecutar OCR en PNG** a velocidad GPU y controlar con confianza la huella de memoria de tus trabajos OCR.
 
-![Diagrama que muestra ejecutar OCR en PNG con aceleración GPU](run-ocr-on-png-diagram.png "ejemplo de ejecutar OCR en PNG")
+
 
 ## Requisitos previos
 

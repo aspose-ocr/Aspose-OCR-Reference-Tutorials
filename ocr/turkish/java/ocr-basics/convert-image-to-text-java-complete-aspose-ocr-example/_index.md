@@ -195,10 +195,10 @@ Deney yapmaktan çekinmeyin: farklı dilleri deneyin, PDF'leri `OcrImage.fromPdf
 
 Sorularınız mı var ya da zor bir görüntüyle mi karşılaştınız? Aşağıya bir yorum bırakın, iyi kodlamalar!
 
-![convert image to text java örnek çıktısı](image.png "convert image to text java")
+
 
 ## Sonra Ne Öğrenmelisin?
 
-- [Aspose OCR ile Metin Görüntüsü Tanıma – Tam Java OCR Öğreticisi](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Aspose.OCR BufferedImage kullanarak Java'da Görüntüyü Metne Dönüştür](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [Aspose.OCR for Java kullanarak URL'den Görüntü Metni Çıkarma](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Aspose OCR ile Metin Görüntüsü Tanıma – Tam Java OCR Öğreticisi](/ocr/tr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Aspose.OCR BufferedImage kullanarak Java'da Görüntüyü Metne Dönüştür](/ocr/tr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Aspose.OCR for Java kullanarak URL'den Görüntü Metni Çıkarma](/ocr/tr/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

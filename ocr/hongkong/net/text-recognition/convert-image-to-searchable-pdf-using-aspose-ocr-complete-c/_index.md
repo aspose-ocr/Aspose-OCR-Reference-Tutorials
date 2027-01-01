@@ -275,6 +275,6 @@ PdfAStandard = PdfAStandard.PdfA1b
 
 以下教學與本指南緊密相關，能進一步擴充你所學的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，助你掌握更多 API 功能，或探索其他實作方式。
 
-- [如何在 .NET 使用 Aspose.OCR 進行 PDF OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [C# 影像轉 PDF – 儲存多頁 OCR 結果](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/spanish/net/text-recognition/recognize-pdf/)
+- [如何在 .NET 使用 Aspose.OCR 進行 PDF OCR](/ocr/zh-hant/net/text-recognition/recognize-pdf/)
+- [C# 影像轉 PDF – 儲存多頁 OCR 結果](/ocr/zh-hant/net/ocr-optimization/save-multipage-result-as-document/)
+- [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/zh-hant/net/text-recognition/recognize-pdf/)

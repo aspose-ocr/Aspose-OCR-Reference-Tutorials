@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-12-03
 description: Scopri come elencare i modelli AI locali, recuperare il percorso di archiviazione
   del modello e verificare che il motore AI sia inizializzato in pochi semplici passaggi.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -273,5 +273,5 @@ Sentiti libero di adattare lo script al tuo ambiente, sperimentare con funzional
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [elencare i modelli nella cache – come visualizzare la cartella della cache e mostrare la directory della cache](/ocr/english/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
-- [come eliminare file in Python – tutorial per svuotare la cache dei modelli](/ocr/english/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)
+- [elencare i modelli nella cache – come visualizzare la cartella della cache e mostrare la directory della cache](/ocr/it/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
+- [come eliminare file in Python – tutorial per svuotare la cache dei modelli](/ocr/it/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)

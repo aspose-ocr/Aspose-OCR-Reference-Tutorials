@@ -148,7 +148,7 @@ class OfflineModeTutorial
 
 Jalankan program (`dotnet run` dari terminal atau tekan F5 di Visual Studio) dan perhatikan output konsol. Jika semuanya terhubung dengan benar, Anda baru saja **mengekstrak teks dari gambar** tanpa pernah meninggalkan mesin Anda.
 
-![ekstrak teks dari gambar menggunakan mode offline Aspose OCR](extract-text-image.png)
+
 
 *Teks alt gambar: “ekstrak teks dari gambar menggunakan mode offline Aspose OCR”*  
 

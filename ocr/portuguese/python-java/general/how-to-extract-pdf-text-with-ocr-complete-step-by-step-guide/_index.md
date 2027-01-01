@@ -211,6 +211,6 @@ Próximos passos? Experimente trocar o modo padrão do motor por uma configuraç
 
 ---
 
-![exemplo de como extrair pdf](images/ocr_flowchart.png){alt="diagrama de fluxo de como extrair pdf"}
+
 
 ---

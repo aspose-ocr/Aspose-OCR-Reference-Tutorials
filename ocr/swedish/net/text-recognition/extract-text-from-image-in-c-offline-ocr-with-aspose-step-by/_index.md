@@ -202,7 +202,7 @@ Var och en av dessa utökningar bygger på samma grundmönster som vi just gick 
 
 Nedan är ett enkelt flödesdiagram som sammanfattar offline‑OCR‑pipeline.  
 
-![Flödesdiagram för extrahera text från bild som visar nedladdning → konfigurering → ladda bild → igenkänning → utdata](/images/ocr-flow.png)
+
 
 *Bildens alt‑text:* *Extrahera text från bild – offline OCR‑pipeline‑illustration.*
 

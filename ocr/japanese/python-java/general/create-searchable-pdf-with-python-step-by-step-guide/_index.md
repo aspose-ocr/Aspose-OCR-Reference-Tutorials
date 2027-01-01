@@ -220,10 +220,10 @@ pdf_save_options.compression = "None"
 
 **how to run OCR** に関して他の言語やフレームワークでの質問があれば、下のコメント欄にどうぞ。Happy coding!
 
-![スキャン画像 → OCRエンジン → 検索可能なPDF（create searchable pdf）のフローを示す図](searchable-pdf-flow.png "検索可能なPDFフローダイアグラム")
+
 
 ## 次に学ぶべきことは？
 
-- [Aspose.OCR を使用した .NET での PDF OCR 方法](/ocr/english/net/text-recognition/recognize-pdf/)
-- [C# で画像を PDF に変換 – マルチページ OCR 結果の保存](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [Aspose.OCR を使用した言語別画像テキスト OCR 方法](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose.OCR を使用した .NET での PDF OCR 方法](/ocr/ja/net/text-recognition/recognize-pdf/)
+- [C# で画像を PDF に変換 – マルチページ OCR 結果の保存](/ocr/ja/net/ocr-optimization/save-multipage-result-as-document/)
+- [Aspose.OCR を使用した言語別画像テキスト OCR 方法](/ocr/ja/java/ocr-operations/perform-ocr-language-selection/)

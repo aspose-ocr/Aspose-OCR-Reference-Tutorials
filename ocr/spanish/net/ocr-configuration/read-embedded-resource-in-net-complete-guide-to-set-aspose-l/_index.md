@@ -209,7 +209,7 @@ string json = await reader.ReadToEndAsync();
 
 ## Visión general visual
 
-![Diagrama que ilustra cómo leer un recurso incrustado y establecer la licencia de Aspose](read-embedded-resource-diagram.png)
+
 
 *Texto alternativo:* leer recurso incrustado – diagrama que muestra la incrustación, la recuperación con GetManifestResourceStream y la aplicación de la licencia de Aspose.
 

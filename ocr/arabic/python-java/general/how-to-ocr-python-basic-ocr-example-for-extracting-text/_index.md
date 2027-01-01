@@ -182,4 +182,4 @@ Your scanned document’s text appears here, line by line.
 
 هل لديك أسئلة حول حالات الحافة، حزم اللغات، أو تحسين الأداء؟ اترك تعليقًا أدناه، وبرمجة سعيدة!
 
-![how to ocr python example](/images/ocr-python-example.png "Screenshot of how to ocr python script output")
+

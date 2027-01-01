@@ -111,7 +111,7 @@ This is an offline test.
 
 Om utskriften är tom, dubbelkolla `ResourcesPath` och se till att språkmodulen (t.ex. `English`) finns.
 
-![igenkänna text från bild med Aspose OCR](/images/offline_ocr_demo.png "igenkänna text från bild")
+
 
 *Skärmdumpen ovan visar konsolutdata efter att ha extraherat text från png.*
 

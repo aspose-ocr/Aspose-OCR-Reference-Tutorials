@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: जानें कैसे कैश किए गए मॉडल की सूची बनाएं और अपने कंप्यूटर पर कैश डायरेक्टरी
   को जल्दी से दिखाएं। इसमें कैश फ़ोल्डर को देखने और स्थानीय AI मॉडल स्टोरेज को प्रबंधित
   करने के चरण शामिल हैं।
-draft: false
 keywords:
 - list cached models
 - show cache directory

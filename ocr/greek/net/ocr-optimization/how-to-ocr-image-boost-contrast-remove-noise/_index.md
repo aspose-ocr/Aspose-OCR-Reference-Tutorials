@@ -38,7 +38,7 @@ url: /el/net/ocr-optimization/how-to-ocr-image-boost-contrast-remove-noise/
 
 Αυτό είναι όλο. Αν έχετε αυτά, μπορούμε να περάσουμε κατευθείαν στον κώδικα.
 
-![how to ocr image example](/images/ocr-demo.png){alt="παράδειγμα πώς να κάνετε OCR εικόνας"}
+
 
 ## Step 1: Initialize the OCR Engine – how to ocr image correctly  
 

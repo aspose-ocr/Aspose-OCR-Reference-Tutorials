@@ -40,7 +40,7 @@ Kami akan membahas cara **load image for OCR**, cara **create OCR engine**, dan 
 
 Jika Anda sudah memiliki semua itu, bagus—Anda siap. Jika belum, unduh Python dari python.org dan jalankan perintah pip; hanya memerlukan satu menit.
 
-![perform OCR on image example](/images/ocr-example.png)
+
 
 *Alt text: perform OCR on image – contoh output yang menampilkan teks yang diekstrak.*
 

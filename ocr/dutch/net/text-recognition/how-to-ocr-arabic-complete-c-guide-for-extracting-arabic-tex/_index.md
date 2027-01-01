@@ -205,7 +205,7 @@ Probeer het met je eigen afbeeldingen, pas de DPI aan en experimenteer met batch
 
 ---
 
-![Schermafbeelding die laat zien hoe OCR Arabisch output in console](/images/ocr-arabic-output.png "voorbeeld hoe OCR Arabisch")
+
 
 *Afbeeldingsalt‑tekst: voorbeeld van OCR Arabisch console‑output*
 

@@ -72,7 +72,7 @@ Aspose का कोई पूर्व अनुभव आवश्यक न�
 
 यदि आप जल्दी शुरू करना चाहते हैं, तो बस Aspose वेबसाइट से JAR डाउनलोड करें और उसे अपने क्लासपाथ में जोड़ें।
 
-![Diagram showing OCR workflow that recognize text from image and extracts technical content](ocr-workflow.png){alt="इमेज से टेक्स्ट पहचानने का वर्कफ़्लो डायग्राम"}
+
 
 ## चरण 1: Aspose OCR इंजन को इनिशियलाइज़ करें
 
@@ -196,6 +196,6 @@ Files.write(Paths.get("output.json"), json.getBytes(StandardCharsets.UTF_8));
 
 ## संबंधित ट्यूटोरियल्स
 
-- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/hi/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/hi/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/hi/java/ocr-operations/perform-ocr-language-selection/)

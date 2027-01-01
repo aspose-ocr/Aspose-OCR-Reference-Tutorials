@@ -40,7 +40,7 @@ Hiç **perform OCR on image** yapmanız gerektiğinde, hangi kütüphaneyi seçe
 
 Eğer zaten bunlara sahipseniz, harika—hazırsınız. Değilse, python.org'dan Python'u indirin ve pip komutunu çalıştırın; sadece bir dakikanızı alır.
 
-![görüntüde OCR örnek](/images/ocr-example.png)
+
 
 *Alt metin: perform OCR on image – çıkarılan metni gösteren örnek çıktı.*
 

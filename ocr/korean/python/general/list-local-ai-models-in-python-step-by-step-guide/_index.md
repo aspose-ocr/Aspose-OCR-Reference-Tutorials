@@ -244,6 +244,6 @@ Model directory: /home/user/.ai/models
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Python으로 머신러닝 모델 목록 보기 – 빠른 가이드](/ocr/english/python/general/list-machine-learning-models-with-python-quick-guide/)
-- [Python에서 기계 학습 모델 목록 – 빠른 가이드](/ocr/hungarian/python/general/list-machine-learning-models-with-python-quick-guide/)
-- [Python으로 자동 학습 모델 목록 – 빠른 가이드](/ocr/spanish/python/general/list-machine-learning-models-with-python-quick-guide/)
+- Python으로 머신러닝 모델 목록 보기 – 빠른 가이드
+- Python에서 기계 학습 모델 목록 – 빠른 가이드
+- Python으로 자동 학습 모델 목록 – 빠른 가이드

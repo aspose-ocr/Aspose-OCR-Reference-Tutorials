@@ -214,7 +214,7 @@ Aspose OCR bekerja dengan aliran gambar, jadi Anda harus meraster setiap halaman
 
 ## Ringkasan Visual
 
-![cara mengaktifkan gpu untuk mesin Java OCR](/images/gpu-ocr.png "Diagram yang menunjukkan pipeline OCR dipercepat GPU")
+
 
 *Diagram ini menggambarkan alur dari pemuatan gambar → OCR dengan GPU → ekstraksi teks.*
 

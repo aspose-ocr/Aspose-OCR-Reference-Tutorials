@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Hogyan végezzünk OCR-t lépésről lépésre, és javítsuk az OCR pontosságát
   egyszerű szöveges OCR technikákkal. Ismerje meg a gyors munkafolyamatot a megbízható
   szövegkinyeréshez.
-draft: false
 keywords:
 - how to run OCR
 - improve OCR accuracy
@@ -264,6 +264,6 @@ Ha kíváncsi vagy a következő lépésekre, fontold meg az alábbi fejlesztés
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan OCR-eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Hogyan használjunk OCR-t – Haladó technikák az Aspose.OCR-rel Java-ban](/ocr/english/java/advanced-ocr-techniques/)
-- [OCR pontosság javítása – Területek felismerése mód OCR-ban](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)
+- [Hogyan OCR-eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)
+- [Hogyan használjunk OCR-t – Haladó technikák az Aspose.OCR-rel Java-ban](/ocr/hu/java/advanced-ocr-techniques/)
+- [OCR pontosság javítása – Területek felismerése mód OCR-ban](/ocr/hu/net/text-recognition/ocr-detect-areas-mode/)

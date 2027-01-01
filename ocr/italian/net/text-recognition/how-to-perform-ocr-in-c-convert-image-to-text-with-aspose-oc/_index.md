@@ -227,10 +227,10 @@ Qual è il prossimo passo? Prova a fornire al motore PDF (convertendo ogni pagin
 
 Sentiti libero di lasciare un commento se incontri difficoltà o scopri un trucco intelligente—buona programmazione!
 
-![How to perform OCR example](/images/ocr-example.png "How to perform OCR in C# – visual overview")
+
 
 ## Tutorial correlati
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/it/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Convert Image to Text – Perform OCR on Image from URL](/ocr/it/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/it/net/image-and-drawing-recognition/perform-ocr-on-image/)

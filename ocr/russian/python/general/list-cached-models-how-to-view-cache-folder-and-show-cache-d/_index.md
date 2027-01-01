@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: Узнайте, как вывести список кэшированных моделей и быстро отобразить
   каталог кэша на вашем компьютере. Включает шаги по просмотру папки кэша и управлению
   локальным хранилищем моделей ИИ.
-draft: false
 keywords:
 - list cached models
 - show cache directory

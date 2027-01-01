@@ -285,6 +285,6 @@ Sinta‑se à vontade para ajustar o exemplo, integrá‑lo ao seu pipeline de g
 
 ## Tutoriais Relacionados
 
-- [Como fazer OCR de PDF em .NET com Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Como fazer OCR de PDF em .NET com Aspose.OCR](/ocr/spanish/net/text-recognition/recognize-pdf/)
-- [Como fazer OCR de PDF em .NET usando Aspose.OCR](/ocr/arabic/net/text-recognition/recognize-pdf/)
+- [Como fazer OCR de PDF em .NET com Aspose.OCR](/ocr/pt/net/text-recognition/recognize-pdf/)
+- [Como fazer OCR de PDF em .NET com Aspose.OCR](/ocr/pt/net/text-recognition/recognize-pdf/)
+- [Como fazer OCR de PDF em .NET usando Aspose.OCR](/ocr/pt/net/text-recognition/recognize-pdf/)

@@ -79,7 +79,7 @@ Load your image, turn on GPU, and call `recognize`—that’s all you need. Enab
 
 No Maven? Just drop the JAR into your classpath.
 
-![How to enable GPU tutorial](gpu-ocr.png)
+
 
 [How to enable GPU tutorial](gpu-ocr.png)
 

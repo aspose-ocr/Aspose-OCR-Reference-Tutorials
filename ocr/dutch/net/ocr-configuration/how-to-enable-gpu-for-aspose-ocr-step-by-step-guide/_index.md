@@ -119,7 +119,7 @@ var ocrEngine = new OcrEngine
 
 ### Visueel overzicht  
 
-![Diagram die toont hoe de OCR-engine werk uitbesteedt aan de GPU wanneer “how to enable gpu” is ingesteld](/images/enable-gpu-diagram.png){: .center .responsive alt="hoe gpu in te schakelen"}
+
 
 [Diagram die toont hoe de OCR-engine werk uitbesteedt aan de GPU wanneer “how to enable gpu” is ingesteld](/images/enable-gpu-diagram.png)
 

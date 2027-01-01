@@ -240,4 +240,4 @@ Se você achou este guia útil, dê uma estrela, compartilhe com um colega ou ap
 
 ---  
 
-![exemplo de como reconhecer hindi](images/hindi_ocr_demo.png)
+

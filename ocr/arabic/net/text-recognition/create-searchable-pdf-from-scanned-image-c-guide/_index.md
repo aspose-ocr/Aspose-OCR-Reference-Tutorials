@@ -38,7 +38,7 @@ url: /ar/net/text-recognition/create-searchable-pdf-from-scanned-image-c-guide/
 
 هذا كل شيء—لا مكتبات إضافية، ولا إعدادات معقدة. جاهز؟ هيا نبدأ.
 
-![إنشاء مثال PDF قابل للبحث](create-searchable-pdf.png "إنشاء مثال PDF قابل للبحث")
+
 
 ## الخطوة 1 – تهيئة محرك OCR (إنشاء PDF قابل للبحث)
 

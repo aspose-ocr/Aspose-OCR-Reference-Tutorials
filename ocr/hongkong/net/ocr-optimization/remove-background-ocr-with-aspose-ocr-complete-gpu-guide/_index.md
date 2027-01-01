@@ -36,7 +36,7 @@ url: /zh-hant/net/ocr-optimization/remove-background-ocr-with-aspose-ocr-complet
 
 > **先決條件** – .NET 6+（或 .NET Core 3.1+）、Visual Studio 2022（或任何 IDE）、具備 CUDA 支援的 NVIDIA GPU，以及 Aspose.OCR for .NET 授權。若尚未取得授權，可向 Aspose 申請免費暫時金鑰。
 
-![remove background ocr 範例](remove-background-ocr.png "remove background ocr"){: .align-center alt="remove background ocr"}
+
 
 ## 第一步：Remove Background OCR – 初始化 GPU 引擎
 

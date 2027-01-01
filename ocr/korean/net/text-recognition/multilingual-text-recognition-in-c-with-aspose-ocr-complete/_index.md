@@ -238,4 +238,4 @@ class Program
 
 ---
 
-![다국어 텍스트 인식 흐름을 보여주는 다이어그램 – 이미지 로드, 언어 설정, OCR 실행, 텍스트 얻기](/images/multilingual-ocr-flow.png "다국어 텍스트 인식 흐름 다이어그램")
+

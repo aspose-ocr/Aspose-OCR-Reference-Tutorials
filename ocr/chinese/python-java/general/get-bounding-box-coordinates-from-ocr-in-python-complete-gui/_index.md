@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: 使用 Python 从图像获取边界框坐标。学习如何在几分钟内使用 Aspose OCR 和 JSON 解析从图像中提取文本。
-draft: false
 keywords:
 - get bounding box coordinates
 - extract text from image python
@@ -312,5 +312,5 @@ def box_to_rect(box):
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在自己的项目中探索替代实现方案。
 
-- [如何在图像识别中使用 Aspose OCR 获取 JSON 结果](/ocr/english/net/text-recognition/get-result-as-json/)
-- [通过准备矩形在 OCR 中提取图像文本](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [如何在图像识别中使用 Aspose OCR 获取 JSON 结果](/ocr/zh/net/text-recognition/get-result-as-json/)
+- [通过准备矩形在 OCR 中提取图像文本](/ocr/zh/net/ocr-optimization/prepare-rectangles/)

@@ -37,7 +37,7 @@ url: /ar/net/text-recognition/c-ocr-tutorial-extract-text-from-jpg-images/
 
 هذا كل شيء. لا تبعيات ثقيلة، لا خدمات خارجية، وبالتأكيد لا ملفات إعدادات غامضة.
 
-![مخطط دليل c# OCR](ocr-diagram.png "مخطط دليل c# OCR")
+
 
 ## الخطوة 1: تثبيت حزمة OCR
 

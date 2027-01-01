@@ -83,7 +83,7 @@ In the beginning God created the heavens and the earth.
 
 เท่านั้น—การทำ **extract text from DJVU** ครั้งแรกของคุณสำเร็จแล้ว
 
-![วิธีใช้ OCR](/images/ocr-demo.png "ภาพหน้าจอแสดงวิธีใช้ OCR ในแอปคอนโซล C#")
+
 
 *ข้อความแทนภาพ: “วิธีใช้ OCR” ภาพหน้าจอของผลลัพธ์คอนโซล.*
 

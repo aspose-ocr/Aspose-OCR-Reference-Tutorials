@@ -191,12 +191,12 @@ Chúng tôi vừa hoàn thành một **aspose ocr java tutorial** hướng dẫn
 
 Hãy chạy thử mã, thử nghiệm với các ảnh khác nhau, và để engine sửa lỗi chính tả gây bất ngờ cho bạn. Có câu hỏi hoặc ảnh khó xử lý? Hãy để lại bình luận bên dưới — chúc lập trình vui!
 
-![Screenshot of OCR output in console – aspose ocr java tutorial](/images/ocr-console-output.png "aspose ocr java tutorial output")
+
 
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh có thể chạy được cùng với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách thiết lập giấy phép và xác minh Aspose.OCR License trong Java](/ocr/english/java/ocr-basics/set-license/)
-- [Trích xuất văn bản từ hình ảnh – Cơ bản OCR với Aspose.OCR cho Java](/ocr/english/java/ocr-basics/)
-- [Trích xuất văn bản từ ảnh Java với Aspose.OCR chế độ Detect Areas](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Cách thiết lập giấy phép và xác minh Aspose.OCR License trong Java](/ocr/vi/java/ocr-basics/set-license/)
+- [Trích xuất văn bản từ hình ảnh – Cơ bản OCR với Aspose.OCR cho Java](/ocr/vi/java/ocr-basics/)
+- [Trích xuất văn bản từ ảnh Java với Aspose.OCR chế độ Detect Areas](/ocr/vi/java/ocr-operations/perform-ocr-detect-areas-mode/)

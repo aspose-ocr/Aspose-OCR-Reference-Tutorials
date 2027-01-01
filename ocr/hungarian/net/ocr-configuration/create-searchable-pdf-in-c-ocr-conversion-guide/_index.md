@@ -47,7 +47,7 @@ Ha azon gondolkodsz, *miért érdemes kereshető PDF‑et készíteni*, gondolj 
 
 ---
 
-![Kereshető PDF példája](image.png "Képernyőkép egy Aspose OCR‑rel létrehozott kereshető PDF‑ről")
+
 
 ## 1. lépés – Aspose OCR for .NET telepítése  
 

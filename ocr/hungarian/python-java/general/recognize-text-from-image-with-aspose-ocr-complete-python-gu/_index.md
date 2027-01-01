@@ -251,11 +251,11 @@ Innen tovább:
 
 A lehetőségek olyan szélesek, mint a digitalizálandó dokumentumok. Van egy nehéz kép, ami nem akar együttműködni? Írj egy megjegyzést, és együtt megoldjuk. Boldog kódolást!
 
-![szöveg felismerése képről példa](/images/ocr_example.png "szöveg felismerése képről – Aspose OCR kimenet")
+
 
 ## Mit érdemes még megtanulni?
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépés‑ről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit és alternatív megvalósítási módokat a saját projektjeidben.
 
-- [szöveg felismerése képen több nyelven Aspose OCR‑rel](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Hogyan állítsuk be a küszöbértéket OCR képfelismerésnél](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [szöveg felismerése képen több nyelven Aspose OCR‑rel](/ocr/hu/net/ocr-settings/working-with-different-languages/)
+- [Hogyan állítsuk be a küszöbértéket OCR képfelismerésnél](/ocr/hu/net/ocr-settings/set-threshold-value/)

@@ -97,7 +97,7 @@ Nauczysz się, jak:
 
 Nie jest wymagana żadna zewnętrzna dokumentacja — wystarczy skopiować‑wkleić kod i kilka wskazówek najlepszych praktyk.
 
-![Diagram sprawdzania obsługi języka OCR](image.png "Diagram pokazujący, jak sprawdzić obsługę języka OCR w aplikacji konsolowej C#")
+
 [Diagram sprawdzania obsługi języka OCR](image.png "Diagram pokazujący, jak sprawdzić obsługę języka OCR w aplikacji konsolowej C#")
 
 ## Szybkie odpowiedzi

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Tìm hiểu cách nhận dạng văn bản từ hình ảnh và trích xuất văn bản từ
   file JPEG bằng Aspose OCR. Hướng dẫn từng bước để cải thiện độ chính xác của OCR
   và tải hình ảnh cho OCR.
-draft: false
 keywords:
 - recognize text from image
 - extract text from jpeg
@@ -38,7 +38,7 @@ Tin tốt? Với Aspose OCR for Java, bạn có thể **nhận dạng văn bản
 
 Không cần thư viện gốc bổ sung, không cần khóa đám mây—chỉ cần Java thuần.
 
-![nhận dạng văn bản từ hình ảnh bằng Aspose OCR](image.png)
+
 
 *Văn bản thay thế: nhận dạng văn bản từ hình ảnh bằng Aspose OCR*
 

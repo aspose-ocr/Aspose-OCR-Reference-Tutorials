@@ -284,10 +284,10 @@ Van kérdésed a teljesítményhangolással, licenceléssel vagy az OCR webszolg
 
 ---
 
-![Konzol kimenet képernyőképe, amely bemutatja, hogyan használjunk OCR-t C#-ban kínai szöveg felismeréséhez JPG képből](ocr-chinese-demo.png "hogyan használjunk OCR konzol kimenetet")
+
 
 ## Kapcsolódó útmutatók
 
-- [Képszöveg kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [szöveg felismerése képen több nyelvhez az Aspose OCR-rel](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Hogyan nyerjünk ki szöveget képből téglalapok előkészítésével az OCR-ben](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Képszöveg kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [szöveg felismerése képen több nyelvhez az Aspose OCR-rel](/ocr/hu/net/ocr-settings/working-with-different-languages/)
+- [Hogyan nyerjünk ki szöveget képből téglalapok előkészítésével az OCR-ben](/ocr/hu/net/ocr-optimization/prepare-rectangles/)

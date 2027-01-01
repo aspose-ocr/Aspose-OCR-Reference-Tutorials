@@ -211,7 +211,7 @@ That’s the whole program—no external services, no hidden configuration files
 
 ## 시각적 개요
 
-![GPU를 사용한 OCR 활성화 방법](gpu-ocr-diagram.png "이미지 로딩에서 GPU 가속 OCR까지의 흐름을 보여주는 다이어그램")
+
 
 [GPU를 사용한 OCR 활성화 방법](gpu-ocr-diagram.png "이미지 로딩에서 GPU 가속 OCR까지의 흐름을 보여주는 다이어그램")
 

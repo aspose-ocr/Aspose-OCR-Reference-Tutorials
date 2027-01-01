@@ -174,4 +174,4 @@ if __name__ == "__main__":
 
 ---
 
-![مثال على كيفية استخدام Aspose OCR](/images/aspose-ocr-handwriting.png "كيفية استخدام Aspose OCR لقراءة الملاحظات المكتوبة بخط اليد")
+

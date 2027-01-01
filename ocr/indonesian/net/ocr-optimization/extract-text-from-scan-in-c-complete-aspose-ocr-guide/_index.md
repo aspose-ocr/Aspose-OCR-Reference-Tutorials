@@ -127,7 +127,7 @@ Thank you for your business!
 
 Jika output terlihat berantakan, periksa kembali bahwa jalur gambar sudah benar dan opsi pra‑pemrosesan diaktifkan. Seringkali rotasi halus atau noise berat menjadi penyebabnya.
 
-![ekstrak teks dari scan contoh](/images/ocr-example.png)
+
 
 *Alt text: screenshot menunjukkan ekstrak teks dari scan menggunakan Aspose OCR dalam C#*
 

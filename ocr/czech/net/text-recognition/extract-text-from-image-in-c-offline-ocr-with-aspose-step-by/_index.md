@@ -220,7 +220,7 @@ Každé z těchto rozšíření staví na stejném základním vzoru, který jsm
 
 Níže je jednoduchý diagram toku, který shrnuje offline OCR pipeline.  
 
-![Extract text from image flow diagram showing download → configure → load image → recognize → output](/images/ocr-flow.png)
+
 
 *Alt text obrázku:* *Extrahovat text z obrázku – ilustrace offline OCR pipeline.*
 

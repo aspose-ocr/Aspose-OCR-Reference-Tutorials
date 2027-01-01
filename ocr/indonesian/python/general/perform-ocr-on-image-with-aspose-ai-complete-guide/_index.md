@@ -63,7 +63,7 @@ Dalam tutorial ini kita akan melangkah melalui seluruh alur: memuat gambar, menj
 
 Tidak diperlukan pengalaman sebelumnya dengan Aspose—hanya lingkungan Python 3 yang berfungsi dan gambar pilihan Anda. Mari kita mulai.
 
-![Contoh Lakukan OCR pada gambar](image.png "Diagram yang menunjukkan alur OCR – lakukan OCR pada gambar")
+
 
 ## Langkah 1 – Inisialisasi Mesin OCR dan Muat Gambar Anda
 
@@ -234,5 +234,5 @@ Jangan ragu bereksperimen—ganti gambar, ubah pengaturan post‑processor, atau
 
 Tutorial berikut membahas topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
-- [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
+- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/id/net/text-recognition/get-result-as-json/)
+- [recognize text image with Aspose OCR for multiple languages](/ocr/id/net/ocr-settings/working-with-different-languages/)

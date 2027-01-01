@@ -314,7 +314,7 @@ Heb je vragen over een specifiek randgeval, of wil je delen hoe je dit in een mo
 
 ---
 
-![voorbeeld van OCR-afbeelding](/images/ocr-handwritten-example.png "OCR-afbeelding van handgeschreven notities")
+
 
 **Laatst bijgewerkt:** 2026-09-28  
 **Getest met:** Aspose OCR for Java 24.11  

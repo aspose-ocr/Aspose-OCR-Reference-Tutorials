@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: 在 Python 中快速进行图像 OCR。学习如何加载用于 OCR 的图像、从扫描表单中提取文本，以及在 Python 中使用 OCR 识别图像。
-draft: false
 keywords:
 - perform OCR on image
 - load image for OCR
@@ -204,11 +204,11 @@ if __name__ == "__main__":
 
 运行脚本，调整阈值，便能在几分钟内让文档可搜索。有什么问题或遇到顽固的表单？在下方留言，我们一起排查。祝编码愉快！
 
-![对图像执行 OCR 示例](example.png "对图像执行 OCR")
+
 
 ## 接下来应该学习什么？
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行扩展。每个资源都提供完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方式。
 
-- [如何使用 AspOCR：针对 .NET 的图像 OCR 预处理过滤器](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [使用 Aspose.OCR 通过语言选择提取图像文本（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [如何使用 AspOCR：针对 .NET 的图像 OCR 预处理过滤器](/ocr/zh/net/ocr-optimization/preprocessing-filters-for-image/)
+- [使用 Aspose.OCR 通过语言选择提取图像文本（C#）](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)

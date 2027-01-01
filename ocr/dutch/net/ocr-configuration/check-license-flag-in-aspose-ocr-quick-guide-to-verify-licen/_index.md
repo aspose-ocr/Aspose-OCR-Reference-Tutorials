@@ -224,4 +224,4 @@ Wat nu? Probeer deze controle te integreren in een grotere OCR‑pipeline, missc
 
 Als je tegen problemen aanloopt, laat dan een reactie achter hieronder. Happy coding, en moge je OCR‑runs volledig gelicentieerd blijven! 
 
-![check license flag screenshot](/images/check-license-flag.png "check license flag in Aspose OCR console output")
+

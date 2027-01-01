@@ -165,7 +165,7 @@ except ocr.OcrError as e:
 
 Az alábbi képernyőkép a bemutatóban használt mintaszámlát mutatja. Figyeld meg a kis dőlést – éppen ezt korrigálja az `auto_skew`.
 
-![how to perform OCR on an invoice](/images/ocr-example.png)
+
 
 *Alt text:* hogyan végezzünk OCR-t egy számla képen, amely automatikus dőléskorrekciót mutat.
 

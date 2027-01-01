@@ -204,4 +204,4 @@ Pronto para o próximo desafio? Tente encadear várias imagens para criar um flu
 
 Tem perguntas sobre um tipo de arquivo específico ou precisa de ajuda para ajustar o valor `ContrastBoost`? Deixe um comentário abaixo ou acesse os fóruns da Aspose. Feliz codificação, e que seu OCR esteja sempre impecável!  
 
-![Diagrama mostrando a imagem original inclinada à esquerda e o resultado corrigido e limpo à direita](deskew-diagram.png "Diagrama mostrando a imagem original inclinada e o resultado corrigido – exemplo de como corrigir inclinação de imagem")
+

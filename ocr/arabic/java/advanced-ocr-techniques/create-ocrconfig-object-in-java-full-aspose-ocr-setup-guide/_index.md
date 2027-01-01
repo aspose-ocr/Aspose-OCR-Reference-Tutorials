@@ -192,12 +192,12 @@ Hello
 
 هل لديك المزيد من الأسئلة؟ اترك تعليقًا، جرب حدودًا مختلفة، وتمنياتنا لك ببرمجة سعيدة! 
 
-![Screenshot showing how to create OCRConfig object in Java](/images/create-ocrconfig-object-java.png "create OCRConfig object Java example")
+
 
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تعيين الترخيص والتحقق من ترخيص Aspose.OCR في Java](/ocr/english/java/ocr-basics/set-license/)
-- [استخراج النص من صورة Java باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [التعرف على مستندات PDF باستخدام Aspose.OCR لـ Java](/ocr/hongkong/java/ocr-operations/recognize-pdf/)
+- [كيفية تعيين الترخيص والتحقق من ترخيص Aspose.OCR في Java](/ocr/ar/java/ocr-basics/set-license/)
+- [استخراج النص من صورة Java باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [التعرف على مستندات PDF باستخدام Aspose.OCR لـ Java](/ocr/ar/java/ocr-operations/recognize-pdf/)

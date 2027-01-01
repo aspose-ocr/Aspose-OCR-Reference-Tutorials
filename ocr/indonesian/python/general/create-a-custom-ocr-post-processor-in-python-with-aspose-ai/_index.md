@@ -199,4 +199,4 @@ Ekstensi ini dibangun di atas fondasi `Aspose OCR AI` yang sama yang baru saja A
 
 Tutorial berikut mencakup topik terkait erat yang dibangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Pemrosesan Post OCR – Dapatkan Pilihan Karakter](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
+- [Pemrosesan Post OCR – Dapatkan Pilihan Karakter](/ocr/id/net/text-recognition/get-choices-for-recognized-characters/)

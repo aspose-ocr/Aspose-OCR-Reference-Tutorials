@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-03
 description: Aspose OCR lisansını yüklemek için Java’da ikili dosya okuyun. FileInputStream
   kullanımını, ikili veri işleme ve pratik ipuçlarını adım adım bu rehberde öğrenin.
-draft: false
 keywords:
 - read binary file java
 - Java FileInputStream

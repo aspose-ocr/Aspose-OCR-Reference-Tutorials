@@ -212,6 +212,6 @@ Recognized text:
 
 以下教程涵盖与本指南技术密切相关的主题，帮助您进一步学习。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何使用 Aspose.OCR for .NET 提取图像文本](/ocr/english/net/text-recognition/get-recognition-result/)
-- [使用 Aspose.OCR 提取图像文本并选择语言的 C# 示例](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [使用 Aspose OCR 提取图像文本 – C# 快速入门](/ocr/english/net/text-recognition/extract-text-from-image-with-aspose-ocr-c-quickstart/)
+- [如何使用 Aspose.OCR for .NET 提取图像文本](/ocr/zh/net/text-recognition/get-recognition-result/)
+- [使用 Aspose.OCR 提取图像文本并选择语言的 C# 示例](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [使用 Aspose OCR 提取图像文本 – C# 快速入门](/ocr/zh/net/text-recognition/extract-text-from-image-with-aspose-ocr-c-quickstart/)

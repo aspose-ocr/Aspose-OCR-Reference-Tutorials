@@ -40,7 +40,7 @@ url: /ru/net/text-recognition/how-to-ocr-arabic-in-c-complete-programming-guide/
 
 И всё. Никаких дополнительных OCR‑движков, нативных DLL, только одна ссылка на NuGet.
 
-![пример как выполнить OCR арабского](/images/ocr-arabic.png "скриншот как выполнить OCR арабского")
+
 
 ## Шаг 1 – Установите NuGet‑пакет Aspose.OCR
 

@@ -239,7 +239,7 @@ and the OCR engine has correctly read them.
 
 ## 이미지 예시 (시각 자료)
 
-![how to deskew image example](/images/deskew-example.png)
+
 
 *12° 회전되고 잡음이 섞인 스캔을 기울기 보정하고 정리한 전·후 이미지입니다.*
 

@@ -37,7 +37,7 @@ In diesem Tutorial gehen wir Schritt für Schritt durch ein eigenständiges Beis
 
 Wenn das vertraut klingt, los geht's.
 
-![how to perform OCR example](image.png){alt="how to perform OCR"}
+
 
 ## Wie man OCR mit Aspose.OCR in C# durchführt
 

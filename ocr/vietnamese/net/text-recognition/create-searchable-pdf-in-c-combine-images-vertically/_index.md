@@ -122,7 +122,7 @@ Hầu hết các tài liệu đã quét là PDF đa trang, vì vậy chúng ta c
 
 Tệp kết quả (`combined_searchable.pdf`) chứa văn bản có thể chọn, có thể tìm kiếm dưới mỗi hình ảnh trang—đúng là những gì bạn cần để **tạo PDF có thể tìm kiếm** từ các nguồn đã quét.
 
-![Create searchable PDF example](/images/create-searchable-pdf.png "create searchable pdf example")
+
 
 *Văn bản thay thế hình ảnh: ví dụ tạo PDF có thể tìm kiếm hiển thị một PDF đã kết hợp với văn bản có thể tìm kiếm.*
 

@@ -40,7 +40,7 @@ Vamos cobrir como **carregar imagem para OCR**, como **criar engine OCR**, e por
 
 Se você já tem tudo isso, ótimo — está pronto. Caso contrário, baixe o Python em python.org e execute o comando pip; leva apenas um minuto.
 
-![exemplo de execução de OCR em imagem](/images/ocr-example.png)
+
 
 *Texto alternativo: execução de OCR em imagem – exemplo de saída mostrando texto extraído.*
 

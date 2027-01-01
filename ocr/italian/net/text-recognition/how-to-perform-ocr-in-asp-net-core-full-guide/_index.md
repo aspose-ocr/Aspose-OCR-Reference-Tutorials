@@ -152,7 +152,7 @@ Se l'immagine non contiene caratteri riconoscibili, la stringa sarà vuota—nul
 
 Di seguito è un'immagine segnaposto che mostra la risposta JSON che riceverai dopo una richiesta OCR riuscita.
 
-![Risultato di come eseguire OCR – screenshot della risposta JSON che mostra il testo estratto](/images/ocr-result.png)
+
 
 *Testo alternativo:* **screenshot del risultato di come eseguire OCR che mostra il testo estratto dall'immagine**
 
@@ -229,6 +229,6 @@ Buon coding, e che il tuo testo sia sempre leggibile!
 
 ## Tutorial Correlati
 
-- [Come fare OCR su Immagine – Eseguire OCR su Immagine in Riconoscimento Immagine OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [Come Usare Aspose per Riconoscere Immagine da Stream in Riconoscimento Immagine OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Come Impostare il Valore di Soglia in Riconoscimento Immagine OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Come fare OCR su Immagine – Eseguire OCR su Immagine in Riconoscimento Immagine OCR](/ocr/it/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Come Usare Aspose per Riconoscere Immagine da Stream in Riconoscimento Immagine OCR](/ocr/it/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Come Impostare il Valore di Soglia in Riconoscimento Immagine OCR](/ocr/it/net/ocr-settings/set-threshold-value/)

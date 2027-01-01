@@ -232,4 +232,4 @@ Acabamos de cubrir **how to deskew image**, **how to denoise image**, y el flujo
 
 --- 
 
-![ejemplo de corrección de inclinación de imagen](/images/deskew-example.png "ejemplo de corrección de inclinación de imagen")
+

@@ -221,4 +221,4 @@ Apa selanjutnya? Cobalah mengintegrasikan pemeriksaan ini ke dalam pipeline OCR 
 
 Jika Anda mengalami kendala, tinggalkan komentar di bawah. Selamat coding, semoga proses OCR Anda selalu berlisensi penuh! 
 
-![check license flag screenshot](/images/check-license-flag.png "check license flag in Aspose OCR console output")
+

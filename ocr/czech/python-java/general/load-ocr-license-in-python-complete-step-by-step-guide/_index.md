@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Načtěte licenci OCR okamžitě a zjistěte, jak použít aktualizovanou licenci
   nebo nastavit soubor licence ve své Python aplikaci. Rychlé a spolehlivé nastavení
   OCR.
-draft: false
 keywords:
 - load OCR license
 - apply updated license
@@ -197,6 +197,6 @@ Jste připraveni na další výzvu? Zkuste integrovat tyto volání licencí do 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak nastavit licenci Aspose OCR a ověřit ji v Java](/ocr/english/java/ocr-basics/set-license/)
-- [Jak provést OCR textu z obrázku s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Jak extrahovat text z TIFF pomocí Aspose.OCR pro Java](/ocr/english/java/ocr-operations/recognize-tiff/)
+- [Jak nastavit licenci Aspose OCR a ověřit ji v Java](/ocr/cs/java/ocr-basics/set-license/)
+- [Jak provést OCR textu z obrázku s jazykem pomocí Aspose.OCR](/ocr/cs/java/ocr-operations/perform-ocr-language-selection/)
+- [Jak extrahovat text z TIFF pomocí Aspose.OCR pro Java](/ocr/cs/java/ocr-operations/recognize-tiff/)

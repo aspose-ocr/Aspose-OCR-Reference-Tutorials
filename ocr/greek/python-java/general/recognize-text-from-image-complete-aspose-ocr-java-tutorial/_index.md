@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Μάθετε πώς να αναγνωρίζετε κείμενο από εικόνα και να εξάγετε κείμενο
   από JPEG με το Aspose OCR. Οδηγός βήμα‑προς‑βήμα για τη βελτίωση της ακρίβειας του
   OCR και τη φόρτωση εικόνας για OCR.
-draft: false
 keywords:
 - recognize text from image
 - extract text from jpeg
@@ -40,7 +40,7 @@ url: /el/python-java/general/recognize-text-from-image-complete-aspose-ocr-java-
 
 ---
 
-![αναγνώριση κειμένου από εικόνα χρησιμοποιώντας Aspose OCR](image.png)
+
 
 *Alt text: αναγνώριση κειμένου από εικόνα χρησιμοποιώντας Aspose OCR*
 

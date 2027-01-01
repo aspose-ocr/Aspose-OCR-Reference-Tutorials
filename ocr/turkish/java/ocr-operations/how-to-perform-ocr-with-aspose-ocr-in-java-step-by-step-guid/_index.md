@@ -271,6 +271,6 @@ Bir deneyin, ayarları değiştirin ve OCR motorunun ağır işi sizin için yap
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.OCR Kullanarak Dil ile Görüntü Metni OCR Nasıl Yapılır](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Aspose.OCR for Java ile URL'den Görüntü Metni Nasıl Çıkarılır](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [Aspose OCR ile Metin Görüntüsü Tanıma – Tam Java OCR Öğreticisi](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Aspose.OCR Kullanarak Dil ile Görüntü Metni OCR Nasıl Yapılır](/ocr/tr/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose.OCR for Java ile URL'den Görüntü Metni Nasıl Çıkarılır](/ocr/tr/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Aspose OCR ile Metin Görüntüsü Tanıma – Tam Java OCR Öğreticisi](/ocr/tr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

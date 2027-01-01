@@ -68,7 +68,6 @@ Aspose OCR può elaborare **oltre 50** formati di immagine e gestire documenti f
 `GpuSettings` è un contenitore di configurazione che specifica i parametri di utilizzo della GPU per il motore OCR. Carica l'oggetto `GpuSettings`, abilitalo, scegli il dispositivo e imposta un limite di memoria. Questa configurazione in due righe è il fulcro dell'**abilitazione dell'accelerazione GPU**.
 
 ```java
-// ```java
 import com.aspose.ocr.GpuSettings;
 
 // Enable GPU acceleration and pick device 0
@@ -91,7 +90,6 @@ gpuSettings.setMemoryLimitMb(2048);    // Optional: cap GPU memory at 2 GB
 `OcrEngine` is the main class that performs OCR operations and manages the GPU context. Pass the configured `GpuSettings` instance to the `OcrEngine`. This step binds the GPU context to the OCR runtime, ensuring all subsequent OCR calls use the selected device and memory limits.
 
 ```java
-// ```java
 import com.aspose.ocr.OcrEngine;
 
 // Create the OCR engine and apply the GPU configuration
@@ -106,7 +104,6 @@ Il motore alloca uno stream CUDA legato al dispositivo selezionato, consentendo 
 `Image` rappresenta una bitmap in memoria che il motore OCR elabora. Carica un file immagine con il metodo `Image.load`. Questo metodo supporta PNG, JPEG, BMP, TIFF e diversi altri formati, gestendo automaticamente la conversione dei colori e il ridimensionamento necessari per una precisione OCR ottimale.
 
 ```java
-// ```java
 import com.aspose.ocr.Image;
 
 // Load the image you want to recognize
@@ -119,7 +116,6 @@ If you need to process many files, wrap the load‑and‑recognize calls in a lo
 `recognize` executes the full OCR pipeline and returns the extracted text as a string. Call `recognize` on the prepared `OcrEngine`. The method performs preprocessing, layout analysis, character classification, and returns a Unicode‑normalized `String` containing the extracted text.
 
 ```java
-// ```java
 // Execute OCR on the image using GPU‑accelerated engine
 String recognizedText = ocrEngine.recognize(inputImage);
 ```
@@ -132,7 +128,6 @@ String recognizedText = ocrEngine.recognize(inputImage);
 Stampa il risultato OCR o passalo alla tua logica di business. Questo passaggio finale conferma che il pipeline accelerato dalla GPU ha funzionato correttamente e ti offre un modo rapido per convalidare il testo estratto rispetto all'immagine di origine.
 
 ```java
-// ```java
 // Show the OCR result in the console
 System.out.println("GPU‑OCR result:\n" + recognizedText);
 ```
@@ -140,7 +135,6 @@ System.out.println("GPU‑OCR result:\n" + recognizedText);
 When you execute the program you should see clear, readable text similar to:
 
 ```java
-// ```
 GPU‑OCR result:
 The quick brown fox jumps over the lazy dog.
 ```
@@ -151,7 +145,6 @@ Se l'output appare illeggibile, verifica che l'immagine di origine sia di alta q
 `setMemoryLimitMb` limita la quantità di VRAM che il motore OCR può allocare, proteggendo altre applicazioni intensive di GPU dal rischio di esaurimento. Regola `memoryLimitMb` in base alla VRAM del tuo server e al carico di lavoro. Questa impostazione è essenziale quando la GPU è condivisa tra più servizi.
 
 ```java
-// ```java
 // Example: Dynamically adjust memory limit based on a config file
 int desiredLimit = Integer.parseInt(System.getProperty("gpu.mem.limit", "1024"));
 gpuSettings.setMemoryLimitMb(desiredLimit);
@@ -175,7 +168,6 @@ gpuSettings.setMemoryLimitMb(desiredLimit);
 Wrap the previous steps in a simple loop to process many files. The GPU context is reused automatically, giving near‑linear scaling for large batches.
 
 ```java
-// ```java
 import java.nio.file.*;
 import java.util.stream.*;
 

@@ -215,6 +215,6 @@ The quick brown fox jumps over the lazy dog.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية استخدام OCR في Java – استخراج النص من الصورة مع تصحيح إملائي](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-image-with-spell-co/)
-- [تحويل الصورة إلى نص في Java باستخدام Aspose OCR – دليل كامل](/ocr/english/java/ocr-operations/convert-image-to-text-in-java-using-aspose-ocr-full-guide/)
-- [كيفية تمكين GPU لـ OCR في Java – استخراج النص من الصورة](/ocr/english/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
+- [كيفية استخدام OCR في Java – استخراج النص من الصورة مع تصحيح إملائي](/ocr/ar/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-image-with-spell-co/)
+- [تحويل الصورة إلى نص في Java باستخدام Aspose OCR – دليل كامل](/ocr/ar/java/ocr-operations/convert-image-to-text-in-java-using-aspose-ocr-full-guide/)
+- [كيفية تمكين GPU لـ OCR في Java – استخراج النص من الصورة](/ocr/ar/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)

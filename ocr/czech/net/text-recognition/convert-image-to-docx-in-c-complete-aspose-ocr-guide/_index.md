@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2025-12-29
 description: Rychle převést obrázek na DOCX pomocí Aspose OCR v C#. Naučte se, jak
   extrahovat text z formuláře a uložit jej jako Word.
-draft: false
 keywords:
 - convert image to docx
 - extract text from form
@@ -29,7 +29,7 @@ Potřebujete **převést obrázek na DOCX**, ale nevíte, kde začít? Převod n
 
 > **Tip:** Aspose OCR funguje s .NET 6, .NET Framework 4.8 a .NET Core, takže tento kód můžete vložit prakticky do jakéhokoli C# projektu.
 
-![příklad převodu obrázku na docx](image.png "příklad převodu obrázku na docx")
+
 
 ## Co dosáhnete
 

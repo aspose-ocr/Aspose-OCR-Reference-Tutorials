@@ -142,7 +142,7 @@ Végül írja a PDF‑et a lemezre. Válasszon egy olyan útvonalat, amelyhez az
 
 Ha megnyitja a `result.pdf`‑et bármely PDF‑nézőben, láthatja az eredeti képet, és ki tudja jelölni a felismert cirill szöveget. Egy gyors keresés a forrásképen megjelenő szó után ki kell emeljen a megfelelő helyet a PDF‑ben.
 
-![OCR conversion result](/images/ocr-conversion.png){alt="Képernyőkép, amely az OCR konverziót mutatja képről PDF-re az Aspose OCR használatával C#-ban"}
+
 
 ## Teljes futtatható példa
 
@@ -228,6 +228,6 @@ Futtassa a programot (`dotnet run`), és ellenőrizze, hogy a `result.pdf` megje
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Perform OCR in C# – Extract Text from Image Using Aspose OCR](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Perform OCR in C# – Extract Text from Image Using Aspose OCR](/ocr/hu/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/hu/net/text-recognition/get-recognition-result/)

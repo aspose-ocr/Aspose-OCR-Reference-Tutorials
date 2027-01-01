@@ -150,7 +150,7 @@ img.save("annotated_output.png")
 img.show()
 ```
 
-![ví dụ chạy OCR trên hình ảnh hiển thị các bounding box](/images/ocr-bounding-boxes.png "chạy OCR trên hình ảnh – lớp phủ bounding box")
+
 
 ---
 

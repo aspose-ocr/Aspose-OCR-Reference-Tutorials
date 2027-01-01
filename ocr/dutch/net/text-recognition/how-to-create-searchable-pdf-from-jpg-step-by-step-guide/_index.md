@@ -50,7 +50,7 @@ Het proces kan worden teruggebracht tot drie logische stappen:
 
 Hieronder zullen we elke stap ontleden, uitleggen *waarom* het belangrijk is, en de exacte code laten zien die je nodig hebt.
 
-![Diagram die de stroom toont: JPG → OCR‑engine → doorzoekbare PDF](/images/create-searchable-pdf-flow.png "Diagram toont hoe je een doorzoekbare PDF maakt van een JPG met OCR")
+
 
 *Alt text: Diagram toont hoe je een doorzoekbare PDF maakt van een JPG met OCR.*
 

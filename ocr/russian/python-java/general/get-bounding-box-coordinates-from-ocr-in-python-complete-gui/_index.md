@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Получайте координаты ограничивающего прямоугольника из изображений с
   помощью Python. Узнайте, как извлекать текст из изображения на Python с помощью
   Aspose OCR и парсинга JSON за считанные минуты.
-draft: false
 keywords:
 - get bounding box coordinates
 - extract text from image python
@@ -281,5 +281,5 @@ img.show()
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как использовать Aspose OCR для получения результата в формате JSON при распознавании изображений](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Как извлечь текст из изображения, подготовив прямоугольники в OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Как использовать Aspose OCR для получения результата в формате JSON при распознавании изображений](/ocr/ru/net/text-recognition/get-result-as-json/)
+- [Как извлечь текст из изображения, подготовив прямоугольники в OCR](/ocr/ru/net/ocr-optimization/prepare-rectangles/)

@@ -161,7 +161,7 @@ try {
 
 ## 이미지 설명
 
-![Java 애플리케이션이 라이선스 서버에 연락해 .lic 파일을 가져오고 워터마크 없이 OCR을 실행하는 흐름 – 평가 워터마크 제거 흐름을 보여주는 다이어그램](/images/remove-evaluation-watermark-diagram.png)
+
 
 *Alt text:* *Aspose OCR Java용 서버 기반 라이선스 검색을 보여주는 평가 워터마크 제거 다이어그램.*
 

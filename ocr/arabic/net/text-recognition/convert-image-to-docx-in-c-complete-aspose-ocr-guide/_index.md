@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2025-12-29
 description: حوّل الصورة إلى DOCX بسرعة باستخدام Aspose OCR في C#. تعلّم كيفية استخراج
   النص من النموذج وحفظه كملف Word.
-draft: false
 keywords:
 - convert image to docx
 - extract text from form
@@ -29,7 +29,7 @@ url: /ar/net/text-recognition/convert-image-to-docx-in-c-complete-aspose-ocr-gui
 
 > **نصيحة احترافية:** يعمل Aspose OCR مع .NET 6، .NET Framework 4.8، و .NET Core، لذا يمكنك إدراج هذا الكود في أي مشروع C# تقريباً.
 
-![مثال على تحويل الصورة إلى DOCX](image.png "مثال على تحويل الصورة إلى DOCX")
+
 
 ## ما ستحققه
 

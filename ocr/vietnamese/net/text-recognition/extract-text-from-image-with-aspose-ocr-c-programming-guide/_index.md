@@ -187,4 +187,4 @@ Chúng tôi vừa trình bày cách **extract text from image** bằng Aspose 
 
 Hãy thử trên các ảnh chụp màn hình của bạn, thay đổi language pack sang Arabic hoặc Chinese, và xem cách mẫu này hoạt động trên toàn cầu. Chúc lập trình vui vẻ, và hy vọng kết quả OCR của bạn luôn rõ ràng!
 
-![Extract text from image example](extract-text-from-image.png "Extract text from image example")
+

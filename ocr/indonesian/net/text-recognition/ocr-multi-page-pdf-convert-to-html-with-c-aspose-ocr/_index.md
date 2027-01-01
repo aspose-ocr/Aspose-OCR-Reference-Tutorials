@@ -201,7 +201,7 @@ Sekarang klien mana pun dapat POST sebuah PDF dan menerima array string HTML—s
 
 ## Gambaran Visual
 
-![diagram alur konversi ocr multi page pdf](/images/ocr-multi-page-pdf-flow.png "diagram alur konversi ocr multi page pdf")
+
 
 *Diagram menunjukkan: Muat PDF → Atur output HTML → Recognize → Simpan HTML per‑halaman.*
 

@@ -160,4 +160,4 @@ Volgende stappen? Voeg een eenvoudige UI toe met WinForms of WPF, integreer de o
 
 Veel programmeerplezier, en moge je OCR‑batches foutloos verlopen!  
 
-![Diagram of batch OCR images process](batch-ocr-images-diagram.png "Batch OCR images workflow")
+

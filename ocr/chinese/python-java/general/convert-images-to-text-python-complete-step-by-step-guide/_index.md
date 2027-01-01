@@ -243,5 +243,5 @@ deactivate
 
 ## 接下来您可以学习什么？
 
-- [使用文件夹 OCR 操作提取图像文本](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [使用 Aspose.OCR 提取图像文本（C#）并选择语言](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [使用文件夹 OCR 操作提取图像文本](/ocr/zh/net/ocr-configuration/ocr-operation-with-folder/)
+- [使用 Aspose.OCR 提取图像文本（C#）并选择语言](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)

@@ -215,6 +215,6 @@ Ready for the next challenge? Try processing a batch of images in parallel, expe
 
 ---
 
-![辨識圖像文字](/images/ocr-sample.png "辨識圖像文字範例")
+
 
 ---

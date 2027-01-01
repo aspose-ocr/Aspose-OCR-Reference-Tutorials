@@ -165,7 +165,7 @@ namespace SearchablePdfDemo
 
 儲存、編譯並執行（`dotnet run`）。若環境設定正確，你會看到 ✅ 訊息，且在 `YOUR_DIRECTORY` 中看到全新產生的可搜尋 PDF。
 
-![Create searchable PDF example](/images/searchable-pdf.png "使用 Aspose OCR 從圖像建立可搜尋的 PDF")
+
 
 ## 常見問答
 

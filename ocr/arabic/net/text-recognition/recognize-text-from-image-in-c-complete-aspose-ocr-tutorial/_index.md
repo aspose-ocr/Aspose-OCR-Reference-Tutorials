@@ -217,6 +217,6 @@ class GpuExample
 
 ---
 
-![recognize text from image](/images/ocr-sample.png "recognize text from image example")
+
 
 ---

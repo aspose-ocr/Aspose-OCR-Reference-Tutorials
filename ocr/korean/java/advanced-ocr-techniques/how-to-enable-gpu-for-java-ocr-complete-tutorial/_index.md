@@ -213,7 +213,7 @@ Aspose OCR은 이미지 스트림을 사용하므로, 먼저 각 PDF 페이지�
 
 ## 시각적 요약
 
-![how to enable gpu for Java OCR engine](/images/gpu-ocr.png "Diagram showing GPU‑accelerated OCR pipeline")
+
 
 *다이어그램은 이미지 로드 → GPU 활성화 OCR → 텍스트 추출 흐름을 보여줍니다.*
 

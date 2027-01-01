@@ -186,4 +186,4 @@ public class CreateSearchablePdf {
 
 对边缘案例、授权或性能调优有疑问？在下方留言吧，祝编码愉快！
 
-![创建可搜索 PDF 流程图](/images/ocr-pipeline.png "创建可搜索 PDF 流程图")
+

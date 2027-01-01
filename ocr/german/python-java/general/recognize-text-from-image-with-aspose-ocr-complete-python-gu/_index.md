@@ -251,11 +251,11 @@ Von hier aus könnten Sie:
 
 Die Möglichkeiten sind so vielfältig wie die Dokumente, die Sie digitalisieren müssen. Haben Sie ein kniffliges Bild, das nicht mitarbeiten will? Hinterlassen Sie einen Kommentar, und wir lösen das Problem gemeinsam. Viel Spaß beim Coden!
 
-![Beispiel für Texterkennung aus Bild](/images/ocr_example.png "Texterkennung aus Bild – Aspose OCR Ausgabe")
+
 
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Texterkennung Bild mit Aspose OCR für mehrere Sprachen](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Wie man den Schwellenwert in der OCR‑Bilderkennung festlegt](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Texterkennung Bild mit Aspose OCR für mehrere Sprachen](/ocr/de/net/ocr-settings/working-with-different-languages/)
+- [Wie man den Schwellenwert in der OCR‑Bilderkennung festlegt](/ocr/de/net/ocr-settings/set-threshold-value/)

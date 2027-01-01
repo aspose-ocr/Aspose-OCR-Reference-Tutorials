@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: JSON'u Python'da hızlıca güzel bir şekilde yazdırın ve JSON'u sözlüğe
   (dict) dönüştürmeyi ya da veri manipülasyonu için JSON dizesini Python'da yüklemeyi
   öğrenin. Adım adım öğretici.
-draft: false
 keywords:
 - pretty print json python
 - convert json to dict
@@ -281,6 +281,6 @@ python pretty_json_demo.py
 
 Bu öğreticiler, bu rehberde gösterilen tekniklere dayanan yakın konuları kapsar. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri içerir ve ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olur.
 
-- [Aspose OCR'ı Görüntü Tanıma'da JSON Sonucu İçin Nasıl Kullanılır](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Aspose OCR'ı Görüntü Tanıma'da JSON Sonuçları Almak İçin Nasıl Kullanılır](/ocr/spanish/net/text-recognition/get-result-as-json/)
-- [Aspose OCR'ı Görüntü Tanıma'da JSON Sonuçları İçin Nasıl Kullanılır](/ocr/german/net/text-recognition/get-result-as-json/)
+- [Aspose OCR'ı Görüntü Tanıma'da JSON Sonucu İçin Nasıl Kullanılır](/ocr/tr/net/text-recognition/get-result-as-json/)
+- [Aspose OCR'ı Görüntü Tanıma'da JSON Sonuçları Almak İçin Nasıl Kullanılır](/ocr/tr/net/text-recognition/get-result-as-json/)
+- [Aspose OCR'ı Görüntü Tanıma'da JSON Sonuçları İçin Nasıl Kullanılır](/ocr/tr/net/text-recognition/get-result-as-json/)

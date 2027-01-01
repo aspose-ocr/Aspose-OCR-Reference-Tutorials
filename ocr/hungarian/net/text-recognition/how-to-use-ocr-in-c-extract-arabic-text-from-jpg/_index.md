@@ -163,7 +163,7 @@ Ha a kimenet összezavarodottnak tűnik, ellenőrizd, hogy a kép tiszta-e, és 
 
 Az alábbi egyszerű diagram ábrázolja a folyamatot a képfájltól a kinyert szövegig.  
 
-![Hogyan használjunk OCR áramlási diagram – kép‑szöveg konverzió](/images/ocr-flow.png)
+
 
 *Alt szöveg:* *Hogyan használjunk OCR áramlási diagram, amely a kép‑szöveg konverziót mutatja C#‑ban.*
 

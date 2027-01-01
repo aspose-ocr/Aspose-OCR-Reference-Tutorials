@@ -308,7 +308,7 @@ Nu kan vilken del av ditt system som helst—webb‑API, bakgrundstjänst eller 
 
 ## Visuell översikt (Bild)
 
-![Diagram som visar förbehandlingspipeline för OCR-bild: inmatning → binär tröskel → brusreducering → OCR-motor → utdata text](preprocess-ocr-pipeline.png "förbehandlingspipeline för OCR-bild")
+
 
 *Alt‑text:* *illustration av förbehandlingspipeline för OCR-bild*
 
@@ -333,6 +333,6 @@ Följer du stegen ovan kommer du märka en tydligt högre noggrannhet på brusig
 
 De följande handledningarna behandlar närliggande ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationssätt i dina egna projekt.
 
-- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/sv/net/ocr-optimization/preprocessing-filters-for-image/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/sv/net/ocr-settings/set-threshold-value/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/sv/net/text-recognition/get-recognition-result/)

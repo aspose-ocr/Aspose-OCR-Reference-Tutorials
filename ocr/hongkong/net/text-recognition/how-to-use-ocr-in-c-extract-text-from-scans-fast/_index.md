@@ -50,7 +50,7 @@ url: /zh-hant/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-scans-f
 
 就這樣。程式碼刻意保持簡潔，同時示範了最佳實踐，如明確指定語言、正確釋放資源，以及針對常見例外情況的錯誤處理。
 
-![如何在 C# 中使用 OCR 的範例](/images/how-to-use-ocr-csharp.png "說明如何在 C# 中使用 OCR 從掃描檔案提取文字")
+
 
 ## 步驟 1：初始化 OCR 引擎（How to Use OCR）
 

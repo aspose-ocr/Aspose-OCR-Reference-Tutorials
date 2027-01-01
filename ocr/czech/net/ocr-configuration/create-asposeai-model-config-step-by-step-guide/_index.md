@@ -293,6 +293,6 @@ Vyzkoušejte to, upravte cesty a uvidíte, jak snadná může být optimalizace 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak extrahovat OCR – OCR konfigurace](/ocr/english/net/ocr-configuration/)
-- [Jak nastavit prahovou hodnotu v OCR rozpoznávání obrazu](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [Jak použít AspOCR: Předzpracování filtrů OCR obrázku pro .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Jak extrahovat OCR – OCR konfigurace](/ocr/cs/net/ocr-configuration/)
+- [Jak nastavit prahovou hodnotu v OCR rozpoznávání obrazu](/ocr/cs/net/ocr-settings/set-threshold-value/)
+- [Jak použít AspOCR: Předzpracování filtrů OCR obrázku pro .NET](/ocr/cs/net/ocr-optimization/preprocessing-filters-for-image/)

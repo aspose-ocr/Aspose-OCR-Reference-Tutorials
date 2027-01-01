@@ -247,6 +247,6 @@ Intel i7‑12700H와 NVIDIA RTX 3060이 장착된 노트북에서 300 KB JPE
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 관련 주제를 깊이 있게 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [Aspose.OCR for .NET을 사용한 이미지에서 텍스트 추출 방법](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Aspose.OCR for .NET을 활용한 OCR 최적화](/ocr/english/net/ocr-optimization/)
-- [언어 선택을 통한 C# 이미지 텍스트 추출 – Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose.OCR for .NET을 사용한 이미지에서 텍스트 추출 방법](/ocr/ko/net/text-recognition/get-recognition-result/)
+- [Aspose.OCR for .NET을 활용한 OCR 최적화](/ocr/ko/net/ocr-optimization/)
+- [언어 선택을 통한 C# 이미지 텍스트 추출 – Aspose.OCR](/ocr/ko/net/ocr-configuration/ocr-operation-with-language-selection/)

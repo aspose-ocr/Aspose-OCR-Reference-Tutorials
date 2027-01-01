@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Estrai il testo da file TIFF utilizzando Aspose OCR Java in un ambiente
   di elaborazione OCR parallela. Questo conciso esempio di Aspose OCR Java mostra
   come aumentare le prestazioni con il threading multi‑core.
-draft: false
 keywords:
 - extract text from tiff
 - aspose ocr java example
@@ -51,7 +51,7 @@ Ecco la questione: Aspose OCR per Java può sfruttare tutti i core logici dell
 > • Maven o Gradle per scaricare la libreria Aspose OCR per Java.  
 > • Un'immagine TIFF multi‑pagina (puoi crearne una con qualsiasi editor di immagini o usare il campione `multi_page.tif` fornito con Aspose).  
 
-![Estrarre testo da TIFF usando Aspose OCR Java – diagramma di elaborazione parallela](image.png "Diagramma che illustra come l'elaborazione OCR parallela estrae testo da file TIFF")
+
 
 ## Passo 1: Configura il tuo progetto – l'esempio più veloce di Aspose OCR Java
 
@@ -159,6 +159,6 @@ La demo a file singolo è ottima per imparare, ma la produzione richiede spesso 
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Estrarre Immagini di Testo – Nozioni di Base OCR con Aspose.OCR per Java](/ocr/english/java/ocr-basics/)
-- [Estrarre Testo da Immagine Java con Aspose.OCR Modalità Rileva Aree](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Come estrarre testo da immagine da URL usando Aspose.OCR per Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Estrarre Immagini di Testo – Nozioni di Base OCR con Aspose.OCR per Java](/ocr/it/java/ocr-basics/)
+- [Estrarre Testo da Immagine Java con Aspose.OCR Modalità Rileva Aree](/ocr/it/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Come estrarre testo da immagine da URL usando Aspose.OCR per Java](/ocr/it/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

@@ -74,7 +74,7 @@ Không cần công cụ bên ngoài, không cần tải xuống file ngôn ngữ
 
 ---
 
-![Sơ đồ quy trình OCR – trích xuất văn bản từ png](/images/ocr-workflow.png "Sơ đồ minh họa cách một hình ảnh PNG được xử lý và chuyển đổi thành văn bản bằng Aspose OCR")
+
 
 *Văn bản thay thế hình ảnh: “Sơ đồ mô tả quá trình trích xuất văn bản từ PNG bằng Aspose OCR trong C#.”*
 
@@ -240,6 +240,6 @@ Có câu hỏi về việc xử lý các bảng chữ cái khác, tối ưu hi�
 
 Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ thuật đã trình bày trong bài này. Mỗi tài nguyên đều bao gồm code mẫu đầy đủ và giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API khác và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/vi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/vi/net/ocr-optimization/prepare-rectangles/)
+- [Convert Image to Text – Perform OCR on Image from URL](/ocr/vi/net/ocr-optimization/perform-ocr-on-image-from-url/)

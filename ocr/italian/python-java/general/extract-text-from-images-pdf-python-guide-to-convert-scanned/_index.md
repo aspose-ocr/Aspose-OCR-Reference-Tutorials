@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Estrai il testo da PDF di immagini usando OCR in Python. Scopri come
   convertire rapidamente documenti scansionati in testo con riconoscimento batch asincrono.
-draft: false
 keywords:
 - extract text from images pdf
 - convert scanned documents to text
@@ -201,5 +201,5 @@ Hai un trucco da condividere—magari OCR su note scritte a mano o un servizio b
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Estrai Testo da Immagini Usando l'Operazione OCR su Cartelle](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Estrai Testo da Immagini Usando Aspose.OCR – Caratteri Consentiti](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
+- [Estrai Testo da Immagini Usando l'Operazione OCR su Cartelle](/ocr/it/net/ocr-configuration/ocr-operation-with-folder/)
+- [Estrai Testo da Immagini Usando Aspose.OCR – Caratteri Consentiti](/ocr/it/java/advanced-ocr-techniques/specify-allowed-characters/)

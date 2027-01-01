@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-08-15
 description: 即時校正 AI 產生的文字，使用 Python 進行拼寫檢查。學習一個可重複使用的後處理器，清理 LLM 輸出。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -216,4 +216,4 @@ if __name__ == "__main__":
 
 以下教學與本指南的技巧密切相關，提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能並在專案中嘗試其他實作方式。
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/zh-hant/java/ocr-operations/perform-ocr-language-selection/)

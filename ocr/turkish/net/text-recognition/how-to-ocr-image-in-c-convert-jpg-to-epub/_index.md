@@ -175,4 +175,4 @@ Bir sonraki mantıklı adım olarak, ePub çıktısını PDF (`OcrSaveFormat.Pdf
 
 Belirli bir görüntü formatı hakkında sorunuz mu var, yoksa çok sayfalı bir ePub örneği görmek mi istiyorsunuz? Yorum bırakın, memnuniyetle yardımcı olurum. Mutlu kodlamalar ve fotoğrafları kitaba dönüştürmenin tadını çıkarın!  
 
-![görüntüyü OCR ile okuma örneği](/images/ocr-image-to-epub.png)
+

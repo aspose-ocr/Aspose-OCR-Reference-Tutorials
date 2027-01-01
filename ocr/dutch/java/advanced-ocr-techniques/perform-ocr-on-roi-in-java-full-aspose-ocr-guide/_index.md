@@ -248,6 +248,6 @@ Heb je een lastig layout waar je mee worstelt? Laat een reactie achter of stuur 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Paginarectangles te Herkennen voor OCR Tekstherkenning in Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-- [Tekst Extraheren uit Afbeelding Java met Aspose.OCR Detect Areas-modus](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Hoe Afbeeldingstekst te OCR'en met Taal met behulp van Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Hoe Paginarectangles te Herkennen voor OCR Tekstherkenning in Aspose.OCR](/ocr/nl/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [Tekst Extraheren uit Afbeelding Java met Aspose.OCR Detect Areas-modus](/ocr/nl/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Hoe Afbeeldingstekst te OCR'en met Taal met behulp van Aspose.OCR](/ocr/nl/java/ocr-operations/perform-ocr-language-selection/)

@@ -242,7 +242,7 @@ Du bör se den korrigerade flerspråkiga texten skriven till konsolen.
 - **Custom dictionaries:** Om ditt område använder specialiserad terminologi (medicinsk, juridisk), mata in en anpassad ordlista i `ocrEngine.getSpellCorrector().addUserDictionary(...)`.  
 - **Parallelism:** Javas `ForkJoinPool` kan köra flera OCR‑uppgifter parallellt, men håll koll på minnesanvändning eftersom varje motor håller bildbuffertar.  
 
-![Exempel på förbättrad OCR‑noggrannhet](/images/ocr-example.png){alt="Skärmdump som visar förbättrad OCR‑noggrannhet med korrigerad flerspråkig text"}
+
 
 ---
 

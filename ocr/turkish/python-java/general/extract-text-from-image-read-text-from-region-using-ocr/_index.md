@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Python OCR kullanarak görüntüden metin çıkarın. OCR için görüntüyü nasıl
   yükleyeceğinizi, bir bölgeden metni nasıl okuyacağınızı ve birkaç satır kodla faturadan
   metin nasıl çıkaracağınızı öğrenin.
-draft: false
 keywords:
 - extract text from image
 - read text from region
@@ -50,7 +50,7 @@ Bu öğreticide, **load image for OCR**, bir ROI ayarlamayı ve sonunda **extrac
 
 Eğer bunlara zaten sahipseniz, harika—hadi başlayalım. Yoksa, python.org adresinden en son Python'u indirin ve OCR paketini `pip install your-ocr-lib` ile kurun.
 
-![Görüntüden metin çıkarma örneği](extract-text-from-image.png "Görüntüden metin çıkarma – bölge tabanlı OCR demo")
+
 
 *Yukarıdaki resim, **extract text from image** hedefleyeceğimiz bölgeyi (kırmızı dikdörtgen) göstermektedir.*
 
@@ -228,5 +228,5 @@ Denemekten çekinmeyin
 
 Bu öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Görüntüden Metin Çıkarma – Aspose.OCR ile .NET için OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
-- [OCR'da Dikdörtgen Hazırlayarak Görüntüden Metin Çıkarma](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Görüntüden Metin Çıkarma – Aspose.OCR ile .NET için OCR Optimizasyonu](/ocr/tr/net/ocr-optimization/)
+- [OCR'da Dikdörtgen Hazırlayarak Görüntüden Metin Çıkarma](/ocr/tr/net/ocr-optimization/prepare-rectangles/)

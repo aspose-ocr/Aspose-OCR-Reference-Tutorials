@@ -226,4 +226,4 @@ Was kommt als Nächstes? Experimentieren Sie mit:
 
 Hinterlassen Sie gern einen Kommentar, wenn Sie auf ein Problem stoßen oder einen cleveren Trick entdeckt haben. Viel Spaß beim Coden und genießen Sie die sofort durchsuchbaren PDFs! 
 
-![Durchsuchbares PDF‑Flussdiagramm, das OCR‑Engine → Sprachkonfiguration → PDF‑Speicheroptionen → durchsuchbares PDF‑Ergebnis zeigt](create-searchable-pdf-flow.png)
+

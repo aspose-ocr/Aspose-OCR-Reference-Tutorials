@@ -60,7 +60,7 @@ Bu öğreticide, `aocr` kütüphanesini kullanarak **perform OCR on PNG** dosyal
 
 `aocr` ile ilgili önceden deneyim gerekmez; sadece çalışan bir Python 3 kurulumu ve okumak istediğiniz bir görüntü yeterlidir. Hadi başlayalım.
 
-![OCR için görüntü yükleme örneği](assets/load-image-ocr.png "Python'da OCR için bir görüntünün yüklenmesinin illüstrasyonu")
+
 
 ## Ön Koşullar
 
@@ -239,6 +239,6 @@ Kodlamaktan keyif alın, ve OCR boru hatlarınızın her zaman hatasız olmasın
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Görüntüyü OCR Yapma – OCR Görüntü Tanıma'da Görüntü Üzerinde OCR Gerçekleştirme](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [Görüntüden Metin Çıkarma – .NET için Aspose.OCR ile OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
+- [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/tr/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Görüntüyü OCR Yapma – OCR Görüntü Tanıma'da Görüntü Üzerinde OCR Gerçekleştirme](/ocr/tr/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Görüntüden Metin Çıkarma – .NET için Aspose.OCR ile OCR Optimizasyonu](/ocr/tr/net/ocr-optimization/)

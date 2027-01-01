@@ -94,7 +94,7 @@ In diesem Leitfaden gehen wir ein komplettes End‑to‑End‑Beispiel durch, da
 
 Im Folgenden finden Sie das Herzstück des Tutorials – eine Schritt‑für‑Schritt‑Aufschlüsselung des benötigten Codes. Jeder Abschnitt erklärt **was** wir tun *und* **warum** wir es tun, sodass Sie die Pipeline später ohne Rätselraten anpassen können.
 
-![preprocess image for OCR example](ocr-preprocess.png){alt="preprocess image for OCR"}
+
 
 ### Schritt 1 – OCR‑Engine initialisieren und Ihr Quellbild laden
 
@@ -238,5 +238,5 @@ Probieren Sie es aus, justieren Sie die Filterstärken und beobachten Sie, wie I
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/de/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/de/net/ocr-optimization/)

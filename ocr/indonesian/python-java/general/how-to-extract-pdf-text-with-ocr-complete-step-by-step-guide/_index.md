@@ -212,6 +212,6 @@ Langkah selanjutnya? Coba ganti mode mesin default ke pengaturan akurasi tinggi,
 
 ---
 
-![how to extract pdf example](images/ocr_flowchart.png){alt="diagram alur cara mengekstrak pdf"}
+
 
 ---

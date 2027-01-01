@@ -36,7 +36,7 @@ url: /zh/net/text-recognition/how-to-use-ocr-in-c-extract-hindi-text-from-images
 
 就是这些——无需额外的 AI 服务、无需云密钥，只需一个本地库即可完成繁重的工作。
 
-![检测收据中的印地语文本](/images/hindi_ocr_example.png "OCR 引擎检测收据图像中的印地语文本")
+
 
 *图片说明：使用 Aspose.OCR 在 C# 中检测收据中的印地语文本。*
 

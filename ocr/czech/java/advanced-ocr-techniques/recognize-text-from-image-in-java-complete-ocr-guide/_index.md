@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Rozpoznávejte text z obrázku pomocí Java OCR enginu. Naučte se, jak extrahovat
   text z obrázku, zlepšit přesnost OCR a předzpracovat obrázek pro OCR u souborů PNG.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -217,6 +217,6 @@ Spojením všeho dohromady, zde je samostatná třída, kterou můžete zkopíro
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Jak OCR Text z Obrázku s Jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extrahovat Text z Obrázku v Javě s Aspose.OCR Detekcí Oblastí](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [obrázek na text java: Převést Obrázek na Text pomocí Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Jak OCR Text z Obrázku s Jazykem pomocí Aspose.OCR](/ocr/cs/java/ocr-operations/perform-ocr-language-selection/)
+- [Extrahovat Text z Obrázku v Javě s Aspose.OCR Detekcí Oblastí](/ocr/cs/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [obrázek na text java: Převést Obrázek na Text pomocí Aspose.OCR](/ocr/cs/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

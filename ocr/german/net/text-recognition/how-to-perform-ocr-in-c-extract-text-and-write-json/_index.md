@@ -38,7 +38,7 @@ Wir verwenden die Aspose.OCR-Bibliothek, weil sie von Haus aus pro Symbol Confid
 
 Das war’s. Wenn Sie diese Komponenten haben, können Sie loslegen.
 
-![Beispiel für OCR](ocr-example.png "Wie man OCR in C#")
+
 
 *Bildbeschreibung: Illustration zur Durchführung von OCR, die eine C#‑Konsolen‑App zeigt, die ein PNG verarbeitet.*
 

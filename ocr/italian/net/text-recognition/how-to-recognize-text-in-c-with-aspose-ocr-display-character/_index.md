@@ -152,7 +152,7 @@ Evaluation limit remaining: 9873
 
 I tuoi numeri varieranno in base al contenuto dell'immagine e alla tua quota attuale, ma la struttura rimane la stessa.
 
-![esempio di come riconoscere il testo](ocr-screenshot.png "esempio di come riconoscere il testo")
+
 
 ## Domande frequenti e casi particolari
 

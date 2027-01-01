@@ -158,7 +158,7 @@ ocrEngine.DetectOrientation = true;
 
 Aşağıda, **OCR nasıl kullanılır** sorusunu isteğe bağlı GPU hızlandırmasıyla gösteren basit bir diyagram yer alıyor. Kodun çalışması için gerekli olmasa da büyük resmi kavramanıza yardımcı olur.
 
-![GPU işleme ile OCR nasıl kullanılır diagramı](/images/ocr-gpu-flow.png)
+
 
 *Alt metin:* *GPU işleme ile OCR nasıl kullanılır diagramı, gerektiğinde CPU'ya geri dönüşü vurgular.*
 

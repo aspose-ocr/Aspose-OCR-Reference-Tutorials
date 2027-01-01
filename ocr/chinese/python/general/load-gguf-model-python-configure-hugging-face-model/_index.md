@@ -206,6 +206,6 @@ If you see something similar, congratulations—you’ve successfully **load ggu
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [如何在 Java 中设置许可证并验证 Aspose.OCR 许可证](/ocr/english/java/ocr-basics/set-license/)
-- [如何使用 Aspose.OCR 进行带语言的图像文字 OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [如何使用 Aspose OCR 从流中提取图像文字](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [如何在 Java 中设置许可证并验证 Aspose.OCR 许可证](/ocr/zh/java/ocr-basics/set-license/)
+- [如何使用 Aspose.OCR 进行带语言的图像文字 OCR](/ocr/zh/java/ocr-operations/perform-ocr-language-selection/)
+- [如何使用 Aspose OCR 从流中提取图像文字](/ocr/zh/net/image-and-drawing-recognition/recognize-image-from-stream/)

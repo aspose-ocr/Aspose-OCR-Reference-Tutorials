@@ -212,7 +212,7 @@ Od tego momentu możesz rozważyć:
 
 Wypróbuj kroki, eksperymentuj z opcjami konfiguracji i szybko zobaczysz, ile czasu zaoszczędzisz w porównaniu z budowaniem własnego pipeline OCR od podstaw. Powodzenia w kodowaniu!
 
-![Diagram przedstawiający przepływ OCR do wyodrębniania tekstu z obrazu](/images/ocr-workflow.png "rozpoznawanie tekstu z obrazu - przepływ")
+
 
 **Ostatnia aktualizacja:** 2026-09-18  
 **Testowano z:** Aspose OCR 24.10 for Java  

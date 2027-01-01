@@ -70,7 +70,7 @@ public class AsposeOcrDemo {
 
 > **ทำไมเรื่องนี้ถึงสำคัญ:** การเรียก `setImage` คือหัวใจของ **โหลดภาพ OCR** หากไม่มีภาพที่ถูกต้อง เอนจินจะไม่มีอะไรให้จดจำและคุณจะได้สตริงว่างหรือเกิดข้อยกเว้น  
 
-![aspose ocr java example loading image](image.png){alt="ตัวอย่าง Aspose OCR Java โหลดภาพ"}
+
 
 ---
 
@@ -178,6 +178,6 @@ The OCR engine has successfully recognized and corrected the content.
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่นๆ ในโปรเจกต์ของคุณเอง
 
-- [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Aspose OCR Java Example – Recognizing Lines in Images](/ocr/english/java/advanced-ocr-techniques/recognize-lines/)
+- [How to Set License and Verify Aspose.OCR License in Java](/ocr/th/java/ocr-basics/set-license/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/th/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR Java Example – Recognizing Lines in Images](/ocr/th/java/advanced-ocr-techniques/recognize-lines/)

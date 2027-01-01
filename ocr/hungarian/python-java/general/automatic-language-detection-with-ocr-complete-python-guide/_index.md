@@ -227,6 +227,6 @@ Nyugodtan kísérletezz különböző képformátumokkal (`.jpg`, `.tif`), és f
 
 ## Mit érdemes még megtanulni?
 
-- [Hogyan OCR-elj képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Képszöveg kinyerése C#‑ban nyelvválasztással az Aspose.OCR segítségével](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [szöveg felismerése képen az Aspose OCR-rel több nyelvhez](/ocr/english/net/ocr-settings/working-with-different-languages/)
+- [Hogyan OCR-elj képszöveget nyelvvel az Aspose.OCR használatával](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)
+- [Képszöveg kinyerése C#‑ban nyelvválasztással az Aspose.OCR segítségével](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [szöveg felismerése képen az Aspose OCR-rel több nyelvhez](/ocr/hu/net/ocr-settings/working-with-different-languages/)

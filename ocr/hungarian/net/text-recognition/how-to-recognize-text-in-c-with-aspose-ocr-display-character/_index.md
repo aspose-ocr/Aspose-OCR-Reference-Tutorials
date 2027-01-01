@@ -151,7 +151,7 @@ Evaluation limit remaining: 9873
 
 A számaid a kép tartalma és a jelenlegi kvótád függvényében változni fognak, de a szerkezet ugyanaz marad.
 
-![hogyan ismerjünk fel szöveget példa](ocr-screenshot.png "hogyan ismerjünk fel szöveget példa")
+
 
 ## Gyakori kérdések és széljegyek
 

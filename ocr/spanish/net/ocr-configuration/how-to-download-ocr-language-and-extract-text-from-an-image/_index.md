@@ -264,6 +264,6 @@ Próximos pasos que podrías explorar:
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo realizar OCR en C# – Reconocer texto cirílico con Aspose](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
-- [Cómo descargar recursos OCR y reconocer texto de una imagen en C#](/ocr/english/net/text-recognition/how-to-download-ocr-resources-and-recognize-text-from-image/)
-- [Cómo descargar el modelo Aspose.OCR y extraer texto de PNG en C#](/ocr/english/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)
+- [Cómo realizar OCR en C# – Reconocer texto cirílico con Aspose](/ocr/es/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
+- [Cómo descargar recursos OCR y reconocer texto de una imagen en C#](/ocr/es/net/text-recognition/how-to-download-ocr-resources-and-recognize-text-from-image/)
+- [Cómo descargar el modelo Aspose.OCR y extraer texto de PNG en C#](/ocr/es/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)

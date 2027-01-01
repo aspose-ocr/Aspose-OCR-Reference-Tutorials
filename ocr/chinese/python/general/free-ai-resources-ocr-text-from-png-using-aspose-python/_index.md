@@ -37,7 +37,7 @@ url: /zh/python/general/free-ai-resources-ocr-text-from-png-using-aspose-python/
 
 ---
 
-![免费 AI 资源示意图，显示笔记本电脑处理 PNG 图像](/images/free-ai-resources.png "免费 AI 资源")
+
 
 ## 免费 AI 资源：使用 Aspose OCR Python
 

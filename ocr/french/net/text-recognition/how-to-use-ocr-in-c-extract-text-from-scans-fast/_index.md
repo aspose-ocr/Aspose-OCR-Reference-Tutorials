@@ -55,7 +55,7 @@ Si l’un de ces éléments vous manque, procurez‑le‑vous maintenant—inuti
 
 C’est tout. Le code est volontairement minimal, tout en illustrant les bonnes pratiques : sélection explicite de la langue, libération correcte des ressources et gestion des erreurs pour les cas limites les plus courants.
 
-![Exemple d'utilisation de l'OCR en C#](/images/how-to-use-ocr-csharp.png "Illustration de comment utiliser l'OCR en C# pour extraire du texte des numérisations")
+
 
 ## Étape 1 : Initialiser le moteur OCR (Comment utiliser l'OCR)
 

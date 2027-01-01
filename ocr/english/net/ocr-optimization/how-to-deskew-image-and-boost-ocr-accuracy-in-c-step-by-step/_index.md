@@ -36,7 +36,7 @@ If you’ve ever pointed a phone camera at a receipt, a sign, or a scanned form 
 
 No fancy third‑party tools required—just the Aspose.OCR library and a little C# know‑how.
 
-![How to deskew image example](/images/deskew-demo.png "How to deskew image – original vs corrected")
+
 
 ---
 

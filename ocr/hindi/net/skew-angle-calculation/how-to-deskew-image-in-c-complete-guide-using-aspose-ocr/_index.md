@@ -38,7 +38,7 @@ url: /hi/net/skew-angle-calculation/how-to-deskew-image-in-c-complete-guide-usin
 
 कोई अन्य थर्ड‑पार्टी टूल्स आवश्यक नहीं हैं। लाइब्रेरी डेस्क्यूइंग, OCR, और यहाँ तक कि भाषा पहचान भी आंतरिक रूप से संभालती है।
 
-![इमेज को डेस्क्यू करने का उदाहरण](/images/deskew-example.png "Aspose OCR का उपयोग करके इमेज को डेस्क्यू कैसे करें")
+
 
 ## चरण 1: प्रोजेक्ट सेट अप करें और Aspose.OCR इंस्टॉल करें
 

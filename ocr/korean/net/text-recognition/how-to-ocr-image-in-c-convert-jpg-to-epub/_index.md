@@ -174,4 +174,4 @@ class EpubExportDemo
 
 특정 이미지 형식에 대한 질문이 있거나 다중 페이지 ePub 예제가 필요하면 댓글로 알려 주세요. 도움이 될 수 있도록 답변하겠습니다. 즐거운 코딩 되시고, 사진을 책으로 바꾸는 재미를 만끽하세요!  
 
-![how to OCR image example](/images/ocr-image-to-epub.png)
+

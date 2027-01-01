@@ -211,6 +211,6 @@ The quick brown fox jumps over the lazy dog.
 
 以下教學涵蓋與本指南密切相關的主題，並在此基礎上延伸。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通其他 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何在 Java 中使用 OCR – 以拼寫校正提取影像文字](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-image-with-spell-co/)
-- [使用 Aspose OCR 在 Java 中將影像轉換為文字 – 完整指南](/ocr/english/java/ocr-operations/convert-image-to-text-in-java-using-aspose-ocr-full-guide/)
-- [如何在 Java 中啟用 GPU 進行 OCR – 提取影像文字](/ocr/english/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
+- [如何在 Java 中使用 OCR – 以拼寫校正提取影像文字](/ocr/zh-hant/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-image-with-spell-co/)
+- [使用 Aspose OCR 在 Java 中將影像轉換為文字 – 完整指南](/ocr/zh-hant/java/ocr-operations/convert-image-to-text-in-java-using-aspose-ocr-full-guide/)
+- [如何在 Java 中啟用 GPU 進行 OCR – 提取影像文字](/ocr/zh-hant/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)

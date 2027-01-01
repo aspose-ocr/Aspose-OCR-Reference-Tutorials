@@ -288,6 +288,6 @@ Se você encontrar algum problema — por exemplo, a imagem não carregar ou as 
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Extrair Texto de Imagem – Otimização OCR com Aspose.OCR para .NET](/ocr/english/net/ocr-optimization/)
-- [Melhorar a Precisão do OCR com Verificação Ortográfica em Imagens](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
-- [Melhorar a Precisão do OCR – Modo de Detecção de Áreas no OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
+- [Extrair Texto de Imagem – Otimização OCR com Aspose.OCR para .NET](/ocr/pt/net/ocr-optimization/)
+- [Melhorar a Precisão do OCR com Verificação Ortográfica em Imagens](/ocr/pt/net/ocr-optimization/result-correction-with-spell-checking/)
+- [Melhorar a Precisão do OCR – Modo de Detecção de Áreas no OCR](/ocr/pt/net/text-recognition/ocr-detect-areas-mode/)

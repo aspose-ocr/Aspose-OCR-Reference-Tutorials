@@ -127,7 +127,7 @@ print(result.text)
 
 ## 시각적 요약
 
-![GPU에서 모델 실행 다이어그램](run-model-on-gpu.png "모델 다운로드, GPU 레이어 할당 및 추론 흐름을 보여주는 다이어그램")
+
 
 *Alt text:* *GPU에서 모델 실행 다이어그램은 Hugging Face 저장소 다운로드, GPU 레이어 설정, 그리고 Aspose OCR을 통한 Qwen2.5 모델 실행 과정을 보여줍니다.*
 

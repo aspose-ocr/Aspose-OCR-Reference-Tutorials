@@ -47,7 +47,7 @@ pip install aspose-ocr-python-net
 
 To wszystko. Zanurzmy się.
 
-![przykład jak poprawić OCR](/images/ocr-improvement.png "zrzut ekranu jak poprawić OCR – surowy vs poprawiony tekst")
+
 
 ## Krok 1 – Utwórz silnik OCR (Podstawy poprawy OCR)
 

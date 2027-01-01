@@ -41,7 +41,7 @@ Geen betaald abonnement, geen verborgen kosten — alleen gratis AI‑bronnen di
 
 ---
 
-![Illustratie van gratis AI-bronnen die een laptop toont die een PNG‑afbeelding verwerkt](/images/free-ai-resources.png "Gratis AI-bronnen")
+
 
 ## Gratis AI-bronnen: Aspose OCR Python gebruiken
 

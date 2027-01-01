@@ -211,6 +211,6 @@ Hãy thử nghiệm, điều chỉnh các cài đặt, và để engine OCR th�
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh kèm giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Trích xuất Văn bản từ Hình ảnh – Cơ bản OCR với Aspose.OCR cho Java](/ocr/english/java/ocr-basics/)
-- [Cách nhận dạng tiff với Aspose.OCR cho Java](/ocr/english/java/ocr-operations/recognize-tiff/)
-- [Cách sử dụng OCR - Kỹ thuật nâng cao với Aspose.OCR cho Java](/ocr/english/java/advanced-ocr-techniques/)
+- [Trích xuất Văn bản từ Hình ảnh – Cơ bản OCR với Aspose.OCR cho Java](/ocr/vi/java/ocr-basics/)
+- [Cách nhận dạng tiff với Aspose.OCR cho Java](/ocr/vi/java/ocr-operations/recognize-tiff/)
+- [Cách sử dụng OCR - Kỹ thuật nâng cao với Aspose.OCR cho Java](/ocr/vi/java/advanced-ocr-techniques/)

@@ -252,4 +252,4 @@ A continuación, podrías querer **extraer texto de imagen** de PDFs, experiment
 
 --- 
 
-![Diagrama que muestra el flujo OCR para reconocer texto chino](ocr-flow.png)
+

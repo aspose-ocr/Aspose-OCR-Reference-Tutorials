@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-01-09
 description: c# ocr öğreticisi, görüntüden metin tanıma ve Aspose.OCR filtreleriyle
   OCR için görüntüyü ön işleme adım adım rehber.
-draft: false
 keywords:
 - c# ocr tutorial
 - recognize text from image
@@ -97,7 +97,7 @@ ocrEngine.Filters.Add(new ContrastBoostFilter { Level = 1.5 });
 Bir görsel ekliyorsanız, alt metnin ana anahtar kelimeyi içerdiğinden emin olun:
 
 ```markdown
-![c# ocr tutorial preprocessing example](/images/ocr-preprocess.png)
+
 ```
 
 ## Adım 4: Görüntüden Metin Tanıma – Gerçek An

@@ -40,7 +40,7 @@ pip install aocr
 
 以上です。重いフレームワークも外部サービスも不要で、純粋な Python だけです。
 
-![高信頼度 OCR 結果 – レシートから OCR を抽出する方法](/images/ocr-high-confidence.png)
+
 
 *画像の代替テキスト: Python OCR を使用してレシートから OCR を抽出する方法*
 

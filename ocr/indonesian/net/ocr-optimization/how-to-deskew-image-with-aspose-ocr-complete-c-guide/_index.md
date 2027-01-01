@@ -204,4 +204,4 @@ Siap untuk tantangan berikutnya? Cobalah menghubungkan beberapa gambar bersama u
 
 Ada pertanyaan tentang tipe file tertentu atau membutuhkan bantuan menyesuaikan nilai `ContrastBoost`? Tinggalkan komentar di bawah atau kunjungi forum Aspose. Selamat coding, dan semoga OCR Anda selalu tepat!
 
-![Diagram showing original skewed image on the left and the deskewed, cleaned result on the right](deskew-diagram.png "Diagram showing original skewed image and deskewed result – how to deskew image example")
+

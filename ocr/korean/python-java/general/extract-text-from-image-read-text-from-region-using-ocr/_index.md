@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Python OCR을 사용하여 이미지에서 텍스트를 추출합니다. OCR을 위한 이미지 로드 방법, 영역별 텍스트 읽기, 그리고
   몇 줄의 코드만으로 청구서에서 텍스트를 추출하는 방법을 배워보세요.
-draft: false
 keywords:
 - extract text from image
 - read text from region
@@ -50,7 +50,7 @@ url: /ko/python-java/general/extract-text-from-image-read-text-from-region-using
 
 ---
 
-![이미지에서 텍스트 추출 예시](extract-text-from-image.png "이미지에서 텍스트 추출 – 영역 기반 OCR 데모")
+
 
 *위 그림은 **extract text from image**를 목표로 할 영역(빨간 사각형)을 보여줍니다.*
 
@@ -248,5 +248,5 @@ for name, rect in fields.items():
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 숙달하고 프로젝트에 적용할 수 있는 다양한 구현 방식을 탐색하도록 돕습니다.
 
-- [이미지 텍스트 추출 – Aspose.OCR for .NET을 활용한 OCR 최적화](/ocr/english/net/ocr-optimization/)
-- [OCR에서 사각형을 준비하여 이미지 텍스트 추출하는 방법](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [이미지 텍스트 추출 – Aspose.OCR for .NET을 활용한 OCR 최적화](/ocr/ko/net/ocr-optimization/)
+- [OCR에서 사각형을 준비하여 이미지 텍스트 추출하는 방법](/ocr/ko/net/ocr-optimization/prepare-rectangles/)

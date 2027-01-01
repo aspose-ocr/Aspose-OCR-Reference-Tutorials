@@ -234,4 +234,4 @@ By experimenting with these ideas, you’ll turn a simple OCR demo into a robust
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Run OCR on Invoices – Extract Text from Image with Python](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
+- [How to Run OCR on Invoices – Extract Text from Image with Python](/ocr/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)

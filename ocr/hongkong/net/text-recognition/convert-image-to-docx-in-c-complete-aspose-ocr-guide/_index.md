@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2025-12-29
 description: 快速使用 Aspose OCR（C#）將影像轉換為 DOCX。了解如何從表單擷取文字並儲存為 Word。
-draft: false
 keywords:
 - convert image to docx
 - extract text from form
@@ -27,7 +27,7 @@ url: /zh-hant/net/text-recognition/convert-image-to-docx-in-c-complete-aspose-oc
 
 > **Pro tip:** Aspose OCR 支援 .NET 6、.NET Framework 4.8 以及 .NET Core，因此您可以將此程式碼直接套用到幾乎任何 C# 專案中。
 
-![convert image to docx example](image.png "convert image to docx example")
+
 
 ## 您將達成的目標
 

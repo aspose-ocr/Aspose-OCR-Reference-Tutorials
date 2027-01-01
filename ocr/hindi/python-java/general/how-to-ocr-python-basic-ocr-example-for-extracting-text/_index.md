@@ -182,4 +182,4 @@ Your scanned document’s text appears here, line by line.
 
 कोई सवाल है एज केस, लैंग्वेज पैक्स, या परफ़ॉर्मेंस ट्यूनिंग के बारे में? नीचे कमेंट करें, और हैप्पी कोडिंग! 
 
-![how to ocr python example](/images/ocr-python-example.png "Screenshot of how to ocr python script output")
+

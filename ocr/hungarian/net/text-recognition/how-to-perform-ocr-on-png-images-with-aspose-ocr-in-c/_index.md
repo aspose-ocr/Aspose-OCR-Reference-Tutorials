@@ -308,6 +308,6 @@ Ebben az útmutatóban megtanulta, **hogyan végezzünk OCR-t** PNG fájlokon az
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Hogyan töltsük le az Aspose.OCR modellt és nyerjünk ki szöveget PNG-ből C#-ban](/ocr/english/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)
-- [Hogyan végezzünk OCR-t C#-ban – Cirill szöveg felismerése az Aspose segítségével](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
-- [Hogyan végezzünk kötegelt OCR-t C#-ban – Gyors módszer PNG fájlok szövegének kinyerére](/ocr/english/net/ocr-optimization/how-to-batch-ocr-in-c-fast-way-to-extract-text-png-files/)
+- [Hogyan töltsük le az Aspose.OCR modellt és nyerjünk ki szöveget PNG-ből C#-ban](/ocr/hu/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)
+- [Hogyan végezzünk OCR-t C#-ban – Cirill szöveg felismerése az Aspose segítségével](/ocr/hu/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
+- [Hogyan végezzünk kötegelt OCR-t C#-ban – Gyors módszer PNG fájlok szövegének kinyerére](/ocr/hu/net/ocr-optimization/how-to-batch-ocr-in-c-fast-way-to-extract-text-png-files/)

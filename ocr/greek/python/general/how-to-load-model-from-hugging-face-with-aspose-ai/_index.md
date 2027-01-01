@@ -216,7 +216,7 @@ Model response:
 
 ## Οπτική Επισκόπηση
 
-![How to load model from hugging face diagram](image.png)
+
 
 *Alt text:* Διάγραμμα που απεικονίζει **πώς να φορτώσετε μοντέλο από το Hugging Face** χρησιμοποιώντας το Aspose AI και πού εφαρμόζονται οι GPU layers.
 
@@ -253,6 +253,6 @@ Model response:
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Εξαγωγή Κειμένου από Εικόνα με Aspose OCR – Οδηγός Βήμα‑βήμα](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Πώς να Ρυθμίσετε την Άδεια Aspose OCR και να την Επαληθεύσετε σε Java](/ocr/english/java/ocr-basics/set-license/)
-- [Πώς να Κάνετε OCR Κειμένου Εικόνας με Γλώσσα Χρησιμοποιώντας το Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Εξαγωγή Κειμένου από Εικόνα με Aspose OCR – Οδηγός Βήμα‑βήμα](/ocr/el/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Πώς να Ρυθμίσετε την Άδεια Aspose OCR και να την Επαληθεύσετε σε Java](/ocr/el/java/ocr-basics/set-license/)
+- [Πώς να Κάνετε OCR Κειμένου Εικόνας με Γλώσσα Χρησιμοποιώντας το Aspose.OCR](/ocr/el/java/ocr-operations/perform-ocr-language-selection/)

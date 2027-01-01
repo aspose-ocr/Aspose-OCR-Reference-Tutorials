@@ -200,6 +200,6 @@ Hemos cubierto la respuesta completa a **cómo mejorar OCR** en Java habilitando
 
 ¿Tienes más preguntas sobre trucos de OCR o necesitas ayuda para integrar esto en una aplicación más grande? Deja un comentario abajo, ¡y feliz codificación!
 
-![Cómo mejorar el preprocesamiento OCR](/images/ocr-preprocess-example.png "cómo mejorar OCR")
+
 
 ---

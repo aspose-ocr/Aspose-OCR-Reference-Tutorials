@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-15
 description: วิธีปรับปรุงผลลัพธ์ OCR อย่างรวดเร็ว เรียนรู้การแยกข้อความจากภาพ แก้ไขข้อผิดพลาดของ
   OCR และเพิ่มความแม่นยำของ OCR ด้วยโปรเซสเซอร์หลังการประมวลผล Python อย่างง่าย.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -63,7 +63,7 @@ url: /th/python/general/how-to-improve-ocr-complete-guide-to-boost-accuracy/
 
 **Prerequisites** – คุณต้องมี Python 3.8+, ไลบรารี OCR เช่น `pytesseract`, และแพคเกจตรวจสอบการสะกดเช่น `pyspellchecker`. หากคุณมีทั้งหมดนี้, มาเริ่มกันเลย.
 
-![แผนภาพกระบวนการทำงาน OCR แสดงข้อความดิบ, ตัวตรวจสอบการสะกด, และผลลัพธ์สุดท้าย](/images/ocr-workflow.png){.center width=600px alt="แผนภาพแสดงกระบวนการทำงาน OCR พร้อมการประมวลผลหลังเพื่อแก้ไขข้อผิดพลาด"}
+
 
 ## ขั้นตอนที่ 1: รัน OCR Image และดึงข้อความ
 
@@ -305,5 +305,5 @@ if __name__ == "__main__":
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโปรเจกต์ของคุณ.
 
-- [ดึงข้อความจากภาพ – การปรับแต่ง OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-optimization/)
-- [ปรับปรุงความแม่นยำของ OCR – โหมดตรวจจับพื้นที่ใน OCR](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)
+- [ดึงข้อความจากภาพ – การปรับแต่ง OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/th/net/ocr-optimization/)
+- [ปรับปรุงความแม่นยำของ OCR – โหมดตรวจจับพื้นที่ใน OCR](/ocr/th/net/text-recognition/ocr-detect-areas-mode/)

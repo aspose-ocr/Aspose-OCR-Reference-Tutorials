@@ -197,7 +197,7 @@ python extract_invoice.py
 
 ---
 
-![Extract text from image example](extract_text_image.png "Extract text from image with Aspose OCR")
+
 
 ---
 

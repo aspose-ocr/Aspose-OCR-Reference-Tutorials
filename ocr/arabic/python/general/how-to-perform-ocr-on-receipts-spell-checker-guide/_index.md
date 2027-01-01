@@ -69,7 +69,7 @@ url: /ar/python/general/how-to-perform-ocr-on-receipts-spell-checker-guide/
 
 إذا كان لديك كل ذلك، لنبدأ—بدون إطالة، مجرد حل عملي يمكنك نسخه ولصقه.
 
-![مخطط مثال كيفية تنفيذ OCR](ocr_flow.png)
+
 
 ## كيفية تنفيذ OCR على الإيصالات – نظرة عامة
 
@@ -238,5 +238,5 @@ Thank you for shopping!
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [استخراج نص الصورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [كيفية استخدام AspOCR: مرشحات معالجة مسبقة لصورة OCR لـ .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [استخراج نص الصورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/ar/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [كيفية استخدام AspOCR: مرشحات معالجة مسبقة لصورة OCR لـ .NET](/ocr/ar/net/ocr-optimization/preprocessing-filters-for-image/)

@@ -73,7 +73,7 @@ Ebben a tutorialban egy gyakorlati megoldáson keresztül vezetünk végig, amel
 
 Ennyi. Nincs nehéz keretrendszer, nincs külső szolgáltatás, csak tiszta Java és Aspose.
 
-![hogyan engedélyezzük az OCR példát](/images/ocr-example.png "Illusztráció, amely bemutatja, hogyan engedélyezzük az OCR-t Java-ban")  
+  
 [hogyan engedélyezzük az OCR példát](/images/ocr-example.png "Illusztráció, amely bemutatja, hogyan engedélyezzük az OCR-t Java-ban")
 
 ## AsposeOCR osztály

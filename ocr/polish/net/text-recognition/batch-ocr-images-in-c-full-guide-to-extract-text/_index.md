@@ -160,4 +160,4 @@ Kolejne kroki? Spróbuj dodać prosty interfejs UI przy użyciu WinForms lub WPF
 
 Miłego kodowania i niech Twoje wsadowe OCR będą wolne od błędów!  
 
-![Diagram procesu wsadowego OCR obrazów](batch-ocr-images-diagram.png "Przebieg wsadowego OCR obrazów")
+

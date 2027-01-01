@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: 如何在 Python 中使用 OCR 识别图像中的文本，提取文本，将图像转换为文本，并使用 AI 后处理清理 OCR 文本。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -226,4 +226,4 @@ This is a sample text from an image.
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/zh/net/ocr-optimization/)

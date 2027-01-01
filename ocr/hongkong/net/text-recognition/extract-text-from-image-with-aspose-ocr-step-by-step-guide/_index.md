@@ -170,7 +170,7 @@ The quick brown fox jumps over the lazy dog.
 
 ## 視覺化流程圖
 
-![Extract text from image flow diagram](ocr_flow.png "Extract text from image")
+
 
 上圖說明了整個流程：**建立 OCR 引擎 → 套用中值濾波 → 載入圖像進行 OCR → 執行 OCR 辨識 → 取得文字**。可作為快速參考，貼在工作桌上。
 

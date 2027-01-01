@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-28
 description: Voer OCR uit op een afbeelding en verkrijg schone tekst met de coördinaten
   van de begrenzingskaders. Leer hoe je OCR kunt extraheren, OCR kunt opschonen en
   de resultaten stap voor stap kunt weergeven.
-draft: false
 keywords:
 - perform OCR on image
 - how to extract OCR

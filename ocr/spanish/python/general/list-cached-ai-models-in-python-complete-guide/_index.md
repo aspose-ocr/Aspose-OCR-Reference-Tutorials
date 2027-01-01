@@ -294,6 +294,6 @@ Ahora tienes un método sólido y listo para producción para **listar modelos d
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo procesar por lotes imágenes OCR con List en Aspose.OCR para .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Extraer texto de imagen en C# con selección de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Cómo extraer texto de archivos ZIP usando Aspose.OCR para .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [Cómo procesar por lotes imágenes OCR con List en Aspose.OCR para .NET](/ocr/es/net/ocr-configuration/ocr-operation-with-list/)
+- [Extraer texto de imagen en C# con selección de idioma usando Aspose.OCR](/ocr/es/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Cómo extraer texto de archivos ZIP usando Aspose.OCR para .NET](/ocr/es/net/ocr-configuration/ocr-operation-with-archive/)

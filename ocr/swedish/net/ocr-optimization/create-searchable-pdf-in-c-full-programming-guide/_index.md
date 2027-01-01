@@ -45,7 +45,7 @@ I den här handledningen går vi igenom hela processen, från att konfigurera OC
 
 Om du har detta, låt oss dyka in.
 
-![Skapa sökbar PDF med Aspose OCR](image.png "Skapa sökbar PDF med Aspose OCR")
+
 
 ## Skapa sökbar PDF – Översikt
 

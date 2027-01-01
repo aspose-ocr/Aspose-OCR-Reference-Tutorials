@@ -110,7 +110,7 @@ class DeskewExample
 ```
 
 > **画像例**  
-> ![how to deskew image example](/images/deskew-example.png "how to deskew image example")
+> 
 
 ### なぜ最初に Deskew Filter を使用するのか？
 
@@ -269,6 +269,6 @@ Aspose.OCR を使用した **how to deskew image** の全て、堅牢なフィ�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [AspOCR の使用方法: .NET 用画像 OCR フィルタの前処理](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [画像の OCR 方法 – OCR 画像認識で画像に OCR を実行](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [OCR 画像認識でしきい値を設定する方法](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [AspOCR の使用方法: .NET 用画像 OCR フィルタの前処理](/ocr/ja/net/ocr-optimization/preprocessing-filters-for-image/)
+- [画像の OCR 方法 – OCR 画像認識で画像に OCR を実行](/ocr/ja/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [OCR 画像認識でしきい値を設定する方法](/ocr/ja/net/ocr-settings/set-threshold-value/)

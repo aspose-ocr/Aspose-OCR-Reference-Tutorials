@@ -167,7 +167,7 @@ namespace SearchablePdfDemo
 
 सेव करें, बिल्ड करें और रन करें (`dotnet run`)। अगर सब कुछ सही सेट है, तो आपको ✅ मैसेज दिखेगा और `YOUR_DIRECTORY` में एक नई searchable PDF मिल जाएगी।
 
-![Create searchable PDF example](/images/searchable-pdf.png "Create searchable PDF from image using Aspose OCR")
+
 
 ## Frequently Asked Questions
 

@@ -245,4 +245,4 @@ Siap untuk langkah berikutnya? Coba ganti dengan bahasa lain, bereksperimen deng
 
 Ada pertanyaan, atau menemukan kasus tepi yang aneh? Tinggalkan komentar di bawah; saya senang membantu Anda menyempurnakan alur kerja. Selamat coding, dan semoga OCR Anda selalu jernih!
 
-![Diagram showing the OCR preprocessing pipeline – extract text from image after noise reduction, adaptive threshold, and deskew](extract-text-from-image-ocr-pipeline.png)
+

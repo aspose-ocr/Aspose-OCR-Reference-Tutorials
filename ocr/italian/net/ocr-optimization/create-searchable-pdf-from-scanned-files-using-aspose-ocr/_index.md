@@ -226,4 +226,4 @@ Qual è il prossimo passo? Prova a sperimentare con:
 
 Sentiti libero di lasciare un commento se incontri difficoltà o scopri un trucco intelligente. Buona programmazione e goditi quei PDF immediatamente ricercabili! 
 
-![Diagramma di flusso per creare PDF ricercabile che mostra motore OCR → configurazione lingua → opzioni salvataggio PDF → output PDF ricercabile](create-searchable-pdf-flow.png)
+

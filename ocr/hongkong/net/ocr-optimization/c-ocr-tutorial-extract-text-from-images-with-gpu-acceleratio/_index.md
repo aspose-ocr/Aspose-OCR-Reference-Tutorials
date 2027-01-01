@@ -223,4 +223,4 @@ dotnet run
 
 ---
 
-![顯示 c# ocr 教學流程圖，載入 TIFF、使用 GPU 處理圖像、執行 OCR，並輸出文字](csharp-ocr-tutorial-diagram.png "c# ocr 教學圖 – 使用 GPU 處理圖像以從 TIFF 提取文字")
+

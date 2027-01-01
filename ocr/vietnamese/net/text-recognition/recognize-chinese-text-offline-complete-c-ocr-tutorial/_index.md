@@ -196,6 +196,6 @@ Nếu bạn quan tâm tới việc trích xuất văn bản từ các định d�
 
 ---
 
-![recognize chinese text example](/images/recognize-chinese-text.png "Screenshot showing recognize chinese text output in console")
+
 
 ---

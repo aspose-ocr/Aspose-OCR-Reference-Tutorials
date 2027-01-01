@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Naučte se rozpoznávat text z obrázku a extrahovat text z JPEG pomocí
   Aspose OCR. Krok za krokem průvodce, jak zlepšit přesnost OCR a načíst obrázek pro
   OCR.
-draft: false
 keywords:
 - recognize text from image
 - extract text from jpeg
@@ -40,7 +40,7 @@ Dobrá zpráva? S Aspose OCR pro Java můžete **rozpoznat text z obrázku** bě
 
 ---
 
-![recognize text from image using Aspose OCR](image.png)
+
 
 *Alt text: rozpoznat text z obrázku pomocí Aspose OCR*
 

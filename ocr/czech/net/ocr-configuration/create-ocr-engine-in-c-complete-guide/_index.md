@@ -252,6 +252,6 @@ Vyzkoušejte je a získáte robustní OCR základ připravený pro jakoukoliv ap
 
 ## Související tutoriály
 
-- [Jak extrahovat OCR – OCR konfigurace](/ocr/english/net/ocr-configuration/)
-- [Jak získat OCR výsledky s Aspose.OCR pro .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Jak OCR PDF v .NET s Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [Jak extrahovat OCR – OCR konfigurace](/ocr/cs/net/ocr-configuration/)
+- [Jak získat OCR výsledky s Aspose.OCR pro .NET](/ocr/cs/net/text-recognition/get-recognition-result/)
+- [Jak OCR PDF v .NET s Aspose.OCR](/ocr/cs/net/text-recognition/recognize-pdf/)

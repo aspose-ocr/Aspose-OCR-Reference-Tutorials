@@ -47,7 +47,7 @@ Se você está se perguntando *por que se preocupar com um PDF pesquisável*, pe
 
 ---
 
-![Exemplo de PDF pesquisável](image.png "Captura de tela mostrando um PDF pesquisável criado com Aspose OCR")
+
 
 ## Etapa 1 – Instalar Aspose OCR para .NET  
 

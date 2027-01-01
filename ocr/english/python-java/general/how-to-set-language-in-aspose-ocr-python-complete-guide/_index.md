@@ -158,7 +158,7 @@ These tips keep your OCR pipeline robust, even when the input isn’t perfect.
 
 ## Visual Reference
 
-![how to set language in Aspose OCR example](image.png "Screenshot showing how to set language in Aspose OCR Python example")
+
 
 *Alt text:* **how to set language** screenshot illustrating the language property assignment in a Python IDE.
 

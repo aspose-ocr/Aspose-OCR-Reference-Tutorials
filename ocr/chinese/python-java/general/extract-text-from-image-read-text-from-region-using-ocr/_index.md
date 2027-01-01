@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: 使用 Python OCR 从图像中提取文本。学习如何加载图像进行 OCR、从区域读取文本，以及使用几行代码从发票中提取文本。
-draft: false
 keywords:
 - extract text from image
 - read text from region
@@ -46,7 +46,7 @@ url: /zh/python-java/general/extract-text-from-image-read-text-from-region-using
 
 如果你已经具备上述条件，太好了——让我们开始吧。如果没有，请从 python.org 下载最新的 Python，并通过 `pip install your-ocr-lib` 安装 OCR 包。
 
-![从图像中提取文本示例](extract-text-from-image.png "从图像中提取文本 – 基于区域的 OCR 演示")
+
 
 *上图展示了我们将要针对的区域（红色矩形），用于**从图像中提取文本**。*
 
@@ -225,5 +225,5 @@ for name, rect in fields.items():
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你进一步学习。每个资源都包含完整可运行的代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [提取图像文本 – 使用 Aspose.OCR 进行 .NET OCR 优化](/ocr/english/net/ocr-optimization/)
-- [如何通过在 OCR 中准备矩形来提取图像文本](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [提取图像文本 – 使用 Aspose.OCR 进行 .NET OCR 优化](/ocr/zh/net/ocr-optimization/)
+- [如何通过在 OCR 中准备矩形来提取图像文本](/ocr/zh/net/ocr-optimization/prepare-rectangles/)

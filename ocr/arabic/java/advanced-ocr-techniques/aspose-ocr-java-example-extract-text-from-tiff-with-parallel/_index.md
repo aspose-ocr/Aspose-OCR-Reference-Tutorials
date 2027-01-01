@@ -229,6 +229,6 @@ String cleaned = result.getText().trim();
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تُكمل التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [استخراج النص من الصور – أساسيات OCR مع Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [كيفية التعرف على TIFF مع Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-tiff/)
-- [كيفية استخدام OCR - تقنيات متقدمة مع Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
+- [استخراج النص من الصور – أساسيات OCR مع Aspose.OCR for Java](/ocr/ar/java/ocr-basics/)
+- [كيفية التعرف على TIFF مع Aspose.OCR for Java](/ocr/ar/java/ocr-operations/recognize-tiff/)
+- [كيفية استخدام OCR - تقنيات متقدمة مع Aspose.OCR for Java](/ocr/ar/java/advanced-ocr-techniques/)

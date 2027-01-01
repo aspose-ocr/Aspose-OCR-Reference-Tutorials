@@ -62,7 +62,7 @@ Bevor wir in den Code eintauchen, stellen wir sicher, dass die Umgebung bereit i
 
 Das war's. Der Rest des Tutorials geht davon aus, dass diese drei Schritte erledigt sind.
 
-![Beispiel für das Extrahieren von Text aus einem Formular](form-region.png "Beispiel für das Extrahieren von Text aus einem Formular")
+
 
 *Bildbeschreibung: Beispiel für das Extrahieren von Text aus einem Formular, das einen hervorgehobenen Bereich in einem gescannten Dokument zeigt.*
 

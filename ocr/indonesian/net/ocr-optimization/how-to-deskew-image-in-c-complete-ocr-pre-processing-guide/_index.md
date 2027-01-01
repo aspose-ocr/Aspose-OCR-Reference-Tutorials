@@ -62,7 +62,7 @@ Sebelum kita mulai, pastikan Anda memiliki:
 
 Itu saja. Tidak ada pustaka native tambahan, tidak ada kontainer Docker—hanya kode terkelola murni.
 
-![Diagram yang menunjukkan cara mengoreksi kemiringan gambar, menghilangkan noise, meningkatkan kontras, kemudian OCR](/images/ocr-pipeline.png "Alur kerja mengoreksi kemiringan gambar – langkah pra‑pemrosesan sebelum OCR")
+
 
 *Teks alt gambar: “Alur kerja mengoreksi kemiringan gambar yang menggambarkan langkah pra‑pemrosesan untuk OCR.”*
 
@@ -225,6 +225,6 @@ Selamat coding, semoga hasil OCR Anda jernih seperti kristal!
 
 ## Tutorial Terkait
 
-- [Pra‑proses Gambar OCR dengan Filter Aspose.OCR untuk .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Cara Mengekstrak Teks dari Gambar dengan Menyiapkan Persegi Panjang dalam OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Cara Mengatur Nilai Ambang dalam Pengenalan Gambar OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Pra‑proses Gambar OCR dengan Filter Aspose.OCR untuk .NET](/ocr/id/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Cara Mengekstrak Teks dari Gambar dengan Menyiapkan Persegi Panjang dalam OCR](/ocr/id/net/ocr-optimization/prepare-rectangles/)
+- [Cara Mengatur Nilai Ambang dalam Pengenalan Gambar OCR](/ocr/id/net/ocr-settings/set-threshold-value/)

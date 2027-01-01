@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Hur man ställer in språk i en OCR-motor och extraherar handskriven text
   från bilder – steg‑för‑steg‑handledning för att konvertera bild till text.
-draft: false
 keywords:
 - how to set language
 - extract handwritten text
@@ -61,7 +61,7 @@ ocr_engine.recognize_handwritten = True
 
 > **Proffstips:** Om du bearbetar dokument på flera språk, skapa en separat motor per språk eller byt dynamiskt `ocr_engine.language` före varje anrop. Detta undviker overheaden av att ladda onödiga teckenuppsättningar.
 
-![Screenshot of OCR engine configuration showing how to set language](/images/ocr-set-language.png "Hur du ställer in språk på OCR‑motorn")
+
 
 *Bildens alt‑text: “Hur du ställer in språk på OCR‑motorns konfigurationsskärm.”*
 

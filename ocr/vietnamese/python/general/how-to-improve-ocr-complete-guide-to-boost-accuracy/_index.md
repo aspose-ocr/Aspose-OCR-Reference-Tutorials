@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-15
 description: Cách cải thiện kết quả OCR nhanh chóng. Học cách trích xuất văn bản từ
   hình ảnh, sửa lỗi OCR và nâng cao độ chính xác của OCR bằng một bộ xử lý hậu kỳ
   Python đơn giản.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -65,7 +65,7 @@ Trong tutorial này, chúng ta sẽ đi qua một quy trình thực tế để *
 
 **Yêu cầu trước** – bạn cần Python 3.8+, một thư viện OCR như `pytesseract`, và một gói kiểm tra chính tả như `pyspellchecker`. Nếu đã có, hãy bắt đầu.
 
-![Sơ đồ quy trình OCR hiển thị văn bản thô, bộ kiểm tra chính tả và kết quả cuối cùng](/images/ocr-workflow.png){.center width=600px alt="Sơ đồ hiển thị quy trình OCR với xử lý hậu kỳ để sửa lỗi"}
+
 
 ## Bước 1: Chạy OCR trên Hình Ảnh và Trích Xuất Văn Bản
 
@@ -307,5 +307,5 @@ Chúng ta đã trình bày một công thức hoàn chỉnh, từ đầu tới c
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Trích Xuất Văn Bản Từ Hình Ảnh – Tối Ưu Hóa OCR với Aspose.OCR cho .NET](/ocr/english/net/ocr-optimization/)
-- [Cải Thiện Độ Chính Xác OCR – Chế Độ Phát Hiện Vùng trong OCR](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)
+- [Trích Xuất Văn Bản Từ Hình Ảnh – Tối Ưu Hóa OCR với Aspose.OCR cho .NET](/ocr/vi/net/ocr-optimization/)
+- [Cải Thiện Độ Chính Xác OCR – Chế Độ Phát Hiện Vùng trong OCR](/ocr/vi/net/text-recognition/ocr-detect-areas-mode/)

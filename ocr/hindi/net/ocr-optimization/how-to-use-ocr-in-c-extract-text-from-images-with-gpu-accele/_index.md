@@ -41,7 +41,7 @@ url: /hi/net/ocr-optimization/how-to-use-ocr-in-c-extract-text-from-images-with-
 
 > **Prerequisite:** .NET 6+ (या .NET Framework 4.7.2) और एक संगत GPU। यदि आपके पास GPU नहीं है, तो कोड सुगमता से CPU मोड में फॉल बैक हो जाएगा।
 
-![GPU एक्सेलेरेशन के साथ C# में OCR कैसे उपयोग करें](ocr-gpu.png "GPU उपयोग दिखाते हुए OCR उदाहरण")
+
 
 *Image alt text: GPU एक्सेलेरेशन के साथ OCR चित्रण*
 

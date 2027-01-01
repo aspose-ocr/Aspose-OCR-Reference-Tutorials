@@ -38,7 +38,7 @@ url: /ko/net/text-recognition/how-to-use-ocr-in-c-extract-hindi-text-from-images
 
 그게 전부입니다—추가 AI 서비스나 클라우드 키가 필요 없으며, 무거운 작업을 수행하는 로컬 라이브러리만 있으면 됩니다.
 
-![영수증에서 힌디어 텍스트 감지](/images/hindi_ocr_example.png "OCR 엔진이 영수증 이미지에서 힌디어 텍스트를 감지합니다")
+
 
 *이미지 대체 텍스트: Aspose.OCR을 사용해 C#에서 영수증의 힌디어 텍스트를 감지합니다.*
 

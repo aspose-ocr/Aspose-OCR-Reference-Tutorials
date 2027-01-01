@@ -39,7 +39,7 @@ url: /zh-hant/python-java/general/extract-text-from-images-with-aspose-ocr-pytho
 
 ---
 
-![使用 Aspose OCR 在 Python 中從圖像提取文字](/images/ocr-extract-text.png "從圖像提取文字")
+
 
 *圖片說明文字：“使用 Aspose OCR 在 Python 中從圖像提取文字”*
 

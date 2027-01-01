@@ -192,4 +192,4 @@ ocr_engine.language = ocr.Language.French  # Example for French invoices
 
 برمجة سعيدة، ولتكن النصوص المستخرجة دائمًا نظيفة!  
 
-![مخطط تدفق يوضح كيفية استخراج النص من الصورة باستخدام Aspose OCR](workflow.png){: .center-image alt="مخطط تدفق يوضح كيفية استخراج النص من الصورة باستخدام Aspose OCR"}
+

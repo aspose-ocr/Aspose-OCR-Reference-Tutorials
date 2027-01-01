@@ -243,4 +243,4 @@ Bir sonraki adıma hazırsanız, aynı işlem hattına JPEG veya TIFF dosyaları
 
 Köşe durumları, performans ayarı veya lisanslama hakkında sorularınız mı var? Bir yorum bırakın ya da Aspose topluluğuna mesaj gönderin—iyi kodlamalar!
 
-![PNG'den metin çıkarma örneği](extract-text-png.png "Aspose OCR kullanarak PNG'den metin çıkarma")
+

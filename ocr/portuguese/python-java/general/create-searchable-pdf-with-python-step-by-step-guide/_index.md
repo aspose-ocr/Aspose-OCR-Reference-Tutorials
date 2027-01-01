@@ -223,10 +223,10 @@ Próximos passos? Experimente encadear este script com um observador de arquivos
 
 Tem mais perguntas sobre **how to run OCR** em outras linguagens ou frameworks? Deixe um comentário abaixo e feliz codificação! 
 
-![Diagrama mostrando o fluxo de imagem escaneada → motor OCR → PDF pesquisável (create searchable pdf)](searchable-pdf-flow.png "Diagrama de fluxo criar PDF pesquisável")
+
 
 ## O que você deve aprender a seguir?
 
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/pt/net/text-recognition/recognize-pdf/)
+- [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/pt/net/ocr-optimization/save-multipage-result-as-document/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/pt/java/ocr-operations/perform-ocr-language-selection/)

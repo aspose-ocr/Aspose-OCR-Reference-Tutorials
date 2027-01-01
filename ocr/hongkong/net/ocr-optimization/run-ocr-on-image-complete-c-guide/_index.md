@@ -189,6 +189,6 @@ Thank you!
 
 ## 相關教學
 
-- [使用 Aspose.OCR 進行語言選擇的 C# 圖像文字提取](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [從圖像提取文字 – 使用 Aspose.OCR for .NET 進行 OCR 優化](/ocr/english/net/ocr-optimization/)
-- [如何透過在 OCR 中準備矩形來提取圖像文字](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [使用 Aspose.OCR 進行語言選擇的 C# 圖像文字提取](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [從圖像提取文字 – 使用 Aspose.OCR for .NET 進行 OCR 優化](/ocr/zh-hant/net/ocr-optimization/)
+- [如何透過在 OCR 中準備矩形來提取圖像文字](/ocr/zh-hant/net/ocr-optimization/prepare-rectangles/)

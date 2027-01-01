@@ -39,7 +39,7 @@ I den här guiden visar vi hur du **convert handwritten image** filer, **extract
 
 Det är allt. Inga externa tjänster, inga API‑nycklar, bara en lokal motor som kan **perform OCR on image** data.
 
-![perform OCR on image skärmdump](example.png)
+
 
 *Alt text: perform OCR on image skärmdump som visar kodredigerare med OCR‑script.*
 

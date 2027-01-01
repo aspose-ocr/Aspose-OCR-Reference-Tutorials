@@ -213,7 +213,7 @@ Als je draait in een Docker‑container met beperkt RAM, stel `ocrEngine.MaxMemo
 
 ## Visueel overzicht
 
-![voorbeeld van hoe OCR uit te voeren in C#](ocr-example.png "voorbeeld van hoe OCR uit te voeren in C#")
+
 
 *De screenshot toont de volledige console‑output na het uitvoeren van de voorbeeldcode.*
 

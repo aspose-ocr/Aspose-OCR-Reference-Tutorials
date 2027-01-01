@@ -213,6 +213,6 @@ Happy coding, and enjoy turning pictures into searchable text!
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得したり、代替実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
 
-- [JavaでOCRを使用する方法 – スペル補正付き画像テキスト抽出](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-image-with-spell-co/)
-- [Aspose OCR を使った Java の画像からテキストへの変換 – 完全ガイド](/ocr/english/java/ocr-operations/convert-image-to-text-in-java-using-aspose-ocr-full-guide/)
-- [Java で OCR に GPU を有効化する方法 – 画像からテキスト抽出](/ocr/english/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
+- [JavaでOCRを使用する方法 – スペル補正付き画像テキスト抽出](/ocr/ja/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-image-with-spell-co/)
+- [Aspose OCR を使った Java の画像からテキストへの変換 – 完全ガイド](/ocr/ja/java/ocr-operations/convert-image-to-text-in-java-using-aspose-ocr-full-guide/)
+- [Java で OCR に GPU を有効化する方法 – 画像からテキスト抽出](/ocr/ja/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: حسّن دقة التعرف الضوئي على الأحرف (OCR) باستخدام بايثون عبر معالجة الصور
   مسبقًا للتعرف الضوئي على الأحرف. تعلّم كيفية استخراج النص من ملفات الصور، والتعرف
   على النص من ملفات PNG، وتعزيز النتائج.
-draft: false
 keywords:
 - improve OCR accuracy
 - preprocess image for OCR
@@ -62,7 +62,7 @@ url: /ar/python-java/general/improve-ocr-accuracy-in-python-complete-step-by-ste
 
 ---
 
-![مخطط يوضح خطوات تحسين دقة OCR في بايثون](image.png "مخطط تحسين تدفق عمل دقة OCR")
+
 
 *Alt text: مخطط يوضح خطوات تحسين دقة OCR ومعالجة ما قبل المعالجة وخطوات التعرف.*
 
@@ -244,5 +244,5 @@ if __name__ == "__main__":
 
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
-- [استخراج النص من الصورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/english/net/ocr-optimization/)
-- [كيفية استخراج النص من الصورة عن طريق إعداد المستطيلات في OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [استخراج النص من الصورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/ar/net/ocr-optimization/)
+- [كيفية استخراج النص من الصورة عن طريق إعداد المستطيلات في OCR](/ocr/ar/net/ocr-optimization/prepare-rectangles/)

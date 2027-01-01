@@ -95,7 +95,7 @@ url: /ar/python-java/general/preprocess-image-for-ocr-step-by-step-python-guide/
 
 فيما يلي جوهر الدليل—تحليل خطوة‑بخطوة للكود الذي ستحتاجه. يشرح كل قسم **ماذا** نفعل *و* **لماذا** نفعل ذلك، حتى تتمكن من تعديل السلسلة لاحقًا دون تخمين.
 
-![preprocess image for OCR](ocr-preprocess.png){alt="معالجة الصورة للتعرف الضوئي على الأحرف"}
+
 
 ### الخطوة 1 – تهيئة محرك OCR وتحميل صورة المصدر
 
@@ -245,5 +245,5 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [كيفية استخدام AspOCR: فلاتر معالجة الصورة للتعرف الضوئي على الأحرف لـ .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [استخراج النص من الصورة – تحسين التعرف الضوئي على الأحرف باستخدام Aspose.OCR لـ .NET](/ocr/english/net/ocr-optimization/)
+- [كيفية استخدام AspOCR: فلاتر معالجة الصورة للتعرف الضوئي على الأحرف لـ .NET](/ocr/ar/net/ocr-optimization/preprocessing-filters-for-image/)
+- [استخراج النص من الصورة – تحسين التعرف الضوئي على الأحرف باستخدام Aspose.OCR لـ .NET](/ocr/ar/net/ocr-optimization/)

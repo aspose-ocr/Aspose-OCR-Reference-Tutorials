@@ -35,7 +35,7 @@ Neden OCR'ı tüm sayfayı taramak yerine bir dikdörtgene sınırlayacağınız
 
 Hepsi bu. Ek OCR motorları, yerel ikili dosyalar yok; sadece saf Java ve Aspose.
 
-![Aspose OCR Java örnek ekran görüntüsü](/images/aspose-ocr-java-example.png "Aspose OCR Java örneği bölge çıkarımını gösteriyor")
+
 
 ## Aspose OCR Java Örneği – OCR Motorunu Başlatma
 

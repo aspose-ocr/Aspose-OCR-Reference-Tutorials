@@ -174,12 +174,12 @@ Próbáld ki a saját űrlapjaiddal, finomítsd a koordinátákat, és hamarosan
 
 ---
 
-![Java OCR ROI példa – szöveg felismerése ROI-ban](/images/ocr-roi-example.png){alt="szöveg felismerése ROI-ban Aspose OCR Java használatával"}
+
 
 ---
 
 ## Mit tanulj meg legközelebb?
 
-- [Hogyan ismerjünk fel oldal téglalapokat az OCR szövegfelismeréshez az Aspose.OCR‑ban](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-- [Szöveg kinyerése képből Java‑val az Aspose.OCR Detect Areas móddal](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Kép konvertálása szöveggé – Szöveg felismerése képről és szövegterület téglalapok lekérése](/ocr/english/java/ocr-basics/get-rectangles-with-text-areas/)
+- [Hogyan ismerjünk fel oldal téglalapokat az OCR szövegfelismeréshez az Aspose.OCR‑ban](/ocr/hu/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [Szöveg kinyerése képből Java‑val az Aspose.OCR Detect Areas móddal](/ocr/hu/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Kép konvertálása szöveggé – Szöveg felismerése képről és szövegterület téglalapok lekérése](/ocr/hu/java/ocr-basics/get-rectangles-with-text-areas/)

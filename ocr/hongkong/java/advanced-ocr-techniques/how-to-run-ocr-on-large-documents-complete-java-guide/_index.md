@@ -144,7 +144,7 @@ Page 2: Additional text recognized on the second page.
 
 此控制台輸出示範了整個流程在 **how to run OCR** 大型掃描文件時的端對端運作。  
 
-![在掃描的 TIFF 圖像上執行 OCR 的方法](/images/ocr-java-example.png "在掃描的 TIFF 圖像上執行 OCR 的示意圖")  
+  
 
 [在掃描的 TIFF 圖像上執行 OCR 的方法](/images/ocr-java-example.png "在掃描的 TIFF 圖像上執行 OCR 的示意圖")  
 

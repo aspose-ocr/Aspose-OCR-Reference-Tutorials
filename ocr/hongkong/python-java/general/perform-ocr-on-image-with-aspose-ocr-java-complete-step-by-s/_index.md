@@ -253,6 +253,6 @@ engine.getRecognitionOptions().setExtractAreas(true);   // get bounding boxes
 
 以下教學與本指南緊密相關，能進一步深化您對 API 的掌握，並探索在專案中實作的其他方式。每篇資源皆提供完整可執行的程式碼範例與步驟說明。
 
-- [如何使用 Aspose.OCR for Java 從 URL 提取圖像文字](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [使用 Aspose.OCR BufferedImage 在 Java 中將圖像轉為文字](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [使用 Aspose.OCR 偵測區域模式在 Java 中提取圖像文字](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [如何使用 Aspose.OCR for Java 從 URL 提取圖像文字](/ocr/zh-hant/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [使用 Aspose.OCR BufferedImage 在 Java 中將圖像轉為文字](/ocr/zh-hant/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [使用 Aspose.OCR 偵測區域模式在 Java 中提取圖像文字](/ocr/zh-hant/java/ocr-operations/perform-ocr-detect-areas-mode/)

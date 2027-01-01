@@ -223,6 +223,6 @@ Et après ? Essayez d'alimenter le texte extrait dans un pipeline de traitemen
 
 Bon codage ! Si vous avez rencontré des difficultés, n'hésitez pas à laisser un commentaire ci‑dessous — résolvons les problèmes ensemble. 
 
-![Capture d'écran du résultat OCR dans la console – reconnaître du texte à partir d'une image](/images/ocr_console_result.png "exemple de reconnaissance de texte à partir d'une image")
+
 
 ---

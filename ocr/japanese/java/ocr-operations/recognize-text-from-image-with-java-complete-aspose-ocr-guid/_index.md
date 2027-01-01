@@ -70,7 +70,7 @@ Aspose の事前経験は不要です。基本的な Java 環境と実験用の�
 
 すぐに始めたい場合は、Aspose のウェブサイトから JAR をダウンロードし、クラスパスに追加するだけです。
 
-![Diagram showing OCR workflow that recognize text from image and extracts technical content](ocr-workflow.png){alt="画像からテキストを認識し、技術コンテンツを抽出する OCR ワークフロー図"}
+
 
 ## 手順 1: Aspose OCR エンジンの初期化
 
@@ -194,6 +194,6 @@ Java で Aspose OCR を使用して **画像からテキストを認識** し、
 
 ## 関連チュートリアル
 
-- [Aspose OCR で画像からテキストを認識 – 完全な Java OCR チュートリアル](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Aspose.OCR Detect Areas モードで画像からテキストを抽出（Java）](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Aspose.OCR を使用した言語別画像テキスト OCR の方法](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR で画像からテキストを認識 – 完全な Java OCR チュートリアル](/ocr/ja/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Aspose.OCR Detect Areas モードで画像からテキストを抽出（Java）](/ocr/ja/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Aspose.OCR を使用した言語別画像テキスト OCR の方法](/ocr/ja/java/ocr-operations/perform-ocr-language-selection/)

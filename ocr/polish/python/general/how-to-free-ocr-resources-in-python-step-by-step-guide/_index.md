@@ -252,4 +252,4 @@ Gotowy na kolejne wyzwanie? Spróbuj zamienić domyślny model Aspose na własny
 
 Masz pytania lub własną sprytną wskazówkę? Dodaj komentarz, podziel się doświadczeniem i utrzymujmy społeczność OCR w ruchu. Szczęśliwego kodowania! 
 
-![Diagram showing how to free ocr resources after processing](image.png)
+

@@ -92,7 +92,7 @@ Du behöver en maskin med GPU‑stöd, Aspose OCR för Java‑biblioteket och en
 
 > **Proffstips:** På bärbara datorer med både integrerad och dedikerad grafik, tvinga JVM att använda den dedikerade GPU:n via drivrutinens kontrollpanel; annars faller biblioteket tyst tillbaka till CPU.
 
-![exempel på hur man aktiverar gpu](image.png "exempel på hur man aktiverar gpu")
+
 [exempel på hur man aktiverar gpu](image.png "exempel på hur man aktiverar gpu")
 
 *Alt text: exempel på hur man aktiverar gpu som visar Java‑kodsnutt.*

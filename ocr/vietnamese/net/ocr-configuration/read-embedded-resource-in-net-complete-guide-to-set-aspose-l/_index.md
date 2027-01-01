@@ -208,7 +208,7 @@ string json = await reader.ReadToEndAsync();
 
 ## Tổng Quan Trực Quan
 
-![Sơ đồ minh họa cách đọc tài nguyên nhúng và thiết lập giấy phép Aspose](read-embedded-resource-diagram.png)
+
 
 *Alt text:* đọc tài nguyên nhúng – sơ đồ cho thấy quá trình nhúng, lấy bằng GetManifestResourceStream, và áp dụng giấy phép Aspose.
 

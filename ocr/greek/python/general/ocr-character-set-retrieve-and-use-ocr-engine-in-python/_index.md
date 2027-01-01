@@ -156,7 +156,7 @@ def plot_character_grid(chars, title="OCR Character Set"):
 plot_character_grid(latin_chars, title="Latin OCR Character Set")
 ```
 
-> **Κείμενο εναλλακτικής εικόνας:** ![OCR character set diagram](ocr_character_set.png){alt="OCR character set overview"}
+> **Κείμενο εναλλακτικής εικόνας:** 
 
 Το διάγραμμα δεν απαιτείται για τη βασική λύση, αλλά δείχνει πώς μπορείτε να **use OCR engine** μεταδεδομένα πέρα από την απλή εκτύπωση.
 
@@ -202,6 +202,6 @@ else:
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικούς θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Aspose OCR Tutorial – Οπτική Αναγνώριση Χαρακτήρων](/ocr/english/)
-- [OCR Post Processing – Λήψη Επιλογών Χαρακτήρων](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [Πώς να Ορίσετε Τιμή Κατωφλίου στην OCR Αναγνώριση Εικόνας](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Aspose OCR Tutorial – Οπτική Αναγνώριση Χαρακτήρων](/ocr/el/)
+- [OCR Post Processing – Λήψη Επιλογών Χαρακτήρων](/ocr/el/net/text-recognition/get-choices-for-recognized-characters/)
+- [Πώς να Ορίσετε Τιμή Κατωφλίου στην OCR Αναγνώριση Εικόνας](/ocr/el/net/ocr-settings/set-threshold-value/)

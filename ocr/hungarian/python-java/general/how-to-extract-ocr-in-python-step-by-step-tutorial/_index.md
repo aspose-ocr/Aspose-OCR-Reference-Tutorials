@@ -44,7 +44,7 @@ pip install aocr
 
 Ennyi. Nincs nehéz keretrendszer, nincs külső szolgáltatás, csak tiszta Python.
 
-![Magas‑biztonságú OCR eredmény – hogyan lehet OCR-t kinyerni egy nyugtából](/images/ocr-high-confidence.png)
+
 
 *Kép alternatív szöveg: hogyan lehet OCR-t kinyerni egy nyugtából Python OCR használatával*
 

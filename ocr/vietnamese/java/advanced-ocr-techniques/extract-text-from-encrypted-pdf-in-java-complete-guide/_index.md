@@ -59,7 +59,7 @@ Trong tutorial này, bạn sẽ thấy cách **chuyển PDF sang văn bản Java
 
 Nếu bạn đã có những thứ trên, tuyệt vời—hãy bắt đầu.
 
-![ví dụ trích xuất văn bản từ pdf được mã hóa bằng Java](image.png)  
+  
 *Alt text: ví dụ trích xuất văn bản từ pdf được mã hóa bằng Java hiển thị đoạn mã và kết quả*
 
 ## Bước 1: Áp dụng giấy phép Aspose OCR của bạn  
@@ -224,6 +224,6 @@ Nếu bạn muốn tìm hiểu các cách khác để **chuyển PDF sang văn b
 
 ## Bạn nên học gì tiếp theo?
 
-- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/vi/java/ocr-operations/)
+- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/vi/java/ocr-basics/)
+- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/vi/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

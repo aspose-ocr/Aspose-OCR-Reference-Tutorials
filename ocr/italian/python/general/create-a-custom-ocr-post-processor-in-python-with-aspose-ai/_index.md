@@ -201,4 +201,4 @@ Queste estensioni si basano sulla stessa fondazione `Aspose OCR AI` che hai appe
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Post‑processing OCR – Ottieni le scelte dei caratteri](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
+- [Post‑processing OCR – Ottieni le scelte dei caratteri](/ocr/it/net/text-recognition/get-choices-for-recognized-characters/)

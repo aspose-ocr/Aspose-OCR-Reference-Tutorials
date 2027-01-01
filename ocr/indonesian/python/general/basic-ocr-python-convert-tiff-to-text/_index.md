@@ -84,7 +84,7 @@ Date: 2024-07-15
 
 Perhatikan *zeroes* sebelum huruf? Itu adalah artefak OCR klasik yang akan kami bersihkan nanti.
 
-![alur kerja basic ocr python](/images/ocr-workflow.png "diagram alur kerja basic ocr python")
+
 
 ---
 

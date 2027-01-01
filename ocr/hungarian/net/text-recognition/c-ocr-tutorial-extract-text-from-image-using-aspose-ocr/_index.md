@@ -229,7 +229,7 @@ foreach (string file in Directory.GetFiles(folderPath, "*.jpg"))
 
 Ha szeretnél egy vizuális jelzést a cikkben, beágyazhatod a konzol kimenetének képernyőmentését:
 
-![c# OCR tutorial console output showing extracted text](/images/ocr-console.png)
+
 
 *Az alt szöveg tartalmazza a fő kulcsszót a SEO érdekében.*
 

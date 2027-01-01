@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: OCR 관심 영역을 사용하여 이미지를 로드하고 사각형에서 텍스트를 추출하는 방법을 배우세요. 청구서의 금액을 인식하는 데 완벽합니다.
-draft: false
 keywords:
 - ocr region of interest
 - extract text from rectangle
@@ -220,6 +220,6 @@ ROI가 잘못 정렬되면 `Amount: 1245.6S` 와 같이 “S” 같은 잡음이
 
 ## What Should You Learn Next?
 
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/ko/net/ocr-optimization/prepare-rectangles/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/ko/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/ko/net/ocr-optimization/)

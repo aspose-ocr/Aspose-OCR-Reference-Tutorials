@@ -200,7 +200,7 @@ for page, result in zip(tiff_image.pages, page_results):
     page.show()   # Opens the annotated page
 ```
 
-![Как использовать OCR в Python – наложение OCR на страницу TIFF](ocr_overlay_example.png)
+
 
 *Alt text:* Как использовать OCR в Python – визуальное наложение распознанного текста на страницу TIFF.
 
@@ -238,6 +238,6 @@ for page, result in zip(tiff_image.pages, page_results):
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Извлечение текста из изображения с Aspose OCR – пошаговое руководство](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Как извлечь текст из TIFF с помощью Aspose.OCR для Java](/ocr/english/java/ocr-operations/recognize-tiff/)
-- [Как выполнить извлечение текста из изображения из потока с использованием Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Извлечение текста из изображения с Aspose OCR – пошаговое руководство](/ocr/ru/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Как извлечь текст из TIFF с помощью Aspose.OCR для Java](/ocr/ru/java/ocr-operations/recognize-tiff/)
+- [Как выполнить извлечение текста из изображения из потока с использованием Aspose OCR](/ocr/ru/net/image-and-drawing-recognition/recognize-image-from-stream/)

@@ -151,7 +151,7 @@ The quick brown fox jumps over the lazy dog.
 
 ## Visual Overview (Optional)
 
-![aspose ocr java example の処理手順を示す OCR フローダイアグラム](/images/ocr-flow.png){alt="aspose ocr java example フロー"}
+
 
 この図は 4 段階のパイプラインを示しています：設定 → エンジン初期化 → 画像認識 → 補正出力。
 
@@ -177,6 +177,6 @@ The quick brown fox jumps over the lazy dog.
 
 以下のチュートリアルは、本ガイドで示した手法に密接に関連するトピックを扱っており、完全なコード例とステップバイステップの解説が含まれています。これらを通じて、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求できます。
 
-- [Aspose OCR を使用したテキスト画像認識 – 完全な Java OCR チュートリアル](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Aspose.OCR Detect Areas Mode で画像からテキスト抽出（Java）](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Aspose.OCR BufferedImage を使った Java での画像→テキスト変換](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Aspose OCR を使用したテキスト画像認識 – 完全な Java OCR チュートリアル](/ocr/ja/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Aspose.OCR Detect Areas Mode で画像からテキスト抽出（Java）](/ocr/ja/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Aspose.OCR BufferedImage を使った Java での画像→テキスト変換](/ocr/ja/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

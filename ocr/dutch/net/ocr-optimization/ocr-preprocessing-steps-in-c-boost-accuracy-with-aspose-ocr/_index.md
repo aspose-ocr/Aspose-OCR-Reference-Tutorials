@@ -227,6 +227,6 @@ Voel je vrij om te experimenteren: verwissel `Language.Spanish` voor een meertal
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Afbeeldingstekst extraheren in C# met taalselectie met Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aantal threads instellen om OCR-nauwkeurigheid te verbeteren in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
-- [Hoek van scheefstand berekenen voor OCR-afbeeldingspreprocessing](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
+- [Afbeeldingstekst extraheren in C# met taalselectie met Aspose.OCR](/ocr/nl/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aantal threads instellen om OCR-nauwkeurigheid te verbeteren in .NET](/ocr/nl/net/ocr-settings/set-threads-count/)
+- [Hoek van scheefstand berekenen voor OCR-afbeeldingspreprocessing](/ocr/nl/net/skew-angle-calculation/calculate-skew-angle/)

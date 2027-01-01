@@ -191,12 +191,12 @@ Właśnie zakończyliśmy **aspose ocr java tutorial**, który prowadzi Cię prz
 
 Wypróbuj kod, eksperymentuj z różnymi obrazami i pozwól, aby silnik korekty pisowni Cię zaskoczył. Masz pytania lub trudny obraz, który nie chce współpracować? zostaw komentarz poniżej — szczęśliwego kodowania!  
 
-![Zrzut ekranu wyniku OCR w konsoli – aspose ocr java tutorial](/images/ocr-console-output.png "wynik aspose ocr java tutorial")
+
 
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które budują na technikach przedstawionych w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak ustawić licencję i zweryfikować licencję Aspose.OCR w Javie](/ocr/english/java/ocr-basics/set-license/)
-- [Wyodrębnianie tekstu z obrazów – podstawy OCR z Aspose.OCR dla Javy](/ocr/english/java/ocr-basics/)
-- [Wyodrębnianie tekstu z obrazu w Javie przy użyciu trybu wykrywania obszarów Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Jak ustawić licencję i zweryfikować licencję Aspose.OCR w Javie](/ocr/pl/java/ocr-basics/set-license/)
+- [Wyodrębnianie tekstu z obrazów – podstawy OCR z Aspose.OCR dla Javy](/ocr/pl/java/ocr-basics/)
+- [Wyodrębnianie tekstu z obrazu w Javie przy użyciu trybu wykrywania obszarów Aspose.OCR](/ocr/pl/java/ocr-operations/perform-ocr-detect-areas-mode/)

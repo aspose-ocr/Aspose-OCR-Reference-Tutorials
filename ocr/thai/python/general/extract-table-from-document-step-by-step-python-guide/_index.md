@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-01-02
 description: ดึงตารางจากเอกสารโดยใช้ Python. เรียนรู้วิธีอ่านตารางจาก PDF และวนลูปแถวของตารางด้วยโซลูชันที่สะอาดและนำกลับมาใช้ใหม่ได้.
-draft: false
 keywords:
 - extract table from document
 - how to read tables from pdf

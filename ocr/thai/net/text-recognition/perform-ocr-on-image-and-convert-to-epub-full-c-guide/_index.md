@@ -48,7 +48,7 @@ url: /th/net/text-recognition/perform-ocr-on-image-and-convert-to-epub-full-c-gu
 
 หากคุณมีทั้งหมดแล้ว จิบกาแฟแล้วมาลงมือกันเถอะ
 
-![แผนภาพการทำงานแสดงวิธีทำ OCR บนรูปภาพ, แยกข้อความ, และสร้างไฟล์ EPUB](perform-ocr-on-image-workflow.png "workflow การทำ OCR บนรูปภาพ")
+
 
 ## ขั้นตอนที่ 1: โหลดรูปภาพสำหรับ OCR
 

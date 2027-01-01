@@ -229,6 +229,6 @@ Máte otázky ohledně okrajových případů, ladění výkonu nebo integrace s
 
 ## Co byste se měli naučit dál?
 
-- [Jak použít Aspose k rozpoznání obrázku ze streamu v OCR rozpoznávání obrázků](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Jak použít Aspose OCR pro JSON výsledek v rozpoznávání obrázků](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Jak použít Aspose k rozpoznání obrázku ze streamu v OCR rozpoznávání obrázků](/ocr/cs/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Jak použít Aspose OCR pro JSON výsledek v rozpoznávání obrázků](/ocr/cs/net/text-recognition/get-result-as-json/)
+- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/cs/net/ocr-configuration/ocr-operation-with-language-selection/)

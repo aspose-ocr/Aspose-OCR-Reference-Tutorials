@@ -128,7 +128,7 @@ Enthält `receipt_ru.jpg` eine Zeile wie `Сумма: 123,45 ₽`, sehen Sie:
 
 Das ist die gesamte Pipeline – **Text aus Bild extrahieren**, **Bild in Text umwandeln**, **Kassenbon‑Bild lesen**, **russischen Text erkennen** und **Text aus Datei erkennen** – alles in einer kompakten Konsolen‑App gebündelt.
 
-![Beispiel für das Extrahieren von Text aus einem Bild](/images/ocr-receipt-example.png "Beispiel für das Extrahieren von Text aus einem Bild mit Aspose OCR")
+
 
 ---
 

@@ -69,7 +69,7 @@ url: /th/python/general/how-to-perform-ocr-on-receipts-spell-checker-guide/
 
 ถ้าคุณมีทั้งหมดนี้แล้ว ไปกันเลย—ไม่มีเรื่องฟุ่มเฟือย เพียงโซลูชันที่ทำงานได้ที่คุณสามารถ copy‑paste
 
-![แผนภาพตัวอย่างการทำ OCR](ocr_flow.png)
+
 
 ## วิธีทำ OCR บนใบเสร็จ – ภาพรวม
 
@@ -238,5 +238,5 @@ Thank you for shopping!
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบอื่นในโปรเจกต์ของคุณ.
 
-- [ดึงข้อความจากภาพ C# พร้อมเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [วิธีใช้ AspOCR: ตัวกรองการทำ OCR ก่อนประมวลผลภาพสำหรับ .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [ดึงข้อความจากภาพ C# พร้อมเลือกภาษาโดยใช้ Aspose.OCR](/ocr/th/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [วิธีใช้ AspOCR: ตัวกรองการทำ OCR ก่อนประมวลผลภาพสำหรับ .NET](/ocr/th/net/ocr-optimization/preprocessing-filters-for-image/)

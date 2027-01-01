@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Hogyan végezzünk kötegelt OCR-t Pythonban. Tanulj meg több képet OCR-ozni,
   szöveget kinyerni PNG-ből, és képet szöveggé konvertálni egy teljes Python OCR útmutatóval.
-draft: false
 keywords:
 - how to batch OCR
 - ocr multiple images
@@ -289,5 +289,5 @@ Próbáld ki, finomítsd a nyelvi beállításokat, vagy cseréld le a `pyocr`�
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében a saját projektjeidben.
 
-- [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
+- [Extract Text from Images Using OCR Operation on Folders](/ocr/hu/net/ocr-configuration/ocr-operation-with-folder/)
+- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/hu/net/ocr-configuration/ocr-operation-with-list/)

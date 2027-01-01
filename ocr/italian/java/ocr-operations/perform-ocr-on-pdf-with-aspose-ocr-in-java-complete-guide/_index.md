@@ -66,7 +66,7 @@ Prima di iniziare, assicurati di avere quanto segue:
 
 Nessun binario nativo aggiuntivo, nessun file di configurazione oscuro—solo Java puro e una singola coordinata Maven.
 
-![diagramma del flusso di esecuzione OCR su PDF](images/ocr-workflow.png "diagramma del flusso di esecuzione OCR su PDF")
+
 
 *(Testo alternativo immagine: diagramma del flusso di esecuzione OCR su PDF)*
 
@@ -232,6 +232,6 @@ Buona programmazione, e che i tuoi PDF siano sempre ricercabili!
 
 ## Tutorial Correlati
 
-- [Riconoscere Testo PDF – Operazioni OCR con Aspose.OCR per Java](/ocr/english/java/ocr-operations/)
-- [OCR per Documenti PDF in Aspose.OCR per Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [Come estrarre testo da immagine da URL usando Aspose.OCR per Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Riconoscere Testo PDF – Operazioni OCR con Aspose.OCR per Java](/ocr/it/java/ocr-operations/)
+- [OCR per Documenti PDF in Aspose.OCR per Java](/ocr/it/java/ocr-operations/recognize-pdf/)
+- [Come estrarre testo da immagine da URL usando Aspose.OCR per Java](/ocr/it/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

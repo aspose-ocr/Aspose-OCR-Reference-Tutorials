@@ -229,7 +229,7 @@ A teszt futtatása biztosítja, hogy a telepítési folyamat nem küld el vélet
 
 Ha szeretsz grafikusan látni a folyamatot, itt egy gyors vázlat a folyamatáról:
 
-![Aspose OCR licenc alkalmazása Java-ban](apply-aspose-ocr-license.png "Aspose OCR licenc alkalmazása Java-ban")
+
 
 *Alt szöveg: Aspose OCR licenc alkalmazása Java-ban – diagram, amely a licenc betöltését és az OCR feldolgozást vízjel nélkül mutatja.*
 
@@ -249,6 +249,6 @@ Most már integrálhatod az Aspose OCR‑t bármely Java projektbe, biztosítva,
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan állíts be licencet és ellenőrizd az Aspose.OCR licencet Java-ban](/ocr/english/java/ocr-basics/set-license/)
-- [szöveg felismerése képen Aspose OCR‑rel – Teljes Java OCR oktatóanyag](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Dőlésszög kiszámítása Aspose OCR Java‑val – Teljes útmutató](/ocr/english/java/)
+- [Hogyan állíts be licencet és ellenőrizd az Aspose.OCR licencet Java-ban](/ocr/hu/java/ocr-basics/set-license/)
+- [szöveg felismerése képen Aspose OCR‑rel – Teljes Java OCR oktatóanyag](/ocr/hu/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Dőlésszög kiszámítása Aspose OCR Java‑val – Teljes útmutató](/ocr/hu/java/)

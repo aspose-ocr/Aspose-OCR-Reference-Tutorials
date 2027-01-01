@@ -98,7 +98,7 @@ Chạy chương trình sẽ in “Conversion completed.” và bạn sẽ thấy
 
 | Trước (được quét) | Sau (có thể tìm kiếm) |
 |-------------------|------------------------|
-| ![Ví dụ tạo PDF có thể tìm kiếm](image.png) | Bố cục hình ảnh giống nhau, nhưng giờ bạn có thể nhập văn bản vào ô tìm kiếm và ngay lập tức tìm thấy các kết quả. |
+|  | Bố cục hình ảnh giống nhau, nhưng giờ bạn có thể nhập văn bản vào ô tìm kiếm và ngay lập tức tìm thấy các kết quả. |
 
 *(Hình ảnh trên chỉ là placeholder; thay thế bằng ảnh chụp màn hình PDF của bạn nếu bạn công bố hướng dẫn này.)*
 

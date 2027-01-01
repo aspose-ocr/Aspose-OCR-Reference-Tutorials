@@ -303,6 +303,6 @@ Boldog kódolást, és legyenek az ePub konverzióid gyorsak és hibátlanok!
 
 ## Mit érdemes még megtanulni?
 
-- [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Szöveg kinyerése képből Aspose.OCR .NET segítségével](/ocr/english/net/image-and-drawing-recognition/)
-- [Szöveg kinyerése képből – OCR optimalizálás Aspose.OCR for .NET‑tel](/ocr/english/net/ocr-optimization/)
+- [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Szöveg kinyerése képből Aspose.OCR .NET segítségével](/ocr/hu/net/image-and-drawing-recognition/)
+- [Szöveg kinyerése képből – OCR optimalizálás Aspose.OCR for .NET‑tel](/ocr/hu/net/ocr-optimization/)

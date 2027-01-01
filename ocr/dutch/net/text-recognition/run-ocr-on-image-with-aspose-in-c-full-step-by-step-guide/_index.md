@@ -162,7 +162,7 @@ Nu heb je niet alleen **OCR op afbeelding** uitgevoerd, maar ook een herbruikbar
 
 Hieronder staat een placeholder‑screenshot van de console‑output.
 
-![Voorbeeldoutput van OCR op afbeelding](example.png "OCR op afbeelding – console‑resultaat met herkende Hindi‑tekst")
+
 
 ---
 

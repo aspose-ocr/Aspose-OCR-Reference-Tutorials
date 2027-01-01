@@ -223,6 +223,6 @@ Ahora tienes una solución completa, de extremo a extremo, que **reconoce texto 
 
 ¡Feliz codificación! Si te encontraste con algún problema, no dudes en dejar un comentario abajo—solucionemos juntos. 
 
-![Captura de pantalla del resultado OCR en la consola – reconocer texto de imagen](/images/ocr_console_result.png "ejemplo de reconocer texto de imagen")
+
 
 ---

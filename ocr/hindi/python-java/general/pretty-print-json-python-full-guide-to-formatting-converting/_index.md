@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: JSON को Python में जल्दी से प्रीटी प्रिंट करें और सीखें कि JSON को dict
   में कैसे बदलें या डेटा मैनिपुलेशन के लिए JSON स्ट्रिंग को Python में कैसे लोड करें।
   चरण‑दर‑चरण ट्यूटोरियल।
-draft: false
 keywords:
 - pretty print json python
 - convert json to dict
@@ -298,6 +298,6 @@ python pretty_json_demo.py
 
 निम्नलिखित ट्यूटोरियल्स उन संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोचेज़ को एक्सप्लोर करने में मदद करेंगे।
 
-- [इमेज रिकग्निशन में JSON परिणाम के लिए Aspose OCR का उपयोग कैसे करें](/ocr/english/net/text-recognition/get-result-as-json/)
-- [इमेज रिकग्निशन में JSON परिणाम प्राप्त करने के लिए Aspose OCR का उपयोग कैसे करें](/ocr/spanish/net/text-recognition/get-result-as-json/)
-- [इमेज रिकग्निशन में JSON‑परिणामों के लिए Aspose OCR का उपयोग कैसे करें](/ocr/german/net/text-recognition/get-result-as-json/)
+- [इमेज रिकग्निशन में JSON परिणाम के लिए Aspose OCR का उपयोग कैसे करें](/ocr/hi/net/text-recognition/get-result-as-json/)
+- [इमेज रिकग्निशन में JSON परिणाम प्राप्त करने के लिए Aspose OCR का उपयोग कैसे करें](/ocr/hi/net/text-recognition/get-result-as-json/)
+- [इमेज रिकग्निशन में JSON‑परिणामों के लिए Aspose OCR का उपयोग कैसे करें](/ocr/hi/net/text-recognition/get-result-as-json/)

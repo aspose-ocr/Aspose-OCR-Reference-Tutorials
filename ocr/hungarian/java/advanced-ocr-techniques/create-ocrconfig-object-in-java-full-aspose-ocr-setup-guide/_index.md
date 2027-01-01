@@ -196,12 +196,12 @@ A következő logikus lépések a nyelvi csomagok felfedezése (`ocrConfig.setLa
 
 Van még kérdésed? Hagyj kommentet, kísérletezz különböző korlátokkal, és jó kódolást!
 
-![Képernyőkép, amely bemutatja, hogyan hozható létre OCRConfig objektum Java-ban](/images/create-ocrconfig-object-java.png "OCRConfig objektum létrehozása Java példa")
+
 
 ## Mit érdemes következőként megtanulni?
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, segítve, hogy elsajátítsd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan állíts be licencet és ellenőrizd az Aspose.OCR licencet Java-ban](/ocr/english/java/ocr-basics/set-license/)
-- [Szöveg kinyerése képből Java-val az Aspose.OCR Detect Areas móddal](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [OCR PDF dokumentumok felismerése az Aspose.OCR for Java-ban](/ocr/hongkong/java/ocr-operations/recognize-pdf/)
+- [Hogyan állíts be licencet és ellenőrizd az Aspose.OCR licencet Java-ban](/ocr/hu/java/ocr-basics/set-license/)
+- [Szöveg kinyerése képből Java-val az Aspose.OCR Detect Areas móddal](/ocr/hu/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [OCR PDF dokumentumok felismerése az Aspose.OCR for Java-ban](/ocr/hu/java/ocr-operations/recognize-pdf/)

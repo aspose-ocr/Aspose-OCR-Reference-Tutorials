@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-28
 description: छवि पर OCR करें और बाउंडिंग बॉक्स निर्देशांक के साथ साफ़ टेक्स्ट प्राप्त
   करें। सीखें कि OCR कैसे निकालें, OCR को साफ़ करें, और परिणाम चरण‑दर‑चरण प्रदर्शित
   करें।
-draft: false
 keywords:
 - perform OCR on image
 - how to extract OCR

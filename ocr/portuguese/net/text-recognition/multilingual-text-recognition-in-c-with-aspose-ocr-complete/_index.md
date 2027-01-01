@@ -240,4 +240,4 @@ Boa codificação, e que seus resultados de OCR sejam sempre cristalinos!
 
 ---
 
-![Diagrama mostrando fluxo de reconhecimento de texto multilíngue – carregar imagem, definir idiomas, executar OCR, obter texto](/images/multilingual-ocr-flow.png "Diagrama do fluxo de reconhecimento de texto multilíngue")
+

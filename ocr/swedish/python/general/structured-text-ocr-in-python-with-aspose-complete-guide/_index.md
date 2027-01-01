@@ -213,7 +213,7 @@ Allt detta får plats i ett enda, självständigt skript som du kan lägga in i 
 
 Om du är nyfiken på **how to OCR image**‑filer i bulk, överväg att loopa över en katalog och lägga till varje JSON‑resultat i en huvudfil. Samma mönster fungerar för PDF‑filer — konvertera bara varje sida till en bild först.
 
-![Diagram of Structured OCR Pipeline – showing load image OCR, preprocessing, OCR engine, AI post‑processing, and output](/images/structured_ocr_pipeline.png "strukturerad text ocr pipeline")
+
 
 *Bildens alt‑text: illustration av strukturerad text OCR‑pipeline*  
 
@@ -227,5 +227,5 @@ Om du stöter på problem, lämna en kommentar nedan eller kolla Asposes officie
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man använder Aspose OCR för JSON‑resultat i bildigenkänning](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Hur man OCR‑ar bildtext med språk med Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Hur man använder Aspose OCR för JSON‑resultat i bildigenkänning](/ocr/sv/net/text-recognition/get-result-as-json/)
+- [Hur man OCR‑ar bildtext med språk med Aspose.OCR](/ocr/sv/java/ocr-operations/perform-ocr-language-selection/)

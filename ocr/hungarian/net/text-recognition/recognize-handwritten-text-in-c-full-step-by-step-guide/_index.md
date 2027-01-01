@@ -230,12 +230,12 @@ Van egy nehéz képed, ami még mindig nem működik? Írj egy megjegyzést alá
 
 ---
 
-![recognize handwritten text example](/images/recognize-handwritten-text.png "Screenshot showing OCR engine recognizing handwritten text")
+
 
 ## Mit tanulj meg legközelebb?
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Képből szöveg kinyerése – Sor felismerése Aspose.OCR-rel](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-- [Képszöveg kinyerése C#‑ban nyelvválasztással Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Hogyan nyerjünk ki szöveget képből téglalapok előkészítésével OCR‑ben](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Képből szöveg kinyerése – Sor felismerése Aspose.OCR-rel](/ocr/hu/net/image-and-drawing-recognition/recognize-line/)
+- [Képszöveg kinyerése C#‑ban nyelvválasztással Aspose.OCR használatával](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Hogyan nyerjünk ki szöveget képből téglalapok előkészítésével OCR‑ben](/ocr/hu/net/ocr-optimization/prepare-rectangles/)

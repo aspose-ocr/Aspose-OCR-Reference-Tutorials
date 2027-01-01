@@ -53,7 +53,7 @@ implementation 'com.aspose:aspose-ocr:23.9'
 
 ตอนนี้เมื่อข้อกำหนดเบื้องต้นเรียบร้อยแล้ว, ไปดิ่งสู่โค้ดกันเลย
 
-![Create searchable PDF illustration showing a scanned document turning into searchable text](/images/create-searchable-pdf.png)
+
 
 *ข้อความอธิบายภาพ: ภาพประกอบการสร้าง PDF ที่สามารถค้นหาได้โดยแสดงเอกสารสแกนที่เปลี่ยนเป็นข้อความที่สามารถค้นหาได้*
 

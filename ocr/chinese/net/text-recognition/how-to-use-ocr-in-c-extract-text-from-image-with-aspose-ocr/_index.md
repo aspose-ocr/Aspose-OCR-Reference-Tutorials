@@ -35,7 +35,7 @@ url: /zh/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-with-a
 - **Aspose.OCR** NuGet 包（`Install-Package Aspose.OCR`）  
 - 需要处理的图像文件（PNG、JPG、BMP）——我们将其称为 `input.png`
 
-![展示 OCR 工作流的示意图 – 如何使用 OCR 从图像中提取文本](/images/ocr-workflow.png)
+
 
 ## 步骤 1：安装 Aspose.OCR 并添加命名空间
 

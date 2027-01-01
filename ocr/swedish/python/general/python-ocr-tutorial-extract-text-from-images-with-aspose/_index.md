@@ -174,7 +174,7 @@ if __name__ == "__main__":
 
 Att köra detta skript skriver ut de extraherade tecknen till konsolen och sparar dem i `result.txt`. Det är den kompletta **python ocr tutorial** du kan släppa in i vilket projekt som helst.
 
-![Python OCR-tutorial resultat som visar extraherad text](/images/python-ocr-result.png "Python OCR tutorial skärmbild")
+
 
 *Bilden ovan visualiserar konsolutdata efter att skriptet bearbetat en exempel‑PNG.*
 

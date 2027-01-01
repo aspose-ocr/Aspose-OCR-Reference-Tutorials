@@ -226,4 +226,4 @@ namespace ArabicOcrDemo
 
 Не стесняйтесь оставить комментарий, если столкнётесь с проблемами, или поделиться тем, как вы адаптировали этот шаблон под свои проекты. Приятного кодинга!  
 
-![how to perform OCR example](images/ocr_flow.png "how to perform OCR example")
+

@@ -284,6 +284,6 @@ Acabamos de demostrar cómo **crear PDF buscables** con Aspose OCR para .NET, cu
 
 ## Tutoriales relacionados
 
-- [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/spanish/net/text-recognition/recognize-pdf/)
-- [Cómo realizar OCR a un archivo PDF en .NET usando Aspose.OCR](/ocr/arabic/net/text-recognition/recognize-pdf/)
+- [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/es/net/text-recognition/recognize-pdf/)
+- [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/es/net/text-recognition/recognize-pdf/)
+- [Cómo realizar OCR a un archivo PDF en .NET usando Aspose.OCR](/ocr/es/net/text-recognition/recognize-pdf/)

@@ -192,4 +192,4 @@ Pronto per il passo successivo? Prova a modificare il rettangolo ROI per focaliz
 
 Hai altre domande su OCR, pre‑elaborazione delle immagini o integrazione Java? Lascia un commento, e buona programmazione!
 
-![Esempio di come usare OCR](/images/ocr-demo.png "how to use OCR – Java example showing preprocessing and result")
+

@@ -51,7 +51,7 @@ Dans ce guide, nous parcourrons l’ensemble du pipeline : **load image for OC
 
 Si vous avez déjà tout cela, prenez une tasse de café et plongeons‑nous dedans.
 
-![Diagramme du flux de travail montrant comment effectuer l'OCR sur une image, extraire le texte et générer un fichier EPUB](perform-ocr-on-image-workflow.png "perform OCR on image workflow")
+
 
 ## Étape 1 : Charger l'image pour l'OCR
 

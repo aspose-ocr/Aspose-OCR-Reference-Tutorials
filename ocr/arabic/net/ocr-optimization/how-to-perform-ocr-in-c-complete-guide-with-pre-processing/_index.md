@@ -28,7 +28,7 @@ url: /ar/net/ocr-optimization/how-to-perform-ocr-in-c-complete-guide-with-pre-pr
 
 الخبر السار؟ بإضافة بعض خطوات ما قبل المعالجة الذكية—**preprocess image for OCR**، **remove noise from image**، **auto deskew image**، و**boost image contrast**—يمكنك تحويل الفوضى إلى نص قابل للقراءة في ثوانٍ. أدناه ستحصل على مثال C# جاهز للتنفيذ يقوم بذلك بالضبط، بالإضافة إلى شرح السبب وراء كل مرشح.
 
-![how to perform OCR example](ocr-example.png "how to perform OCR example")
+
 
 ## ما ستتعلمه
 

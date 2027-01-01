@@ -44,7 +44,7 @@ Non sono richieste dipendenze di sistema aggiuntive; il motore Aspose OCR includ
 
 ---
 
-![perform OCR on image example](image.png "Esempio di eseguire OCR su immagine con Aspose OCR e un post‑processore LLM")
+
 
 *Testo alternativo dell'immagine: “eseguire OCR su immagine – output di Aspose OCR prima e dopo la pulizia AI”*
 

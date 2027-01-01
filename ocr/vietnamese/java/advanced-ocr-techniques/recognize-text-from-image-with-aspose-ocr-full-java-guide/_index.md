@@ -212,7 +212,7 @@ Từ đây bạn có thể khám phá:
 
 Hãy thử các bước, khám phá các tùy chọn cấu hình, và bạn sẽ nhanh chóng thấy thời gian tiết kiệm so với việc xây dựng pipeline OCR từ đầu. Chúc lập trình vui vẻ!
 
-![Sơ đồ quy trình OCR để trích xuất văn bản từ hình ảnh](/images/ocr-workflow.png "quy trình nhận dạng văn bản từ hình ảnh")
+
 
 ---
 

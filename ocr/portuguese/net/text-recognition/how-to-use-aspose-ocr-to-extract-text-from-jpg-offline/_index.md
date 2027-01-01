@@ -232,6 +232,6 @@ Tem perguntas sobre casos limites, otimização de desempenho ou integração co
 
 ## O Que Você Deve Aprender a Seguir?
 
-- [Como Usar Aspose para Reconhecer Imagem a partir de Stream em Reconhecimento de Imagem OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Como Usar Aspose OCR para Resultado JSON em Reconhecimento de Imagem](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Extrair texto de imagem C# com seleção de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Como Usar Aspose para Reconhecer Imagem a partir de Stream em Reconhecimento de Imagem OCR](/ocr/pt/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Como Usar Aspose OCR para Resultado JSON em Reconhecimento de Imagem](/ocr/pt/net/text-recognition/get-result-as-json/)
+- [Extrair texto de imagem C# com seleção de idioma usando Aspose.OCR](/ocr/pt/net/ocr-configuration/ocr-operation-with-language-selection/)

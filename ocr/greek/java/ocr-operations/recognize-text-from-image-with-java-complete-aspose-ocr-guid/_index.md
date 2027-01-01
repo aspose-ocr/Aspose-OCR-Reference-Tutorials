@@ -73,7 +73,7 @@ url: /el/java/ocr-operations/recognize-text-from-image-with-java-complete-aspose
 
 Αν προτιμάτε μια γρήγορη εκκίνηση, απλώς κατεβάστε το JAR από τον ιστότοπο της Aspose και προσθέστε το στο classpath σας.
 
-![Diagram showing OCR workflow that recognize text from image and extracts technical content](ocr-workflow.png){alt="Διάγραμμα ροής OCR που αναγνωρίζει κείμενο από εικόνα και εξάγει τεχνικό περιεχόμενο"}
+
 
 ## Βήμα 1: Αρχικοποίηση της Μηχανής Aspose OCR
 
@@ -197,6 +197,6 @@ Files.write(Paths.get("output.json"), json.getBytes(StandardCharsets.UTF_8));
 
 ## Σχετικά Μαθήματα
 
-- [αναγνώριση κειμένου εικόνας με Aspose OCR – Πλήρης Java OCR Οδηγός](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Εξαγωγή Κειμένου από Εικόνα Java με Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Πώς να OCR Κείμενο Εικόνας με Γλώσσα Χρησιμοποιώντας Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [αναγνώριση κειμένου εικόνας με Aspose OCR – Πλήρης Java OCR Οδηγός](/ocr/el/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Εξαγωγή Κειμένου από Εικόνα Java με Aspose.OCR Detect Areas Mode](/ocr/el/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Πώς να OCR Κείμενο Εικόνας με Γλώσσα Χρησιμοποιώντας Aspose.OCR](/ocr/el/java/ocr-operations/perform-ocr-language-selection/)

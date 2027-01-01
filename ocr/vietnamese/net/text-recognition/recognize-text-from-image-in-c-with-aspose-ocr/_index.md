@@ -190,7 +190,7 @@ foreach (var path in images)
 
 Tất cả các mở rộng này vẫn dựa trên cùng một mẫu cốt lõi: tải giấy phép, tạo engine, đưa hình ảnh vào, và đọc văn bản.
 
-![Screenshot of console showing recognized text from image](/images/ocr-result.png "recognize text from image result screenshot")
+
 
 ## Kết luận  
 

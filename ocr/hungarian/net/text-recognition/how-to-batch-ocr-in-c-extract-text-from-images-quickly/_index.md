@@ -38,7 +38,7 @@ Ebben a tutorialban egy teljes, azonnal futtatható példát mutatunk be, amely 
 
 Nincs külső szolgáltatás, nincs rejtett konfigurációs fájl – csak tiszta C# kód, amelyet ma lefordíthatsz és futtathatsz.
 
-![Diagram illustrating how to batch ocr processing flow](/images/how-to-batch-ocr-flow.png "how to batch ocr flow diagram")
+
 
 ## 1. lépés: Az Aspose.OCR telepítése és a projekt előkészítése
 

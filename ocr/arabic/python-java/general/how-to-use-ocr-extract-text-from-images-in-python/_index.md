@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: كيفية استخدام OCR لاستخراج النص من الصور – دليل سريع للتعرف على النص
   من ملفات PNG وتحميل الصور لـ OCR.
-draft: false
 keywords:
 - how to use OCR
 - extract text from image

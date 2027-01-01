@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Cách thiết lập ngôn ngữ trong công cụ OCR và trích xuất văn bản viết
   tay từ hình ảnh – hướng dẫn từng bước để chuyển đổi hình ảnh thành văn bản.
-draft: false
 keywords:
 - how to set language
 - extract handwritten text
@@ -61,7 +61,7 @@ ocr_engine.recognize_handwritten = True
 
 > **Mẹo chuyên nghiệp:** Nếu bạn xử lý tài liệu đa ngôn ngữ, hãy khởi tạo một engine riêng cho mỗi ngôn ngữ hoặc chuyển đổi động `ocr_engine.language` trước mỗi lần gọi. Điều này tránh việc tải các bộ ký tự không cần thiết.
 
-![Screenshot of OCR engine configuration showing how to set language](/images/ocr-set-language.png "How to set language on OCR engine")
+
 *Văn bản thay thế ảnh: “Cách đặt ngôn ngữ trên màn hình cấu hình OCR engine.”*
 
 ---

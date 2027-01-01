@@ -46,7 +46,7 @@ pip install aspose-ocr-python-net
 
 É só isso. Vamos começar.
 
-![how to improve ocr example](/images/ocr-improvement.png "how to improve ocr screenshot showing raw vs corrected text")
+
 
 ## Etapa 1 – Criar o Motor OCR (Fundamentos de Como Melhorar OCR)
 

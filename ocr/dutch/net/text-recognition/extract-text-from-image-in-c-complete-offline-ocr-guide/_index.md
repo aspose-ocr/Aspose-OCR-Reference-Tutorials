@@ -122,7 +122,7 @@ This is an English line.
 
 Zie je onleesbare tekens, controleer dan of het Cyrillische taalpakket correct in de resources‑map staat en of de afbeelding niet te onscherp is.
 
-![voorbeeld van tekst extraheren uit afbeelding](extract_text_image.png "tekst extraheren uit afbeelding")
+
 
 *Afbeeldings‑alt‑tekst: tekst extraheren uit afbeelding – OCR‑resultaat met Engelse en Cyrillische regels.*
 

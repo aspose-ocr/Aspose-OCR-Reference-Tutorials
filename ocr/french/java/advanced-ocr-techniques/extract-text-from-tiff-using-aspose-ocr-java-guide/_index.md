@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Extraire du texte d’un fichier TIFF à l’aide d’Aspose OCR Java dans un
   environnement de traitement OCR parallèle. Cet exemple concis d’Aspose OCR Java
   montre comment améliorer les performances grâce au multithreading multi‑cœur.
-draft: false
 keywords:
 - extract text from tiff
 - aspose ocr java example
@@ -53,7 +53,7 @@ Voici le point : Aspose OCR for Java peut exploiter chaque cœur logique de 
 
 Si vous avez ces bases, plongeons‑y.
 
-![Extraire du texte d'un tiff avec Aspose OCR Java – diagramme de traitement parallèle](image.png "Diagramme illustrant comment le traitement OCR parallèle extrait le texte des fichiers tiff")
+
 
 ## Étape 1 : Configurer votre projet – l'exemple Aspose OCR Java le plus rapide
 
@@ -161,6 +161,6 @@ La démo d'un seul fichier est idéale pour apprendre, mais la production néces
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Extraire du texte d'images – Notions de base OCR avec Aspose.OCR pour Java](/ocr/english/java/ocr-basics/)
-- [Extraire du texte d'une image Java avec le mode Détection de zones Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Comment extraire du texte d'une image depuis une URL avec Aspose.OCR pour Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Extraire du texte d'images – Notions de base OCR avec Aspose.OCR pour Java](/ocr/fr/java/ocr-basics/)
+- [Extraire du texte d'une image Java avec le mode Détection de zones Aspose.OCR](/ocr/fr/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Comment extraire du texte d'une image depuis une URL avec Aspose.OCR pour Java](/ocr/fr/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

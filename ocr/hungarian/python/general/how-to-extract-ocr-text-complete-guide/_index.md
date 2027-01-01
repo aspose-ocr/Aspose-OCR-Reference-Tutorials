@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: Tanulja meg, hogyan lehet kinyerni az OCR‑szöveget, és javítani az OCR
   pontosságát AI utófeldolgozással. Tisztítsa meg az OCR‑szöveget könnyedén Pythonban
   egy lépésről‑lépésre példával.
-draft: false
 keywords:
 - how to extract OCR
 - improve OCR accuracy

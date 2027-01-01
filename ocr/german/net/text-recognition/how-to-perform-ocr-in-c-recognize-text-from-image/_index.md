@@ -213,7 +213,7 @@ Laufen Sie in einem Docker‑Container mit begrenztem RAM, setzen Sie `ocrEngine
 
 ## Visueller Überblick
 
-![Beispiel für OCR in C#](ocr-example.png "Beispiel für OCR in C#")
+
 
 *Der Screenshot zeigt die komplette Konsolenausgabe nach Ausführung des Beispielcodes.*
 

@@ -213,6 +213,6 @@ Kodlamaktan keyif alın ve resimleri aranabilir metne dönüştürmenin tadını
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose OCR ile Görüntüden Metin Tanıma – Tam Java Rehberi](/ocr/english/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/)
-- [Java'da Toplu Görüntü OCR – PNG Dosyalarından Hızlı Metin Çıkarma](/ocr/english/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-- [Aspose OCR GPU ile metin görüntüsü tanıma – Java](/ocr/english/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)
+- [Aspose OCR ile Görüntüden Metin Tanıma – Tam Java Rehberi](/ocr/tr/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/)
+- [Java'da Toplu Görüntü OCR – PNG Dosyalarından Hızlı Metin Çıkarma](/ocr/tr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
+- [Aspose OCR GPU ile metin görüntüsü tanıma – Java](/ocr/tr/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)

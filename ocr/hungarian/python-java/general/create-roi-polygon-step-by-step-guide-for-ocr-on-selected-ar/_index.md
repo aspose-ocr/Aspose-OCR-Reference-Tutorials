@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Hozzon létre ROI sokszöget az OCR futtatásához a kiválasztott területen.
   Tanulja meg, hogyan definiáljon több régiót, regisztrálja őket, és szöveget nyerjen
   ki egy Python OCR motorral.
-draft: false
 keywords:
 - create roi polygon
 - ocr on selected area
@@ -200,7 +200,7 @@ Ha érdekel a **ocr on selected area** összetettebb dokumentumoknál – gondol
 
 ### Vizuális áttekintés  
 
-![Diagram showing two ROI polygons on a sample image](roi_diagram.png){alt="ROI sokszög példa, amely két kiválasztott területet mutat"}  
+  
 
 A diagram azt szemlélteti, hogyan helyezkednek el a két téglalap (kék és zöld) a háttérképen, és pontosan mely részeket fogja olvasni az OCR motor.
 

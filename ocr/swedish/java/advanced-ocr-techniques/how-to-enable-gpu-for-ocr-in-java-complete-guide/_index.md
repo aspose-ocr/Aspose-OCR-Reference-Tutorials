@@ -67,7 +67,7 @@ Du behöver följande saker innan du börjar:
 
 Det är allt. Inga externa tjänster, inga molnkrediter, bara din maskin och rätt drivrutinsstack.
 
-![GPU OCR‑arbetsflöde – hur man aktiverar GPU‑bearbetning](gpu-ocr-workflow.png)
+
 
 [GPU OCR‑arbetsflöde – hur man aktiverar GPU‑bearbetning](gpu-ocr-workflow.png)
 

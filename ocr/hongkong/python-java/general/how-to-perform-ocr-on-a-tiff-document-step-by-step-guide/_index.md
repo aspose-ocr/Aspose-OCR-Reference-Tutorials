@@ -41,7 +41,7 @@ url: /zh-hant/python-java/general/how-to-perform-ocr-on-a-tiff-document-step-by-
 
 不需要外部服務，也不需要雲端金鑰——只要本機程式即可在數秒內完成。
 
-![執行 OCR 範例](/images/ocr-example.png "在 TIFF 文件上執行 OCR")
+
 
 *圖片說明：在 TIFF 文件上執行 OCR – 擷取文字的預覽。*
 

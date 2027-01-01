@@ -41,7 +41,7 @@ Tam çalışır bir C# örneği üzerinden ilerleyecek, her satırın neden öne
 
 ---
 
-![Aspose OCR GPU motoru kullanarak görüntüden metin çıkarma akışını gösteren diyagram](extract-text-from-image-aspose-ocr-gpu.png "Aspose OCR GPU kullanarak görüntüden metin çıkarma")
+
 
 ## Adım 1: GPU İşleme için Aspose OCR Motorunu Başlatma
 

@@ -201,7 +201,7 @@ Sie sollten den **korrigierten Text** ausgegeben sehen, was bestätigt, dass Sie
 
 ## Visuelle Zusammenfassung
 
-![Perform OCR on image example](/images/ocr-example.png){alt="OCR auf Bild – Vorher und nach der Rechtschreibkorrektur"}
+
 
 Der Screenshot zeigt ein verrauschtes PNG links und die saubere, rechtschreibkorrigierte Ausgabe rechts.
 

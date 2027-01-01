@@ -81,7 +81,7 @@ Vytvoříme malý Python program, který:
 
 Nyní, když je základ připraven, ponořme se do kódu.
 
-![příklad provedení OCR na obrázku](image.png)
+
 
 ## provést OCR na obrázku – Krok 1: Inicializace OCR enginu a načtení obrázku
 
@@ -263,5 +263,5 @@ Měli byste vidět surový i vyčištěný výstup vytištěný v konzoli.
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Převést obrázek na text – provést OCR na obrázku z URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/cs/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Převést obrázek na text – provést OCR na obrázku z URL](/ocr/cs/net/ocr-optimization/perform-ocr-on-image-from-url/)

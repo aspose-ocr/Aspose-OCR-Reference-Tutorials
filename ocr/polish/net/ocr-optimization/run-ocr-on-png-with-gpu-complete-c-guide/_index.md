@@ -42,7 +42,7 @@ Omówimy także „jak” i „dlaczego” każdego kroku, abyś wyszedł z soli
 
 Po zakończeniu tego przewodnika będziesz w stanie **uruchomić OCR na PNG** z prędkością GPU i pewnie kontrolować zużycie pamięci przez zadania OCR.
 
-![Diagram pokazujący uruchomienie OCR na PNG z przyspieszeniem GPU](run-ocr-on-png-diagram.png "przykład uruchomienia OCR na PNG")
+
 
 ## Wymagania wstępne
 

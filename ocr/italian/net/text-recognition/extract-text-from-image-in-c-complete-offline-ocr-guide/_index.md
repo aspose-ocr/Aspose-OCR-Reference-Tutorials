@@ -121,7 +121,7 @@ This is an English line.
 
 Se vedi caratteri illeggibili, verifica che il pacchetto lingua cirillico sia posizionato correttamente nella cartella delle risorse e che l'immagine non sia troppo sfocata.
 
-![estrai testo da immagine esempio](extract_text_image.png "estrai testo da immagine")
+
 
 *Testo alternativo immagine: estrai testo da immagine – risultato OCR che mostra linee in inglese e cirillico.*
 

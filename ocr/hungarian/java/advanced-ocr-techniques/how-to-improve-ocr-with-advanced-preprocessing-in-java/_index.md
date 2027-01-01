@@ -194,6 +194,6 @@ Most, hogy ismered a **hogyan javítsuk az OCR** módszereket, fontold meg ezeke
 
 Van még kérdésed az OCR trükkökkel kapcsolatban, vagy segítségre van szükséged a nagyobb alkalmazásba való integráláshoz? Hagyj egy megjegyzést alább, és jó kódolást!
 
-![Hogyan javítsuk az OCR előfeldolgozást](/images/ocr-preprocess-example.png "hogyan javítsuk az OCR")
+
 
 ---

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Wyodrębnij tekst z obrazów PDF przy użyciu OCR w Pythonie. Dowiedz się,
   jak szybko konwertować zeskanowane dokumenty na tekst przy użyciu asynchronicznego
   rozpoznawania wsadowego.
-draft: false
 keywords:
 - extract text from images pdf
 - convert scanned documents to text
@@ -203,5 +203,5 @@ Masz własny pomysł, który chciałbyś podzielić — może OCR na notatkach o
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Wyodrębnianie tekstu z obrazów przy użyciu operacji OCR na folderach](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Wyodrębnianie tekstu z obrazów przy użyciu Aspose.OCR – dozwolone znaki](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
+- [Wyodrębnianie tekstu z obrazów przy użyciu operacji OCR na folderach](/ocr/pl/net/ocr-configuration/ocr-operation-with-folder/)
+- [Wyodrębnianie tekstu z obrazów przy użyciu Aspose.OCR – dozwolone znaki](/ocr/pl/java/advanced-ocr-techniques/specify-allowed-characters/)

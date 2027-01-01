@@ -223,10 +223,10 @@ Volgende stappen? Probeer dit script te koppelen aan een bestands‑watcher zoda
 
 Heb je meer vragen over **how to run OCR** in andere talen of frameworks? Laat een reactie achter, en happy coding! 
 
-![Diagram dat de stroom van gescande afbeelding → OCR‑engine → doorzoekbare PDF (create searchable pdf) toont](searchable-pdf-flow.png "Create searchable pdf flow diagram")
+
 
 ## Wat moet je hierna leren?
 
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/nl/net/text-recognition/recognize-pdf/)
+- [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/nl/net/ocr-optimization/save-multipage-result-as-document/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/nl/java/ocr-operations/perform-ocr-language-selection/)

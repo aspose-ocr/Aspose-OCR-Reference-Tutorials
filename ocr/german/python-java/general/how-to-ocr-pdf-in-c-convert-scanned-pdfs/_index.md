@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Wie man PDFs in C# OCRt – lernen Sie, gescannte PDFs zu konvertieren,
   durchsuchbare PDFs zu erstellen, PDFs mit Wasserzeichen zu versehen und Text aus
   PDFs mit einem einfachen OcrEngine‑Workflow zu extrahieren.
-draft: false
 keywords:
 - how to ocr pdf
 - convert scanned pdf

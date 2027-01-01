@@ -79,7 +79,7 @@ Aspose.OCR, **50+ görüntü formatını** destekler, **yüzlerce sayfalı TIFF'
 
 > **Pro tip:** TIFF dosyasını kaynak kodunuzla aynı dizine yerleştirin veya mutlak bir yol ile referans verin; motor içsel olarak döşemeyi (tiling) yönetecek, bu yüzden görüntüyü kendiniz bölmenize gerek yok.
 
-![Create OCR Engine Java workflow](ocr-workflow.png){alt="Java OCR Motoru Oluşturma iş akışı diyagramı"}  
+  
 [Java OCR Motoru Oluşturma iş akışı](ocr-workflow.png)
 
 ## Java'da TIFF'ten metin nasıl çıkarılır?

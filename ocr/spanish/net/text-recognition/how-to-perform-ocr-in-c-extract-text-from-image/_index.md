@@ -243,4 +243,4 @@ Ahora sabes **cómo realizar OCR** en C# de principio a fin, cómo **extraer tex
 
 ¿Tienes preguntas o una imagen complicada que no coopera? Deja un comentario abajo y solucionemos el problema juntos. ¡Feliz codificación!  
 
-![how to perform OCR example](images/ocr-example.png "how to perform OCR example")
+

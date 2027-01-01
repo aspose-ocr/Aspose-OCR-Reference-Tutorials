@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-01-09
 description: C# OCR 教學，展示如何從圖像辨識文字以及使用 Aspose.OCR 篩選器對圖像進行 OCR 前處理 – 步驟說明指南。
-draft: false
 keywords:
 - c# ocr tutorial
 - recognize text from image
@@ -95,7 +95,7 @@ ocrEngine.Filters.Add(new ContrastBoostFilter { Level = 1.5 });
 If you embed an image, make sure the alt text contains the primary keyword:
 
 ```markdown
-![c# ocr tutorial preprocessing example](/images/ocr-preprocess.png)
+
 ```
 
 ## 步驟 4：辨識影像文字 – 真正的關鍵時刻

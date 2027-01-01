@@ -48,7 +48,7 @@ In questo tutorial ti guideremo passo‑passo attraverso un **esempio Aspose OCR
 
 ---
 
-![Diagramma che mostra il pipeline OCR – riconoscere il testo da immagine](ocr-pipeline.png)
+
 
 *Alt text: diagramma che illustra i passaggi per riconoscere il testo da immagine usando Aspose OCR.*
 

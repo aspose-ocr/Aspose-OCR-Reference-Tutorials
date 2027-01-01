@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Nhận dạng văn bản từ hình ảnh bằng Aspose OCR và tìm hiểu cách tự động
   tải xuống mô hình AI để nâng cao OCR một cách liền mạch.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -100,5 +100,5 @@ Nếu đường dẫn file sai, bạn sẽ nhận được lỗi `FileNotFoundEr
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã nguồn hoàn chỉnh cùng các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách trích xuất văn bản từ hình ảnh qua URL bằng Aspose.OCR cho Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [Cách OCR Văn bản Hình ảnh theo Ngôn ngữ bằng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Cách trích xuất văn bản từ hình ảnh qua URL bằng Aspose.OCR cho Java](/ocr/vi/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Cách OCR Văn bản Hình ảnh theo Ngôn ngữ bằng Aspose.OCR](/ocr/vi/java/ocr-operations/perform-ocr-language-selection/)

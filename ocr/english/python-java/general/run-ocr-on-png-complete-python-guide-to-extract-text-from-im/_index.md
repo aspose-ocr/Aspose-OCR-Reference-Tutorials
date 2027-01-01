@@ -270,4 +270,4 @@ Next, you might explore:
 
 Give it a try, tweak the confidence thresholds, and watch your document‑processing workflow become a breeze. Got more questions or a cool use‑case to share? Drop a comment below—happy OCRing!  
 
-![run OCR on PNG example](run-ocr-on-png.png "run OCR on PNG – visual example of OCR result")
+

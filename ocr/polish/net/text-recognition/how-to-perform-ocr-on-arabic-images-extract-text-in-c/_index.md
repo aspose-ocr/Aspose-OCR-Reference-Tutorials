@@ -40,7 +40,7 @@ W tym samouczku zobaczysz kompletną, gotową do uruchomienia wersję, która **
 
 To wszystko. Bez ciężkich SDK, bez kluczy do chmury, tylko kilka linijek C#.
 
-![jak wykonać OCR na arabskim znaku](/images/arabic_sign.jpg)
+
 
 *Tekst alternatywny obrazu: jak wykonać OCR na arabskim znaku*
 

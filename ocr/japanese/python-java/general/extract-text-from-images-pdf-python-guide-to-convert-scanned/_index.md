@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Python OCR を使用して画像 PDF からテキストを抽出します。非同期バッチ認識でスキャンした文書を迅速にテキストに変換する方法を学びましょう。
-draft: false
 keywords:
 - extract text from images pdf
 - convert scanned documents to text
@@ -198,5 +198,5 @@ if __name__ == "__main__":
 
 以下のチュートリアルは本ガイドで示した手法を基にした、密接に関連するトピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、追加のAPI機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [フォルダー上での OCR 操作を使用して画像からテキストを抽出](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Aspose.OCR を使用した画像からのテキスト抽出 – 許可文字](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
+- [フォルダー上での OCR 操作を使用して画像からテキストを抽出](/ocr/ja/net/ocr-configuration/ocr-operation-with-folder/)
+- [Aspose.OCR を使用した画像からのテキスト抽出 – 許可文字](/ocr/ja/java/advanced-ocr-techniques/specify-allowed-characters/)

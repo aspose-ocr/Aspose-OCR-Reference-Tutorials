@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Buat poligon ROI untuk menjalankan OCR pada area yang dipilih. Pelajari
   cara mendefinisikan beberapa wilayah, mendaftarkannya, dan mengekstrak teks dengan
   mesin OCR Python.
-draft: false
 keywords:
 - create roi polygon
 - ocr on selected area
@@ -199,7 +199,7 @@ Jika Anda penasaran tentang **ocr pada area terpilih** untuk dokumen yang lebih 
 
 ### Gambaran Visual  
 
-![Diagram showing two ROI polygons on a sample image](roi_diagram.png){alt="create roi polygon example showing two selected areas"}
+
 
 Diagram memperlihatkan bagaimana dua persegi panjang (biru dan hijau) dipetakan ke gambar di bawah, menyoroti tepat apa yang akan dibaca oleh mesin OCR.
 

@@ -65,7 +65,7 @@ Než se pustíme do práce, ujistěte se, že máte následující:
 
 Žádné extra nativní binárky, žádné nejasné konfigurační soubory – jen čistá Java a jediná Maven koordináta.
 
-![diagram pracovního postupu provádění OCR na PDF](images/ocr-workflow.png "diagram pracovního postupu provádění OCR na PDF")
+
 
 *(Alt text obrázku: diagram pracovního postupu provádění OCR na PDF)*
 
@@ -231,6 +231,6 @@ Jste připraveni na další výzvu? Zkuste **extrahovat text ze skenovaného PDF
 
 ## Související tutoriály
 
-- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-- [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/cs/java/ocr-operations/)
+- [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/cs/java/ocr-operations/recognize-pdf/)
+- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/cs/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

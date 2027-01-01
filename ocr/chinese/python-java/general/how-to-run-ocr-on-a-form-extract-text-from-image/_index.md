@@ -35,7 +35,7 @@ url: /zh/python-java/general/how-to-run-ocr-on-a-form-extract-text-from-image/
 
 不需要任何 Aspose 经验，只需一个基本的 Java 开发环境（JDK 11+ 以及任意你喜欢的 IDE）。让我们开始吧。
 
-![how to run ocr example](/images/ocr-demo.png){alt="在扫描表单上运行 OCR 示例"}
+
 
 ## 步骤 1：初始化 OCR 引擎 – **how to run ocr**
 

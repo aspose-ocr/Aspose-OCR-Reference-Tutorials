@@ -129,7 +129,7 @@ class OfflineOcrDemo
 
 Это фраза на хинди «Hello World», извлечённая из изображения — доказательство того, что вы успешно **загрузили OCR**‑ресурсы, настроили движок и **распознали текст на изображении**.
 
-![How to download OCR resources diagram](images/ocr-download-diagram.png "How to download OCR resources")
+
 
 *Текст alt изображения: Как загрузить ресурсы OCR для офлайн‑обработки.*
 

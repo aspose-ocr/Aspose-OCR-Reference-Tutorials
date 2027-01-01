@@ -279,7 +279,7 @@ Silakan bereksperimen, memecahkan masalah, dan kemudian memperbaikinya—itulah 
 
 ---
 
-![tangkapan layar cara menggunakan aspose OCR](/images/aspose-ocr-demo.png){alt="contoh cara menggunakan aspose OCR yang menampilkan kode Java"}
+
 
 [tangkapan layar cara menggunakan aspose OCR](/images/aspose-ocr-demo.png)
 

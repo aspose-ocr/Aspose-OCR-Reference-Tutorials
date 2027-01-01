@@ -37,7 +37,7 @@ url: /zh-hant/net/text-recognition/recognize-chinese-text-in-c-complete-ocr-guid
 
 > **Pro tip:** 如果你是在全新機器上，於加入套件後執行 `dotnet restore`，以確保所有相依性正確下載。
 
-![辨識中文文字範例](/images/ocr-chinese.png "從 JPG 辨識中文文字的範例")
+
 
 *圖片說明文字：「使用 Aspose.OCR 從 JPEG 辨識中文文字」*
 

@@ -162,7 +162,7 @@ Jetzt haben Sie nicht nur **run OCR on image** durchgeführt, sondern auch eine 
 
 Unten finden Sie einen Platzhalter‑Screenshot der Konsolenausgabe. Der Alt‑Text enthält bewusst das Haupt‑Keyword für SEO‑Zwecke.
 
-![OCR auf Bild Beispielausgabe](example.png "OCR auf Bild – Konsolenergebnis, das erkannten Hindi‑Text anzeigt")
+
 
 ---
 

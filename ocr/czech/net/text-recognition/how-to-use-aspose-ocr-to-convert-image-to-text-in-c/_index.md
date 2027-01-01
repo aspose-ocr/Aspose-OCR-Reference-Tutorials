@@ -215,4 +215,4 @@ Jste připraveni na další výzvu? Zkuste propojit tento OCR výstup s vyhledá
 
 Šťastné kódování a ať jsou vaše obrázky vždy dokonale čisté! 
 
-![Příklad použití Aspose OCR](/images/aspose-ocr-demo.png "jak použít aspose OCR screenshot ukazující výstup konzole")
+

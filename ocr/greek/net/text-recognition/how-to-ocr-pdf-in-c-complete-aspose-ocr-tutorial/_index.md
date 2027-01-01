@@ -238,4 +238,4 @@ dotnet run > extracted_text.txt
 
 Δοκιμάστε το στα δικά σας PDF, προσαρμόστε τη λίστα σελίδων και δείτε πόσο γρήγορα μπορείτε να μετατρέψετε αδιάβαστες σαρώσεις σε αναζητήσιμο κείμενο. Καλή προγραμματιστική!
 
-![how to ocr pdf](/images/how-to-ocr-pdf.png "how to OCR PDF – Aspose OCR example")
+

@@ -119,7 +119,7 @@ This is an English line.
 Это строка на кириллице.
 ```
 
-![ví dụ trích xuất văn bản từ hình ảnh](extract_text_image.png "trích xuất văn bản từ hình ảnh")
+
 
 *Văn bản thay thế hình ảnh: trích xuất văn bản từ hình ảnh – kết quả OCR hiển thị các dòng tiếng Anh và Cyrillic.*
 

@@ -122,7 +122,7 @@ class AllInOneDemo
 
 Το παραγόμενο αρχείο (`combined_searchable.pdf`) περιέχει επιλέξιμο, αναζητήσιμο κείμενο κάτω από κάθε εικόνα σελίδας — ακριβώς ό,τι χρειάζεστε για **create searchable PDF** από σαρωμένες πηγές.
 
-![Create searchable PDF example](/images/create-searchable-pdf.png "create searchable pdf example")
+
 
 *Κείμενο alt εικόνας: παράδειγμα δημιουργίας αναζητήσιμου PDF που δείχνει ένα συνδυασμένο PDF με αναζητήσιμο κείμενο.*
 

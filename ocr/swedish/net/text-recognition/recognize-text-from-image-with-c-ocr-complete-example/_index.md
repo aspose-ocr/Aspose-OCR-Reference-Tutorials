@@ -241,7 +241,7 @@ Kör det med `dotnet run`. Om allt är korrekt konfigurerat kommer du att se den
 
 ## Visuell översikt
 
-![Diagram som illustrerar flödet för att känna igen text från bild: ladda bild → konfigurera OCR‑motor → kör igenkänning → hämta extraherad text](/images/ocr-pipeline.png)
+
 
 *Alt text:* *illustration av flödet för att känna igen text från bild*
 
@@ -264,6 +264,6 @@ Känn dig fri att lämna en kommentar—oavsett om du fastnat på ett språkpake
 
 De följande handledningarna täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/sv/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/sv/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/sv/net/ocr-optimization/)

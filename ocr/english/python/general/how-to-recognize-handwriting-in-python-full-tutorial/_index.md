@@ -38,7 +38,7 @@ We’ll cover everything from installing the library to tweaking confidence thre
 
 If you’ve got these items ready, let’s dive in.
 
-![How to recognize handwriting example](/images/handwritten-sample.jpg "How to recognize handwriting example")
+
 
 *(Alt text: “how to recognize handwriting example showing a scanned handwritten note”)*
   

@@ -212,7 +212,7 @@ Model response:
 
 ## Визуальный обзор
 
-![Диаграмма, иллюстрирующая **как загрузить модель из Hugging Face** с помощью Aspose AI и где применяются GPU‑слои.](image.png)
+
 
 ## Часто задаваемые вопросы
 
@@ -245,6 +245,6 @@ Aspose AI в настоящее время поддерживает формат
 
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Извлечение текста из изображения с помощью Aspose OCR – пошаговое руководство](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Как установить лицензию Aspose OCR и проверить её в Java](/ocr/english/java/ocr-basics/set-license/)
-- [Как выполнять OCR текста изображения с указанием языка, используя Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Извлечение текста из изображения с помощью Aspose OCR – пошаговое руководство](/ocr/ru/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Как установить лицензию Aspose OCR и проверить её в Java](/ocr/ru/java/ocr-basics/set-license/)
+- [Как выполнять OCR текста изображения с указанием языка, используя Aspose.OCR](/ocr/ru/java/ocr-operations/perform-ocr-language-selection/)

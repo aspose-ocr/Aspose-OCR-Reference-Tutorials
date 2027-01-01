@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Python OCR इंजन का उपयोग करके छवि से टेक्स्ट को पहचानें। मिनटों में क्लाउड
   प्रोसेसिंग के साथ OCR इंजन को कॉन्फ़िगर करना और छवि से टेक्स्ट निकालना सीखें।
-draft: false
 keywords:
 - recognize text from image
 - extract text from image
@@ -248,5 +248,5 @@ python ocr_demo.py
 
 निम्नलिखित ट्यूटोरियल्स उन संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोचेज़ को एक्सप्लोर करने में मदद करती हैं।
 
-- [इमेज से टेक्स्ट निकालें – Aspose.OCR के साथ लाइन पहचानें](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-- [OCR में रेक्टेंगल तैयार करके इमेज से टेक्स्ट निकालना](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [इमेज से टेक्स्ट निकालें – Aspose.OCR के साथ लाइन पहचानें](/ocr/hi/net/image-and-drawing-recognition/recognize-line/)
+- [OCR में रेक्टेंगल तैयार करके इमेज से टेक्स्ट निकालना](/ocr/hi/net/ocr-optimization/prepare-rectangles/)

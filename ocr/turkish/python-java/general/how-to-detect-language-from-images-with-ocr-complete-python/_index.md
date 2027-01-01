@@ -280,12 +280,12 @@ Bu mantığı daha büyük uygulamalara—ör. fiş tarama servisi, çok dilli s
 
 Kenarlık durumlarıyla ilgili sorularınız mı var, ya da ilginç bir kullanım senaryonuz mu var? Aşağıya yorum bırakın. Kodlamanın tadını çıkarın ve görüntüleri aranabilir metne dönüştürmenin keyfini yaşayın!  
 
-![görüntüden dili nasıl tespit ederim](ocr-demo.png "Python OCR kullanarak görüntüden dil tespitini gösteren ekran görüntüsü")
+
 
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımları keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Aspose.OCR Kullanarak C# ile Görüntü Metni Çıkarma ve Dil Seçimi](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [AspOCR Nasıl Kullanılır: .NET için Görüntü OCR Filtrelerini Ön İşleme](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/tr/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Aspose.OCR Kullanarak C# ile Görüntü Metni Çıkarma ve Dil Seçimi](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [AspOCR Nasıl Kullanılır: .NET için Görüntü OCR Filtrelerini Ön İşleme](/ocr/tr/net/ocr-optimization/preprocessing-filters-for-image/)

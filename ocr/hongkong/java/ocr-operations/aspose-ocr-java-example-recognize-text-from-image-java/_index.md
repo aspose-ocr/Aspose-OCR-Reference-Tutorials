@@ -151,7 +151,7 @@ The quick brown fox jumps over the lazy dog.
 
 ## 視覺概覽（可選）
 
-![OCR 流程圖，展示 aspose ocr java example 處理步驟](/images/ocr-flow.png){alt="aspose ocr java example flow"}
+
 
 此圖示說明四步驟管線：設定 → 引擎初始化 → 圖片辨識 → 校正後輸出。
 
@@ -175,6 +175,6 @@ The quick brown fox jumps over the lazy dog.
 
 以下教學涵蓋與本指南緊密相關的主題，並在此基礎上延伸技術。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/zh-hant/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/zh-hant/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/zh-hant/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

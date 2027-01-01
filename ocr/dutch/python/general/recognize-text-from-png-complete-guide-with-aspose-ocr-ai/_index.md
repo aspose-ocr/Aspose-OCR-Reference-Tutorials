@@ -73,7 +73,7 @@ In deze gids lopen we een kant‑klaar voorbeeld door dat niet alleen **tekst he
 
 Geen externe services, geen verborgen magie—alleen pure Python‑code die je in een `.py`‑bestand kunt plaatsen en uitvoeren.
 
-![Diagram van tekst herkennen uit png workflow](workflow.png){alt="tekst herkennen uit png workflow diagram"}
+
 
 ## Vereisten
 
@@ -303,6 +303,6 @@ We hebben zojuist een compleet, productie‑klaar workflow doorlopen om **tekst 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementaties in je eigen projecten te verkennen.
 
-- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/nl/net/ocr-configuration/ocr-operation-with-list/)
+- [Extract Text from Images Using OCR Operation on Folders](/ocr/nl/net/ocr-configuration/ocr-operation-with-folder/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/nl/java/ocr-operations/perform-ocr-language-selection/)

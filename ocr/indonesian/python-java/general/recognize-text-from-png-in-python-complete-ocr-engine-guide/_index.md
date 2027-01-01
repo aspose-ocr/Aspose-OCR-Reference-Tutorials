@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: 'mengenali teks dari png dengan Python: panduan langkah demi langkah
   untuk membuat mesin OCR Python, menjalankan OCR pada dokumen teknis, dan mengekstrak
   teks dari gambar dokumen teknis.'
-draft: false
 keywords:
 - recognize text from png
 - ocr image to text python
@@ -155,7 +155,7 @@ Total: $1,299.00
 ```
 
 > **Contoh Gambar**  
-> ![hasil mengenali teks dari png](images/ocr_result.png)  
+>   
 > *Alt text:* *hasil mengenali teks dari png – contoh hasil OCR yang ditampilkan di konsol.*
 
 Tangkapan layar tersebut memperlihatkan ekstraksi bersih di mana kamus khusus kami memastikan kode produk tetap utuh.
@@ -218,5 +218,5 @@ Berikut adalah skrip lengkap, siap dijalankan, yang menggabungkan semua langkah.
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/id/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Convert Image to Text – Perform OCR on Image from URL](/ocr/id/net/ocr-optimization/perform-ocr-on-image-from-url/)

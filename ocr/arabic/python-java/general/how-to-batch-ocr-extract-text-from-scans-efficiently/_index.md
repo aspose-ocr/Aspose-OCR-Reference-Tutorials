@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: كيفية تنفيذ OCR دفعي لمستنداتك واستخراج النص من المسحات الضوئية باستخدام
   بايثون. تعلم معالجة الدفعات خطوة بخطوة مع OcrEngine للحصول على مخرجات بصيغة JSON.
-draft: false
 keywords:
 - how to batch OCR
 - extract text from scans

@@ -79,7 +79,7 @@ Am Ende dieses Leitfadens besitzen Sie eine Copy‑Paste‑Lösung, die Sie an j
 
 Falls Ihnen etwas fehlt, holen Sie sich das aktuelle JDK von Oracle oder AdoptOpenJDK und richten Sie ein einfaches Maven‑Projekt ein – nichts Aufwändiges.
 
-![Diagramm zur Texterkennung aus Bildern](image.png){alt="Diagramm zur Texterkennung aus Bildern"}
+
 [Diagramm zur Texterkennung aus Bildern](image.png)
 
 ## Aspose OCR Bibliotheksdefinition

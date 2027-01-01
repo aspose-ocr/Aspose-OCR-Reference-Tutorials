@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Rychle provádějte OCR na obrázku v Pythonu. Naučte se, jak načíst obrázek
   pro OCR, extrahovat text ze skenovaného formuláře a použít OCR k rozpoznání obrázku
   v Pythonu.
-draft: false
 keywords:
 - perform OCR on image
 - load image for OCR
@@ -189,11 +189,11 @@ Prošli jsme kompletním, připraveným pro produkci příkladem, jak **perform 
 
 Vyzkoušejte skript, upravte prahy a sledujte, jak se vaše dokumenty během minut stanou prohledávatelnými. Máte otázky nebo obtížný formulář, který odmítá spolupracovat? Zanechte komentář níže a pojďme to společně vyřešit. Šťastné kódování! 
 
-![Příklad provádění OCR na obrázku](example.png "Provádění OCR na obrázku")
+
 
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s krok‑za‑krokem vysvětleními, které vám pomohou ovládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak používat AspOCR: předzpracování filtrů OCR pro obrázky v .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Extrahování textu z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Jak používat AspOCR: předzpracování filtrů OCR pro obrázky v .NET](/ocr/cs/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Extrahování textu z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/cs/net/ocr-configuration/ocr-operation-with-language-selection/)

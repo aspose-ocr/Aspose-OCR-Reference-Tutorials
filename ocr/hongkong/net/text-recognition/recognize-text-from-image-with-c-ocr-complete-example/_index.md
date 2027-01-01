@@ -254,7 +254,7 @@ class Program
 
 ## 視覺概覽
 
-![說明 recognize text from image 流程的圖示：載入圖像 → 設定 OCR 引擎 → 執行辨識 → 取得擷取文字](/images/ocr-pipeline.png)
+
 
 *Alt text:* *recognize text from image 流程圖示*
 
@@ -279,6 +279,6 @@ class Program
 
 以下教學涵蓋與本指南密切相關的主題，並在此基礎上延伸。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [使用 Aspose.OCR 進行語言選擇的 C# 圖像文字擷取](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [如何使用 Aspose OCR 從串流執行圖像文字擷取](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [從圖像擷取文字 – 使用 Aspose.OCR 於 .NET 的 OCR 最佳化](/ocr/english/net/ocr-optimization/)
+- [使用 Aspose.OCR 進行語言選擇的 C# 圖像文字擷取](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [如何使用 Aspose OCR 從串流執行圖像文字擷取](/ocr/zh-hant/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [從圖像擷取文字 – 使用 Aspose.OCR 於 .NET 的 OCR 最佳化](/ocr/zh-hant/net/ocr-optimization/)

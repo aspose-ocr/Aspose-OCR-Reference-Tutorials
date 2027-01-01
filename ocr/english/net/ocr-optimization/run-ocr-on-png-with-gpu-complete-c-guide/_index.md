@@ -41,7 +41,7 @@ We'll also cover the “how” and the “why” behind each step, so you’ll w
 
 By the end of this guide you’ll be able to **run OCR on PNG** files at GPU speed and confidently control the memory footprint of your OCR jobs.
 
-![Diagram showing run OCR on PNG with GPU acceleration](run-ocr-on-png-diagram.png "run OCR on PNG example")
+
 
 ## Prerequisites
 

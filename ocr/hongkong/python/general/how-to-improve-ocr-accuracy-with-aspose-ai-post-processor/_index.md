@@ -291,6 +291,6 @@ if __name__ == "__main__":
 
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通其他 API 功能，並在專案中探索替代實作方式。
 
-- [使用 Aspose OCR 與 AI 後處理器提升 OCR 準確度](/ocr/english/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/)
-- [如何使用 Aspose OCR 與 AI 提升 OCR – 步驟指南](/ocr/english/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide/)
-- [使用 Aspose OCR 提升 OCR 準確度 – 完整 Python 指南](/ocr/english/python-java/general/improve-ocr-accuracy-with-aspose-ocr-complete-python-guide/)
+- [使用 Aspose OCR 與 AI 後處理器提升 OCR 準確度](/ocr/zh-hant/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/)
+- [如何使用 Aspose OCR 與 AI 提升 OCR – 步驟指南](/ocr/zh-hant/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide/)
+- [使用 Aspose OCR 提升 OCR 準確度 – 完整 Python 指南](/ocr/zh-hant/python-java/general/improve-ocr-accuracy-with-aspose-ocr-complete-python-guide/)

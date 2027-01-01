@@ -74,7 +74,7 @@ Předchozí zkušenost s OCR není vyžadována; stačí základní nastavení P
 
 ---
 
-![Diagram showing the flow of extracting text from image using Python OCR](extract-text-from-image-python-ocr.png){alt="diagram ukazující tok extrahování textu z obrázku pomocí Python OCR"}
+
 
 ## Extrahování textu z obrázku – Krok za krokem Python OCR
 
@@ -248,6 +248,6 @@ Máte otázky nebo narazili na problém? Zanechte komentář níže a šťastné
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Extrahování textu z obrázku s Aspose OCR – krok za krokem průvodce](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Extrahování textu z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
-- [Jak extrahovat tabulku z obrázku pomocí Aspose.OCR pro .NET](/ocr/english/net/text-recognition/recognize-table/)
+- [Extrahování textu z obrázku s Aspose OCR – krok za krokem průvodce](/ocr/cs/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Extrahování textu z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/cs/net/ocr-optimization/)
+- [Jak extrahovat tabulku z obrázku pomocí Aspose.OCR pro .NET](/ocr/cs/net/text-recognition/recognize-table/)

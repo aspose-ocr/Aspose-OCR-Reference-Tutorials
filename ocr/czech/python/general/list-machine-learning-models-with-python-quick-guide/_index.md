@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-01-02
 description: seznam modelů strojového učení v Pythonu – naučte se, jak zkontrolovat
   dostupné modely, zobrazit AI modely lokálně a vypsat modely v Pythonu pomocí ai_engine_module.
-draft: false
 keywords:
 - list machine learning models
 - check available models
@@ -165,7 +165,7 @@ Není tak čitelný jako vícekroková verze, ale ukazuje, že **list models wit
 
 ## Ilustrační obrázek
 
-![list machine learning models diagram showing import → query → output flow](image.png "Diagram of the model‑listing process")
+
 
 *Alt text*: “list machine learning models diagram illustrating import, query, and output steps”
 

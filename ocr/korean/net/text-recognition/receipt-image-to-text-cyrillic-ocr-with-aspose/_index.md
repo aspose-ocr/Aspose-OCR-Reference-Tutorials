@@ -112,7 +112,7 @@ OCR completed. Extracted text:
 
 이것이 바로 원하던 **receipt image to text** 결과입니다.
 
-![receipt image to text example](receipt-ocr-example.png "영수증 이미지가 텍스트로 변환되는 예시")
+
 
 *이미지 대체 텍스트: Aspose OCR이 추출한 키릴 문자와 함께 영수증 이미지가 텍스트로 변환되는 모습.*
 

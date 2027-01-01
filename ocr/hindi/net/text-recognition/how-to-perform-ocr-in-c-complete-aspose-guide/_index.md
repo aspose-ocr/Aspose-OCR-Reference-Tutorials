@@ -36,7 +36,7 @@ url: /hi/net/text-recognition/how-to-perform-ocr-in-c-complete-aspose-guide/
 
 यदि ये आपके लिए परिचित हैं, तो चलिए शुरू करते हैं।
 
-![how to perform OCR example](image.png){alt="OCR कैसे करें"}
+
 
 ## Aspose.OCR के साथ C# में OCR कैसे करें
 

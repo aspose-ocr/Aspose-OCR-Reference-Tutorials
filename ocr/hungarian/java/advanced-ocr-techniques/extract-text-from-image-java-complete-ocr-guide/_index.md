@@ -200,7 +200,7 @@ Próbáld ki különböző nyelvekkel, teszteld a kötegelt feldolgozást, vagy 
 
 ---
 
-![kép szöveg kinyerése java példa](/images/ocr-sample.png "kép szöveg kinyerése java")  
+  
 [kép szöveg kinyerése java példa](/images/ocr-sample.png "kép szöveg kinyerése java")
 
 *Boldog kódolást! Ha bármilyen problémába ütköztél, nyugodtan hagyj megjegyzést alább.*

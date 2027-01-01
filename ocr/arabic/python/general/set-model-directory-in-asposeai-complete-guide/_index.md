@@ -246,6 +246,6 @@ except Exception as e:
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تعيين الترخيص والتحقق من ترخيص Aspose.OCR في Java](/ocr/english/java/ocr-basics/set-license/)
-- [تعيين عدد الخيوط لتحسين دقة OCR في .NET](/ocr/english/net/ocr-settings/set-threads-count/)
-- [كيفية تعيين قيمة العتبة في التعرف على صور OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [كيفية تعيين الترخيص والتحقق من ترخيص Aspose.OCR في Java](/ocr/ar/java/ocr-basics/set-license/)
+- [تعيين عدد الخيوط لتحسين دقة OCR في .NET](/ocr/ar/net/ocr-settings/set-threads-count/)
+- [كيفية تعيين قيمة العتبة في التعرف على صور OCR](/ocr/ar/net/ocr-settings/set-threshold-value/)

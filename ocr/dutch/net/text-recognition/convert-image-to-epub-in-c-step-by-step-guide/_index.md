@@ -40,7 +40,7 @@ We lopen elke stap door — van het laden van de afbeelding tot het uitvoeren va
 
 Pro tip: Beide Aspose‑bibliotheken vereisen een licentie voor productiegebruik, maar ze worden geleverd met een gratis proefperiode van 30 dagen die perfect is om te leren.
 
-![workflowdiagram afbeelding naar epub](image.png "workflowdiagram afbeelding naar epub")
+
 
 ## Stap 1 – Afbeelding naar ePub converteren: Laden en OCR van de JPG
 

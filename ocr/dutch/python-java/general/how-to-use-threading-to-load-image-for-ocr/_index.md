@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Hoe threading te gebruiken om een afbeelding te laden voor OCR in Python.
   Leer asynchrone OCR-verwerking met callbacks, achtergrondthreads en het laden van
   afbeeldingen in slechts een paar stappen.
-draft: false
 keywords:
 - how to use threading
 - load image for OCR

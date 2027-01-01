@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: How to batch OCR your documents and extract text from scans in Python.
   Learn step‑by‑step batch processing with OcrEngine for JSON output.
-draft: false
 keywords:
 - how to batch OCR
 - extract text from scans

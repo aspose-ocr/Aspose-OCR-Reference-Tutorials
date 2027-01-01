@@ -114,7 +114,7 @@ OCR completed. Extracted text:
 
 Αυτό είναι το **receipt image to text** αποτέλεσμα που ζητούσατε.
 
-![receipt image to text example](receipt-ocr-example.png "Example of a receipt image being converted to text")
+
 
 *Image alt text: μετατροπή εικόνας απόδειξης σε κείμενο με εξαγόμενους Κυριλλικούς χαρακτήρες από το Aspose OCR.*
 

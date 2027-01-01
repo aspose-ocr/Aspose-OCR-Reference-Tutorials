@@ -256,6 +256,6 @@ ai.free_resources()
 
 ## What Should You Learn Next?
 
-- [Aspose OCR을 사용한 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Aspose.OCR for .NET으로 OCR 결과 얻는 방법](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Aspose.OCR을 사용한 .NET PDF OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [Aspose OCR을 사용한 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/ko/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Aspose.OCR for .NET으로 OCR 결과 얻는 방법](/ocr/ko/net/text-recognition/get-recognition-result/)
+- [Aspose.OCR을 사용한 .NET PDF OCR](/ocr/ko/net/text-recognition/recognize-pdf/)

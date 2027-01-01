@@ -216,4 +216,4 @@ class PreprocessExample
 
 برمجة سعيدة، ولتكن OCR دائمًا تقرأ بنقاء! 
 
-![مثال على preprocess image OCR](/images/preprocess-image-ocr.png "preprocess image OCR – قبل وبعد المعالجة")
+

@@ -224,6 +224,6 @@ Java를 사용해 **문서 이미지에 OCR을 실행**하는 전체 과정을 �
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 확장하고, 추가 API 기능을 마스터하며, 다양한 구현 방식을 탐색할 수 있도록 도와줍니다.
 
-- [텍스트 이미지 추출 – Aspose.OCR for Java OCR 기본](/ocr/english/java/ocr-basics/)
-- [Aspose.OCR for Java로 TIFF 인식하기](/ocr/english/java/ocr-operations/recognize-tiff/)
-- [언어 선택을 통한 이미지 텍스트 OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [텍스트 이미지 추출 – Aspose.OCR for Java OCR 기본](/ocr/ko/java/ocr-basics/)
+- [Aspose.OCR for Java로 TIFF 인식하기](/ocr/ko/java/ocr-operations/recognize-tiff/)
+- [언어 선택을 통한 이미지 텍스트 OCR](/ocr/ko/java/ocr-operations/perform-ocr-language-selection/)

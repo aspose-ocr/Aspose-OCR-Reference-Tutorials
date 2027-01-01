@@ -216,7 +216,7 @@ mvn compile exec:java -Dexec.mainClass=SpellCorrectExample
 
 ## 可视化摘要
 
-![Perform OCR on image example](/images/ocr-example.png){alt="执行 OCR 示例 – 拼写纠正前后"}
+
 
 该截图左侧显示噪声 PNG，右侧显示干净且经过拼写纠正的输出。
 

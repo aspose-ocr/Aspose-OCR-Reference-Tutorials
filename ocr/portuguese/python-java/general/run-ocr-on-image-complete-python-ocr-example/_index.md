@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Execute OCR em imagens rapidamente com Python. Aprenda como reconhecer
   texto de PNG, carregar a imagem para OCR e extrair palavras da imagem em um guia
   passo a passo.
-draft: false
 keywords:
 - run OCR on image
 - recognize text from png
@@ -40,7 +40,7 @@ Antes de mergulharmos, certifique‑se de que tem:
 
 É só isso. Sem dependências pesadas, sem serviços externos, apenas Python puro.
 
-![run OCR on image example showing a scanned invoice](/images/run-ocr-on-image.png)
+
 
 *Texto alternativo: exemplo de execução de OCR em imagem mostrando uma fatura escaneada sendo processada*
 

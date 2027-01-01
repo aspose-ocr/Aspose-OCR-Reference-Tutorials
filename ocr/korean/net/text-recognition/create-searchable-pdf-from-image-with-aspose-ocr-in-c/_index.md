@@ -167,7 +167,7 @@ namespace SearchablePdfDemo
 
 저장하고 빌드한 뒤 (`dotnet run`) 실행하면 ✅ 메시지와 함께 `YOUR_DIRECTORY`에 새 검색 가능한 PDF가 생성됩니다.
 
-![Create searchable PDF example](/images/searchable-pdf.png "Create searchable PDF from image using Aspose OCR")
+
 
 ## 자주 묻는 질문
 

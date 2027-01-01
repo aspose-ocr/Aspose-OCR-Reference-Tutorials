@@ -115,7 +115,7 @@ Pokud výstup stále obsahuje poškozené znaky, zkontrolujte:
 
 Níže je malý náhled nakloněné, šumivé účtenky. Všimněte si naklonění – náš kód jej pro vás narovná.
 
-![příklad jak opravit zkosení obrázku](deskew-demo.png "jak opravit zkosení obrázku")
+
 
 *Alt text: jak opravit zkosení obrázku – před a po zpracování.*
 

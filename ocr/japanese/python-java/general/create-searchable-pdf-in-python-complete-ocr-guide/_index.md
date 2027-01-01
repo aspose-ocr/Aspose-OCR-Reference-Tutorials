@@ -287,6 +287,6 @@ PythonのOCRライブラリを使用して **検索可能なPDF** を作成す�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説付きの完全なコード例が含まれており、追加のAPI機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [PDFテキストの認識 – Aspose.OCR for JavaでのOCR操作](/ocr/english/java/ocr-operations/)
-- [.NETでPDFをOCRする方法 – Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [画像をPDFに変換 C# – マルチページOCR結果を保存](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
+- [PDFテキストの認識 – Aspose.OCR for JavaでのOCR操作](/ocr/ja/java/ocr-operations/)
+- [.NETでPDFをOCRする方法 – Aspose.OCR](/ocr/ja/net/text-recognition/recognize-pdf/)
+- [画像をPDFに変換 C# – マルチページOCR結果を保存](/ocr/ja/net/ocr-optimization/save-multipage-result-as-document/)

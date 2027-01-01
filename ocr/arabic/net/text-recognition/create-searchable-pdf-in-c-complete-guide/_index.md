@@ -252,4 +252,4 @@ namespace SearchablePdfDemo
 
 هل لديك أسئلة حول توسيع هذا إلى آلاف الملفات أو دمجه في API لـ ASP.NET? اترك تعليقًا أدناه أو تواصل معي على GitHub—برمجة سعيدة!  
 
-![Create searchable PDF example](/images/searchable-pdf.png "Create searchable PDF example")
+

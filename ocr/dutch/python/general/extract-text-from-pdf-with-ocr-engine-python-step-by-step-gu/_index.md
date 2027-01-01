@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-01-12
 description: Tekst extraheren uit PDF met OCR-engine Python – leer hoe je PDF leest
   met OCR, afbeelding laadt voor OCR en gestructureerde resultaten krijgt.
-draft: false
 keywords:
 - extract text from pdf
 - read pdf with ocr
@@ -40,7 +40,7 @@ Aan het einde van deze tutorial heb je een script dat betrouwbaar **tekst uit PD
 
 ---
 
-![Diagram dat de OCR-engine toont die een PDF verwerkt en gestructureerde tekst output.](images/ocr_flow.png "tekst uit pdf diagram")
+
 
 *Afbeeldingsalttekst: tekst uit pdf diagram dat OCR-verwerkingsstappen illustreert.*
 

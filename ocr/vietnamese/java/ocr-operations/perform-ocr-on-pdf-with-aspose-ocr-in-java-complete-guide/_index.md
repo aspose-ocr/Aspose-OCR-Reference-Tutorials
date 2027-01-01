@@ -65,7 +65,7 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn đã có:
 
 Không cần binary gốc nào, không cần file cấu hình lạ—chỉ cần Java thuần và một tọa độ Maven duy nhất.
 
-![sơ đồ quy trình thực hiện OCR trên PDF](images/ocr-workflow.png "sơ đồ quy trình thực hiện OCR trên PDF")
+
 
 *(Văn bản thay thế hình ảnh: sơ đồ quy trình thực hiện OCR trên PDF)*
 
@@ -231,6 +231,6 @@ Chúc lập trình vui vẻ, và hy vọng các PDF của bạn luôn có thể 
 
 ## Các hướng dẫn liên quan
 
-- [Nhận dạng văn bản PDF – Các thao tác OCR với Aspose.OCR cho Java](/ocr/english/java/ocr-operations/)
-- [OCR Nhận dạng tài liệu PDF trong Aspose.OCR cho Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [Cách trích xuất văn bản từ hình ảnh qua URL bằng Aspose.OCR cho Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Nhận dạng văn bản PDF – Các thao tác OCR với Aspose.OCR cho Java](/ocr/vi/java/ocr-operations/)
+- [OCR Nhận dạng tài liệu PDF trong Aspose.OCR cho Java](/ocr/vi/java/ocr-operations/recognize-pdf/)
+- [Cách trích xuất văn bản từ hình ảnh qua URL bằng Aspose.OCR cho Java](/ocr/vi/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

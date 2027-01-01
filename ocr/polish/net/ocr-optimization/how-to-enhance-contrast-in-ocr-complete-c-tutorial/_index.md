@@ -219,7 +219,7 @@ Każda instancja `OcrEngine` jest niezależna, więc możesz uruchamiać wiele s
 
 ## Wizualne podsumowanie
 
-![jak zwiększyć kontrast w przetwarzaniu OCR](/images/ocr-contrast-pipeline.png "Ilustracja pipeline przetwarzania obrazu, który zwiększa kontrast, usuwa szum i przygotowuje obraz do OCR")
+
 
 *Diagram przedstawia przepływ od surowego wejścia → deskew → denoise → zwiększenie kontrastu → binarizacja → OCR.*
 

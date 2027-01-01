@@ -49,7 +49,7 @@ url: /ja/java/ocr-operations/create-searchable-pdf-in-java-complete-guide/
 
 これらが揃っていれば、さっそく始めましょう。
 
-![検索可能なPDF作成ワークフロー – Java OCRからPDFへの変換](/images/create-searchable-pdf-workflow.png "Aspose OCR を使用して検索可能なPDFを作成する手順を示す図")
+
 
 ## 手順 1: Aspose OCR の依存関係を追加
 
@@ -218,6 +218,6 @@ public class PdfOcrDemo {
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Java 用 Aspose.OCR で PDF テキストを認識 – OCR 操作](/ocr/english/java/ocr-operations/)
-- [Java 用 Aspose.OCR で PDF ドキュメントを OCR 認識](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [.NET で Aspose.OCR を使用して PDF を OCR する方法](/ocr/english/net/text-recognition/recognize-pdf/)
+- [Java 用 Aspose.OCR で PDF テキストを認識 – OCR 操作](/ocr/ja/java/ocr-operations/)
+- [Java 用 Aspose.OCR で PDF ドキュメントを OCR 認識](/ocr/ja/java/ocr-operations/recognize-pdf/)
+- [.NET で Aspose.OCR を使用して PDF を OCR する方法](/ocr/ja/net/text-recognition/recognize-pdf/)

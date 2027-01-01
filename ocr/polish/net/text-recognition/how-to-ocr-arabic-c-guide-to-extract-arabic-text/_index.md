@@ -193,4 +193,4 @@ Gotowy na kolejne wyzwanie? Spróbuj połączyć to z **extract text from PNG** 
 
 Jeśli napotkasz problem lub masz sprytną optymalizację do podzielenia się, zostaw komentarz poniżej. Szczęśliwego kodowania!  
 
-![przykład jak wykonać OCR arabskiego](arabic-ocr-example.png){alt="przykład jak wykonać OCR arabskiego"}
+

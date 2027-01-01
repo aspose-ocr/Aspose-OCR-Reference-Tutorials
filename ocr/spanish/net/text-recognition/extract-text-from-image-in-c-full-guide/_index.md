@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-23
 description: Extrae texto de una imagen usando Aspose OCR en C# y aprende cómo agregar
   un registrador de consola para retroalimentación en tiempo real.
-draft: false
 keywords:
 - extract text from image
 - add console logger

@@ -63,7 +63,7 @@ Zanim zanurkujemy w kod, upewnijmy się, że środowisko jest gotowe. Kroki są 
 
 To wszystko. Reszta samouczka zakłada, że te trzy kroki zostały wykonane.
 
-![przykład wyodrębniania tekstu z formularza](form-region.png "przykład wyodrębniania tekstu z formularza")
+
 
 *Tekst alternatywny obrazu: przykład wyodrębniania tekstu z formularza pokazujący zaznaczony obszar na zeskanowanym dokumencie.*
 

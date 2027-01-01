@@ -263,6 +263,6 @@ class PdfOcrDemo
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полные рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Распознавание текста PDF — операции OCR с Aspose.OCR для Java](/ocr/english/java/ocr-operations/)
-- [Как выполнить OCR PDF в .NET с Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Преобразование изображений в PDF C# — сохранение многостраничного результата OCR](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
+- [Распознавание текста PDF — операции OCR с Aspose.OCR для Java](/ocr/ru/java/ocr-operations/)
+- [Как выполнить OCR PDF в .NET с Aspose.OCR](/ocr/ru/net/text-recognition/recognize-pdf/)
+- [Преобразование изображений в PDF C# — сохранение многостраничного результата OCR](/ocr/ru/net/ocr-optimization/save-multipage-result-as-document/)

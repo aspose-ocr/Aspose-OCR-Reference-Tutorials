@@ -142,7 +142,7 @@ Skriv slutligen PDF‑filen till disk. Välj en sökväg som din applikation har
 
 När du öppnar `result.pdf` i någon PDF‑visare ser du den ursprungliga bilden och kan markera den igenkända kyrilliska texten. En snabb sökning efter ett ord som finns i källbilden bör markera motsvarande plats i PDF‑filen.
 
-![OCR‑konverteringsresultat](/images/ocr-conversion.png){alt="Skärmdump som visar OCR‑konvertering från bild till PDF med Aspose OCR i C#"}
+
 
 ## Fullt körbart exempel
 
@@ -228,6 +228,6 @@ Kör programmet (`dotnet run`) och verifiera att `result.pdf` visas i `C:\OCR`. 
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Hur man utför OCR i C# – Extrahera text från bild med Aspose OCR](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
-- [Hur man extraherar text från bild med Aspose.OCR för .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/sv/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Hur man utför OCR i C# – Extrahera text från bild med Aspose OCR](/ocr/sv/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
+- [Hur man extraherar text från bild med Aspose.OCR för .NET](/ocr/sv/net/text-recognition/get-recognition-result/)

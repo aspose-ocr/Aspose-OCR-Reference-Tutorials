@@ -286,6 +286,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Create Spell Check Processor with Aspose OCR AI – Full Guide](/ocr/english/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/)
-- [How to Run OCR with Aspose – Complete Guide to Adding a Postprocessor](/ocr/english/python/general/how-to-run-ocr-with-aspose-complete-guide-to-adding-a-postpr/)
-- [how to run OCR with Aspose AI – Step‑by‑Step Guide](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
+- Create Spell Check Processor with Aspose OCR AI – Full Guide
+- [How to Run OCR with Aspose – Complete Guide to Adding a Postprocessor](/ocr/ja/python/general/how-to-run-ocr-with-aspose-complete-guide-to-adding-a-postpr/)
+- [how to run OCR with Aspose AI – Step‑by‑Step Guide](/ocr/ja/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)

@@ -61,7 +61,7 @@ Sebelum kita menyelam ke kode, pastikan lingkungan sudah siap. Langkah-langkahny
 
 Itu saja. Sisa tutorial mengasumsikan ketiga langkah tersebut telah selesai.
 
-![extract text from form example](form-region.png "extract text from form example")
+
 
 *Teks alt gambar: contoh ekstrak teks dari formulir yang menunjukkan area yang disorot pada dokumen yang dipindai.*
 

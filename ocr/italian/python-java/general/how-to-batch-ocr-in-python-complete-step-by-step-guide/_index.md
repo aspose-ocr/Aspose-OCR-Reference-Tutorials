@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Come eseguire OCR batch con Python. Impara a fare OCR su più immagini,
   estrarre testo da PNG e convertire un'immagine in testo con un tutorial completo
   di OCR in Python.
-draft: false
 keywords:
 - how to batch OCR
 - ocr multiple images
@@ -288,5 +288,5 @@ Provalo, modifica le impostazioni della lingua, e magari sostituisci `pyocr` con
 
 ## Cosa dovresti imparare dopo?
 
-- [Estrarre testo da immagini usando l'operazione OCR su cartelle](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Come eseguire OCR batch su immagini con lista in Aspose.OCR per .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
+- [Estrarre testo da immagini usando l'operazione OCR su cartelle](/ocr/it/net/ocr-configuration/ocr-operation-with-folder/)
+- [Come eseguire OCR batch su immagini con lista in Aspose.OCR per .NET](/ocr/it/net/ocr-configuration/ocr-operation-with-list/)

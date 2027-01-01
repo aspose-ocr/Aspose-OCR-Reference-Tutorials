@@ -183,4 +183,4 @@ Your scanned document’s text appears here, line by line.
 
 Έχετε ερωτήσεις για ειδικές περιπτώσεις, πακέτα γλωσσών ή βελτιστοποίηση απόδοσης; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική!
 
-![πώς να κάνετε OCR με Python παράδειγμα](/images/ocr-python-example.png "Στιγμιότυπο οθόνης του αποτελέσματος του script OCR με Python")
+

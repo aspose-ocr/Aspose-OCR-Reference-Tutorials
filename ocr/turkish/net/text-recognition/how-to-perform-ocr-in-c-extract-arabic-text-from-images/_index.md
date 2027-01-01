@@ -226,4 +226,4 @@ Deneyin—görüntü yolunu değiştirin, dili Urdu’ya ayarlayın ya da çıkt
 
 Herhangi bir sorunla karşılaşırsanız yorum bırakın ya da bu deseni kendi projelerinizde nasıl uyarladığınızı paylaşın. İyi kodlamalar!  
 
-![görüntüden OCR örneği](images/ocr_flow.png "görüntüden OCR örneği")
+

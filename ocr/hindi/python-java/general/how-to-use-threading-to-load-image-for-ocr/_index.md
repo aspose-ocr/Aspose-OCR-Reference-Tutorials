@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Python में OCR के लिए छवि लोड करने हेतु थ्रेडिंग का उपयोग कैसे करें।
   कॉलबैक, बैकग्राउंड थ्रेड और छवि लोडिंग के साथ असिंक्रोनस OCR प्रोसेसिंग को कुछ ही
   चरणों में सीखें।
-draft: false
 keywords:
 - how to use threading
 - load image for OCR

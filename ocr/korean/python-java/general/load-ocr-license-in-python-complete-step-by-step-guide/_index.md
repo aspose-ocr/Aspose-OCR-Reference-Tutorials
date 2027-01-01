@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: OCR 라이선스를 즉시 로드하고, 업데이트된 라이선스를 적용하거나 Python 앱에 라이선스 파일을 설정하는 방법을 알아보세요.
   빠르고 신뢰할 수 있는 OCR 설정.
-draft: false
 keywords:
 - load OCR license
 - apply updated license
@@ -197,6 +197,6 @@ Happy coding, and may your OCR always stay licensed!
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 확장하여, 추가 API 기능을 마스터하고 다양한 구현 방식을 탐구할 수 있도록 돕습니다. 각각 완전한 코드 예제와 단계별 설명을 포함하고 있습니다.
 
-- [How to Set Aspose OCR License and Verify It in Java](/ocr/english/java/ocr-basics/set-license/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [How to extract text from tiff with Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-tiff/)
+- [How to Set Aspose OCR License and Verify It in Java](/ocr/ko/java/ocr-basics/set-license/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/ko/java/ocr-operations/perform-ocr-language-selection/)
+- [How to extract text from tiff with Aspose.OCR for Java](/ocr/ko/java/ocr-operations/recognize-tiff/)

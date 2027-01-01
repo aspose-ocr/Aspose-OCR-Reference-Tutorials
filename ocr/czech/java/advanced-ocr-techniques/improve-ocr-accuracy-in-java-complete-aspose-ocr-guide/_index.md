@@ -223,7 +223,7 @@ Měli byste vidět opravený vícejazyčný text vytištěný do konzole.
 - **Custom dictionaries:** Pokud vaše doména používá specializovanou terminologii (medicínskou, právní), načtěte vlastní seznam slov do `ocrEngine.getSpellCorrector().addUserDictionary(...)`.  
 - **Parallelism:** `ForkJoinPool` v Javě může spouštět více OCR úloh současně, ale dejte pozor na využití paměti, protože každý engine drží obrazové buffery.
 
-![Improve OCR accuracy example](/images/ocr-example.png){alt="Snímek obrazovky zlepšení přesnosti OCR ukazující opravený vícejazyčný text"}
+
 
 ## Závěr
 

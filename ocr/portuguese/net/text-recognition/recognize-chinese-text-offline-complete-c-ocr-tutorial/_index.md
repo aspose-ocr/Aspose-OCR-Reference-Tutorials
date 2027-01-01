@@ -196,6 +196,6 @@ Se você tem interesse em extrair texto de outros formatos de imagem, o mesmo pa
 
 ---
 
-![exemplo de reconhecimento de texto chinês](/images/recognize-chinese-text.png "Captura de tela mostrando a saída do reconhecimento de texto chinês no console")
+
 
 ---

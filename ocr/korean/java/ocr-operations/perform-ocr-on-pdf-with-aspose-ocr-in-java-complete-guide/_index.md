@@ -65,7 +65,7 @@ PDF 파일에 **OCR을 수행**해야 하는데, 어떤 라이브러리를 써�
 
 추가적인 네이티브 바이너리나 복잡한 설정 파일은 전혀 필요하지 않습니다—순수 Java와 하나의 Maven 좌표만 있으면 됩니다.
 
-![perform ocr on pdf workflow diagram](images/ocr-workflow.png "PDF에서 OCR 수행 워크플로우")
+
 
 *(이미지 대체 텍스트: PDF에서 OCR 수행 워크플로우 다이어그램)*
 
@@ -231,6 +231,6 @@ Java에서 Aspose OCR을 사용해 **PDF에 OCR 수행**하는 데 필요한 모
 
 ## 관련 튜토리얼
 
-- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-- [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/ko/java/ocr-operations/)
+- [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/ko/java/ocr-operations/recognize-pdf/)
+- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/ko/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

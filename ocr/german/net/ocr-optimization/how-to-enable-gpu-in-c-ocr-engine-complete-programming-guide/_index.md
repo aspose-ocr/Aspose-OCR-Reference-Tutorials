@@ -210,7 +210,7 @@ Bereit für die nächste Stufe? Versuchen Sie, einen Stapel von Bildern durch ei
 
 Wenn Sie auf Probleme stoßen oder Ideen zur Verbesserung haben, hinterlassen Sie einen Kommentar – happy coding!  
 
-![wie man GPU in OCR Engine aktiviert](/images/ocr-gpu-setup.png "Diagramm, das GPU‑aktivierte OCR‑Pipeline zeigt – wie man GPU aktiviert")
+
 
 ---
 
@@ -218,6 +218,6 @@ Wenn Sie auf Probleme stoßen oder Ideen zur Verbesserung haben, hinterlassen Si
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Bild OCR‑t – OCR auf Bild in OCR‑Bild­erkennung ausführen](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [Wie man Aspose verwendet, um Bild aus Stream in OCR‑Bild­erkennung zu erkennen](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Wie man Schwellenwert in OCR‑Bild­erkennung festlegt](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Wie man Bild OCR‑t – OCR auf Bild in OCR‑Bild­erkennung ausführen](/ocr/de/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Wie man Aspose verwendet, um Bild aus Stream in OCR‑Bild­erkennung zu erkennen](/ocr/de/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Wie man Schwellenwert in OCR‑Bild­erkennung festlegt](/ocr/de/net/ocr-settings/set-threshold-value/)

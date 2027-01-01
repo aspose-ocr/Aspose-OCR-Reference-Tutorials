@@ -280,6 +280,6 @@ Prošli jsme celý životní cyklus **rozpoznání textu z PNG** pomocí Aspose 
 
 ## Související tutoriály
 
-- [Extrahovat text z obrázku C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Extrahovat text z obrázku – Rozpoznat řádek pomocí Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-- [Extrahovat text z obrázku – Optimalizace OCR s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
+- [Extrahovat text z obrázku C# s výběrem jazyka pomocí Aspose.OCR](/ocr/cs/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extrahovat text z obrázku – Rozpoznat řádek pomocí Aspose.OCR](/ocr/cs/net/image-and-drawing-recognition/recognize-line/)
+- [Extrahovat text z obrázku – Optimalizace OCR s Aspose.OCR pro .NET](/ocr/cs/net/ocr-optimization/)

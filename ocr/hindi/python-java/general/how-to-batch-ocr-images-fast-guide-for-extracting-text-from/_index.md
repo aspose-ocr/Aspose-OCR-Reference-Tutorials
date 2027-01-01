@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-01-12
 description: Python में तेज़ी से बैच OCR इमेजेज कैसे करें और JPEG फ़ाइलों से टेक्स्ट
   निकालें। एक पूर्ण चलाने योग्य उदाहरण के साथ चरण‑दर‑चरण बैच प्रोसेसिंग सीखें।
-draft: false
 keywords:
 - how to batch OCR images
 - extract text from JPEG files

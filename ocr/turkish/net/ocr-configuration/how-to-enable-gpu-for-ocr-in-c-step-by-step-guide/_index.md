@@ -195,4 +195,4 @@ Kodlamaktan keyif alın ve GPU hızlandırmasının OCR iş yüklerinize kattı�
 
 ---
 
-![how to enable gpu illustration](gpu-ocr-diagram.png "how to enable gpu illustration")
+

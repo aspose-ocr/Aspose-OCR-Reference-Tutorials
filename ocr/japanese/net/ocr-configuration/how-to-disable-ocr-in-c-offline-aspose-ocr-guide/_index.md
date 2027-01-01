@@ -36,7 +36,7 @@ url: /ja/net/ocr-configuration/how-to-disable-ocr-in-c-offline-aspose-ocr-guide/
 
 言語パックが不足している場合は、Aspose ポータルから一度だけダウンロードし、`AsposeOCRResources` などのフォルダーに解凍してください。自動ダウンロード機能を無効化すれば、以降は追加のダウンロードは発生しません。
 
-![OCR をオフラインで無効化する方法](/images/how-to-disable-ocr.png "how to disable OCR illustration")
+
 
 ## Step 1 – OCR エンジン インスタンスの作成  
 

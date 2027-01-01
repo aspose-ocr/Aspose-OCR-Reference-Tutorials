@@ -240,7 +240,7 @@ java -cp ".:aspose-ocr-23.12.jar" SpellCorrectionTutorial
 - **قواميس مخصصة:** إذا كان مجالك يستخدم مصطلحات متخصصة (طبية، قانونية)، قدم قائمة كلمات مخصصة إلى `ocrEngine.getSpellCorrector().addUserDictionary(...)`.  
 - **التوازي:** يمكن لـ `ForkJoinPool` في Java تشغيل مهام OCR متعددة بشكل متزامن، لكن احذر من استهلاك الذاكرة لأن كل محرك يحتفظ بذاكرة مؤقتة للصور.
 
-![Improve OCR accuracy example](/images/ocr-example.png){alt="لقطة شاشة تحسين دقة OCR تُظهر النص متعدد اللغات المصحح"}
+
 
 ---
 

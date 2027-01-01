@@ -256,7 +256,7 @@ Jalankan dengan `dotnet run`. Jika semuanya telah diatur dengan benar, Anda akan
 
 ## Gambaran Visual
 
-![Diagram yang menggambarkan alur mengenali teks dari gambar: muat gambar → konfigurasikan mesin OCR → jalankan pengenalan → dapatkan teks yang diekstrak](/images/ocr-pipeline.png)
+
 
 *Teks alternatif:* *ilustrasi alur mengenali teks dari gambar*
 
@@ -281,6 +281,6 @@ Silakan tinggalkan komentar—baik Anda terjebak pada paket bahasa, membutuhkan 
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Cara Melakukan Ekstraksi Teks Gambar dari Stream Menggunakan Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/english/net/ocr-optimization/)
+- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/id/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Cara Melakukan Ekstraksi Teks Gambar dari Stream Menggunakan Aspose OCR](/ocr/id/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/id/net/ocr-optimization/)

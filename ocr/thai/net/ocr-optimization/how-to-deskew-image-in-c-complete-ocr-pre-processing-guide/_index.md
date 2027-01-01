@@ -59,7 +59,7 @@ url: /th/net/ocr-optimization/how-to-deskew-image-in-c-complete-ocr-pre-processi
 
 เท่านี้เอง ไม่ต้องใช้ไลบรารีเนทีฟเพิ่มเติม ไม่ต้องใช้คอนเทนเนอร์ Docker—เพียงโค้ดที่จัดการด้วย .NET เท่านั้น
 
-![Diagram showing how to deskew image, denoise, boost contrast, then OCR](/images/ocr-pipeline.png "How to deskew image workflow – preprocessing steps before OCR")
+
 
 *ข้อความอธิบายภาพ: “ขั้นตอนการแก้ไขการเอียงของภาพแสดงกระบวนการเตรียมภาพสำหรับ OCR.”*
 
@@ -222,6 +222,6 @@ Console.WriteLine($"Clean confidence: {cleanConfidence:P2}");
 
 ## บทแนะนำที่เกี่ยวข้อง
 
-- [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/th/net/ocr-optimization/preprocessing-filters-for-image/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/th/net/ocr-optimization/prepare-rectangles/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/th/net/ocr-settings/set-threshold-value/)

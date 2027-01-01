@@ -226,6 +226,6 @@ public class FilterPipelineDemo {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [التعرف على نص الصورة باستخدام Aspose OCR – دليل OCR كامل للغة Java](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [كيفية حساب زاوية الانحراف في Java باستخدام Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
-- [استخراج النص من صورة Java باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [التعرف على نص الصورة باستخدام Aspose OCR – دليل OCR كامل للغة Java](/ocr/ar/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [كيفية حساب زاوية الانحراف في Java باستخدام Aspose.OCR](/ocr/ar/java/ocr-basics/calculate-skew-angle/)
+- [استخراج النص من صورة Java باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-detect-areas-mode/)

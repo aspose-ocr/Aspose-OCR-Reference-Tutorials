@@ -258,6 +258,6 @@ python batch_ocr.py ./my_images 4
 
 以下教學與本篇指南的技巧密切相關，能幫助你在專案中深入探索其他 API 功能與替代實作方式，每篇皆提供完整可執行的程式碼範例與逐步說明。
 
-- [使用 Aspose OCR 從圖片擷取文字 – 步驟教學](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [使用 OCR 操作資料夾批次擷取文字](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [使用 Aspose.OCR for .NET 進行 OCR 最佳化](/ocr/english/net/ocr-optimization/)
+- [使用 Aspose OCR 從圖片擷取文字 – 步驟教學](/ocr/zh-hant/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [使用 OCR 操作資料夾批次擷取文字](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-folder/)
+- [使用 Aspose.OCR for .NET 進行 OCR 最佳化](/ocr/zh-hant/net/ocr-optimization/)

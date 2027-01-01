@@ -240,4 +240,4 @@ Buona programmazione, e che i tuoi risultati OCR siano sempre cristallini!
 
 ---
 
-![Diagramma che mostra il flusso di riconoscimento del testo multilingue – carica immagine, imposta lingue, esegui OCR, ottieni testo](/images/multilingual-ocr-flow.png "Diagramma del flusso di riconoscimento del testo multilingue")
+

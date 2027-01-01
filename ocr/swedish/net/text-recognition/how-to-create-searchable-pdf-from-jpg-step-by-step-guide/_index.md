@@ -49,7 +49,7 @@ Processen kan förenklas till tre logiska steg:
 
 Nedan kommer vi att gå igenom varje steg, förklara *varför* det är viktigt, och visa den exakta koden du behöver.
 
-![Diagram som illustrerar flödet: JPG → OCR engine → searchable PDF](/images/create-searchable-pdf-flow.png "Diagram som visar hur man skapar searchable PDF från en JPG med OCR")
+
 
 *Alt text: Diagram som visar hur man skapar searchable PDF från en JPG med OCR.*
 

@@ -253,4 +253,4 @@ Siap untuk tantangan berikutnya? Coba ganti model Aspose default dengan model ya
 
 Punya pertanyaan atau tip cerdas? Tinggalkan komentar, bagikan pengalaman Anda, dan mari kita terus menggerakkan komunitas OCR. Selamat coding! 
 
-![Diagram showing how to free ocr resources after processing](image.png)
+

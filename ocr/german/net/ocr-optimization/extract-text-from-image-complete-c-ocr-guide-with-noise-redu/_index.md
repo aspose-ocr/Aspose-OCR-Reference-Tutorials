@@ -245,4 +245,4 @@ Bereit für den nächsten Schritt? Probieren Sie eine andere Sprache, experiment
 
 Fragen oder einen kniffligen Sonderfall entdeckt? Hinterlassen Sie einen Kommentar unten; ich helfe gern, den Workflow zu verfeinern. Viel Spaß beim Coden und möge Ihre OCR immer kristallklar sein!
 
-![Diagram showing the OCR preprocessing pipeline – extract text from image after noise reduction, adaptive threshold, and deskew](extract-text-from-image-ocr-pipeline.png)
+

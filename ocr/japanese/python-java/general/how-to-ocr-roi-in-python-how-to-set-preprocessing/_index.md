@@ -39,7 +39,7 @@ url: /ja/python-java/general/how-to-ocr-roi-in-python-how-to-set-preprocessing/
 
 これらがすでに揃っているなら、素晴らしいです—すぐにコードに進みましょう。
 
-![ROIボックスを示す how to OCR ROI 図](ocr-roi.png "How to OCR ROI の例")
+
 
 *Alt text: 請求書画像上のROIボックスを示す how to OCR ROI 図*
 

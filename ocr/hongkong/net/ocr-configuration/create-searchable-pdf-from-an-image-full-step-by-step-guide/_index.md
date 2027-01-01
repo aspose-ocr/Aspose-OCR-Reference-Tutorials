@@ -72,7 +72,7 @@ url: /zh-hant/net/ocr-configuration/create-searchable-pdf-from-an-image-full-ste
 
 ---
 
-![建立可搜尋 PDF 範例，顯示將發票影像轉換為含隱藏文字層的 PDF](/images/create-searchable-pdf.png)
+
 
 ## 第一步：初始化 OCR 引擎 – **how to ocr image**
 
@@ -226,6 +226,6 @@ namespace SearchablePdfDemo
 
 以下教學涵蓋與本指南密切相關的主題，進一步延伸所示技巧。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在專案中探索其他實作方式。
 
-- [如何在 .NET 使用 Aspose.OCR 進行 PDF OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [將影像轉換為 PDF C# – 儲存多頁 OCR 結果](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [如何 OCR 影像 – 在 OCR 影像辨識中執行 OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [如何在 .NET 使用 Aspose.OCR 進行 PDF OCR](/ocr/zh-hant/net/text-recognition/recognize-pdf/)
+- [將影像轉換為 PDF C# – 儲存多頁 OCR 結果](/ocr/zh-hant/net/ocr-optimization/save-multipage-result-as-document/)
+- [如何 OCR 影像 – 在 OCR 影像辨識中執行 OCR](/ocr/zh-hant/net/image-and-drawing-recognition/perform-ocr-on-image/)

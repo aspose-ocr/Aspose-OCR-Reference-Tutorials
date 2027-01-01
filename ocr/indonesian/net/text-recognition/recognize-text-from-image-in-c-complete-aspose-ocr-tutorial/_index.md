@@ -199,4 +199,4 @@ Anda kini memiliki **contoh lengkap yang dapat dijalankan** yang menunjukkan car
 
 Siap untuk tantangan berikutnya? Coba proses sekumpulan gambar secara paralel, bereksperimen dengan paket bahasa, atau gabungkan output OCR dengan pemrosesan bahasa alami untuk mengkategorikan faktur secara otomatis. Tidak ada batasnya—selamat coding!
 
-![mengenali teks dari gambar](/images/ocr-sample.png "contoh mengenali teks dari gambar")
+

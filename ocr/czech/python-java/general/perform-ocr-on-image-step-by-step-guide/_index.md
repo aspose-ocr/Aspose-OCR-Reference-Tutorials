@@ -40,7 +40,7 @@ Probereme, jak **load image for OCR**, jak **create OCR engine**, a proč každ�
 
 Pokud už to máte, skvělé – jste připraveni. Pokud ne, stáhněte Python z python.org a spusťte příkaz pip; zabere to jen minutu.
 
-![příklad provedení OCR na obrázku](/images/ocr-example.png)
+
 
 *Alt text: perform OCR on image – ukázkový výstup zobrazující extrahovaný text.*
 

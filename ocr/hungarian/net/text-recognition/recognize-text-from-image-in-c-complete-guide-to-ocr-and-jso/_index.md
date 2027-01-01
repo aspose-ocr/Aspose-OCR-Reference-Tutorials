@@ -286,4 +286,4 @@ Következő lépések? Próbáld meg a JSON‑t egy front‑endbe betáplálni, 
 
 További kérdéseid vannak az OCR‑rel, az Aspose‑szal vagy a JSON kezelésével kapcsolatban? Írj egy megjegyzést alább, és jó kódolást! 
 
-![Nyugta kép példa a szöveg felismeréséhez képről](receipt.jpg "Nyugta kép példa")
+

@@ -158,7 +158,7 @@ License validation failed: License file not found at /path/to/Aspose.OCR.Java.li
 
 ## 視覺摘要
 
-![如何在 Aspose OCR 中設定授權範例](/images/aspose-ocr-license.png "如何在 Aspose OCR 中設定授權範例")
+
 
 *此截圖顯示腳本在成功啟用後輸出「License OK」。*
 

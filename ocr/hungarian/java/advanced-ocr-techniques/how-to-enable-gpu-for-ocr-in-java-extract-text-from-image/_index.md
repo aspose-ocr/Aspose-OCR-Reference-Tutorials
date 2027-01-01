@@ -260,7 +260,7 @@ Készen állsz a következő lépésre? Próbáld meg az OCR kimenetet egy term�
 
 ---
 
-![Diagram, amely bemutatja, hogyan engedélyezzük a GPU-t az Aspose OCR Java kódban – hogyan engedélyezzük a GPU-t](gpu-ocr-diagram.png)
+
 
 [Diagram, amely bemutatja, hogyan engedélyezzük a GPU-t az Aspose OCR Java kódban – hogyan engedélyezzük a GPU-t](gpu-ocr-diagram.png)
 

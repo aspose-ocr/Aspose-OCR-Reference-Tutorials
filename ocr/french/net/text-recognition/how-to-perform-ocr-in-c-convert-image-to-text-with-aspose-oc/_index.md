@@ -227,10 +227,10 @@ Et après ? Essayez de faire reconnaître des PDF (en convertissant chaque pag
 
 N’hésitez pas à laisser un commentaire si vous rencontrez un problème ou découvrez une astuce ingénieuse — bon codage !
 
-![Exemple de réalisation d’OCR](/images/ocr-example.png "Comment effectuer de l’OCR en C# – aperçu visuel")
+
 
 ## Tutoriels associés
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/fr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Convert Image to Text – Perform OCR on Image from URL](/ocr/fr/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/fr/net/image-and-drawing-recognition/perform-ocr-on-image/)

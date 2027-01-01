@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Tambahkan pemeriksa ejaan ke pipeline AI Anda dan pelajari cara mengatur
   post‑processor, menambahkan post‑processing, serta menerapkan pemeriksaan ejaan
   di Python.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -204,6 +204,6 @@ Eksperimen dengan konfigurasi yang berbeda dan bagikan temuan Anda dengan komuni
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Tingkatkan Akurasi OCR dengan Pemeriksaan Ejaan pada Gambar](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
-- [OCR Post Processing – Dapatkan Pilihan Karakter](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [Cara Menggunakan AspOCR: Praproses Filter OCR Gambar untuk .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Tingkatkan Akurasi OCR dengan Pemeriksaan Ejaan pada Gambar](/ocr/id/net/ocr-optimization/result-correction-with-spell-checking/)
+- [OCR Post Processing – Dapatkan Pilihan Karakter](/ocr/id/net/text-recognition/get-choices-for-recognized-characters/)
+- [Cara Menggunakan AspOCR: Praproses Filter OCR Gambar untuk .NET](/ocr/id/net/ocr-optimization/preprocessing-filters-for-image/)

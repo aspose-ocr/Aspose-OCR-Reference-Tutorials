@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: 快速在 Python 中美化打印 JSON，并学习如何将 JSON 转换为字典或加载 JSON 字符串进行数据操作。一步一步的教程。
-draft: false
 keywords:
 - pretty print json python
 - convert json to dict
@@ -294,6 +294,6 @@ python pretty_json_demo.py
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并探索替代实现方式。
 
-- [如何使用 Aspose OCR 获取图像识别的 JSON 结果](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Cómo usar Aspose OCR para obtener resultados JSON en reconocimiento de imágenes](/ocr/spanish/net/text-recognition/get-result-as-json/)
-- [Wie man Aspose OCR für JSON‑Ergebnisse bei der Bilderkennung verwendet](/ocr/german/net/text-recognition/get-result-as-json/)
+- [如何使用 Aspose OCR 获取图像识别的 JSON 结果](/ocr/zh/net/text-recognition/get-result-as-json/)
+- [Cómo usar Aspose OCR para obtener resultados JSON en reconocimiento de imágenes](/ocr/zh/net/text-recognition/get-result-as-json/)
+- [Wie man Aspose OCR für JSON‑Ergebnisse bei der Bilderkennung verwendet](/ocr/zh/net/text-recognition/get-result-as-json/)

@@ -195,4 +195,4 @@ Chúc lập trình vui vẻ, và tận hưởng sức mạnh bổ sung mà tăng
 
 ---
 
-![hình minh họa cách bật gpu](gpu-ocr-diagram.png "hình minh họa cách bật gpu")
+

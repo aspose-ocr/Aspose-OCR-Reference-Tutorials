@@ -161,7 +161,7 @@ If the output looks garbled, double‑check that the image is clear and that the
 
 Below is a simple diagram that outlines the flow from image file to extracted text.  
 
-![How to use OCR flow diagram – image to text conversion](/images/ocr-flow.png)
+
 
 *Alt text:* *How to use OCR flow diagram showing image to text conversion in C#.*
 

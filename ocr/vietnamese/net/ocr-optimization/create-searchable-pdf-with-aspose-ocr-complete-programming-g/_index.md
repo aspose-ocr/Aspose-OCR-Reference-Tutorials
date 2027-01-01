@@ -49,7 +49,7 @@ Không cần bất kỳ phụ thuộc bên ngoài nào ngoài Aspose OCR, và 
 
 ---
 
-![Mẫu PDF có thể tìm kiếm được tạo bởi Aspose OCR – ví dụ tạo PDF có thể tìm kiếm](images/searchable-pdf-sample.png "ví dụ tạo PDF có thể tìm kiếm")
+
 
 ## Bước 1: Tạo PDF có thể tìm kiếm – Bật GPU & Đặt đường dẫn tài nguyên  
 
@@ -196,6 +196,6 @@ Có câu hỏi hoặc gặp khó khăn? Để lại bình luận, chúc bạn l�
 
 ## Các hướng dẫn liên quan
 
-- [Cách OCR PDF trong .NET với Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Cách trích xuất bảng từ hình ảnh bằng Aspose.OCR cho .NET](/ocr/english/net/text-recognition/recognize-table/)
-- [Cách OCR văn bản hình ảnh với ngôn ngữ sử dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Cách OCR PDF trong .NET với Aspose.OCR](/ocr/vi/net/text-recognition/recognize-pdf/)
+- [Cách trích xuất bảng từ hình ảnh bằng Aspose.OCR cho .NET](/ocr/vi/net/text-recognition/recognize-table/)
+- [Cách OCR văn bản hình ảnh với ngôn ngữ sử dụng Aspose.OCR](/ocr/vi/java/ocr-operations/perform-ocr-language-selection/)

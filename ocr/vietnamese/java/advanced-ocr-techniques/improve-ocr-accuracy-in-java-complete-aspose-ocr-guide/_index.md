@@ -226,7 +226,7 @@ Bạn sẽ thấy văn bản đa ngôn ngữ đã được sửa lỗi được 
 - **Từ điển tùy chỉnh:** Nếu lĩnh vực của bạn sử dụng thuật ngữ chuyên biệt (y tế, pháp lý), cung cấp danh sách từ tùy chỉnh vào `ocrEngine.getSpellCorrector().addUserDictionary(...)`.  
 - **Song song:** `ForkJoinPool` của Java có thể chạy nhiều tác vụ OCR đồng thời, nhưng cần chú ý tới việc sử dụng bộ nhớ vì mỗi engine giữ bộ đệm ảnh.
 
-![Ví dụ cải thiện độ chính xác OCR](/images/ocr-example.png){alt="Ảnh chụp màn hình cải thiện độ chính xác OCR hiển thị văn bản đa ngôn ngữ đã được sửa"}
+
 
 ## Kết luận
 

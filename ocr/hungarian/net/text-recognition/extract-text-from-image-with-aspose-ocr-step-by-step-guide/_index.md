@@ -173,7 +173,7 @@ Ha a kép teljesen üres, az `ocrResult.Text` egy üres karakterlánc lesz – s
 
 ## Vizuális áttekintés
 
-![Extract text from image flow diagram](ocr_flow.png "Extract text from image")
+
 
 A fenti diagram a folyamatot ábrázolja: **OCR motor létrehozása → medián szűrő alkalmazása → kép betöltése az OCR‑hez → OCR felismerés futtatása → szöveg kinyerése**. Gyors referencia, amit felragaszthatsz az asztalodra.
 

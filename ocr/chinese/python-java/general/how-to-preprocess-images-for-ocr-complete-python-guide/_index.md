@@ -76,7 +76,7 @@ url: /zh/python-java/general/how-to-preprocess-images-for-ocr-complete-python-gu
 
 下面我们逐步拆解每一步，解释 **why** 它重要，并展示你需要的完整代码。
 
-![如何为 OCR 预处理图像示例](image.png "如何为 OCR 预处理图像示例")
+
 
 ## 步骤 1：创建 OCR 引擎实例
 
@@ -218,6 +218,6 @@ Die schnelle braune Füchsin springt über den faulen Hund.
 
 以下教程涵盖与本指南技术紧密相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [使用 Aspose.OCR 进行语言选择的 C# 提取图像文本](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [如何在 OCR 图像识别中设置阈值](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [如何 OCR 图像 – 在 OCR 图像识别中对图像执行 OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [使用 Aspose.OCR 进行语言选择的 C# 提取图像文本](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [如何在 OCR 图像识别中设置阈值](/ocr/zh/net/ocr-settings/set-threshold-value/)
+- [如何 OCR 图像 – 在 OCR 图像识别中对图像执行 OCR](/ocr/zh/net/image-and-drawing-recognition/perform-ocr-on-image/)

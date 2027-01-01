@@ -276,6 +276,6 @@ Có câu hỏi về đường dẫn mô hình, tích hợp logger, hoặc tối 
 
 Các hướng dẫn sau đây liên quan chặt chẽ tới các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Hướng Dẫn Aspose OCR – Nhận Dạng Ký Tự Quang Học](/ocr/english/)
-- [Cách OCR Văn Bản Ảnh Với Ngôn Ngữ Sử Dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Trích Xuất Văn Bản Ảnh C# Với Lựa Chọn Ngôn Ngữ Sử Dụng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Hướng Dẫn Aspose OCR – Nhận Dạng Ký Tự Quang Học](/ocr/vi/)
+- [Cách OCR Văn Bản Ảnh Với Ngôn Ngữ Sử Dụng Aspose.OCR](/ocr/vi/java/ocr-operations/perform-ocr-language-selection/)
+- [Trích Xuất Văn Bản Ảnh C# Với Lựa Chọn Ngôn Ngữ Sử Dụng Aspose.OCR](/ocr/vi/net/ocr-configuration/ocr-operation-with-language-selection/)

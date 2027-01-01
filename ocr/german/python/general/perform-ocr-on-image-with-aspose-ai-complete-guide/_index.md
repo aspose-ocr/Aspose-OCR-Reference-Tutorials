@@ -64,7 +64,7 @@ In diesem Tutorial gehen wir die gesamte Pipeline durch: Laden eines Bildes, Aus
 
 Vorkenntnisse mit Aspose sind nicht erforderlich – Sie benötigen lediglich eine funktionierende Python 3‑Umgebung und ein Bild Ihrer Wahl. Lassen Sie uns beginnen.
 
-![Beispiel für OCR auf Bild](image.png "Diagramm, das die OCR-Pipeline zeigt – perform OCR on image")
+
 
 ## Schritt 1 – Initialisieren der OCR‑Engine und Laden Ihres Bildes
 
@@ -235,5 +235,5 @@ Experimentieren Sie gern – tauschen Sie das Bild aus, passen Sie die Post‑Pr
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Aspose OCR für JSON‑Ergebnis in der Bilderkennung verwendet](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Text in Bild mit Aspose OCR für mehrere Sprachen erkennen](/ocr/english/net/ocr-settings/working-with-different-languages/)
+- [Wie man Aspose OCR für JSON‑Ergebnis in der Bilderkennung verwendet](/ocr/de/net/text-recognition/get-result-as-json/)
+- [Text in Bild mit Aspose OCR für mehrere Sprachen erkennen](/ocr/de/net/ocr-settings/working-with-different-languages/)

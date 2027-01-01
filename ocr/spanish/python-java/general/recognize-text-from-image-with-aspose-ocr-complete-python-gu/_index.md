@@ -251,11 +251,11 @@ A partir de aquí podrías:
 
 Las posibilidades son tan amplias como los documentos que necesites digitalizar. ¿Tienes una imagen complicada que se niega a cooperar? Deja un comentario y lo resolveremos juntos. ¡Feliz codificación! 
 
-![ejemplo de reconocimiento de texto de imagen](/images/ocr_example.png "reconocer texto de imagen – salida de Aspose OCR")
+
 
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [reconocer texto de imagen con Aspose OCR para varios idiomas](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Cómo establecer el valor de umbral en el reconocimiento OCR de imágenes](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [reconocer texto de imagen con Aspose OCR para varios idiomas](/ocr/es/net/ocr-settings/working-with-different-languages/)
+- [Cómo establecer el valor de umbral en el reconocimiento OCR de imágenes](/ocr/es/net/ocr-settings/set-threshold-value/)

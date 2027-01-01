@@ -34,7 +34,7 @@ url: /ja/net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-in-c-st
 
 サードパーティのツールは不要です。Aspose.OCR ライブラリと少しの C# 知識があれば始められます。
 
-![画像の傾き補正例](/images/deskew-demo.png "画像の傾き補正 – 元画像 vs 補正後")
+
 
 ---
 

@@ -43,7 +43,7 @@ Semua ini bekerja dengan paket NuGet Aspose.OCR .NET terbaru (v23.11 pada saat
 
 ---
 
-![Contoh cara mengoreksi kemiringan gambar](/images/deskew-example.png "cara mengoreksi kemiringan gambar")
+
 
 *Gambar di atas menunjukkan dokumen yang dipindai sebelum dan sesudah koreksi kemiringan.*
 

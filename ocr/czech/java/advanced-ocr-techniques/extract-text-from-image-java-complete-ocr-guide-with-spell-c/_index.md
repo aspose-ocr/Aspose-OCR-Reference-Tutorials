@@ -105,7 +105,7 @@ Než se pustíme dál, ujistěte se, že máte:
 
 A to je vše. Žádné další frameworky, žádné těžké nativní závislosti.
 
-![Extrahovat text z obrázku Java příklad](extract-text-from-image-java.png "extrahovat text z obrázku java příklad")
+
 
 Podívejte se na ukázkový obrázek: [Extrahovat text z obrázku Java příklad](extract-text-from-image-java.png "extrahovat text z obrázku java příklad")
 

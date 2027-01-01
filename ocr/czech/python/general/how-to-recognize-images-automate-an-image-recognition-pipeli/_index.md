@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Jak rychle rozpoznávat obrázky v Pythonu. Naučte se pipeline pro rozpoznávání
   obrázků, dávkové zpracování a automatizaci rozpoznávání obrázků pomocí AI.
-draft: false
 keywords:
 - how to recognize images
 - image recognition pipeline
@@ -37,7 +37,7 @@ V tomto tutoriálu projdeme kompletním, spustitelným příkladem, který ukazu
 
 > **Předpoklady:** Python 3.8+, základní znalost funkcí a smyček a několik souborů s obrázky (nebo jejich cest), které chcete zpracovat. Pro jádro příkladu nejsou potřeba žádné externí knihovny, ale zmíníme, kde můžete připojit skutečná AI SDK.
 
-![Diagram, jak rozpoznávat obrázky v pipeline pro dávkové zpracování](pipeline.png "Diagram rozpoznávání obrázků")
+
 
 ## Krok 1: Dávkujte své obrázky – Jak efektivně dávkovat obrázky
 

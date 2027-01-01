@@ -109,7 +109,7 @@ class Program
 
 > **Erwartete Ausgabe:** Für jedes `image01.png` finden Sie eine `image01.txt`‑Datei, die die erkannten Zeichen enthält. Die Konsole listet jede Datei auf, sobald sie geschrieben wird.
 
-![Diagramm zum stapelweisen OCR](how-to-batch-ocr-diagram.png "Diagramm, das das stapelweise OCR von PNG‑Bildern mit C# veranschaulicht")
+
 
 ---
 

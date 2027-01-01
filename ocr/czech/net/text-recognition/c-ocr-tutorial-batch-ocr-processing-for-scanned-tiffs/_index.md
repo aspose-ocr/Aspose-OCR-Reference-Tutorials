@@ -39,7 +39,7 @@ Začneme problémem, rovnou přejdeme k úplnému řešení a zakončíme tipy, 
 
 Žádné externí knihovny nejsou potřeba kromě OCR SDK, které již máte, a kód běží na .NET 6+ bez úprav. Připravení? Pojďme na to.
 
-![Diagram of OCR pipeline for batch processing of a multi‑page TIFF](/images/ocr-pipeline.png "c# OCR tutorial diagram")
+
 
 *Image alt text: c# OCR tutorial diagram showing batch OCR processing of a TIFF file.*
 

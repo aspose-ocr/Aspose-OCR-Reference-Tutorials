@@ -228,6 +228,6 @@ Hello, Aspose OCR!
 
 ## What Should You Learn Next?
 
-- [Aspose OCR 튜토리얼 – 광학 문자 인식](/ocr/english/)
-- [Java에서 Aspose.OCR 라이선스 설정 및 확인 방법](/ocr/english/java/ocr-basics/set-license/)
-- [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR 튜토리얼 – 광학 문자 인식](/ocr/ko/)
+- [Java에서 Aspose.OCR 라이선스 설정 및 확인 방법](/ocr/ko/java/ocr-basics/set-license/)
+- [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/ko/java/ocr-operations/perform-ocr-language-selection/)

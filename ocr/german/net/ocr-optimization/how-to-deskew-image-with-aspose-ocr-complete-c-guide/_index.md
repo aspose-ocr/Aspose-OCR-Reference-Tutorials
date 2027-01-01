@@ -204,4 +204,4 @@ Bereit für die nächste Herausforderung? Versuchen Sie, mehrere Bilder zu einer
 
 Haben Sie Fragen zu einem bestimmten Dateityp oder benötigen Hilfe beim Anpassen des `ContrastBoost`‑Werts? Hinterlassen Sie einen Kommentar unten oder besuchen Sie die Aspose‑Foren. Viel Spaß beim Coden, und möge Ihre OCR immer punktgenau sein!  
 
-![Diagram showing original skewed image on the left and the deskewed, cleaned result on the right](deskew-diagram.png "Diagram showing original skewed image and deskewed result – how to deskew image example")
+

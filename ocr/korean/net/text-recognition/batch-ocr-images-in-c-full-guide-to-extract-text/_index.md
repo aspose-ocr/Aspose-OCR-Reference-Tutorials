@@ -158,4 +158,4 @@ A: 정확도는 이미지 품질, 글꼴, 언어에 따라 달라집니다. 최�
 
 코딩 즐겁게 하시고, OCR 배치가 오류 없이 진행되길 바랍니다!  
 
-![Diagram of batch OCR images process](batch-ocr-images-diagram.png "Batch OCR images workflow")
+

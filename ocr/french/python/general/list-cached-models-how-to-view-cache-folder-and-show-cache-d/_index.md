@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: Apprenez à répertorier les modèles en cache et à afficher rapidement
   le répertoire de cache sur votre machine. Comprend les étapes pour visualiser le
   dossier de cache et gérer le stockage local des modèles d'IA.
-draft: false
 keywords:
 - list cached models
 - show cache directory

@@ -189,12 +189,12 @@ public class SpellCorrectDemo {
 
 运行代码，尝试不同的图像，让拼写校正引擎给您惊喜。如有疑问或遇到顽固的图像，欢迎在下方留言——祝编码愉快！  
 
-![Screenshot of OCR output in console – aspose ocr java tutorial](/images/ocr-console-output.png "aspose ocr java tutorial output")
+
 
 ## 接下来您应该学习什么？
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行扩展。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何在 Java 中设置许可证并验证 Aspose.OCR 许可证](/ocr/english/java/ocr-basics/set-license/)
-- [提取文本图像 – 使用 Aspose.OCR for Java 的 OCR 基础](/ocr/english/java/ocr-basics/)
-- [使用 Aspose.OCR 检测区域模式从图像中提取文本（Java）](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [如何在 Java 中设置许可证并验证 Aspose.OCR 许可证](/ocr/zh/java/ocr-basics/set-license/)
+- [提取文本图像 – 使用 Aspose.OCR for Java 的 OCR 基础](/ocr/zh/java/ocr-basics/)
+- [使用 Aspose.OCR 检测区域模式从图像中提取文本（Java）](/ocr/zh/java/ocr-operations/perform-ocr-detect-areas-mode/)

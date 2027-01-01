@@ -90,7 +90,7 @@ GPU가 장착된 머신, Aspose OCR for Java 라이브러리, 그리고 Java 1
 
 > **프로 팁:** 통합 그래픽과 독립 그래픽이 모두 있는 노트북에서는 드라이버 제어판을 통해 JVM이 독립 GPU를 사용하도록 강제하세요; 그렇지 않으면 라이브러리가 조용히 CPU로 전환됩니다.
 
-![GPU 활성화 예시](image.png "GPU 활성화 예시")
+
 [GPU 활성화 예시](image.png "GPU 활성화 예시")
 
 *Alt text: Java 코드 스니펫을 보여주는 GPU 활성화 예시.*

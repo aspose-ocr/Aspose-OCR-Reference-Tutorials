@@ -42,7 +42,7 @@ Bevor wir starten, stellen Sie sicher, dass Sie folgendes haben:
 
 Zusätzliche Konfiguration ist nicht nötig; die Bibliothek liefert alle erforderlichen OCR‑Modelle mit.
 
-![Belegbild für OCR‑Verarbeitung – how to run OCR](receipt.png)
+
 
 > *Alt‑Text: Belegbild für OCR‑Verarbeitung – how to run OCR*
 

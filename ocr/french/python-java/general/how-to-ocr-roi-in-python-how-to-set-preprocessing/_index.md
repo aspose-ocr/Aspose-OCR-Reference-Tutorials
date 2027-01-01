@@ -45,7 +45,7 @@ Si vous avez déjà tout cela, super — passons directement au code.
 
 ---
 
-![Diagramme comment faire de l'OCR sur une ROI](ocr-roi.png "Exemple de comment faire de l'OCR sur une ROI")
+
 
 *Texte alternatif : diagramme montrant les boîtes de ROI sur une image de facture*
 

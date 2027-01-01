@@ -65,7 +65,7 @@ Ebben az útmutatóban egy teljes, azonnal futtatható példán keresztül vezet
 
 Ennyi. Ha megvannak ezek a részek, azonnal elkezdhetünk kódolni.
 
-![aspose OCR használati példa](ocr-example.png "Ábra arról, hogyan használjuk az aspose OCR-t PNG fájlok feldolgozásához")
+
 
 ## 1. lépés: Projekt beállítása és az Aspose.OCR telepítése
 
@@ -279,6 +279,6 @@ Van kérdésed vagy elakadtál? Hagyj megjegyzést alább, és jó kódolást!
 
 ## Kapcsolódó oktatóanyagok
 
-- [Képszöveg kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Szöveg kinyerése képekből OCR művelettel mappákon](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Szöveg kinyerése képből – OCR optimalizálás Aspose.OCR-rel .NET‑hez](/ocr/english/net/ocr-optimization/)
+- [Képszöveg kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Szöveg kinyerése képekből OCR művelettel mappákon](/ocr/hu/net/ocr-configuration/ocr-operation-with-folder/)
+- [Szöveg kinyerése képből – OCR optimalizálás Aspose.OCR-rel .NET‑hez](/ocr/hu/net/ocr-optimization/)

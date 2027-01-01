@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Lägg till en stavningskontroll i din AI-pipeline och lär dig hur du ställer
   in en efterprocessor, lägger till efterbehandling och tillämpar stavningskontroll
   i Python.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -204,6 +204,6 @@ Experimentera med olika konfigurationer och dela dina resultat med communityn. L
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Förbättra OCR‑noggrannhet med stavningskontroll i bilder](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
-- [OCR‑post‑processing – Hämta teckenval](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [Hur du använder AspOCR: Förprocessa bild‑OCR‑filter för .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Förbättra OCR‑noggrannhet med stavningskontroll i bilder](/ocr/sv/net/ocr-optimization/result-correction-with-spell-checking/)
+- [OCR‑post‑processing – Hämta teckenval](/ocr/sv/net/text-recognition/get-choices-for-recognized-characters/)
+- [Hur du använder AspOCR: Förprocessa bild‑OCR‑filter för .NET](/ocr/sv/net/ocr-optimization/preprocessing-filters-for-image/)

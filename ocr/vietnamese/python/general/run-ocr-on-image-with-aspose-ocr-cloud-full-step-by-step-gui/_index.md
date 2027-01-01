@@ -157,7 +157,7 @@ Chú ý cách LLM đã:
 
 ## 🎨 Tổng quan trực quan (Quy trình chạy OCR trên ảnh)
 
-![Quy trình chạy OCR trên hình ảnh](run_ocr_on_image_workflow.png "Sơ đồ mô tả quy trình chạy OCR trên hình ảnh từ tải mô hình đến kết quả đã làm sạch")
+
 
 Sơ đồ trên tóm tắt toàn bộ pipeline: **tải mô hình Hugging Face → cấu hình LLM → khởi tạo AI → OCR engine → AI post‑processor → làm sạch văn bản OCR**.
 

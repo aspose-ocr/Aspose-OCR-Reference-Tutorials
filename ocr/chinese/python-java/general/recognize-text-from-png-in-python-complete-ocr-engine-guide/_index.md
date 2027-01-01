@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: 使用Python识别PNG中的文本：创建OCR引擎的逐步指南，在技术文档上运行OCR并从技术文档图像中提取文本。
-draft: false
 keywords:
 - recognize text from png
 - ocr image to text python
@@ -151,7 +151,7 @@ Total: $1,299.00
 ```
 
 > **图片示例**  
-> ![recognize text from png output](images/ocr_result.png)  
+>   
 > *Alt text:* *recognize text from png – sample OCR result displayed in console.*
 
 该截图展示了在自定义词典的帮助下，产品代码保持完整的干净提取效果。
@@ -214,5 +214,5 @@ engine.language = ocr.Language.German
 
 以下教程涵盖了与本指南紧密相关的主题，帮助你在掌握本篇技术后进一步扩展能力。每篇资源都提供完整可运行的代码示例，并配有逐步解释，帮助你熟练使用更多 API 功能并探索在项目中的替代实现方式。
 
-- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/zh/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Convert Image to Text – Perform OCR on Image from URL](/ocr/zh/net/ocr-optimization/perform-ocr-on-image-from-url/)

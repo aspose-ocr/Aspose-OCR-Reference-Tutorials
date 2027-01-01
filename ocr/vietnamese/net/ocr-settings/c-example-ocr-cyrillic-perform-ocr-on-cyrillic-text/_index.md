@@ -193,6 +193,6 @@ Thử nghiệm với các chất lượng hình ảnh và gói ngôn ngữ khác
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách thực hiện OCR trong C# – Nhận dạng văn bản Cyrillic với Aspose](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
-- [đọc văn bản từ png – trích xuất văn bản Cyrillic với Aspose OCR](/ocr/english/net/ocr-configuration/read-text-from-png-extract-cyrillic-text-with-aspose-ocr/)
-- [Trích xuất văn bản từ hình ảnh trong C# – Ví dụ đầy đủ Aspose OCR](/ocr/english/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-example/)
+- [Cách thực hiện OCR trong C# – Nhận dạng văn bản Cyrillic với Aspose](/ocr/vi/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
+- [đọc văn bản từ png – trích xuất văn bản Cyrillic với Aspose OCR](/ocr/vi/net/ocr-configuration/read-text-from-png-extract-cyrillic-text-with-aspose-ocr/)
+- [Trích xuất văn bản từ hình ảnh trong C# – Ví dụ đầy đủ Aspose OCR](/ocr/vi/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-example/)

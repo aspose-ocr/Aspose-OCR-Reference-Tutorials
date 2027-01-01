@@ -229,4 +229,4 @@ Pronto para o próximo passo? Experimente:
 
 Sinta‑se à vontade para deixar um comentário se encontrar algum problema, e feliz codificação!
 
-![Diagrama mostrando como definir o dispositivo GPU para processamento de OCR](set-gpu-device.png "set GPU device")
+

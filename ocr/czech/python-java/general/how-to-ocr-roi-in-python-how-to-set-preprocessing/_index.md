@@ -41,7 +41,7 @@ Na konci tohoto průvodce budete mít připravený skript, který vytáhne konkr
 
 Pokud už to máte, skvělé — přejděme rovnou k óde.
 
-![How to OCR ROI diagram](ocr-roi.png "How to OCR ROI example")
+
 
 *Alt text: diagram ukazující OCR ROI s boxy ROI na obrázku faktury*
 

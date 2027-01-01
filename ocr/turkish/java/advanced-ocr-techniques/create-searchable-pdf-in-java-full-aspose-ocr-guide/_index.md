@@ -257,6 +257,6 @@ Deneyimlerinizi paylaşmaktan veya yorumlarda takip soruları sormaktan çekinme
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım‑adım açıklamalar içeren eksiksiz çalışan kod örnekleri sunar.
 
-- [PDF Metni Tanıma – Aspose.OCR for Java ile OCR İşlemleri](/ocr/english/java/ocr-operations/)
-- [Aspose.OCR for Java'da PDF Belgelerini OCR ile Tanıma](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [Aspose.OCR for Java'da PDF Belgelerinin OCR Tanıması (İspanyolca)](/ocr/spanish/java/ocr-operations/recognize-pdf/)
+- [PDF Metni Tanıma – Aspose.OCR for Java ile OCR İşlemleri](/ocr/tr/java/ocr-operations/)
+- [Aspose.OCR for Java'da PDF Belgelerini OCR ile Tanıma](/ocr/tr/java/ocr-operations/recognize-pdf/)
+- [Aspose.OCR for Java'da PDF Belgelerinin OCR Tanıması (İspanyolca)](/ocr/tr/java/ocr-operations/recognize-pdf/)

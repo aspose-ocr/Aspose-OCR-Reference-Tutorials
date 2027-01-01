@@ -175,4 +175,4 @@ Total elapsed time: 842 ms
 
 对 **Aspose OCR 异步** 有疑问或需要针对特定场景的代码调优？欢迎在下方留言，祝编码愉快！
 
-![异步 OCR 完成并显示文本长度的控制台输出截图](/images/async-ocr-output.png "异步 OCR 控制台结果")
+

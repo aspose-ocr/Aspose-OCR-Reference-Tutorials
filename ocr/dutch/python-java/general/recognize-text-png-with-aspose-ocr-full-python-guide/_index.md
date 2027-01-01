@@ -171,7 +171,7 @@ Batchverwerking is een veelvoorkomend scenario in de praktijk wanneer je **extra
 
 Hieronder staat een klein screenshot van de console‑output. De alt‑tekst bevat het primaire zoekwoord, wat voldoet aan de SEO‑vereiste.
 
-![recognize text png example](path/to/console_screenshot.png "Console output after running the OCR script – recognize text png")
+
 
 ---
 

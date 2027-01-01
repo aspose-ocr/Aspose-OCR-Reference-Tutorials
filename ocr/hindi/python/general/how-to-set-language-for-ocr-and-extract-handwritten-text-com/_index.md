@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: OCR इंजन में भाषा कैसे सेट करें और छवियों से हस्तलेखित पाठ निकालें –
   इमेज को टेक्स्ट में बदलने के लिए चरण‑दर‑चरण ट्यूटोरियल।
-draft: false
 keywords:
 - how to set language
 - extract handwritten text
@@ -60,7 +60,7 @@ ocr_engine.recognize_handwritten = True
 
 > **प्रो टिप:** यदि आप कई भाषाओं में दस्तावेज़ प्रोसेस कर रहे हैं, तो प्रत्येक भाषा के लिए अलग इंजन इंस्टैंसिएट करें या प्रत्येक कॉल से पहले डायनामिक रूप से `ocr_engine.language` बदलें। इससे अनावश्यक कैरेक्टर सेट लोड करने का ओवरहेड बचता है।
 
-![Screenshot of OCR engine configuration showing how to set language](/images/ocr-set-language.png "How to set language on OCR engine")
+
 
 *Image alt text: “OCR इंजन कॉन्फ़िगरेशन स्क्रीन पर भाषा कैसे सेट करें।”*
 

@@ -46,7 +46,7 @@ dotnet add package Aspose.OCR
 
 ---
 
-![Exempel på hur man räta upp bild](/images/deskew-example.png "hur man räta upp bild")
+
 
 *Alt text: hur man räta upp bild – före och efter bearbetning*
 

@@ -43,7 +43,7 @@ Eğer bunlara sahipseniz, harika—kod kısmına doğrudan geçelim.
 
 ---
 
-![ROI’yi OCR’lama diyagramı](ocr-roi.png "ROI’yi OCR’lama örneği")
+
 
 *Alt metin: bir fatura görüntüsü üzerindeki ROI kutularını gösteren ROI’yi OCR’lama diyagramı*
 

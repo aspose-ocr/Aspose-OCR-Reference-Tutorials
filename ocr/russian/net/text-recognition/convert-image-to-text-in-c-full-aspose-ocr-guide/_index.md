@@ -133,7 +133,7 @@ This is a sample image containing text.
 
 Этот вывод доказывает, что мы успешно **преобразовали изображение в текст**. Консоль теперь отображает точные символы, обнаруженные OCR‑движком, позволяя дальше обрабатывать, сохранять или анализировать их.
 
-![Convert image to text console output](convert-image-to-text.png){alt="Вывод консоли преобразования изображения в текст, показывающий распознанный текст из образца изображения"}
+
 
 ## Обработка распространённых граничных случаев
 
@@ -252,6 +252,6 @@ class CompleteImageToText
 
 ## Что следует изучить дальше?
 
-- [Как извлечь текст из изображения с помощью Aspose.OCR для .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Извлечение текста из изображения C# с выбором языка с использованием Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Как выполнить извлечение текста из изображения из потока с помощью Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Как извлечь текст из изображения с помощью Aspose.OCR для .NET](/ocr/ru/net/text-recognition/get-recognition-result/)
+- [Извлечение текста из изображения C# с выбором языка с использованием Aspose.OCR](/ocr/ru/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Как выполнить извлечение текста из изображения из потока с помощью Aspose OCR](/ocr/ru/net/image-and-drawing-recognition/recognize-image-from-stream/)

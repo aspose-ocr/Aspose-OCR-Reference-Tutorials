@@ -216,6 +216,6 @@ OCR SDK GPU मेमोरी, फ़ाइल हैंडल, या थ्�
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [Python में Aspose AI के साथ कस्टम OCR पोस्ट‑प्रोसेसर बनाएं](/ocr/english/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/)
-- [कस्टम OCR पोस्ट प्रोसेसर के साथ OCR टेक्स्ट साफ़ करें – पूर्ण Python गाइड](/ocr/english/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/)
-- [Aspose AI पोस्ट‑प्रोसेसर के साथ OCR सटीकता कैसे सुधारें](/ocr/english/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/)
+- [Python में Aspose AI के साथ कस्टम OCR पोस्ट‑प्रोसेसर बनाएं](/ocr/hi/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/)
+- कस्टम OCR पोस्ट प्रोसेसर के साथ OCR टेक्स्ट साफ़ करें – पूर्ण Python गाइड
+- [Aspose AI पोस्ट‑प्रोसेसर के साथ OCR सटीकता कैसे सुधारें](/ocr/hi/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/)

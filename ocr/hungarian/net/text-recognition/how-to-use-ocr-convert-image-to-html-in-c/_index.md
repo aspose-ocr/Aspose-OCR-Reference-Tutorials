@@ -38,7 +38,7 @@ Ebben az útmutatóban végigvezetünk a teljes folyamaton: a JPEG betöltését
 
 Ha később **szöveget szeretnél kinyerni képből** más formátumokhoz is, ugyanaz a minta alkalmazható – csak cseréld ki a fájl útvonalát, és esetleg finomítsd a kimeneti formátumot.
 
-![Diagram illustrating how to use OCR to convert image to HTML](/images/ocr-process.png){alt="Diagram, amely bemutatja, hogyan használjunk OCR-t a kép HTML-re konvertálásához"}
+
 
 ## 1. lépés: A projekt beállítása és az OCR könyvtár hozzáadása
 

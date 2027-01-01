@@ -58,7 +58,7 @@ url: /zh/java/advanced-ocr-techniques/how-to-get-ocr-in-java-complete-guide-to-e
 
 先决条件非常少：已安装 Java 8+，以及兼容 Maven 的 IDE（IntelliJ、Eclipse 或 VS Code），还有一张包含手写字符的示例图片。如果缺少任何一个，只需从 Oracle 下载 JDK，并从手机获取图片——毫无问题。
 
-![展示 OCR 工作流的图示，显示如何从图像获取 OCR 原始文本](/images/ocr-workflow.png){: .center alt="获取 OCR 原始文本工作流"}
+
 
 ---
 
@@ -271,6 +271,6 @@ mvn compile exec:java -Dexec.mainClass=SpellCorrectDemo
 
 ## 相关教程
 
-- [使用 Aspose.OCR 按语言 OCR 图像文本](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [使用 Aspose.OCR 检测区域模式从图像提取文本（Java）](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [使用 Aspose OCR 识别文本图像 – 完整 Java OCR 教程](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [使用 Aspose.OCR 按语言 OCR 图像文本](/ocr/zh/java/ocr-operations/perform-ocr-language-selection/)
+- [使用 Aspose.OCR 检测区域模式从图像提取文本（Java）](/ocr/zh/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [使用 Aspose OCR 识别文本图像 – 完整 Java OCR 教程](/ocr/zh/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

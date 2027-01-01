@@ -210,7 +210,7 @@ GPU used: true
 
 ## ビジュアル概要
 
-![GPU を有効にする方法](gpu-ocr-diagram.png "画像ロードから GPU 加速 OCR へのフローを示す図")
+
 
 [GPU を有効にする方法](gpu-ocr-diagram.png "画像ロードから GPU 加速 OCR へのフローを示す図")
 

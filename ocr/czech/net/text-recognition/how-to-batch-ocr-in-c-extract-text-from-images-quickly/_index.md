@@ -37,7 +37,7 @@ V tomto tutoriálu projdeme kompletním, připraveným k spuštění příklade
 
 Žádné externí služby, žádné skryté konfigurační soubory — jen čistý C# kód, který můžete dnes zkompilovat a spustit.
 
-![Diagram ilustrující tok hromadného OCR zpracování](/images/how-to-batch-ocr-flow.png "diagram toku hromadného OCR")
+
 
 ## Krok 1: Nainstalujte Aspose.OCR a nastavte projekt
 

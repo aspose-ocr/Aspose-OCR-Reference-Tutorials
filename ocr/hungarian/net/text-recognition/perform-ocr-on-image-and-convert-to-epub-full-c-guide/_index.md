@@ -50,7 +50,7 @@ Ebben az útmutatóban végigvezetünk a teljes folyamaton: **kép betöltése O
 
 Ha már megvannak ezek, készíts egy csésze kávét, és vágjunk bele.
 
-![Munkafolyamat diagram, amely bemutatja az OCR végrehajtását képen, a szöveg kinyerését és egy EPUB fájl generálását](perform-ocr-on-image-workflow.png "OCR végrehajtása képen munkafolyamat")
+
 
 ## 1. lépés: Kép betöltése OCR‑hez
 

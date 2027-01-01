@@ -171,6 +171,6 @@ public class Downloader {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [كيفية تعيين ترخيص Aspose OCR والتحقق منه في جافا](/ocr/english/java/ocr-basics/set-license/)
-- [كيفية قراءة النص من صورة في جافا باستخدام Aspose OCR – دليل كامل](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
-- [كيفية تمكين OCR في جافا – دليل خطوة بخطوة](/ocr/english/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/)
+- [كيفية تعيين ترخيص Aspose OCR والتحقق منه في جافا](/ocr/ar/java/ocr-basics/set-license/)
+- [كيفية قراءة النص من صورة في جافا باستخدام Aspose OCR – دليل كامل](/ocr/ar/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
+- [كيفية تمكين OCR في جافا – دليل خطوة بخطوة](/ocr/ar/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/)

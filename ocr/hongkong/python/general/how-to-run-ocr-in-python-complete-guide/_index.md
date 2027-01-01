@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: 逐步執行 OCR，並透過純文字 OCR 技術提升 OCR 準確度。學習快速工作流程，實現可靠的文字提取。
-draft: false
 keywords:
 - how to run OCR
 - improve OCR accuracy
@@ -281,6 +281,6 @@ Total $60.50
 
 以下教學與本指南主題密切相關，提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能並探索其他實作方式。
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
-- [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/zh-hant/java/ocr-operations/perform-ocr-language-selection/)
+- [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/zh-hant/java/advanced-ocr-techniques/)
+- [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/zh-hant/net/text-recognition/ocr-detect-areas-mode/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Chuyển đổi hình ảnh thành bảng bằng Python sử dụng OCR và AI. Tìm hiểu
   cách trích xuất bảng từ hình ảnh, cải thiện độ chính xác của OCR và nhận kết quả
   có cấu trúc nhanh chóng.
-draft: false
 keywords:
 - convert image to table
 - extract table from image

@@ -143,7 +143,7 @@ If the output looks garbled, double‑check that your custom dictionary and spec
 
 ## Visual Overview
 
-![how to run OCR diagram](ocr-workflow.png){alt="how to run OCR diagram"}
+
 
 The diagram above illustrates the flow from loading an image to getting clean text, highlighting where you can inject custom dictionaries and character sets.
 

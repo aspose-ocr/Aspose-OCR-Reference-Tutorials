@@ -205,7 +205,7 @@ Mentsd el a fájlt, futtasd a `dotnet run` parancsot, és figyeld, ahogy a konzo
 
 ## Vizuális összefoglaló
 
-![hogyan használjuk az OCR-t C# konzol kimenetben, amely az extrahált orosz szöveget mutatja](ocr_console_output.png "hogyan használjuk az OCR-t C# – minta kimenet")
+
 
 *A fenti kép illusztrálja a konzolablakot a program befejezése után, megerősítve, hogy sikeresen **PNG‑ből olvastunk szöveget** és **képet konvertáltunk szöveggé**.*
 

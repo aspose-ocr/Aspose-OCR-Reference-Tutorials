@@ -39,7 +39,7 @@ Kütüphanenin kurulumu, dağınık el yazısı scriptleri için güven skorlar�
 
 Bu öğelere sahipseniz, başlayalım.
 
-![El yazısını tanıma örneği](/images/handwritten-sample.jpg "El yazısını tanıma örneği")
+
 
 *(Alt text: “el yazısını tanıma örneği, taranmış bir el yazısı notunu gösteriyor”)*
 

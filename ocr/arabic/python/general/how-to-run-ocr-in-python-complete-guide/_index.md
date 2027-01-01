@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: كيفية تنفيذ OCR خطوة بخطوة وتحسين دقة OCR باستخدام تقنيات OCR للنص العادي.
   تعلّم سير عمل سريع لاستخراج النص بشكل موثوق.
-draft: false
 keywords:
 - how to run OCR
 - improve OCR accuracy
@@ -283,6 +283,6 @@ Total $60.50
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك الخاصة.
 
-- [كيفية استخراج نص الصورة باستخدام اللغة مع Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [كيفية استخدام OCR - تقنيات متقدمة مع Aspose.OCR للـ Java](/ocr/english/java/advanced-ocr-techniques/)
-- [تحسين دقة OCR – وضع اكتشاف المناطق في OCR](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)
+- [كيفية استخراج نص الصورة باستخدام اللغة مع Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-language-selection/)
+- [كيفية استخدام OCR - تقنيات متقدمة مع Aspose.OCR للـ Java](/ocr/ar/java/advanced-ocr-techniques/)
+- [تحسين دقة OCR – وضع اكتشاف المناطق في OCR](/ocr/ar/net/text-recognition/ocr-detect-areas-mode/)

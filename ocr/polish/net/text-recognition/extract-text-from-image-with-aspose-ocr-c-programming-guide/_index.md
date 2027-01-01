@@ -186,4 +186,4 @@ Właśnie pokazaliśmy, jak **wyodrębnić tekst z obrazu** przy użyciu Aspose�
 
 Wypróbuj go na własnych zrzutach ekranu, wymień pakiet językowy na arabski lub chiński i zobacz, jak ten sam schemat działa na całym świecie. Szczęśliwego kodowania i niech wyniki OCR zawsze będą krystalicznie czyste! 
 
-![Extract text from image example](extract-text-from-image.png "Extract text from image example")
+

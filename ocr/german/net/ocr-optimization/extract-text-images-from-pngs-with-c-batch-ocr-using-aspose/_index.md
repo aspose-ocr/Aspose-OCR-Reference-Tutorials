@@ -199,7 +199,7 @@ Speichern Sie die Datei als `BatchExample.cs`, führen Sie `dotnet run` aus und 
 
 ## Visuelle Zusammenfassung
 
-![extract text images example](images/ocr-batch.png){alt="Beispiel für das Extrahieren von Text aus Bildern"}
+
 
 Das Diagramm zeigt den Ablauf: **PNG‑Dateien → ImageStream‑Sammlung → OcrEngine (maximale Parallelität) → OCR‑Ergebnisse → Konsole / nachgelagerte Speicherung**.
 

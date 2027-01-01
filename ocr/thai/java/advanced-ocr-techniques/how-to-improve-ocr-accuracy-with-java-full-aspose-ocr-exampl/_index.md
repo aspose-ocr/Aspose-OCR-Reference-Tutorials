@@ -280,6 +280,6 @@ Aspose OCR จะเปลี่ยนภาพสีเป็นระดับ
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบต่าง ๆ ในโปรเจกต์ของคุณ
 
-- [วิธีตั้งค่าใบอนุญาตและตรวจสอบใบอนุญาต Aspose.OCR ใน Java](/ocr/english/java/ocr-basics/set-license/)
-- [ดึงข้อความจากภาพ Java ด้วย Aspose.OCR โหมดตรวจจับพื้นที่](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [วิธีคำนวณมุมเอียงใน Java ด้วย Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
+- [วิธีตั้งค่าใบอนุญาตและตรวจสอบใบอนุญาต Aspose.OCR ใน Java](/ocr/th/java/ocr-basics/set-license/)
+- [ดึงข้อความจากภาพ Java ด้วย Aspose.OCR โหมดตรวจจับพื้นที่](/ocr/th/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [วิธีคำนวณมุมเอียงใน Java ด้วย Aspose.OCR](/ocr/th/java/ocr-basics/calculate-skew-angle/)

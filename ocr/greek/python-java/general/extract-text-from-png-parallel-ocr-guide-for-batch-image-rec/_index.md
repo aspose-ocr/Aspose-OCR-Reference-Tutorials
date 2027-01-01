@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Εξαγωγή κειμένου από PNG χρησιμοποιώντας Python και Aspose OCR. Μάθετε
   πώς να φορτώνετε εικόνα για OCR, να εκτελείτε OCR σε πολλαπλά αρχεία και να επιτυγχάνετε
   μαζική OCR εικόνων με παράλληλη αναγνώριση εικόνας.
-draft: false
 keywords:
 - extract text from png
 - ocr multiple files

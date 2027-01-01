@@ -122,7 +122,7 @@ Hello World
 
 Se a imagem estiver borrada, você notará que o texto bruto contém caracteres estranhos, enquanto a linha corrigida costuma ler de forma mais natural.
 
-![Diagram showing the flow to recognize text from image using Aspose OCR](/images/ocr-flow.png "recognize text from image workflow")
+
 
 *Observe que o texto alternativo inclui a palavra‑chave principal, ajudando tanto rastreadores de busca quanto leitores de tela.*
 

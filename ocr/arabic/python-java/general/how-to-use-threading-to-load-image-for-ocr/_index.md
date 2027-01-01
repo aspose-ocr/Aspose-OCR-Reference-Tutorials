@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: كيفية استخدام الخيوط لتحميل الصورة للتعرف الضوئي على الأحرف (OCR) في
   بايثون. تعلّم معالجة OCR غير المتزامنة باستخدام ردود النداء، الخيوط الخلفية، وتحميل
   الصور في بضع خطوات فقط.
-draft: false
 keywords:
 - how to use threading
 - load image for OCR

@@ -137,7 +137,7 @@ url: /ar/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java
 
 ---
 
-![مثال على اكتشاف لغة الصورة](detect-language-image.png "مثال على اكتشاف لغة الصورة")
+
 [مثال على اكتشاف لغة الصورة](detect-language-image.png "مثال على اكتشاف لغة الصورة")
 
 **آخر تحديث:** 2026-12-29  

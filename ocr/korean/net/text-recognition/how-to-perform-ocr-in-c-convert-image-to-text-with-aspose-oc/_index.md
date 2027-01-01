@@ -223,10 +223,10 @@ This is a sample image for OCR testing.
 
 문제가 발생하거나 좋은 팁을 발견하면 언제든 댓글을 남겨 주세요—행복한 코딩 되세요!
 
-![OCR 수행 예시](/images/ocr-example.png "C#에서 OCR 수행 방법 – 시각적 개요")
+
 
 ## 관련 튜토리얼
 
-- [Aspose.OCR을 사용한 언어 선택이 가능한 C# 이미지 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [이미지를 텍스트로 변환 – URL에서 이미지에 OCR 수행](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [이미지 OCR 방법 – OCR 이미지 인식에서 이미지에 OCR 수행](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Aspose.OCR을 사용한 언어 선택이 가능한 C# 이미지 텍스트 추출](/ocr/ko/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [이미지를 텍스트로 변환 – URL에서 이미지에 OCR 수행](/ocr/ko/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [이미지 OCR 방법 – OCR 이미지 인식에서 이미지에 OCR 수행](/ocr/ko/net/image-and-drawing-recognition/perform-ocr-on-image/)

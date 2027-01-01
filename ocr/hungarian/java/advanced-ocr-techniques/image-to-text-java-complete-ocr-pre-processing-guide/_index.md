@@ -168,7 +168,7 @@ Ezek a finomhangolások a **java ocr example**-t elég sokoldalúvá teszik töb
 
 Az alábbi egyszerű diagram mutatja a **image to text java** feldolgozás folyamatát.  
 
-![Diagram a image to text java munkafolyamatról – kép betöltése, előfeldolgozás (deskew, binarizáció), OCR, szöveg kimenet](image-to-text-java-workflow.png)
+
 
 *(Az alt szöveg tartalmazza a fő kulcsszót, ezzel teljesítve az SEO követelményt.)*
 

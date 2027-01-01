@@ -199,4 +199,4 @@ Aspose.OCR 能直接處理 PDF，但需要先使用 Aspose.PDF 將頁面轉為�
 
 ---  
 
-![Screenshot of console output showing recognized Chinese text](/images/recognize-chinese-text-console.png "recognize chinese text console output")
+

@@ -232,6 +232,6 @@ else
 
 ## अगला आप क्या सीखें?
 
-- [OCR इमेज रिकग्निशन में स्ट्रीम से इमेज को पहचानने के लिए Aspose का उपयोग कैसे करें](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [इमेज रिकग्निशन में JSON परिणाम के लिए Aspose OCR का उपयोग कैसे करें](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Aspose.OCR का उपयोग करके भाषा चयन के साथ इमेज टेक्स्ट निकालें C# में](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [OCR इमेज रिकग्निशन में स्ट्रीम से इमेज को पहचानने के लिए Aspose का उपयोग कैसे करें](/ocr/hi/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [इमेज रिकग्निशन में JSON परिणाम के लिए Aspose OCR का उपयोग कैसे करें](/ocr/hi/net/text-recognition/get-result-as-json/)
+- [Aspose.OCR का उपयोग करके भाषा चयन के साथ इमेज टेक्स्ट निकालें C# में](/ocr/hi/net/ocr-configuration/ocr-operation-with-language-selection/)

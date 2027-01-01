@@ -44,7 +44,7 @@ pip install aocr
 
 Αυτό είναι όλο. Χωρίς βαριές πλατφόρμες, χωρίς εξωτερικές υπηρεσίες, μόνο καθαρό Python.
 
-![Αποτέλεσμα OCR υψηλής εμπιστοσύνης – πώς να εξάγετε OCR από απόδειξη](/images/ocr-high-confidence.png)
+
 
 *Κείμενο alt εικόνας: how to extract ocr from a receipt using Python OCR*
 

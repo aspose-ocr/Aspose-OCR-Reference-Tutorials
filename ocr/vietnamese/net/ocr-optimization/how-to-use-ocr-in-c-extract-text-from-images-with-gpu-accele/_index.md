@@ -43,7 +43,7 @@ Chúng tôi cũng sẽ lồng ghép các chủ đề phụ mà bạn có thể �
 
 ---
 
-![how to use OCR illustration with GPU acceleration](ocr-gpu.png "ví dụ cách sử dụng OCR thể hiện việc sử dụng GPU")
+
 
 *Văn bản thay thế hình ảnh: minh họa cách sử dụng OCR với tăng tốc GPU*
 

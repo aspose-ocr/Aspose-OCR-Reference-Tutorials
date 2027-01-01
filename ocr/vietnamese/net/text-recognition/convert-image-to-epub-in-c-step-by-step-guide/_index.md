@@ -40,7 +40,7 @@ Chúng tôi sẽ đi qua từng bước—từ việc tải ảnh lên, chạy *
 
 Mẹo nhanh: Cả hai thư viện Aspose đều yêu cầu giấy phép để sử dụng trong môi trường sản xuất, nhưng chúng đi kèm với bản dùng thử miễn phí 30 ngày, rất phù hợp để học tập.
 
-![sơ đồ quy trình chuyển đổi hình ảnh sang epub](image.png "sơ đồ quy trình chuyển đổi hình ảnh sang epub")
+
 
 ## Bước 1 – Chuyển Đổi Hình Ảnh Sang ePub: Tải và OCR JPG
 

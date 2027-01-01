@@ -40,7 +40,7 @@ Jeśli interesuje Cię **wyodrębnianie tekstu z obrazu** w innych formatach, te
 
 ---
 
-![Diagram ilustrujący, jak używać OCR do konwertowania obrazu na HTML](/images/ocr-process.png){alt="Diagram ilustrujący, jak używać OCR do konwertowania obrazu na HTML"}
+
 
 ## Krok 1: Konfiguracja projektu i dodanie biblioteki OCR
 

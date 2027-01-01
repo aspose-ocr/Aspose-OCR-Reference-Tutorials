@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-01-12
 description: 如何在 Python 中快速批量 OCR 图像并从 JPEG 文件提取文本。通过完整可运行的示例学习逐步批处理。
-draft: false
 keywords:
 - how to batch OCR images
 - extract text from JPEG files

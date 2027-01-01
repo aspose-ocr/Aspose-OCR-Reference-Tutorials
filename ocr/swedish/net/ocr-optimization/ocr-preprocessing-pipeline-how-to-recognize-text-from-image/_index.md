@@ -216,4 +216,4 @@ Lycka till med kodandet, och må dina OCR‑resultat alltid vara korrekta! 🚀
 
 ---
 
-![Diagram of an ocr preprocessing pipeline showing steps: load image → smart deskew → noise reduction → OCR → output text](ocr-preprocessing-pipeline.png "ocr preprocessing pipeline diagram")
+

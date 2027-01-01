@@ -227,12 +227,12 @@ Bạn có thể tự do tinh chỉnh các cờ tiền xử lý, thay thế nhà 
 
 Có ảnh khó khăn vẫn không hợp? Hãy để lại bình luận bên dưới, chúng tôi sẽ cùng bạn khắc phục. Chúc lập trình vui!  
 
-![ví dụ nhận dạng văn bản viết tay](/images/recognize-handwritten-text.png "Ảnh chụp màn hình hiển thị engine OCR nhận dạng văn bản viết tay")
+
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có ví dụ mã hoàn chỉnh kèm giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Trích xuất Văn bản từ Ảnh – Nhận dạng Dòng với Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-- [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Cách Trích xuất Văn bản từ Ảnh bằng cách Chuẩn bị Các Hình Chữ Nhật trong OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Trích xuất Văn bản từ Ảnh – Nhận dạng Dòng với Aspose.OCR](/ocr/vi/net/image-and-drawing-recognition/recognize-line/)
+- [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/vi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Cách Trích xuất Văn bản từ Ảnh bằng cách Chuẩn bị Các Hình Chữ Nhật trong OCR](/ocr/vi/net/ocr-optimization/prepare-rectangles/)

@@ -73,7 +73,7 @@ url: /th/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-and-extract-text
 - ไฟล์ TIFF หลายหน้าตัวอย่าง (เช่น `sample_large.tif`).  
 - ไม่มี Maven? เพียงวางไฟล์ JAR ลงใน classpath ของคุณ.
 
-![วิธีเปิดใช้งาน GPU tutorial](gpu-ocr.png)
+
 
 [วิธีเปิดใช้งาน GPU tutorial](gpu-ocr.png)
 

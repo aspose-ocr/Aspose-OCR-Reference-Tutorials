@@ -229,5 +229,5 @@ Total Amount: $1,250.00
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как распознать текст с изображения python с помощью Aspose OCR](/ocr/english/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/)
-- [Бесплатные AI‑ресурсы: Как извлечь текст из изображения с помощью OCR‑движка](/ocr/english/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/)
+- [Как распознать текст с изображения python с помощью Aspose OCR](/ocr/ru/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/)
+- Бесплатные AI‑ресурсы: Как извлечь текст из изображения с помощью OCR‑движка

@@ -39,7 +39,7 @@ Vous avez déjà essayé d’exécuter une tâche d’OCR pour ne voir qu’une 
 
 Aucune bibliothèque tierce supplémentaire n’est requise ; tout se trouve dans le package Aspose.
 
-![Illustration de la configuration de licence](image.png "Comment définir la licence")
+
 
 ## Étape 1 : Installer le package NuGet Aspose.OCR
 

@@ -150,7 +150,7 @@ Buona programmazione, e che le tue pipeline OCR siano sempre precise!
 
 ---
 
-![esempio di immagine di rilevamento lingua](detect-language-image.png "esempio di immagine di rilevamento lingua")
+
 [esempio di immagine di rilevamento lingua](detect-language-image.png "esempio di immagine di rilevamento lingua")
 
 **Ultimo aggiornamento:** 2026-12-29  

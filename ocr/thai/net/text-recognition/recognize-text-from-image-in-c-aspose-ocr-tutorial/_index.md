@@ -121,7 +121,7 @@ Hello World
 
 หากภาพเบลอ คุณจะสังเกตว่าข้อความดิบมีอักขระแปลก ๆ ส่วนบรรทัดที่ตรวจสอบการสะกดแล้วมักจะอ่านได้เป็นธรรมชาติมากกว่า
 
-![Diagram showing the flow to recognize text from image using Aspose OCR](/images/ocr-flow.png "recognize text from image workflow")
+
 
 *โปรดสังเกตว่า alt text มีคีย์เวิร์ดหลักอยู่ ช่วยให้เครื่องมือค้นหาและ screen reader เข้าใจได้ดีขึ้น*
 

@@ -115,7 +115,7 @@ System.out.println("GPU‑accelerated result:\n" + extractedText);
 
 Her şey doğru bağlandıysa, transkribe edilmiş metin anında görünecektir. Orta seviye bir RTX 2060'da, 3000 × 2000 px bir görüntü bir saniyeden kısa sürede işlenir.
 
-![recognize text from image using GPU Aspose OCR](/images/gpu-ocr-demo.png "GPU‑accelerated OCR demo")
+
 
 *Görsel alt metni:* **görüntüden metin tanıma** – GPU OCR sonrası konsol çıktısının ekran görüntüsü.
 

@@ -226,4 +226,4 @@ Cobalah—ganti jalur gambar, ubah bahasa ke Urdu, atau hubungkan output ke basi
 
 Silakan tinggalkan komentar jika Anda menemui kendala, atau bagikan bagaimana Anda mengadaptasi pola ini untuk proyek Anda sendiri. Selamat coding!  
 
-![how to perform OCR example](images/ocr_flow.png "how to perform OCR example")
+

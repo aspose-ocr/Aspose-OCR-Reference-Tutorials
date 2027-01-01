@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: El tutorial de cuadro delimitador OCR en Java muestra cómo extraer texto
   de una imagen, leer texto de una imagen y obtener la puntuación de confianza OCR
   para archivos JPG.
-draft: false
 keywords:
 - ocr bounding box
 - extract text from image
@@ -61,7 +61,7 @@ Si te falta la biblioteca, simplemente agrega esta dependencia Maven:
 
 Ahora vamos a sumergirnos.
 
-![OCR bounding box example](ocr-bounding-box.png "OCR bounding box example")
+
 
 ## Caja delimitadora OCR: Configurando el motor
 
@@ -185,6 +185,6 @@ public class OcrBoundingBoxDemo {
 
 Los tutoriales siguientes cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/es/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/es/java/ocr-basics/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/es/java/ocr-operations/perform-ocr-language-selection/)

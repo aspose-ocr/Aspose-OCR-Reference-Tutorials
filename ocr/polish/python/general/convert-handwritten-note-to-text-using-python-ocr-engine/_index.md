@@ -203,7 +203,7 @@ Ten fragment pokazuje, jak **extract text from image using OCR** w całym katalo
 
 Jeśli lubisz zobaczyć wynik OCR nałożony na oryginalny obraz, wiele bibliotek udostępnia narzędzie `draw_boxes`. Poniżej znajduje się znacznik obrazu zastępczego — zamień `handwritten_ocr_result.png` na swój wygenerowany zrzut ekranu.
 
-![Wynik OCR odręcznego pokazujący ramki wokół rozpoznanych słów – convert handwritten note to text](/images/handwritten_ocr_result.png)
+
 
 ## Najczęściej zadawane pytania
 
@@ -246,6 +246,6 @@ Miłego kodowania i niech Twoje notatki będą od razu przeszukiwalne!
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletny działający kod z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i zbadać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Wyodrębnij tekst z obrazu przy użyciu Aspose OCR – przewodnik krok po kroku](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Konwertuj obraz na tekst – wykonaj OCR na obrazie z URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Jak wykonać OCR tekstu obrazu z językiem przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Wyodrębnij tekst z obrazu przy użyciu Aspose OCR – przewodnik krok po kroku](/ocr/pl/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Konwertuj obraz na tekst – wykonaj OCR na obrazie z URL](/ocr/pl/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Jak wykonać OCR tekstu obrazu z językiem przy użyciu Aspose.OCR](/ocr/pl/java/ocr-operations/perform-ocr-language-selection/)

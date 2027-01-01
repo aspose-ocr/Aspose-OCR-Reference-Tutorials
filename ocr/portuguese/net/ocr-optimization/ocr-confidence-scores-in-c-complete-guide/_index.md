@@ -252,6 +252,6 @@ Feliz codificação, e que suas pontuações de confiança permaneçam sempre al
 
 ## O que você deve aprender a seguir?
 
-- [Extrair texto de imagem em C# com seleção de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Como obter opções de caracteres OCR para caracteres reconhecidos em Reconhecimento de Imagem](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [Como usar Aspose OCR para resultado JSON em Reconhecimento de Imagem](/ocr/english/net/text-recognition/get-result-as-json/)
+- [Extrair texto de imagem em C# com seleção de idioma usando Aspose.OCR](/ocr/pt/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Como obter opções de caracteres OCR para caracteres reconhecidos em Reconhecimento de Imagem](/ocr/pt/net/text-recognition/get-choices-for-recognized-characters/)
+- [Como usar Aspose OCR para resultado JSON em Reconhecimento de Imagem](/ocr/pt/net/text-recognition/get-result-as-json/)

@@ -40,7 +40,7 @@ url: /hi/net/text-recognition/recognize-chinese-text-in-c-complete-ocr-guide/
 
 > **Pro tip:** यदि आप नई मशीन पर काम कर रहे हैं, तो पैकेज जोड़ने के बाद `dotnet restore` चलाएँ ताकि सभी डिपेंडेंसी सही से डाउनलोड हो जाएँ।
 
-![recognize Chinese text example](/images/ocr-chinese.png "JPG से चीनी टेक्स्ट को पहचानने का उदाहरण")
+
 
 *Image alt text: “JPG का उपयोग करके Aspose.OCR से चीनी टेक्स्ट को पहचानना”*
 

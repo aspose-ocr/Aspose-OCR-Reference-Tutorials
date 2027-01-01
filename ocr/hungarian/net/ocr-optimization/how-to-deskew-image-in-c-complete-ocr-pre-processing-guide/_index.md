@@ -61,7 +61,7 @@ Mielőtt belevágnánk, győződj meg róla, hogy rendelkezel a következőkkel:
 
 Ez minden. Nincs szükség extra natív könyvtárakra, Docker konténerekre – csak tiszta, menedzselt kód.
 
-![Diagram showing how to deskew image, denoise, boost contrast, then OCR](/images/ocr-pipeline.png "How to deskew image workflow – preprocessing steps before OCR")
+
 
 *Image alt text: “How to deskew image workflow illustrating preprocessing steps for OCR.”*
 
@@ -224,6 +224,6 @@ Boldog kódolást, és legyen a OCR eredményed kristálytiszta!
 
 ## Kapcsolódó tutorialok
 
-- [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/hu/net/ocr-optimization/preprocessing-filters-for-image/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/hu/net/ocr-optimization/prepare-rectangles/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/hu/net/ocr-settings/set-threshold-value/)

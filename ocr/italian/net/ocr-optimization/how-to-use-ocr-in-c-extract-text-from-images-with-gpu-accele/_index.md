@@ -44,7 +44,7 @@ Inseriremo anche gli argomenti secondari che potresti cercare: **extract text im
 
 ---
 
-![Come usare l'OCR con accelerazione GPU in C#](ocr-gpu.png "esempio di utilizzo dell'OCR che mostra l'uso della GPU")
+
 
 *Testo alternativo immagine: illustrazione su come usare l'OCR con accelerazione GPU*
 

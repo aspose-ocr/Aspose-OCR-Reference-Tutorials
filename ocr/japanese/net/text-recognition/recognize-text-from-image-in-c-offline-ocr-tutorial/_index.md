@@ -110,7 +110,7 @@ This is an offline test.
 
 出力が空の場合は、`ResourcesPath` が正しいか、言語モジュール（例: `English`）が存在するかを再確認してください。
 
-![Aspose OCR を使用した画像からテキストを認識](/images/offline_ocr_demo.png "画像からテキストを認識")
+
 
 *上のスクリーンショットは、png からテキストを抽出した後のコンソール出力例です。*
 

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-15
 description: OCR sonuçlarını hızlıca nasıl iyileştirebilirsiniz. Metin görüntüsünü
   çıkarmayı, OCR hatalarını düzeltmeyi ve basit bir Python sonrası işlemci ile OCR
   doğruluğunu artırmayı öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -65,7 +65,7 @@ Bu öğreticide, **extracts text image** verilerini, **corrects OCR errors** ve 
 
 **Prerequisites** – Python 3.8+, `pytesseract` gibi bir OCR kütüphanesi ve `pyspellchecker` gibi bir spell‑checking paketi gerekir. Bunlara sahipseniz, başlayalım.
 
-![Ham metni, spell‑checker'ı ve nihai çıktıyı gösteren OCR iş akışı diyagramı](/images/ocr-workflow.png){.center width=600px alt="Hata düzeltme için post‑processing içeren OCR iş akışı diyagramı"}
+
 
 ## Adım 1: OCR Görüntüsünü Çalıştırın ve Metni Çıkarın
 
@@ -307,5 +307,5 @@ if __name__ == "__main__":
 
 Bu rehberde gösterilen teknikler üzerine inşa edilen, yakından ilgili konuları kapsayan aşağıdaki öğreticiler bulunmaktadır. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Görüntüden Metin Çıkarma – .NET için Aspose.OCR ile OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
-- [OCR Doğruluğunu Artırma – OCR'da Alanları Algıla Modu](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)
+- [Görüntüden Metin Çıkarma – .NET için Aspose.OCR ile OCR Optimizasyonu](/ocr/tr/net/ocr-optimization/)
+- [OCR Doğruluğunu Artırma – OCR'da Alanları Algıla Modu](/ocr/tr/net/text-recognition/ocr-detect-areas-mode/)

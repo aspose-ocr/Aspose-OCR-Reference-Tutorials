@@ -175,4 +175,4 @@ Si vous êtes curieux de la prochaine étape logique, essayez de remplacer la so
 
 Des questions sur un format d'image particulier, ou envie de voir un exemple d’ePub multi‑pages ? Laissez un commentaire, et je me ferai un plaisir d’aider. Bon codage, et profitez de la transformation de vos images en livres !  
 
-![exemple de OCR d'image](/images/ocr-image-to-epub.png)
+

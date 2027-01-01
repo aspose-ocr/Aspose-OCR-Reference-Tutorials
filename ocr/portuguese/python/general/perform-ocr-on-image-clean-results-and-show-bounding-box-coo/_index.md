@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-28
 description: Execute OCR em imagem e obtenha texto limpo com coordenadas de caixa
   delimitadora. Aprenda como extrair OCR, limpar OCR e exibir os resultados passo
   a passo.
-draft: false
 keywords:
 - perform OCR on image
 - how to extract OCR

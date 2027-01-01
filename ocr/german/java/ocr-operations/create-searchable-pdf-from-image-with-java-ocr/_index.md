@@ -106,7 +106,7 @@ Im Hintergrund erzeugt die Bibliothek eine unsichtbare Textebene, die mit dem Or
 ```
 
 Starten Sie das Programm und öffnen Sie `french_invoice_searchable.pdf`. Suchen Sie nach einem Wort, das Sie in der Rechnung kennen (z. B. „Total“). Wenn die Hervorhebung an der richtigen Stelle erscheint, haben Sie erfolgreich **create searchable pdf** umgesetzt.  
-![Beispiel für erstelltes durchsuchbares PDF](example.png)<!-- alt text includes primary keyword -->
+<!-- alt text includes primary keyword -->
 
 ### Erwartete Ausgabe
 

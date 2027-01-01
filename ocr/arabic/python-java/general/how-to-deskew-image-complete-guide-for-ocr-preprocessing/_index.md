@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: كيفية تصحيح ميل الصورة بسرعة. تعلم تمهيد الصورة للتعرف الضوئي على الأحرف
   (OCR)، تصحيح دوران الصورة، وتحويل المسح الضوئي إلى نص باستخدام بايثون.
-draft: false
 keywords:
 - how to deskew image
 - preprocess image for ocr
@@ -53,7 +53,7 @@ url: /ar/python-java/general/how-to-deskew-image-complete-guide-for-ocr-preproce
 
 إذا كان لديك هذه المتطلبات، فلنبدأ.
 
-![how to deskew image example](deskew_before_after.png){alt="كيفية تصحيح إمالة الصورة – قبل وبعد التصحيح"}
+
 
 ## الخطوة 1: إعداد محرك OCR – كيفية تصحيح إمالة الصورة باستخدام بايثون
 
@@ -216,6 +216,6 @@ show_comparison(raw_image, preprocessed)
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/ar/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/ar/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/ar/net/image-and-drawing-recognition/perform-ocr-on-image/)

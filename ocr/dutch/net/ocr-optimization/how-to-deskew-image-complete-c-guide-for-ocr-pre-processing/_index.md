@@ -208,4 +208,4 @@ Klaar voor de volgende uitdaging? Probeer de pijplijn uit te breiden om multi‑
 
 Heb je vragen of een lastig beeld dat nog steeds niet meewerkt? Laat een reactie achter hieronder, en we lossen het samen op. Veel plezier met coderen! 
 
-![voorbeeld van hoe een afbeelding recht te zetten](/images/deskew-example.png "Illustratie van hoe een afbeelding recht te zetten met Aspose OCR")
+

@@ -227,4 +227,4 @@ Nous avons couvert tout ce qu’il faut savoir sur **comment effectuer de l'OCR*
 
 N’hésitez pas à laisser un commentaire si vous rencontrez des difficultés, ou à partager comment vous avez adapté ce modèle à vos propres projets. Bon codage !  
 
-![how to perform OCR example](images/ocr_flow.png "how to perform OCR example")
+

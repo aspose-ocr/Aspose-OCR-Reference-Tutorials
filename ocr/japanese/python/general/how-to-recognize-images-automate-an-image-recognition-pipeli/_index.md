@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Pythonで画像を素早く認識する方法。画像認識パイプライン、バッチ処理を学び、AIを活用して画像認識を自動化しましょう。
-draft: false
 keywords:
 - how to recognize images
 - image recognition pipeline
@@ -35,7 +35,7 @@ url: /ja/python/general/how-to-recognize-images-automate-an-image-recognition-pi
 
 > **Prerequisites:** Python 3.8+、関数とループの基本的な知識、処理したい画像ファイル（またはパス）数点。コア例では外部ライブラリは不要ですが、実際の AI SDK を組み込む場所はコメントで示します。
 
-![バッチ処理パイプラインにおける画像認識の概要](pipeline.png "画像認識の方法図")
+
 
 ## Step 1: Batch Your Images – How to Batch Images Efficiently
 

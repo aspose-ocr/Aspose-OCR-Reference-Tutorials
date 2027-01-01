@@ -231,4 +231,4 @@ Chúc lập trình vui vẻ, và hy vọng kết quả OCR của bạn sẽ tron
 
 --- 
 
-![ví dụ cách chỉnh nghiêng ảnh](/images/deskew-example.png "cách chỉnh nghiêng ảnh")
+

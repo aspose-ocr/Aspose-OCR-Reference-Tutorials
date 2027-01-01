@@ -181,6 +181,6 @@ Acabamos de mostrar como **reconhecer texto em imagem** em Java usando Aspose OC
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [reconhecer texto em imagem com Aspose OCR – Tutorial completo de OCR Java](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Extrair texto de imagem Java com Aspose.OCR Modo de Detecção de Áreas](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Converter imagem em texto em Java usando Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [reconhecer texto em imagem com Aspose OCR – Tutorial completo de OCR Java](/ocr/pt/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Extrair texto de imagem Java com Aspose.OCR Modo de Detecção de Áreas](/ocr/pt/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Converter imagem em texto em Java usando Aspose.OCR BufferedImage](/ocr/pt/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

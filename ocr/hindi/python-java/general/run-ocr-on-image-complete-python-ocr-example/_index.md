@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Python के साथ छवि पर OCR तेज़ी से चलाएँ। PNG से टेक्स्ट पहचानना, OCR
   के लिए छवि लोड करना, और चरण‑दर‑चरण गाइड में छवि से शब्द निकालना सीखें।
-draft: false
 keywords:
 - run OCR on image
 - recognize text from png
@@ -37,7 +37,7 @@ url: /hi/python-java/general/run-ocr-on-image-complete-python-ocr-example/
 
 बस इतना ही। कोई भारी डिपेंडेंसी नहीं, कोई बाहरी सेवा नहीं, सिर्फ़ शुद्ध Python।
 
-![run OCR on image example showing a scanned invoice](/images/run-ocr-on-image.png)
+
 
 *Alt text: run OCR on image example – स्कैन किया गया इनवॉइस प्रोसेस हो रहा है*
 

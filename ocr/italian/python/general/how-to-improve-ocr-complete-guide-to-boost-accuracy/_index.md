@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-15
 description: Come migliorare rapidamente i risultati OCR. Impara a estrarre il testo
   dall’immagine, correggere gli errori OCR e migliorare l’accuratezza OCR con un semplice
   post‑processore Python.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -65,7 +65,7 @@ In questo tutorial percorreremo un flusso di lavoro pratico che **estrae dati da
 
 **Prerequisiti** – ti serve Python 3.8+, una libreria OCR come `pytesseract`, e un pacchetto di correzione ortografica come `pyspellchecker`. Se li hai, cominciamo.
 
-![Diagramma del flusso di lavoro OCR che mostra testo grezzo, correttore ortografico e output finale](/images/ocr-workflow.png){.center width=600px alt="Diagramma che mostra il flusso di lavoro OCR con post‑processing per la correzione degli errori"}
+
 
 ## Passo 1: Esegui OCR sull'immagine ed estrai il testo
 
@@ -307,5 +307,5 @@ Abbiamo coperto una ricetta completa, end‑to‑end, per **come migliorare i ri
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Estrarre testo da immagine – Ottimizzazione OCR con Aspose.OCR per .NET](/ocr/english/net/ocr-optimization/)
-- [Migliorare l'accuratezza OCR – Modalità rilevamento aree in OCR](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)
+- [Estrarre testo da immagine – Ottimizzazione OCR con Aspose.OCR per .NET](/ocr/it/net/ocr-optimization/)
+- [Migliorare l'accuratezza OCR – Modalità rilevamento aree in OCR](/ocr/it/net/text-recognition/ocr-detect-areas-mode/)

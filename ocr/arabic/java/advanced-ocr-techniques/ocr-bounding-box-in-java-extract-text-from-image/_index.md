@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: يظهر دليل صندوق حدود OCR في جافا كيفية استخراج النص من الصورة، قراءة
   النص من الصورة، والحصول على درجة ثقة OCR لملفات JPG.
-draft: false
 keywords:
 - ocr bounding box
 - extract text from image
@@ -59,7 +59,7 @@ Text: "Hello World"  Confidence: 0.97  Box: (x=12, y=45, width=210, height=30)
 
 الآن لنغوص في التفاصيل.
 
-![OCR bounding box example](ocr-bounding-box.png "OCR bounding box example")
+
 
 ## مربع حدود OCR: إعداد المحرك
 
@@ -183,6 +183,6 @@ public class OcrBoundingBoxDemo {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [استخراج النص من صورة Java باستخدام Aspose.OCR وضع اكتشاف المناطق](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [استخراج نص الصور – أساسيات OCR مع Aspose.OCR لـ Java](/ocr/english/java/ocr-basics/)
-- [كيفية OCR نص الصورة باستخدام اللغة مع Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [استخراج النص من صورة Java باستخدام Aspose.OCR وضع اكتشاف المناطق](/ocr/ar/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [استخراج نص الصور – أساسيات OCR مع Aspose.OCR لـ Java](/ocr/ar/java/ocr-basics/)
+- [كيفية OCR نص الصورة باستخدام اللغة مع Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-language-selection/)

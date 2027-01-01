@@ -85,7 +85,7 @@ url: /ru/java/ocr-basics/use-all-cpu-cores-in-java-set-thread-pool-size-efficien
 
 Если вы отметили все пункты, вы готовы к работе.
 
-![Диаграмма использования всех ядер CPU](cpu-cores.png){alt="Использовать все ядра CPU в Java"}
+
 
 ## Шаг 1: Доступ к конфигурации движка
 
@@ -253,6 +253,6 @@ Fixed task 3 on pool-2-thread-4
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как использовать OCR — продвинутые техники с Aspose.OCR для Java](/ocr/english/java/advanced-ocr-techniques/)
-- [Как установить количество потоков для повышения точности OCR в .NET](/ocr/english/net/ocr-settings/set-threads-count/)
-- [Распознавание текста на изображении с Aspose OCR — Полный учебник по OCR на Java](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Как использовать OCR — продвинутые техники с Aspose.OCR для Java](/ocr/ru/java/advanced-ocr-techniques/)
+- [Как установить количество потоков для повышения точности OCR в .NET](/ocr/ru/net/ocr-settings/set-threads-count/)
+- [Распознавание текста на изображении с Aspose OCR — Полный учебник по OCR на Java](/ocr/ru/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

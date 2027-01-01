@@ -43,7 +43,7 @@ url: /ko/python-java/general/how-to-run-ocr-and-preprocess-images-extract-text-f
 
 실제 OCR 라이브러리인 `pytesseract`를 사용한다면 `OcrEngine`을 해당 클래스와 교체하면 됩니다—다른 부분은 동일하게 유지됩니다.
 
-![](how-to-run-ocr-example.png "how to run OCR example showing a scanned form and extracted text")
+
 
 *Alt text: how to run OCR on a scanned document and view the extracted text.*
 

@@ -49,7 +49,7 @@ The process can be boiled down to three logical steps:
 
 Below we’ll unpack each step, explain *why* it matters, and show the exact code you need.
 
-![Diagram illustrating the flow: JPG → OCR engine → searchable PDF](/images/create-searchable-pdf-flow.png "Diagram showing how to create searchable PDF from a JPG using OCR")
+
 
 *Alt text: Diagram showing how to create searchable PDF from a JPG using OCR.*
 

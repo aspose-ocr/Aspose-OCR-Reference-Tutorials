@@ -34,7 +34,7 @@ url: /zh-hant/net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-in
 
 不需要額外的第三方工具——只要 Aspose.OCR 函式庫與一點 C# 基礎即可。
 
-![如何校正影像示例](/images/deskew-demo.png "如何校正影像 – 原始 vs 校正後")
+
 
 ---
 

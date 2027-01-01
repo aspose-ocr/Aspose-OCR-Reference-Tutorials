@@ -50,7 +50,7 @@ Ever needed to **perform OCR on image** files from a C# console app but weren’
 
 In this tutorial we’ll walk through an end‑to‑end **aspose ocr example** that loads an image, extracts the characters, formats the result as pretty‑printed JSON, and finally **save json file c#** to disk. By the end you’ll have a self‑contained program you can drop into any .NET project.
 
-![Exempel på OCR på bild](perform-ocr-on-image.png "Skärmbild som visar OCR-resultat – utför OCR på bild")
+
 
 ## Vad du kommer att uppnå
 
@@ -255,6 +255,6 @@ Give it a spin, tweak the language settings, and watch the OCR accuracy improve.
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Hur man använder Aspose OCR för JSON-resultat i bildigenkänning](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Extrahera bildtext i C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Hur man utför bildtextutdragning från ström med Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Hur man använder Aspose OCR för JSON-resultat i bildigenkänning](/ocr/sv/net/text-recognition/get-result-as-json/)
+- [Extrahera bildtext i C# med språkval med Aspose.OCR](/ocr/sv/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Hur man utför bildtextutdragning från ström med Aspose OCR](/ocr/sv/net/image-and-drawing-recognition/recognize-image-from-stream/)

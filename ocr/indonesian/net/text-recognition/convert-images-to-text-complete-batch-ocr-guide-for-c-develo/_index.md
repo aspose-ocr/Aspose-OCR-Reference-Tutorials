@@ -179,7 +179,7 @@ Sekarang aplikasi Anda **memproses gambar OCR** secara real‑time, mengubah set
 
 ## Ringkasan Visual
 
-![convert images to text example](/images/convert-images-to-text.png "convert images to text workflow diagram")
+
 
 *Diagram di atas memvisualisasikan alur end‑to‑end: gambar masuk → batch OCR → file teks biasa.*
 

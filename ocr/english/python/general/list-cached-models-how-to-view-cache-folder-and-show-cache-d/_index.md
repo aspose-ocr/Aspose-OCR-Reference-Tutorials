@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: Learn how to list cached models and quickly show cache directory on your
   machine. Includes steps to view cache folder and manage local AI model storage.
-draft: false
 keywords:
 - list cached models
 - show cache directory

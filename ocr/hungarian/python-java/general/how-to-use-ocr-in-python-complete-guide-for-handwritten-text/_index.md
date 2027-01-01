@@ -253,6 +253,6 @@ Van egy makacs kép, amely még mindig nem működik? Írj egy megjegyzést vagy
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd a további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeidben.
 
-- [Hogyan használjuk az AspOCR-t: Képfeldolgozó OCR szűrők .NET-hez](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Hogyan nyerjünk ki szöveget képből téglalapok előkészítésével az OCR-ben](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Képszöveg kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Hogyan használjuk az AspOCR-t: Képfeldolgozó OCR szűrők .NET-hez](/ocr/hu/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Hogyan nyerjünk ki szöveget képből téglalapok előkészítésével az OCR-ben](/ocr/hu/net/ocr-optimization/prepare-rectangles/)
+- [Képszöveg kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)

@@ -39,7 +39,7 @@ Dalam tutorial ini kami akan membimbing Anda melalui aplikasi console yang siap 
 
 Itu saja. Jika Anda sudah memiliki semua itu, Anda siap memulai.
 
-![extract text from png example](image.png "extract text from png demo screenshot")
+
 
 *Teks alt gambar: “extract text from png using C# batch OCR”*
 

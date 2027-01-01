@@ -159,7 +159,7 @@ Pro ipucu: “dosya bulunamadı” ve “geçersiz format” hatalarını ayırm
 
 ## Görsel Özet
 
-![Aspose OCR'de lisans nasıl ayarlanır örneği](/images/aspose-ocr-license.png "Aspose OCR'de lisans nasıl ayarlanır örneği")
+
 
 *Ekran görüntüsü, betiğin başarılı bir aktivasyondan sonra “License OK” çıktısını gösterdiğini gösterir.*
 

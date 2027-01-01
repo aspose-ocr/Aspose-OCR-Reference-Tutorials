@@ -27,7 +27,7 @@ url: /zh-hant/net/ocr-optimization/how-to-use-aspose-ocr-with-gpu-step-by-step-g
 
 把它想成咖啡休息時間的快速導覽——沒有冗長說明，只有可以直接複製貼上到 Visual Studio 的程式碼，讓你立刻看到效果。完成後，你將擁有一個自包含的 C# 主控台應用程式，能在任何搭配 NVIDIA 或 AMD GPU 的現代 Windows 電腦上執行。
 
-![how to use aspose OCR with GPU](/images/aspose-gpu-example.png)
+
 
 ## 你需要的環境
 

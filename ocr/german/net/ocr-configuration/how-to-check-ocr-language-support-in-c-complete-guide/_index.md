@@ -96,7 +96,7 @@ Sie lernen, wie Sie:
 * Graceful reagieren, wenn ein Sprachmodul fehlt.
 * Die Prüfung auf jede benötigte Sprache ausweiten, um **determine OCR language**‑Fähigkeit zur Laufzeit zu bestimmen.
 
-![How to check OCR language support diagram](image.png "Diagram showing how to check OCR language support in a C# console app")
+
 [How to check OCR language support diagram](image.png "Diagram showing how to check OCR language support in a C# console app")
 
 ## Schnelle Antworten

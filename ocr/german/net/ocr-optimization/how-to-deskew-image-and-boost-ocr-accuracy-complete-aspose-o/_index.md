@@ -288,10 +288,10 @@ Probieren Sie es aus, experimentieren Sie mit zusätzlichen Filtern und sehen Si
 
 ---
 
-![Deskewed image example](deskewed_example.png){alt="wie man Bild mit Aspose OCR deskewt"}
+
 
 ## Verwandte Tutorials
 
-- [Bild für OCR mit Aspose.OCR‑Filtern in .NET vorverarbeiten](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Wie man den Schwellenwert in der OCR‑Bilderkennung einstellt](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [Wie man ein Bild OCR‑t – OCR auf Bild in OCR‑Bilderkennung ausführen](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Bild für OCR mit Aspose.OCR‑Filtern in .NET vorverarbeiten](/ocr/de/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Wie man den Schwellenwert in der OCR‑Bilderkennung einstellt](/ocr/de/net/ocr-settings/set-threshold-value/)
+- [Wie man ein Bild OCR‑t – OCR auf Bild in OCR‑Bilderkennung ausführen](/ocr/de/net/image-and-drawing-recognition/perform-ocr-on-image/)

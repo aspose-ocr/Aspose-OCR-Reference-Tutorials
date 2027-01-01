@@ -35,7 +35,7 @@ Anda mungkin bertanya-tanya mengapa harus membatasi OCR ke sebuah persegi panjan
 
 Itu saja. Tidak ada mesin OCR tambahan, tidak ada binary native, hanya Java murni dan Aspose.
 
-![Screenshot contoh Aspose OCR Java](/images/aspose-ocr-java-example.png "Contoh Aspose OCR Java menampilkan ekstraksi wilayah")
+
 
 ## Contoh Aspose OCR Java – Inisialisasi Mesin OCR
 

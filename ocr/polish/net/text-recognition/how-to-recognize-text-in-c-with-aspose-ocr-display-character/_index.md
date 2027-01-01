@@ -151,7 +151,7 @@ Evaluation limit remaining: 9873
 
 Twoje liczby będą się różnić w zależności od zawartości obrazu i aktualnego limitu, ale struktura pozostanie taka sama.
 
-![how to recognize text example](ocr-screenshot.png "how to recognize text example")
+
 
 ## Często zadawane pytania i przypadki brzegowe
 

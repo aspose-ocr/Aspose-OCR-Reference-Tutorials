@@ -257,6 +257,6 @@ Van kérdésed vagy egy menő felhasználási eset? Írj egy megjegyzést, és t
 
 ## Mit érdemes még megtanulni?
 
-- [Képről szöveg kinyerése Aspose OCR – Lépésről‑lépésre útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Hogyan kapjunk OCR eredményeket Aspose.OCR‑rel .NET‑hez](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Hogyan OCR‑elj PDF‑et .NET‑ben Aspose.OCR‑rel](/ocr/english/net/text-recognition/recognize-pdf/)
+- [Képről szöveg kinyerése Aspose OCR – Lépésről‑lépésre útmutató](/ocr/hu/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Hogyan kapjunk OCR eredményeket Aspose.OCR‑rel .NET‑hez](/ocr/hu/net/text-recognition/get-recognition-result/)
+- [Hogyan OCR‑elj PDF‑et .NET‑ben Aspose.OCR‑rel](/ocr/hu/net/text-recognition/recognize-pdf/)

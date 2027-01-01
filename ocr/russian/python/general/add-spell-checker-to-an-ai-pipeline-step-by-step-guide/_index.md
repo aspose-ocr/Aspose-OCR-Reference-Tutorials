@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Добавьте проверку орфографии в ваш AI‑конвейер и узнайте, как настроить
   пост‑процессор, добавить пост‑обработку и применить проверку орфографии в Python.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -199,6 +199,6 @@ if __name__ == "__main__":
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Повышение точности OCR с помощью проверки орфографии в изображениях](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
-- [OCR Post Processing – Получение вариантов символов](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [Как использовать AspOCR: Предобработка фильтров OCR для изображений в .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Повышение точности OCR с помощью проверки орфографии в изображениях](/ocr/ru/net/ocr-optimization/result-correction-with-spell-checking/)
+- [OCR Post Processing – Получение вариантов символов](/ocr/ru/net/text-recognition/get-choices-for-recognized-characters/)
+- [Как использовать AspOCR: Предобработка фильтров OCR для изображений в .NET](/ocr/ru/net/ocr-optimization/preprocessing-filters-for-image/)

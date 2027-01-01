@@ -175,7 +175,7 @@ ocrEngine.Settings.Language = lang;
 
 ## 이미지 설명
 
-![recognize russian text example](/images/recognize-russian-text.png "Screenshot showing OCR output for Russian text")
+
 
 *위 이미지는 혼합 언어 PDF에서 **러시아어 텍스트 인식**이 수행될 때의 콘솔 출력을 보여줍니다.*
 

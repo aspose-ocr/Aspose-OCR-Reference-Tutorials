@@ -234,7 +234,7 @@ Most már van egy tartós fájlod, amelyet más szolgáltatásokhoz küldhetsz.
 
 ## Vizuális összefoglaló
 
-![convert image to json example](convert-image-to-json.png "convert image to json example")
+
 
 *The screenshot shows the console output of the JSON payload after running the demo.*  
 *A képernyőképen a JSON terhelés konzol kimenete látható a demó futtatása után.*

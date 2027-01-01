@@ -239,4 +239,4 @@ Hello World
 
 还有其他问题吗？留下评论，在自己的文档上尝试代码，祝编码愉快！ 
 
-![c# OCR 教程截图显示控制台输出](/images/csharp-ocr-tutorial.png "c# OCR 教程 – 控制台输出示例")
+

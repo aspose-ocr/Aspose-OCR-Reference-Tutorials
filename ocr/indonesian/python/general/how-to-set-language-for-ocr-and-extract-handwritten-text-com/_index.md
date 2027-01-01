@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Cara mengatur bahasa pada mesin OCR dan mengekstrak teks tulisan tangan
   dari gambar – tutorial langkah demi langkah untuk mengubah gambar menjadi teks.
-draft: false
 keywords:
 - how to set language
 - extract handwritten text
@@ -60,7 +60,7 @@ ocr_engine.recognize_handwritten = True
 
 > **Pro tip:** Jika Anda memproses dokumen dalam banyak bahasa, buatlah mesin terpisah per bahasa atau alihkan secara dinamis `ocr_engine.language` sebelum setiap pemanggilan. Ini menghindari beban memuat set karakter yang tidak digunakan.
 
-![Screenshot konfigurasi mesin OCR yang menunjukkan cara mengatur bahasa](/images/ocr-set-language.png "Cara mengatur bahasa pada mesin OCR")
+
 
 *Teks alt gambar: “Cara mengatur bahasa pada layar konfigurasi mesin OCR.”*
 

@@ -69,7 +69,7 @@ Comenzaremos instalando el paquete NuGet necesario, revisaremos cada línea de c
 
 Si ya tienes todo eso, vamos a sumergirnos.
 
-![captura de pantalla del tutorial de OCR en c#](ocr-demo.png "resultado del tutorial de OCR en c# mostrando salida JSON")
+
 
 ## Tutorial de OCR en c# – Configuración del motor Aspose OCR
 
@@ -206,6 +206,6 @@ Siéntete libre de modificar el código, añadir más imágenes o incluso cambia
 
 ## Tutoriales relacionados
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [How to Use OCR - Recognize Image without Text Area Detection](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/es/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/es/net/ocr-optimization/)
+- [How to Use OCR - Recognize Image without Text Area Detection](/ocr/es/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)

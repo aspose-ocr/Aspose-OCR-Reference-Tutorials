@@ -76,7 +76,7 @@ Ebben az útmutatóban lépésről‑lépésre végigvezetünk a **kép PDF‑be
 
 ---
 
-![Create searchable PDF example showing an invoice image turned into a PDF with hidden text layer](/images/create-searchable-pdf.png)
+
 
 ## 1. lépés: OCR‑motor inicializálása – **hogyan OCR‑eljünk képet**
 
@@ -232,6 +232,6 @@ Készen állsz a következő kihívásra? Próbálj meg vízjelet hozzáadni, t�
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy további API‑funkciókat saját projektjeidben is elsajátíthasd és alternatív megvalósítási megközelítéseket felfedezhess.
 
-- [Hogyan OCR‑zzünk PDF‑et .NET‑ben az Aspose.OCR‑rel](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Képek PDF‑be konvertálása C# – Többoldalas OCR‑eredmény mentése](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [Hogyan OCR‑zzünk képet – OCR képfelismerés](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Hogyan OCR‑zzünk PDF‑et .NET‑ben az Aspose.OCR‑rel](/ocr/hu/net/text-recognition/recognize-pdf/)
+- [Képek PDF‑be konvertálása C# – Többoldalas OCR‑eredmény mentése](/ocr/hu/net/ocr-optimization/save-multipage-result-as-document/)
+- [Hogyan OCR‑zzünk képet – OCR képfelismerés](/ocr/hu/net/image-and-drawing-recognition/perform-ocr-on-image/)

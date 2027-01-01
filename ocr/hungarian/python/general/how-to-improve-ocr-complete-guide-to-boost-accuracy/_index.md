@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-15
 description: Hogyan javítsuk gyorsan az OCR eredményeket. Tanulja meg, hogyan vonja
   ki a szöveges képet, javítsa ki az OCR hibákat, és növelje az OCR pontosságát egy
   egyszerű Python utófeldolgozóval.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -65,7 +65,7 @@ Ebben az útmutatóban egy gyakorlati munkafolyamatot mutatunk be, amely **extra
 
 **Prerequisites** – szükséged van Python 3.8+-ra, egy OCR könyvtárra, például `pytesseract`-ra, és egy helyesírás-ellenőrző csomagra, mint a `pyspellchecker`. Ha ezek megvannak, kezdjünk bele.
 
-![OCR workflow diagram showing raw text, spell‑checker, and final output](/images/ocr-workflow.png){.center width=600px alt="Diagram, amely az OCR munkafolyamatot mutatja a nyers szöveggel, a helyesírás-ellenőrzővel és a végső kimenettel"}
+
 
 ## 1. lépés: OCR kép futtatása és szöveg kinyerése
 
@@ -295,5 +295,5 @@ Futtasd, és látni fogod a **original** zajos karakterláncot, majd a **cleaned
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Szöveg kinyerése képből – OCR optimalizálás Aspose.OCR-rel .NET-hez](/ocr/english/net/ocr-optimization/)
-- [OCR pontosság javítása – Területek detektálása mód az OCR-ben](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)
+- [Szöveg kinyerése képből – OCR optimalizálás Aspose.OCR-rel .NET-hez](/ocr/hu/net/ocr-optimization/)
+- [OCR pontosság javítása – Területek detektálása mód az OCR-ben](/ocr/hu/net/text-recognition/ocr-detect-areas-mode/)

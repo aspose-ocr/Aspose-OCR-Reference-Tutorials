@@ -236,4 +236,4 @@ Hello World
 
 祝编码愉快，愿你的图像永远保持完美水平！
 
-![校正后文档的示例](deskewed_example.png "如何去倾斜图像")
+

@@ -40,7 +40,7 @@ Dalam tutorial ini kita akan membahas cara mengekstrak teks Arab, mengonversi ga
 
 Itu saja. Tidak perlu mesin OCR tambahan, tidak ada DLL native, hanya satu referensi NuGet.
 
-![how to ocr arabic example](/images/ocr-arabic.png "how to ocr arabic screenshot")
+
 
 ## Langkah 1 – Instal Paket NuGet Aspose.OCR
 

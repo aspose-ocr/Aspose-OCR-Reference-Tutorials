@@ -249,6 +249,6 @@ Van egy nehéz elrendezés, amivel küzdesz? Hagyj megjegyzést vagy küldj egy 
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan ismerjük fel az oldal téglalapjait OCR szövegfelismeréshez az Aspose.OCR‑ban](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-- [Szöveg kinyerése képből Java‑val az Aspose.OCR Detect Areas Mode‑ban](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Hogyan OCR‑eljük a képszöveget nyelv használatával az Aspose.OCR‑rel](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Hogyan ismerjük fel az oldal téglalapjait OCR szövegfelismeréshez az Aspose.OCR‑ban](/ocr/hu/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [Szöveg kinyerése képből Java‑val az Aspose.OCR Detect Areas Mode‑ban](/ocr/hu/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Hogyan OCR‑eljük a képszöveget nyelv használatával az Aspose.OCR‑rel](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)

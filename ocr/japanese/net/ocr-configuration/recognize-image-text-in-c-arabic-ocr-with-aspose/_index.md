@@ -44,7 +44,7 @@ url: /ja/net/ocr-configuration/recognize-image-text-in-c-arabic-ocr-with-aspose/
 
 その他のサードパーティーツールは不要です。画像デコードから言語モデル管理まで、すべて Aspose が処理します。
 
-![画像テキスト認識の例](/images/recognize-image-text-arabic-receipt.png "アラビア語レシートから画像テキストを認識する様子を示す図")
+
 
 ## 手順 1: プロジェクトの作成と Aspose OCR のインストール
 
