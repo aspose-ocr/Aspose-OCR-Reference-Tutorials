@@ -5,7 +5,6 @@ date: 2026-07-15
 description: OCR sonuçlarını hızlıca nasıl iyileştirebilirsiniz. Metin görüntüsünü
   çıkarmayı, OCR hatalarını düzeltmeyi ve basit bir Python sonrası işlemci ile OCR
   doğruluğunu artırmayı öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

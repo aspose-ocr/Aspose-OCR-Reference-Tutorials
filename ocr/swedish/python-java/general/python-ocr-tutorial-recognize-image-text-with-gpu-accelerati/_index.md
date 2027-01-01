@@ -4,7 +4,6 @@ category: general
 date: 2026-06-06
 description: Python OCR-handledning som visar hur man känner igen bildtext, utför
   högupplöst OCR och extraherar spansk text med GPU-accelererad OCR.
-draft: false
 keywords:
 - python ocr tutorial
 - recognize image text

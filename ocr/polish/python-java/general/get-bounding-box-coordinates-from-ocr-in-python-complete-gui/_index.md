@@ -5,7 +5,6 @@ date: 2026-06-22
 description: Uzyskaj współrzędne prostokąta ograniczającego z obrazów przy użyciu
   Pythona. Dowiedz się, jak wyodrębnić tekst z obrazu w Pythonie za pomocą Aspose
   OCR i parsowania JSON w kilka minut.
-draft: false
 keywords:
 - get bounding box coordinates
 - extract text from image python

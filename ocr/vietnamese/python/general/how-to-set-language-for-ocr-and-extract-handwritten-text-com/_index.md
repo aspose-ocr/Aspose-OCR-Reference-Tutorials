@@ -4,7 +4,6 @@ category: general
 date: 2026-03-26
 description: Cách thiết lập ngôn ngữ trong công cụ OCR và trích xuất văn bản viết
   tay từ hình ảnh – hướng dẫn từng bước để chuyển đổi hình ảnh thành văn bản.
-draft: false
 keywords:
 - how to set language
 - extract handwritten text

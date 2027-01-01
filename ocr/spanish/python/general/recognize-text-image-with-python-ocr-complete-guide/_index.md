@@ -4,7 +4,6 @@ category: general
 date: 2026-06-28
 description: Aprende a reconocer imágenes de texto usando OCR de Python, extraer archivos
   PNG de texto e imprimir el texto reconocido con un manejo de errores robusto.
-draft: false
 keywords:
 - recognize text image
 - extract text png

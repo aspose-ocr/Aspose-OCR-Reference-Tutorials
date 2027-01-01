@@ -5,7 +5,6 @@ date: 2026-06-25
 description: Python में बैच OCR प्रोसेसिंग आसान बना दी गई है। जानिए कैसे इमेज बैच
   से टेक्स्ट निकालें और समानांतर थ्रेड्स के साथ बैच इमेज टेक्स्ट एक्सट्रैक्शन में
   माहिर बनें।
-draft: false
 keywords:
 - batch OCR processing
 - extract text from image batch

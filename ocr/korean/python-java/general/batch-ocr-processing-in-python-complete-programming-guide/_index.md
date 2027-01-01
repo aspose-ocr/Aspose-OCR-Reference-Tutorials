@@ -4,7 +4,6 @@ category: general
 date: 2026-06-25
 description: Python으로 배치 OCR 처리를 쉽게 할 수 있습니다. 이미지 배치에서 텍스트를 추출하는 방법과 병렬 스레드를 활용한 배치
   이미지 텍스트 추출을 마스터하세요.
-draft: false
 keywords:
 - batch OCR processing
 - extract text from image batch

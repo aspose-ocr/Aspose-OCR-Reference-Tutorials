@@ -5,7 +5,6 @@ date: 2026-07-24
 description: Proveďte OCR na obrázku v Javě pomocí několika řádků kódu. Naučte se,
   jak načíst obrázek pro OCR, extrahovat text z obrázku a efektivně rozpoznávat text
   z JPG.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

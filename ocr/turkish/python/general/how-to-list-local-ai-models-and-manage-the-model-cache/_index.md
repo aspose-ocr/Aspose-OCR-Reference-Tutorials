@@ -4,7 +4,6 @@ category: general
 date: 2026-12-03
 description: Yerel AI modellerini listelemeyi, model depolama yolunu almayı ve AI
   motorunun başlatıldığını birkaç basit adımda doğrulamayı öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

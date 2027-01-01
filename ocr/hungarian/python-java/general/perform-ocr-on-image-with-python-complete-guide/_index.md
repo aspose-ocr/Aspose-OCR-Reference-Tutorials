@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Végezz gyors OCR-t képen Pythonban. Tanuld meg, hogyan tölts be képet
   OCR-hez, hogyan nyerd ki a szöveget beolvasott űrlapról, és hogyan használd az OCR-t
   a kép felismerésére Pythonban.
-draft: false
 keywords:
 - perform OCR on image
 - load image for OCR

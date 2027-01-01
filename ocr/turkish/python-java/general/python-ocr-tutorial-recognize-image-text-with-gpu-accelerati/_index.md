@@ -5,7 +5,6 @@ date: 2026-06-06
 description: Python OCR öğreticisi, görüntü metnini tanıma, yüksek çözünürlüklü OCR
   gerçekleştirme ve GPU hızlandırmalı OCR kullanarak İspanyolca metin çıkarma yöntemlerini
   gösterir.
-draft: false
 keywords:
 - python ocr tutorial
 - recognize image text

@@ -5,7 +5,6 @@ date: 2026-06-22
 description: Wykonaj OCR na obrazie przy użyciu Pythona w zaledwie kilku linijkach.
   Dowiedz się, jak wczytać obraz do OCR, rozpoznać tekst z pliku PNG i efektywnie
   korzystać z silnika OCR.
-draft: false
 keywords:
 - perform OCR on image
 - recognize text from PNG

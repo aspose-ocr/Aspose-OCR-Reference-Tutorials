@@ -4,7 +4,6 @@ category: general
 date: 2026-06-22
 description: Learn how to clean OCR text using an OCR post processor in Python. Step‑by‑step
   code, explanations, and tips for reliable structured JSON output.
-draft: false
 keywords:
 - clean OCR text
 - OCR post processor

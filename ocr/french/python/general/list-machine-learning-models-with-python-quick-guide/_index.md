@@ -5,7 +5,6 @@ date: 2026-01-02
 description: Lister les modèles d’apprentissage automatique en Python – apprenez comment
   vérifier les modèles disponibles, visualiser les modèles d’IA localement et lister
   les modèles avec Python en utilisant ai_engine_module.
-draft: false
 keywords:
 - list machine learning models
 - check available models

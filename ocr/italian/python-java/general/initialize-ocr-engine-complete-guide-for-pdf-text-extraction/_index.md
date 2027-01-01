@@ -5,7 +5,6 @@ date: 2026-06-25
 description: Inizializza il motore OCR in Python per estrarre testo da PDF multipagina
   utilizzando dizionari personalizzati, impostazioni linguistiche e targeting delle
   regioni.
-draft: false
 keywords:
 - initialize OCR engine
 - configure OCR language

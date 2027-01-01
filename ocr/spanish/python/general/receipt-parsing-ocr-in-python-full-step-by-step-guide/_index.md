@@ -4,7 +4,6 @@ category: general
 date: 2026-06-28
 description: Análisis de recibos con OCR en Python hecho fácil – aprende cómo extraer
   datos de recibos, cargar OCR de imágenes y ver un ejemplo completo de OCR en Python.
-draft: false
 keywords:
 - receipt parsing OCR
 - how to extract receipt

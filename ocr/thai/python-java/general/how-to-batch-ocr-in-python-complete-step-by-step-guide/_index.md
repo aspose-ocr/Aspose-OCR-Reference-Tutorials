@@ -4,7 +4,6 @@ category: general
 date: 2026-06-28
 description: วิธีทำ OCR เป็นชุดโดยใช้ Python เรียนรู้การทำ OCR หลายภาพ แยกข้อความจากไฟล์
   PNG และแปลงภาพเป็นข้อความด้วยบทเรียน OCR แบบเต็มใน Python
-draft: false
 keywords:
 - how to batch OCR
 - ocr multiple images

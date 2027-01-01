@@ -4,7 +4,6 @@ category: general
 date: 2026-05-31
 description: Poznaj, jak używać regionu zainteresowania OCR do wczytywania obrazu
   i wyodrębniania tekstu z prostokąta, co jest idealne do rozpoznawania kwoty na fakturze.
-draft: false
 keywords:
 - ocr region of interest
 - extract text from rectangle

@@ -4,7 +4,6 @@ category: general
 date: 2026-07-05
 description: 이미지를 빠르게 기울기 보정하는 방법. OCR을 위한 이미지 전처리, 이미지 회전 보정, 그리고 Python으로 스캔을 텍스트로
   변환하는 방법을 배워보세요.
-draft: false
 keywords:
 - how to deskew image
 - preprocess image for ocr

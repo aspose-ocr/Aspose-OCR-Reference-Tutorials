@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-04-26
 description: 如何在 Python 中使用執行緒載入影像以進行 OCR。只需幾個步驟，即可學習使用回呼、背景執行緒和影像載入的非同步 OCR 處理。
-draft: false
 keywords:
 - how to use threading
 - load image for OCR

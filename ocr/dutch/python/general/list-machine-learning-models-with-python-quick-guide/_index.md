@@ -5,7 +5,6 @@ date: 2026-01-02
 description: lijst machine learning-modellen in Python – leer hoe je beschikbare modellen
   kunt controleren, AI-modellen lokaal kunt bekijken en modellen kunt opsommen met
   Python via ai_engine_module.
-draft: false
 keywords:
 - list machine learning models
 - check available models

@@ -5,7 +5,6 @@ date: 2026-06-28
 description: A nyugták feldolgozása OCR-rel Pythonban egyszerű – tanulja meg, hogyan
   lehet kinyerni a nyugta adatokat, betölteni a képet OCR-rel, és megtekinteni egy
   teljes Python OCR példát.
-draft: false
 keywords:
 - receipt parsing OCR
 - how to extract receipt

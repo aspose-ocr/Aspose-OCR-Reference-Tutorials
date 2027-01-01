@@ -4,7 +4,6 @@ category: general
 date: 2026-05-03
 description: دورة بايثون لتقنية OCR تُظهر كيفية تحميل ملفات PNG، والتعرف على النص
   من الصورة، وموارد الذكاء الاصطناعي المجانية لمعالجة OCR على دفعات.
-draft: false
 keywords:
 - python ocr tutorial
 - batch ocr processing

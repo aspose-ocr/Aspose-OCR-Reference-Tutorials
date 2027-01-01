@@ -4,7 +4,6 @@ category: general
 date: 2026-06-16
 description: OCR‑rutavgränsningshandledning i Java visar hur man extraherar text från
   en bild, läser text från en bild och får OCR‑tillförlitlighetspoäng för JPG‑filer.
-draft: false
 keywords:
 - ocr bounding box
 - extract text from image

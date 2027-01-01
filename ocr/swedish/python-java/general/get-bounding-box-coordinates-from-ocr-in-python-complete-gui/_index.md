@@ -5,7 +5,6 @@ date: 2026-06-22
 description: Hämta koordinater för omgivningsrutor från bilder med Python. Lär dig
   hur du extraherar text från bild med Python med Aspose OCR och JSON‑parsning på
   några minuter.
-draft: false
 keywords:
 - get bounding box coordinates
 - extract text from image python

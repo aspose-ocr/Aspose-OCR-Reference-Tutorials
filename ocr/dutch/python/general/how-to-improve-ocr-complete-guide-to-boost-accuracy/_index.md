@@ -5,7 +5,6 @@ date: 2026-07-15
 description: Hoe je OCR‑resultaten snel verbetert. Leer tekst uit afbeeldingen te
   extraheren, OCR‑fouten te corrigeren en de OCR‑nauwkeurigheid te verbeteren met
   een eenvoudige Python‑postprocessor.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

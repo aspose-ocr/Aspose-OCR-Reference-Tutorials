@@ -5,7 +5,6 @@ date: 2026-03-26
 description: Python ile OCR ve AI kullanarak görüntüyü tabloya dönüştürün. Görüntüden
   tablo çıkarmayı, OCR doğruluğunu artırmayı ve hızlı bir şekilde yapılandırılmış
   sonuçlar elde etmeyi öğrenin.
-draft: false
 keywords:
 - convert image to table
 - extract table from image

@@ -5,7 +5,6 @@ date: 2026-02-22
 description: Comment supprimer des fichiers en Python et vider rapidement le cache
   du modèle. Apprenez à lister les fichiers d’un répertoire en Python, filtrer les
   fichiers par extension et supprimer un fichier en Python en toute sécurité.
-draft: false
 keywords:
 - how to delete files
 - clear model cache

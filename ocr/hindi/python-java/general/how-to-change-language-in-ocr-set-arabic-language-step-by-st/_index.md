@@ -4,7 +4,6 @@ category: general
 date: 2026-06-22
 description: OCR इंजन में भाषा को जल्दी बदलने का तरीका। सरल कोड का उपयोग करके अरबी
   (ar) OCR भाषा सेट करना सीखें और सामान्य समस्याओं से बचें।
-draft: false
 keywords:
 - how to change language
 - ocr language arabic

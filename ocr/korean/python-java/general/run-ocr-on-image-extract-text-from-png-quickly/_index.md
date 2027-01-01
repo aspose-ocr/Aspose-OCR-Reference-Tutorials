@@ -4,7 +4,6 @@ category: general
 date: 2026-03-18
 description: 이미지에 OCR을 실행하여 PNG에서 텍스트를 추출하고 검색 가능한 PDF를 생성합니다. 몇 분 안에 텍스트 이미지를 인식하고
   PNG를 PDF로 변환하는 방법을 배워보세요.
-draft: false
 keywords:
 - run OCR on image
 - extract text from png

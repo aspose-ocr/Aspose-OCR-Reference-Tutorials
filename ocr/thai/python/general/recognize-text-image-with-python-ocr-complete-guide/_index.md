@@ -4,7 +4,6 @@ category: general
 date: 2026-06-28
 description: เรียนรู้วิธีจดจำภาพข้อความด้วย Python OCR, แยกไฟล์ PNG ที่มีข้อความ,
   และพิมพ์ข้อความที่จดจำได้พร้อมการจัดการข้อผิดพลาดอย่างแข็งแรง.
-draft: false
 keywords:
 - recognize text image
 - extract text png

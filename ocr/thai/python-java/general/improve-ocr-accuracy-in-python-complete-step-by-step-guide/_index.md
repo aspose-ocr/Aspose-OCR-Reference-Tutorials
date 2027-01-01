@@ -4,7 +4,6 @@ category: general
 date: 2026-05-31
 description: ปรับปรุงความแม่นยำของ OCR ด้วย Python โดยการทำการประมวลผลล่วงหน้าภาพสำหรับ
   OCR เรียนรู้วิธีดึงข้อความจากไฟล์ภาพ, จำแนกข้อความจาก PNG, และเพิ่มผลลัพธ์.
-draft: false
 keywords:
 - improve OCR accuracy
 - preprocess image for OCR

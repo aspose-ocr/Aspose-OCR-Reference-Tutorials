@@ -5,7 +5,6 @@ date: 2026-09-08
 description: Μάθετε πώς να ορίσετε την άδεια Aspose σε C# ενσωματώνοντας το αρχείο
   .lic και ανακτώντας το manifest resource stream, ενεργοποιώντας μια πλήρως αδειοδοτημένη
   OCR engine.
-draft: false
 keywords:
 - set aspose license c#
 - c# read embedded resource

@@ -4,7 +4,6 @@ category: general
 date: 2026-03-26
 description: How to set language in an OCR engine and extract handwritten text from
   images – step‑by‑step tutorial to convert image to text.
-draft: false
 keywords:
 - how to set language
 - extract handwritten text

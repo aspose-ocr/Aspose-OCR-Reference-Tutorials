@@ -4,7 +4,6 @@ category: general
 date: 2026-06-25
 description: Προεπεξεργασία εικόνας για OCR και αναγνώριση κειμένου από σαρωμένο έγγραφο
   με χρήση Python. Αναλυτικός οδηγός βήμα‑βήμα με πλήρη κώδικα.
-draft: false
 keywords:
 - preprocess image for OCR
 - recognize text from scanned document

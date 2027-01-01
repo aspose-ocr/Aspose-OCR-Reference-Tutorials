@@ -5,7 +5,6 @@ date: 2026-06-16
 description: Учебник по ограничивающим рамкам OCR на Java демонстрирует, как извлекать
   текст из изображения, считывать текст с изображения и получать оценку уверенности
   OCR для JPG‑файлов.
-draft: false
 keywords:
 - ocr bounding box
 - extract text from image

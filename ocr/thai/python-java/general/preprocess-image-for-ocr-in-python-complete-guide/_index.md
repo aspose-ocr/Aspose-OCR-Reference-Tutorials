@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-25
 description: เตรียมภาพสำหรับ OCR และจดจำข้อความจากเอกสารสแกนโดยใช้ Python. สอนแบบขั้นตอนต่อขั้นตอนพร้อมโค้ดเต็ม.
-draft: false
 keywords:
 - preprocess image for OCR
 - recognize text from scanned document

@@ -5,7 +5,6 @@ date: 2026-03-18
 description: Python ve Aspose OCR kullanarak PNG'den metin çıkarın. OCR için görüntüyü
   nasıl yükleyeceğinizi, birden fazla dosyada OCR çalıştırmayı ve paralel görüntü
   tanıma ile toplu OCR görüntülerine ulaşmayı öğrenin.
-draft: false
 keywords:
 - extract text from png
 - ocr multiple files

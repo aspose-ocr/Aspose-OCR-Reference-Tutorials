@@ -5,7 +5,6 @@ date: 2026-03-26
 description: Wie man die Sprache in einer OCR‑Engine einstellt und handgeschriebenen
   Text aus Bildern extrahiert – Schritt‑für‑Schritt‑Tutorial zur Umwandlung von Bild
   zu Text.
-draft: false
 keywords:
 - how to set language
 - extract handwritten text

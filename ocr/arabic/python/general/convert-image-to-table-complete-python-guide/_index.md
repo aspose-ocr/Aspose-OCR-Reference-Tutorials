@@ -4,7 +4,6 @@ category: general
 date: 2026-03-26
 description: تحويل الصورة إلى جدول باستخدام بايثون و OCR والذكاء الاصطناعي. تعلم كيفية
   استخراج الجدول من الصورة، تحسين دقة OCR، والحصول على نتائج منظمة بسرعة.
-draft: false
 keywords:
 - convert image to table
 - extract table from image

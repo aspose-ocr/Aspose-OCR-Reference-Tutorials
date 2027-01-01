@@ -4,7 +4,6 @@ category: general
 date: 2026-04-26
 description: Jak rychle rozpoznávat obrázky v Pythonu. Naučte se pipeline pro rozpoznávání
   obrázků, dávkové zpracování a automatizaci rozpoznávání obrázků pomocí AI.
-draft: false
 keywords:
 - how to recognize images
 - image recognition pipeline

@@ -4,7 +4,6 @@ category: general
 date: 2026-06-28
 description: Ανάλυση αποδείξεων με OCR σε Python εύκολα – μάθετε πώς να εξάγετε δεδομένα
   απόδείξεων, να φορτώσετε OCR εικόνας και να δείτε ένα πλήρες παράδειγμα OCR σε Python.
-draft: false
 keywords:
 - receipt parsing OCR
 - how to extract receipt

@@ -5,7 +5,6 @@ date: 2026-06-25
 description: Łatwe przetwarzanie wsadowe OCR w Pythonie. Dowiedz się, jak wyodrębnić
   tekst z partii obrazów i opanuj ekstrakcję tekstu z partii obrazów przy użyciu wątków
   równoległych.
-draft: false
 keywords:
 - batch OCR processing
 - extract text from image batch

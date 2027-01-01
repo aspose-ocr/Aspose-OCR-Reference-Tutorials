@@ -5,7 +5,6 @@ date: 2026-06-22
 description: دورة تعليمية للـ OCR الدفعي في بايثون تُظهر كيفية تشغيل OCR متعدد الخيوط
   على مجلد من صور PNG باستخدام Tesseract و pathlib. تعلم OCR للصور الدفعي بسرعة في
   بايثون.
-draft: false
 keywords:
 - python batch ocr tutorial
 - multithreaded OCR in Python

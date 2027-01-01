@@ -4,7 +4,6 @@ category: general
 date: 2026-07-05
 description: Crie PDF pesquisável com Python. Aprenda a fazer OCR em um PNG escaneado,
   converter PDF de imagem escaneada e obter um PDF pesquisável em minutos.
-draft: false
 keywords:
 - create searchable pdf
 - convert scanned image pdf

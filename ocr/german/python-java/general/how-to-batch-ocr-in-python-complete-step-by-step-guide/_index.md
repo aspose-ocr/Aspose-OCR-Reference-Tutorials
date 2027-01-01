@@ -5,7 +5,6 @@ date: 2026-06-28
 description: Wie man OCR stapelweise mit Python verwendet. Lernen Sie, mehrere Bilder
   zu OCRen, Text aus PNGs zu extrahieren und Bilder in Text zu konvertieren – ein
   umfassendes Python-OCR-Tutorial.
-draft: false
 keywords:
 - how to batch OCR
 - ocr multiple images

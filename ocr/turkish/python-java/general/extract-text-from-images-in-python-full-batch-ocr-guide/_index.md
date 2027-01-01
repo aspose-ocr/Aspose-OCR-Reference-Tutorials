@@ -5,7 +5,6 @@ date: 2026-06-19
 description: Görsellerden metin çıkarın Python’da basit bir OCR motoru ile. Tarama
   görüntülerini metne dönüştürmeyi, resimlerden metin tanımayı ve Python’da görüntü
   dosyalarını verimli bir şekilde listelemeyi öğrenin.
-draft: false
 keywords:
 - extract text from images
 - convert scanned images to text

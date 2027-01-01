@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Извлеките текст из изображения с помощью OCR на Python. Узнайте, как
   загрузить изображение для OCR, считать текст из области и извлечь текст из счета‑фактуры
   несколькими строками кода.
-draft: false
 keywords:
 - extract text from image
 - read text from region

@@ -4,7 +4,6 @@ category: general
 date: 2026-06-06
 description: كيفية التعرف الضوئي على النص في ملفات PDF وإنشاء ملفات PDF قابلة للبحث
   من الصور باستخدام بايثون. تعلم إضافة نص قابل للبحث وتحويل الصورة إلى PDF/A في دقائق.
-draft: false
 keywords:
 - how to ocr pdf
 - create searchable pdf

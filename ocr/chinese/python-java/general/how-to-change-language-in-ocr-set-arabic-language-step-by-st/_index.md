@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-22
 description: 如何快速更改 OCR 引擎的语言。学习使用简易代码设置阿拉伯语（ar）OCR 语言，并避免常见陷阱。
-draft: false
 keywords:
 - how to change language
 - ocr language arabic

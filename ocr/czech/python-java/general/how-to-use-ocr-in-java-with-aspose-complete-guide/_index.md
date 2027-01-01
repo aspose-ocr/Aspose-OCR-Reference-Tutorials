@@ -5,7 +5,6 @@ date: 2026-06-19
 description: Naučte se, jak používat OCR v Javě s Aspose. Tento krok‑za‑krokem průvodce
   zahrnuje automatické vyrovnání obrázků, automatickou detekci jazyka a snadné získání
   textu z obrázku.
-draft: false
 keywords:
 - how to use OCR
 - auto language detection

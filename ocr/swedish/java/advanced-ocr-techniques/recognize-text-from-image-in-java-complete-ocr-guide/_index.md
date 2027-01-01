@@ -4,7 +4,6 @@ category: general
 date: 2026-08-12
 description: Känn igen text från bild med Java OCR-motor. Lär dig hur du extraherar
   text från bild, förbättrar OCR‑noggrannhet och förbehandlar bild för OCR på PNG‑filer.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

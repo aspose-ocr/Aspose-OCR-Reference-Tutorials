@@ -4,7 +4,6 @@ category: general
 date: 2026-07-21
 description: recognize text from image with Aspose OCR and learn how to auto download
   AI model for seamless OCR enhancement.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

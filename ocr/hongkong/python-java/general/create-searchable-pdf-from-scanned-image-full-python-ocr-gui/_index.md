@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-07-05
 description: 使用 Python 建立可搜尋的 PDF。了解如何對掃描的 PNG 進行 OCR、將掃描的影像 PDF 轉換，並在數分鐘內獲得可搜尋的 PDF。
-draft: false
 keywords:
 - create searchable pdf
 - convert scanned image pdf

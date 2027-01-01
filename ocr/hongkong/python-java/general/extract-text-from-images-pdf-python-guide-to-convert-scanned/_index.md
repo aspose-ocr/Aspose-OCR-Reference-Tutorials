@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-06
 description: 使用 Python OCR 從圖片 PDF 中提取文字。了解如何透過非同步批次辨識快速將掃描文件轉換為文字。
-draft: false
 keywords:
 - extract text from images pdf
 - convert scanned documents to text

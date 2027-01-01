@@ -5,7 +5,6 @@ date: 2026-06-25
 description: Hướng dẫn OCR bằng Python cho thấy cách trích xuất văn bản từ các tệp
   PNG, đọc hình ảnh chứa văn bản và nhận dạng văn bản trong hình ảnh bằng một công
   cụ đơn giản, không có bản quyền.
-draft: false
 keywords:
 - python ocr tutorial
 - extract text png

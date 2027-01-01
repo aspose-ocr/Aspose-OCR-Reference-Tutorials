@@ -4,7 +4,6 @@ category: general
 date: 2026-06-22
 description: Proveďte OCR na obrázku pomocí Pythonu během několika řádků. Naučte se,
   jak načíst obrázek pro OCR, rozpoznat text z PNG a efektivně používat OCR engine.
-draft: false
 keywords:
 - perform OCR on image
 - recognize text from PNG

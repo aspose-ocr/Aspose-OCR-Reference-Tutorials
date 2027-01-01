@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Python’da görüntü üzerinde hızlı bir şekilde OCR gerçekleştirin. OCR
   için görüntüyü nasıl yükleyeceğinizi, taranmış formdan metni nasıl çıkaracağınızı
   ve OCR’yi Python’da görüntü tanıma için nasıl kullanacağınızı öğrenin.
-draft: false
 keywords:
 - perform OCR on image
 - load image for OCR

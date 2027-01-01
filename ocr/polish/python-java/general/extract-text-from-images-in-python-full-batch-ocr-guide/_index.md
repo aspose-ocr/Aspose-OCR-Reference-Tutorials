@@ -5,7 +5,6 @@ date: 2026-06-19
 description: Wyodrębnij tekst z obrazów w Pythonie za pomocą prostego silnika OCR.
   Dowiedz się, jak konwertować zeskanowane obrazy na tekst, rozpoznawać tekst na zdjęciach
   oraz efektywnie wyświetlać pliki graficzne w Pythonie.
-draft: false
 keywords:
 - extract text from images
 - convert scanned images to text

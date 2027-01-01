@@ -5,7 +5,6 @@ date: 2026-06-06
 description: Jalankan OCR pada gambar menggunakan Python dan lihat skor kepercayaan.
   Pelajari cara memfilter kata dengan kepercayaan rendah, mengatur ambang batas, dan
   menangani kasus tepi.
-draft: false
 keywords:
 - run OCR on image
 - Python OCR tutorial

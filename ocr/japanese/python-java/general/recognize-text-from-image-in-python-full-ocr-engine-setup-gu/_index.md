@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-06
 description: PythonのOCRエンジンを使用して画像からテキストを認識します。OCRエンジンの設定方法と、クラウド処理で数分で画像からテキストを抽出する方法を学びましょう。
-draft: false
 keywords:
 - recognize text from image
 - extract text from image

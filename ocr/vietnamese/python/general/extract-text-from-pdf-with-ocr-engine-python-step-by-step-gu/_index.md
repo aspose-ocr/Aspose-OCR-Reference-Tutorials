@@ -4,7 +4,6 @@ category: general
 date: 2026-01-12
 description: Trích xuất văn bản từ PDF bằng công cụ OCR Python – học cách đọc PDF
   với OCR, tải hình ảnh cho OCR và nhận kết quả có cấu trúc.
-draft: false
 keywords:
 - extract text from pdf
 - read pdf with ocr

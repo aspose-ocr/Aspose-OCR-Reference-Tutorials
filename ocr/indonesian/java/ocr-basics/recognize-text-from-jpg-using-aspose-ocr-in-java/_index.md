@@ -5,7 +5,6 @@ date: 2026-06-22
 description: Mengenali teks dari JPG di Java dengan Aspose OCR – pelajari cara memuat
   gambar untuk OCR, mengekstrak teks dari gambar, dan mengonversi gambar menjadi teks
   dengan cepat.
-draft: false
 keywords:
 - recognize text from jpg
 - extract text from image

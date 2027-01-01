@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-19
 description: 免费 AI 资源指导您使用 OCR 引擎的 Python 代码从图像中提取文本。学习加载图像 OCR、后处理和清理 OCR。
-draft: false
 keywords:
 - free ai resources
 - extract text image

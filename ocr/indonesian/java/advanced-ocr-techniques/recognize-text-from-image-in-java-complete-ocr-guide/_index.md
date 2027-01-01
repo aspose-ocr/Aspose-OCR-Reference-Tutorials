@@ -5,7 +5,6 @@ date: 2026-08-12
 description: Mengenali teks dari gambar menggunakan mesin OCR Java. Pelajari cara
   mengekstrak teks dari gambar, meningkatkan akurasi OCR, dan melakukan pra‑pemrosesan
   gambar untuk OCR pada file PNG.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

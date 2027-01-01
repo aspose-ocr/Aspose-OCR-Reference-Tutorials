@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Utför OCR på bild i Python snabbt. Lär dig hur du laddar bild för OCR,
   extraherar text från skannad blankett och använder OCR för att känna igen bild i
   Python.
-draft: false
 keywords:
 - perform OCR on image
 - load image for OCR

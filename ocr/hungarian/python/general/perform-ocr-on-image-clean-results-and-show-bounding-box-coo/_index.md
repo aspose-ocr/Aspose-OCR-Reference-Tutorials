@@ -5,7 +5,6 @@ date: 2026-03-28
 description: Képen OCR-t hajtson végre, és kapjon tiszta szöveget a körülhatároló
   doboz koordinátáival. Tanulja meg, hogyan lehet kinyerni az OCR-t, megtisztítani
   azt, és lépésről lépésre megjeleníteni az eredményeket.
-draft: false
 keywords:
 - perform OCR on image
 - how to extract OCR

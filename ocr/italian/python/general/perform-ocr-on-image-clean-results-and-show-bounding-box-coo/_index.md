@@ -5,7 +5,6 @@ date: 2026-03-28
 description: Esegui OCR sull'immagine e ottieni testo pulito con le coordinate delle
   bounding box. Scopri come estrarre l'OCR, pulire l'OCR e visualizzare i risultati
   passo dopo passo.
-draft: false
 keywords:
 - perform OCR on image
 - how to extract OCR

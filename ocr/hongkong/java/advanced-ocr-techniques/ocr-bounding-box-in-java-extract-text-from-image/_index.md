@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-16
 description: Java 的 OCR 邊框教學示範如何從圖像中提取文字、讀取圖像文字，並取得 JPG 檔案的 OCR 可信度分數。
-draft: false
 keywords:
 - ocr bounding box
 - extract text from image

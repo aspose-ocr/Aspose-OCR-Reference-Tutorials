@@ -4,7 +4,6 @@ category: general
 date: 2026-06-06
 description: OCR gambar PNG dengan Python – pelajari cara mengekstrak teks dari gambar,
   jalankan contoh OCR Python, dan bahkan baca teks bahasa Yunani kuno dengan mudah.
-draft: false
 keywords:
 - ocr png image
 - extract text from image

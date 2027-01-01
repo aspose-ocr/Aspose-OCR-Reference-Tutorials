@@ -5,7 +5,6 @@ date: 2026-02-22
 description: Μάθετε πώς να εξάγετε κείμενο OCR και να βελτιώσετε την ακρίβεια του
   OCR με επεξεργασία AI. Καθαρίστε εύκολα το κείμενο OCR σε Python με ένα βήμα‑προς‑βήμα
   παράδειγμα.
-draft: false
 keywords:
 - how to extract OCR
 - improve OCR accuracy

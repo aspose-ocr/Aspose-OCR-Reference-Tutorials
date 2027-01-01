@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-22
 description: 學習如何使用 Python 的 OCR 後處理器清理 OCR 文字。逐步程式碼、說明與可靠結構化 JSON 輸出的技巧。
-draft: false
 keywords:
 - clean OCR text
 - OCR post processor

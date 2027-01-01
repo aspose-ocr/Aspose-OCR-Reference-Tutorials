@@ -5,7 +5,6 @@ date: 2026-04-26
 description: Как пакетно выполнять OCR ваших документов и извлекать текст из сканов
   в Python. Узнайте пошаговую пакетную обработку с OcrEngine для вывода в формате
   JSON.
-draft: false
 keywords:
 - how to batch OCR
 - extract text from scans

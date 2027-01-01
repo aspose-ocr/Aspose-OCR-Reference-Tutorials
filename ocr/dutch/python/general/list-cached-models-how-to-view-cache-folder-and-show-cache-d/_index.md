@@ -5,7 +5,6 @@ date: 2026-02-22
 description: Leer hoe je gecachte modellen kunt opsommen en snel de cachemap op je
   computer kunt weergeven. Inclusief stappen om de cachemap te bekijken en lokale
   AI‑modelopslag te beheren.
-draft: false
 keywords:
 - list cached models
 - show cache directory

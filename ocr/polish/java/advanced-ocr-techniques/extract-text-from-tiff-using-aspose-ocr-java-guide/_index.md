@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Wyodrębnij tekst z pliku TIFF przy użyciu Aspose OCR Java w równoległym
   środowisku przetwarzania OCR. Ten zwięzły przykład Aspose OCR Java pokazuje, jak
   zwiększyć wydajność dzięki wielowątkowości wielordzeniowej.
-draft: false
 keywords:
 - extract text from tiff
 - aspose ocr java example

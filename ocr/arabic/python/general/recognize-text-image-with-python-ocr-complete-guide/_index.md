@@ -4,7 +4,6 @@ category: general
 date: 2026-06-28
 description: تعرّف على كيفية التعرف على صور النص باستخدام OCR في بايثون، استخراج ملفات
   PNG النصية، وطباعة النص المُعترف به مع معالجة أخطاء قوية.
-draft: false
 keywords:
 - recognize text image
 - extract text png

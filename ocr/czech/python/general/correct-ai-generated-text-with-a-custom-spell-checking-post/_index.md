@@ -4,7 +4,6 @@ category: general
 date: 2026-08-15
 description: Okamžitě opravte text generovaný AI aplikací kontroly pravopisu v Pythonu.
   Naučte se znovupoužitelný postprocesor, který čistí výstup LLM.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

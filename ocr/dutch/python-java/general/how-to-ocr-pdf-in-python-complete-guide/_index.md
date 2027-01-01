@@ -4,7 +4,6 @@ category: general
 date: 2026-06-16
 description: Hoe PDF's OCR'en met Python in enkele minuten – leer tekst uit PDF's
   te extraheren, OCR op PDF's uit te voeren en gescande PDF-tekst efficiënt te converteren.
-draft: false
 keywords:
 - how to OCR PDF
 - extract text from PDF

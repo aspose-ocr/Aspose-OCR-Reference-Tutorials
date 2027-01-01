@@ -4,7 +4,6 @@ category: general
 date: 2026-06-22
 description: التعرف على النص من ملف JPG في جافا باستخدام Aspose OCR – تعلم كيفية تحميل
   الصورة للتعرف الضوئي على الأحرف، استخراج النص من الصورة، وتحويل الصورة إلى نص بسرعة.
-draft: false
 keywords:
 - recognize text from jpg
 - extract text from image

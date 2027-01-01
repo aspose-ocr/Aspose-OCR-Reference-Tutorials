@@ -4,7 +4,6 @@ category: general
 date: 2026-04-26
 description: Hur man snabbt känner igen bilder med Python. Lär dig en bildigenkänningspipeline,
   batchbearbetning och automatisera bildigenkänning med AI.
-draft: false
 keywords:
 - how to recognize images
 - image recognition pipeline

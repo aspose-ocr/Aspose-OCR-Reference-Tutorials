@@ -5,7 +5,6 @@ date: 2026-07-24
 description: Végezzen OCR-t képen Java-val néhány sor kóddal. Tanulja meg, hogyan
   töltsön be képet OCR-hez, hogyan nyerjen ki szöveget a képből, és hogyan ismerje
   fel hatékonyan a JPG-ből származó szöveget.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

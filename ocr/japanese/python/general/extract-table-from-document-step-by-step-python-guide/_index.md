@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-01-02
 description: Python を使用してドキュメントからテーブルを抽出します。PDF からテーブルを読み取り、テーブル行をクリーンで再利用可能なソリューションでイテレートする方法を学びましょう。
-draft: false
 keywords:
 - extract table from document
 - how to read tables from pdf

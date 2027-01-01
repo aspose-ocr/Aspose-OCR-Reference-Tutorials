@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Voer snel OCR uit op een afbeelding in Python. Leer hoe je een afbeelding
   laadt voor OCR, tekst uit een gescand formulier extraheert en OCR gebruikt om een
   afbeelding te herkennen in Python.
-draft: false
 keywords:
 - perform OCR on image
 - load image for OCR

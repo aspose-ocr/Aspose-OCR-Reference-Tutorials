@@ -5,7 +5,6 @@ date: 2026-06-06
 description: Python का उपयोग करके छवि पर OCR चलाएँ और विश्वास स्कोर देखें। सीखें कि
   कम‑विश्वास वाले शब्दों को कैसे फ़िल्टर करें, थ्रेशोल्ड सेट करें, और किनारी मामलों
   को कैसे संभालें।
-draft: false
 keywords:
 - run OCR on image
 - Python OCR tutorial

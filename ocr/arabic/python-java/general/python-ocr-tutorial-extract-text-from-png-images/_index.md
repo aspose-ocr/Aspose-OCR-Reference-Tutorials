@@ -4,7 +4,6 @@ category: general
 date: 2026-06-25
 description: دروس OCR بلغة بايثون تُظهر لك كيفية استخراج النص من ملفات PNG، قراءة
   النص في الصورة، والتعرف على نص الصورة باستخدام محرك بسيط خالٍ من الترخيص.
-draft: false
 keywords:
 - python ocr tutorial
 - extract text png

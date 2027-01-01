@@ -5,7 +5,6 @@ date: 2026-06-25
 description: Αρχικοποιήστε τη μηχανή OCR στην Python για την εξαγωγή κειμένου από
   πολυσελιδικά PDF χρησιμοποιώντας προσαρμοσμένα λεξικά, ρυθμίσεις γλώσσας και στόχευση
   περιοχής.
-draft: false
 keywords:
 - initialize OCR engine
 - configure OCR language

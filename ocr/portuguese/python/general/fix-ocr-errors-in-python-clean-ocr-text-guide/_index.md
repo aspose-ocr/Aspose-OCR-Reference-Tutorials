@@ -5,7 +5,6 @@ date: 2026-03-18
 description: Corrija erros de OCR em Python rapidamente. Aprenda como limpar OCR,
   como limpar texto OCR, substituir zero por O e aplicar pós‑processamento de OCR
   em Python.
-draft: false
 keywords:
 - fix OCR errors
 - how to clean OCR

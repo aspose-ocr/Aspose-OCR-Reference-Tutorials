@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-25
 description: ดึงข้อความจากภาพโดยใช้ OCR ใน Java กับ Aspose OCR. เรียนรู้วิธีแปลงภาพเป็นข้อความที่ค้นหาได้อย่างรวดเร็วและเชื่อถือได้.
-draft: false
 keywords:
 - extract text from image using OCR
 - convert image to searchable text

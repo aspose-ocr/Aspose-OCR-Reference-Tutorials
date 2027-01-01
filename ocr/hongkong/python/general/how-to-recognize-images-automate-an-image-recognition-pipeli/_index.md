@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-04-26
 description: 如何使用 Python 快速辨識圖像。學習圖像辨識流程、批次處理，並使用 AI 自動化圖像辨識。
-draft: false
 keywords:
 - how to recognize images
 - image recognition pipeline

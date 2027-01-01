@@ -5,7 +5,6 @@ date: 2026-04-26
 description: Jak przetwarzać dokumenty wsadowo przy użyciu OCR i wyodrębniać tekst
   ze skanów w Pythonie. Naucz się krok po kroku przetwarzania wsadowego z OcrEngine,
   aby uzyskać wynik w formacie JSON.
-draft: false
 keywords:
 - how to batch OCR
 - extract text from scans

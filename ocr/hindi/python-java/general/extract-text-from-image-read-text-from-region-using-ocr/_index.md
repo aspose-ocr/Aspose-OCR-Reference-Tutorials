@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Python OCR का उपयोग करके छवि से टेक्स्ट निकालें। जानें कि OCR के लिए
   छवि कैसे लोड करें, क्षेत्र से टेक्स्ट पढ़ें, और कुछ लाइनों के कोड से इनवॉइस से टेक्स्ट
   निकालें।
-draft: false
 keywords:
 - extract text from image
 - read text from region

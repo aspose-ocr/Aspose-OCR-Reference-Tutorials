@@ -5,7 +5,6 @@ date: 2026-06-19
 description: Cách thực hiện OCR từng bước và cải thiện độ chính xác của OCR bằng các
   kỹ thuật OCR văn bản thuần. Tìm hiểu quy trình nhanh chóng để trích xuất văn bản
   đáng tin cậy.
-draft: false
 keywords:
 - how to run OCR
 - improve OCR accuracy

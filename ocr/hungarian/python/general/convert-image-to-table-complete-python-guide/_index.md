@@ -5,7 +5,6 @@ date: 2026-03-26
 description: Kép átalakítása táblázattá Python segítségével OCR-rel és AI-val. Tanulja
   meg, hogyan lehet táblázatot kinyerni a képből, javítani az OCR pontosságát, és
   gyorsan strukturált eredményeket kapni.
-draft: false
 keywords:
 - convert image to table
 - extract table from image

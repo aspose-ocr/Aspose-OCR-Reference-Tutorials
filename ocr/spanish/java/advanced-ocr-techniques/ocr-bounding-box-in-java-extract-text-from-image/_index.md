@@ -5,7 +5,6 @@ date: 2026-06-16
 description: El tutorial de cuadro delimitador OCR en Java muestra cómo extraer texto
   de una imagen, leer texto de una imagen y obtener la puntuación de confianza OCR
   para archivos JPG.
-draft: false
 keywords:
 - ocr bounding box
 - extract text from image

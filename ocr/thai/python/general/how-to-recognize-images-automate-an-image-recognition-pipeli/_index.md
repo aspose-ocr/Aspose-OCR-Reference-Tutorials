@@ -4,7 +4,6 @@ category: general
 date: 2026-04-26
 description: วิธีจดจำภาพอย่างรวดเร็วด้วย Python. เรียนรู้กระบวนการจดจำภาพ การประมวลผลแบบกลุ่ม
   และทำให้การจดจำภาพเป็นอัตโนมัติด้วย AI.
-draft: false
 keywords:
 - how to recognize images
 - image recognition pipeline

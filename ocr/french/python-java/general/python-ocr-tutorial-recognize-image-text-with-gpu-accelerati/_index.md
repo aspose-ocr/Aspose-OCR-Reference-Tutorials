@@ -5,7 +5,6 @@ date: 2026-06-06
 description: Tutoriel OCR en Python montrant comment reconnaître le texte d’une image,
   réaliser une OCR haute résolution et extraire du texte espagnol à l’aide d’une OCR
   accélérée par GPU.
-draft: false
 keywords:
 - python ocr tutorial
 - recognize image text

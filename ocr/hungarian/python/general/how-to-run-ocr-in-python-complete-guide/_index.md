@@ -5,7 +5,6 @@ date: 2026-06-19
 description: Hogyan végezzünk OCR-t lépésről lépésre, és javítsuk az OCR pontosságát
   egyszerű szöveges OCR technikákkal. Ismerje meg a gyors munkafolyamatot a megbízható
   szövegkinyeréshez.
-draft: false
 keywords:
 - how to run OCR
 - improve OCR accuracy

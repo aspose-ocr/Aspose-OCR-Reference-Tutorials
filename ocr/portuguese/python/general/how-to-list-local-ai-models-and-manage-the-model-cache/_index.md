@@ -4,7 +4,6 @@ category: general
 date: 2026-12-03
 description: Aprenda a listar modelos de IA locais, recuperar o caminho de armazenamento
   do modelo e verificar se o motor de IA está inicializado em alguns passos simples.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

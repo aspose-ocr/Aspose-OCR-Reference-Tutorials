@@ -4,7 +4,6 @@ category: general
 date: 2026-07-24
 description: สร้างตัวประมวลผลการตรวจสอบการสะกดโดยใช้ Aspose OCR AI เรียนรู้การกำหนดค่าโมเดล,
   รัน post‑processor และดึงข้อความที่แก้ไขแล้วในไม่กี่นาที.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

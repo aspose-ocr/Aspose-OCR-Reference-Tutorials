@@ -4,7 +4,6 @@ category: general
 date: 2026-07-05
 description: Görüntüyü hızlıca eğriltmeyi düzeltme. OCR için görüntüyü ön işleme,
   görüntü dönüşünü düzeltme ve taramayı Python ile metne dönüştürmeyi öğrenin.
-draft: false
 keywords:
 - how to deskew image
 - preprocess image for ocr

@@ -5,7 +5,6 @@ date: 2026-07-24
 description: Utwórz procesor sprawdzania pisowni przy użyciu Aspose OCR AI. Dowiedz
   się, jak skonfigurować model, uruchomić post‑procesor i uzyskać poprawiony tekst
   w ciągu kilku minut.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

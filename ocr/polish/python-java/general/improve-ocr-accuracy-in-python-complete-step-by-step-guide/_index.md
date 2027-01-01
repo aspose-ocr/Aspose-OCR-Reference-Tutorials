@@ -5,7 +5,6 @@ date: 2026-05-31
 description: Popraw dokładność OCR w Pythonie, przetwarzając obrazy przed rozpoznawaniem.
   Dowiedz się, jak wyodrębniać tekst z plików graficznych, rozpoznawać tekst z PNG
   i zwiększać wyniki.
-draft: false
 keywords:
 - improve OCR accuracy
 - preprocess image for OCR

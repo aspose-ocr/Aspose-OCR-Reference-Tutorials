@@ -4,7 +4,6 @@ category: general
 date: 2026-04-26
 description: Cách nhận dạng hình ảnh nhanh chóng bằng Python. Tìm hiểu quy trình nhận
   dạng hình ảnh, xử lý hàng loạt và tự động hoá nhận dạng hình ảnh bằng AI.
-draft: false
 keywords:
 - how to recognize images
 - image recognition pipeline

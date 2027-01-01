@@ -4,7 +4,6 @@ category: general
 date: 2026-05-31
 description: OCR के रुचि क्षेत्र (ROI) का उपयोग करके OCR के लिए छवि लोड करना और आयत
   से टेक्स्ट निकालना सीखें, बिल पर राशि पहचानने के लिए एकदम उपयुक्त।
-draft: false
 keywords:
 - ocr region of interest
 - extract text from rectangle

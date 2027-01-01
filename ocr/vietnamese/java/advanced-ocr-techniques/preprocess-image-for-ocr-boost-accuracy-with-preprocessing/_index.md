@@ -4,7 +4,6 @@ category: general
 date: 2026-05-31
 description: Tiền xử lý hình ảnh cho OCR nhằm cải thiện đáng kể độ chính xác của OCR
   bằng cách sử dụng Aspose OCR Java. Thực hiện theo hướng dẫn chi tiết từng bước.
-draft: false
 keywords:
 - preprocess image for OCR
 - improve OCR accuracy with preprocessing

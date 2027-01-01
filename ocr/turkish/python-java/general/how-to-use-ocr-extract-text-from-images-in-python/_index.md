@@ -4,7 +4,6 @@ category: general
 date: 2026-03-18
 description: Görsellerden metin çıkarmak için OCR nasıl kullanılır – PNG dosyalarından
   metin tanıma ve OCR için görüntü yükleme üzerine hızlı bir rehber.
-draft: false
 keywords:
 - how to use OCR
 - extract text from image

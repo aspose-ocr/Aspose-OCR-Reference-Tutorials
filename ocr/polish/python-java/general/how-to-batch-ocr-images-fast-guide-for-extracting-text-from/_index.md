@@ -5,7 +5,6 @@ date: 2026-01-12
 description: Jak szybko przetwarzać obrazy metodą OCR w partiach i wyodrębniać tekst
   z plików JPEG w Pythonie. Poznaj przetwarzanie wsadowe krok po kroku z kompletnym,
   gotowym do uruchomienia przykładem.
-draft: false
 keywords:
 - how to batch OCR images
 - extract text from JPEG files

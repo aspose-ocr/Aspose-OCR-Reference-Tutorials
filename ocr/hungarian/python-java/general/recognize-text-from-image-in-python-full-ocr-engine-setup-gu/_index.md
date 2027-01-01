@@ -5,7 +5,6 @@ date: 2026-06-06
 description: Ismerje fel a szöveget a képen Python OCR motorral. Tanulja meg, hogyan
   konfigurálja az OCR motort Pythonban, és percek alatt vonjon ki szöveget a képből
   felhőalapú feldolgozással.
-draft: false
 keywords:
 - recognize text from image
 - extract text from image

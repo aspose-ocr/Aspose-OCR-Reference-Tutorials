@@ -4,7 +4,6 @@ category: general
 date: 2026-06-06
 description: บทเรียน OCR ด้วย Python แสดงวิธีการจดจำข้อความในภาพ, ทำ OCR ความละเอียดสูงและสกัดข้อความภาษาสเปนโดยใช้
   OCR ที่เร่งด้วย GPU.
-draft: false
 keywords:
 - python ocr tutorial
 - recognize image text

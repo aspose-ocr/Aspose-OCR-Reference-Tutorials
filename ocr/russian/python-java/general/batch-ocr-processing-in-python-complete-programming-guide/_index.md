@@ -5,7 +5,6 @@ date: 2026-06-25
 description: Пакетная обработка OCR в Python стала простой. Узнайте, как извлекать
   текст из группы изображений и освоить пакетное извлечение текста из изображений
   с помощью параллельных потоков.
-draft: false
 keywords:
 - batch OCR processing
 - extract text from image batch

@@ -5,7 +5,6 @@ date: 2026-06-22
 description: Obtenez les coordonnées des boîtes englobantes à partir d’images avec
   Python. Apprenez à extraire du texte d’une image en Python grâce à Aspose OCR et
   au parsing JSON en quelques minutes.
-draft: false
 keywords:
 - get bounding box coordinates
 - extract text from image python

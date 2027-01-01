@@ -5,7 +5,6 @@ date: 2026-01-02
 description: Liste von Machine‑Learning‑Modellen in Python – erfahre, wie du verfügbare
   Modelle prüfst, KI‑Modelle lokal ansiehst und Modelle mit Python mithilfe von ai_engine_module
   auflistest.
-draft: false
 keywords:
 - list machine learning models
 - check available models

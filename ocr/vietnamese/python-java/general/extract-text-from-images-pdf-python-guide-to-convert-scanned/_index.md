@@ -5,7 +5,6 @@ date: 2026-06-06
 description: Trích xuất văn bản từ các tệp PDF hình ảnh bằng Python OCR. Tìm hiểu
   cách chuyển đổi tài liệu quét sang văn bản một cách nhanh chóng với nhận dạng hàng
   loạt bất đồng bộ.
-draft: false
 keywords:
 - extract text from images pdf
 - convert scanned documents to text

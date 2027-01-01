@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-05-31
 description: 通过使用 Python 对图像进行预处理，提高 OCR 的准确性。学习如何从图像文件中提取文本，识别 PNG 中的文字，并提升识别效果。
-draft: false
 keywords:
 - improve OCR accuracy
 - preprocess image for OCR

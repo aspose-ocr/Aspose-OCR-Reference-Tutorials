@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Как быстро исправить наклон изображения. Узнайте, как предобрабатывать
   изображение для OCR, корректировать вращение изображения и преобразовывать скан
   в текст с помощью Python.
-draft: false
 keywords:
 - how to deskew image
 - preprocess image for ocr

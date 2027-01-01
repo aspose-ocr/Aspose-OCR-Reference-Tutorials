@@ -4,7 +4,6 @@ category: general
 date: 2026-03-23
 description: C# में Aspose OCR का उपयोग करके छवि से टेक्स्ट निकालें और वास्तविक‑समय
   प्रतिक्रिया के लिए कंसोल लॉगर कैसे जोड़ें, सीखें।
-draft: false
 keywords:
 - extract text from image
 - add console logger

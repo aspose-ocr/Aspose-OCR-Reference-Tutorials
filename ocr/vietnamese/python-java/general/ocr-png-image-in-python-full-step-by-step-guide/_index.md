@@ -4,7 +4,6 @@ category: general
 date: 2026-06-06
 description: OCR ảnh PNG bằng Python – học cách trích xuất văn bản từ hình ảnh, chạy
   ví dụ OCR bằng Python và thậm chí dễ dàng đọc văn bản tiếng Hy Lạp cổ.
-draft: false
 keywords:
 - ocr png image
 - extract text from image

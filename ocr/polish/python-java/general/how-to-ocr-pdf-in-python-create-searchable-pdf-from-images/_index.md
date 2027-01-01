@@ -5,7 +5,6 @@ date: 2026-06-06
 description: Jak wykonać OCR PDF i tworzyć przeszukiwalne pliki PDF z obrazów przy
   użyciu Pythona. Dowiedz się, jak dodać przeszukiwalny tekst i w kilka minut przekonwertować
   obraz na PDF/A.
-draft: false
 keywords:
 - how to ocr pdf
 - create searchable pdf

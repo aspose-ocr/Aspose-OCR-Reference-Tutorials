@@ -4,7 +4,6 @@ category: general
 date: 2026-08-12
 description: Voeg een spellingscontrole toe aan je AI‑pijplijn en leer hoe je een
   postprocessor instelt, postprocessing toevoegt en spellingscontrole toepast in Python.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

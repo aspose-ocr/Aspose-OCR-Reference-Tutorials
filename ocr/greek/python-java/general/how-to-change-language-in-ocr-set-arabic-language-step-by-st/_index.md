@@ -5,7 +5,6 @@ date: 2026-06-22
 description: Πώς να αλλάξετε γρήγορα τη γλώσσα στις μηχανές OCR. Μάθετε πώς να ορίσετε
   τη γλώσσα OCR στα Αραβικά (ar) χρησιμοποιώντας απλό κώδικα και αποφύγετε τις συνηθισμένες
   παγίδες.
-draft: false
 keywords:
 - how to change language
 - ocr language arabic

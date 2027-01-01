@@ -4,7 +4,6 @@ category: general
 date: 2026-03-26
 description: Comment définir la langue dans un moteur OCR et extraire le texte manuscrit
   des images – tutoriel étape par étape pour convertir une image en texte.
-draft: false
 keywords:
 - how to set language
 - extract handwritten text

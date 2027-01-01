@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-03-26
 description: 创建 ROI 多边形以在选定区域运行 OCR。了解如何定义多个区域、注册它们，并使用 Python OCR 引擎提取文本。
-draft: false
 keywords:
 - create roi polygon
 - ocr on selected area

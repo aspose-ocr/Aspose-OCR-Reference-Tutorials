@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-19
 description: 無料のAIリソースが、OCRエンジンのPythonコードを使って画像からテキストを抽出する手順を案内します。画像OCRの読み込み、後処理、OCRのクリーンアップを学びましょう。
-draft: false
 keywords:
 - free ai resources
 - extract text image

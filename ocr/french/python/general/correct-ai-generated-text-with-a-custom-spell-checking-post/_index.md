@@ -5,7 +5,6 @@ date: 2026-08-15
 description: Corrigez instantanément le texte généré par l'IA en appliquant une vérification
   orthographique en Python. Apprenez un post‑processeur réutilisable qui nettoie la
   sortie des LLM.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

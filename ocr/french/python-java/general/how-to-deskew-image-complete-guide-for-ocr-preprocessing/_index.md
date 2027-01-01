@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Comment redresser rapidement une image. Apprenez à prétraiter une image
   pour l'OCR, corriger la rotation de l'image et convertir une numérisation en texte
   avec Python.
-draft: false
 keywords:
 - how to deskew image
 - preprocess image for ocr

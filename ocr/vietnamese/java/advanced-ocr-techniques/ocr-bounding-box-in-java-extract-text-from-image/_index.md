@@ -4,7 +4,6 @@ category: general
 date: 2026-06-16
 description: Bài hướng dẫn bounding box OCR trong Java cho thấy cách trích xuất văn
   bản từ hình ảnh, đọc văn bản từ hình ảnh và lấy điểm tin cậy OCR cho các tệp JPG.
-draft: false
 keywords:
 - ocr bounding box
 - extract text from image

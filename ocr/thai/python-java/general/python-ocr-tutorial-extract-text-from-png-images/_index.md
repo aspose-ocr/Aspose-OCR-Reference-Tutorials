@@ -4,7 +4,6 @@ category: general
 date: 2026-06-25
 description: บทเรียน OCR ด้วย Python ที่สอนวิธีดึงข้อความจากไฟล์ PNG, อ่านภาพข้อความ,
   และจดจำข้อความในภาพโดยใช้เอนจินที่ง่ายและไม่มีค่าไลเซนส์
-draft: false
 keywords:
 - python ocr tutorial
 - extract text png

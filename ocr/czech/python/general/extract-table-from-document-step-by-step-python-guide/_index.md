@@ -4,7 +4,6 @@ category: general
 date: 2026-01-02
 description: Extrahujte tabulku z dokumentu pomocí Pythonu. Naučte se, jak číst tabulky
   z PDF a iterovat řádky tabulky pomocí čistého, znovupoužitelného řešení.
-draft: false
 keywords:
 - extract table from document
 - how to read tables from pdf

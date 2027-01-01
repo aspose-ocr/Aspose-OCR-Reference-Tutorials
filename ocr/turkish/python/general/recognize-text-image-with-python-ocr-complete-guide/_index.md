@@ -4,7 +4,6 @@ category: general
 date: 2026-06-28
 description: Python OCR kullanarak metin görüntülerini tanımayı, metin PNG dosyalarını
   çıkarmayı ve tanınan metni sağlam hata yönetimiyle yazdırmayı öğrenin.
-draft: false
 keywords:
 - recognize text image
 - extract text png

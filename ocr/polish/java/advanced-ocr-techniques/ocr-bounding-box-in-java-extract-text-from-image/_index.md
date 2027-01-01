@@ -5,7 +5,6 @@ date: 2026-06-16
 description: Samouczek OCR z ramką ograniczającą w Javie pokazuje, jak wyodrębnić
   tekst z obrazu, odczytać tekst z obrazu oraz uzyskać wynik pewności OCR dla plików
   JPG.
-draft: false
 keywords:
 - ocr bounding box
 - extract text from image

@@ -4,7 +4,6 @@ category: general
 date: 2026-12-03
 description: Узнайте, как вывести список локальных ИИ‑моделей, получить путь к их
   хранилищу и проверить, что ИИ‑движок инициализирован, за несколько простых шагов.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

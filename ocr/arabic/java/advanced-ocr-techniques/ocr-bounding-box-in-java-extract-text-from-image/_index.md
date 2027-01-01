@@ -4,7 +4,6 @@ category: general
 date: 2026-06-16
 description: يظهر دليل صندوق حدود OCR في جافا كيفية استخراج النص من الصورة، قراءة
   النص من الصورة، والحصول على درجة ثقة OCR لملفات JPG.
-draft: false
 keywords:
 - ocr bounding box
 - extract text from image

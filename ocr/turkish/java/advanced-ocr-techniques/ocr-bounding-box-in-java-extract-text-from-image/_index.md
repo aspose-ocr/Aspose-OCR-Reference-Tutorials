@@ -5,7 +5,6 @@ date: 2026-06-16
 description: Java'da OCR sınırlama kutusu öğreticisi, görüntüden metin nasıl çıkarılacağını,
   görüntüden metin nasıl okunacağını ve JPG dosyaları için OCR güven skorunun nasıl
   alınacağını gösterir.
-draft: false
 keywords:
 - ocr bounding box
 - extract text from image

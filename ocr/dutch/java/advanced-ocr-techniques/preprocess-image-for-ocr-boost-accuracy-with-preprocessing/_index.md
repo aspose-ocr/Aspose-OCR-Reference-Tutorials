@@ -4,7 +4,6 @@ category: general
 date: 2026-05-31
 description: Voorverwerk afbeelding voor OCR om de OCR‑nauwkeurigheid drastisch te
   verbeteren met voorbewerking met Aspose OCR Java. Volg een volledige stap‑voor‑stap‑handleiding.
-draft: false
 keywords:
 - preprocess image for OCR
 - improve OCR accuracy with preprocessing

@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Tekst extraheren uit tiff met Aspose OCR Java in een parallelle OCR-verwerkingsopstelling.
   Dit beknopte Aspose OCR Java‑voorbeeld laat zien hoe de prestaties te verbeteren
   met multi‑core threading.
-draft: false
 keywords:
 - extract text from tiff
 - aspose ocr java example

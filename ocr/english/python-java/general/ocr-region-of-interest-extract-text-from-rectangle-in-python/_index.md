@@ -4,7 +4,6 @@ category: general
 date: 2026-05-31
 description: Learn how to use OCR region of interest to load image for OCR and extract
   text from rectangle, perfect for recognizing amount on an invoice.
-draft: false
 keywords:
 - ocr region of interest
 - extract text from rectangle

@@ -5,7 +5,6 @@ date: 2026-06-25
 description: 'reconocer texto de png con Python: guía paso a paso para crear un motor
   OCR en Python, ejecutar OCR en un documento técnico y extraer texto de la imagen
   del documento técnico.'
-draft: false
 keywords:
 - recognize text from png
 - ocr image to text python

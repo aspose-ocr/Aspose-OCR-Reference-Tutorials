@@ -5,7 +5,6 @@ date: 2026-05-31
 description: Wstępnie przetwórz obraz pod OCR, aby dramatycznie zwiększyć dokładność
   OCR przy użyciu wstępnego przetwarzania w Aspose OCR Java. Postępuj zgodnie z kompletnym
   przewodnikiem krok po kroku.
-draft: false
 keywords:
 - preprocess image for OCR
 - improve OCR accuracy with preprocessing

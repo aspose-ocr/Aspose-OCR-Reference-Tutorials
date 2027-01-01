@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-08-12
 description: PythonでOCRを使用して画像からテキストを認識し、テキストを抽出し、画像をテキストに変換し、AIによるポストプロセッシングでOCRテキストをクリーンアップする方法
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-06-28
 description: Hur man batch-OCR:ar med Python. Lär dig att OCR:a flera bilder, extrahera
   text från PNG och konvertera bild till text med en fullständig Python OCR-handledning.
-draft: false
 keywords:
 - how to batch OCR
 - ocr multiple images

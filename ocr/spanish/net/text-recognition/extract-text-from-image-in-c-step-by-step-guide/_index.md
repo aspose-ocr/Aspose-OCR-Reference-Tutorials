@@ -4,7 +4,6 @@ category: general
 date: 2026-05-06
 description: Extrae texto de una imagen usando Aspose OCR en C#. Aprende cómo convertir
   JPG a texto, establecer el idioma del OCR y leer texto de JPG de manera eficiente.
-draft: false
 keywords:
 - extract text from image
 - convert jpg to text

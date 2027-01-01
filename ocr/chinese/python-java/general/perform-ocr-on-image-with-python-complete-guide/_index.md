@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-07-05
 description: 在 Python 中快速进行图像 OCR。学习如何加载用于 OCR 的图像、从扫描表单中提取文本，以及在 Python 中使用 OCR 识别图像。
-draft: false
 keywords:
 - perform OCR on image
 - load image for OCR

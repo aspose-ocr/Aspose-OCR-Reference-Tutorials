@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-06
 description: 使用 Python 对图像进行 OCR 并查看置信度分数。了解如何过滤低置信度词汇、设置阈值以及处理边缘情况。
-draft: false
 keywords:
 - run OCR on image
 - Python OCR tutorial

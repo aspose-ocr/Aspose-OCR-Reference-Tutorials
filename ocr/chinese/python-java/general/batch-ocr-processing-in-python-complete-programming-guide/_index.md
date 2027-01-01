@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-25
 description: 在 Python 中轻松实现批量 OCR 处理。学习如何从图像批量中提取文本，并通过并行线程掌握批量图像文本提取。
-draft: false
 keywords:
 - batch OCR processing
 - extract text from image batch

@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-04-26
 description: 如何在 Python 中使用线程加载图像进行 OCR。只需几步，即可学习使用回调、后台线程和图像加载的异步 OCR 处理。
-draft: false
 keywords:
 - how to use threading
 - load image for OCR

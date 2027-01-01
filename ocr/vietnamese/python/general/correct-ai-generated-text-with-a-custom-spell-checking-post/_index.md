@@ -4,7 +4,6 @@ category: general
 date: 2026-08-15
 description: Sửa ngay văn bản do AI tạo ra bằng cách áp dụng kiểm tra chính tả trong
   Python. Học cách tạo bộ xử lý hậu kỳ tái sử dụng để làm sạch đầu ra của LLM.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

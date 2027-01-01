@@ -4,7 +4,6 @@ category: general
 date: 2026-06-28
 description: Leer hoe je tekstafbeeldingen herkent met Python OCR, tekst‑png‑bestanden
   extraheert en de herkende tekst afdrukt met robuuste foutafhandeling.
-draft: false
 keywords:
 - recognize text image
 - extract text png

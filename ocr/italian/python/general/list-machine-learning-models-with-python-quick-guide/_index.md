@@ -5,7 +5,6 @@ date: 2026-01-02
 description: elenca i modelli di machine learning in Python – scopri come verificare
   i modelli disponibili, visualizzare i modelli AI localmente e elencare i modelli
   con Python usando ai_engine_module.
-draft: false
 keywords:
 - list machine learning models
 - check available models

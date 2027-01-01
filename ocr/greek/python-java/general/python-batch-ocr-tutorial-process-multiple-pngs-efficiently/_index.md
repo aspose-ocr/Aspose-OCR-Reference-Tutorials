@@ -5,7 +5,6 @@ date: 2026-06-22
 description: Εκπαιδευτικό σε Python για batch OCR που δείχνει πώς να εκτελείτε πολυνηματικό
   OCR σε φάκελο PNG εικόνων χρησιμοποιώντας Tesseract και pathlib. Μάθετε γρήγορο
   batch OCR εικόνων σε Python.
-draft: false
 keywords:
 - python batch ocr tutorial
 - multithreaded OCR in Python

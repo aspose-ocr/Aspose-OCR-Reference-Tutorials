@@ -5,7 +5,6 @@ date: 2026-05-03
 description: كيفية إجراء التعرف الضوئي على النص (OCR) لملف PDF باستخدام Aspose OCR
   Java. تعلّم كيفية تشغيل OCR على PDF، التعرف على نص PDF، تحويل PDF إلى JSON وتحميل
   PDF للتعرف الضوئي على النص في بضع أسطر من الشيفرة فقط.
-draft: false
 keywords:
 - how to ocr pdf
 - run ocr on pdf

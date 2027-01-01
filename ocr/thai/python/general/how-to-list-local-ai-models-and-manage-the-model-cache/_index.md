@@ -4,7 +4,6 @@ category: general
 date: 2026-12-03
 description: เรียนรู้วิธีการแสดงรายการโมเดล AI ในเครื่อง, ดึงเส้นทางการจัดเก็บโมเดล,
   และตรวจสอบว่าเอนจิน AI ได้รับการเริ่มต้นแล้วในไม่กี่ขั้นตอนง่าย ๆ
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

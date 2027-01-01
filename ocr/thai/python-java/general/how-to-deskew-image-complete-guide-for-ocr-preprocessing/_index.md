@@ -4,7 +4,6 @@ category: general
 date: 2026-07-05
 description: วิธีแก้ไขการเอียงของภาพอย่างรวดเร็ว เรียนรู้การเตรียมภาพสำหรับ OCR แก้ไขการหมุนของภาพ
   และแปลงการสแกนเป็นข้อความด้วย Python.
-draft: false
 keywords:
 - how to deskew image
 - preprocess image for ocr

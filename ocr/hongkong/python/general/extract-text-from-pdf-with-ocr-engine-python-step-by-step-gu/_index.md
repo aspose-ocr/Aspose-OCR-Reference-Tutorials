@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-01-12
 description: 使用 OCR 引擎的 Python 從 PDF 提取文字 – 學習如何使用 OCR 讀取 PDF、載入影像進行 OCR，並取得結構化結果。
-draft: false
 keywords:
 - extract text from pdf
 - read pdf with ocr

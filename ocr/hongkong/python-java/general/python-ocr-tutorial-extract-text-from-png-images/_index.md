@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-25
 description: Python OCR 教學，示範如何提取文字 PNG 檔案、讀取文字圖像，並使用簡單、免授權費的引擎辨識圖像文字。
-draft: false
 keywords:
 - python ocr tutorial
 - extract text png

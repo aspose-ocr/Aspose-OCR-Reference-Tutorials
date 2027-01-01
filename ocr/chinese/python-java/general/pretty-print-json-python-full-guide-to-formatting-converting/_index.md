@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-16
 description: 快速在 Python 中美化打印 JSON，并学习如何将 JSON 转换为字典或加载 JSON 字符串进行数据操作。一步一步的教程。
-draft: false
 keywords:
 - pretty print json python
 - convert json to dict

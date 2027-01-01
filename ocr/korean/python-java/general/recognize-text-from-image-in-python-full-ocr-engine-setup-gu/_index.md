@@ -4,7 +4,6 @@ category: general
 date: 2026-06-06
 description: Python OCR 엔진을 사용하여 이미지에서 텍스트를 인식합니다. OCR 엔진을 Python에 설정하고 클라우드 처리로 몇
   분 안에 이미지에서 텍스트를 추출하는 방법을 배워보세요.
-draft: false
 keywords:
 - recognize text from image
 - extract text from image

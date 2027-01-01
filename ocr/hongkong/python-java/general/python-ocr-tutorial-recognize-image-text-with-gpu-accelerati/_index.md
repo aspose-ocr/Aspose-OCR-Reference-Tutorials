@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-06
 description: Python OCR 教學，示範如何辨識影像文字、執行高解析度 OCR 以及使用 GPU 加速的 OCR 來擷取西班牙文文字。
-draft: false
 keywords:
 - python ocr tutorial
 - recognize image text

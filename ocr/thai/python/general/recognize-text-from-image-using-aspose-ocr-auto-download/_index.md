@@ -4,7 +4,6 @@ category: general
 date: 2026-07-21
 description: แยกข้อความจากภาพด้วย Aspose OCR และเรียนรู้วิธีดาวน์โหลดโมเดล AI อัตโนมัติเพื่อการปรับปรุง
   OCR อย่างราบรื่น.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

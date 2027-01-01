@@ -5,7 +5,6 @@ date: 2026-06-06
 description: OCR PNG kép Python-nal – tanulja meg, hogyan lehet szöveget kinyerni
   a képből, futtasson egy Python OCR példát, és még az ókori görög szöveget is könnyedén
   olvashassa.
-draft: false
 keywords:
 - ocr png image
 - extract text from image

@@ -5,7 +5,6 @@ date: 2026-06-22
 description: Samouczek batch OCR w Pythonie pokazujący, jak uruchomić wielowątkowe
   OCR na folderze obrazów PNG przy użyciu Tesseract i pathlib. Naucz się szybkiego
   batchowego OCR obrazów w Pythonie.
-draft: false
 keywords:
 - python batch ocr tutorial
 - multithreaded OCR in Python

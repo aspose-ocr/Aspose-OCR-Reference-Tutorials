@@ -4,7 +4,6 @@ category: general
 date: 2026-06-28
 description: Pemrosesan OCR struk dalam Python menjadi mudah – pelajari cara mengekstrak
   data struk, memuat OCR gambar, dan lihat contoh lengkap OCR Python.
-draft: false
 keywords:
 - receipt parsing OCR
 - how to extract receipt

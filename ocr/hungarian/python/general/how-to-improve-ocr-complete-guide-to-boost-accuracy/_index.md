@@ -5,7 +5,6 @@ date: 2026-07-15
 description: Hogyan javítsuk gyorsan az OCR eredményeket. Tanulja meg, hogyan vonja
   ki a szöveges képet, javítsa ki az OCR hibákat, és növelje az OCR pontosságát egy
   egyszerű Python utófeldolgozóval.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

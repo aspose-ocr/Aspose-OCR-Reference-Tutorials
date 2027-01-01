@@ -4,7 +4,6 @@ category: general
 date: 2026-07-05
 description: OCR ライセンスを即座にロードし、更新されたライセンスの適用方法や Python アプリでのライセンスファイル設定方法を学びましょう。迅速で信頼性の高い
   OCR 設定です。
-draft: false
 keywords:
 - load OCR license
 - apply updated license

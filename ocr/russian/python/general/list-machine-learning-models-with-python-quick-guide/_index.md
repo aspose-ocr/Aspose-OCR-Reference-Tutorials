@@ -5,7 +5,6 @@ date: 2026-01-02
 description: список моделей машинного обучения в Python – узнайте, как проверить доступные
   модели, просмотреть AI‑модели локально и вывести список моделей с помощью Python,
   используя ai_engine_module.
-draft: false
 keywords:
 - list machine learning models
 - check available models

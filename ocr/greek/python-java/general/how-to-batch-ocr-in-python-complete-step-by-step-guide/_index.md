@@ -5,7 +5,6 @@ date: 2026-06-28
 description: Πώς να κάνετε ομαδική OCR με τη χρήση της Python. Μάθετε πώς να κάνετε
   OCR σε πολλαπλές εικόνες, να εξάγετε κείμενο από PNG και να μετατρέψετε εικόνα σε
   κείμενο με ένα πλήρες σεμινάριο OCR σε Python.
-draft: false
 keywords:
 - how to batch OCR
 - ocr multiple images

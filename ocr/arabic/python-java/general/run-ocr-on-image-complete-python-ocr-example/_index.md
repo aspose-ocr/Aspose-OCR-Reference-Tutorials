@@ -5,7 +5,6 @@ date: 2026-03-18
 description: قم بتشغيل OCR على الصورة بسرعة باستخدام بايثون. تعلّم كيفية التعرف على
   النص من ملفات PNG، تحميل الصورة للـ OCR، واستخراج الكلمات من الصورة في دليل خطوة
   بخطوة.
-draft: false
 keywords:
 - run OCR on image
 - recognize text from png

@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-07-05
 description: Pythonで画像のOCRを素早く実行する。OCR用に画像を読み込む方法、スキャンしたフォームからテキストを抽出する方法、そしてPythonで画像を認識するOCRの使い方を学びましょう。
-draft: false
 keywords:
 - perform OCR on image
 - load image for OCR

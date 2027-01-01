@@ -4,7 +4,6 @@ category: general
 date: 2026-06-19
 description: 간단한 OCR 엔진을 사용해 파이썬으로 이미지에서 텍스트를 추출합니다. 스캔한 이미지를 텍스트로 변환하고, 사진에서 텍스트를
   인식하며, 파이썬으로 이미지 파일을 효율적으로 나열하는 방법을 배워보세요.
-draft: false
 keywords:
 - extract text from images
 - convert scanned images to text

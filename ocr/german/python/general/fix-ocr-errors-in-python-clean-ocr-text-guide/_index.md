@@ -4,7 +4,6 @@ category: general
 date: 2026-03-18
 description: Behebe OCR-Fehler in Python schnell. Erfahre, wie man OCR bereinigt,
   OCR-Text säubert, die Null durch O ersetzt und die Python-OCR-Nachbearbeitung anwendet.
-draft: false
 keywords:
 - fix OCR errors
 - how to clean OCR

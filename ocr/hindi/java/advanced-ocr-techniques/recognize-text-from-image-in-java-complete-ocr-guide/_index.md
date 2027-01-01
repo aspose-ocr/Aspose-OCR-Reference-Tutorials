@@ -5,7 +5,6 @@ date: 2026-08-12
 description: Java OCR इंजन का उपयोग करके छवि से टेक्स्ट पहचानें। छवि से टेक्स्ट निकालना,
   OCR की सटीकता बढ़ाना, और PNG फ़ाइलों पर OCR के लिए छवि को पूर्व‑प्रसंस्करण करना
   सीखें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

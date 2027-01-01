@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Trích xuất văn bản từ tệp TIFF bằng Aspose OCR Java trong môi trường
   xử lý OCR song song. Ví dụ ngắn gọn này về Aspose OCR Java cho thấy cách tăng hiệu
   suất với đa luồng đa lõi.
-draft: false
 keywords:
 - extract text from tiff
 - aspose ocr java example

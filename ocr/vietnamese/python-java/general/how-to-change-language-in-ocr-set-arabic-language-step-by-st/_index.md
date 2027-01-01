@@ -5,7 +5,6 @@ date: 2026-06-22
 description: Cách thay đổi ngôn ngữ trong các công cụ OCR một cách nhanh chóng. Học
   cách thiết lập ngôn ngữ OCR tiếng Ả Rập (ar) bằng mã đơn giản và tránh các lỗi thường
   gặp.
-draft: false
 keywords:
 - how to change language
 - ocr language arabic

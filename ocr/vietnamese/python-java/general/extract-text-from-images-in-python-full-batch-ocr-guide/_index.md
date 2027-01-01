@@ -5,7 +5,6 @@ date: 2026-06-19
 description: Trích xuất văn bản từ hình ảnh trong Python bằng một công cụ OCR đơn
   giản. Tìm hiểu cách chuyển đổi hình ảnh đã quét thành văn bản, nhận dạng văn bản
   từ ảnh, và liệt kê các tệp hình ảnh trong Python một cách hiệu quả.
-draft: false
 keywords:
 - extract text from images
 - convert scanned images to text

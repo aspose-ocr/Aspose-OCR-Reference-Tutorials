@@ -4,7 +4,6 @@ category: general
 date: 2026-03-18
 description: 如何在 C# 中進行 PDF OCR – 學習將掃描版 PDF 轉換、建立可搜尋 PDF、為 PDF 加上浮水印，以及使用簡易 OcrEngine
   工作流程從 PDF 提取文字。
-draft: false
 keywords:
 - how to ocr pdf
 - convert scanned pdf

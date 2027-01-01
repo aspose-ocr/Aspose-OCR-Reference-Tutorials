@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Come correggere rapidamente l'inclinazione di un'immagine. Impara a pre‑processare
   l'immagine per OCR, correggere la rotazione dell'immagine e convertire la scansione
   in testo con Python.
-draft: false
 keywords:
 - how to deskew image
 - preprocess image for ocr

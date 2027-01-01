@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-25
 description: 使用 Aspose OCR 在 Java 中从图像提取文本。了解如何快速可靠地将图像转换为可搜索的文本。
-draft: false
 keywords:
 - extract text from image using OCR
 - convert image to searchable text

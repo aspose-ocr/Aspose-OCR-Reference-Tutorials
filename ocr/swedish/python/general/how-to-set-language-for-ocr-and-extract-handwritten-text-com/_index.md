@@ -4,7 +4,6 @@ category: general
 date: 2026-03-26
 description: Hur man ställer in språk i en OCR-motor och extraherar handskriven text
   från bilder – steg‑för‑steg‑handledning för att konvertera bild till text.
-draft: false
 keywords:
 - how to set language
 - extract handwritten text

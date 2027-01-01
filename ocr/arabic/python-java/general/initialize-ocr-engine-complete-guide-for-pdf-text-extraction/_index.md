@@ -4,7 +4,6 @@ category: general
 date: 2026-06-25
 description: تهيئة محرك OCR في بايثون لاستخراج النص من ملفات PDF متعددة الصفحات باستخدام
   القواميس المخصصة وإعدادات اللغة وتحديد المناطق.
-draft: false
 keywords:
 - initialize OCR engine
 - configure OCR language

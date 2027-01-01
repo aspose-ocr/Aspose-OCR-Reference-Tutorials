@@ -5,7 +5,6 @@ date: 2026-07-15
 description: Cách cải thiện kết quả OCR nhanh chóng. Học cách trích xuất văn bản từ
   hình ảnh, sửa lỗi OCR và nâng cao độ chính xác của OCR bằng một bộ xử lý hậu kỳ
   Python đơn giản.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

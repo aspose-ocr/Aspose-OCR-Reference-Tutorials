@@ -4,7 +4,6 @@ category: general
 date: 2026-02-22
 description: เรียนรู้วิธีดึงข้อความ OCR และปรับปรุงความแม่นยำของ OCR ด้วยการประมวลผลหลังจาก
   AI ทำความสะอาดข้อความ OCR อย่างง่ายใน Python ด้วยตัวอย่างทีละขั้นตอน.
-draft: false
 keywords:
 - how to extract OCR
 - improve OCR accuracy

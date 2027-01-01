@@ -4,7 +4,6 @@ category: general
 date: 2026-03-18
 description: इमेज से टेक्स्ट निकालने के लिए OCR का उपयोग कैसे करें – PNG फ़ाइलों से
   टेक्स्ट पहचानने और OCR के लिए इमेज लोड करने के लिए एक त्वरित गाइड।
-draft: false
 keywords:
 - how to use OCR
 - extract text from image

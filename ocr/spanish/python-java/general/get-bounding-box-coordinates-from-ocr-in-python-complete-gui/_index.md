@@ -5,7 +5,6 @@ date: 2026-06-22
 description: Obtén las coordenadas del cuadro delimitador de imágenes usando Python.
   Aprende cómo extraer texto de una imagen con Python, Aspose OCR y análisis de JSON
   en minutos.
-draft: false
 keywords:
 - get bounding box coordinates
 - extract text from image python

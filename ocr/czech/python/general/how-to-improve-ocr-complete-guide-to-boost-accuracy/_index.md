@@ -5,7 +5,6 @@ date: 2026-07-15
 description: Jak rychle zlepšit výsledky OCR. Naučte se extrahovat text z obrázku,
   opravovat chyby OCR a zvyšovat přesnost OCR pomocí jednoduchého postprocesoru v
   Pythonu.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

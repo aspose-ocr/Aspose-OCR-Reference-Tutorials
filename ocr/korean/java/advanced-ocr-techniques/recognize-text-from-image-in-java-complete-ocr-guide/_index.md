@@ -4,7 +4,6 @@ category: general
 date: 2026-08-12
 description: Java OCR 엔진을 사용하여 이미지에서 텍스트를 인식합니다. 이미지에서 텍스트를 추출하는 방법, OCR 정확도를 향상시키는
   방법, 그리고 PNG 파일에 대한 OCR을 위한 이미지 전처리 방법을 배워보세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

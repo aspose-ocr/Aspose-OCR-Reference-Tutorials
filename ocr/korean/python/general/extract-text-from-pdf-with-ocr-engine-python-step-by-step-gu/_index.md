@@ -4,7 +4,6 @@ category: general
 date: 2026-01-12
 description: OCR 엔진 Python을 사용하여 PDF에서 텍스트 추출 – OCR로 PDF를 읽는 방법, OCR을 위한 이미지 로드, 구조화된
   결과 얻기.
-draft: false
 keywords:
 - extract text from pdf
 - read pdf with ocr

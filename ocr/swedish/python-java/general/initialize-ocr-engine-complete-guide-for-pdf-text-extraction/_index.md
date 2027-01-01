@@ -4,7 +4,6 @@ category: general
 date: 2026-06-25
 description: Initiera OCR-motorn i Python för att extrahera text från flersidiga PDF-filer
   med hjälp av anpassade ordböcker, språkinställningar och regioninriktning.
-draft: false
 keywords:
 - initialize OCR engine
 - configure OCR language

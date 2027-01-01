@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Πώς να διορθώσετε γρήγορα την κλίση μιας εικόνας. Μάθετε να προεπεξεργάζεστε
   εικόνα για OCR, να διορθώνετε την περιστροφή της εικόνας και να μετατρέπετε το σκανάρισμα
   σε κείμενο με Python.
-draft: false
 keywords:
 - how to deskew image
 - preprocess image for ocr

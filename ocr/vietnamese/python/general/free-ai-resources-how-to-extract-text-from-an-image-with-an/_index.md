@@ -5,7 +5,6 @@ date: 2026-06-19
 description: Các tài nguyên AI miễn phí hướng dẫn bạn cách trích xuất văn bản từ hình
   ảnh bằng mã Python sử dụng engine OCR. Học cách tải OCR hình ảnh, xử lý hậu kỳ và
   làm sạch OCR.
-draft: false
 keywords:
 - free ai resources
 - extract text image

@@ -5,7 +5,6 @@ date: 2026-02-22
 description: jak rychle smazat soubory v Pythonu a vyčistit mezipaměť modelu. Naučte
   se vypisovat soubory v adresáři v Pythonu, filtrovat soubory podle přípony a bezpečně
   mazat soubory v Pythonu.
-draft: false
 keywords:
 - how to delete files
 - clear model cache

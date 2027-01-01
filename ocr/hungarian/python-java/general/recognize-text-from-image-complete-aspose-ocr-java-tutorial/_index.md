@@ -5,7 +5,6 @@ date: 2026-03-18
 description: Tanulja meg, hogyan ismerje fel a szöveget képről, és hogyan nyerjen
   ki szöveget JPEG‑ből az Aspose OCR‑rel. Lépésről‑lépésre útmutató az OCR pontosságának
   javításához és a kép betöltéséhez OCR‑hez.
-draft: false
 keywords:
 - recognize text from image
 - extract text from jpeg

@@ -4,7 +4,6 @@ category: general
 date: 2026-07-05
 description: Tạo PDF có thể tìm kiếm bằng Python. Tìm hiểu cách OCR một PNG đã quét,
   chuyển đổi PDF hình ảnh đã quét và có được PDF có thể tìm kiếm trong vài phút.
-draft: false
 keywords:
 - create searchable pdf
 - convert scanned image pdf

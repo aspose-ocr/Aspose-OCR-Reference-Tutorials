@@ -5,7 +5,6 @@ date: 2026-06-06
 description: igenkänna text från en bild med Python OCR-motor. Lär dig hur du konfigurerar
   OCR-motorn i Python och extraherar text från en bild med molnbehandling på några
   minuter.
-draft: false
 keywords:
 - recognize text from image
 - extract text from image

@@ -5,7 +5,6 @@ date: 2026-06-25
 description: 'szöveg felismerése PNG-ből Python-nal: lépésről‑lépésre útmutató OCR
   motor létrehozásához Pythonban, OCR futtatása műszaki dokumentumon és szöveg kinyerése
   a műszaki dokumentum képből.'
-draft: false
 keywords:
 - recognize text from png
 - ocr image to text python

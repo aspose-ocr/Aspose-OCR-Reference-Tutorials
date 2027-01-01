@@ -5,7 +5,6 @@ date: 2026-06-19
 description: Wie man OCR Schritt für Schritt ausführt und die OCR‑Genauigkeit mit
   reinen Text‑OCR‑Techniken verbessert. Lernen Sie einen schnellen Workflow für zuverlässige
   Textextraktion.
-draft: false
 keywords:
 - how to run OCR
 - improve OCR accuracy

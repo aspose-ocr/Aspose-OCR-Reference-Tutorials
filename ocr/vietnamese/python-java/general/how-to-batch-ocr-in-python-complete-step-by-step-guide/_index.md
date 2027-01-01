@@ -5,7 +5,6 @@ date: 2026-06-28
 description: Cách thực hiện OCR hàng loạt bằng Python. Học cách OCR nhiều hình ảnh,
   trích xuất văn bản từ PNG và chuyển đổi hình ảnh thành văn bản với hướng dẫn OCR
   Python đầy đủ.
-draft: false
 keywords:
 - how to batch OCR
 - ocr multiple images

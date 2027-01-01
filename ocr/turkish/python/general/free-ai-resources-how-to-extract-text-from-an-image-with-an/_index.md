@@ -5,7 +5,6 @@ date: 2026-06-19
 description: Ücretsiz AI kaynakları, bir OCR motoru Python kodu kullanarak bir görüntüden
   metin çıkarmayı size adım adım gösterir. Görüntü OCR'sını yüklemeyi, son işleme
   ve OCR temizlemeyi öğrenin.
-draft: false
 keywords:
 - free ai resources
 - extract text image

@@ -4,7 +4,6 @@ category: general
 date: 2026-03-18
 description: Rychle opravte chyby OCR v Pythonu. Naučte se, jak čistit OCR, jak čistit
   OCR text, nahradit nulu písmenem O a aplikovat postprocessing OCR v Pythonu.
-draft: false
 keywords:
 - fix OCR errors
 - how to clean OCR

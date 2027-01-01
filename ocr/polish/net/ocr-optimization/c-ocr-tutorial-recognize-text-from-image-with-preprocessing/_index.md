@@ -4,7 +4,6 @@ category: general
 date: 2026-01-09
 description: samouczek c# OCR, który pokazuje, jak rozpoznawać tekst z obrazu i wstępnie
   przetwarzać obraz do OCR przy użyciu filtrów Aspose.OCR – przewodnik krok po kroku.
-draft: false
 keywords:
 - c# ocr tutorial
 - recognize text from image

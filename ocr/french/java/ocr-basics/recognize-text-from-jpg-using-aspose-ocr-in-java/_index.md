@@ -5,7 +5,6 @@ date: 2026-06-22
 description: reconnaître du texte à partir d’un jpg en Java avec Aspose OCR – apprenez
   comment charger une image pour l’OCR, extraire le texte de l’image et convertir
   rapidement l’image en texte.
-draft: false
 keywords:
 - recognize text from jpg
 - extract text from image

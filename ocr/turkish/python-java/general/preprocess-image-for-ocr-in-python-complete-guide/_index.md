@@ -4,7 +4,6 @@ category: general
 date: 2026-06-25
 description: Python kullanarak OCR için görüntüyü ön işleme tabi tutun ve taranmış
   belgelerden metni tanıyın. Tam kodlu adım adım öğretici.
-draft: false
 keywords:
 - preprocess image for OCR
 - recognize text from scanned document

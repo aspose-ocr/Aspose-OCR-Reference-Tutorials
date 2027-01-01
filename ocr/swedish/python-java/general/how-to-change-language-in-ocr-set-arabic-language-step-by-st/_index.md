@@ -4,7 +4,6 @@ category: general
 date: 2026-06-22
 description: Hur man snabbt byter språk i OCR-motorer. Lär dig att ställa in arabiska
   (ar) OCR-språk med enkel kod och undvik vanliga fallgropar.
-draft: false
 keywords:
 - how to change language
 - ocr language arabic

@@ -4,7 +4,6 @@ category: general
 date: 2026-01-12
 description: ดึงข้อความจาก PDF ด้วยเครื่องมือ OCR ใน Python – เรียนรู้วิธีอ่าน PDF
   ด้วย OCR, โหลดภาพสำหรับ OCR, และรับผลลัพธ์ที่มีโครงสร้าง
-draft: false
 keywords:
 - extract text from pdf
 - read pdf with ocr

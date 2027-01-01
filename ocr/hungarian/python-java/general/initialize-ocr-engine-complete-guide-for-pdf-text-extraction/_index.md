@@ -4,7 +4,6 @@ category: general
 date: 2026-06-25
 description: Inicializálja az OCR motorját Pythonban, hogy többoldalas PDF-ekből szöveget
   nyerjen ki egyedi szótárak, nyelvi beállítások és régiócélzás használatával.
-draft: false
 keywords:
 - initialize OCR engine
 - configure OCR language

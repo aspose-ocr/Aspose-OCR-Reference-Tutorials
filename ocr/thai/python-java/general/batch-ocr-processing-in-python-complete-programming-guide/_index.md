@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-25
 description: การประมวลผล OCR แบบชุดใน Python ง่ายขึ้น เรียนรู้วิธีดึงข้อความจากชุดรูปภาพและเชี่ยวชาญการดึงข้อความจากรูปภาพแบบชุดด้วยเธรดขนาน
-draft: false
 keywords:
 - batch OCR processing
 - extract text from image batch

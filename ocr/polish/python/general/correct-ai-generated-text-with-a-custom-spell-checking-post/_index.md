@@ -5,7 +5,6 @@ date: 2026-08-15
 description: Natychmiast poprawiaj tekst generowany przez AI, stosując sprawdzanie
   pisowni w Pythonie. Poznaj wielokrotnego użytku post‑procesor, który oczyszcza wyniki
   LLM.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

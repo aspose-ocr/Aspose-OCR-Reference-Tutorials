@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-25
 description: 使用Python识别PNG中的文本：创建OCR引擎的逐步指南，在技术文档上运行OCR并从技术文档图像中提取文本。
-draft: false
 keywords:
 - recognize text from png
 - ocr image to text python

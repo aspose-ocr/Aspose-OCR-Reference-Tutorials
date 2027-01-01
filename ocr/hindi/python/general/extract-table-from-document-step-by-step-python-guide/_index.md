@@ -4,7 +4,6 @@ category: general
 date: 2026-01-02
 description: 'Python का उपयोग करके दस्तावेज़ से तालिका निकालें। PDF से तालिकाएँ पढ़ना
   और साफ़, पुन: उपयोग योग्य समाधान के साथ तालिका पंक्तियों को इटररेट करना सीखें।'
-draft: false
 keywords:
 - extract table from document
 - how to read tables from pdf

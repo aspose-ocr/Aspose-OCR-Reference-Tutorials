@@ -5,7 +5,6 @@ date: 2026-06-28
 description: Python का उपयोग करके बैच OCR कैसे करें। कई छवियों को OCR करना सीखें,
   PNG से टेक्स्ट निकालें, और एक पूर्ण Python OCR ट्यूटोरियल के साथ इमेज को टेक्स्ट
   में बदलें।
-draft: false
 keywords:
 - how to batch OCR
 - ocr multiple images

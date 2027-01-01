@@ -5,7 +5,6 @@ date: 2026-12-03
 description: Erfahren Sie, wie Sie lokale KI‑Modelle auflisten, den Speicherort des
   Modells abrufen und überprüfen, ob die KI‑Engine initialisiert ist – in wenigen
   einfachen Schritten.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

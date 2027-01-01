@@ -4,7 +4,6 @@ category: general
 date: 2026-06-19
 description: Hur man kör OCR steg för steg och förbättrar OCR‑noggrannheten med enkla
   text‑OCR‑tekniker. Lär dig ett snabbt arbetsflöde för pålitlig textutvinning.
-draft: false
 keywords:
 - how to run OCR
 - improve OCR accuracy

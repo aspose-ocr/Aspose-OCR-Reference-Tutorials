@@ -4,7 +4,6 @@ category: general
 date: 2026-06-22
 description: Python을 사용해 몇 줄만으로 이미지에서 OCR을 수행하세요. OCR용 이미지를 로드하는 방법, PNG에서 텍스트를 인식하는
   방법, 그리고 OCR 엔진을 효율적으로 사용하는 방법을 배워보세요.
-draft: false
 keywords:
 - perform OCR on image
 - recognize text from PNG

@@ -4,7 +4,6 @@ category: general
 date: 2026-07-05
 description: Läs in OCR‑licensen omedelbart och lär dig hur du tillämpar en uppdaterad
   licens eller ställer in licensfilen i din Python‑app. Snabb, pålitlig OCR‑installation.
-draft: false
 keywords:
 - load OCR license
 - apply updated license

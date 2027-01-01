@@ -5,7 +5,6 @@ date: 2026-06-25
 description: Batch‑OCR‑verwerking in Python eenvoudig gemaakt. Leer hoe je tekst uit
   een batch afbeeldingen kunt extraheren en beheers batch‑afbeeldingstekstextractie
   met parallelle threads.
-draft: false
 keywords:
 - batch OCR processing
 - extract text from image batch

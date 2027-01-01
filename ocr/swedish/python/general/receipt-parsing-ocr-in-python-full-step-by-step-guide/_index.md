@@ -4,7 +4,6 @@ category: general
 date: 2026-06-28
 description: Kvittoavläsning med OCR i Python gjort enkelt – lär dig hur du extraherar
   kvittodata, laddar bild‑OCR och ser ett komplett Python‑OCR‑exempel.
-draft: false
 keywords:
 - receipt parsing OCR
 - how to extract receipt

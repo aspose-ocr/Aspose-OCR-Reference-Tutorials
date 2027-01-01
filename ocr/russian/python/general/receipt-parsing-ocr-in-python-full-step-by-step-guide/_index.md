@@ -5,7 +5,6 @@ date: 2026-06-28
 description: Парсинг чеков с помощью OCR в Python стал простым — узнайте, как извлекать
   данные из чеков, загружать изображение для OCR и посмотреть полный пример OCR на
   Python.
-draft: false
 keywords:
 - receipt parsing OCR
 - how to extract receipt

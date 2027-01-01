@@ -5,7 +5,6 @@ date: 2026-07-24
 description: Führen Sie OCR auf einem Bild in Java mit wenigen Codezeilen durch. Lernen
   Sie, wie Sie ein Bild für OCR laden, Text aus dem Bild extrahieren und Text aus
   JPG effizient erkennen.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

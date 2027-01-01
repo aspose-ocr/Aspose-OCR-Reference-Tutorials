@@ -4,7 +4,6 @@ category: general
 date: 2026-01-02
 description: Liệt kê các mô hình học máy trong Python – học cách kiểm tra các mô hình
   có sẵn, xem các mô hình AI cục bộ và liệt kê mô hình bằng Python sử dụng ai_engine_module.
-draft: false
 keywords:
 - list machine learning models
 - check available models

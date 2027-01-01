@@ -4,7 +4,6 @@ category: general
 date: 2026-03-23
 description: Extrahujte text z obrázku pomocí Aspose OCR v C# a naučte se přidat konzolový
   logger pro zpětnou vazbu v reálném čase.
-draft: false
 keywords:
 - extract text from image
 - add console logger

@@ -4,7 +4,6 @@ category: general
 date: 2026-08-15
 description: Javítsd az AI által generált szöveget azonnal Pythonban végzett helyesírás-ellenőrzéssel.
   Tanulj meg egy újrahasználható utófeldolgozót, amely megtisztítja az LLM kimenetét.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

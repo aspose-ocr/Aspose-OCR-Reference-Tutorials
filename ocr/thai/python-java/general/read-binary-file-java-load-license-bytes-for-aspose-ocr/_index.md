@@ -4,7 +4,6 @@ category: general
 date: 2026-05-03
 description: อ่านไฟล์ไบนารีใน Java เพื่อโหลดไลเซนส์ Aspose OCR. เรียนรู้การใช้ FileInputStream,
   การจัดการข้อมูลไบนารี, และเคล็ดลับเชิงปฏิบัติในคู่มือขั้นตอนต่อขั้นตอนนี้.
-draft: false
 keywords:
 - read binary file java
 - Java FileInputStream

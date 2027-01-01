@@ -5,7 +5,6 @@ date: 2026-05-03
 description: Tutorial de OCR en Python que muestra cómo cargar archivos de imagen
   PNG, reconocer texto de la imagen y recursos de IA gratuitos para procesamiento
   por lotes de OCR.
-draft: false
 keywords:
 - python ocr tutorial
 - batch ocr processing

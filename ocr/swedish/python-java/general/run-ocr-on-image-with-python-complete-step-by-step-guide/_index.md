@@ -4,7 +4,6 @@ category: general
 date: 2026-06-06
 description: Kör OCR på en bild med Python och se förtroendesiffror. Lär dig hur du
   filtrerar ord med låg förtroendegrad, sätter tröskelvärden och hanterar kantfall.
-draft: false
 keywords:
 - run OCR on image
 - Python OCR tutorial

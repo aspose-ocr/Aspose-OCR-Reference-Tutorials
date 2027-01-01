@@ -5,7 +5,6 @@ date: 2026-01-09
 description: c# OCR oktatóanyag, amely bemutatja, hogyan lehet szöveget felismerni
   képről, és hogyan előfeldolgozni a képet OCR-hez az Aspose.OCR szűrők használatával
   – lépésről lépésre útmutató.
-draft: false
 keywords:
 - c# ocr tutorial
 - recognize text from image

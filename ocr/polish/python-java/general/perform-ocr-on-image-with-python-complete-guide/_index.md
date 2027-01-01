@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Szybko wykonaj OCR na obrazie w Pythonie. Dowiedz się, jak wczytać obraz
   do OCR, wyodrębnić tekst ze zeskanowanego formularza i używać OCR do rozpoznawania
   obrazu w Pythonie.
-draft: false
 keywords:
 - perform OCR on image
 - load image for OCR

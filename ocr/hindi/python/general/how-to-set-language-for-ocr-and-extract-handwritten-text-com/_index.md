@@ -4,7 +4,6 @@ category: general
 date: 2026-03-26
 description: OCR इंजन में भाषा कैसे सेट करें और छवियों से हस्तलेखित पाठ निकालें –
   इमेज को टेक्स्ट में बदलने के लिए चरण‑दर‑चरण ट्यूटोरियल।
-draft: false
 keywords:
 - how to set language
 - extract handwritten text

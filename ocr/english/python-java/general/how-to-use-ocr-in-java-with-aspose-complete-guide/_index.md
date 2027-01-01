@@ -4,7 +4,6 @@ category: general
 date: 2026-06-19
 description: Learn how to use OCR in Java with Aspose. This step‑by‑step guide covers
   auto deskew images, auto language detection, and extract text image easily.
-draft: false
 keywords:
 - how to use OCR
 - auto language detection

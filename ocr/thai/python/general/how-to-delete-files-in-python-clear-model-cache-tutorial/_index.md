@@ -4,7 +4,6 @@ category: general
 date: 2026-02-22
 description: วิธีลบไฟล์ใน Python และล้างแคชโมเดลอย่างรวดเร็ว เรียนรู้การแสดงรายการไฟล์ในไดเรกทอรีด้วย
   Python, การกรองไฟล์ตามนามสกุล, และการลบไฟล์ใน Python อย่างปลอดภัย.
-draft: false
 keywords:
 - how to delete files
 - clear model cache

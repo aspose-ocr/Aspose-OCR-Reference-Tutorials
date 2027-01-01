@@ -4,7 +4,6 @@ category: general
 date: 2026-07-05
 description: Python OCR을 사용하여 이미지에서 텍스트를 추출합니다. OCR을 위한 이미지 로드 방법, 영역별 텍스트 읽기, 그리고
   몇 줄의 코드만으로 청구서에서 텍스트를 추출하는 방법을 배워보세요.
-draft: false
 keywords:
 - extract text from image
 - read text from region

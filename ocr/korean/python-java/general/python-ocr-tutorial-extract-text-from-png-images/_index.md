@@ -4,7 +4,6 @@ category: general
 date: 2026-06-25
 description: 간단하고 라이선스가 없는 엔진을 사용하여 텍스트 PNG 파일을 추출하고, 텍스트 이미지를 읽으며, 이미지 텍스트를 인식하는
   방법을 보여주는 Python OCR 튜토리얼.
-draft: false
 keywords:
 - python ocr tutorial
 - extract text png

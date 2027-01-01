@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Hogyan javítsuk gyorsan a kép ferdeségét. Tanulja meg, hogyan előkészítsük
   a képet OCR-hez, korrigáljuk a kép forgását, és alakítsuk a beolvasást szöveggé
   Python segítségével.
-draft: false
 keywords:
 - how to deskew image
 - preprocess image for ocr

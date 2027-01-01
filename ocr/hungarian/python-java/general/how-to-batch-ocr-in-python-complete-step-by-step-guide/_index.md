@@ -4,7 +4,6 @@ category: general
 date: 2026-06-28
 description: Hogyan végezzünk kötegelt OCR-t Pythonban. Tanulj meg több képet OCR-ozni,
   szöveget kinyerni PNG-ből, és képet szöveggé konvertálni egy teljes Python OCR útmutatóval.
-draft: false
 keywords:
 - how to batch OCR
 - ocr multiple images

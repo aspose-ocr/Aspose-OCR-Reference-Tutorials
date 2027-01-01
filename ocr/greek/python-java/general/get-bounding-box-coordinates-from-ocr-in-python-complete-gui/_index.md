@@ -5,7 +5,6 @@ date: 2026-06-22
 description: Λάβετε τις συντεταγμένες του πλαισίου περιβάλλοντος από εικόνες χρησιμοποιώντας
   Python. Μάθετε πώς να εξάγετε κείμενο από εικόνα με Python, χρησιμοποιώντας Aspose
   OCR και ανάλυση JSON σε λίγα λεπτά.
-draft: false
 keywords:
 - get bounding box coordinates
 - extract text from image python

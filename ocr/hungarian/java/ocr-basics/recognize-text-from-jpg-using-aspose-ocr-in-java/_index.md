@@ -5,7 +5,6 @@ date: 2026-06-22
 description: szöveg felismerése jpg-ből Java-ban az Aspose OCR segítségével – tanulja
   meg, hogyan töltsön be képet OCR-hez, hogyan nyerjen ki szöveget a képből, és hogyan
   konvertálja a képet gyorsan szöveggé.
-draft: false
 keywords:
 - recognize text from jpg
 - extract text from image

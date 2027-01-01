@@ -5,7 +5,6 @@ date: 2026-05-31
 description: Scopri come utilizzare la regione di interesse OCR per caricare l'immagine
   per l'OCR ed estrarre il testo da un rettangolo, perfetto per riconoscere l'importo
   su una fattura.
-draft: false
 keywords:
 - ocr region of interest
 - extract text from rectangle

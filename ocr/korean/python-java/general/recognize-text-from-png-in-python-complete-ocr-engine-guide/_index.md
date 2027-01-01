@@ -4,7 +4,6 @@ category: general
 date: 2026-06-25
 description: 'Python으로 PNG에서 텍스트 인식하기: OCR 엔진을 Python으로 만드는 단계별 가이드, 기술 문서에 OCR을 실행하고
   기술 문서 이미지에서 텍스트를 추출하기.'
-draft: false
 keywords:
 - recognize text from png
 - ocr image to text python

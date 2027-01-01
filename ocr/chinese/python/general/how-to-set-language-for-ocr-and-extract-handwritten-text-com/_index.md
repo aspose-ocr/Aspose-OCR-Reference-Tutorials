@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-03-26
 description: 如何在 OCR 引擎中设置语言并从图像中提取手写文本——一步一步的教程，将图像转换为文本。
-draft: false
 keywords:
 - how to set language
 - extract handwritten text

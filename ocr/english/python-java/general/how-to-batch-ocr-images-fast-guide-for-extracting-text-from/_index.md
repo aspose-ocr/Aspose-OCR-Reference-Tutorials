@@ -4,7 +4,6 @@ category: general
 date: 2026-01-12
 description: How to batch OCR images quickly and extract text from JPEG files in Python.
   Learn step‑by‑step batch processing with a complete runnable example.
-draft: false
 keywords:
 - how to batch OCR images
 - extract text from JPEG files

@@ -5,7 +5,6 @@ date: 2026-04-26
 description: Como fazer OCR em lote dos seus documentos e extrair texto de digitalizações
   em Python. Aprenda o processamento em lote passo a passo com OcrEngine para saída
   em JSON.
-draft: false
 keywords:
 - how to batch OCR
 - extract text from scans

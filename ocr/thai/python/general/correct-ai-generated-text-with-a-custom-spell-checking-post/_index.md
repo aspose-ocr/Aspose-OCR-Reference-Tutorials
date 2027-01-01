@@ -4,7 +4,6 @@ category: general
 date: 2026-08-15
 description: แก้ไขข้อความที่สร้างโดย AI ได้ทันทีโดยใช้การตรวจสอบการสะกดใน Python เรียนรู้
   post‑processor ที่นำกลับมาใช้ใหม่ซึ่งทำความสะอาดผลลัพธ์ของ LLM.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

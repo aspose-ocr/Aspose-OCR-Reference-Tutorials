@@ -5,7 +5,6 @@ date: 2026-06-19
 description: Cara menjalankan OCR langkah demi langkah dan meningkatkan akurasi OCR
   dengan teknik OCR teks biasa. Pelajari alur kerja cepat untuk ekstraksi teks yang
   andal.
-draft: false
 keywords:
 - how to run OCR
 - improve OCR accuracy

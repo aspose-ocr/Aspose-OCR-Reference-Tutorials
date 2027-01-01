@@ -4,7 +4,6 @@ category: general
 date: 2026-05-31
 description: تعلم كيفية استخدام منطقة الاهتمام في OCR لتحميل الصورة للـ OCR واستخراج
   النص من المستطيل، وهو مثالي للتعرف على المبلغ في الفاتورة.
-draft: false
 keywords:
 - ocr region of interest
 - extract text from rectangle

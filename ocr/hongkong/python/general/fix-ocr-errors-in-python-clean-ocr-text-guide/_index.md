@@ -4,7 +4,6 @@ category: general
 date: 2026-03-18
 description: 快速在 Python 中修正 OCR 錯誤。學習如何清理 OCR、如何清理 OCR 文字、將零 (0) 替換成 O，並應用 Python
   OCR 後處理。
-draft: false
 keywords:
 - fix OCR errors
 - how to clean OCR

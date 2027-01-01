@@ -4,7 +4,6 @@ category: general
 date: 2026-07-05
 description: Create searchable PDF with Python. Learn how to OCR a scanned PNG, convert
   scanned image PDF, and get a searchable PDF in minutes.
-draft: false
 keywords:
 - create searchable pdf
 - convert scanned image pdf

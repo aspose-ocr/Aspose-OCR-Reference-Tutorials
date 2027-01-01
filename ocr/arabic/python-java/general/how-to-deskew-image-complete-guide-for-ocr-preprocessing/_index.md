@@ -4,7 +4,6 @@ category: general
 date: 2026-07-05
 description: كيفية تصحيح ميل الصورة بسرعة. تعلم تمهيد الصورة للتعرف الضوئي على الأحرف
   (OCR)، تصحيح دوران الصورة، وتحويل المسح الضوئي إلى نص باستخدام بايثون.
-draft: false
 keywords:
 - how to deskew image
 - preprocess image for ocr

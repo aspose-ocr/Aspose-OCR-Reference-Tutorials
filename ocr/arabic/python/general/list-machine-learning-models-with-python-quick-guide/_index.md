@@ -4,7 +4,6 @@ category: general
 date: 2026-01-02
 description: قائمة نماذج التعلم الآلي في بايثون – تعلم كيفية التحقق من النماذج المتاحة،
   وعرض نماذج الذكاء الاصطناعي محليًا، وقائمة النماذج باستخدام بايثون عبر ai_engine_module.
-draft: false
 keywords:
 - list machine learning models
 - check available models

@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-06
 description: 使用 Python 進行 PNG 圖片 OCR – 學習如何從圖片中提取文字，執行 Python OCR 範例，甚至輕鬆閱讀古希臘文。
-draft: false
 keywords:
 - ocr png image
 - extract text from image

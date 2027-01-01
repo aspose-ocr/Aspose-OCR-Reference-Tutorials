@@ -4,7 +4,6 @@ category: general
 date: 2026-07-05
 description: Cách chỉnh nghiêng ảnh nhanh chóng. Học cách tiền xử lý ảnh cho OCR,
   sửa góc quay của ảnh và chuyển đổi bản quét thành văn bản bằng Python.
-draft: false
 keywords:
 - how to deskew image
 - preprocess image for ocr

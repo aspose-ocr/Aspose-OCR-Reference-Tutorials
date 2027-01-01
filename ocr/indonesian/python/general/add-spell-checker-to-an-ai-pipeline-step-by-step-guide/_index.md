@@ -5,7 +5,6 @@ date: 2026-08-12
 description: Tambahkan pemeriksa ejaan ke pipeline AI Anda dan pelajari cara mengatur
   post‑processor, menambahkan post‑processing, serta menerapkan pemeriksaan ejaan
   di Python.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

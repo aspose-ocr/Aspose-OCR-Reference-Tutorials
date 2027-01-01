@@ -4,7 +4,6 @@ category: general
 date: 2026-06-25
 description: Python'da OCR motorunu başlatarak, özel sözlükler, dil ayarları ve bölge
   hedefleme kullanarak çok sayfalı PDF'lerden metin çıkarın.
-draft: false
 keywords:
 - initialize OCR engine
 - configure OCR language

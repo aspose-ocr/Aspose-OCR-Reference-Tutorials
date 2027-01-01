@@ -4,7 +4,6 @@ category: general
 date: 2026-06-25
 description: Inisialisasi mesin OCR di Python untuk mengekstrak teks dari PDF multi‑halaman
   menggunakan kamus khusus, pengaturan bahasa, dan penargetan wilayah.
-draft: false
 keywords:
 - initialize OCR engine
 - configure OCR language

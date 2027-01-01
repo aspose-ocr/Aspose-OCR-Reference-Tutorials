@@ -4,7 +4,6 @@ category: general
 date: 2026-06-25
 description: Python में OCR इंजन को इनिशियलाइज़ करें ताकि कस्टम डिक्शनरीज़, भाषा सेटिंग्स
   और क्षेत्र लक्ष्यीकरण का उपयोग करके मल्टी‑पेज PDFs से टेक्स्ट निकाला जा सके।
-draft: false
 keywords:
 - initialize OCR engine
 - configure OCR language

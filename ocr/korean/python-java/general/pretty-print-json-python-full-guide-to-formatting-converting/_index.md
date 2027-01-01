@@ -4,7 +4,6 @@ category: general
 date: 2026-06-16
 description: Python에서 JSON을 빠르게 예쁘게 출력하고, JSON을 dict로 변환하거나 JSON 문자열을 로드하여 데이터 조작하는
   방법을 배워보세요. 단계별 튜토리얼.
-draft: false
 keywords:
 - pretty print json python
 - convert json to dict

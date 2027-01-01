@@ -5,7 +5,6 @@ date: 2026-08-12
 description: Hogyan használjuk az OCR-t Pythonban a képről szöveg felismerésére, a
   szöveg kinyerésére, a kép szöveggé alakítására, és az OCR szöveg AI utófeldolgozással
   történő tisztítására.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

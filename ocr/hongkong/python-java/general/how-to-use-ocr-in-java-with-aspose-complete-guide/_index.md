@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-19
 description: 學習如何在 Java 中使用 Aspose 的 OCR。本分步指南涵蓋自動校正傾斜圖像、自動語言偵測，以及輕鬆提取圖像文字。
-draft: false
 keywords:
 - how to use OCR
 - auto language detection

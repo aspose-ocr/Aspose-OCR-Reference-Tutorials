@@ -4,7 +4,6 @@ category: general
 date: 2026-01-12
 description: OCR इंजन Python का उपयोग करके PDF से टेक्स्ट निकालें – सीखें कि OCR के
   साथ PDF कैसे पढ़ें, OCR के लिए इमेज लोड करें, और संरचित परिणाम प्राप्त करें।
-draft: false
 keywords:
 - extract text from pdf
 - read pdf with ocr

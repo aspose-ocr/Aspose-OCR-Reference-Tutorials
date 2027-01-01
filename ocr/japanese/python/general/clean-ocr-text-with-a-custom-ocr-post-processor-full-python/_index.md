@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-22
 description: PythonでOCRポストプロセッサを使用してOCRテキストをクリーンアップする方法を学びましょう。ステップバイステップのコード、解説、信頼性の高い構造化JSON出力のためのヒントを提供します。
-draft: false
 keywords:
 - clean OCR text
 - OCR post processor

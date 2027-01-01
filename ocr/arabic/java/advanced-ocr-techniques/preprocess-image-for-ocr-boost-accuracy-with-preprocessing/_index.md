@@ -4,7 +4,6 @@ category: general
 date: 2026-05-31
 description: قم بمعالجة الصورة مسبقًا للتعرف الضوئي على الأحرف لتحسين دقة التعرف بشكل
   كبير باستخدام المعالجة المسبقة مع Aspose OCR Java. اتبع دليلًا كاملاً خطوة بخطوة.
-draft: false
 keywords:
 - preprocess image for OCR
 - improve OCR accuracy with preprocessing

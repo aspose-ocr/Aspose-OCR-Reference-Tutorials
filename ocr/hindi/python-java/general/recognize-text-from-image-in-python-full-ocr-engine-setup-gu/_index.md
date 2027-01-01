@@ -4,7 +4,6 @@ category: general
 date: 2026-06-06
 description: Python OCR इंजन का उपयोग करके छवि से टेक्स्ट को पहचानें। मिनटों में क्लाउड
   प्रोसेसिंग के साथ OCR इंजन को कॉन्फ़िगर करना और छवि से टेक्स्ट निकालना सीखें।
-draft: false
 keywords:
 - recognize text from image
 - extract text from image

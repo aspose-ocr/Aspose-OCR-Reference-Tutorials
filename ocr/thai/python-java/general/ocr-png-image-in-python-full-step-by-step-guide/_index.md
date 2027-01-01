@@ -4,7 +4,6 @@ category: general
 date: 2026-06-06
 description: OCR รูป PNG ด้วย Python – เรียนรู้วิธีดึงข้อความจากภาพ, รันตัวอย่าง OCR
   ด้วย Python และแม้กระทั่งอ่านข้อความภาษากรีกโบราณได้อย่างง่ายดาย.
-draft: false
 keywords:
 - ocr png image
 - extract text from image

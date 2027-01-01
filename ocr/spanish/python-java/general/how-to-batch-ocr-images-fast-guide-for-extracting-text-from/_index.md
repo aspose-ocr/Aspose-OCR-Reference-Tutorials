@@ -5,7 +5,6 @@ date: 2026-01-12
 description: Cómo procesar OCR por lotes rápidamente y extraer texto de archivos JPEG
   en Python. Aprende el procesamiento por lotes paso a paso con un ejemplo completo
   y ejecutable.
-draft: false
 keywords:
 - how to batch OCR images
 - extract text from JPEG files

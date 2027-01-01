@@ -4,7 +4,6 @@ category: general
 date: 2026-06-25
 description: 'التعرف على النص من ملف PNG باستخدام بايثون: دليل خطوة بخطوة لإنشاء محرك
   OCR بايثون، تشغيل OCR على مستند تقني واستخراج النص من صورة المستند التقني.'
-draft: false
 keywords:
 - recognize text from png
 - ocr image to text python

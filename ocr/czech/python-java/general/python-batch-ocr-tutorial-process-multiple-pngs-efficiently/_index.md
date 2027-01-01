@@ -5,7 +5,6 @@ date: 2026-06-22
 description: Python tutoriál pro dávkové OCR ukazující, jak spustit vícevláknové OCR
   na složce PNG obrázků pomocí Tesseract a pathlib. Naučte se rychlé dávkové OCR obrázků
   v Pythonu.
-draft: false
 keywords:
 - python batch ocr tutorial
 - multithreaded OCR in Python

@@ -5,7 +5,6 @@ date: 2026-06-19
 description: Bezplatné AI zdroje vás provedou extrakcí textu z obrázku pomocí OCR
   enginu v Pythonu. Naučte se načíst OCR obrázku, provést post‑processing a vyčistit
   OCR.
-draft: false
 keywords:
 - free ai resources
 - extract text image

@@ -5,7 +5,6 @@ date: 2026-06-06
 description: Wyodrębnij tekst z obrazów PDF przy użyciu OCR w Pythonie. Dowiedz się,
   jak szybko konwertować zeskanowane dokumenty na tekst przy użyciu asynchronicznego
   rozpoznawania wsadowego.
-draft: false
 keywords:
 - extract text from images pdf
 - convert scanned documents to text

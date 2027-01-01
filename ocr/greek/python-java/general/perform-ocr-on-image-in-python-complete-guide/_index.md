@@ -5,7 +5,6 @@ date: 2026-06-22
 description: Κάντε OCR σε εικόνα χρησιμοποιώντας Python σε λίγες μόνο γραμμές. Μάθετε
   πώς να φορτώνετε εικόνα για OCR, να αναγνωρίζετε κείμενο από PNG και να χρησιμοποιείτε
   τον κινητήρα OCR αποδοτικά.
-draft: false
 keywords:
 - perform OCR on image
 - recognize text from PNG

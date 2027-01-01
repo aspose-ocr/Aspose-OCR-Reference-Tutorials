@@ -4,7 +4,6 @@ category: general
 date: 2026-03-26
 description: Jak nastavit jazyk v OCR enginu a extrahovat ručně psaný text z obrázků
   – krok za krokem tutoriál pro převod obrázku na text.
-draft: false
 keywords:
 - how to set language
 - extract handwritten text

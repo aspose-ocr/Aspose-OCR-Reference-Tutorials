@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Tekst uit afbeelding halen met Python OCR. Leer hoe je een afbeelding
   laadt voor OCR, tekst uit een regio leest en tekst uit een factuur extraheert met
   een paar regels code.
-draft: false
 keywords:
 - extract text from image
 - read text from region

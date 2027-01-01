@@ -5,7 +5,6 @@ date: 2026-05-31
 description: Erfahren Sie, wie Sie den OCR‑Bereich von Interesse nutzen, um ein Bild
   für die OCR zu laden und Text aus einem Rechteck zu extrahieren – ideal, um den
   Betrag auf einer Rechnung zu erkennen.
-draft: false
 keywords:
 - ocr region of interest
 - extract text from rectangle

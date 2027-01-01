@@ -4,7 +4,6 @@ category: general
 date: 2026-06-16
 description: Návod na OCR ohraničovací rámeček v Javě ukazuje, jak extrahovat text
   z obrázku, číst text z obrázku a získat skóre důvěryhodnosti OCR pro soubory JPG.
-draft: false
 keywords:
 - ocr bounding box
 - extract text from image

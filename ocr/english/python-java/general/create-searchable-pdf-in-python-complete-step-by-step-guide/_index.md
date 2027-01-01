@@ -4,7 +4,6 @@ category: general
 date: 2026-06-19
 description: Create searchable PDF from an image using Python OCR. Learn to convert
   OCR to PDF, extract text from image, and perform OCR on image quickly.
-draft: false
 keywords:
 - create searchable pdf
 - convert ocr to pdf

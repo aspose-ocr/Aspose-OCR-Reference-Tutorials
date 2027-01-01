@@ -4,7 +4,6 @@ category: general
 date: 2026-06-19
 description: Aspose के साथ जावा में OCR का उपयोग करना सीखें। यह चरण‑दर‑चरण गाइड ऑटो‑डेस्क्यू
   इमेजेज, ऑटो भाषा पहचान, और आसानी से टेक्स्ट इमेज निकालने को कवर करता है।
-draft: false
 keywords:
 - how to use OCR
 - auto language detection

@@ -5,7 +5,6 @@ date: 2026-02-22
 description: Dowiedz się, jak wyodrębniać tekst OCR i poprawiać jego dokładność dzięki
   przetwarzaniu AI. Łatwo oczyszczaj tekst OCR w Pythonie, korzystając z przykładu
   krok po kroku.
-draft: false
 keywords:
 - how to extract OCR
 - improve OCR accuracy

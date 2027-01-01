@@ -5,7 +5,6 @@ date: 2026-02-22
 description: Pelajari cara menampilkan daftar model yang di‑cache dan dengan cepat
   menampilkan direktori cache di mesin Anda. Termasuk langkah‑langkah untuk melihat
   folder cache dan mengelola penyimpanan model AI lokal.
-draft: false
 keywords:
 - list cached models
 - show cache directory

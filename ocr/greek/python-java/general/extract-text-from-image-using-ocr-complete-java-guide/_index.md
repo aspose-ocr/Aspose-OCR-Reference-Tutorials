@@ -4,7 +4,6 @@ category: general
 date: 2026-06-25
 description: Εξάγετε κείμενο από εικόνα χρησιμοποιώντας OCR σε Java με το Aspose OCR.
   Μάθετε πώς να μετατρέψετε την εικόνα σε αναζητήσιμο κείμενο γρήγορα και αξιόπιστα.
-draft: false
 keywords:
 - extract text from image using OCR
 - convert image to searchable text

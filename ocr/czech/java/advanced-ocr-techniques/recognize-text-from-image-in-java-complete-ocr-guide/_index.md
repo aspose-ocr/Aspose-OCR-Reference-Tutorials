@@ -4,7 +4,6 @@ category: general
 date: 2026-08-12
 description: Rozpoznávejte text z obrázku pomocí Java OCR enginu. Naučte se, jak extrahovat
   text z obrázku, zlepšit přesnost OCR a předzpracovat obrázek pro OCR u souborů PNG.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

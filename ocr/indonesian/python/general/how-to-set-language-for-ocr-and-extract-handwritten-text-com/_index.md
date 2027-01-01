@@ -4,7 +4,6 @@ category: general
 date: 2026-03-26
 description: Cara mengatur bahasa pada mesin OCR dan mengekstrak teks tulisan tangan
   dari gambar – tutorial langkah demi langkah untuk mengubah gambar menjadi teks.
-draft: false
 keywords:
 - how to set language
 - extract handwritten text

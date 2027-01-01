@@ -5,7 +5,6 @@ date: 2026-02-22
 description: Leer hoe je OCR‑tekst kunt extraheren en de OCR‑nauwkeurigheid kunt verbeteren
   met AI‑nabewerking. Maak OCR‑tekst eenvoudig schoon in Python met een stapsgewijs
   voorbeeld.
-draft: false
 keywords:
 - how to extract OCR
 - improve OCR accuracy

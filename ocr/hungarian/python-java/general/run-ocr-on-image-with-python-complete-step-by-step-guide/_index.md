@@ -5,7 +5,6 @@ date: 2026-06-06
 description: Futtass OCR-t egy képen Python segítségével, és nézd meg a bizalmi pontszámokat.
   Tanuld meg, hogyan szűrd ki az alacsony bizalomú szavakat, állíts be küszöbértékeket,
   és kezeld a szélső eseteket.
-draft: false
 keywords:
 - run OCR on image
 - Python OCR tutorial

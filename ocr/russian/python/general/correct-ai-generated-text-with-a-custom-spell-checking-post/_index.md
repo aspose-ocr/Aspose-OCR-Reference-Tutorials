@@ -4,7 +4,6 @@ category: general
 date: 2026-08-15
 description: Исправляйте сгенерированный ИИ текст мгновенно, применяя проверку орфографии
   в Python. Узнайте о переиспользуемом пост‑процессоре, который очищает вывод LLM.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

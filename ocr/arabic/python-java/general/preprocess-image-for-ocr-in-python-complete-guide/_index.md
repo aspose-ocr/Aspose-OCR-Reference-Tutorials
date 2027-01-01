@@ -4,7 +4,6 @@ category: general
 date: 2026-06-25
 description: معالجة الصورة مسبقًا للتعرف الضوئي على الأحرف (OCR) واستخراج النص من
   المستند الممسوح باستخدام بايثون. دليل خطوة بخطوة مع الشيفرة الكاملة.
-draft: false
 keywords:
 - preprocess image for OCR
 - recognize text from scanned document

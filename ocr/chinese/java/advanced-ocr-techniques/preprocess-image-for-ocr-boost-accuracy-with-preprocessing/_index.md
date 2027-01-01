@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-05-31
 description: 使用 Aspose OCR Java 对图像进行预处理，以显著提升 OCR 准确率。请遵循完整的分步指南。
-draft: false
 keywords:
 - preprocess image for OCR
 - improve OCR accuracy with preprocessing

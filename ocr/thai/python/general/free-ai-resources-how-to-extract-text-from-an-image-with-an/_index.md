@@ -4,7 +4,6 @@ category: general
 date: 2026-06-19
 description: แหล่งข้อมูล AI ฟรีแนะนำขั้นตอนการดึงข้อความจากภาพด้วยโค้ด Python ของเครื่องมือ
   OCR. เรียนรู้การโหลดภาพสำหรับ OCR, การประมวลผลต่อ, และการทำความสะอาดผลลัพธ์ OCR.
-draft: false
 keywords:
 - free ai resources
 - extract text image

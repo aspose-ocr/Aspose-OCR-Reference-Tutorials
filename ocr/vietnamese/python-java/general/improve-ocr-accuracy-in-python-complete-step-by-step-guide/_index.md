@@ -5,7 +5,6 @@ date: 2026-05-31
 description: Cải thiện độ chính xác OCR với Python bằng cách tiền xử lý hình ảnh cho
   OCR. Tìm hiểu cách trích xuất văn bản từ các tệp hình ảnh, nhận dạng văn bản từ
   PNG và nâng cao kết quả.
-draft: false
 keywords:
 - improve OCR accuracy
 - preprocess image for OCR

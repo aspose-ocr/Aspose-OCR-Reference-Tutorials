@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-07-05
 description: 即时加载 OCR 许可证，并了解如何在 Python 应用中应用更新的许可证或设置许可证文件。快速、可靠的 OCR 设置。
-draft: false
 keywords:
 - load OCR license
 - apply updated license

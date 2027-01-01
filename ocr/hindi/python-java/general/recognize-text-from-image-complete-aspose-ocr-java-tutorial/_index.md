@@ -4,7 +4,6 @@ category: general
 date: 2026-03-18
 description: Aspose OCR के साथ छवि से टेक्स्ट को पहचानना और JPEG से टेक्स्ट निकालना
   सीखें। OCR की सटीकता सुधारने और OCR के लिए छवि लोड करने के लिए चरण‑दर‑चरण गाइड।
-draft: false
 keywords:
 - recognize text from image
 - extract text from jpeg

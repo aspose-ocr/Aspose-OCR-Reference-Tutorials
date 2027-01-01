@@ -5,7 +5,6 @@ date: 2026-06-25
 description: Python OCR oktatóanyag, amely megmutatja, hogyan lehet szöveget kinyerni
   PNG fájlokból, szöveges képet olvasni, és képszöveget felismerni egy egyszerű, licencdíjmentes
   motor segítségével.
-draft: false
 keywords:
 - python ocr tutorial
 - extract text png

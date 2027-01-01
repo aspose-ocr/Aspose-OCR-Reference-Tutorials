@@ -5,7 +5,6 @@ date: 2026-07-24
 description: Créez un processeur de vérification orthographique utilisant Aspose OCR
   AI. Apprenez à configurer le modèle, à exécuter le post‑processeur et à récupérer
   le texte corrigé en quelques minutes.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

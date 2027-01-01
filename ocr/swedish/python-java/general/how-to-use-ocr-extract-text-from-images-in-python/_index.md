@@ -4,7 +4,6 @@ category: general
 date: 2026-03-18
 description: Hur man använder OCR för att extrahera text från bilder – en snabb guide
   för att känna igen text från PNG-filer och ladda bilder för OCR.
-draft: false
 keywords:
 - how to use OCR
 - extract text from image

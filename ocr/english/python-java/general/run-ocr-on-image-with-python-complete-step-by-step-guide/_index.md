@@ -4,7 +4,6 @@ category: general
 date: 2026-06-06
 description: Run OCR on image using Python and see confidence scores. Learn how to
   filter low‑confidence words, set thresholds, and handle edge cases.
-draft: false
 keywords:
 - run OCR on image
 - Python OCR tutorial

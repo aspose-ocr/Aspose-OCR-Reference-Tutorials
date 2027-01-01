@@ -5,7 +5,6 @@ date: 2026-07-24
 description: Thực hiện OCR trên hình ảnh trong Java chỉ với vài dòng mã. Tìm hiểu
   cách tải hình ảnh để OCR, trích xuất văn bản từ hình ảnh và nhận dạng văn bản từ
   JPG một cách hiệu quả.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-08-12
 description: เพิ่มตัวตรวจสอบการสะกดใน pipeline AI ของคุณและเรียนรู้วิธีตั้งค่าตัวประมวลผลหลัง,
   เพิ่มการประมวลผลหลัง, และใช้การตรวจสอบการสะกดใน Python.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

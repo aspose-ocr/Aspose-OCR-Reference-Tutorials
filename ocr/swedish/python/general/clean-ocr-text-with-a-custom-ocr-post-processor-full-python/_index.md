@@ -4,7 +4,6 @@ category: general
 date: 2026-06-22
 description: Lär dig hur du rengör OCR‑text med en OCR‑postprocessor i Python. Steg‑för‑steg‑kod,
   förklaringar och tips för pålitlig strukturerad JSON‑utdata.
-draft: false
 keywords:
 - clean OCR text
 - OCR post processor

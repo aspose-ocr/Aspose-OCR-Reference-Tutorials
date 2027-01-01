@@ -5,7 +5,6 @@ date: 2026-03-26
 description: Vytvořte ROI polygon pro spuštění OCR na vybrané oblasti. Naučte se,
   jak definovat více oblastí, zaregistrovat je a extrahovat text pomocí OCR enginu
   v Pythonu.
-draft: false
 keywords:
 - create roi polygon
 - ocr on selected area

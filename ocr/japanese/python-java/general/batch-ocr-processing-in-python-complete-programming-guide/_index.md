@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-25
 description: PythonでのバッチOCR処理が簡単に。画像バッチからテキストを抽出する方法と、並列スレッドを活用したバッチ画像テキスト抽出のマスターを学びましょう。
-draft: false
 keywords:
 - batch OCR processing
 - extract text from image batch

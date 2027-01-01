@@ -5,7 +5,6 @@ date: 2026-08-12
 description: herken tekst van afbeelding met Java OCR‑engine. Leer hoe je tekst uit
   een afbeelding kunt extraheren, de OCR‑nauwkeurigheid kunt verbeteren en de afbeelding
   kunt voorbewerken voor OCR op PNG‑bestanden.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

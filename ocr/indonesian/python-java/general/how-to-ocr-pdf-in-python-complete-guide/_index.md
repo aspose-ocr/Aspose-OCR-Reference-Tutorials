@@ -5,7 +5,6 @@ date: 2026-06-16
 description: Cara melakukan OCR PDF menggunakan Python dalam hitungan menit – pelajari
   cara mengekstrak teks dari PDF, menjalankan OCR pada PDF, dan mengonversi teks PDF
   yang dipindai secara efisien.
-draft: false
 keywords:
 - how to OCR PDF
 - extract text from PDF

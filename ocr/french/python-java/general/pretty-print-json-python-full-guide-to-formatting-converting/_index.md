@@ -5,7 +5,6 @@ date: 2026-06-16
 description: Formatez joliment le JSON en Python rapidement et apprenez à convertir
   le JSON en dict ou à charger une chaîne JSON en Python pour la manipulation de données.
   Tutoriel étape par étape.
-draft: false
 keywords:
 - pretty print json python
 - convert json to dict

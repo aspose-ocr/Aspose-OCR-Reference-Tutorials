@@ -4,7 +4,6 @@ category: general
 date: 2026-07-21
 description: igenkänn text från bild med Aspose OCR och lär dig hur du automatiskt
   laddar ner AI-modellen för sömlös OCR-förbättring.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

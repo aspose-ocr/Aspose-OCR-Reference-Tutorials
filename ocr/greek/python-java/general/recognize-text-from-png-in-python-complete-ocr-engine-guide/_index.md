@@ -5,7 +5,6 @@ date: 2026-06-25
 description: 'αναγνώριση κειμένου από png με Python: βήμα‑βήμα οδηγός για δημιουργία
   μηχανής OCR με Python, εκτέλεση OCR σε τεχνικό έγγραφο και εξαγωγή κειμένου από
   εικόνα τεχνικού εγγράφου.'
-draft: false
 keywords:
 - recognize text from png
 - ocr image to text python

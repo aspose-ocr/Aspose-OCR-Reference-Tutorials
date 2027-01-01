@@ -4,7 +4,6 @@ category: general
 date: 2026-06-22
 description: تعلم كيفية تنظيف نص OCR باستخدام معالج ما بعد OCR في بايثون. كود خطوة
   بخطوة، شروحات، ونصائح للحصول على مخرجات JSON منظمة وموثوقة.
-draft: false
 keywords:
 - clean OCR text
 - OCR post processor

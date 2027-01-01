@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-03-26
 description: วิธีตั้งค่าภาษาในเครื่องมือ OCR และดึงข้อความลายมือจากภาพ – บทเรียนแบบขั้นตอนต่อขั้นตอนเพื่อแปลงภาพเป็นข้อความ
-draft: false
 keywords:
 - how to set language
 - extract handwritten text

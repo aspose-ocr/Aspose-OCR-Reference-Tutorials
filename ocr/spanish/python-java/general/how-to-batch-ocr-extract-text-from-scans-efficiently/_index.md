@@ -5,7 +5,6 @@ date: 2026-04-26
 description: Cómo procesar OCR por lotes tus documentos y extraer texto de escaneos
   en Python. Aprende el procesamiento por lotes paso a paso con OcrEngine para obtener
   salida JSON.
-draft: false
 keywords:
 - how to batch OCR
 - extract text from scans

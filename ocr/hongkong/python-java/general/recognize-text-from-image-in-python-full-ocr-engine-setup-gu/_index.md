@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-06
 description: 使用 Python OCR 引擎辨識圖片中的文字。學習如何設定 OCR 引擎（Python），並在數分鐘內透過雲端處理從圖片提取文字。
-draft: false
 keywords:
 - recognize text from image
 - extract text from image

@@ -4,7 +4,6 @@ category: general
 date: 2026-06-06
 description: Python ile PNG görüntü OCR – görüntüden metin çıkarmayı öğrenin, bir
   Python OCR örneği çalıştırın ve hatta antik Yunan metinlerini kolayca okuyun.
-draft: false
 keywords:
 - ocr png image
 - extract text from image

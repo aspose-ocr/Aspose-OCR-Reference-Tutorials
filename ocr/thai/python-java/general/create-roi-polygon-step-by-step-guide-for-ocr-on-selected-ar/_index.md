@@ -4,7 +4,6 @@ category: general
 date: 2026-03-26
 description: สร้างโพลิกอน ROI เพื่อรัน OCR บนพื้นที่ที่เลือก เรียนรู้วิธีกำหนดหลายพื้นที่
   ลงทะเบียนและดึงข้อความด้วยเครื่องมือ OCR ของ Python.
-draft: false
 keywords:
 - create roi polygon
 - ocr on selected area

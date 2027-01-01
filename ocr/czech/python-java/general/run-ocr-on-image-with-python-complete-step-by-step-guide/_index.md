@@ -5,7 +5,6 @@ date: 2026-06-06
 description: Spusťte OCR na obrázku pomocí Pythonu a zobrazte skóre důvěryhodnosti.
   Naučte se, jak filtrovat slova s nízkou důvěrou, nastavit prahy a řešit okrajové
   případy.
-draft: false
 keywords:
 - run OCR on image
 - Python OCR tutorial

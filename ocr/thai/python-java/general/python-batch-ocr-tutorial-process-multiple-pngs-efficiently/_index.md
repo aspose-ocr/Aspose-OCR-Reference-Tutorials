@@ -4,7 +4,6 @@ category: general
 date: 2026-06-22
 description: บทเรียน OCR แบบแบตช์ด้วย Python แสดงวิธีรัน OCR แบบหลายเธรดบนโฟลเดอร์ของภาพ
   PNG ด้วย Tesseract และ pathlib เรียนรู้การทำ OCR ภาพแบบแบตช์อย่างรวดเร็วใน Python.
-draft: false
 keywords:
 - python batch ocr tutorial
 - multithreaded OCR in Python

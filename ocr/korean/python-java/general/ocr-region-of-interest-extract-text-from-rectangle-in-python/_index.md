@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-05-31
 description: OCR 관심 영역을 사용하여 이미지를 로드하고 사각형에서 텍스트를 추출하는 방법을 배우세요. 청구서의 금액을 인식하는 데 완벽합니다.
-draft: false
 keywords:
 - ocr region of interest
 - extract text from rectangle

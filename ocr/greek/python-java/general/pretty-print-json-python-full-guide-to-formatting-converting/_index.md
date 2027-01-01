@@ -4,7 +4,6 @@ category: general
 date: 2026-06-16
 description: Γρήγορη μορφοποίηση JSON σε Python και μάθετε πώς να μετατρέπετε JSON
   σε dict ή να φορτώνετε JSON string σε Python για επεξεργασία δεδομένων. Οδηγός βήμα‑βήμα.
-draft: false
 keywords:
 - pretty print json python
 - convert json to dict

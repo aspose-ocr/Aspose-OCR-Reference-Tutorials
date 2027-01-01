@@ -5,7 +5,6 @@ date: 2026-08-15
 description: Korrigiere KI‑generierten Text sofort, indem du Rechtschreibprüfung in
   Python anwendest. Lerne einen wiederverwendbaren Nachbearbeiter kennen, der LLM‑Ausgaben
   bereinigt.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

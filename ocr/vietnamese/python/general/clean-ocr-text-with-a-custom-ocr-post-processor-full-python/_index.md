@@ -5,7 +5,6 @@ date: 2026-06-22
 description: Tìm hiểu cách làm sạch văn bản OCR bằng bộ xử lý hậu OCR trong Python.
   Mã nguồn từng bước, giải thích và các mẹo để có đầu ra JSON có cấu trúc đáng tin
   cậy.
-draft: false
 keywords:
 - clean OCR text
 - OCR post processor

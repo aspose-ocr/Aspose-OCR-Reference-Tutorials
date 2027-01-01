@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-06
 description: Python を使って画像の OCR を実行し、信頼度スコアを確認します。信頼度の低い単語をフィルタリングする方法、しきい値の設定、エッジケースの処理方法を学びます。
-draft: false
 keywords:
 - run OCR on image
 - Python OCR tutorial

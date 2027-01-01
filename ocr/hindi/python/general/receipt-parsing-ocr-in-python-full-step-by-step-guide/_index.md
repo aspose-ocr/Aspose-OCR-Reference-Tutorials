@@ -4,7 +4,6 @@ category: general
 date: 2026-06-28
 description: Python में रसीद पार्सिंग OCR को आसान बनाएं – जानें कैसे रसीद डेटा निकालें,
   इमेज OCR लोड करें, और एक पूर्ण Python OCR उदाहरण देखें।
-draft: false
 keywords:
 - receipt parsing OCR
 - how to extract receipt

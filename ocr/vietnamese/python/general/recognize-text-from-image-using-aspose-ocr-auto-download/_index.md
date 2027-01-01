@@ -4,7 +4,6 @@ category: general
 date: 2026-07-21
 description: Nhận dạng văn bản từ hình ảnh bằng Aspose OCR và tìm hiểu cách tự động
   tải xuống mô hình AI để nâng cao OCR một cách liền mạch.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

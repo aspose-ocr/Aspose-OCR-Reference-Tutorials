@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-19
 description: 逐步執行 OCR，並透過純文字 OCR 技術提升 OCR 準確度。學習快速工作流程，實現可靠的文字提取。
-draft: false
 keywords:
 - how to run OCR
 - improve OCR accuracy

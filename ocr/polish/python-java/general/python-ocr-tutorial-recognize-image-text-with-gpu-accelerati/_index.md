@@ -5,7 +5,6 @@ date: 2026-06-06
 description: Samouczek OCR w Pythonie, pokazujący, jak rozpoznawać tekst na obrazie,
   wykonywać OCR w wysokiej rozdzielczości i wyodrębniać tekst hiszpański przy użyciu
   przyspieszonego GPU OCR.
-draft: false
 keywords:
 - python ocr tutorial
 - recognize image text

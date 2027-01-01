@@ -4,7 +4,6 @@ category: general
 date: 2026-05-31
 description: Előfeldolgozza a képet OCR-hez, hogy drámaian javítsa az OCR pontosságát
   az Aspose OCR Java előfeldolgozással. Kövesse a teljes lépésről‑lépésre útmutatót.
-draft: false
 keywords:
 - preprocess image for OCR
 - improve OCR accuracy with preprocessing

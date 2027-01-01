@@ -4,7 +4,6 @@ category: general
 date: 2026-04-26
 description: Hoe herken je afbeeldingen snel met Python. Leer een beeldherkenningspipeline,
   batchverwerking en automatiseer beeldherkenning met AI.
-draft: false
 keywords:
 - how to recognize images
 - image recognition pipeline

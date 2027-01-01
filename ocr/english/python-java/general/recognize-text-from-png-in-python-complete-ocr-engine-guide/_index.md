@@ -5,7 +5,6 @@ date: 2026-06-25
 description: 'recognize text from png with Python: step‑by‑step guide to create OCR
   engine python, run OCR on technical document and extract text from technical document
   image.'
-draft: false
 keywords:
 - recognize text from png
 - ocr image to text python

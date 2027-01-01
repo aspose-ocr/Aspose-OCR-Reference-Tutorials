@@ -5,7 +5,6 @@ date: 2026-06-19
 description: Πώς να εκτελέσετε OCR βήμα‑βήμα και να βελτιώσετε την ακρίβεια του OCR
   με τεχνικές OCR απλού κειμένου. Μάθετε μια γρήγορη ροή εργασίας για αξιόπιστη εξαγωγή
   κειμένου.
-draft: false
 keywords:
 - how to run OCR
 - improve OCR accuracy

@@ -4,7 +4,6 @@ category: general
 date: 2026-05-03
 description: Python OCR-handledning som visar hur man laddar PNG‑bildfiler, känner
   igen text från bilden och gratis AI‑resurser för batch‑OCR‑behandling.
-draft: false
 keywords:
 - python ocr tutorial
 - batch ocr processing

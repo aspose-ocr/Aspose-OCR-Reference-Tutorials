@@ -5,7 +5,6 @@ date: 2026-06-22
 description: Tutorial de OCR por lotes en Python que muestra cómo ejecutar OCR multihilo
   en una carpeta de imágenes PNG usando Tesseract y pathlib. Aprende OCR rápido por
   lotes de imágenes en Python.
-draft: false
 keywords:
 - python batch ocr tutorial
 - multithreaded OCR in Python

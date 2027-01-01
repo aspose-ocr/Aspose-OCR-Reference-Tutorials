@@ -4,7 +4,6 @@ category: general
 date: 2026-08-12
 description: Hur man använder OCR i Python för att känna igen text från bild, extrahera
   text, konvertera bild till text och rensa OCR‑text med AI‑efterbehandling.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

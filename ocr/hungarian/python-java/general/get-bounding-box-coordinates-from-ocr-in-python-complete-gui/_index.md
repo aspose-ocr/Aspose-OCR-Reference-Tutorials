@@ -5,7 +5,6 @@ date: 2026-06-22
 description: Szerezz meg határolódoboz-koordinátákat képekből Python segítségével.
   Tanuld meg, hogyan lehet szöveget kinyerni képből Pythonban az Aspose OCR-rel és
   JSON-parszolással percek alatt.
-draft: false
 keywords:
 - get bounding box coordinates
 - extract text from image python

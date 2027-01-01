@@ -5,7 +5,6 @@ date: 2026-06-06
 description: Jak provést OCR PDF a vytvořit prohledávatelné PDF soubory z obrázků
   pomocí Pythonu. Naučte se přidat prohledávatelný text a převést obrázek na PDF/A
   během několika minut.
-draft: false
 keywords:
 - how to ocr pdf
 - create searchable pdf

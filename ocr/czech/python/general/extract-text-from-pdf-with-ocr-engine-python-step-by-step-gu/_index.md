@@ -4,7 +4,6 @@ category: general
 date: 2026-01-12
 description: Extrahujte text z PDF pomocí OCR enginu v Pythonu – naučte se, jak číst
   PDF pomocí OCR, načíst obrázek pro OCR a získat strukturované výsledky.
-draft: false
 keywords:
 - extract text from pdf
 - read pdf with ocr

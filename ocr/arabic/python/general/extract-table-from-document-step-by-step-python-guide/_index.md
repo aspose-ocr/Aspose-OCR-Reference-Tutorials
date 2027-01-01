@@ -4,7 +4,6 @@ category: general
 date: 2026-01-02
 description: استخراج جدول من مستند باستخدام بايثون. تعلم كيفية قراءة الجداول من ملفات
   PDF وتكرار صفوف الجدول بحل نظيف وقابل لإعادة الاستخدام.
-draft: false
 keywords:
 - extract table from document
 - how to read tables from pdf

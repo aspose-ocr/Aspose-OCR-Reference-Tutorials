@@ -4,7 +4,6 @@ category: general
 date: 2026-05-03
 description: Tutorial OCR Python yang menunjukkan cara memuat file gambar PNG, mengenali
   teks dari gambar, dan sumber daya AI gratis untuk pemrosesan OCR batch.
-draft: false
 keywords:
 - python ocr tutorial
 - batch ocr processing

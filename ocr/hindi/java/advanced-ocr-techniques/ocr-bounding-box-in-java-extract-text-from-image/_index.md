@@ -5,7 +5,6 @@ date: 2026-06-16
 description: जावा में OCR बाउंडिंग बॉक्स ट्यूटोरियल दिखाता है कि कैसे इमेज से टेक्स्ट
   निकालें, इमेज से टेक्स्ट पढ़ें, और JPG फ़ाइलों के लिए OCR कॉन्फिडेंस स्कोर प्राप्त
   करें।
-draft: false
 keywords:
 - ocr bounding box
 - extract text from image

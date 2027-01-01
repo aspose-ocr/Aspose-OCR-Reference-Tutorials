@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-07-05
 description: 画像の傾きを素早く補正する方法。OCRのための画像前処理、画像の回転補正、そしてPythonでスキャンをテキストに変換する方法を学びましょう。
-draft: false
 keywords:
 - how to deskew image
 - preprocess image for ocr

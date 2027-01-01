@@ -5,7 +5,6 @@ date: 2026-03-26
 description: Hoe stel je de taal in een OCR‑engine in en extraheer je handgeschreven
   tekst uit afbeeldingen – stap‑voor‑stap tutorial om een afbeelding naar tekst te
   converteren.
-draft: false
 keywords:
 - how to set language
 - extract handwritten text

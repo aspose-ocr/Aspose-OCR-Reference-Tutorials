@@ -5,7 +5,6 @@ date: 2026-06-19
 description: Ekstrak teks dari gambar di Python dengan mesin OCR sederhana. Pelajari
   cara mengonversi gambar yang dipindai menjadi teks, mengenali teks dari foto, dan
   menampilkan daftar file gambar di Python secara efisien.
-draft: false
 keywords:
 - extract text from images
 - convert scanned images to text

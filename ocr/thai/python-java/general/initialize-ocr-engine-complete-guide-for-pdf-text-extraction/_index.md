@@ -4,7 +4,6 @@ category: general
 date: 2026-06-25
 description: เริ่มต้นเครื่องมือ OCR ใน Python เพื่อดึงข้อความจากไฟล์ PDF หลายหน้าโดยใช้พจนานุกรมกำหนดเอง
   การตั้งค่าภาษา และการกำหนดเป้าหมายพื้นที่
-draft: false
 keywords:
 - initialize OCR engine
 - configure OCR language

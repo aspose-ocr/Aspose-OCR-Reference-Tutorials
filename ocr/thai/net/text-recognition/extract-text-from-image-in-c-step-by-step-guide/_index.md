@@ -4,7 +4,6 @@ category: general
 date: 2026-05-06
 description: สกัดข้อความจากภาพด้วย Aspose OCR ใน C# เรียนรู้วิธีแปลง JPG เป็นข้อความ
   ตั้งค่าภาษา OCR และอ่านข้อความจาก JPG อย่างมีประสิทธิภาพ.
-draft: false
 keywords:
 - extract text from image
 - convert jpg to text

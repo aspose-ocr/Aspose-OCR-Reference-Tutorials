@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Buat PDF yang dapat dicari dengan Python. Pelajari cara melakukan OCR
   pada PNG yang dipindai, mengonversi PDF gambar yang dipindai, dan mendapatkan PDF
   yang dapat dicari dalam hitungan menit.
-draft: false
 keywords:
 - create searchable pdf
 - convert scanned image pdf

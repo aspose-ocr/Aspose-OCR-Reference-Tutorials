@@ -5,7 +5,6 @@ date: 2026-06-25
 description: 'Riconoscere il testo da PNG con Python: guida passo‑passo per creare
   un motore OCR in Python, eseguire l''OCR su un documento tecnico ed estrarre il
   testo dall''immagine del documento tecnico.'
-draft: false
 keywords:
 - recognize text from png
 - ocr image to text python

@@ -5,7 +5,6 @@ date: 2026-07-15
 description: Como melhorar rapidamente os resultados de OCR. Aprenda a extrair texto
   de imagens, corrigir erros de OCR e melhorar a precisão do OCR com um simples pós‑processador
   em Python.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

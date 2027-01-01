@@ -5,7 +5,6 @@ date: 2026-06-22
 description: Získejte souřadnice ohraničujícího rámečku z obrázků pomocí Pythonu.
   Naučte se během několika minut extrahovat text z obrázku v Pythonu pomocí Aspose
   OCR a parsování JSON.
-draft: false
 keywords:
 - get bounding box coordinates
 - extract text from image python

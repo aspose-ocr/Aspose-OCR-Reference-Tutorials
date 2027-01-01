@@ -5,7 +5,6 @@ date: 2026-07-05
 description: إنشاء ملف PDF قابل للبحث باستخدام بايثون. تعلّم كيفية تحويل صورة PNG
   ممسوحة ضوئياً إلى نص باستخدام OCR، وتحويل ملف PDF الممسوح إلى PDF قابل للبحث، والحصول
   على ملف PDF قابل للبحث في دقائق.
-draft: false
 keywords:
 - create searchable pdf
 - convert scanned image pdf

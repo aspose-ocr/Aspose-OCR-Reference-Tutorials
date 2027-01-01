@@ -5,7 +5,6 @@ date: 2026-06-22
 description: Nhận dạng văn bản từ file jpg trong Java với Aspose OCR – học cách tải
   hình ảnh để OCR, trích xuất văn bản từ hình ảnh và chuyển đổi hình ảnh thành văn
   bản một cách nhanh chóng.
-draft: false
 keywords:
 - recognize text from jpg
 - extract text from image

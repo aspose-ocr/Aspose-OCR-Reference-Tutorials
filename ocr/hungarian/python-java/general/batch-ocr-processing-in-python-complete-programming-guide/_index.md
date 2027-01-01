@@ -5,7 +5,6 @@ date: 2026-06-25
 description: A kötegelt OCR feldolgozás Pythonban egyszerűen. Tanulja meg, hogyan
   lehet szöveget kinyerni képkötegekből, és sajátítsa el a kötegelt képszöveg‑kivonást
   párhuzamos szálakkal.
-draft: false
 keywords:
 - batch OCR processing
 - extract text from image batch

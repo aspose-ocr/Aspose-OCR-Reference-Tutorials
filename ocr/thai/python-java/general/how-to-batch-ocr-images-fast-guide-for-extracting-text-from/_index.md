@@ -4,7 +4,6 @@ category: general
 date: 2026-01-12
 description: วิธีทำ OCR รูปภาพเป็นชุดอย่างรวดเร็วและดึงข้อความจากไฟล์ JPEG ด้วย Python.
   เรียนรู้การประมวลผลเป็นชุดแบบขั้นตอนต่อขั้นตอนพร้อมตัวอย่างที่สามารถรันได้ครบถ้วน.
-draft: false
 keywords:
 - how to batch OCR images
 - extract text from JPEG files

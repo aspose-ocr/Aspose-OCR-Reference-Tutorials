@@ -4,7 +4,6 @@ category: general
 date: 2026-06-25
 description: Przetwórz obraz do OCR i rozpoznaj tekst ze zeskanowanego dokumentu przy
   użyciu Pythona. Samouczek krok po kroku z pełnym kodem.
-draft: false
 keywords:
 - preprocess image for OCR
 - recognize text from scanned document

@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-07-05
 description: 如何快速校正图像倾斜。学习为 OCR 预处理图像、纠正图像旋转，并使用 Python 将扫描件转换为文本。
-draft: false
 keywords:
 - how to deskew image
 - preprocess image for ocr

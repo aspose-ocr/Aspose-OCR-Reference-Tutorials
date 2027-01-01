@@ -4,7 +4,6 @@ category: general
 date: 2026-07-21
 description: Aspose OCR ile görüntüden metin tanıyın ve sorunsuz OCR geliştirmesi
   için AI modelini otomatik olarak indirmeyi öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

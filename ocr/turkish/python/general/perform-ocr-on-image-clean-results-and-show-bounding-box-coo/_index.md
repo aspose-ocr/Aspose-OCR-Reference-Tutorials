@@ -5,7 +5,6 @@ date: 2026-03-28
 description: Görüntüde OCR gerçekleştir ve sınırlayıcı kutu koordinatlarıyla temiz
   metin al. OCR'yi nasıl çıkaracağınızı, OCR'yi nasıl temizleyeceğinizi ve sonuçları
   adım adım nasıl görüntüleyeceğinizi öğrenin.
-draft: false
 keywords:
 - perform OCR on image
 - how to extract OCR

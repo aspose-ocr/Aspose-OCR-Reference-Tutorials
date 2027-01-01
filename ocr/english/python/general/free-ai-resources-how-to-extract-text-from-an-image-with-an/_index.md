@@ -4,7 +4,6 @@ category: general
 date: 2026-06-19
 description: Free AI resources guide you through extracting text from an image using
   an OCR engine Python code. Learn to load image OCR, post‑process, and clean up OCR.
-draft: false
 keywords:
 - free ai resources
 - extract text image

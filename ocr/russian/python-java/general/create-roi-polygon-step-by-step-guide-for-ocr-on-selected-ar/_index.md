@@ -5,7 +5,6 @@ date: 2026-03-26
 description: Создайте полигон ROI, чтобы выполнить OCR на выбранной области. Узнайте,
   как определить несколько регионов, зарегистрировать их и извлечь текст с помощью
   OCR‑движка на Python.
-draft: false
 keywords:
 - create roi polygon
 - ocr on selected area

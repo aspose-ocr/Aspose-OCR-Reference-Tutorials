@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-25
 description: 使用 Python 進行 OCR 圖像前處理，並從掃描文件中辨識文字。逐步教學，附完整程式碼。
-draft: false
 keywords:
 - preprocess image for OCR
 - recognize text from scanned document

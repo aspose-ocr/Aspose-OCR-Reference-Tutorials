@@ -4,7 +4,6 @@ category: general
 date: 2026-06-19
 description: Vytvořte prohledávatelný PDF z obrázku pomocí Python OCR. Naučte se převádět
   OCR do PDF, extrahovat text z obrázku a rychle provádět OCR na obrázku.
-draft: false
 keywords:
 - create searchable pdf
 - convert ocr to pdf

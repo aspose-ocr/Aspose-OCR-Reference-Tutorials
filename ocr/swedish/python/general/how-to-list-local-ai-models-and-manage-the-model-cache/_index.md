@@ -4,7 +4,6 @@ category: general
 date: 2026-12-03
 description: Lär dig hur du listar lokala AI-modeller, hämtar modellens lagringssökväg
   och verifierar att AI-motorn är initierad i några enkla steg.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

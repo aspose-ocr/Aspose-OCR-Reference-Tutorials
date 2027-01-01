@@ -4,7 +4,6 @@ category: general
 date: 2026-08-15
 description: Python’da yazım denetimi uygulayarak AI tarafından üretilen metni anında
   düzeltin. LLM çıktısını temizleyen yeniden kullanılabilir bir post‑işlemci öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

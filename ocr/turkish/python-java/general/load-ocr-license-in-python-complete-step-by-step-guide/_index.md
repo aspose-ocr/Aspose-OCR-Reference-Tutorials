@@ -5,7 +5,6 @@ date: 2026-07-05
 description: OCR lisansını anında yükleyin ve güncellenmiş lisansı nasıl uygulayacağınızı
   veya Python uygulamanızda lisans dosyasını nasıl ayarlayacağınızı öğrenin. Hızlı,
   güvenilir OCR kurulumu.
-draft: false
 keywords:
 - load OCR license
 - apply updated license

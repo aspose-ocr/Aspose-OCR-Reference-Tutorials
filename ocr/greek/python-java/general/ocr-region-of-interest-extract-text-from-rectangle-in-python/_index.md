@@ -5,7 +5,6 @@ date: 2026-05-31
 description: Μάθετε πώς να χρησιμοποιείτε την περιοχή ενδιαφέροντος OCR για να φορτώνετε
   εικόνα για OCR και να εξάγετε κείμενο από το ορθογώνιο, ιδανικό για την αναγνώριση
   του ποσού σε τιμολόγιο.
-draft: false
 keywords:
 - ocr region of interest
 - extract text from rectangle

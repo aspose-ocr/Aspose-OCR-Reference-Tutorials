@@ -4,7 +4,6 @@ category: general
 date: 2026-03-26
 description: Create ROI polygon to run OCR on selected area. Learn how to define multiple
   regions, register them, and extract text with a Python OCR engine.
-draft: false
 keywords:
 - create roi polygon
 - ocr on selected area

@@ -5,7 +5,6 @@ date: 2026-07-24
 description: Effectuez la reconnaissance optique de caractères (OCR) sur une image
   en Java avec quelques lignes de code. Apprenez comment charger une image pour l'OCR,
   extraire le texte de l'image et reconnaître le texte d’un JPG efficacement.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

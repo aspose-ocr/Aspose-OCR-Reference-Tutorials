@@ -5,7 +5,6 @@ date: 2026-04-26
 description: Cara mengenali gambar dengan cepat menggunakan Python. Pelajari alur
   kerja pengenalan gambar, pemrosesan batch, dan mengotomatiskan pengenalan gambar
   menggunakan AI.
-draft: false
 keywords:
 - how to recognize images
 - image recognition pipeline

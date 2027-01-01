@@ -5,7 +5,6 @@ date: 2026-07-24
 description: Lakukan OCR pada gambar di Java dengan beberapa baris kode. Pelajari
   cara memuat gambar untuk OCR, mengekstrak teks dari gambar, dan mengenali teks dari
   JPG secara efisien.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

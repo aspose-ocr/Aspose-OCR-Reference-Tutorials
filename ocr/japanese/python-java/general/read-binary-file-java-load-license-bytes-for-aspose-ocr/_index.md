@@ -4,7 +4,6 @@ category: general
 date: 2026-05-03
 description: Javaでバイナリファイルを読み取り、Aspose OCR ライセンスをロードします。このステップバイステップガイドで、FileInputStream
   の使用方法、バイナリデータの取り扱い、実用的なヒントを学びましょう。
-draft: false
 keywords:
 - read binary file java
 - Java FileInputStream

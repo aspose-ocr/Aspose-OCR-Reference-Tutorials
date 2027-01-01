@@ -5,7 +5,6 @@ date: 2026-05-31
 description: Pré‑processar imagem para OCR para melhorar drasticamente a precisão
   do OCR com pré‑processamento usando Aspose OCR Java. Siga um guia completo passo
   a passo.
-draft: false
 keywords:
 - preprocess image for OCR
 - improve OCR accuracy with preprocessing

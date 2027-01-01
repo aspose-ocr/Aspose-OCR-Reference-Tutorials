@@ -4,7 +4,6 @@ category: general
 date: 2026-08-12
 description: Jak použít OCR v Pythonu k rozpoznání textu z obrázku, extrahování textu,
   převodu obrázku na text a vyčištění OCR textu pomocí AI post‑zpracování.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

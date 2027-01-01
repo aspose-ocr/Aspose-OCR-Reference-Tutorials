@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-03-23
 description: C#에서 Aspose OCR을 사용하여 이미지에서 텍스트를 추출하고 실시간 피드백을 위한 콘솔 로거를 추가하는 방법을 배웁니다.
-draft: false
 keywords:
 - extract text from image
 - add console logger

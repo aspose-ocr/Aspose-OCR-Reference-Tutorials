@@ -5,7 +5,6 @@ date: 2026-06-06
 description: Rozpoznávejte text z obrázku pomocí OCR enginu v Pythonu. Naučte se,
   jak nastavit OCR engine v Pythonu a extrahovat text z obrázku pomocí cloudového
   zpracování během několika minut.
-draft: false
 keywords:
 - recognize text from image
 - extract text from image

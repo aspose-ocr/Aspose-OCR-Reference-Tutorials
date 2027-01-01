@@ -4,7 +4,6 @@ category: general
 date: 2026-06-16
 description: พรีตีพริ้นท์ JSON ด้วย Python อย่างรวดเร็วและเรียนรู้วิธีแปลง JSON เป็น
   dict หรือโหลดสตริง JSON ด้วย Python เพื่อการจัดการข้อมูล ขั้นตอนแบบทีละขั้นตอน
-draft: false
 keywords:
 - pretty print json python
 - convert json to dict

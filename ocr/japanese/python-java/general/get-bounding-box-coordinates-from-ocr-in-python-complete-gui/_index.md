@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-22
 description: Python を使用して画像からバウンディングボックス座標を取得します。Aspose OCR と JSON パースを使って、数分で画像からテキストを抽出する方法を学びましょう。
-draft: false
 keywords:
 - get bounding box coordinates
 - extract text from image python

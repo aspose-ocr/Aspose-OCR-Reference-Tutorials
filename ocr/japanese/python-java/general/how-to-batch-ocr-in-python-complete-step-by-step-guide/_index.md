@@ -4,7 +4,6 @@ category: general
 date: 2026-06-28
 description: Python を使用したバッチ OCR の方法。複数の画像を OCR し、PNG からテキストを抽出し、画像をテキストに変換する完全な Python
   OCR チュートリアルを学びましょう。
-draft: false
 keywords:
 - how to batch OCR
 - ocr multiple images

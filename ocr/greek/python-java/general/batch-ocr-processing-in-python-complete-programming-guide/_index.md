@@ -5,7 +5,6 @@ date: 2026-06-25
 description: Η ομαδική επεξεργασία OCR σε Python γίνεται εύκολη. Μάθετε πώς να εξάγετε
   κείμενο από παρτίδα εικόνων και να κυριαρχήσετε στην εξαγωγή κειμένου από παρτίδα
   εικόνων με παράλληλα νήματα.
-draft: false
 keywords:
 - batch OCR processing
 - extract text from image batch

@@ -4,7 +4,6 @@ category: general
 date: 2025-12-29
 description: Chuyển đổi hình ảnh sang DOCX nhanh chóng bằng Aspose OCR trong C#. Tìm
   hiểu cách trích xuất văn bản từ biểu mẫu và lưu dưới dạng Word.
-draft: false
 keywords:
 - convert image to docx
 - extract text from form

@@ -5,7 +5,6 @@ date: 2026-07-24
 description: Vytvořte procesor pro kontrolu pravopisu pomocí Aspose OCR AI. Naučte
   se nakonfigurovat model, spustit post‑procesor a během několika minut získat opravený
   text.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

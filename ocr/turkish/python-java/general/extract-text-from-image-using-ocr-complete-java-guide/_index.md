@@ -4,7 +4,6 @@ category: general
 date: 2026-06-25
 description: Aspose OCR ile Java’da görüntüden OCR kullanarak metin çıkarın. Görüntüyü
   hızlı ve güvenilir bir şekilde aranabilir metne dönüştürmeyi öğrenin.
-draft: false
 keywords:
 - extract text from image using OCR
 - convert image to searchable text

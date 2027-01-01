@@ -5,7 +5,6 @@ date: 2026-03-18
 description: Pelajari cara mengenali teks dari gambar dan mengekstrak teks dari JPEG
   dengan Aspose OCR. Panduan langkah demi langkah untuk meningkatkan akurasi OCR dan
   memuat gambar untuk OCR.
-draft: false
 keywords:
 - recognize text from image
 - extract text from jpeg

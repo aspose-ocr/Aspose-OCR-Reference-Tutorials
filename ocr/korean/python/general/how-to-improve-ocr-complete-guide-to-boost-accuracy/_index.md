@@ -4,7 +4,6 @@ category: general
 date: 2026-07-15
 description: OCR 결과를 빠르게 개선하는 방법. 텍스트 이미지를 추출하고, OCR 오류를 수정하며, 간단한 Python 포스트프로세서로
   OCR 정확도를 향상시키는 방법을 배워보세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-07-21
 description: Распознавать текст с изображения с помощью Aspose OCR и узнать, как автоматически
   загружать AI‑модель для бесшовного улучшения OCR.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

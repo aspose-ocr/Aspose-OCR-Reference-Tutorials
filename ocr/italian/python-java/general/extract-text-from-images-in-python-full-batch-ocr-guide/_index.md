@@ -5,7 +5,6 @@ date: 2026-06-19
 description: Estrai il testo dalle immagini in Python con un semplice motore OCR.
   Scopri come convertire le immagini scannerizzate in testo, riconoscere il testo
   dalle foto e elencare i file immagine in Python in modo efficiente.
-draft: false
 keywords:
 - extract text from images
 - convert scanned images to text

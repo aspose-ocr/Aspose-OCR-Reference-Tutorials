@@ -5,7 +5,6 @@ date: 2026-02-22
 description: Tìm hiểu cách trích xuất văn bản OCR và nâng cao độ chính xác OCR bằng
   xử lý hậu kỳ AI. Dễ dàng làm sạch văn bản OCR trong Python với ví dụ hướng dẫn từng
   bước.
-draft: false
 keywords:
 - how to extract OCR
 - improve OCR accuracy

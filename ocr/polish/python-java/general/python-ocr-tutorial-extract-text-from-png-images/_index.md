@@ -5,7 +5,6 @@ date: 2026-06-25
 description: Samouczek OCR w Pythonie, który pokazuje, jak wyodrębnić tekst z plików
   PNG, odczytać tekst z obrazu i rozpoznać tekst na obrazie przy użyciu prostego,
   wolnego od licencji silnika.
-draft: false
 keywords:
 - python ocr tutorial
 - extract text png

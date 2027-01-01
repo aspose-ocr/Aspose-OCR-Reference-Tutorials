@@ -5,7 +5,6 @@ date: 2026-01-02
 description: Daftar model pembelajaran mesin di Python – pelajari cara memeriksa model
   yang tersedia, melihat model AI secara lokal, dan mendaftar model dengan Python
   menggunakan ai_engine_module.
-draft: false
 keywords:
 - list machine learning models
 - check available models

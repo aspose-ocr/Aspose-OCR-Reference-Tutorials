@@ -5,7 +5,6 @@ date: 2026-06-06
 description: Führen Sie OCR auf einem Bild mit Python aus und sehen Sie sich die Vertrauenswerte
   an. Lernen Sie, wie Sie Wörter mit geringem Vertrauen filtern, Schwellenwerte festlegen
   und Sonderfälle behandeln.
-draft: false
 keywords:
 - run OCR on image
 - Python OCR tutorial

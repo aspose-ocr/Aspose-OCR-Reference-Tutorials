@@ -5,7 +5,6 @@ date: 2026-04-26
 description: Jak szybko rozpoznawać obrazy w Pythonie. Poznaj pipeline rozpoznawania
   obrazów, przetwarzanie wsadowe i automatyzuj rozpoznawanie obrazów przy użyciu sztucznej
   inteligencji.
-draft: false
 keywords:
 - how to recognize images
 - image recognition pipeline

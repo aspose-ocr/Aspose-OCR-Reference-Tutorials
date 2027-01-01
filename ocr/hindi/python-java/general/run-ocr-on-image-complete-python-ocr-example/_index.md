@@ -4,7 +4,6 @@ category: general
 date: 2026-03-18
 description: Python के साथ छवि पर OCR तेज़ी से चलाएँ। PNG से टेक्स्ट पहचानना, OCR
   के लिए छवि लोड करना, और चरण‑दर‑चरण गाइड में छवि से शब्द निकालना सीखें।
-draft: false
 keywords:
 - run OCR on image
 - recognize text from png

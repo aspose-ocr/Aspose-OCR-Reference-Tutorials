@@ -4,7 +4,6 @@ category: general
 date: 2026-06-25
 description: Khởi tạo công cụ OCR trong Python để trích xuất văn bản từ các tệp PDF
   đa trang bằng cách sử dụng từ điển tùy chỉnh, cài đặt ngôn ngữ và mục tiêu vùng.
-draft: false
 keywords:
 - initialize OCR engine
 - configure OCR language

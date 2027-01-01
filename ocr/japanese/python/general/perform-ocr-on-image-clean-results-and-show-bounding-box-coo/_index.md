@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-03-28
 description: 画像に対して OCR を実行し、バウンディングボックス座標付きのクリーンなテキストを取得します。OCR の抽出、クリーンアップ、結果のステップバイステップ表示方法を学びましょう。
-draft: false
 keywords:
 - perform OCR on image
 - how to extract OCR

@@ -4,7 +4,6 @@ category: general
 date: 2026-06-28
 description: Łatwe parsowanie paragonów OCR w Pythonie – dowiedz się, jak wyodrębnić
   dane z paragonu, załadować OCR obrazu i zobacz kompletny przykład OCR w Pythonie.
-draft: false
 keywords:
 - receipt parsing OCR
 - how to extract receipt

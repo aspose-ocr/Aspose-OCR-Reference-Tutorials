@@ -4,7 +4,6 @@ category: general
 date: 2026-02-22
 description: เรียนรู้วิธีแสดงรายการโมเดลที่เก็บไว้ในแคชและแสดงไดเรกทอรีแคชบนเครื่องของคุณอย่างรวดเร็ว
   รวมขั้นตอนการดูโฟลเดอร์แคชและจัดการการจัดเก็บโมเดล AI ในเครื่อง.
-draft: false
 keywords:
 - list cached models
 - show cache directory

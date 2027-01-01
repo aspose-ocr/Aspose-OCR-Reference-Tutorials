@@ -4,7 +4,6 @@ category: general
 date: 2026-06-06
 description: Python OCR kullanarak görüntü PDF'lerinden metin çıkarın. Tarama belgelerini,
   asenkron toplu tanıma ile hızlıca metne dönüştürmeyi öğrenin.
-draft: false
 keywords:
 - extract text from images pdf
 - convert scanned documents to text

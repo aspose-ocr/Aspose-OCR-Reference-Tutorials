@@ -4,7 +4,6 @@ category: general
 date: 2026-06-06
 description: Chạy OCR trên hình ảnh bằng Python và xem các điểm tin cậy. Tìm hiểu
   cách lọc các từ có độ tin cậy thấp, đặt ngưỡng và xử lý các trường hợp đặc biệt.
-draft: false
 keywords:
 - run OCR on image
 - Python OCR tutorial

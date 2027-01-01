@@ -5,7 +5,6 @@ date: 2026-04-26
 description: Cómo usar hilos para cargar imágenes para OCR en Python. Aprende el procesamiento
   OCR asíncrono con callbacks, hilos en segundo plano y carga de imágenes en solo
   unos pocos pasos.
-draft: false
 keywords:
 - how to use threading
 - load image for OCR

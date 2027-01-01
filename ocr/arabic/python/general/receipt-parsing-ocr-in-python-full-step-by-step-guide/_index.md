@@ -4,7 +4,6 @@ category: general
 date: 2026-06-28
 description: تحليل الإيصالات باستخدام OCR في بايثون بسهولة – تعلم كيفية استخراج بيانات
   الإيصال، تحميل صورة OCR، وشاهد مثالًا كاملاً لـ OCR في بايثون.
-draft: false
 keywords:
 - receipt parsing OCR
 - how to extract receipt

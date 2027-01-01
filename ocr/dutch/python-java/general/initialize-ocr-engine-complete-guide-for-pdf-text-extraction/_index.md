@@ -4,7 +4,6 @@ category: general
 date: 2026-06-25
 description: Initialiseer de OCR‑engine in Python om tekst uit meerpagina‑PDF’s te
   extraheren met aangepaste woordenboeken, taalinstellingen en regio‑targeting.
-draft: false
 keywords:
 - initialize OCR engine
 - configure OCR language

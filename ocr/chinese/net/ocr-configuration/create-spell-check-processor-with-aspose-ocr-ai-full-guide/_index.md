@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-07-24
 description: 使用 Aspose OCR AI 创建拼写检查处理器。学习如何配置模型、运行后处理器，并在几分钟内获取纠正后的文本。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

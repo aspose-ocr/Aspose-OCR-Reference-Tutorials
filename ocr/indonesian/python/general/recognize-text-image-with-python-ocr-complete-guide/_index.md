@@ -5,7 +5,6 @@ date: 2026-06-28
 description: Pelajari cara mengenali gambar teks menggunakan Python OCR, mengekstrak
   file PNG teks, dan mencetak teks yang dikenali dengan penanganan kesalahan yang
   kuat.
-draft: false
 keywords:
 - recognize text image
 - extract text png

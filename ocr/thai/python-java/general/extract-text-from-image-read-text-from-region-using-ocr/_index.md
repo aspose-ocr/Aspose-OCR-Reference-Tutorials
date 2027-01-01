@@ -4,7 +4,6 @@ category: general
 date: 2026-07-05
 description: ดึงข้อความจากรูปภาพด้วย Python OCR. เรียนรู้วิธีโหลดรูปภาพสำหรับ OCR,
   อ่านข้อความจากพื้นที่, และดึงข้อความจากใบแจ้งหนี้ด้วยไม่กี่บรรทัดของโค้ด.
-draft: false
 keywords:
 - extract text from image
 - read text from region

@@ -5,7 +5,6 @@ date: 2026-07-24
 description: जावा में कुछ ही पंक्तियों के कोड से इमेज पर OCR करें। जानें कि OCR के
   लिए इमेज कैसे लोड करें, इमेज से टेक्स्ट निकालें, और JPG से टेक्स्ट को प्रभावी ढंग
   से पहचानें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Φορτώστε άμεσα την άδεια OCR και μάθετε πώς να εφαρμόσετε την ενημερωμένη
   άδεια ή να ορίσετε το αρχείο άδειας στην εφαρμογή Python σας. Γρήγορη, αξιόπιστη
   ρύθμιση OCR.
-draft: false
 keywords:
 - load OCR license
 - apply updated license

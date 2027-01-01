@@ -4,7 +4,6 @@ category: general
 date: 2026-06-06
 description: How to OCR PDF and create searchable PDF files from images using Python.
   Learn to add searchable text and convert image to PDF/A in minutes.
-draft: false
 keywords:
 - how to ocr pdf
 - create searchable pdf

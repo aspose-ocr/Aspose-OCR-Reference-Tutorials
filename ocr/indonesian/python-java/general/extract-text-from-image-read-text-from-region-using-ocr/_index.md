@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Ekstrak teks dari gambar menggunakan Python OCR. Pelajari cara memuat
   gambar untuk OCR, membaca teks dari area tertentu, dan mengekstrak teks dari faktur
   dengan beberapa baris kode.
-draft: false
 keywords:
 - extract text from image
 - read text from region

@@ -4,7 +4,6 @@ category: general
 date: 2026-08-12
 description: Добавьте проверку орфографии в ваш AI‑конвейер и узнайте, как настроить
   пост‑процессор, добавить пост‑обработку и применить проверку орфографии в Python.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

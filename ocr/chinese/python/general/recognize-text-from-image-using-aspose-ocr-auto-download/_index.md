@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-07-21
 description: 使用 Aspose OCR 识别图像中的文本，并了解如何自动下载 AI 模型以实现无缝的 OCR 增强。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

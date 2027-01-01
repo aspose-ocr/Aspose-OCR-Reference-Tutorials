@@ -5,7 +5,6 @@ date: 2026-06-06
 description: Como fazer OCR de PDF e criar arquivos PDF pesquisáveis a partir de imagens
   usando Python. Aprenda a adicionar texto pesquisável e converter imagem para PDF/A
   em minutos.
-draft: false
 keywords:
 - how to ocr pdf
 - create searchable pdf

@@ -5,7 +5,6 @@ date: 2026-06-19
 description: Python में एक सरल OCR इंजन के साथ छवियों से टेक्स्ट निकालें। सीखें कि
   स्कैन की गई छवियों को टेक्स्ट में कैसे बदलें, तस्वीरों से टेक्स्ट को पहचानें, और
   Python में इमेज फ़ाइलों को कुशलतापूर्वक सूचीबद्ध करें।
-draft: false
 keywords:
 - extract text from images
 - convert scanned images to text

@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Szöveg kinyerése képről Python OCR-rel. Tanulja meg, hogyan töltsön be
   képet OCR-hez, olvassa el a szöveget egy régióból, és néhány sor kóddal nyerje ki
   a számla szövegét.
-draft: false
 keywords:
 - extract text from image
 - read text from region

@@ -5,7 +5,6 @@ date: 2026-06-06
 description: Учебник по OCR на Python, показывающий, как распознавать текст на изображениях,
   выполнять OCR высокого разрешения и извлекать испанский текст с использованием ускоренного
   GPU OCR.
-draft: false
 keywords:
 - python ocr tutorial
 - recognize image text

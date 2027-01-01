@@ -4,7 +4,6 @@ category: general
 date: 2026-01-02
 description: แสดงรายการโมเดลการเรียนรู้ของเครื่องใน Python – เรียนรู้วิธีตรวจสอบโมเดลที่มีอยู่,
   ดูโมเดล AI ในเครื่อง, และแสดงรายการโมเดลด้วย Python โดยใช้ ai_engine_module.
-draft: false
 keywords:
 - list machine learning models
 - check available models

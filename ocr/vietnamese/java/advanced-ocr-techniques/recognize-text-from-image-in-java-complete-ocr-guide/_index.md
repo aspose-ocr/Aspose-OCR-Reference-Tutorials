@@ -5,7 +5,6 @@ date: 2026-08-12
 description: Nhận dạng văn bản từ hình ảnh bằng công cụ OCR Java. Tìm hiểu cách trích
   xuất văn bản từ hình ảnh, cải thiện độ chính xác của OCR và tiền xử lý hình ảnh
   cho OCR trên các tệp PNG.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

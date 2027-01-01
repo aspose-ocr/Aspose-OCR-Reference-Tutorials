@@ -5,7 +5,6 @@ date: 2026-03-18
 description: Voer OCR uit op een afbeelding om tekst uit een PNG te extraheren en
   een doorzoekbare PDF te genereren. Leer hoe je een tekstafbeelding herkent en een
   PNG naar PDF converteert in enkele minuten.
-draft: false
 keywords:
 - run OCR on image
 - extract text from png

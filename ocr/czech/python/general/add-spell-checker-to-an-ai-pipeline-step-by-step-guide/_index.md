@@ -4,7 +4,6 @@ category: general
 date: 2026-08-12
 description: Přidejte kontrolu pravopisu do svého AI pipeline a naučte se, jak nastavit
   postprocesor, přidat postprocessing a aplikovat kontrolu pravopisu v Pythonu.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

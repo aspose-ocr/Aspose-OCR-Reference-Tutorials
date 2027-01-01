@@ -4,7 +4,6 @@ category: general
 date: 2026-07-21
 description: Szöveg felismerése képről az Aspose OCR segítségével, és megtanulni,
   hogyan lehet automatikusan letölteni az AI modellt a zökkenőmentes OCR fejlesztéshez.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

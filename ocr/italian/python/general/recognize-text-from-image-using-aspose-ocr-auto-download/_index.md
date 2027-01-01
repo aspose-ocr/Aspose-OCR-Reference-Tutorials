@@ -4,7 +4,6 @@ category: general
 date: 2026-07-21
 description: Riconosci il testo da un'immagine con Aspose OCR e scopri come scaricare
   automaticamente il modello AI per un miglioramento fluido dell'OCR.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

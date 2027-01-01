@@ -5,7 +5,6 @@ date: 2026-08-12
 description: Hoe OCR in Python te gebruiken om tekst uit een afbeelding te herkennen,
   tekst te extraheren, afbeelding naar tekst te converteren en OCR‑tekst op te schonen
   met AI‑nabewerking.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

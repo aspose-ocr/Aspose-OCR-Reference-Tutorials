@@ -5,7 +5,6 @@ date: 2026-06-16
 description: Cetak cantik JSON Python dengan cepat dan pelajari cara mengonversi JSON
   ke dict atau memuat string JSON Python untuk manipulasi data. Tutorial langkah demi
   langkah.
-draft: false
 keywords:
 - pretty print json python
 - convert json to dict

@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-28
 description: 学习如何使用 Python OCR 识别文本图像，提取文本 PNG 文件，并在具备强大错误处理的情况下打印识别的文本。
-draft: false
 keywords:
 - recognize text image
 - extract text png

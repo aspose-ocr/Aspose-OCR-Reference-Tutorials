@@ -4,7 +4,6 @@ category: general
 date: 2026-06-25
 description: Inicializujte OCR engine v Pythonu pro extrakci textu z vícestránkových
   PDF pomocí vlastních slovníků, nastavení jazyka a cílení na oblast.
-draft: false
 keywords:
 - initialize OCR engine
 - configure OCR language

@@ -5,7 +5,6 @@ date: 2026-06-06
 description: Python OCR oktatóanyag, amely bemutatja, hogyan ismerjünk fel képi szöveget,
   végezzünk nagy felbontású OCR-t, és extraháljunk spanyol szöveget GPU-gyorsított
   OCR használatával.
-draft: false
 keywords:
 - python ocr tutorial
 - recognize image text

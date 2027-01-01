@@ -5,7 +5,6 @@ date: 2026-06-19
 description: Δωρεάν πόροι AI σας καθοδηγούν στην εξαγωγή κειμένου από μια εικόνα χρησιμοποιώντας
   κώδικα Python με μηχανή OCR. Μάθετε πώς να φορτώνετε OCR εικόνας, να κάνετε μεταεπεξεργασία
   και να καθαρίζετε το OCR.
-draft: false
 keywords:
 - free ai resources
 - extract text image

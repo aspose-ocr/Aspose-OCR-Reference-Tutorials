@@ -4,7 +4,6 @@ category: general
 date: 2026-06-22
 description: känn igen text från jpg i Java med Aspose OCR – lär dig hur du laddar
   bild för OCR, extraherar text från bilden och konverterar bild till text snabbt.
-draft: false
 keywords:
 - recognize text from jpg
 - extract text from image

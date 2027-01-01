@@ -5,7 +5,6 @@ date: 2026-06-06
 description: Voer OCR uit op een afbeelding met Python en bekijk de vertrouwensscores.
   Leer hoe je woorden met een lage vertrouwensscore filtert, drempels instelt en randgevallen
   afhandelt.
-draft: false
 keywords:
 - run OCR on image
 - Python OCR tutorial

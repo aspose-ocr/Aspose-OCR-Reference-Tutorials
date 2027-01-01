@@ -4,7 +4,6 @@ category: general
 date: 2026-06-06
 description: Extract text from images pdf using Python OCR. Learn how to convert scanned
   documents to text quickly with async batch recognition.
-draft: false
 keywords:
 - extract text from images pdf
 - convert scanned documents to text

@@ -5,7 +5,6 @@ date: 2026-04-26
 description: Πώς να αναγνωρίζετε εικόνες γρήγορα με την Python. Μάθετε μια αλυσίδα
   αναγνώρισης εικόνων, επεξεργασία παρτίδων και αυτοματοποιήστε την αναγνώριση εικόνων
   χρησιμοποιώντας AI.
-draft: false
 keywords:
 - how to recognize images
 - image recognition pipeline

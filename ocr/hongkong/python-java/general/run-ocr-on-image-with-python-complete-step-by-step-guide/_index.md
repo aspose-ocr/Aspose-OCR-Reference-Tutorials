@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-06
 description: 使用 Python 對圖像執行 OCR，查看信心分數。學習如何過濾低信心字詞、設定閾值以及處理邊緣情況。
-draft: false
 keywords:
 - run OCR on image
 - Python OCR tutorial

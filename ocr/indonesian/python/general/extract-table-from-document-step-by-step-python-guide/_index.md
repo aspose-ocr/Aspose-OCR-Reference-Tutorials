@@ -5,7 +5,6 @@ date: 2026-01-02
 description: Ekstrak tabel dari dokumen menggunakan Python. Pelajari cara membaca
   tabel dari PDF dan mengiterasi baris tabel dengan solusi yang bersih dan dapat digunakan
   kembali.
-draft: false
 keywords:
 - extract table from document
 - how to read tables from pdf

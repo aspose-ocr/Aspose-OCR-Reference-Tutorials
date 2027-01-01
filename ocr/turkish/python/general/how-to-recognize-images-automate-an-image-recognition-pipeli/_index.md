@@ -4,7 +4,6 @@ category: general
 date: 2026-04-26
 description: Python ile görüntüleri hızlı bir şekilde tanıma. Görüntü tanıma boru
   hattını, toplu işleme öğrenin ve AI kullanarak görüntü tanımayı otomatikleştirin.
-draft: false
 keywords:
 - how to recognize images
 - image recognition pipeline

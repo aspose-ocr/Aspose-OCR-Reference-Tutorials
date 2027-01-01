@@ -5,7 +5,6 @@ date: 2026-01-02
 description: Tabelle aus Dokument mit Python extrahieren. Lernen Sie, wie man Tabellen
   aus PDFs liest und Tabellenzeilen mit einer sauberen, wiederverwendbaren Lösung
   iteriert.
-draft: false
 keywords:
 - extract table from document
 - how to read tables from pdf

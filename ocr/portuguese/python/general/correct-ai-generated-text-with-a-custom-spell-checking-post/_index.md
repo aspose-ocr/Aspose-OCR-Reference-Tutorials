@@ -4,7 +4,6 @@ category: general
 date: 2026-08-15
 description: Corrija texto gerado por IA instantaneamente aplicando verificação ortográfica
   em Python. Aprenda um pós‑processador reutilizável que limpa a saída de LLM.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

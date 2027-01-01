@@ -5,7 +5,6 @@ date: 2026-07-24
 description: Wykonaj OCR na obrazie w Javie w kilku linijkach kodu. Dowiedz się, jak
   załadować obraz do OCR, wyodrębnić tekst z obrazu i efektywnie rozpoznać tekst z
   pliku JPG.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

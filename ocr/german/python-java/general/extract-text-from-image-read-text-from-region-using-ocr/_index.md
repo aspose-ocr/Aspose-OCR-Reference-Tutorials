@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Extrahiere Text aus einem Bild mit Python OCR. Erfahre, wie du ein Bild
   für OCR lädst, Text aus einem Bereich liest und Text aus einer Rechnung mit wenigen
   Codezeilen extrahierst.
-draft: false
 keywords:
 - extract text from image
 - read text from region

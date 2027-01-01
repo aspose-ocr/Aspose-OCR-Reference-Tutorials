@@ -5,7 +5,6 @@ date: 2026-05-31
 description: Zlepšete přesnost OCR pomocí Pythonu předzpracováním obrázků pro OCR.
   Naučte se, jak extrahovat text z obrazových souborů, rozpoznávat text z PNG a zvýšit
   výsledky.
-draft: false
 keywords:
 - improve OCR accuracy
 - preprocess image for OCR

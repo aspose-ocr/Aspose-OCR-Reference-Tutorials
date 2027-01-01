@@ -5,7 +5,6 @@ date: 2026-03-28
 description: قم بإجراء التعرف الضوئي على الأحرف (OCR) على الصورة واحصل على نص نظيف
   مع إحداثيات الصناديق المحيطة. تعلم كيفية استخراج النص من OCR، تنظيفه، وعرض النتائج
   خطوة بخطوة.
-draft: false
 keywords:
 - perform OCR on image
 - how to extract OCR

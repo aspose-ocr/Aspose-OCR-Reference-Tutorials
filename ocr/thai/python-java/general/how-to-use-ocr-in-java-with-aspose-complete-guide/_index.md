@@ -4,7 +4,6 @@ category: general
 date: 2026-06-19
 description: เรียนรู้วิธีใช้ OCR ใน Java กับ Aspose คู่มือแบบขั้นตอนนี้ครอบคลุมการปรับแนวภาพอัตโนมัติ
   การตรวจจับภาษาอัตโนมัติ และการสกัดข้อความจากภาพได้อย่างง่ายดาย.
-draft: false
 keywords:
 - how to use OCR
 - auto language detection

@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-07-05
 description: 使用 Python OCR 從圖像提取文字。了解如何載入圖像進行 OCR、從區域讀取文字，以及用幾行程式碼從發票中提取文字。
-draft: false
 keywords:
 - extract text from image
 - read text from region

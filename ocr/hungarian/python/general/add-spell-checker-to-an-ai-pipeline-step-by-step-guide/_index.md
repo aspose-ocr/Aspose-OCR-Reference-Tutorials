@@ -5,7 +5,6 @@ date: 2026-08-12
 description: Adjon hozzá helyesírás-ellenőrzőt az AI csővezetékéhez, és tanulja meg,
   hogyan állítsa be a posztprocesszort, hogyan adjon hozzá posztprocesszálást, és
   hogyan alkalmazza a helyesírás-ellenőrzést Pythonban.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

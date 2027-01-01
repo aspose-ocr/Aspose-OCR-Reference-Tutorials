@@ -5,7 +5,6 @@ date: 2026-07-24
 description: Esegui OCR su un'immagine in Java con poche righe di codice. Scopri come
   caricare l'immagine per l'OCR, estrarre il testo dall'immagine e riconoscere il
   testo da un JPG in modo efficiente.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

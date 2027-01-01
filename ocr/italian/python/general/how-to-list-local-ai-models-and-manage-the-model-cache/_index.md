@@ -4,7 +4,6 @@ category: general
 date: 2026-12-03
 description: Scopri come elencare i modelli AI locali, recuperare il percorso di archiviazione
   del modello e verificare che il motore AI sia inizializzato in pochi semplici passaggi.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

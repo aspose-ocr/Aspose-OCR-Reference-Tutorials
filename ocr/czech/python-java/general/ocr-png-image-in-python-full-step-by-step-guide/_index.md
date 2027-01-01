@@ -4,7 +4,6 @@ category: general
 date: 2026-06-06
 description: OCR PNG obrázek s Pythonem – naučte se, jak extrahovat text z obrázku,
   spustit příklad OCR v Pythonu a dokonce snadno číst starořecký text.
-draft: false
 keywords:
 - ocr png image
 - extract text from image

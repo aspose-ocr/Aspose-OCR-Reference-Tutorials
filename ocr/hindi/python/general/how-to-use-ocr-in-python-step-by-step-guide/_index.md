@@ -4,7 +4,6 @@ category: general
 date: 2026-08-12
 description: Python में OCR का उपयोग करके छवि से टेक्स्ट को पहचानना, टेक्स्ट निकालना,
   छवि को टेक्स्ट में बदलना, और AI पोस्ट‑प्रोसेसिंग के साथ OCR टेक्स्ट को साफ़ करना।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

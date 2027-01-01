@@ -5,7 +5,6 @@ date: 2026-08-12
 description: Cách sử dụng OCR trong Python để nhận dạng văn bản từ hình ảnh, trích
   xuất văn bản, chuyển đổi hình ảnh thành văn bản và làm sạch văn bản OCR bằng xử
   lý hậu kỳ AI.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

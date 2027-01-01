@@ -4,7 +4,6 @@ category: general
 date: 2026-06-22
 description: Lấy tọa độ hộp bao quanh từ hình ảnh bằng Python. Học cách trích xuất
   văn bản từ hình ảnh bằng Python với Aspose OCR và phân tích JSON trong vài phút.
-draft: false
 keywords:
 - get bounding box coordinates
 - extract text from image python

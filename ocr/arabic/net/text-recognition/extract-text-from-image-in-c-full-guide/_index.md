@@ -4,7 +4,6 @@ category: general
 date: 2026-03-23
 description: استخراج النص من الصورة باستخدام Aspose OCR في C# وتعلم كيفية إضافة مسجل
   وحدة التحكم لتوفير ملاحظات فورية.
-draft: false
 keywords:
 - extract text from image
 - add console logger

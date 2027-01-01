@@ -5,7 +5,6 @@ date: 2026-06-19
 description: Εξάγετε κείμενο από εικόνες σε Python με μια απλή μηχανή OCR. Μάθετε
   πώς να μετατρέπετε σαρωμένες εικόνες σε κείμενο, να αναγνωρίζετε κείμενο από φωτογραφίες
   και να καταγράφετε αρχεία εικόνας σε Python αποδοτικά.
-draft: false
 keywords:
 - extract text from images
 - convert scanned images to text

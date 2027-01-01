@@ -4,7 +4,6 @@ category: general
 date: 2026-06-06
 description: Python के साथ OCR PNG इमेज – सीखें कैसे इमेज से टेक्स्ट निकालें, एक Python
   OCR उदाहरण चलाएँ और यहाँ तक कि प्राचीन ग्रीक टेक्स्ट भी आसानी से पढ़ें।
-draft: false
 keywords:
 - ocr png image
 - extract text from image

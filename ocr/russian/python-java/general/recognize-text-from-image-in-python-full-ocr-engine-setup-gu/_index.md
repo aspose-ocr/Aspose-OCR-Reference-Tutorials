@@ -5,7 +5,6 @@ date: 2026-06-06
 description: Распознавайте текст на изображении с помощью OCR‑движка на Python. Узнайте,
   как настроить OCR‑движок в Python и извлекать текст из изображения с облачной обработкой
   за считанные минуты.
-draft: false
 keywords:
 - recognize text from image
 - extract text from image

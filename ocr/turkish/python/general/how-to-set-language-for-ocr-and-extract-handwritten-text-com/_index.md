@@ -4,7 +4,6 @@ category: general
 date: 2026-03-26
 description: Bir OCR motorunda dili nasıl ayarlayacağınız ve görüntülerden el yazısı
   metni nasıl çıkaracağınız – görüntüyü metne dönüştürmek için adım adım öğretici.
-draft: false
 keywords:
 - how to set language
 - extract handwritten text

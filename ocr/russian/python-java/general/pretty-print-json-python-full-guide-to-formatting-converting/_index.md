@@ -4,7 +4,6 @@ category: general
 date: 2026-06-16
 description: Быстро красиво выводите JSON в Python и узнайте, как преобразовать JSON
   в dict или загрузить JSON‑строку в Python для работы с данными. Пошаговое руководство.
-draft: false
 keywords:
 - pretty print json python
 - convert json to dict

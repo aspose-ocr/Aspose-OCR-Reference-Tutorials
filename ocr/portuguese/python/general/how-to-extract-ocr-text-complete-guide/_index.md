@@ -4,7 +4,6 @@ category: general
 date: 2026-02-22
 description: Aprenda como extrair texto OCR e melhorar a precisão do OCR com pós‑processamento
   de IA. Limpe texto OCR facilmente em Python com um exemplo passo a passo.
-draft: false
 keywords:
 - how to extract OCR
 - improve OCR accuracy

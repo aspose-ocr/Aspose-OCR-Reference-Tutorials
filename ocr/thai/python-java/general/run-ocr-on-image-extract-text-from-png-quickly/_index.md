@@ -4,7 +4,6 @@ category: general
 date: 2026-03-18
 description: เรียกใช้ OCR บนภาพเพื่อดึงข้อความจาก PNG และสร้าง PDF ที่ค้นหาได้ เรียนรู้วิธีจดจำข้อความในภาพและแปลง
   PNG เป็น PDF ในไม่กี่นาที
-draft: false
 keywords:
 - run OCR on image
 - extract text from png

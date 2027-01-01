@@ -4,7 +4,6 @@ category: general
 date: 2026-06-22
 description: Come cambiare rapidamente la lingua nei motori OCR. Impara a impostare
   la lingua OCR arabo (ar) usando un codice semplice ed evita gli errori comuni.
-draft: false
 keywords:
 - how to change language
 - ocr language arabic

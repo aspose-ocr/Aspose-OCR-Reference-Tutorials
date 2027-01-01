@@ -5,7 +5,6 @@ date: 2026-06-06
 description: استخراج النص من ملفات PDF التي تحتوي على صور باستخدام OCR في بايثون.
   تعلم كيفية تحويل المستندات الممسوحة ضوئياً إلى نص بسرعة باستخدام التعرف غير المتزامن
   على دفعات.
-draft: false
 keywords:
 - extract text from images pdf
 - convert scanned documents to text

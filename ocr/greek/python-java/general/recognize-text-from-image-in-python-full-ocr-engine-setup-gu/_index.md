@@ -5,7 +5,6 @@ date: 2026-06-06
 description: Αναγνώριση κειμένου από εικόνα χρησιμοποιώντας τη μηχανή OCR της Python.
   Μάθετε πώς να ρυθμίσετε τη μηχανή OCR στην Python και να εξάγετε κείμενο από εικόνα
   με επεξεργασία στο σύννεφο σε λίγα λεπτά.
-draft: false
 keywords:
 - recognize text from image
 - extract text from image

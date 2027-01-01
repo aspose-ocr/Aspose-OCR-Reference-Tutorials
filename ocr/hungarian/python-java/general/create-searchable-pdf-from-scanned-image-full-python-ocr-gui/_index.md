@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Készíts kereshető PDF-et Python segítségével. Tanuld meg, hogyan OCR-ozz
   beolvasott PNG-t, konvertálj beolvasott képet PDF-be, és szerezd meg a kereshető
   PDF-et percek alatt.
-draft: false
 keywords:
 - create searchable pdf
 - convert scanned image pdf

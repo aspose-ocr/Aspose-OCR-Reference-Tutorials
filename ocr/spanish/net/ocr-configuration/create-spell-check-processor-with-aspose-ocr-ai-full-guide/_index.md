@@ -5,7 +5,6 @@ date: 2026-07-24
 description: Crea un procesador de corrección ortográfica usando Aspose OCR AI. Aprende
   a configurar el modelo, ejecutar el post‑procesador y obtener el texto corregido
   en minutos.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

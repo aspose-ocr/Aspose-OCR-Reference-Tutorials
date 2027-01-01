@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-08-12
 description: AIパイプラインにスペルチェッカーを追加し、ポストプロセッサの設定方法、ポストプロセッシングの追加方法、Pythonでのスペルチェックの適用方法を学びましょう。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

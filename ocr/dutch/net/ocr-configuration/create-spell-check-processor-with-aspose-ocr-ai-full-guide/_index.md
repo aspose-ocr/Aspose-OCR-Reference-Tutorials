@@ -5,7 +5,6 @@ date: 2026-07-24
 description: Maak een spellingscontroleprocessor met Aspose OCR AI. Leer hoe je het
   model configureert, de post‑processor uitvoert en gecorrigeerde tekst binnen enkele
   minuten ophaalt.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-01-09
 description: บทเรียน c# OCR ที่แสดงวิธีการจดจำข้อความจากภาพและเตรียมภาพล่วงหน้าสำหรับ
   OCR ด้วยฟิลเตอร์ Aspose.OCR – คู่มือแบบขั้นตอนต่อขั้นตอน
-draft: false
 keywords:
 - c# ocr tutorial
 - recognize text from image

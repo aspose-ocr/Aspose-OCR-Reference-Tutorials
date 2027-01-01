@@ -4,7 +4,6 @@ category: general
 date: 2026-07-21
 description: Αναγνωρίστε κείμενο από εικόνα με το Aspose OCR και μάθετε πώς να κατεβάζετε
   αυτόματα το μοντέλο AI για αδιάλειπτη βελτίωση του OCR.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-07-15
 description: How to improve OCR results quickly. Learn to extract text image, correct
   OCR errors, and improve OCR accuracy with a simple Python post‑processor.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

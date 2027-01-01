@@ -4,7 +4,6 @@ category: general
 date: 2026-03-18
 description: Cómo usar OCR para extraer texto de imágenes – una guía rápida para reconocer
   texto de archivos PNG y cargar imágenes para OCR.
-draft: false
 keywords:
 - how to use OCR
 - extract text from image

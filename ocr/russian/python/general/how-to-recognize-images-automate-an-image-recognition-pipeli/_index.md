@@ -5,7 +5,6 @@ date: 2026-04-26
 description: Как быстро распознавать изображения с помощью Python. Изучите конвейер
   распознавания изображений, пакетную обработку и автоматизацию распознавания изображений
   с использованием ИИ.
-draft: false
 keywords:
 - how to recognize images
 - image recognition pipeline

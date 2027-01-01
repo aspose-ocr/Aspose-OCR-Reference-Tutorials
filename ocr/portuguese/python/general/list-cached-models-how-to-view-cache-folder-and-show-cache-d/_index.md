@@ -5,7 +5,6 @@ date: 2026-02-22
 description: Aprenda a listar modelos em cache e a exibir rapidamente o diretório
   de cache na sua máquina. Inclui etapas para visualizar a pasta de cache e gerenciar
   o armazenamento local de modelos de IA.
-draft: false
 keywords:
 - list cached models
 - show cache directory

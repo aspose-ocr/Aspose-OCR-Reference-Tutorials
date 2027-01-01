@@ -4,7 +4,6 @@ category: general
 date: 2026-06-06
 description: Python을 사용해 이미지에 OCR을 실행하고 신뢰도 점수를 확인하세요. 낮은 신뢰도의 단어를 필터링하고, 임계값을 설정하며,
   엣지 케이스를 처리하는 방법을 배워보세요.
-draft: false
 keywords:
 - run OCR on image
 - Python OCR tutorial

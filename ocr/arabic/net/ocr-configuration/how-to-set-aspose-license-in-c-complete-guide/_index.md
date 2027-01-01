@@ -4,7 +4,6 @@ category: general
 date: 2026-09-08
 description: تعلم كيفية تعيين رخصة Aspose في C# عن طريق تضمين ملف .lic واسترجاع manifest
   resource stream، مما يتيح محرك OCR مرخص بالكامل.
-draft: false
 keywords:
 - set aspose license c#
 - c# read embedded resource

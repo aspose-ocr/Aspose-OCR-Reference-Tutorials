@@ -5,7 +5,6 @@ date: 2026-12-03
 description: Apprenez à répertorier les modèles d'IA locaux, à récupérer le chemin
   de stockage du modèle et à vérifier que le moteur d'IA est initialisé en quelques
   étapes simples.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

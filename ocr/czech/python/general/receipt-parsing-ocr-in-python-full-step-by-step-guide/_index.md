@@ -4,7 +4,6 @@ category: general
 date: 2026-06-28
 description: Zpracování účtenek OCR v Pythonu snadno – naučte se, jak extrahovat data
   z účtenek, načíst OCR obrázku a podívejte se na kompletní příklad OCR v Pythonu.
-draft: false
 keywords:
 - receipt parsing OCR
 - how to extract receipt

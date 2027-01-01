@@ -4,7 +4,6 @@ category: general
 date: 2026-07-05
 description: इमेज को जल्दी से डेस्क्यू कैसे करें। OCR के लिए इमेज को प्रीप्रोसेस करना
   सीखें, इमेज की रोटेशन को सही करें, और Python के साथ स्कैन को टेक्स्ट में बदलें।
-draft: false
 keywords:
 - how to deskew image
 - preprocess image for ocr

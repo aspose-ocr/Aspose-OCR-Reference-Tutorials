@@ -5,7 +5,6 @@ date: 2026-06-22
 description: Учебник по пакетному OCR на Python, показывающий, как выполнить многопоточный
   OCR в папке с PNG‑изображениями с использованием Tesseract и pathlib. Узнайте, как
   быстро выполнять пакетный OCR изображений в Python.
-draft: false
 keywords:
 - python batch ocr tutorial
 - multithreaded OCR in Python

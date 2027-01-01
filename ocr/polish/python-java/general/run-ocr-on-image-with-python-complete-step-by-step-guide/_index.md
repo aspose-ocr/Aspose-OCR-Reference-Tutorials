@@ -5,7 +5,6 @@ date: 2026-06-06
 description: Uruchom OCR na obrazie przy użyciu Pythona i zobacz wyniki pewności.
   Dowiedz się, jak filtrować słowa o niskiej pewności, ustawiać progi i radzić sobie
   z przypadkami brzegowymi.
-draft: false
 keywords:
 - run OCR on image
 - Python OCR tutorial

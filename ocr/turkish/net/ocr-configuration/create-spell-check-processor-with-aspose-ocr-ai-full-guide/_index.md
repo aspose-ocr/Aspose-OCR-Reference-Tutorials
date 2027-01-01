@@ -5,7 +5,6 @@ date: 2026-07-24
 description: Aspose OCR AI kullanarak yazım denetimi işleyicisi oluşturun. Modeli
   yapılandırmayı, post‑işlemciyi çalıştırmayı ve düzeltilmiş metni dakikalar içinde
   almayı öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-06-25
 description: Python का उपयोग करके OCR के लिए छवि को पूर्व‑प्रसंस्करण करें और स्कैन
   किए गए दस्तावेज़ से टेक्स्ट पहचानें। पूर्ण कोड के साथ चरण‑दर‑चरण ट्यूटोरियल।
-draft: false
 keywords:
 - preprocess image for OCR
 - recognize text from scanned document

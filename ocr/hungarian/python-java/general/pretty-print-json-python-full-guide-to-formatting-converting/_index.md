@@ -5,7 +5,6 @@ date: 2026-06-16
 description: Formázd szép módon a JSON-t Pythonban gyorsan, és tanuld meg, hogyan
   konvertálj JSON-t szótárba vagy tölts be JSON-karakterláncot Pythonban adatmanipulációhoz.
   Lépésről‑lépésre útmutató.
-draft: false
 keywords:
 - pretty print json python
 - convert json to dict

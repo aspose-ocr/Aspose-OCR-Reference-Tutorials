@@ -4,7 +4,6 @@ category: general
 date: 2026-01-09
 description: Aspose.OCR 필터를 사용하여 이미지에서 텍스트를 인식하고 OCR을 위한 이미지 전처리를 보여주는 C# OCR 튜토리얼
   – 단계별 가이드.
-draft: false
 keywords:
 - c# ocr tutorial
 - recognize text from image

@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Utwórz przeszukiwalny PDF przy użyciu Pythona. Dowiedz się, jak wykonać
   OCR zeskanowanego PNG, przekonwertować zeskanowany PDF jako obraz i uzyskać przeszukiwalny
   PDF w kilka minut.
-draft: false
 keywords:
 - create searchable pdf
 - convert scanned image pdf

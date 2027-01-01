@@ -4,7 +4,6 @@ category: general
 date: 2026-06-06
 description: قم بتشغيل OCR على الصورة باستخدام بايثون وعرض درجات الثقة. تعلّم كيفية
   تصفية الكلمات ذات الثقة المنخفضة، وضبط العتبات، ومعالجة الحالات الخاصة.
-draft: false
 keywords:
 - run OCR on image
 - Python OCR tutorial

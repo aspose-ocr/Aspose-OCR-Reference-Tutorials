@@ -4,7 +4,6 @@ category: general
 date: 2025-12-29
 description: Converteer afbeelding snel naar DOCX met Aspose OCR in C#. Leer hoe je
   tekst uit een formulier haalt en opslaat als Word.
-draft: false
 keywords:
 - convert image to docx
 - extract text from form

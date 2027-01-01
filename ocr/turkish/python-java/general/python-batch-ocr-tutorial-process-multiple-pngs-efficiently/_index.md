@@ -5,7 +5,6 @@ date: 2026-06-22
 description: Python toplu OCR öğreticisi, Tesseract ve pathlib kullanarak PNG görüntülerden
   oluşan bir klasörde çok iş parçacıklı OCR nasıl çalıştırılır gösterir. Python’da
   hızlı toplu görüntü OCR’ını öğrenin.
-draft: false
 keywords:
 - python batch ocr tutorial
 - multithreaded OCR in Python

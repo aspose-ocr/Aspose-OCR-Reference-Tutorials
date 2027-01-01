@@ -4,7 +4,6 @@ category: general
 date: 2026-06-06
 description: Python का उपयोग करके PDF को OCR कैसे करें और छवियों से खोज योग्य PDF
   फ़ाइलें बनाएं। मिनटों में खोज योग्य टेक्स्ट जोड़ना और छवि को PDF/A में बदलना सीखें।
-draft: false
 keywords:
 - how to ocr pdf
 - create searchable pdf

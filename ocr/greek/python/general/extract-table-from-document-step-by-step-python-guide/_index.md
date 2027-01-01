@@ -5,7 +5,6 @@ date: 2026-01-02
 description: Εξαγωγή πίνακα από έγγραφο χρησιμοποιώντας Python. Μάθετε πώς να διαβάζετε
   πίνακες από PDF και να επαναλαμβάνετε τις γραμμές του πίνακα με μια καθαρή, επαναχρησιμοποιήσιμη
   λύση.
-draft: false
 keywords:
 - extract table from document
 - how to read tables from pdf

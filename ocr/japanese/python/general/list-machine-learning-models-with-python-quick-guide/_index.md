@@ -4,7 +4,6 @@ category: general
 date: 2026-01-02
 description: Pythonで機械学習モデルを一覧表示 – 利用可能なモデルの確認方法、ローカルでAIモデルを表示する方法、そして ai_engine_module
   を使用して Python でモデルを一覧表示する方法を学びましょう。
-draft: false
 keywords:
 - list machine learning models
 - check available models

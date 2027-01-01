@@ -5,7 +5,6 @@ date: 2026-05-03
 description: Hur man OCR:ar PDF med Aspose OCR Java. Lär dig hur du kör OCR på PDF,
   känner igen text i PDF, konverterar PDF till JSON och laddar PDF för OCR med bara
   några få rader kod.
-draft: false
 keywords:
 - how to ocr pdf
 - run ocr on pdf

@@ -5,7 +5,6 @@ date: 2026-03-18
 description: Comment faire de l'OCR d'un PDF en C# – apprenez à convertir un PDF numérisé,
   créer un PDF interrogeable, ajouter un filigrane à un PDF et extraire le texte d'un
   PDF avec un workflow simple OcrEngine.
-draft: false
 keywords:
 - how to ocr pdf
 - convert scanned pdf

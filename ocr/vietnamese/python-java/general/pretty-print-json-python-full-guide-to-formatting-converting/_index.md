@@ -5,7 +5,6 @@ date: 2026-06-16
 description: In ra JSON dạng đẹp trong Python nhanh chóng và học cách chuyển JSON
   thành dict hoặc tải chuỗi JSON trong Python để thao tác dữ liệu. Hướng dẫn từng
   bước.
-draft: false
 keywords:
 - pretty print json python
 - convert json to dict

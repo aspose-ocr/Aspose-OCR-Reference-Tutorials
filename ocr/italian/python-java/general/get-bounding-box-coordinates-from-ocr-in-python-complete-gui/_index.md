@@ -5,7 +5,6 @@ date: 2026-06-22
 description: Ottieni le coordinate del bounding box dalle immagini usando Python.
   Impara come estrarre il testo da un'immagine con Python, Aspose OCR e il parsing
   JSON in pochi minuti.
-draft: false
 keywords:
 - get bounding box coordinates
 - extract text from image python

@@ -4,7 +4,6 @@ category: general
 date: 2026-06-16
 description: บทเรียน OCR bounding box ใน Java แสดงวิธีการดึงข้อความจากภาพ, อ่านข้อความจากภาพ,
   และรับคะแนนความเชื่อมั่นของ OCR สำหรับไฟล์ JPG.
-draft: false
 keywords:
 - ocr bounding box
 - extract text from image

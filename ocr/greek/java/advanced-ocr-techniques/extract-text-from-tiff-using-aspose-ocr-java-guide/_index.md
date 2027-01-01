@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Εξαγωγή κειμένου από tiff χρησιμοποιώντας το Aspose OCR Java σε παράλληλη
   ρύθμιση επεξεργασίας OCR. Αυτό το σύντομο παράδειγμα Aspose OCR Java δείχνει πώς
   να ενισχύσετε την απόδοση με πολυπυρήνια νήματα.
-draft: false
 keywords:
 - extract text from tiff
 - aspose ocr java example

@@ -5,7 +5,6 @@ date: 2026-06-22
 description: Python kullanarak birkaç satırda görüntüde OCR yapın. OCR için görüntüyü
   nasıl yükleyeceğinizi, PNG'den metni nasıl tanıyacağınızı ve OCR motorunu verimli
   bir şekilde nasıl kullanacağınızı öğrenin.
-draft: false
 keywords:
 - perform OCR on image
 - recognize text from PNG

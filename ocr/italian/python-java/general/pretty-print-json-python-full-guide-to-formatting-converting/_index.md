@@ -5,7 +5,6 @@ date: 2026-06-16
 description: Stampa formattata di JSON in Python rapidamente e impara come convertire
   JSON in dict o caricare una stringa JSON in Python per la manipolazione dei dati.
   Tutorial passo‑passo.
-draft: false
 keywords:
 - pretty print json python
 - convert json to dict

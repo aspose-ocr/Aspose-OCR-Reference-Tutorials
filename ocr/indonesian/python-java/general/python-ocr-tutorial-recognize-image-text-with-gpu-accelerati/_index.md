@@ -5,7 +5,6 @@ date: 2026-06-06
 description: Tutorial OCR Python yang menunjukkan cara mengenali teks gambar, melakukan
   OCR resolusi tinggi, dan mengekstrak teks Spanyol menggunakan OCR yang dipercepat
   GPU.
-draft: false
 keywords:
 - python ocr tutorial
 - recognize image text

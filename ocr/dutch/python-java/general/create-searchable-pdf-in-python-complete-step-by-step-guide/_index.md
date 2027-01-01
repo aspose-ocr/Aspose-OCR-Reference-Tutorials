@@ -5,7 +5,6 @@ date: 2026-06-19
 description: Maak een doorzoekbare PDF van een afbeelding met Python OCR. Leer hoe
   je OCR naar PDF converteert, tekst uit een afbeelding haalt en snel OCR op een afbeelding
   uitvoert.
-draft: false
 keywords:
 - create searchable pdf
 - convert ocr to pdf

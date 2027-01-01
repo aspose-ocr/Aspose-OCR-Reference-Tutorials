@@ -5,7 +5,6 @@ date: 2026-07-24
 description: Java'da birkaç satır kodla görüntüde OCR gerçekleştirin. OCR için görüntüyü
   nasıl yükleyeceğinizi, görüntüden metni nasıl çıkaracağınızı ve JPG'den metni verimli
   bir şekilde nasıl tanıyacağınızı öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

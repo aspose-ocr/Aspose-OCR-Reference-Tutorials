@@ -5,7 +5,6 @@ date: 2026-06-06
 description: Mengenali teks dari gambar menggunakan mesin OCR Python. Pelajari cara
   mengonfigurasi mesin OCR Python dan mengekstrak teks dari gambar dengan pemrosesan
   cloud dalam hitungan menit.
-draft: false
 keywords:
 - recognize text from image
 - extract text from image

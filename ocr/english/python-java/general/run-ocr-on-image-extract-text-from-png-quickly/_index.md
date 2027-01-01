@@ -4,7 +4,6 @@ category: general
 date: 2026-03-18
 description: Run OCR on image to extract text from PNG and generate searchable PDF.
   Learn how to recognize text image and convert PNG to PDF in minutes.
-draft: false
 keywords:
 - run OCR on image
 - extract text from png

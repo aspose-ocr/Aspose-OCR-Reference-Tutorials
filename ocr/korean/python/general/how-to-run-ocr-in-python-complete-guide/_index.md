@@ -4,7 +4,6 @@ category: general
 date: 2026-06-19
 description: OCR을 단계별로 실행하고 일반 텍스트 OCR 기술로 정확도를 향상시키는 방법. 신뢰할 수 있는 텍스트 추출을 위한 빠른 워크플로우를
   배우세요.
-draft: false
 keywords:
 - how to run OCR
 - improve OCR accuracy

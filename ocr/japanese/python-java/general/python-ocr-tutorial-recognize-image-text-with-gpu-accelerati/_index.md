@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-06
 description: Python OCRチュートリアルでは、画像テキストの認識、ハイレゾリューションOCRの実行、GPUアクセラレートされたOCRを使用したスペイン語テキストの抽出方法を示します。
-draft: false
 keywords:
 - python ocr tutorial
 - recognize image text

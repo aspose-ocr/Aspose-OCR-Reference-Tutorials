@@ -5,7 +5,6 @@ date: 2026-06-22
 description: Java’da Aspose OCR ile jpg’den metin tanıma – OCR için görüntüyü nasıl
   yükleyeceğinizi, görüntüden metin çıkaracağınızı ve görüntüyü hızlıca metne dönüştüreceğinizi
   öğrenin.
-draft: false
 keywords:
 - recognize text from jpg
 - extract text from image

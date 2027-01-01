@@ -4,7 +4,6 @@ category: general
 date: 2026-08-12
 description: Cómo usar OCR en Python para reconocer texto de una imagen, extraer texto,
   convertir la imagen a texto y limpiar el texto OCR con post‑procesamiento de IA.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-03-18
 description: How to OCR PDF in C# – learn to convert scanned PDF, create searchable
   PDF, add watermark PDF, and extract text from PDF with a simple OcrEngine workflow.
-draft: false
 keywords:
 - how to ocr pdf
 - convert scanned pdf

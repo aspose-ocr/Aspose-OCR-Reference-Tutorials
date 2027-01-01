@@ -4,7 +4,6 @@ category: general
 date: 2026-06-19
 description: ดึงข้อความจากรูปภาพใน Python ด้วยเครื่องมือ OCR อย่างง่าย เรียนรู้วิธีแปลงรูปสแกนเป็นข้อความ
   จดจำข้อความจากรูปภาพ และแสดงรายการไฟล์รูปภาพใน Python อย่างมีประสิทธิภาพ
-draft: false
 keywords:
 - extract text from images
 - convert scanned images to text

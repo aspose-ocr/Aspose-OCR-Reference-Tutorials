@@ -5,7 +5,6 @@ date: 2026-03-18
 description: Jak provést OCR PDF v C# – naučte se převádět naskenované PDF, vytvářet
   prohledávatelné PDF, přidávat vodoznak do PDF a extrahovat text z PDF pomocí jednoduchého
   workflow OcrEngine.
-draft: false
 keywords:
 - how to ocr pdf
 - convert scanned pdf

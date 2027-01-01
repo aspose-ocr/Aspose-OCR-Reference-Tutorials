@@ -4,7 +4,6 @@ category: general
 date: 2026-03-18
 description: इमेज पर OCR चलाएँ ताकि PNG से टेक्स्ट निकाला जा सके और सर्चेबल PDF बनाया
   जा सके। सीखें कि कैसे टेक्स्ट इमेज को पहचानें और मिनटों में PNG को PDF में बदलें।
-draft: false
 keywords:
 - run OCR on image
 - extract text from png

@@ -5,7 +5,6 @@ date: 2026-01-12
 description: Hogyan végezzünk gyors kötegelt OCR-t képeken, és nyerjünk ki szöveget
   JPEG fájlokból Pythonban. Tanulja meg lépésről‑lépésre a kötegelt feldolgozást egy
   teljesen futtatható példával.
-draft: false
 keywords:
 - how to batch OCR images
 - extract text from JPEG files

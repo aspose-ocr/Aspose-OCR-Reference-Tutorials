@@ -4,7 +4,6 @@ category: general
 date: 2026-06-06
 description: Extrae texto de imágenes PDF usando OCR en Python. Aprende cómo convertir
   documentos escaneados a texto rápidamente con reconocimiento por lotes asíncrono.
-draft: false
 keywords:
 - extract text from images pdf
 - convert scanned documents to text

@@ -5,7 +5,6 @@ date: 2026-06-19
 description: Come eseguire l'OCR passo dopo passo e migliorare l'accuratezza dell'OCR
   con tecniche OCR per testo semplice. Scopri un flusso di lavoro veloce per un'estrazione
   affidabile del testo.
-draft: false
 keywords:
 - how to run OCR
 - improve OCR accuracy

@@ -5,7 +5,6 @@ date: 2026-01-12
 description: Cách thực hiện OCR hàng loạt hình ảnh nhanh chóng và trích xuất văn bản
   từ các tệp JPEG trong Python. Học quy trình xử lý hàng loạt từng bước với một ví
   dụ hoàn chỉnh có thể chạy được.
-draft: false
 keywords:
 - how to batch OCR images
 - extract text from JPEG files

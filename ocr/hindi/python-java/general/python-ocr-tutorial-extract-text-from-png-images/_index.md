@@ -5,7 +5,6 @@ date: 2026-06-25
 description: Python OCR ट्यूटोरियल जो आपको दिखाता है कि कैसे टेक्स्ट PNG फ़ाइलों से
   निकालें, टेक्स्ट इमेज पढ़ें, और एक सरल, लाइसेंस‑फ्री इंजन का उपयोग करके इमेज टेक्स्ट
   को पहचानें।
-draft: false
 keywords:
 - python ocr tutorial
 - extract text png

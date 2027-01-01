@@ -5,7 +5,6 @@ date: 2026-06-06
 description: Execute OCR em imagem usando Python e veja as pontuações de confiança.
   Aprenda como filtrar palavras de baixa confiança, definir limites e lidar com casos
   extremos.
-draft: false
 keywords:
 - run OCR on image
 - Python OCR tutorial

@@ -4,7 +4,6 @@ category: general
 date: 2026-04-26
 description: Wie man Bilder schnell mit Python erkennt. Lernen Sie eine Bilderkennungspipeline,
   Stapelverarbeitung und automatisieren Sie die Bilderkennung mithilfe von KI.
-draft: false
 keywords:
 - how to recognize images
 - image recognition pipeline

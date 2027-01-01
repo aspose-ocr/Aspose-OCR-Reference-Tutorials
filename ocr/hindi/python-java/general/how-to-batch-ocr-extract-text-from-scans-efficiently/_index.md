@@ -4,7 +4,6 @@ category: general
 date: 2026-04-26
 description: Python में अपने दस्तावेज़ों को बैच OCR करके स्कैन से टेक्स्ट निकालना
   सीखें। JSON आउटपुट के लिए OcrEngine के साथ चरण‑दर‑चरण बैच प्रोसेसिंग जानें।
-draft: false
 keywords:
 - how to batch OCR
 - extract text from scans

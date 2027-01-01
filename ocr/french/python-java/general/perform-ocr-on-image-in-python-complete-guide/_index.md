@@ -5,7 +5,6 @@ date: 2026-06-22
 description: Effectuez la reconnaissance OCR d’une image avec Python en quelques lignes
   seulement. Apprenez à charger une image pour l’OCR, à reconnaître le texte d’un
   PNG et à utiliser le moteur OCR efficacement.
-draft: false
 keywords:
 - perform OCR on image
 - recognize text from PNG

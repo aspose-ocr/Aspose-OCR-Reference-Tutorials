@@ -5,7 +5,6 @@ date: 2026-06-25
 description: Trích xuất văn bản từ hình ảnh bằng OCR trong Java với Aspose OCR. Tìm
   hiểu cách chuyển đổi hình ảnh thành văn bản có thể tìm kiếm một cách nhanh chóng
   và đáng tin cậy.
-draft: false
 keywords:
 - extract text from image using OCR
 - convert image to searchable text

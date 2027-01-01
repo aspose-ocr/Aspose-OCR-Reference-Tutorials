@@ -5,7 +5,6 @@ date: 2026-06-06
 description: Exécutez la reconnaissance optique de caractères (OCR) sur une image
   avec Python et consultez les scores de confiance. Apprenez à filtrer les mots à
   faible confiance, à définir des seuils et à gérer les cas limites.
-draft: false
 keywords:
 - run OCR on image
 - Python OCR tutorial

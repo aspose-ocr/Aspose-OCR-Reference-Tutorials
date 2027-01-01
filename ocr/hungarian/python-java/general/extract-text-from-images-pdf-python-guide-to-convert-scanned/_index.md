@@ -4,7 +4,6 @@ category: general
 date: 2026-06-06
 description: Szöveg kinyerése képekből és PDF-ből Python OCR-rel. Tanulja meg, hogyan
   konvertálhatja a beolvasott dokumentumokat szöveggé gyorsan aszinkron kötegelt felismeréssel.
-draft: false
 keywords:
 - extract text from images pdf
 - convert scanned documents to text

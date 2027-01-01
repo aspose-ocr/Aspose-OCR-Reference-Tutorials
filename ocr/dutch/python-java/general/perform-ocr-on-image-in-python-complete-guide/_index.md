@@ -5,7 +5,6 @@ date: 2026-06-22
 description: Voer OCR uit op een afbeelding met Python in slechts een paar regels.
   Leer hoe je een afbeelding laadt voor OCR, tekst herkent uit een PNG en de OCR-engine
   efficiënt gebruikt.
-draft: false
 keywords:
 - perform OCR on image
 - recognize text from PNG

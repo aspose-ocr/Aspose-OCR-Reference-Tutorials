@@ -5,7 +5,6 @@ date: 2026-06-22
 description: Lakukan OCR pada gambar menggunakan Python dalam beberapa baris saja.
   Pelajari cara memuat gambar untuk OCR, mengenali teks dari PNG, dan menggunakan
   mesin OCR secara efisien.
-draft: false
 keywords:
 - perform OCR on image
 - recognize text from PNG

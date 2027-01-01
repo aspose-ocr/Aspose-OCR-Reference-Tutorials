@@ -4,7 +4,6 @@ category: general
 date: 2026-08-15
 description: Corrigeer AI‑gegenereerde tekst onmiddellijk door spellingscontrole toe
   te passen in Python. Leer een herbruikbare post‑processor die LLM‑output opschoont.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

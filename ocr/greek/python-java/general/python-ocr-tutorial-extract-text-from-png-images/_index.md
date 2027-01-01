@@ -5,7 +5,6 @@ date: 2026-06-25
 description: Μάθημα OCR σε Python που δείχνει πώς να εξάγετε κείμενο από αρχεία PNG,
   να διαβάζετε κείμενο σε εικόνα και να αναγνωρίζετε κείμενο εικόνας χρησιμοποιώντας
   μια απλή, μηχανή χωρίς άδεια.
-draft: false
 keywords:
 - python ocr tutorial
 - extract text png

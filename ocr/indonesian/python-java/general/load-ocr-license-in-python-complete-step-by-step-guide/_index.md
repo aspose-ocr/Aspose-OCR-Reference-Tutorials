@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Muat lisensi OCR secara instan dan pelajari cara menerapkan lisensi yang
   diperbarui atau mengatur file lisensi dalam aplikasi Python Anda. Pengaturan OCR
   yang cepat dan handal.
-draft: false
 keywords:
 - load OCR license
 - apply updated license

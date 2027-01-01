@@ -4,7 +4,6 @@ category: general
 date: 2026-01-12
 description: Tekst extraheren uit PDF met OCR-engine Python – leer hoe je PDF leest
   met OCR, afbeelding laadt voor OCR en gestructureerde resultaten krijgt.
-draft: false
 keywords:
 - extract text from pdf
 - read pdf with ocr

@@ -4,7 +4,6 @@ category: general
 date: 2026-06-28
 description: Python OCR का उपयोग करके टेक्स्ट इमेज को पहचानना, टेक्स्ट PNG फ़ाइलें
   निकालना, और मजबूत त्रुटि संभाल के साथ पहचाने गए टेक्स्ट को प्रिंट करना सीखें।
-draft: false
 keywords:
 - recognize text image
 - extract text png

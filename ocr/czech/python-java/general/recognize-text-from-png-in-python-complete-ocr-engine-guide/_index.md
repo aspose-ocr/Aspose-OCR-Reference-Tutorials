@@ -5,7 +5,6 @@ date: 2026-06-25
 description: 'Rozpoznávejte text z PNG pomocí Pythonu: krok za krokem průvodce tvorbou
   OCR enginu v Pythonu, spuštění OCR na technickém dokumentu a extrakce textu z obrázku
   technického dokumentu.'
-draft: false
 keywords:
 - recognize text from png
 - ocr image to text python

@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-06
 description: ดึงข้อความจากไฟล์ PDF ที่เป็นรูปภาพโดยใช้ Python OCR. เรียนรู้วิธีแปลงเอกสารสแกนเป็นข้อความอย่างรวดเร็วด้วยการจดจำแบบแบตช์แบบอะซิงโครนัส.
-draft: false
 keywords:
 - extract text from images pdf
 - convert scanned documents to text

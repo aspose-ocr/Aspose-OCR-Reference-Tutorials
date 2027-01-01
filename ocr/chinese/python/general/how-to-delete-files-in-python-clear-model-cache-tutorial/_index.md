@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-02-22
 description: 如何在Python中删除文件并快速清除模型缓存。学习使用Python列出目录文件、按扩展名过滤文件，以及安全删除文件。
-draft: false
 keywords:
 - how to delete files
 - clear model cache

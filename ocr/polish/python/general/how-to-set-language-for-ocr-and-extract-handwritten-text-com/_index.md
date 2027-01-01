@@ -4,7 +4,6 @@ category: general
 date: 2026-03-26
 description: Jak ustawić język w silniku OCR i wyodrębnić odręczny tekst z obrazów
   – krok po kroku tutorial konwertujący obraz na tekst.
-draft: false
 keywords:
 - how to set language
 - extract handwritten text

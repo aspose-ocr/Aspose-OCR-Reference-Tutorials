@@ -5,7 +5,6 @@ date: 2026-06-16
 description: Hogyan OCR-elj PDF-et Python segítségével percek alatt – tanulj meg szöveget
   kinyerni PDF-ből, OCR-t futtatni PDF-en, és hatékonyan konvertálni a beolvasott
   PDF szöveget.
-draft: false
 keywords:
 - how to OCR PDF
 - extract text from PDF

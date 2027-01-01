@@ -4,7 +4,6 @@ category: general
 date: 2025-12-29
 description: Aspose OCR का उपयोग करके C# में छवि को जल्दी से DOCX में बदलें। जानें
   कि फ़ॉर्म से टेक्स्ट कैसे निकालें और उसे Word में सहेजें।
-draft: false
 keywords:
 - convert image to docx
 - extract text from form

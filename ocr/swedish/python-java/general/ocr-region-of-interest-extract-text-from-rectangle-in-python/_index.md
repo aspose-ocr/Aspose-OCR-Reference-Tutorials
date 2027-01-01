@@ -5,7 +5,6 @@ date: 2026-05-31
 description: Lär dig hur du använder ett intresseområde för OCR för att ladda en bild
   för OCR och extrahera text från en rektangel, perfekt för att känna igen belopp
   på en faktura.
-draft: false
 keywords:
 - ocr region of interest
 - extract text from rectangle

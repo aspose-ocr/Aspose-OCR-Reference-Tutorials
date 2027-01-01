@@ -5,7 +5,6 @@ date: 2026-01-12
 description: OCR motoru Python kullanarak PDF'den metin çıkarma – OCR ile PDF nasıl
   okunur, OCR için görüntü nasıl yüklenir ve yapılandırılmış sonuçlar nasıl elde edilir
   öğrenin.
-draft: false
 keywords:
 - extract text from pdf
 - read pdf with ocr

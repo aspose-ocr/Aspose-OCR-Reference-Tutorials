@@ -4,7 +4,6 @@ category: general
 date: 2026-08-12
 description: أضف مدقق إملائي إلى خط أنابيب الذكاء الاصطناعي الخاص بك وتعلم كيفية ضبط
   معالج ما بعد المعالجة، وإضافة ما بعد المعالجة، وتطبيق تدقيق إملائي في بايثون.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

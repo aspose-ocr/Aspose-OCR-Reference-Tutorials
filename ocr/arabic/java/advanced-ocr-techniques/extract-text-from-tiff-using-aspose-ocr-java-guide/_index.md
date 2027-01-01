@@ -5,7 +5,6 @@ date: 2026-07-05
 description: استخراج النص من ملفات TIFF باستخدام Aspose OCR Java في إعداد معالجة OCR
   متوازٍ. يوضح هذا المثال المختصر لـ Aspose OCR Java كيفية تعزيز الأداء باستخدام الخيوط
   متعددة النوى.
-draft: false
 keywords:
 - extract text from tiff
 - aspose ocr java example

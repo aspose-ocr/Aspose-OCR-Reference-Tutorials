@@ -5,7 +5,6 @@ date: 2026-05-31
 description: Leer hoe je OCR-gebied van interesse gebruikt om een afbeelding te laden
   voor OCR en tekst uit een rechthoek te extraheren, perfect voor het herkennen van
   het bedrag op een factuur.
-draft: false
 keywords:
 - ocr region of interest
 - extract text from rectangle

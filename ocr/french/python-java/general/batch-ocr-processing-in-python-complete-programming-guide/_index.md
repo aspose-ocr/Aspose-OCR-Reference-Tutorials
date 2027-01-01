@@ -5,7 +5,6 @@ date: 2026-06-25
 description: Traitement OCR par lots en Python simplifié. Apprenez comment extraire
   du texte d'un lot d'images et maîtrisez l'extraction de texte de lots d'images avec
   des threads parallèles.
-draft: false
 keywords:
 - batch OCR processing
 - extract text from image batch

@@ -4,7 +4,6 @@ category: general
 date: 2026-03-26
 description: แปลงภาพเป็นตารางด้วย Python โดยใช้ OCR และ AI. เรียนรู้วิธีดึงตารางจากภาพ
   ปรับปรุงความแม่นยำของ OCR และรับผลลัพธ์ที่เป็นโครงสร้างอย่างรวดเร็ว.
-draft: false
 keywords:
 - convert image to table
 - extract table from image

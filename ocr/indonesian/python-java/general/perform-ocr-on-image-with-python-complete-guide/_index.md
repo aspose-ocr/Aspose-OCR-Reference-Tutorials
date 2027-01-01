@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Lakukan OCR pada gambar di Python dengan cepat. Pelajari cara memuat
   gambar untuk OCR, mengekstrak teks dari formulir yang dipindai, dan menggunakan
   OCR untuk mengenali gambar di Python.
-draft: false
 keywords:
 - perform OCR on image
 - load image for OCR

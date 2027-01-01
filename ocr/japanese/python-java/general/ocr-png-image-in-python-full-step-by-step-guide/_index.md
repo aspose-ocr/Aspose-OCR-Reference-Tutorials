@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-06
 description: PythonでPNG画像のOCR – 画像からテキストを抽出する方法を学び、PythonのOCRサンプルを実行し、さらには古代ギリシャ語のテキストまで簡単に読むことができます。
-draft: false
 keywords:
 - ocr png image
 - extract text from image

@@ -4,7 +4,6 @@ category: general
 date: 2026-03-18
 description: Hogyan használjuk az OCR-t a képek szövegének kinyeréséhez – egy gyors
   útmutató a PNG-fájlok szövegének felismeréséhez és a képek OCR-hez való betöltéséhez.
-draft: false
 keywords:
 - how to use OCR
 - extract text from image

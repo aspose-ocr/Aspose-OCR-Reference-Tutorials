@@ -4,7 +4,6 @@ category: general
 date: 2026-03-26
 description: Come impostare la lingua in un motore OCR ed estrarre testo scritto a
   mano dalle immagini – tutorial passo‑passo per convertire un’immagine in testo.
-draft: false
 keywords:
 - how to set language
 - extract handwritten text

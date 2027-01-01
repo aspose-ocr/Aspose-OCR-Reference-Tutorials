@@ -5,7 +5,6 @@ date: 2026-06-22
 description: قم بتنفيذ التعرف الضوئي على الأحرف (OCR) على صورة باستخدام بايثون في
   بضع أسطر فقط. تعلّم كيفية تحميل الصورة للتعرف الضوئي على الأحرف، واستخراج النص من
   ملف PNG، واستخدام محرك OCR بكفاءة.
-draft: false
 keywords:
 - perform OCR on image
 - recognize text from PNG

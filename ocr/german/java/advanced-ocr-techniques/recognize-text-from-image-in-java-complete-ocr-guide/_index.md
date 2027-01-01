@@ -5,7 +5,6 @@ date: 2026-08-12
 description: Texterkennung aus Bildern mit Java-OCR-Engine. Erfahren Sie, wie Sie
   Text aus Bildern extrahieren, die OCR‑Genauigkeit verbessern und Bilder für OCR
   bei PNG‑Dateien vorverarbeiten.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

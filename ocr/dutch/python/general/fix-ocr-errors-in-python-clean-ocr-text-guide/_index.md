@@ -4,7 +4,6 @@ category: general
 date: 2026-03-18
 description: Los OCR-fouten snel op in Python. Leer hoe je OCR kunt opschonen, hoe
   je OCR-tekst kunt opschonen, vervang nul door O, en pas Python OCR-nabewerking toe.
-draft: false
 keywords:
 - fix OCR errors
 - how to clean OCR

@@ -4,7 +4,6 @@ category: general
 date: 2026-06-06
 description: Haal tekst uit afbeeldingen en pdf's met Python OCR. Leer hoe je gescande
   documenten snel naar tekst kunt omzetten met asynchrone batchherkenning.
-draft: false
 keywords:
 - extract text from images pdf
 - convert scanned documents to text

@@ -5,7 +5,6 @@ date: 2026-06-06
 description: Hoe PDF's OCR'en en doorzoekbare PDF-bestanden maken van afbeeldingen
   met Python. Leer doorzoekbare tekst toe te voegen en afbeeldingen naar PDF/A te
   converteren in enkele minuten.
-draft: false
 keywords:
 - how to ocr pdf
 - create searchable pdf

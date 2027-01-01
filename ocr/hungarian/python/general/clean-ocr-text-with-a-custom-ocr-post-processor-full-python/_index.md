@@ -5,7 +5,6 @@ date: 2026-06-22
 description: Tanulja meg, hogyan tisztítsa meg az OCR‑szöveget egy OCR‑utófeldolgozóval
   Pythonban. Lépésről‑lépésre kód, magyarázatok és tippek a megbízható strukturált
   JSON kimenethez.
-draft: false
 keywords:
 - clean OCR text
 - OCR post processor

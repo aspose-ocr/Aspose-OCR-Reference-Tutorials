@@ -4,7 +4,6 @@ category: general
 date: 2026-06-06
 description: recognize text from image using Python OCR engine. Learn how to configure
   OCR engine python and extract text from image with cloud processing in minutes.
-draft: false
 keywords:
 - recognize text from image
 - extract text from image

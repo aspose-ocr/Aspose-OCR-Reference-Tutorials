@@ -4,7 +4,6 @@ category: general
 date: 2026-03-26
 description: Cómo configurar el idioma en un motor OCR y extraer texto manuscrito
   de imágenes – tutorial paso a paso para convertir una imagen en texto.
-draft: false
 keywords:
 - how to set language
 - extract handwritten text

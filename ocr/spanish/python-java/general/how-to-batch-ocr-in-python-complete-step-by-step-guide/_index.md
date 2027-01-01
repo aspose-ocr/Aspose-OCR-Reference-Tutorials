@@ -5,7 +5,6 @@ date: 2026-06-28
 description: Cómo hacer OCR por lotes usando Python. Aprende a hacer OCR en múltiples
   imágenes, extraer texto de PNG y convertir una imagen a texto con un tutorial completo
   de OCR en Python.
-draft: false
 keywords:
 - how to batch OCR
 - ocr multiple images

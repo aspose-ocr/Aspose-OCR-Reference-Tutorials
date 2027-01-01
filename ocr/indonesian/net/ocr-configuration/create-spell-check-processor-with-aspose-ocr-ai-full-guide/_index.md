@@ -5,7 +5,6 @@ date: 2026-07-24
 description: Buat proses pemeriksaan ejaan menggunakan Aspose OCR AI. Pelajari cara
   mengonfigurasi model, menjalankan post‑processor, dan mengambil teks yang telah
   dikoreksi dalam hitungan menit.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

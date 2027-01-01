@@ -4,7 +4,6 @@ category: general
 date: 2026-06-22
 description: Python में OCR पोस्ट‑प्रोसेसर का उपयोग करके OCR टेक्स्ट को साफ़ करना
   सीखें। चरण‑दर‑चरण कोड, व्याख्याएँ और विश्वसनीय संरचित JSON आउटपुट के लिए टिप्स।
-draft: false
 keywords:
 - clean OCR text
 - OCR post processor

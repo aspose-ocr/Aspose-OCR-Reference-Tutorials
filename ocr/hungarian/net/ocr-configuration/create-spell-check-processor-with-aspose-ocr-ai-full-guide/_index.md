@@ -5,7 +5,6 @@ date: 2026-07-24
 description: Készítsen helyesírás-ellenőrző feldolgozót az Aspose OCR AI segítségével.
   Tanulja meg a modell konfigurálását, a post‑processzor futtatását és a javított
   szöveg lekérését percek alatt.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

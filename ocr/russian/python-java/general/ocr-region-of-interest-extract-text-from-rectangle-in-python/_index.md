@@ -5,7 +5,6 @@ date: 2026-05-31
 description: Узнайте, как использовать область интереса OCR для загрузки изображения
   и извлечения текста из прямоугольника — идеально подходит для распознавания суммы
   в счете.
-draft: false
 keywords:
 - ocr region of interest
 - extract text from rectangle

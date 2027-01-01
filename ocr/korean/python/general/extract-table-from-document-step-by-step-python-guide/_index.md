@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-01-02
 description: Python을 사용하여 문서에서 표를 추출합니다. PDF에서 표를 읽고 표 행을 반복하는 깔끔하고 재사용 가능한 솔루션을 배워보세요.
-draft: false
 keywords:
 - extract table from document
 - how to read tables from pdf

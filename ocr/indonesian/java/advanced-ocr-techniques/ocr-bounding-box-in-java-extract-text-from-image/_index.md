@@ -5,7 +5,6 @@ date: 2026-06-16
 description: Tutorial bounding box OCR dalam Java menunjukkan cara mengekstrak teks
   dari gambar, membaca teks dari gambar, dan mendapatkan skor kepercayaan OCR untuk
   file JPG.
-draft: false
 keywords:
 - ocr bounding box
 - extract text from image

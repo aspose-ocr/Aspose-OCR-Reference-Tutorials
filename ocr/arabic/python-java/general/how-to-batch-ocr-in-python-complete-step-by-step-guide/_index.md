@@ -4,7 +4,6 @@ category: general
 date: 2026-06-28
 description: كيفية تنفيذ OCR على دفعات باستخدام بايثون. تعلم إجراء OCR لعدة صور، استخراج
   النص من ملفات PNG، وتحويل الصورة إلى نص من خلال دورة شاملة لتعليم OCR باستخدام بايثون.
-draft: false
 keywords:
 - how to batch OCR
 - ocr multiple images

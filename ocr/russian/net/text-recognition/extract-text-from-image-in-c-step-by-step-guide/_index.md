@@ -5,7 +5,6 @@ date: 2026-05-06
 description: Извлеките текст из изображения с помощью Aspose OCR в C#. Узнайте, как
   конвертировать JPG в текст, установить язык OCR и эффективно считывать текст из
   JPG.
-draft: false
 keywords:
 - extract text from image
 - convert jpg to text

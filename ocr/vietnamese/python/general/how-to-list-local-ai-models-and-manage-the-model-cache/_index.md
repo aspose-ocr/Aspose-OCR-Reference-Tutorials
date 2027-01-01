@@ -4,7 +4,6 @@ category: general
 date: 2026-12-03
 description: Học cách liệt kê các mô hình AI cục bộ, lấy đường dẫn lưu trữ mô hình
   và xác minh rằng engine AI đã được khởi tạo chỉ trong vài bước đơn giản.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

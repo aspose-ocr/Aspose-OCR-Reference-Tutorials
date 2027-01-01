@@ -5,7 +5,6 @@ date: 2026-06-06
 description: Cara melakukan OCR pada PDF dan membuat file PDF yang dapat dicari dari
   gambar menggunakan Python. Pelajari cara menambahkan teks yang dapat dicari dan
   mengonversi gambar ke PDF/A dalam hitungan menit.
-draft: false
 keywords:
 - how to ocr pdf
 - create searchable pdf

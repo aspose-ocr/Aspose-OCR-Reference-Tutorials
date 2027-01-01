@@ -4,7 +4,6 @@ category: general
 date: 2026-01-12
 description: Извлечение текста из PDF с помощью OCR‑движка в Python – узнайте, как
   читать PDF с OCR, загружать изображение для OCR и получать структурированные результаты.
-draft: false
 keywords:
 - extract text from pdf
 - read pdf with ocr

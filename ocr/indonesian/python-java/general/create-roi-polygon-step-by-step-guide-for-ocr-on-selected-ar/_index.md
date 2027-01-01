@@ -5,7 +5,6 @@ date: 2026-03-26
 description: Buat poligon ROI untuk menjalankan OCR pada area yang dipilih. Pelajari
   cara mendefinisikan beberapa wilayah, mendaftarkannya, dan mengekstrak teks dengan
   mesin OCR Python.
-draft: false
 keywords:
 - create roi polygon
 - ocr on selected area

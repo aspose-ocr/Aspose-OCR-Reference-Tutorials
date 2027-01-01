@@ -5,7 +5,6 @@ date: 2026-04-26
 description: Πώς να χρησιμοποιήσετε νήματα για τη φόρτωση εικόνας για OCR σε Python.
   Μάθετε την ασύγχρονη επεξεργασία OCR με callbacks, νήματα παρασκηνίου και φόρτωση
   εικόνας σε λίγα μόνο βήματα.
-draft: false
 keywords:
 - how to use threading
 - load image for OCR

@@ -5,7 +5,6 @@ date: 2026-06-16
 description: Szybko ładnie wyświetl JSON w Pythonie i dowiedz się, jak przekonwertować
   JSON na słownik lub wczytać ciąg JSON w Pythonie do manipulacji danymi. Samouczek
   krok po kroku.
-draft: false
 keywords:
 - pretty print json python
 - convert json to dict

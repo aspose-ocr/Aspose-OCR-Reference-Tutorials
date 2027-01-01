@@ -4,7 +4,6 @@ category: general
 date: 2025-12-29
 description: Aspose OCR'i C#'ta kullanarak görüntüyü hızlıca DOCX'e dönüştürün. Formdan
   metni nasıl çıkaracağınızı ve Word olarak kaydedeceğinizi öğrenin.
-draft: false
 keywords:
 - convert image to docx
 - extract text from form

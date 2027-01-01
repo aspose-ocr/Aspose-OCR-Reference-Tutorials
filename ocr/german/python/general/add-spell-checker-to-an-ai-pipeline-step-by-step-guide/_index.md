@@ -5,7 +5,6 @@ date: 2026-08-12
 description: Fügen Sie Ihrer KI-Pipeline eine Rechtschreibprüfung hinzu und lernen
   Sie, wie Sie einen Nachbearbeitungsprozessor einstellen, die Nachbearbeitung hinzufügen
   und die Rechtschreibprüfung in Python anwenden.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

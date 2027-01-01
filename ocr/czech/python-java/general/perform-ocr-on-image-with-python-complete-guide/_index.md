@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Rychle provádějte OCR na obrázku v Pythonu. Naučte se, jak načíst obrázek
   pro OCR, extrahovat text ze skenovaného formuláře a použít OCR k rozpoznání obrázku
   v Pythonu.
-draft: false
 keywords:
 - perform OCR on image
 - load image for OCR

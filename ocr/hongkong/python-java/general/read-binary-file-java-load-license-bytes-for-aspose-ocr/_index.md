@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-05-03
 description: 使用 Java 讀取二進位檔案以載入 Aspose OCR 授權。了解 FileInputStream 的使用、二進位資料處理，以及本分步指南中的實用技巧。
-draft: false
 keywords:
 - read binary file java
 - Java FileInputStream

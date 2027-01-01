@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Wyodrębnij tekst z obrazu za pomocą OCR w Pythonie. Dowiedz się, jak
   wczytać obraz do OCR, odczytać tekst z wybranego obszaru i wyekstrahować tekst z
   faktury przy użyciu kilku linijek kodu.
-draft: false
 keywords:
 - extract text from image
 - read text from region

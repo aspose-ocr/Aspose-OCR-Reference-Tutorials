@@ -5,7 +5,6 @@ date: 2026-03-26
 description: Преобразуйте изображение в таблицу с помощью Python, используя OCR и
   ИИ. Узнайте, как извлекать таблицу из изображения, повышать точность OCR и быстро
   получать структурированные результаты.
-draft: false
 keywords:
 - convert image to table
 - extract table from image

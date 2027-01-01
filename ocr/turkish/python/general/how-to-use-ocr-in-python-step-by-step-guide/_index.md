@@ -4,7 +4,6 @@ category: general
 date: 2026-08-12
 description: Python'da OCR'yi kullanarak görüntüden metin tanıma, metni çıkarma, görüntüyü
   metne dönüştürme ve AI sonrası işleme ile OCR metnini temizleme.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

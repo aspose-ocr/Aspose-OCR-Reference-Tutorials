@@ -4,7 +4,6 @@ category: general
 date: 2026-06-25
 description: Estrai il testo da un'immagine usando OCR in Java con Aspose OCR. Scopri
   come convertire un'immagine in testo ricercabile in modo rapido e affidabile.
-draft: false
 keywords:
 - extract text from image using OCR
 - convert image to searchable text

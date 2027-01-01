@@ -5,7 +5,6 @@ date: 2026-02-22
 description: jak usuwać pliki w Pythonie i szybko wyczyścić pamięć podręczną modelu.
   Dowiedz się, jak wyświetlać pliki w katalogu w Pythonie, filtrować pliki po rozszerzeniu
   i bezpiecznie usuwać pliki w Pythonie.
-draft: false
 keywords:
 - how to delete files
 - clear model cache

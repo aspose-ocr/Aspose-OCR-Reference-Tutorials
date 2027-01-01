@@ -4,7 +4,6 @@ category: general
 date: 2026-02-22
 description: AI 사후 처리로 OCR 텍스트를 추출하고 OCR 정확도를 향상시키는 방법을 배워보세요. 단계별 예제로 Python에서 OCR
   텍스트를 쉽게 정리할 수 있습니다.
-draft: false
 keywords:
 - how to extract OCR
 - improve OCR accuracy

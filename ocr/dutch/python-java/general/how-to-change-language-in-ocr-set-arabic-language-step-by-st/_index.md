@@ -4,7 +4,6 @@ category: general
 date: 2026-06-22
 description: Hoe je snel de taal in OCR‑engines wijzigt. Leer hoe je de Arabische
   (ar) OCR‑taal instelt met eenvoudige code en vermijd veelvoorkomende valkuilen.
-draft: false
 keywords:
 - how to change language
 - ocr language arabic

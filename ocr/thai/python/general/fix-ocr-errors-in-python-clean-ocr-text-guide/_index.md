@@ -5,7 +5,6 @@ date: 2026-03-18
 description: แก้ไขข้อผิดพลาด OCR ใน Python อย่างรวดเร็ว เรียนรู้วิธีทำความสะอาด OCR,
   วิธีทำความสะอาดข้อความ OCR, แทนที่เลขศูนย์ด้วยตัวอักษร O, และประยุกต์การประมวลผลหลัง
   OCR ด้วย Python
-draft: false
 keywords:
 - fix OCR errors
 - how to clean OCR

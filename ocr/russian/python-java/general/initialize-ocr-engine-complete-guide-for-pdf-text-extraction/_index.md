@@ -4,7 +4,6 @@ category: general
 date: 2026-06-25
 description: Инициализировать OCR‑движок в Python для извлечения текста из многостраничных
   PDF, используя пользовательские словари, настройки языка и указание области.
-draft: false
 keywords:
 - initialize OCR engine
 - configure OCR language

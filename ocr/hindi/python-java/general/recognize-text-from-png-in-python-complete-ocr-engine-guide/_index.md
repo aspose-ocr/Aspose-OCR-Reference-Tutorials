@@ -4,7 +4,6 @@ category: general
 date: 2026-06-25
 description: 'Python के साथ PNG से टेक्स्ट पहचानें: OCR इंजन बनाने के लिए चरण‑दर‑चरण
   गाइड, तकनीकी दस्तावेज़ पर OCR चलाएँ और तकनीकी दस्तावेज़ की छवि से टेक्स्ट निकालें।'
-draft: false
 keywords:
 - recognize text from png
 - ocr image to text python

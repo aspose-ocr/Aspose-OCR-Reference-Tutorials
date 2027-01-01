@@ -4,7 +4,6 @@ category: general
 date: 2026-01-09
 description: Hướng dẫn C# OCR cho thấy cách nhận dạng văn bản từ hình ảnh và tiền
   xử lý hình ảnh cho OCR bằng các bộ lọc Aspose.OCR – hướng dẫn từng bước.
-draft: false
 keywords:
 - c# ocr tutorial
 - recognize text from image

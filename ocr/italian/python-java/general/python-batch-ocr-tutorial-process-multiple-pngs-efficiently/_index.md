@@ -5,7 +5,6 @@ date: 2026-06-22
 description: Tutorial OCR batch in Python che mostra come eseguire OCR multithread
   su una cartella di immagini PNG usando Tesseract e pathlib. Impara l'OCR veloce
   di immagini in batch con Python.
-draft: false
 keywords:
 - python batch ocr tutorial
 - multithreaded OCR in Python

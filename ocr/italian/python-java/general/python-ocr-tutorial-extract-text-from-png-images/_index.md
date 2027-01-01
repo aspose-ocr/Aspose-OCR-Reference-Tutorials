@@ -5,7 +5,6 @@ date: 2026-06-25
 description: Tutorial Python OCR che mostra come estrarre testo da file PNG, leggere
   immagini di testo e riconoscere il testo nelle immagini utilizzando un motore semplice
   e senza licenza.
-draft: false
 keywords:
 - python ocr tutorial
 - extract text png

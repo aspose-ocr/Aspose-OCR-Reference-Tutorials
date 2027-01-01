@@ -4,7 +4,6 @@ category: general
 date: 2026-06-28
 description: Jak provádět dávkové OCR pomocí Pythonu. Naučte se OCR více obrázků,
   extrahovat text z PNG a převést obrázek na text s kompletním tutoriálem OCR v Pythonu.
-draft: false
 keywords:
 - how to batch OCR
 - ocr multiple images

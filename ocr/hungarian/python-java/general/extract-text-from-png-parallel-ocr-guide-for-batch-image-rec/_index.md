@@ -5,7 +5,6 @@ date: 2026-03-18
 description: Szöveg kinyerése PNG-ből Python és az Aspose OCR használatával. Tanulja
   meg, hogyan töltsön be képet OCR-hez, hogyan futtasson OCR-t több fájlon, és hogyan
   valósítson meg kötegelt OCR-t párhuzamos képfelismeréssel.
-draft: false
 keywords:
 - extract text from png
 - ocr multiple files

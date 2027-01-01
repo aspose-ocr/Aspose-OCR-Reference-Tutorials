@@ -5,7 +5,6 @@ date: 2026-08-12
 description: Rozpoznawaj tekst z obrazu przy użyciu silnika OCR w Javie. Dowiedz się,
   jak wyodrębnić tekst z obrazu, poprawić dokładność OCR i wstępnie przetworzyć obraz
   do OCR w plikach PNG.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

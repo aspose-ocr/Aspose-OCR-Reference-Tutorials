@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Python ile aranabilir PDF oluşturun. Tarama yapılan bir PNG'yi OCR'lamak,
   taranmış görüntü PDF'sini dönüştürmek ve dakikalar içinde aranabilir bir PDF elde
   etmeyi öğrenin.
-draft: false
 keywords:
 - create searchable pdf
 - convert scanned image pdf

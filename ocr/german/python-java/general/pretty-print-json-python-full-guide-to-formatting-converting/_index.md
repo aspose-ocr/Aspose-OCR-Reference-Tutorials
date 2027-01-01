@@ -5,7 +5,6 @@ date: 2026-06-16
 description: JSON in Python schnell pretty‑printen und lernen, wie man JSON in ein
   dict umwandelt oder einen JSON‑String in Python lädt, um Daten zu manipulieren.
   Schritt‑für‑Schritt‑Tutorial.
-draft: false
 keywords:
 - pretty print json python
 - convert json to dict

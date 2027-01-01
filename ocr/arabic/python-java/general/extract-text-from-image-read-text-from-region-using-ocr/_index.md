@@ -4,7 +4,6 @@ category: general
 date: 2026-07-05
 description: استخراج النص من الصورة باستخدام OCR في بايثون. تعلم كيفية تحميل الصورة
   للـ OCR، قراءة النص من منطقة معينة، واستخراج النص من الفاتورة ببضع أسطر من الشيفرة.
-draft: false
 keywords:
 - extract text from image
 - read text from region

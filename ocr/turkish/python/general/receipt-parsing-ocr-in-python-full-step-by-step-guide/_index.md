@@ -5,7 +5,6 @@ date: 2026-06-28
 description: Python'da fiş ayrıştırma OCR'u kolaylaştırıldı – fiş verilerini nasıl
   çıkaracağınızı, görüntü OCR'u nasıl yükleyeceğinizi öğrenin ve eksiksiz bir Python
   OCR örneğini görün.
-draft: false
 keywords:
 - receipt parsing OCR
 - how to extract receipt

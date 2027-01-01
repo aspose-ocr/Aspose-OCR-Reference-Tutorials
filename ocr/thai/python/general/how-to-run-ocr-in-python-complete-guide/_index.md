@@ -4,7 +4,6 @@ category: general
 date: 2026-06-19
 description: วิธีทำ OCR ทีละขั้นตอนและปรับปรุงความแม่นยำของ OCR ด้วยเทคนิค OCR ข้อความธรรมดา
   เรียนรู้กระบวนการทำงานที่รวดเร็วสำหรับการสกัดข้อความที่เชื่อถือได้
-draft: false
 keywords:
 - how to run OCR
 - improve OCR accuracy

@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-28
 description: 在 Python 中轻松实现收据解析 OCR —— 学习如何提取收据数据、加载图像 OCR，并查看完整的 Python OCR 示例。
-draft: false
 keywords:
 - receipt parsing OCR
 - how to extract receipt

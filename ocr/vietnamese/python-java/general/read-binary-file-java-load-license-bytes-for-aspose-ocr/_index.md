@@ -5,7 +5,6 @@ date: 2026-05-03
 description: Đọc tệp nhị phân Java để tải giấy phép Aspose OCR. Tìm hiểu cách sử dụng
   FileInputStream, xử lý dữ liệu nhị phân và các mẹo thực tế trong hướng dẫn từng
   bước này.
-draft: false
 keywords:
 - read binary file java
 - Java FileInputStream

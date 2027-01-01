@@ -5,7 +5,6 @@ date: 2026-06-06
 description: Wie man PDFs OCRt und durchsuchbare PDF-Dateien aus Bildern mit Python
   erstellt. Lernen Sie, durchsuchbaren Text hinzuzufügen und Bilder in PDF/A in wenigen
   Minuten zu konvertieren.
-draft: false
 keywords:
 - how to ocr pdf
 - create searchable pdf

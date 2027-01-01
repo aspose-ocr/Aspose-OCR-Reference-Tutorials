@@ -4,7 +4,6 @@ category: general
 date: 2026-04-26
 description: Python으로 이미지를 빠르게 인식하는 방법. 이미지 인식 파이프라인, 배치 처리, 그리고 AI를 활용한 이미지 인식 자동화를
   배워보세요.
-draft: false
 keywords:
 - how to recognize images
 - image recognition pipeline

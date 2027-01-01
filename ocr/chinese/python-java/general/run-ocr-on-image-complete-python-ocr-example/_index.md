@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-03-18
 description: 使用 Python 快速对图像进行 OCR。学习如何从 PNG 识别文本，加载图像进行 OCR，并在一步步指南中提取图像中的单词。
-draft: false
 keywords:
 - run OCR on image
 - recognize text from png

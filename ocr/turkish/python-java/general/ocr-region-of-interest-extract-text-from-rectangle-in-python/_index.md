@@ -4,7 +4,6 @@ category: general
 date: 2026-05-31
 description: OCR ilgi bölgesini kullanarak OCR için görüntü yüklemeyi ve dikdörtgenden
   metin çıkarmayı öğrenin; faturadaki tutarı tanımak için mükemmeldir.
-draft: false
 keywords:
 - ocr region of interest
 - extract text from rectangle

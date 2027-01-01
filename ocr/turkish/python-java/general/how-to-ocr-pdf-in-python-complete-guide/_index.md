@@ -5,7 +5,6 @@ date: 2026-06-16
 description: Python ile dakikalar içinde PDF'yi OCR'lamak – PDF'den metin çıkarmayı,
   PDF üzerinde OCR çalıştırmayı ve taranmış PDF metnini verimli bir şekilde dönüştürmeyi
   öğrenin.
-draft: false
 keywords:
 - how to OCR PDF
 - extract text from PDF

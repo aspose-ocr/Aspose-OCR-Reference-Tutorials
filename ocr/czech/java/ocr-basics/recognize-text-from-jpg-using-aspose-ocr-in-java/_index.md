@@ -4,7 +4,6 @@ category: general
 date: 2026-06-22
 description: Rozpoznávejte text z JPG v Javě pomocí Aspose OCR – naučte se, jak načíst
   obrázek pro OCR, extrahovat text z obrázku a rychle převést obrázek na text.
-draft: false
 keywords:
 - recognize text from jpg
 - extract text from image

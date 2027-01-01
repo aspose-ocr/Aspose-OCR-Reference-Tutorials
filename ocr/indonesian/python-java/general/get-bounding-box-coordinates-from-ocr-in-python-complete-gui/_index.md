@@ -5,7 +5,6 @@ date: 2026-06-22
 description: Dapatkan koordinat bounding box dari gambar menggunakan Python. Pelajari
   cara mengekstrak teks dari gambar dengan Python menggunakan Aspose OCR dan parsing
   JSON dalam hitungan menit.
-draft: false
 keywords:
 - get bounding box coordinates
 - extract text from image python

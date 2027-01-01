@@ -5,7 +5,6 @@ date: 2026-06-22
 description: पायथन बैच OCR ट्यूटोरियल जो टेस्सरैक्ट और pathlib का उपयोग करके PNG छवियों
   के फ़ोल्डर पर मल्टीथ्रेडेड OCR चलाने का तरीका दिखाता है। पायथन में तेज़ बैच इमेज
   OCR सीखें।
-draft: false
 keywords:
 - python batch ocr tutorial
 - multithreaded OCR in Python

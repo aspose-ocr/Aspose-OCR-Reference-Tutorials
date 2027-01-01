@@ -5,7 +5,6 @@ date: 2026-06-28
 description: Как выполнять пакетное OCR с помощью Python. Узнайте, как распознавать
   несколько изображений, извлекать текст из PNG и преобразовывать изображение в текст
   с полным руководством по OCR на Python.
-draft: false
 keywords:
 - how to batch OCR
 - ocr multiple images

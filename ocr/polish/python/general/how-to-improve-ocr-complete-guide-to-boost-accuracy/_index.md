@@ -5,7 +5,6 @@ date: 2026-07-15
 description: Jak szybko poprawić wyniki OCR. Dowiedz się, jak wyodrębniać tekst z
   obrazu, korygować błędy OCR i zwiększać dokładność OCR za pomocą prostego postprocesora
   w Pythonie.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

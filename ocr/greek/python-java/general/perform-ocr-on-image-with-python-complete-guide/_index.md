@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Κάντε OCR σε εικόνα με Python γρήγορα. Μάθετε πώς να φορτώνετε εικόνα
   για OCR, να εξάγετε κείμενο από σαρωμένη φόρμα και να χρησιμοποιήσετε το OCR για
   αναγνώριση εικόνας με Python.
-draft: false
 keywords:
 - perform OCR on image
 - load image for OCR

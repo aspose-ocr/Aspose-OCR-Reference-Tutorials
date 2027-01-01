@@ -4,7 +4,6 @@ category: general
 date: 2026-05-03
 description: Read binary file Java to load an Aspose OCR license. Learn FileInputStream
   usage, binary data handling, and practical tips in this step‑by‑step guide.
-draft: false
 keywords:
 - read binary file java
 - Java FileInputStream

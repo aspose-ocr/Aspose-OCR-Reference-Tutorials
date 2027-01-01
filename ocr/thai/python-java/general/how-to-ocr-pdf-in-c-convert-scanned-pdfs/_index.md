@@ -4,7 +4,6 @@ category: general
 date: 2026-03-18
 description: วิธีทำ OCR PDF ใน C# – เรียนรู้การแปลง PDF ที่สแกน, สร้าง PDF ที่ค้นหาได้,
   เพิ่มลายน้ำ PDF, และสกัดข้อความจาก PDF ด้วยกระบวนการ OcrEngine อย่างง่าย
-draft: false
 keywords:
 - how to ocr pdf
 - convert scanned pdf

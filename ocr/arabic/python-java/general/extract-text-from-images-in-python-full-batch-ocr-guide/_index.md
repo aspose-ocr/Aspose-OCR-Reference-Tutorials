@@ -5,7 +5,6 @@ date: 2026-06-19
 description: استخراج النص من الصور في بايثون باستخدام محرك OCR بسيط. تعلم كيفية تحويل
   الصور الممسوحة ضوئياً إلى نص، التعرف على النص من الصور، وقائمة ملفات الصور في بايثون
   بكفاءة.
-draft: false
 keywords:
 - extract text from images
 - convert scanned images to text

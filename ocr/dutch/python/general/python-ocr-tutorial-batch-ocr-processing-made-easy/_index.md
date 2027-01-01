@@ -5,7 +5,6 @@ date: 2026-05-03
 description: Python OCR-tutorial die laat zien hoe je PNG‑afbeeldingsbestanden laadt,
   tekst uit een afbeelding herkent en gratis AI‑bronnen voor batch‑OCR‑verwerking
   biedt.
-draft: false
 keywords:
 - python ocr tutorial
 - batch ocr processing

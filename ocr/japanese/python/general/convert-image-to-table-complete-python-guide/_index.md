@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-03-26
 description: Python と OCR、AI を使用して画像をテーブルに変換する。画像からテーブルを抽出し、OCR の精度を向上させ、迅速に構造化された結果を取得する方法を学びましょう。
-draft: false
 keywords:
 - convert image to table
 - extract table from image

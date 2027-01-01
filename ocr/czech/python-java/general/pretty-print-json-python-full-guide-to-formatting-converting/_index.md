@@ -5,7 +5,6 @@ date: 2026-06-16
 description: Rychle pěkně naformátujte JSON v Pythonu a naučte se, jak převést JSON
   na dict nebo načíst JSON řetězec v Pythonu pro manipulaci s daty. Krok za krokem
   tutoriál.
-draft: false
 keywords:
 - pretty print json python
 - convert json to dict

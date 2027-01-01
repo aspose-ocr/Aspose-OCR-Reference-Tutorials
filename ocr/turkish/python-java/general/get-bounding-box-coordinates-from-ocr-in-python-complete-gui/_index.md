@@ -5,7 +5,6 @@ date: 2026-06-22
 description: Python kullanarak görüntülerden sınırlayıcı kutu koordinatlarını alın.
   Aspose OCR ve JSON ayrıştırmasıyla dakikalar içinde Python’da görüntüden metin çıkarmayı
   öğrenin.
-draft: false
 keywords:
 - get bounding box coordinates
 - extract text from image python

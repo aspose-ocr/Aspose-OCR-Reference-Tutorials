@@ -4,7 +4,6 @@ category: general
 date: 2026-06-19
 description: How to run OCR step‑by‑step and improve OCR accuracy with plain text
   OCR techniques. Learn a fast workflow for reliable text extraction.
-draft: false
 keywords:
 - how to run OCR
 - improve OCR accuracy

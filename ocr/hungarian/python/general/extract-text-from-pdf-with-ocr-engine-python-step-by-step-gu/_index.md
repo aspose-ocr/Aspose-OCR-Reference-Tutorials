@@ -5,7 +5,6 @@ date: 2026-01-12
 description: Szöveg kinyerése PDF-ből OCR-motorral Pythonban – tanulja meg, hogyan
   olvasson PDF-et OCR-rel, hogyan töltsön be képet OCR-hez, és hogyan kapjon strukturált
   eredményeket.
-draft: false
 keywords:
 - extract text from pdf
 - read pdf with ocr

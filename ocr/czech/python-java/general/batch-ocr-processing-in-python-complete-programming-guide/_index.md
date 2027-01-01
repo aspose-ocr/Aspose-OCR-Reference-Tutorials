@@ -5,7 +5,6 @@ date: 2026-06-25
 description: Dávkové zpracování OCR v Pythonu je snadné. Naučte se, jak extrahovat
   text z dávky obrázků, a ovládněte hromadnou extrakci textu z obrázků pomocí paralelních
   vláken.
-draft: false
 keywords:
 - batch OCR processing
 - extract text from image batch

@@ -4,7 +4,6 @@ category: general
 date: 2026-06-06
 description: التعرف على النص من الصورة باستخدام محرك OCR في بايثون. تعلم كيفية تكوين
   محرك OCR في بايثون واستخراج النص من الصورة باستخدام المعالجة السحابية في دقائق.
-draft: false
 keywords:
 - recognize text from image
 - extract text from image

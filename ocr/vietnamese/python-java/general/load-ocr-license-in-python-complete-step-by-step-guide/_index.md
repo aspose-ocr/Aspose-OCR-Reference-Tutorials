@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Tải giấy phép OCR ngay lập tức và tìm hiểu cách áp dụng giấy phép cập
   nhật hoặc thiết lập tệp giấy phép trong ứng dụng Python của bạn. Cài đặt OCR nhanh
   chóng, đáng tin cậy.
-draft: false
 keywords:
 - load OCR license
 - apply updated license

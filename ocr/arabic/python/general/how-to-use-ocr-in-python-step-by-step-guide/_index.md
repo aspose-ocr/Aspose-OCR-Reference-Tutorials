@@ -4,7 +4,6 @@ category: general
 date: 2026-08-12
 description: كيفية استخدام OCR في بايثون للتعرف على النص من الصورة، استخراج النص،
   تحويل الصورة إلى نص، وتنظيف نص OCR باستخدام المعالجة اللاحقة بالذكاء الاصطناعي.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

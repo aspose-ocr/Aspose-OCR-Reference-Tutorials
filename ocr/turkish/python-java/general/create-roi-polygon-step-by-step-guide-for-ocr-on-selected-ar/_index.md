@@ -5,7 +5,6 @@ date: 2026-03-26
 description: Seçilen alanda OCR çalıştırmak için ROI çokgeni oluşturun. Birden fazla
   bölgeyi nasıl tanımlayacağınızı, kaydedeceğinizi ve bir Python OCR motoru ile metin
   çıkaracağınızı öğrenin.
-draft: false
 keywords:
 - create roi polygon
 - ocr on selected area

@@ -4,7 +4,6 @@ category: general
 date: 2026-05-03
 description: PNG 이미지 파일을 로드하고 이미지에서 텍스트를 인식하는 방법과 배치 OCR 처리를 위한 무료 AI 리소스를 보여주는 파이썬
   OCR 튜토리얼.
-draft: false
 keywords:
 - python ocr tutorial
 - batch ocr processing

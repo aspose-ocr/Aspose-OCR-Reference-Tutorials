@@ -5,7 +5,6 @@ date: 2026-03-18
 description: Kör OCR på bilden för att extrahera text från PNG och skapa en sökbar
   PDF. Lär dig hur du känner igen text i en bild och konverterar PNG till PDF på några
   minuter.
-draft: false
 keywords:
 - run OCR on image
 - extract text from png

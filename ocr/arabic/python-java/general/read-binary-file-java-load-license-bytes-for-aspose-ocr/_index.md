@@ -4,7 +4,6 @@ category: general
 date: 2026-05-03
 description: قراءة ملف ثنائي في جافا لتحميل ترخيص Aspose OCR. تعلم استخدام FileInputStream،
   معالجة البيانات الثنائية، ونصائح عملية في هذا الدليل خطوة بخطوة.
-draft: false
 keywords:
 - read binary file java
 - Java FileInputStream

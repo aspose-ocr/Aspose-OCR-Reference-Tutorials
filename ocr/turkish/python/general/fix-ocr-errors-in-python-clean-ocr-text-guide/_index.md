@@ -5,7 +5,6 @@ date: 2026-03-18
 description: Python'da OCR hatalarını hızlıca düzeltin. OCR'ı nasıl temizleyeceğinizi,
   OCR metnini nasıl temizleyeceğinizi öğrenin, sıfırı O ile değiştirin ve Python OCR
   sonrası işleme uygulayın.
-draft: false
 keywords:
 - fix OCR errors
 - how to clean OCR

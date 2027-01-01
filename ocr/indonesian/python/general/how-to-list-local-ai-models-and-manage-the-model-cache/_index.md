@@ -5,7 +5,6 @@ date: 2026-12-03
 description: Pelajari cara menampilkan daftar model AI lokal, mengambil jalur penyimpanan
   model, dan memverifikasi bahwa mesin AI telah diinisialisasi dalam beberapa langkah
   sederhana.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-04-26
 description: كيفية التعرف على الصور بسرعة باستخدام بايثون. تعلم خط أنابيب التعرف على
   الصور، المعالجة الدفعية، وأتمتة التعرف على الصور باستخدام الذكاء الاصطناعي.
-draft: false
 keywords:
 - how to recognize images
 - image recognition pipeline

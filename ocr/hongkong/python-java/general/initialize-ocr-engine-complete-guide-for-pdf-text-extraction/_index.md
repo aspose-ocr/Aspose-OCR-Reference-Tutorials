@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-25
 description: 在 Python 中初始化 OCR 引擎，使用自訂字典、語言設定與區域定位，從多頁 PDF 提取文字。
-draft: false
 keywords:
 - initialize OCR engine
 - configure OCR language

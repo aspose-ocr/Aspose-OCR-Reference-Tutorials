@@ -5,7 +5,6 @@ date: 2026-06-22
 description: Hướng dẫn OCR hàng loạt bằng Python, trình bày cách chạy OCR đa luồng
   trên thư mục chứa các ảnh PNG bằng Tesseract và pathlib. Học OCR ảnh hàng loạt nhanh
   chóng trong Python.
-draft: false
 keywords:
 - python batch ocr tutorial
 - multithreaded OCR in Python

@@ -5,7 +5,6 @@ date: 2026-08-12
 description: Java OCR motoru kullanarak görüntüden metni tanıyın. Görüntüden metin
   nasıl çıkarılır, OCR doğruluğu nasıl artırılır ve PNG dosyalarında OCR için görüntü
   nasıl ön işlenir öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

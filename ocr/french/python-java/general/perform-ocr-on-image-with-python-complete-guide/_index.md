@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Effectuez rapidement la reconnaissance optique de caractères (OCR) sur
   une image en Python. Apprenez à charger une image pour l'OCR, extraire le texte
   d'un formulaire numérisé et à utiliser l'OCR pour reconnaître une image en Python.
-draft: false
 keywords:
 - perform OCR on image
 - load image for OCR

@@ -4,7 +4,6 @@ category: general
 date: 2026-06-22
 description: วิธีเปลี่ยนภาษาของเครื่อง OCR อย่างรวดเร็ว เรียนรู้การตั้งค่าภาษา OCR
   ภาษาอาหรับ (ar) ด้วยโค้ดง่าย ๆ และหลีกเลี่ยงข้อผิดพลาดทั่วไป
-draft: false
 keywords:
 - how to change language
 - ocr language arabic

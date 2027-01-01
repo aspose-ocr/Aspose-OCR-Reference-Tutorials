@@ -4,7 +4,6 @@ category: general
 date: 2026-03-18
 description: Rychle provádějte OCR na obrázku pomocí Pythonu. Naučte se, jak rozpoznat
   text z PNG, načíst obrázek pro OCR a extrahovat slova z obrázku v podrobném průvodci.
-draft: false
 keywords:
 - run OCR on image
 - recognize text from png

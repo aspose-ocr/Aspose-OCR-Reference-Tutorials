@@ -5,7 +5,6 @@ date: 2026-05-31
 description: Tanulja meg, hogyan használja az OCR érdeklődési területet a kép betöltéséhez
   OCR-hez, és szöveget nyerjen ki egy téglalapból – tökéletes a számla összegének
   felismeréséhez.
-draft: false
 keywords:
 - ocr region of interest
 - extract text from rectangle

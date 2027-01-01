@@ -4,7 +4,6 @@ category: general
 date: 2026-06-25
 description: Подготовьте изображение для OCR и распознайте текст из отсканированного
   документа с помощью Python. Пошаговое руководство с полным кодом.
-draft: false
 keywords:
 - preprocess image for OCR
 - recognize text from scanned document

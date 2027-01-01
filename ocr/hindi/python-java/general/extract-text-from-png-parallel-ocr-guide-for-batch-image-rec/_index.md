@@ -5,7 +5,6 @@ date: 2026-03-18
 description: Python और Aspose OCR का उपयोग करके PNG से टेक्स्ट निकालें। OCR के लिए
   इमेज कैसे लोड करें, कई फ़ाइलों पर OCR चलाएँ, और समानांतर इमेज पहचान के साथ बैच OCR
   इमेज प्राप्त करना सीखें।
-draft: false
 keywords:
 - extract text from png
 - ocr multiple files

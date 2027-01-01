@@ -4,7 +4,6 @@ category: general
 date: 2026-07-05
 description: 並列 OCR 処理環境で Aspose OCR Java を使用して TIFF からテキストを抽出します。この簡潔な Aspose OCR
   Java の例は、マルチコアスレッドでパフォーマンスを向上させる方法を示しています。
-draft: false
 keywords:
 - extract text from tiff
 - aspose ocr java example

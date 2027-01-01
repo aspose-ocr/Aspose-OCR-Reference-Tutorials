@@ -5,7 +5,6 @@ date: 2026-08-12
 description: Riconosci il testo da un'immagine usando il motore OCR Java. Scopri come
   estrarre il testo da un'immagine, migliorare l'accuratezza dell'OCR e preelaborare
   l'immagine per l'OCR su file PNG.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

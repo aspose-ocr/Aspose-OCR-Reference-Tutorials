@@ -5,7 +5,6 @@ date: 2026-06-06
 description: Texterkennung aus Bildern mit der Python-OCR-Engine. Lernen Sie, wie
   Sie die OCR-Engine in Python konfigurieren und Text aus Bildern mit Cloud‑Verarbeitung
   in wenigen Minuten extrahieren.
-draft: false
 keywords:
 - recognize text from image
 - extract text from image

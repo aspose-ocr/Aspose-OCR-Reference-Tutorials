@@ -5,7 +5,6 @@ date: 2026-06-06
 description: Hướng dẫn OCR bằng Python cho thấy cách nhận dạng văn bản trong hình
   ảnh, thực hiện OCR độ phân giải cao và trích xuất văn bản tiếng Tây Ban Nha bằng
   OCR tăng tốc GPU.
-draft: false
 keywords:
 - python ocr tutorial
 - recognize image text

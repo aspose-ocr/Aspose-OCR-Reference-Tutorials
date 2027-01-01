@@ -4,7 +4,6 @@ category: general
 date: 2026-06-06
 description: จดจำข้อความจากภาพโดยใช้เครื่องมือ OCR ของ Python เรียนรู้วิธีกำหนดค่าเครื่องมือ
   OCR ของ Python และดึงข้อความจากภาพด้วยการประมวลผลบนคลาวด์ในไม่กี่นาที.
-draft: false
 keywords:
 - recognize text from image
 - extract text from image

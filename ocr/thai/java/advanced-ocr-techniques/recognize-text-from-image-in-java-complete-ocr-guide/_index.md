@@ -4,7 +4,6 @@ category: general
 date: 2026-08-12
 description: จดจำข้อความจากภาพโดยใช้เครื่องมือ OCR ของ Java เรียนรู้วิธีดึงข้อความจากภาพ
   ปรับปรุงความแม่นยำของ OCR และเตรียมภาพล่วงหน้าสำหรับ OCR บนไฟล์ PNG.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

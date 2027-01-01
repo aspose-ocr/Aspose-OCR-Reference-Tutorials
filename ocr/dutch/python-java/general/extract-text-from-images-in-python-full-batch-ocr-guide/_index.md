@@ -5,7 +5,6 @@ date: 2026-06-19
 description: Haal tekst uit afbeeldingen in Python met een eenvoudige OCR‑engine.
   Leer hoe je gescande afbeeldingen naar tekst converteert, tekst uit foto's herkent
   en efficiënt afbeeldingsbestanden in Python opsomt.
-draft: false
 keywords:
 - extract text from images
 - convert scanned images to text

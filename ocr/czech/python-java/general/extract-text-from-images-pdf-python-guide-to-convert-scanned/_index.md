@@ -4,7 +4,6 @@ category: general
 date: 2026-06-06
 description: Extrahujte text z obrázků a PDF pomocí Python OCR. Naučte se, jak rychle
   převést naskenované dokumenty na text pomocí asynchronního dávkového rozpoznávání.
-draft: false
 keywords:
 - extract text from images pdf
 - convert scanned documents to text

@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Erstelle ein durchsuchbares PDF mit Python. Erfahre, wie man ein gescanntes
   PNG OCRt, ein gescanntes Bild‑PDF konvertiert und in wenigen Minuten ein durchsuchbares
   PDF erhält.
-draft: false
 keywords:
 - create searchable pdf
 - convert scanned image pdf

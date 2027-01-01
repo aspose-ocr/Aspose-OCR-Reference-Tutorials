@@ -4,7 +4,6 @@ category: general
 date: 2026-07-05
 description: โหลดใบอนุญาต OCR ทันทีและเรียนรู้วิธีใช้ใบอนุญาตที่อัปเดตหรือกำหนดไฟล์ใบอนุญาตในแอป
   Python ของคุณ การตั้งค่า OCR ที่รวดเร็วและเชื่อถือได้
-draft: false
 keywords:
 - load OCR license
 - apply updated license

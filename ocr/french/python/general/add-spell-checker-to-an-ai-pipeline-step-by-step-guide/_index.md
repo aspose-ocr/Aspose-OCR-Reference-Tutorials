@@ -5,7 +5,6 @@ date: 2026-08-12
 description: Ajoutez un correcteur orthographique à votre pipeline d'IA et apprenez
   comment configurer le post‑processeur, ajouter le post‑traitement et appliquer la
   vérification orthographique en Python.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

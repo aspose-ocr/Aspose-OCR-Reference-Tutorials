@@ -4,7 +4,6 @@ category: general
 date: 2026-06-25
 description: Kép előfeldolgozása OCR-hez és szöveg felismerése beolvasott dokumentumból
   Python segítségével. Lépésről‑lépésre útmutató teljes kóddal.
-draft: false
 keywords:
 - preprocess image for OCR
 - recognize text from scanned document

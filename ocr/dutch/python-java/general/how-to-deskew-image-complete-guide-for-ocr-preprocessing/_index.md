@@ -4,7 +4,6 @@ category: general
 date: 2026-07-05
 description: Hoe je een afbeelding snel rechtzet. Leer hoe je een afbeelding voor
   OCR voorbewerkt, de rotatie corrigeert en een scan naar tekst converteert met Python.
-draft: false
 keywords:
 - how to deskew image
 - preprocess image for ocr

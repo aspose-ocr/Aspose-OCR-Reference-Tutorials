@@ -4,7 +4,6 @@ category: general
 date: 2026-06-25
 description: Ekstrak teks dari gambar menggunakan OCR di Java dengan Aspose OCR. Pelajari
   cara mengubah gambar menjadi teks yang dapat dicari dengan cepat dan andal.
-draft: false
 keywords:
 - extract text from image using OCR
 - convert image to searchable text

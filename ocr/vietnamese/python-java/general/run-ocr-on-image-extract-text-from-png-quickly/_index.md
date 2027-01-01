@@ -5,7 +5,6 @@ date: 2026-03-18
 description: Chạy OCR trên hình ảnh để trích xuất văn bản từ PNG và tạo PDF có thể
   tìm kiếm. Tìm hiểu cách nhận dạng hình ảnh văn bản và chuyển đổi PNG sang PDF trong
   vài phút.
-draft: false
 keywords:
 - run OCR on image
 - extract text from png

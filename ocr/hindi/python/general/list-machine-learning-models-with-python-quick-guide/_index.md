@@ -5,7 +5,6 @@ date: 2026-01-02
 description: Python में मशीन लर्निंग मॉडल सूचीबद्ध करें – उपलब्ध मॉडलों की जाँच करना,
   स्थानीय रूप से AI मॉडल देखना, और ai_engine_module का उपयोग करके Python के साथ मॉडल
   सूचीबद्ध करना सीखें।
-draft: false
 keywords:
 - list machine learning models
 - check available models

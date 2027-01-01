@@ -4,7 +4,6 @@ category: general
 date: 2026-06-22
 description: Jak rychle změnit jazyk v OCR enginech. Naučte se nastavit arabský (ar)
   jazyk OCR pomocí jednoduchého kódu a vyhnout se běžným úskalím.
-draft: false
 keywords:
 - how to change language
 - ocr language arabic

@@ -4,7 +4,6 @@ category: general
 date: 2026-05-03
 description: Samouczek OCR w Pythonie, który pokazuje, jak wczytywać pliki PNG, rozpoznawać
   tekst z obrazu oraz darmowe zasoby AI do przetwarzania OCR wsadowego.
-draft: false
 keywords:
 - python ocr tutorial
 - batch ocr processing

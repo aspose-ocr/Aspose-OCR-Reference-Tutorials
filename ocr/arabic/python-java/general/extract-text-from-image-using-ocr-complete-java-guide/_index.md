@@ -4,7 +4,6 @@ category: general
 date: 2026-06-25
 description: استخراج النص من الصورة باستخدام OCR في جافا مع Aspose OCR. تعلم كيفية
   تحويل الصورة إلى نص قابل للبحث بسرعة وبشكل موثوق.
-draft: false
 keywords:
 - extract text from image using OCR
 - convert image to searchable text

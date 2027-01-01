@@ -5,7 +5,6 @@ date: 2026-06-25
 description: 'Python ile PNG''den metin tanıma: OCR motoru oluşturmak için adım adım
   rehber, teknik belgeler üzerinde OCR çalıştırma ve teknik belge görüntüsünden metin
   çıkarma.'
-draft: false
 keywords:
 - recognize text from png
 - ocr image to text python

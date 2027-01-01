@@ -4,7 +4,6 @@ category: general
 date: 2026-06-25
 description: Tiền xử lý hình ảnh cho OCR và nhận dạng văn bản từ tài liệu quét bằng
   Python. Hướng dẫn từng bước kèm mã nguồn đầy đủ.
-draft: false
 keywords:
 - preprocess image for OCR
 - recognize text from scanned document

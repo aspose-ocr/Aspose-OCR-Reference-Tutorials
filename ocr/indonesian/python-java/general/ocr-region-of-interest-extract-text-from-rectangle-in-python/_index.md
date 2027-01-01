@@ -4,7 +4,6 @@ category: general
 date: 2026-05-31
 description: Pelajari cara menggunakan wilayah minat OCR untuk memuat gambar dan mengekstrak
   teks dari persegi panjang, sempurna untuk mengenali jumlah pada faktur.
-draft: false
 keywords:
 - ocr region of interest
 - extract text from rectangle

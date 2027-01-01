@@ -5,7 +5,6 @@ date: 2026-06-25
 description: 'mengenali teks dari png dengan Python: panduan langkah demi langkah
   untuk membuat mesin OCR Python, menjalankan OCR pada dokumen teknis, dan mengekstrak
   teks dari gambar dokumen teknis.'
-draft: false
 keywords:
 - recognize text from png
 - ocr image to text python

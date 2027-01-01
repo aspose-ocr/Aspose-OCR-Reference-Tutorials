@@ -4,7 +4,6 @@ category: general
 date: 2026-07-15
 description: كيفية تحسين نتائج OCR بسرعة. تعلم استخراج النص من الصورة، تصحيح أخطاء
   OCR، وتحسين دقة OCR باستخدام معالج ما بعد بسيط بلغة بايثون.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

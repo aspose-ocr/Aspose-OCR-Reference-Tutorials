@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Python OCR kullanarak görüntüden metin çıkarın. OCR için görüntüyü nasıl
   yükleyeceğinizi, bir bölgeden metni nasıl okuyacağınızı ve birkaç satır kodla faturadan
   metin nasıl çıkaracağınızı öğrenin.
-draft: false
 keywords:
 - extract text from image
 - read text from region

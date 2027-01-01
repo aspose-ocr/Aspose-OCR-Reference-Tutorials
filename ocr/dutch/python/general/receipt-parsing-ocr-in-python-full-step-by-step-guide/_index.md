@@ -5,7 +5,6 @@ date: 2026-06-28
 description: Bonverwerking OCR in Python eenvoudig gemaakt – leer hoe je bongegevens
   kunt extraheren, afbeelding‑OCR kunt laden en een volledig Python‑OCR‑voorbeeld
   kunt zien.
-draft: false
 keywords:
 - receipt parsing OCR
 - how to extract receipt

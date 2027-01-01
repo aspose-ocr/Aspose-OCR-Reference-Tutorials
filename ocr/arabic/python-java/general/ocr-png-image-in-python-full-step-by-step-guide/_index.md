@@ -4,7 +4,6 @@ category: general
 date: 2026-06-06
 description: التعرف الضوئي على الأحرف (OCR) لصورة PNG باستخدام بايثون – تعلم كيفية
   استخراج النص من الصورة، تشغيل مثال OCR بايثون، وحتى قراءة النص اليوناني القديم بسهولة.
-draft: false
 keywords:
 - ocr png image
 - extract text from image

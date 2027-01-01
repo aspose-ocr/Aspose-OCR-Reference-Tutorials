@@ -4,7 +4,6 @@ category: general
 date: 2026-07-24
 description: Tạo bộ xử lý kiểm tra chính tả bằng Aspose OCR AI. Học cách cấu hình
   mô hình, chạy bộ xử lý hậu kỳ và lấy lại văn bản đã được sửa chữa trong vài phút.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

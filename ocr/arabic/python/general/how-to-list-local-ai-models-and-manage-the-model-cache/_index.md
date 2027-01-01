@@ -4,7 +4,6 @@ category: general
 date: 2026-12-03
 description: تعرّف على كيفية سرد نماذج الذكاء الاصطناعي المحلية، واسترجاع مسار تخزين
   النموذج، والتحقق من تهيئة محرك الذكاء الاصطناعي في بضع خطوات بسيطة.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

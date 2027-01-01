@@ -4,7 +4,6 @@ category: general
 date: 2026-05-03
 description: PNG görüntü dosyalarını nasıl yükleyeceğinizi, görüntüden metin tanımayı
   ve toplu OCR işleme için ücretsiz AI kaynaklarını gösteren Python OCR öğreticisi.
-draft: false
 keywords:
 - python ocr tutorial
 - batch ocr processing

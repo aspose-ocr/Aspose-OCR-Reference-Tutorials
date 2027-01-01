@@ -5,7 +5,6 @@ date: 2026-07-24
 description: Voer OCR uit op een afbeelding in Java met een paar regels code. Leer
   hoe je een afbeelding laadt voor OCR, tekst uit een afbeelding extraheert en tekst
   uit een JPG efficiënt herkent.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

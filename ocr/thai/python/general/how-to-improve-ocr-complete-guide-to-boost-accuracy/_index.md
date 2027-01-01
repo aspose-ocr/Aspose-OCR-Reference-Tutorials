@@ -4,7 +4,6 @@ category: general
 date: 2026-07-15
 description: วิธีปรับปรุงผลลัพธ์ OCR อย่างรวดเร็ว เรียนรู้การแยกข้อความจากภาพ แก้ไขข้อผิดพลาดของ
   OCR และเพิ่มความแม่นยำของ OCR ด้วยโปรเซสเซอร์หลังการประมวลผล Python อย่างง่าย.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

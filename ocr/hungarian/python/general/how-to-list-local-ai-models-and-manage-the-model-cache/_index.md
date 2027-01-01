@@ -5,7 +5,6 @@ date: 2026-12-03
 description: Tanulja meg, hogyan listázhatja a helyi AI modelleket, hogyan szerezheti
   meg a modell tárolási útvonalát, és hogyan ellenőrizheti, hogy az AI motor inicializálva
   van, néhány egyszerű lépésben.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

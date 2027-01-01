@@ -4,7 +4,6 @@ category: general
 date: 2026-07-05
 description: OCR लाइसेंस तुरंत लोड करें और जानें कि अपने Python ऐप में अपडेटेड लाइसेंस
   कैसे लागू करें या लाइसेंस फ़ाइल कैसे सेट करें। तेज़, विश्वसनीय OCR सेटअप।
-draft: false
 keywords:
 - load OCR license
 - apply updated license

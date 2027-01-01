@@ -5,7 +5,6 @@ date: 2026-01-02
 description: Táblázat kinyerése dokumentumból Python segítségével. Tanulja meg, hogyan
   olvassa be a táblázatokat PDF-ből, és hogyan iteráljon a sorokon egy tiszta, újrahasználható
   megoldással.
-draft: false
 keywords:
 - extract table from document
 - how to read tables from pdf

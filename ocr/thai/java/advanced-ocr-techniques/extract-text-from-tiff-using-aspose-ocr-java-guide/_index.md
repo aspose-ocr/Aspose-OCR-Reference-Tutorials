@@ -4,7 +4,6 @@ category: general
 date: 2026-07-05
 description: ดึงข้อความจากไฟล์ TIFF ด้วย Aspose OCR Java ในการตั้งค่าการประมวลผล OCR
   แบบขนาน ตัวอย่าง Aspose OCR Java สั้นนี้แสดงวิธีเพิ่มประสิทธิภาพด้วยการทำงานหลายคอร์
-draft: false
 keywords:
 - extract text from tiff
 - aspose ocr java example

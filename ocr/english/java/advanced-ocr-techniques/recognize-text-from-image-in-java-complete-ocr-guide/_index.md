@@ -4,7 +4,6 @@ category: general
 date: 2026-08-12
 description: recognize text from image using Java OCR engine. Learn how to extract
   text from image, improve OCR accuracy, and preprocess image for OCR on PNG files.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

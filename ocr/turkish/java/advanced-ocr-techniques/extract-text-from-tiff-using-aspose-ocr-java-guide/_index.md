@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Tiff dosyalarından metin çıkarma, Aspose OCR Java ile paralel OCR işleme
   ortamında. Bu özlü Aspose OCR Java örneği, çok çekirdekli iş parçacığıyla performansı
   nasıl artıracağınızı gösterir.
-draft: false
 keywords:
 - extract text from tiff
 - aspose ocr java example

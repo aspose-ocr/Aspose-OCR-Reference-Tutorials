@@ -5,7 +5,6 @@ date: 2026-06-28
 description: Tanulja meg, hogyan ismerjen fel szöveges képet Python OCR segítségével,
   hogyan extraháljon szöveges PNG fájlokat, és hogyan nyomtassa ki a felismert szöveget
   robusztus hiba kezeléssel.
-draft: false
 keywords:
 - recognize text image
 - extract text png

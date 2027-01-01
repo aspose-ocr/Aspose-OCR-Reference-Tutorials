@@ -4,7 +4,6 @@ category: general
 date: 2026-03-26
 description: Crea un poligono ROI per eseguire l'OCR sull'area selezionata. Scopri
   come definire più regioni, registrarle ed estrarre il testo con un motore OCR Python.
-draft: false
 keywords:
 - create roi polygon
 - ocr on selected area

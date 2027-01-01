@@ -5,7 +5,6 @@ date: 2026-06-22
 description: Thực hiện OCR trên hình ảnh bằng Python chỉ trong vài dòng. Tìm hiểu
   cách tải hình ảnh cho OCR, nhận dạng văn bản từ PNG và sử dụng engine OCR một cách
   hiệu quả.
-draft: false
 keywords:
 - perform OCR on image
 - recognize text from PNG

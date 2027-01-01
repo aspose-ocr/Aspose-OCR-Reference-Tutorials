@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Szöveg kinyerése TIFF fájlból az Aspose OCR Java segítségével párhuzamos
   OCR feldolgozási környezetben. Ez a tömör Aspose OCR Java példa bemutatja, hogyan
   lehet a teljesítményt többmagos szálazással növelni.
-draft: false
 keywords:
 - extract text from tiff
 - aspose ocr java example

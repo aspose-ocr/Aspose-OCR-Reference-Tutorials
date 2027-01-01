@@ -5,7 +5,6 @@ date: 2026-06-19
 description: Comment exécuter l’OCR étape par étape et améliorer la précision de l’OCR
   avec des techniques d’OCR en texte brut. Découvrez un flux de travail rapide pour
   une extraction fiable du texte.
-draft: false
 keywords:
 - how to run OCR
 - improve OCR accuracy

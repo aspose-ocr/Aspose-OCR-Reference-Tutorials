@@ -5,7 +5,6 @@ date: 2026-06-19
 description: Jak przeprowadzić OCR krok po kroku i poprawić dokładność OCR przy użyciu
   technik OCR dla zwykłego tekstu. Poznaj szybki przepływ pracy umożliwiający niezawodne
   wyodrębnianie tekstu.
-draft: false
 keywords:
 - how to run OCR
 - improve OCR accuracy

@@ -5,7 +5,6 @@ date: 2026-08-15
 description: Correggi istantaneamente il testo generato dall'IA applicando il controllo
   ortografico in Python. Impara un post‑processore riutilizzabile che pulisce l'output
   dei LLM.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

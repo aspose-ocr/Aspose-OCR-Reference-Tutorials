@@ -4,7 +4,6 @@ category: general
 date: 2026-07-05
 description: Extract text from image using Python OCR. Learn how to load image for
   OCR, read text from region, and extract text from invoice with a few lines of code.
-draft: false
 keywords:
 - extract text from image
 - read text from region

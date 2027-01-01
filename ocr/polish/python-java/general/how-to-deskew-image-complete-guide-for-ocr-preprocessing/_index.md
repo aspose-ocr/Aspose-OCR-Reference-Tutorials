@@ -4,7 +4,6 @@ category: general
 date: 2026-07-05
 description: Jak szybko prostować obraz. Dowiedz się, jak wstępnie przetwarzać obraz
   pod OCR, korygować jego obrót i konwertować skan na tekst w Pythonie.
-draft: false
 keywords:
 - how to deskew image
 - preprocess image for ocr

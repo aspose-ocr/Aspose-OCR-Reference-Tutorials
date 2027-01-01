@@ -5,7 +5,6 @@ date: 2026-06-19
 description: Kostenlose KI‑Ressourcen führen Sie durch das Extrahieren von Text aus
   einem Bild mithilfe eines OCR‑Engine‑Python‑Codes. Lernen Sie, Bild‑OCR zu laden,
   nachzuverarbeiten und OCR zu bereinigen.
-draft: false
 keywords:
 - free ai resources
 - extract text image

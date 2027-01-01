@@ -4,7 +4,6 @@ category: general
 date: 2026-12-03
 description: Learn how to list local AI models, retrieve the model storage path, and
   verify the AI engine is initialized in a few simple steps.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

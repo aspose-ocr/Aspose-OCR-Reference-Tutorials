@@ -5,7 +5,6 @@ date: 2026-06-06
 description: herken tekst uit een afbeelding met Python OCR‑engine. Leer hoe je de
   OCR‑engine in Python configureert en tekst uit een afbeelding haalt met cloudverwerking
   in enkele minuten.
-draft: false
 keywords:
 - recognize text from image
 - extract text from image

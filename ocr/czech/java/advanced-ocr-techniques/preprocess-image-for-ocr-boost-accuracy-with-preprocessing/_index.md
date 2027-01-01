@@ -5,7 +5,6 @@ date: 2026-05-31
 description: Předzpracujte obrázek pro OCR, abyste dramaticky zlepšili přesnost OCR
   pomocí předzpracování s Aspose OCR Java. Postupujte podle kompletního návodu krok
   za krokem.
-draft: false
 keywords:
 - preprocess image for OCR
 - improve OCR accuracy with preprocessing

@@ -5,7 +5,6 @@ date: 2026-03-18
 description: Cara OCR PDF di C# – pelajari cara mengonversi PDF yang dipindai, membuat
   PDF yang dapat dicari, menambahkan watermark PDF, dan mengekstrak teks dari PDF
   dengan alur kerja OcrEngine yang sederhana.
-draft: false
 keywords:
 - how to ocr pdf
 - convert scanned pdf

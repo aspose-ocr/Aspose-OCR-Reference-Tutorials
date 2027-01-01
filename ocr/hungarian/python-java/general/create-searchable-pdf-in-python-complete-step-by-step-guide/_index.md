@@ -5,7 +5,6 @@ date: 2026-06-19
 description: Készíts kereshető PDF-et egy képből Python OCR segítségével. Tanuld meg,
   hogyan konvertálj OCR-t PDF-be, hogyan nyerj ki szöveget a képből, és hogyan végezz
   gyors OCR-t a képen.
-draft: false
 keywords:
 - create searchable pdf
 - convert ocr to pdf

@@ -5,7 +5,6 @@ date: 2026-01-02
 description: Καταγράψτε τα μοντέλα μηχανικής μάθησης στην Python – μάθετε πώς να ελέγχετε
   τα διαθέσιμα μοντέλα, να προβάλλετε τα μοντέλα AI τοπικά και να καταγράψετε μοντέλα
   με την Python χρησιμοποιώντας το ai_engine_module.
-draft: false
 keywords:
 - list machine learning models
 - check available models

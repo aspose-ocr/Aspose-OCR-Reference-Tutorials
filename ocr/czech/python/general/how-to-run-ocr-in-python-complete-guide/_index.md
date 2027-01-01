@@ -4,7 +4,6 @@ category: general
 date: 2026-06-19
 description: Jak provádět OCR krok za krokem a zlepšit přesnost OCR pomocí technik
   pro prostý text. Naučte se rychlý pracovní postup pro spolehlivé získávání textu.
-draft: false
 keywords:
 - how to run OCR
 - improve OCR accuracy

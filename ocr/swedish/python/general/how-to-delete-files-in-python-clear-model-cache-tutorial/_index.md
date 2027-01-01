@@ -5,7 +5,6 @@ date: 2026-02-22
 description: hur man tar bort filer i Python och snabbt rensar modellcache. Lär dig
   lista katalogfiler i Python, filtrera filer efter filändelse och ta bort filer i
   Python på ett säkert sätt.
-draft: false
 keywords:
 - how to delete files
 - clear model cache

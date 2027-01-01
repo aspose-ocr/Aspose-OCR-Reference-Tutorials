@@ -5,7 +5,6 @@ date: 2026-06-25
 description: Python'da toplu OCR işleme artık çok kolay. Görüntü toplularından metin
   çıkarmayı ve paralel iş parçacıklarıyla toplu görüntü metin çıkarımını nasıl ustalaştıracağınızı
   öğrenin.
-draft: false
 keywords:
 - batch OCR processing
 - extract text from image batch

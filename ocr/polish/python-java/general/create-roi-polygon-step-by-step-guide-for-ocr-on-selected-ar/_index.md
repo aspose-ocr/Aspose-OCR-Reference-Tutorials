@@ -5,7 +5,6 @@ date: 2026-03-26
 description: Utwórz wielokąt ROI, aby uruchomić OCR na wybranym obszarze. Dowiedz
   się, jak definiować wiele regionów, rejestrować je i wyodrębniać tekst za pomocą
   silnika OCR w Pythonie.
-draft: false
 keywords:
 - create roi polygon
 - ocr on selected area

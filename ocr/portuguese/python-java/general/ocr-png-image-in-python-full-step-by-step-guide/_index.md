@@ -4,7 +4,6 @@ category: general
 date: 2026-06-06
 description: OCR de imagem PNG com Python – aprenda como extrair texto de uma imagem,
   execute um exemplo de OCR em Python e até leia texto em grego antigo facilmente.
-draft: false
 keywords:
 - ocr png image
 - extract text from image

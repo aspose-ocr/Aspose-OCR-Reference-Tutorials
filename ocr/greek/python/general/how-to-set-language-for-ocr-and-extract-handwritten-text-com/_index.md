@@ -4,7 +4,6 @@ category: general
 date: 2026-03-26
 description: Πώς να ορίσετε τη γλώσσα σε μια μηχανή OCR και να εξάγετε χειρόγραφο
   κείμενο από εικόνες – βήμα‑βήμα οδηγός για τη μετατροπή εικόνας σε κείμενο.
-draft: false
 keywords:
 - how to set language
 - extract handwritten text

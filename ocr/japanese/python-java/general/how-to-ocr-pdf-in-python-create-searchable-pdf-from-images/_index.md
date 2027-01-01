@@ -4,7 +4,6 @@ category: general
 date: 2026-06-06
 description: Python を使って PDF を OCR し、画像から検索可能な PDF ファイルを作成する方法。数分で検索可能なテキストを追加し、画像を
   PDF/A に変換する方法を学びましょう。
-draft: false
 keywords:
 - how to ocr pdf
 - create searchable pdf

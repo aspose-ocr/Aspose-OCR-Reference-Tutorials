@@ -5,7 +5,6 @@ date: 2026-06-22
 description: Hogyan változtassuk meg gyorsan az OCR motorok nyelvét. Tanulja meg,
   hogyan állítsa be az arab (ar) OCR nyelvet egyszerű kóddal, és kerülje el a gyakori
   hibákat.
-draft: false
 keywords:
 - how to change language
 - ocr language arabic

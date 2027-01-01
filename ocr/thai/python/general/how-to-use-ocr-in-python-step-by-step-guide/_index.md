@@ -4,7 +4,6 @@ category: general
 date: 2026-08-12
 description: วิธีใช้ OCR ใน Python เพื่อจดจำข้อความจากภาพ, ดึงข้อความ, แปลงภาพเป็นข้อความ,
   และทำความสะอาดข้อความ OCR ด้วยการประมวลผลหลังจากด้วย AI
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

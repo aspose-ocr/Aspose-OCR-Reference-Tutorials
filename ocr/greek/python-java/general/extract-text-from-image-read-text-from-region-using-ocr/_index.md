@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Εξαγωγή κειμένου από εικόνα χρησιμοποιώντας Python OCR. Μάθετε πώς να
   φορτώνετε εικόνα για OCR, να διαβάζετε κείμενο από περιοχή και να εξάγετε κείμενο
   από τιμολόγιο με λίγες γραμμές κώδικα.
-draft: false
 keywords:
 - extract text from image
 - read text from region

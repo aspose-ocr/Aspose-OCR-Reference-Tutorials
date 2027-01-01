@@ -5,7 +5,6 @@ date: 2026-06-19
 description: Tanulja meg, hogyan használja az OCR-t Java-ban az Aspose-szal. Ez a
   lépésről‑lépésre útmutató lefedi az automatikus képek kiegyenesítését, az automatikus
   nyelvfelismerést, és a szöveg könnyű kinyerését a képből.
-draft: false
 keywords:
 - how to use OCR
 - auto language detection

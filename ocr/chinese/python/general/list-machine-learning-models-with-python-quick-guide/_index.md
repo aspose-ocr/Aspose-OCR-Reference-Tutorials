@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-01-02
 description: 在Python中列出机器学习模型——学习如何检查可用模型、本地查看AI模型，以及使用 ai_engine_module 在Python中列出模型。
-draft: false
 keywords:
 - list machine learning models
 - check available models

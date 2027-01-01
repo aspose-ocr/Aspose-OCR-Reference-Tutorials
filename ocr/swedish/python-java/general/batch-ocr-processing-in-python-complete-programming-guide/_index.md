@@ -4,7 +4,6 @@ category: general
 date: 2026-06-25
 description: Batch‑OCR‑behandling i Python gjort enkelt. Lär dig hur du extraherar
   text från en bildbatch och bemästra batchutdragning av bildtext med parallella trådar.
-draft: false
 keywords:
 - batch OCR processing
 - extract text from image batch

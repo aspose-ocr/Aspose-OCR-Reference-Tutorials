@@ -4,7 +4,6 @@ category: general
 date: 2026-06-06
 description: Python OCR का उपयोग करके इमेज़ PDF से टेक्स्ट निकालें। असिंक्रोनस बैच
   पहचान के साथ स्कैन किए गए दस्तावेज़ों को तेज़ी से टेक्स्ट में बदलना सीखें।
-draft: false
 keywords:
 - extract text from images pdf
 - convert scanned documents to text

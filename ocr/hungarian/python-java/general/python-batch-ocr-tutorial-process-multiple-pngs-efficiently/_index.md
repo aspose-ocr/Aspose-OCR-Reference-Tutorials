@@ -5,7 +5,6 @@ date: 2026-06-22
 description: Python kötegelt OCR útmutató, amely megmutatja, hogyan futtathatunk több
   szálú OCR-t egy PNG képeket tartalmazó mappán a Tesseract és a pathlib használatával.
   Tanulj meg gyors kötegelt képoszlopolvasást Pythonban.
-draft: false
 keywords:
 - python batch ocr tutorial
 - multithreaded OCR in Python

@@ -4,7 +4,6 @@ category: general
 date: 2026-03-18
 description: قم بإصلاح أخطاء OCR في بايثون بسرعة. تعلّم كيفية تنظيف OCR، وكيفية تنظيف
   نص OCR، واستبدال الصفر بـ O، وتطبيق معالجة ما بعد OCR باستخدام بايثون.
-draft: false
 keywords:
 - fix OCR errors
 - how to clean OCR

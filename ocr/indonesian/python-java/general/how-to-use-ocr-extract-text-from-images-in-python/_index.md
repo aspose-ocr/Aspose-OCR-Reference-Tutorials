@@ -4,7 +4,6 @@ category: general
 date: 2026-03-18
 description: Cara menggunakan OCR untuk mengekstrak teks dari gambar – panduan cepat
   untuk mengenali teks dari file PNG dan memuat gambar untuk OCR.
-draft: false
 keywords:
 - how to use OCR
 - extract text from image

@@ -4,7 +4,6 @@ category: general
 date: 2026-05-31
 description: Tìm hiểu cách sử dụng vùng quan tâm OCR để tải hình ảnh cho OCR và trích
   xuất văn bản từ hình chữ nhật, hoàn hảo cho việc nhận dạng số tiền trên hóa đơn.
-draft: false
 keywords:
 - ocr region of interest
 - extract text from rectangle

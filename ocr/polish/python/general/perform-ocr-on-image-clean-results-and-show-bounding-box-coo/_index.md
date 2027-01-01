@@ -5,7 +5,6 @@ date: 2026-03-28
 description: Wykonaj OCR na obrazie i uzyskaj czysty tekst z współrzędnymi prostokątów
   ograniczających. Dowiedz się, jak wyodrębnić OCR, oczyścić OCR i wyświetlić wyniki
   krok po kroku.
-draft: false
 keywords:
 - perform OCR on image
 - how to extract OCR

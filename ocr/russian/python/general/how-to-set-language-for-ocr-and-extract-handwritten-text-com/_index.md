@@ -4,7 +4,6 @@ category: general
 date: 2026-03-26
 description: Как установить язык в OCR‑движке и извлечь рукописный текст из изображений
   — пошаговое руководство по преобразованию изображения в текст.
-draft: false
 keywords:
 - how to set language
 - extract handwritten text

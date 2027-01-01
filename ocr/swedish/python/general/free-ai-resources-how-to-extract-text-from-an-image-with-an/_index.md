@@ -5,7 +5,6 @@ date: 2026-06-19
 description: Gratis AI-resurser guidar dig genom att extrahera text från en bild med
   hjälp av en OCR-motor i Python‑kod. Lär dig att ladda bild‑OCR, efterbehandla och
   rensa OCR.
-draft: false
 keywords:
 - free ai resources
 - extract text image

@@ -5,7 +5,6 @@ date: 2026-06-06
 description: Rozpoznawaj tekst z obrazu przy użyciu silnika OCR w Pythonie. Dowiedz
   się, jak skonfigurować silnik OCR w Pythonie i wyodrębnić tekst z obrazu przy użyciu
   przetwarzania w chmurze w kilka minut.
-draft: false
 keywords:
 - recognize text from image
 - extract text from image

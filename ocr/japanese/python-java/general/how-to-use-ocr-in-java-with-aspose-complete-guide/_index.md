@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-19
 description: Aspose を使って Java で OCR を利用する方法を学びましょう。このステップバイステップガイドでは、画像の自動デスキュー、言語の自動検出、テキスト抽出を簡単に行う方法をカバーしています。
-draft: false
 keywords:
 - how to use OCR
 - auto language detection

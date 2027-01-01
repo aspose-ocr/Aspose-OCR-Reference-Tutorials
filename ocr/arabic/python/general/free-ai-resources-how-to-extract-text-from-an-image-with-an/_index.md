@@ -5,7 +5,6 @@ date: 2026-06-19
 description: الموارد المجانية للذكاء الاصطناعي ترشدك لاستخراج النص من صورة باستخدام
   كود بايثون لمحرك OCR. تعلم كيفية تحميل صورة OCR، ومعالجة ما بعد الاستخراج، وتنظيف
   النتائج.
-draft: false
 keywords:
 - free ai resources
 - extract text image

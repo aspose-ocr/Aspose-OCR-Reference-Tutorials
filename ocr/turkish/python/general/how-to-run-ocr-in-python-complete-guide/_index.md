@@ -4,7 +4,6 @@ category: general
 date: 2026-06-19
 description: OCR'yi adım adım nasıl çalıştırılır ve düz metin OCR teknikleriyle OCR
   doğruluğunu nasıl artırılır. Güvenilir metin çıkarımı için hızlı bir iş akışı öğrenin.
-draft: false
 keywords:
 - how to run OCR
 - improve OCR accuracy

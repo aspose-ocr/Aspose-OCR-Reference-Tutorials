@@ -4,7 +4,6 @@ category: general
 date: 2026-01-02
 description: Extract table from document using Python. Learn how to read tables from
   pdf and iterate table rows with a clean, reusable solution.
-draft: false
 keywords:
 - extract table from document
 - how to read tables from pdf

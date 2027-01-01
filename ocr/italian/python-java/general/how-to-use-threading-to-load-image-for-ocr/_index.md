@@ -5,7 +5,6 @@ date: 2026-04-26
 description: Come utilizzare i thread per caricare immagini per OCR in Python. Impara
   l'elaborazione OCR asincrona con callback, thread in background e caricamento delle
   immagini in pochi semplici passaggi.
-draft: false
 keywords:
 - how to use threading
 - load image for OCR

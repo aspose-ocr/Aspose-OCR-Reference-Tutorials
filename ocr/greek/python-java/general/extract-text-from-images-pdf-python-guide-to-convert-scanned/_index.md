@@ -4,7 +4,6 @@ category: general
 date: 2026-06-06
 description: Εξάγετε κείμενο από εικόνες PDF χρησιμοποιώντας Python OCR. Μάθετε πώς
   να μετατρέπετε σαρωμένα έγγραφα σε κείμενο γρήγορα με ασύγχρονη ομαδική αναγνώριση.
-draft: false
 keywords:
 - extract text from images pdf
 - convert scanned documents to text

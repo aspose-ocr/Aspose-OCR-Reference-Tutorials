@@ -4,7 +4,6 @@ category: general
 date: 2026-06-19
 description: تعلم كيفية استخدام OCR في جافا مع Aspose. يغطي هذا الدليل خطوة بخطوة
   تصحيح الميل التلقائي للصور، واكتشاف اللغة تلقائيًا، واستخراج النص من الصورة بسهولة.
-draft: false
 keywords:
 - how to use OCR
 - auto language detection

@@ -4,7 +4,6 @@ category: general
 date: 2026-08-12
 description: Python에서 OCR을 사용해 이미지의 텍스트를 인식하고, 텍스트를 추출하며, 이미지를 텍스트로 변환하고, AI 후처리로
   OCR 텍스트를 정리하는 방법.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

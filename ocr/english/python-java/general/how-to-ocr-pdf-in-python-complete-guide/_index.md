@@ -4,7 +4,6 @@ category: general
 date: 2026-06-16
 description: How to OCR PDF using Python in minutes – learn to extract text from PDF,
   run OCR on PDF, and convert scanned PDF text efficiently.
-draft: false
 keywords:
 - how to OCR PDF
 - extract text from PDF

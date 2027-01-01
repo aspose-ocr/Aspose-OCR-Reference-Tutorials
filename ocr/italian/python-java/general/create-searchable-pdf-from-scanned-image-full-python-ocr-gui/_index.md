@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Crea PDF ricercabili con Python. Scopri come fare OCR su un PNG scansionato,
   convertire un PDF di immagini scansionate e ottenere un PDF ricercabile in pochi
   minuti.
-draft: false
 keywords:
 - create searchable pdf
 - convert scanned image pdf

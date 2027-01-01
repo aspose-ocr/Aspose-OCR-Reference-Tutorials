@@ -5,7 +5,6 @@ date: 2026-02-22
 description: cómo eliminar archivos en Python y borrar la caché del modelo rápidamente.
   aprende a listar archivos de un directorio en Python, filtrar archivos por extensión
   y eliminar archivos en Python de forma segura.
-draft: false
 keywords:
 - how to delete files
 - clear model cache

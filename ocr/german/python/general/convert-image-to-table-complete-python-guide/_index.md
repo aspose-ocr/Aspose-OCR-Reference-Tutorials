@@ -5,7 +5,6 @@ date: 2026-03-26
 description: Bild in Tabelle umwandeln mit Python unter Verwendung von OCR und KI.
   Lernen Sie, wie Sie Tabellen aus Bildern extrahieren, die OCR‑Genauigkeit verbessern
   und schnell strukturierte Ergebnisse erhalten.
-draft: false
 keywords:
 - convert image to table
 - extract table from image

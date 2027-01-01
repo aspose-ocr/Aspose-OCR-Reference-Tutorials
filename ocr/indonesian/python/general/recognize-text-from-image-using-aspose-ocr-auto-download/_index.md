@@ -4,7 +4,6 @@ category: general
 date: 2026-07-21
 description: Mengenali teks dari gambar dengan Aspose OCR dan pelajari cara mengunduh
   otomatis model AI untuk peningkatan OCR yang mulus.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

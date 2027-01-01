@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Extrahujte text z obrázku pomocí Python OCR. Naučte se, jak načíst obrázek
   pro OCR, přečíst text z oblasti a extrahovat text z faktury pomocí několika řádků
   kódu.
-draft: false
 keywords:
 - extract text from image
 - read text from region

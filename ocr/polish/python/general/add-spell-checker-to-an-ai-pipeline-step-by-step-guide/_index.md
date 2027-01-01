@@ -4,7 +4,6 @@ category: general
 date: 2026-08-12
 description: Dodaj sprawdzacz pisowni do swojego potoku AI i dowiedz się, jak ustawić
   postprocesor, dodać postprocessing oraz zastosować sprawdzanie pisowni w Pythonie.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

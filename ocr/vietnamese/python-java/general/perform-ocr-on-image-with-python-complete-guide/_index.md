@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Thực hiện OCR trên hình ảnh trong Python một cách nhanh chóng. Tìm hiểu
   cách tải hình ảnh cho OCR, trích xuất văn bản từ mẫu quét và sử dụng OCR để nhận
   dạng hình ảnh trong Python.
-draft: false
 keywords:
 - perform OCR on image
 - load image for OCR

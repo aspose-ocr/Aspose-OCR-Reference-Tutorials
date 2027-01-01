@@ -4,7 +4,6 @@ category: general
 date: 2026-06-22
 description: Python का उपयोग करके छवियों से बाउंडिंग बॉक्स निर्देशांक प्राप्त करें।
   Aspose OCR और JSON पार्सिंग के साथ इमेज से टेक्स्ट निकालना मिनटों में सीखें।
-draft: false
 keywords:
 - get bounding box coordinates
 - extract text from image python

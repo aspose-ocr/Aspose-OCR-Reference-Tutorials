@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-05-31
 description: 了解如何使用 OCR 感兴趣区域加载图像进行 OCR，并从矩形中提取文本，完美适用于识别发票上的金额。
-draft: false
 keywords:
 - ocr region of interest
 - extract text from rectangle

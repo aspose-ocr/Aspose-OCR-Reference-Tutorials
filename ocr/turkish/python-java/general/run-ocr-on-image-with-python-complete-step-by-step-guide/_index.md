@@ -5,7 +5,6 @@ date: 2026-06-06
 description: Python kullanarak görüntüde OCR çalıştırın ve güven puanlarını görün.
   Düşük güvenilirliğe sahip kelimeleri nasıl filtreleyeceğinizi, eşik değerlerini
   nasıl ayarlayacağınızı ve uç durumları nasıl ele alacağınızı öğrenin.
-draft: false
 keywords:
 - run OCR on image
 - Python OCR tutorial

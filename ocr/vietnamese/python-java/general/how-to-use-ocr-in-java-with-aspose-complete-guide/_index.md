@@ -5,7 +5,6 @@ date: 2026-06-19
 description: Học cách sử dụng OCR trong Java với Aspose. Hướng dẫn từng bước này bao
   gồm tự động chỉnh nghiêng ảnh, tự động phát hiện ngôn ngữ và dễ dàng trích xuất
   văn bản từ hình ảnh.
-draft: false
 keywords:
 - how to use OCR
 - auto language detection

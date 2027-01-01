@@ -5,7 +5,6 @@ date: 2026-03-18
 description: Apprenez à reconnaître le texte à partir d’une image et à extraire le
   texte d’un JPEG avec Aspose OCR. Guide étape par étape pour améliorer la précision
   de l’OCR et charger une image pour l’OCR.
-draft: false
 keywords:
 - recognize text from image
 - extract text from jpeg

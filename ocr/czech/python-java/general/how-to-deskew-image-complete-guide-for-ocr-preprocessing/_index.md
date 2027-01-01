@@ -4,7 +4,6 @@ category: general
 date: 2026-07-05
 description: Jak rychle vyrovnat sklon obrázku. Naučte se předzpracovat obrázek pro
   OCR, opravit rotaci obrázku a převést sken na text pomocí Pythonu.
-draft: false
 keywords:
 - how to deskew image
 - preprocess image for ocr

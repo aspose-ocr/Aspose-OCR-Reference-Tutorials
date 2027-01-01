@@ -4,7 +4,6 @@ category: general
 date: 2026-06-25
 description: Wyodrębnij tekst z obrazu przy użyciu OCR w Javie z Aspose OCR. Dowiedz
   się, jak szybko i niezawodnie przekształcić obraz w tekst przeszukiwalny.
-draft: false
 keywords:
 - extract text from image using OCR
 - convert image to searchable text

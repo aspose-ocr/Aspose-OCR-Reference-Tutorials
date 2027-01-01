@@ -4,7 +4,6 @@ category: general
 date: 2026-07-05
 description: Wie man ein Bild schnell entneigt. Lernen Sie, das Bild für OCR vorzubereiten,
   die Bildrotation zu korrigieren und den Scan mit Python in Text umzuwandeln.
-draft: false
 keywords:
 - how to deskew image
 - preprocess image for ocr

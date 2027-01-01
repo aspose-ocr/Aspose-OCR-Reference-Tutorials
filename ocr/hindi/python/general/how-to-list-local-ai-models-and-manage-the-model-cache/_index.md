@@ -4,7 +4,6 @@ category: general
 date: 2026-12-03
 description: स्थानीय AI मॉडल्स को सूचीबद्ध करना, मॉडल स्टोरेज पथ प्राप्त करना, और
   यह सत्यापित करना कि AI इंजन प्रारंभ किया गया है, कुछ सरल चरणों में सीखें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-01-09
 description: c# ocr öğreticisi, görüntüden metin tanıma ve Aspose.OCR filtreleriyle
   OCR için görüntüyü ön işleme adım adım rehber.
-draft: false
 keywords:
 - c# ocr tutorial
 - recognize text from image

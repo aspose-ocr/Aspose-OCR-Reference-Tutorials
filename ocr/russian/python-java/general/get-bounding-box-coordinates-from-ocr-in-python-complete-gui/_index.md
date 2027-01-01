@@ -5,7 +5,6 @@ date: 2026-06-22
 description: Получайте координаты ограничивающего прямоугольника из изображений с
   помощью Python. Узнайте, как извлекать текст из изображения на Python с помощью
   Aspose OCR и парсинга JSON за считанные минуты.
-draft: false
 keywords:
 - get bounding box coordinates
 - extract text from image python

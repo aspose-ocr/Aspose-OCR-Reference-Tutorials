@@ -5,7 +5,6 @@ date: 2026-03-18
 description: Leer hoe je tekst uit een afbeelding herkent en tekst uit een jpeg extraheert
   met Aspose OCR. Stapsgewijze gids om de OCR‑nauwkeurigheid te verbeteren en een
   afbeelding te laden voor OCR.
-draft: false
 keywords:
 - recognize text from image
 - extract text from jpeg

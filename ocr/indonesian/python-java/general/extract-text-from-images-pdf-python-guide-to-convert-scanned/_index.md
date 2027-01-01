@@ -4,7 +4,6 @@ category: general
 date: 2026-06-06
 description: Ekstrak teks dari gambar PDF menggunakan OCR Python. Pelajari cara mengonversi
   dokumen yang dipindai menjadi teks dengan cepat menggunakan pengenalan batch asynchronous.
-draft: false
 keywords:
 - extract text from images pdf
 - convert scanned documents to text

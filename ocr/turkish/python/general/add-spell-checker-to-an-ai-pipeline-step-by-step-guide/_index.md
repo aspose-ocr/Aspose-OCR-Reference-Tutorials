@@ -5,7 +5,6 @@ date: 2026-08-12
 description: Yapay zeka hattınıza imla denetleyicisi ekleyin ve post işleyiciyi nasıl
   ayarlayacağınızı, post işleme eklemeyi ve Python’da imla denetimini nasıl uygulayacağınızı
   öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-07-15
 description: Cara meningkatkan hasil OCR dengan cepat. Pelajari cara mengekstrak teks
   dari gambar, memperbaiki kesalahan OCR, dan meningkatkan akurasi OCR dengan post‑processor
   Python sederhana.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

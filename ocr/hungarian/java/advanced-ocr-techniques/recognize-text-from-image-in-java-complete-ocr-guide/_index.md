@@ -5,7 +5,6 @@ date: 2026-08-12
 description: Ismerje fel a szöveget a képről Java OCR motorral. Tanulja meg, hogyan
   lehet szöveget kinyerni a képből, javítani az OCR pontosságát, és előfeldolgozni
   a képet OCR-hez PNG fájlok esetén.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

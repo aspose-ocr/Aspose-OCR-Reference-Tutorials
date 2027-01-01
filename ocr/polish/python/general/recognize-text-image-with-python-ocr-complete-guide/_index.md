@@ -4,7 +4,6 @@ category: general
 date: 2026-06-28
 description: Dowiedz się, jak rozpoznawać tekst na obrazach przy użyciu OCR w Pythonie,
   wyodrębniać pliki PNG z tekstem i drukować rozpoznany tekst z solidną obsługą błędów.
-draft: false
 keywords:
 - recognize text image
 - extract text png

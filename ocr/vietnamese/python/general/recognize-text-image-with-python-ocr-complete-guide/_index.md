@@ -4,7 +4,6 @@ category: general
 date: 2026-06-28
 description: Học cách nhận dạng hình ảnh văn bản bằng OCR Python, trích xuất các tệp
   PNG chứa văn bản và in ra văn bản đã nhận dạng với xử lý lỗi mạnh mẽ.
-draft: false
 keywords:
 - recognize text image
 - extract text png

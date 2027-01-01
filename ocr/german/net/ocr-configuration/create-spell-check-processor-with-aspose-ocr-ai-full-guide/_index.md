@@ -5,7 +5,6 @@ date: 2026-07-24
 description: Erstellen Sie einen Rechtschreibprüfungsprozessor mit Aspose OCR KI.
   Lernen Sie, das Modell zu konfigurieren, den Nachbearbeiter auszuführen und den
   korrigierten Text in wenigen Minuten abzurufen.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

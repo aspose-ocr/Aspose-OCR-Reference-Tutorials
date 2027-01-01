@@ -5,7 +5,6 @@ date: 2026-05-31
 description: Tingkatkan akurasi OCR dengan Python melalui pra‑pemrosesan gambar untuk
   OCR. Pelajari cara mengekstrak teks dari file gambar, mengenali teks dari PNG, dan
   meningkatkan hasil.
-draft: false
 keywords:
 - improve OCR accuracy
 - preprocess image for OCR

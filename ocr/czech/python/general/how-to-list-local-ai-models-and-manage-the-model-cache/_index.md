@@ -4,7 +4,6 @@ category: general
 date: 2026-12-03
 description: Naučte se, jak vypsat místní AI modely, získat cestu k úložišti modelu
   a ověřit, že je AI engine inicializován, během několika jednoduchých kroků.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

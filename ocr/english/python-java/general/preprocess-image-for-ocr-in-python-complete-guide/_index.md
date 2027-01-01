@@ -4,7 +4,6 @@ category: general
 date: 2026-06-25
 description: Preprocess image for OCR and recognize text from scanned document using
   Python. Step‑by‑step tutorial with full code.
-draft: false
 keywords:
 - preprocess image for OCR
 - recognize text from scanned document

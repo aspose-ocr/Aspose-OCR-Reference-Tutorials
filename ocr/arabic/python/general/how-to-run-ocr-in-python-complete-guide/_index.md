@@ -4,7 +4,6 @@ category: general
 date: 2026-06-19
 description: كيفية تنفيذ OCR خطوة بخطوة وتحسين دقة OCR باستخدام تقنيات OCR للنص العادي.
   تعلّم سير عمل سريع لاستخراج النص بشكل موثوق.
-draft: false
 keywords:
 - how to run OCR
 - improve OCR accuracy

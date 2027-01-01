@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-03-18
 description: 如何使用 OCR 从图像中提取文本——快速指南，教你识别 PNG 文件中的文字并加载图像进行 OCR。
-draft: false
 keywords:
 - how to use OCR
 - extract text from image

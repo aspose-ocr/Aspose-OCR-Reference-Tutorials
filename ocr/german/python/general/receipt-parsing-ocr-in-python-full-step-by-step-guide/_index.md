@@ -4,7 +4,6 @@ category: general
 date: 2026-06-28
 description: Beleg‑Parsing‑OCR in Python leicht gemacht – lernen Sie, wie Sie Belegdaten
   extrahieren, Bild‑OCR laden und ein komplettes Python‑OCR‑Beispiel sehen.
-draft: false
 keywords:
 - receipt parsing OCR
 - how to extract receipt

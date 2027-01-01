@@ -4,7 +4,6 @@ category: general
 date: 2026-06-19
 description: Hoe OCR stap voor stap uit te voeren en de OCR‑nauwkeurigheid te verbeteren
   met eenvoudige tekst‑OCR‑technieken. Leer een snelle workflow voor betrouwbare tekste­xtractie.
-draft: false
 keywords:
 - how to run OCR
 - improve OCR accuracy

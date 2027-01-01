@@ -5,7 +5,6 @@ date: 2026-06-25
 description: Processamento em lote de OCR em Python facilitado. Aprenda como extrair
   texto de um lote de imagens e domine a extração de texto de lotes de imagens com
   threads paralelas.
-draft: false
 keywords:
 - batch OCR processing
 - extract text from image batch

@@ -5,7 +5,6 @@ date: 2026-06-06
 description: دورة تعليمية في Python للتعرف الضوئي على الأحرف توضح كيفية التعرف على
   نص الصورة، وإجراء OCR عالي الدقة واستخراج النص الإسباني باستخدام OCR المعجل بوحدة
   معالجة الرسومات.
-draft: false
 keywords:
 - python ocr tutorial
 - recognize image text

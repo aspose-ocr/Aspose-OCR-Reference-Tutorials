@@ -5,7 +5,6 @@ date: 2026-06-16
 description: JSON'u Python'da hızlıca güzel bir şekilde yazdırın ve JSON'u sözlüğe
   (dict) dönüştürmeyi ya da veri manipülasyonu için JSON dizesini Python'da yüklemeyi
   öğrenin. Adım adım öğretici.
-draft: false
 keywords:
 - pretty print json python
 - convert json to dict

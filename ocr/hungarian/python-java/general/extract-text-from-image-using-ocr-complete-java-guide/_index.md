@@ -4,7 +4,6 @@ category: general
 date: 2026-06-25
 description: Képről szöveg kinyerése OCR-rel Java-ban az Aspose OCR segítségével.
   Tanulja meg, hogyan lehet a képet gyorsan és megbízhatóan kereshető szöveggé konvertálni.
-draft: false
 keywords:
 - extract text from image using OCR
 - convert image to searchable text

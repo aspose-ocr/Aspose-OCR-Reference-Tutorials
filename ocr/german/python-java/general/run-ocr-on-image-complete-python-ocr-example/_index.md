@@ -5,7 +5,6 @@ date: 2026-03-18
 description: Führen Sie OCR schnell auf einem Bild mit Python aus. Lernen Sie, wie
   Sie Text aus PNG erkennen, ein Bild für OCR laden und Wörter aus dem Bild extrahieren
   – in einer Schritt‑für‑Schritt‑Anleitung.
-draft: false
 keywords:
 - run OCR on image
 - recognize text from png

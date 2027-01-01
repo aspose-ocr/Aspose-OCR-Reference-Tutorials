@@ -5,7 +5,6 @@ date: 2026-06-06
 description: Python OCR motoru kullanarak görüntüden metin tanıyın. OCR motorunu Python’da
   nasıl yapılandıracağınızı ve bulut işleme ile dakikalar içinde görüntüden metin
   nasıl çıkaracağınızı öğrenin.
-draft: false
 keywords:
 - recognize text from image
 - extract text from image

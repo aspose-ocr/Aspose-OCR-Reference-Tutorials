@@ -5,7 +5,6 @@ date: 2026-03-18
 description: Jalankan OCR pada gambar dengan cepat menggunakan Python. Pelajari cara
   mengenali teks dari PNG, memuat gambar untuk OCR, dan mengekstrak kata‑kata dari
   gambar dalam panduan langkah demi langkah.
-draft: false
 keywords:
 - run OCR on image
 - recognize text from png

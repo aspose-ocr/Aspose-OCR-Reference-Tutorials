@@ -5,7 +5,6 @@ date: 2026-06-28
 description: Python kullanarak toplu OCR nasıl yapılır. Birden fazla resmi OCR'lamayı,
   PNG'den metin çıkarmayı ve tam bir Python OCR öğreticisiyle görüntüyü metne dönüştürmeyi
   öğrenin.
-draft: false
 keywords:
 - how to batch OCR
 - ocr multiple images

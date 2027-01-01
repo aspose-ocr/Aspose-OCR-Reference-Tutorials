@@ -5,7 +5,6 @@ date: 2026-08-12
 description: Cara menggunakan OCR di Python untuk mengenali teks dari gambar, mengekstrak
   teks, mengonversi gambar menjadi teks, dan membersihkan teks OCR dengan pemrosesan
   pasca‑AI.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

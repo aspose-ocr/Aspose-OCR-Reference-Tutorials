@@ -5,7 +5,6 @@ date: 2026-07-21
 description: Erkennen Sie Text aus Bildern mit Aspose OCR und erfahren Sie, wie Sie
   das KI‑Modell automatisch herunterladen können, um eine nahtlose OCR‑Verbesserung
   zu erzielen.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

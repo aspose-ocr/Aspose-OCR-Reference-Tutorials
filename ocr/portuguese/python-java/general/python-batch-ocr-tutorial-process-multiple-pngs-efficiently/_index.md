@@ -5,7 +5,6 @@ date: 2026-06-22
 description: Tutorial de OCR em lote com Python mostrando como executar OCR multithread
   em uma pasta de imagens PNG usando Tesseract e pathlib. Aprenda OCR rápido em lote
   de imagens em Python.
-draft: false
 keywords:
 - python batch ocr tutorial
 - multithreaded OCR in Python

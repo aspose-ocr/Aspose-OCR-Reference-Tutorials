@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-03-28
 description: 对图像执行 OCR 并获取带有边界框坐标的干净文本。学习如何提取 OCR、清理 OCR，并一步步显示结果。
-draft: false
 keywords:
 - perform OCR on image
 - how to extract OCR

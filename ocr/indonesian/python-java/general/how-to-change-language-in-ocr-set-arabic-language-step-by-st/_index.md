@@ -4,7 +4,6 @@ category: general
 date: 2026-06-22
 description: Cara mengubah bahasa di mesin OCR dengan cepat. Pelajari cara mengatur
   bahasa OCR Arab (ar) menggunakan kode sederhana dan hindari jebakan umum.
-draft: false
 keywords:
 - how to change language
 - ocr language arabic

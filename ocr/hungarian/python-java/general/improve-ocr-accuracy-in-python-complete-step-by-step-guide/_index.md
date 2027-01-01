@@ -5,7 +5,6 @@ date: 2026-05-31
 description: Javítsd az OCR pontosságát Python segítségével a képek előfeldolgozásával.
   Tanuld meg, hogyan lehet szöveget kinyerni képfájlokból, PNG-ből felismerni, és
   fokozni az eredményeket.
-draft: false
 keywords:
 - improve OCR accuracy
 - preprocess image for OCR

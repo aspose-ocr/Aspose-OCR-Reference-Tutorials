@@ -4,7 +4,6 @@ category: general
 date: 2026-06-25
 description: シンプルでライセンスフリーのエンジンを使用し、テキストPNGファイルの抽出、テキスト画像の読み取り、画像テキストの認識方法を示すPython
   OCRチュートリアル。
-draft: false
 keywords:
 - python ocr tutorial
 - extract text png

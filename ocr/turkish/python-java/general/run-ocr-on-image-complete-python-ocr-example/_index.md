@@ -4,7 +4,6 @@ category: general
 date: 2026-03-18
 description: Python ile görüntüde OCR'yi hızlıca çalıştırın. PNG'den metin tanımayı,
   OCR için görüntüyü yüklemeyi ve görüntüden kelimeleri çıkarmayı adım adım öğrenin.
-draft: false
 keywords:
 - run OCR on image
 - recognize text from png

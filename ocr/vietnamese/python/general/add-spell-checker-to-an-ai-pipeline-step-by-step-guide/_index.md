@@ -4,7 +4,6 @@ category: general
 date: 2026-08-12
 description: Thêm bộ kiểm tra chính tả vào quy trình AI của bạn và học cách thiết
   lập bộ xử lý hậu kỳ, thêm xử lý hậu kỳ và áp dụng kiểm tra chính tả trong Python.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

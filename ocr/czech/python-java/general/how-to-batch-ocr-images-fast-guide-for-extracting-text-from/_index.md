@@ -5,7 +5,6 @@ date: 2026-01-12
 description: Jak rychle provádět dávkové OCR obrázků a extrahovat text z JPEG souborů
   v Pythonu. Naučte se krok za krokem dávkové zpracování s kompletním spustitelným
   příkladem.
-draft: false
 keywords:
 - how to batch OCR images
 - extract text from JPEG files

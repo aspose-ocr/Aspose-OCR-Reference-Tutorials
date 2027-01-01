@@ -5,7 +5,6 @@ date: 2026-12-03
 description: Leer hoe je lokale AI-modellen kunt opsommen, het opslagpad van het model
   kunt ophalen en kunt verifiëren dat de AI-engine is geïnitialiseerd in een paar
   eenvoudige stappen.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

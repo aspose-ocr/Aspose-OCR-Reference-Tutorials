@@ -4,7 +4,6 @@ category: general
 date: 2026-06-25
 description: 'จดจำข้อความจากไฟล์ PNG ด้วย Python: คู่มือขั้นตอนต่อขั้นตอนในการสร้างเครื่องมือ
   OCR ด้วย Python, รัน OCR บนเอกสารเทคนิคและดึงข้อความจากภาพเอกสารเทคนิค.'
-draft: false
 keywords:
 - recognize text from png
 - ocr image to text python

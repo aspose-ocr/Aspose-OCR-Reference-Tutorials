@@ -4,7 +4,6 @@ category: general
 date: 2026-03-18
 description: C#에서 PDF OCR하는 방법 – 스캔된 PDF를 변환하고, 검색 가능한 PDF를 만들며, PDF에 워터마크를 추가하고,
   간단한 OcrEngine 워크플로우로 PDF에서 텍스트를 추출하는 방법을 배워보세요.
-draft: false
 keywords:
 - how to ocr pdf
 - convert scanned pdf

@@ -4,7 +4,6 @@ category: general
 date: 2026-07-05
 description: Cómo enderezar una imagen rápidamente. Aprende a preprocesar la imagen
   para OCR, corregir la rotación de la imagen y convertir el escaneo a texto con Python.
-draft: false
 keywords:
 - how to deskew image
 - preprocess image for ocr

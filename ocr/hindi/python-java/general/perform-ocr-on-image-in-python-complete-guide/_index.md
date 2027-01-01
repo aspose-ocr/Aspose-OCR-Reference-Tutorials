@@ -5,7 +5,6 @@ date: 2026-06-22
 description: Python का उपयोग करके कुछ ही पंक्तियों में छवि पर OCR करें। जानें कि OCR
   के लिए छवि कैसे लोड करें, PNG से टेक्स्ट कैसे पहचानें, और OCR इंजन को प्रभावी ढंग
   से कैसे उपयोग करें।
-draft: false
 keywords:
 - perform OCR on image
 - recognize text from PNG

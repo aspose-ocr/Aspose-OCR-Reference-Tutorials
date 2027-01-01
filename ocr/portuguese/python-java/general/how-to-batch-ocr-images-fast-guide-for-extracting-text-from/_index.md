@@ -5,7 +5,6 @@ date: 2026-01-12
 description: Como fazer OCR em lote de imagens rapidamente e extrair texto de arquivos
   JPEG em Python. Aprenda o processamento em lote passo a passo com um exemplo completo
   e executável.
-draft: false
 keywords:
 - how to batch OCR images
 - extract text from JPEG files

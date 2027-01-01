@@ -4,7 +4,6 @@ category: general
 date: 2026-05-31
 description: Naučte se, jak použít oblast zájmu OCR k načtení obrázku pro OCR a extrahování
   textu z obdélníku, ideální pro rozpoznání částky na faktuře.
-draft: false
 keywords:
 - ocr region of interest
 - extract text from rectangle

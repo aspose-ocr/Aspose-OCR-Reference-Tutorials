@@ -5,7 +5,6 @@ date: 2026-01-09
 description: c# OCR ट्यूटोरियल जो दिखाता है कि कैसे इमेज से टेक्स्ट को पहचानें और
   Aspose.OCR फ़िल्टर का उपयोग करके OCR के लिए इमेज को प्री‑प्रोसेस करें – चरण‑दर‑चरण
   गाइड।
-draft: false
 keywords:
 - c# ocr tutorial
 - recognize text from image

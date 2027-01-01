@@ -5,7 +5,6 @@ date: 2026-01-12
 description: Πώς να εκτελέσετε μαζική OCR εικόνων γρήγορα και να εξάγετε κείμενο από
   αρχεία JPEG σε Python. Μάθετε βήμα‑βήμα τη μαζική επεξεργασία με ένα πλήρες εκτελέσιμο
   παράδειγμα.
-draft: false
 keywords:
 - how to batch OCR images
 - extract text from JPEG files

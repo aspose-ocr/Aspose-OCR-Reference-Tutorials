@@ -5,7 +5,6 @@ date: 2026-05-31
 description: Verbeter de OCR-nauwkeurigheid met Python door afbeeldingen vooraf te
   verwerken voor OCR. Leer hoe je tekst uit afbeeldingsbestanden kunt extraheren,
   tekst uit PNG kunt herkennen en de resultaten kunt verbeteren.
-draft: false
 keywords:
 - improve OCR accuracy
 - preprocess image for OCR

@@ -5,7 +5,6 @@ date: 2026-06-19
 description: Extrahujte text z obrázků v Pythonu pomocí jednoduchého OCR enginu. Naučte
   se, jak převést naskenované obrázky na text, rozpoznávat text z fotografií a efektivně
   vypisovat soubory obrázků v Pythonu.
-draft: false
 keywords:
 - extract text from images
 - convert scanned images to text

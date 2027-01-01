@@ -4,7 +4,6 @@ category: general
 date: 2026-05-31
 description: Improve OCR accuracy with Python by preprocessing images for OCR. Learn
   how to extract text from image files, recognize text from PNG, and boost results.
-draft: false
 keywords:
 - improve OCR accuracy
 - preprocess image for OCR

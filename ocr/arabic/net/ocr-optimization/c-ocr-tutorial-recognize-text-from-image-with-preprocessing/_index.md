@@ -4,7 +4,6 @@ category: general
 date: 2026-01-09
 description: دليل C# OCR يوضح كيفية التعرف على النص من الصورة ومعالجة الصورة مسبقًا
   لـ OCR باستخدام فلاتر Aspose.OCR – دليل خطوة بخطوة.
-draft: false
 keywords:
 - c# ocr tutorial
 - recognize text from image

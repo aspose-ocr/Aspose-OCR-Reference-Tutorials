@@ -4,7 +4,6 @@ category: general
 date: 2026-06-22
 description: 'Python 배치 OCR 튜토리얼: Tesseract와 pathlib을 사용해 PNG 이미지 폴더에서 멀티스레드 OCR을
   실행하는 방법을 보여줍니다. Python으로 빠른 배치 이미지 OCR을 배워보세요.'
-draft: false
 keywords:
 - python batch ocr tutorial
 - multithreaded OCR in Python

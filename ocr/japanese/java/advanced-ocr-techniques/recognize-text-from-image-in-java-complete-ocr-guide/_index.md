@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-08-12
 description: Java OCRエンジンを使用して画像からテキストを認識します。画像からテキストを抽出する方法、OCR精度を向上させる方法、PNGファイルのOCR用に画像を前処理する方法を学びましょう。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

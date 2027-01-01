@@ -4,7 +4,6 @@ category: general
 date: 2026-07-21
 description: herken tekst van een afbeelding met Aspose OCR en leer hoe je automatisch
   een AI‑model kunt downloaden voor naadloze OCR‑verbetering.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

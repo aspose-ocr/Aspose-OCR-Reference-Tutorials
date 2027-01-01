@@ -5,7 +5,6 @@ date: 2026-07-24
 description: Execute OCR em imagem no Java com poucas linhas de código. Aprenda como
   carregar a imagem para OCR, extrair texto da imagem e reconhecer texto de JPG de
   forma eficiente.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

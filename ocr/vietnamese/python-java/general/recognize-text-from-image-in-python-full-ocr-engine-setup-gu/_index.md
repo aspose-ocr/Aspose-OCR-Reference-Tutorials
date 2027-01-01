@@ -5,7 +5,6 @@ date: 2026-06-06
 description: Nhận dạng văn bản từ hình ảnh bằng công cụ OCR Python. Tìm hiểu cách
   cấu hình công cụ OCR Python và trích xuất văn bản từ hình ảnh với xử lý đám mây
   trong vài phút.
-draft: false
 keywords:
 - recognize text from image
 - extract text from image

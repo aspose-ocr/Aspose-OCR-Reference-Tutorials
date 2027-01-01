@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-03-18
 description: 對圖像執行 OCR，從 PNG 中提取文字並產生可搜尋的 PDF。了解如何辨識文字圖像，並在數分鐘內將 PNG 轉換為 PDF。
-draft: false
 keywords:
 - run OCR on image
 - extract text from png

@@ -5,7 +5,6 @@ date: 2026-06-25
 description: Xử lý OCR hàng loạt trong Python trở nên dễ dàng. Học cách trích xuất
   văn bản từ một loạt ảnh và làm chủ việc trích xuất văn bản từ ảnh hàng loạt bằng
   các luồng song song.
-draft: false
 keywords:
 - batch OCR processing
 - extract text from image batch

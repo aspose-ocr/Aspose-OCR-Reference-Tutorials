@@ -4,7 +4,6 @@ category: general
 date: 2026-06-16
 description: اطبع JSON في بايثون بشكل جميل بسرعة وتعلم كيفية تحويل JSON إلى dict أو
   تحميل سلسلة JSON في بايثون للتعامل مع البيانات. دليل خطوة بخطوة.
-draft: false
 keywords:
 - pretty print json python
 - convert json to dict

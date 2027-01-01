@@ -4,7 +4,6 @@ category: general
 date: 2026-06-25
 description: معالجة OCR دفعةً في بايثون بسهولة. تعلّم كيفية استخراج النص من مجموعة
   الصور وإتقان استخراج نص الصور دفعةً باستخدام الخيوط المتوازية.
-draft: false
 keywords:
 - batch OCR processing
 - extract text from image batch

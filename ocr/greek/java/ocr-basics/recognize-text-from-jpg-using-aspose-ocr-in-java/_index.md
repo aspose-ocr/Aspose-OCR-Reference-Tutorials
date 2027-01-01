@@ -5,7 +5,6 @@ date: 2026-06-22
 description: αναγνώριση κειμένου από jpg σε Java με Aspose OCR – μάθετε πώς να φορτώνετε
   εικόνα για OCR, να εξάγετε κείμενο από την εικόνα και να μετατρέπετε την εικόνα
   σε κείμενο γρήγορα.
-draft: false
 keywords:
 - recognize text from jpg
 - extract text from image

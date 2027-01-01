@@ -4,7 +4,6 @@ category: general
 date: 2026-06-28
 description: Naučte se rozpoznávat textové obrázky pomocí Python OCR, extrahovat text
   z PNG souborů a tisknout rozpoznaný text s robustním zpracováním chyb.
-draft: false
 keywords:
 - recognize text image
 - extract text png

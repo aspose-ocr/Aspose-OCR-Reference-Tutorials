@@ -5,7 +5,6 @@ date: 2026-01-12
 description: Wie man Bilder schnell stapelweise OCR verarbeitet und Text aus JPEG‑Dateien
   in Python extrahiert. Lernen Sie die schrittweise Stapelverarbeitung mit einem vollständigen,
   ausführbaren Beispiel.
-draft: false
 keywords:
 - how to batch OCR images
 - extract text from JPEG files

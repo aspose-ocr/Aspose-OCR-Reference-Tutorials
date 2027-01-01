@@ -4,7 +4,6 @@ category: general
 date: 2026-06-28
 description: Phân tích biên lai OCR bằng Python trở nên dễ dàng – học cách trích xuất
   dữ liệu biên lai, tải OCR hình ảnh và xem một ví dụ OCR Python đầy đủ.
-draft: false
 keywords:
 - receipt parsing OCR
 - how to extract receipt

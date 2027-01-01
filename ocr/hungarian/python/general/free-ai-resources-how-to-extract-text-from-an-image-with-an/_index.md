@@ -5,7 +5,6 @@ date: 2026-06-19
 description: Az ingyenes AI források végigvezetnek a képről szöveg kinyerésének folyamatán
   egy OCR motor Python kódjával. Tanulja meg, hogyan töltse be a képet OCR-rel, hogyan
   végezzen utófeldolgozást, és hogyan tisztítsa meg az OCR eredményt.
-draft: false
 keywords:
 - free ai resources
 - extract text image

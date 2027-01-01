@@ -4,7 +4,6 @@ category: general
 date: 2026-02-22
 description: how to delete files in Python and clear model cache quickly. Learn to
   list directory files python, filter files by extension, and delete file python safely.
-draft: false
 keywords:
 - how to delete files
 - clear model cache

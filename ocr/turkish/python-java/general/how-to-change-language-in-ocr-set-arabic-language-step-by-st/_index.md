@@ -4,7 +4,6 @@ category: general
 date: 2026-06-22
 description: OCR motorlarında dili hızlıca nasıl değiştirirsiniz. Basit kod kullanarak
   Arapça (ar) OCR dilini ayarlamayı öğrenin ve yaygın hatalardan kaçının.
-draft: false
 keywords:
 - how to change language
 - ocr language arabic

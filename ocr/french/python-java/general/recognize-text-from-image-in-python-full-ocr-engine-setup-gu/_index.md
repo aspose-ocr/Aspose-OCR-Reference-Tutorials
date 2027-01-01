@@ -5,7 +5,6 @@ date: 2026-06-06
 description: Reconnaître le texte d’une image en utilisant le moteur OCR Python. Apprenez
   comment configurer le moteur OCR Python et extraire le texte d’une image avec le
   traitement cloud en quelques minutes.
-draft: false
 keywords:
 - recognize text from image
 - extract text from image

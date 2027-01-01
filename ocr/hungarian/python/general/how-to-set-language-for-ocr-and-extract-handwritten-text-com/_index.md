@@ -4,7 +4,6 @@ category: general
 date: 2026-03-26
 description: Hogyan állítsuk be a nyelvet egy OCR motorban, és hogyan nyerjünk ki
   kézírásos szöveget képekből – lépésről lépésre útmutató a kép szöveggé konvertálásához.
-draft: false
 keywords:
 - how to set language
 - extract handwritten text

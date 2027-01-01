@@ -4,7 +4,6 @@ category: general
 date: 2026-06-16
 description: Snyggt formatera JSON i Python snabbt och lär dig hur du konverterar
   JSON till dict eller laddar JSON‑sträng i Python för datamanipulation. Steg‑för‑steg‑handledning.
-draft: false
 keywords:
 - pretty print json python
 - convert json to dict

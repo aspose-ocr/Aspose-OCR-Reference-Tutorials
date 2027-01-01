@@ -5,7 +5,6 @@ date: 2026-03-18
 description: C#'ta PDF'yi OCR nasıl yapılır – taranmış PDF'yi dönüştürmeyi, aranabilir
   PDF oluşturmayı, PDF'ye filigran eklemeyi ve basit bir OcrEngine iş akışıyla PDF'den
   metin çıkarmayı öğrenin.
-draft: false
 keywords:
 - how to ocr pdf
 - convert scanned pdf

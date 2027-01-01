@@ -4,7 +4,6 @@ category: general
 date: 2026-03-26
 description: चयनित क्षेत्र पर OCR चलाने के लिए ROI पॉलीगॉन बनाएं। कई क्षेत्रों को
   परिभाषित करना, उन्हें रजिस्टर करना और Python OCR इंजन के साथ टेक्स्ट निकालना सीखें।
-draft: false
 keywords:
 - create roi polygon
 - ocr on selected area

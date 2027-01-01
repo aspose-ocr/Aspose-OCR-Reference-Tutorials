@@ -5,7 +5,6 @@ date: 2026-03-18
 description: Jalankan OCR pada gambar untuk mengekstrak teks dari PNG dan menghasilkan
   PDF yang dapat dicari. Pelajari cara mengenali gambar teks dan mengonversi PNG ke
   PDF dalam hitungan menit.
-draft: false
 keywords:
 - run OCR on image
 - extract text from png

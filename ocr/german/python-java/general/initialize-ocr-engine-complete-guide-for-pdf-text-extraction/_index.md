@@ -5,7 +5,6 @@ date: 2026-06-25
 description: Initialisiere die OCR‑Engine in Python, um Text aus mehrseitigen PDFs
   mithilfe benutzerdefinierter Wörterbücher, Spracheinstellungen und Regionsauswahl
   zu extrahieren.
-draft: false
 keywords:
 - initialize OCR engine
 - configure OCR language

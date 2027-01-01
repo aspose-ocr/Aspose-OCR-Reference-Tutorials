@@ -4,7 +4,6 @@ category: general
 date: 2026-04-26
 description: Python के साथ छवियों को जल्दी पहचानना। इमेज रिकग्निशन पाइपलाइन, बैच प्रोसेसिंग
   सीखें, और AI का उपयोग करके इमेज रिकग्निशन को स्वचालित करें।
-draft: false
 keywords:
 - how to recognize images
 - image recognition pipeline

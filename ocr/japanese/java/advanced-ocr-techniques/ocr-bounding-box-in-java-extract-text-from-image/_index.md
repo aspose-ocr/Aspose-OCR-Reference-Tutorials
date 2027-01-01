@@ -4,7 +4,6 @@ category: general
 date: 2026-06-16
 description: Java の OCR バウンディングボックスチュートリアルでは、画像からテキストを抽出し、画像のテキストを読み取り、JPG ファイルの OCR
   信頼度スコアを取得する方法を示しています。
-draft: false
 keywords:
 - ocr bounding box
 - extract text from image

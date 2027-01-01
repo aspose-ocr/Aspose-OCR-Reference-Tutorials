@@ -5,7 +5,6 @@ date: 2026-06-22
 description: Python’da bir OCR sonrası işlemci kullanarak OCR metnini nasıl temizleyeceğinizi
   öğrenin. Adım adım kod, açıklamalar ve güvenilir yapılandırılmış JSON çıktısı için
   ipuçları.
-draft: false
 keywords:
 - clean OCR text
 - OCR post processor

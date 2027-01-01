@@ -5,7 +5,6 @@ date: 2026-08-12
 description: Распознавать текст с изображения с помощью Java OCR‑движка. Узнайте,
   как извлекать текст из изображения, повышать точность OCR и предварительно обрабатывать
   изображения для OCR в файлах PNG.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

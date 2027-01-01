@@ -4,7 +4,6 @@ category: general
 date: 2026-06-22
 description: How to change language in OCR engines quickly. Learn to set Arabic (ar)
   OCR language using simple code and avoid common pitfalls.
-draft: false
 keywords:
 - how to change language
 - ocr language arabic

@@ -4,7 +4,6 @@ category: general
 date: 2026-06-19
 description: OCR को चरण‑दर‑चरण कैसे चलाएँ और साधारण टेक्स्ट OCR तकनीकों से OCR की
   सटीकता में सुधार करें। विश्वसनीय टेक्स्ट निष्कर्षण के लिए एक तेज़ कार्यप्रवाह सीखें।
-draft: false
 keywords:
 - how to run OCR
 - improve OCR accuracy

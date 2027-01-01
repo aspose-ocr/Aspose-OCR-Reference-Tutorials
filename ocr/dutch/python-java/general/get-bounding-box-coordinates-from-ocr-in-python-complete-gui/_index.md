@@ -5,7 +5,6 @@ date: 2026-06-22
 description: Haal de coördinaten van de begrenzingskader uit afbeeldingen met Python.
   Leer in enkele minuten hoe je tekst uit een afbeelding kunt extraheren met Python,
   Aspose OCR en JSON-parsing.
-draft: false
 keywords:
 - get bounding box coordinates
 - extract text from image python

@@ -4,7 +4,6 @@ category: general
 date: 2026-07-21
 description: Aspose OCR을 사용하여 이미지에서 텍스트를 인식하고, 원활한 OCR 향상을 위해 AI 모델을 자동으로 다운로드하는 방법을
   배워보세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-08-12
 description: التعرف على النص من الصورة باستخدام محرك OCR بلغة Java. تعلّم كيفية استخراج
   النص من الصورة، تحسين دقة OCR، ومعالجة الصورة مسبقًا للـ OCR على ملفات PNG.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

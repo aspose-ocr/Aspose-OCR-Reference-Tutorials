@@ -4,7 +4,6 @@ category: general
 date: 2026-03-26
 description: Tạo đa giác ROI để chạy OCR trên khu vực đã chọn. Tìm hiểu cách định
   nghĩa nhiều vùng, đăng ký chúng và trích xuất văn bản bằng công cụ OCR Python.
-draft: false
 keywords:
 - create roi polygon
 - ocr on selected area

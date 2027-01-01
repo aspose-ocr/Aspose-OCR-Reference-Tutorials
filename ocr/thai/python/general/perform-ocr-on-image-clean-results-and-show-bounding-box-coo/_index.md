@@ -4,7 +4,6 @@ category: general
 date: 2026-03-28
 description: ทำ OCR บนภาพและรับข้อความที่สะอาดพร้อมพิกัดของกล่องขอบเขต เรียนรู้วิธีดึง
   OCR ทำความสะอาด OCR และแสดงผลลัพธ์ขั้นตอนต่อขั้นตอน.
-draft: false
 keywords:
 - perform OCR on image
 - how to extract OCR

@@ -5,7 +5,6 @@ date: 2026-06-19
 description: Gratis AI‑bronnen begeleiden je bij het extraheren van tekst uit een
   afbeelding met behulp van een OCR‑engine in Python‑code. Leer hoe je afbeelding‑OCR
   laadt, post‑processen en OCR opschoont.
-draft: false
 keywords:
 - free ai resources
 - extract text image

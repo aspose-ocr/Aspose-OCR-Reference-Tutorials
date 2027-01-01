@@ -5,7 +5,6 @@ date: 2026-06-19
 description: Recursos gratuitos de IA guiam você na extração de texto de uma imagem
   usando um código Python com motor OCR. Aprenda a carregar a imagem para OCR, pós‑processar
   e limpar o OCR.
-draft: false
 keywords:
 - free ai resources
 - extract text image

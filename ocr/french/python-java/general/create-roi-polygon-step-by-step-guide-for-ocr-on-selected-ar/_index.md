@@ -5,7 +5,6 @@ date: 2026-03-26
 description: Créez un polygone de ROI pour exécuter l'OCR sur la zone sélectionnée.
   Apprenez à définir plusieurs régions, les enregistrer et extraire le texte avec
   un moteur OCR Python.
-draft: false
 keywords:
 - create roi polygon
 - ocr on selected area

@@ -5,7 +5,6 @@ date: 2026-04-26
 description: Jak dávkově provádět OCR vašich dokumentů a extrahovat text ze skenů
   v Pythonu. Naučte se krok za krokem dávkové zpracování s OcrEngine pro výstup ve
   formátu JSON.
-draft: false
 keywords:
 - how to batch OCR
 - extract text from scans

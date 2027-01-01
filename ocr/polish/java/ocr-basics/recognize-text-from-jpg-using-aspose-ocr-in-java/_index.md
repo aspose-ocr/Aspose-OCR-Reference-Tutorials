@@ -5,7 +5,6 @@ date: 2026-06-22
 description: rozpoznawaj tekst z pliku jpg w Javie przy użyciu Aspose OCR – dowiedz
   się, jak wczytać obraz do OCR, wyodrębnić tekst z obrazu i szybko przekształcić
   obraz w tekst.
-draft: false
 keywords:
 - recognize text from jpg
 - extract text from image

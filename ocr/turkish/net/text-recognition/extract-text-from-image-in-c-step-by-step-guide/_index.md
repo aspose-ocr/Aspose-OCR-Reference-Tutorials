@@ -4,7 +4,6 @@ category: general
 date: 2026-05-06
 description: Aspose OCR kullanarak C#'de görüntüden metin çıkarın. JPG'yi metne dönüştürmeyi,
   OCR dilini ayarlamayı ve JPG'den metni verimli bir şekilde okumayı öğrenin.
-draft: false
 keywords:
 - extract text from image
 - convert jpg to text

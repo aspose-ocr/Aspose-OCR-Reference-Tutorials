@@ -5,7 +5,6 @@ date: 2026-01-12
 description: كيفية تنفيذ التعرف الضوئي على الأحرف (OCR) للصور دفعةً واحدة بسرعة واستخراج
   النص من ملفات JPEG باستخدام بايثون. تعلم المعالجة الدفعية خطوة بخطوة مع مثال كامل
   قابل للتنفيذ.
-draft: false
 keywords:
 - how to batch OCR images
 - extract text from JPEG files

@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-22
 description: 在 Java 中使用 Aspose OCR 识别 JPG 文本——学习如何加载图像进行 OCR、从图像中提取文本，以及快速将图像转换为文本。
-draft: false
 keywords:
 - recognize text from jpg
 - extract text from image

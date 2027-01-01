@@ -4,7 +4,6 @@ category: general
 date: 2026-07-24
 description: ทำ OCR บนรูปภาพใน Java ด้วยเพียงไม่กี่บรรทัดของโค้ด เรียนรู้วิธีโหลดรูปภาพสำหรับ
   OCR ดึงข้อความจากรูปภาพ และจดจำข้อความจากไฟล์ JPG อย่างมีประสิทธิภาพ
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-06-28
 description: Jak wykonywać OCR wsadowo w Pythonie. Naucz się przetwarzać OCR wielu
   obrazów, wyodrębniać tekst z plików PNG oraz konwertować obraz na tekst w pełnym
   samouczku OCR w Pythonie.
-draft: false
 keywords:
 - how to batch OCR
 - ocr multiple images

@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-07-24
 description: 使用 Java 只需幾行程式碼即可對圖像執行 OCR。了解如何載入圖像進行 OCR、從圖像中提取文字，以及高效辨識 JPG 圖片中的文字。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

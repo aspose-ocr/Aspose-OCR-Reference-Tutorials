@@ -5,7 +5,6 @@ date: 2026-04-26
 description: Jak używać wątków do ładowania obrazu dla OCR w Pythonie. Naucz się asynchronicznego
   przetwarzania OCR z użyciem callbacków, wątków w tle i ładowania obrazu w kilku
   prostych krokach.
-draft: false
 keywords:
 - how to use threading
 - load image for OCR

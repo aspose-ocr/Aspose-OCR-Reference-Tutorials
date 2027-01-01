@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Быстро выполните OCR изображения в Python. Узнайте, как загрузить изображение
   для OCR, извлечь текст из отсканированной формы и использовать OCR для распознавания
   изображения в Python.
-draft: false
 keywords:
 - perform OCR on image
 - load image for OCR

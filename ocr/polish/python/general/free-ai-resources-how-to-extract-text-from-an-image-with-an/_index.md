@@ -5,7 +5,6 @@ date: 2026-06-19
 description: Darmowe zasoby AI prowadzą Cię przez wyodrębnianie tekstu z obrazu przy
   użyciu kodu Pythona z silnikiem OCR. Dowiedz się, jak załadować obraz do OCR, przeprowadzić
   post‑procesowanie i oczyścić wyniki OCR.
-draft: false
 keywords:
 - free ai resources
 - extract text image

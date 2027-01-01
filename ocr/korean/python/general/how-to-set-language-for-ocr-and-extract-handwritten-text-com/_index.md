@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-03-26
 description: OCR 엔진에서 언어를 설정하고 이미지에서 손글씨 텍스트를 추출하는 방법 – 이미지에서 텍스트로 변환하는 단계별 튜토리얼.
-draft: false
 keywords:
 - how to set language
 - extract handwritten text

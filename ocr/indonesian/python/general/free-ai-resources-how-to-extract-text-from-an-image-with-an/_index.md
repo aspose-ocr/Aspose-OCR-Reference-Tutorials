@@ -5,7 +5,6 @@ date: 2026-06-19
 description: Sumber daya AI gratis membimbing Anda mengekstrak teks dari gambar menggunakan
   kode Python mesin OCR. Pelajari cara memuat OCR gambar, melakukan pasca‑proses,
   dan membersihkan hasil OCR.
-draft: false
 keywords:
 - free ai resources
 - extract text image

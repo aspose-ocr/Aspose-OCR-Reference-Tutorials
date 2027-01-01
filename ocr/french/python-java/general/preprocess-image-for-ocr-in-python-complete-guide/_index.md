@@ -4,7 +4,6 @@ category: general
 date: 2026-06-25
 description: Prétraiter l'image pour l'OCR et reconnaître le texte d'un document numérisé
   en utilisant Python. Tutoriel étape par étape avec le code complet.
-draft: false
 keywords:
 - preprocess image for OCR
 - recognize text from scanned document

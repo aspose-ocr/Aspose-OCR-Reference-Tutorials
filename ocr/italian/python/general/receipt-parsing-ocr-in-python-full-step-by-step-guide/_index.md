@@ -5,7 +5,6 @@ date: 2026-06-28
 description: Parsing di ricevute con OCR in Python reso semplice – impara come estrarre
   i dati della ricevuta, caricare l'OCR dell'immagine e vedere un esempio completo
   di OCR in Python.
-draft: false
 keywords:
 - receipt parsing OCR
 - how to extract receipt

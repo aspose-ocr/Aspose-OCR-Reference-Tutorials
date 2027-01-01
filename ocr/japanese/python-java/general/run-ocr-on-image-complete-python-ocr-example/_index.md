@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-03-18
 description: Pythonで画像のOCRを素早く実行する。PNGからテキストを認識し、OCR用に画像を読み込み、画像から単語を抽出する手順をステップバイステップで学べます。
-draft: false
 keywords:
 - run OCR on image
 - recognize text from png

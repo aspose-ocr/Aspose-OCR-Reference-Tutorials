@@ -5,7 +5,6 @@ date: 2026-06-06
 description: Reconheça texto a partir de imagem usando o mecanismo OCR em Python.
   Aprenda como configurar o mecanismo OCR em Python e extrair texto de imagens com
   processamento em nuvem em minutos.
-draft: false
 keywords:
 - recognize text from image
 - extract text from image

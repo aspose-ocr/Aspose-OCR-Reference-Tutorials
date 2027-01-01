@@ -5,7 +5,6 @@ date: 2026-04-26
 description: Como reconhecer imagens rapidamente com Python. Aprenda um pipeline de
   reconhecimento de imagens, processamento em lote e automatize o reconhecimento de
   imagens usando IA.
-draft: false
 keywords:
 - how to recognize images
 - image recognition pipeline

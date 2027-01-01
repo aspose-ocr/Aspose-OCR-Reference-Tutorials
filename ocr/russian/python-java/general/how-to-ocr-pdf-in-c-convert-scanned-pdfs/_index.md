@@ -5,7 +5,6 @@ date: 2026-03-18
 description: Как выполнять OCR PDF в C# – научитесь конвертировать отсканированные
   PDF, создавать поисковые PDF, добавлять водяные знаки в PDF и извлекать текст из
   PDF с помощью простого рабочего процесса OcrEngine.
-draft: false
 keywords:
 - how to ocr pdf
 - convert scanned pdf

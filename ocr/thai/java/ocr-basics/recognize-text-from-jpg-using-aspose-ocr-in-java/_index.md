@@ -4,7 +4,6 @@ category: general
 date: 2026-06-22
 description: จดจำข้อความจากไฟล์ JPG ใน Java ด้วย Aspose OCR – เรียนรู้วิธีโหลดภาพสำหรับ
   OCR, ดึงข้อความจากภาพ, และแปลงภาพเป็นข้อความอย่างรวดเร็ว.
-draft: false
 keywords:
 - recognize text from jpg
 - extract text from image

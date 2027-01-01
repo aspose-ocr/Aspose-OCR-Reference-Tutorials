@@ -5,7 +5,6 @@ date: 2026-01-02
 description: Python'da makine öğrenimi modellerini listele – mevcut modelleri nasıl
   kontrol edeceğinizi, AI modellerini yerel olarak nasıl görüntüleyeceğinizi ve ai_engine_module
   kullanarak Python ile modelleri nasıl listeleyeceğinizi öğrenin.
-draft: false
 keywords:
 - list machine learning models
 - check available models

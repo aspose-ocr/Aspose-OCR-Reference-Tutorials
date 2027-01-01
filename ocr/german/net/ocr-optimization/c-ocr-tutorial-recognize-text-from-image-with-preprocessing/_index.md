@@ -4,7 +4,6 @@ category: general
 date: 2026-01-09
 description: C#‑OCR‑Tutorial, das zeigt, wie man Text aus einem Bild erkennt und das
   Bild für OCR mit Aspose.OCR‑Filtern vorverarbeitet – Schritt‑für‑Schritt‑Anleitung.
-draft: false
 keywords:
 - c# ocr tutorial
 - recognize text from image

@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Töltse be az OCR licencet azonnal, és tanulja meg, hogyan alkalmazza
   a frissített licencet vagy állítsa be a licencfájlt Python‑alkalmazásában. Gyors,
   megbízható OCR beállítás.
-draft: false
 keywords:
 - load OCR license
 - apply updated license

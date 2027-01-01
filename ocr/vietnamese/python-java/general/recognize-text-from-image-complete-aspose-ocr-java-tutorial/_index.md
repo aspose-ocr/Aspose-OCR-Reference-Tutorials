@@ -5,7 +5,6 @@ date: 2026-03-18
 description: Tìm hiểu cách nhận dạng văn bản từ hình ảnh và trích xuất văn bản từ
   file JPEG bằng Aspose OCR. Hướng dẫn từng bước để cải thiện độ chính xác của OCR
   và tải hình ảnh cho OCR.
-draft: false
 keywords:
 - recognize text from image
 - extract text from jpeg

@@ -4,7 +4,6 @@ category: general
 date: 2026-06-22
 description: เรียนรู้วิธีทำความสะอาดข้อความ OCR ด้วยตัวประมวลผลหลัง OCR ใน Python
   โค้ดแบบขั้นตอนต่อขั้นตอน คำอธิบาย และเคล็ดลับเพื่อให้ได้ผลลัพธ์ JSON ที่มีโครงสร้างเชื่อถือได้
-draft: false
 keywords:
 - clean OCR text
 - OCR post processor

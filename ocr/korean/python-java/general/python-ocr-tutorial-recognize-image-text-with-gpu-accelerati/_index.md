@@ -4,7 +4,6 @@ category: general
 date: 2026-06-06
 description: 'Python OCR 튜토리얼: 이미지 텍스트를 인식하고, 고해상도 OCR을 수행하며, GPU 가속 OCR을 사용해 스페인어
   텍스트를 추출하는 방법을 보여줍니다.'
-draft: false
 keywords:
 - python ocr tutorial
 - recognize image text

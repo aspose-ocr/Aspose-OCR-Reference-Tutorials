@@ -4,7 +4,6 @@ category: general
 date: 2026-06-25
 description: Aspose OCR के साथ जावा में OCR का उपयोग करके छवि से टेक्स्ट निकालें।
   जानें कि कैसे छवि को जल्दी और भरोसेमंद तरीके से खोज योग्य टेक्स्ट में बदलें।
-draft: false
 keywords:
 - extract text from image using OCR
 - convert image to searchable text

@@ -4,7 +4,6 @@ category: general
 date: 2026-01-12
 description: Ekstrak teks dari PDF menggunakan mesin OCR Python – pelajari cara membaca
   PDF dengan OCR, memuat gambar untuk OCR, dan mendapatkan hasil terstruktur.
-draft: false
 keywords:
 - extract text from pdf
 - read pdf with ocr

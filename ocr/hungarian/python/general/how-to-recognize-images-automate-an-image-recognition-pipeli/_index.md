@@ -5,7 +5,6 @@ date: 2026-04-26
 description: Hogyan ismerjünk fel képeket gyorsan Python segítségével. Tanulj meg
   egy képfelismerő folyamatot, kötegelt feldolgozást, és automatizáld a képfelismerést
   mesterséges intelligenciával.
-draft: false
 keywords:
 - how to recognize images
 - image recognition pipeline

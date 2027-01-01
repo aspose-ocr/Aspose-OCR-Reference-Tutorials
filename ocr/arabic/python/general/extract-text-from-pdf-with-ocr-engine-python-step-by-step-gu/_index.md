@@ -4,7 +4,6 @@ category: general
 date: 2026-01-12
 description: استخراج النص من ملف PDF باستخدام محرك OCR في بايثون – تعلم كيفية قراءة
   PDF باستخدام OCR، تحميل الصورة للـ OCR، والحصول على نتائج منظمة.
-draft: false
 keywords:
 - extract text from pdf
 - read pdf with ocr

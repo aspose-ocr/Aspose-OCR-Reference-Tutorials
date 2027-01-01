@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Загрузите лицензию OCR мгновенно и узнайте, как применить обновлённую
   лицензию или установить файл лицензии в вашем приложении на Python. Быстрая, надёжная
   настройка OCR.
-draft: false
 keywords:
 - load OCR license
 - apply updated license

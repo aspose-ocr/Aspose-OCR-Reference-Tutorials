@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Python में तेज़ी से इमेज पर OCR करें। जानें कि OCR के लिए इमेज कैसे लोड
   करें, स्कैन किए हुए फॉर्म से टेक्स्ट निकालें, और Python में OCR का उपयोग करके इमेज
   को पहचानें।
-draft: false
 keywords:
 - perform OCR on image
 - load image for OCR

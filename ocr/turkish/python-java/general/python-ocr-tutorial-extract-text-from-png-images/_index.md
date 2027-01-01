@@ -5,7 +5,6 @@ date: 2026-06-25
 description: Metin PNG dosyalarını çıkarmayı, metin görüntüsünü okumayı ve basit,
   lisans ücreti olmayan bir motor kullanarak görüntü metnini tanımayı gösteren Python
   OCR öğreticisi.
-draft: false
 keywords:
 - python ocr tutorial
 - extract text png

@@ -4,7 +4,6 @@ category: general
 date: 2026-06-28
 description: Lär dig att känna igen textbilder med Python OCR, extrahera text‑png‑filer
   och skriva ut den igenkända texten med robust felhantering.
-draft: false
 keywords:
 - recognize text image
 - extract text png

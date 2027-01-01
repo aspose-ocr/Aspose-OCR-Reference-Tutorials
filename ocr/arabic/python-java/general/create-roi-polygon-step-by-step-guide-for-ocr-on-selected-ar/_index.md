@@ -4,7 +4,6 @@ category: general
 date: 2026-03-26
 description: إنشاء مضلع ROI لتشغيل OCR على المنطقة المحددة. تعلم كيفية تعريف مناطق
   متعددة، وتسجيلها، واستخراج النص باستخدام محرك OCR بلغة بايثون.
-draft: false
 keywords:
 - create roi polygon
 - ocr on selected area

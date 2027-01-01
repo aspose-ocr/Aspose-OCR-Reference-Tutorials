@@ -5,7 +5,6 @@ date: 2026-08-12
 description: Wie man OCR in Python verwendet, um Text aus Bildern zu erkennen, Text
   zu extrahieren, Bilder in Text zu konvertieren und OCR‑Text mit KI‑Nachbearbeitung
   zu bereinigen.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-03-18
 description: 學習如何使用 Aspose OCR 從圖像辨識文字並從 JPEG 提取文字。一步一步的指南，提升 OCR 準確度並載入圖像以進行 OCR。
-draft: false
 keywords:
 - recognize text from image
 - extract text from jpeg

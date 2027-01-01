@@ -5,7 +5,6 @@ date: 2026-06-06
 description: Cách OCR PDF và tạo các tệp PDF có thể tìm kiếm từ hình ảnh bằng Python.
   Học cách thêm văn bản có thể tìm kiếm và chuyển đổi hình ảnh sang PDF/A trong vài
   phút.
-draft: false
 keywords:
 - how to ocr pdf
 - create searchable pdf

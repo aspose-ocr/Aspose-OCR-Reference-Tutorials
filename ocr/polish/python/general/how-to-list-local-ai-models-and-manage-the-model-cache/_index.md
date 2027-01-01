@@ -5,7 +5,6 @@ date: 2026-12-03
 description: Dowiedz się, jak wyświetlić listę lokalnych modeli AI, uzyskać ścieżkę
   do przechowywania modelu oraz zweryfikować, czy silnik AI został zainicjowany, w
   kilku prostych krokach.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-05-03
 description: Учебник по OCR на Python, показывающий, как загружать PNG‑изображения,
   распознавать текст на изображении и использовать бесплатные AI‑ресурсы для пакетной
   обработки OCR.
-draft: false
 keywords:
 - python ocr tutorial
 - batch ocr processing

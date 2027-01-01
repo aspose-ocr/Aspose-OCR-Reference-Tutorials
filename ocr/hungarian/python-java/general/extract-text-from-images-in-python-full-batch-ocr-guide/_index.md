@@ -5,7 +5,6 @@ date: 2026-06-19
 description: Képek szövegének kinyerése Pythonban egy egyszerű OCR motorral. Tanulja
   meg, hogyan konvertálja a beolvasott képeket szöveggé, hogyan ismerje fel a képeken
   lévő szöveget, és hogyan listázza hatékonyan a képfájlokat Pythonban.
-draft: false
 keywords:
 - extract text from images
 - convert scanned images to text

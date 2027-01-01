@@ -5,7 +5,6 @@ date: 2026-06-25
 description: 'Nhận dạng văn bản từ file PNG bằng Python: hướng dẫn từng bước để tạo
   công cụ OCR bằng Python, chạy OCR trên tài liệu kỹ thuật và trích xuất văn bản từ
   hình ảnh tài liệu kỹ thuật.'
-draft: false
 keywords:
 - recognize text from png
 - ocr image to text python

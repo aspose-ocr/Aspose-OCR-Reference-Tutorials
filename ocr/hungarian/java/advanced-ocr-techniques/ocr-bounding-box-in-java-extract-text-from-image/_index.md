@@ -5,7 +5,6 @@ date: 2026-06-16
 description: Az OCR bounding box tutorial Java-ban bemutatja, hogyan lehet szöveget
   kinyerni egy képből, szöveget olvasni a képből, és OCR megbízhatósági pontszámot
   kapni JPG fájlok esetén.
-draft: false
 keywords:
 - ocr bounding box
 - extract text from image

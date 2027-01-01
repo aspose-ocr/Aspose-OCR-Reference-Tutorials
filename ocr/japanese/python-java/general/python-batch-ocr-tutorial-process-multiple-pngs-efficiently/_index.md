@@ -4,7 +4,6 @@ category: general
 date: 2026-06-22
 description: Python バッチ OCR チュートリアル：Tesseract と pathlib を使用して PNG 画像フォルダに対してマルチスレッド
   OCR を実行する方法を紹介します。Python で高速バッチ画像 OCR を学びましょう。
-draft: false
 keywords:
 - python batch ocr tutorial
 - multithreaded OCR in Python

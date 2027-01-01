@@ -5,7 +5,6 @@ date: 2026-05-31
 description: OCR doğruluğunu Python ile artırmak için görüntüleri OCR öncesinde işleyin.
   Görüntü dosyalarından metin çıkarmayı, PNG’den metin tanımayı ve sonuçları iyileştirmeyi
   öğrenin.
-draft: false
 keywords:
 - improve OCR accuracy
 - preprocess image for OCR

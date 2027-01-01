@@ -4,7 +4,6 @@ category: general
 date: 2026-06-25
 description: Extrahujte text z obrázku pomocí OCR v Javě s Aspose OCR. Naučte se,
   jak rychle a spolehlivě převést obrázek na prohledávatelný text.
-draft: false
 keywords:
 - extract text from image using OCR
 - convert image to searchable text
