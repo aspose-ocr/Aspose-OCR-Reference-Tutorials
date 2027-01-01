@@ -244,6 +244,6 @@ Was kommt als Nächstes? Erweitern Sie den ROI, um mehrere Felder zu erfassen, e
 
 ## Verwandte Tutorials
 
-- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/de/java/ocr-basics/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/de/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/de/java/ocr-operations/perform-ocr-language-selection/)

@@ -205,7 +205,7 @@ public class RoiOcr {
 
 Mentsd el a Java fájlt, futtasd a `mvn compile exec:java -Dexec.mainClass=RoiOcr` parancsot, és a konzolon meg kell jelennie a kinyert értéknek.
 
-![Diagram, amely bemutatja a kép betöltését OCR-hez és a régió meghatározását](/images/ocr-region-diagram.png "load image for OCR példa")
+
 
 *A fenti illusztráció a (120, 340, 560, 80) téglalapot mutatja egy mintasablon felett.*
 
@@ -226,6 +226,6 @@ Mentsd el a Java fájlt, futtasd a `mvn compile exec:java -Dexec.mainClass=RoiOc
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Képek szövegének kinyerése – OCR alapok Aspose.OCR for Java-val](/ocr/english/java/ocr-basics/)
-- [Szöveg kinyerése képből Java-val Aspose.OCR Detect Areas mód használatával](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Hogyan OCR-eljünk képszöveget nyelvvel Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Képek szövegének kinyerése – OCR alapok Aspose.OCR for Java-val](/ocr/hu/java/ocr-basics/)
+- [Szöveg kinyerése képből Java-val Aspose.OCR Detect Areas mód használatával](/ocr/hu/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Hogyan OCR-eljünk képszöveget nyelvvel Aspose.OCR használatával](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)

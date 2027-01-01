@@ -231,7 +231,7 @@ Bu testi çalıştırmak, dağıtım hattınızın yanlışlıkla lisansı olmay
 
 Şematik bir görünüm isterseniz, akışın hızlı bir diyagramı aşağıdadır:
 
-![Java’da Aspose OCR Lisansını Uygulama](apply-aspose-ocr-license.png "Java’da Aspose OCR Lisansını Uygulama")
+
 
 *Alt metin: Java’da Aspose OCR Lisansını Uygulama – lisansın yüklendiği ve ardından OCR işleminin su işareti olmadan gerçekleştiğini gösteren diyagram.*
 
@@ -251,6 +251,6 @@ Artık Aspose OCR’u herhangi bir Java projesine entegre edebilir, kullanıcıl
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri içerir ve kendi projelerinizde ek API özelliklerini ustalaşmanıza ve alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olur.
 
-- [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
-- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Calculate Skew Angle with Aspose OCR Java – Full Guide](/ocr/english/java/)
+- [How to Set License and Verify Aspose.OCR License in Java](/ocr/tr/java/ocr-basics/set-license/)
+- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/tr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Calculate Skew Angle with Aspose OCR Java – Full Guide](/ocr/tr/java/)

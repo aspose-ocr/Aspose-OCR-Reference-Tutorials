@@ -96,7 +96,7 @@ Incrustar elimina la necesidad de distribuir un archivo de licencia separado, re
 
 > **Consejo profesional:** Abre el *Object Browser* o ejecuta `Assembly.GetExecutingAssembly().GetManifestResourceNames()` en una pequeña aplicación de consola para listar todos los recursos incrustados. Esto te ayuda a evitar errores tipográficos cuando luego **recuperes el flujo de recurso del manifiesto**.  
 > 
-> ![ejemplo de cómo establecer la licencia de aspose en C#](path/to/image.png "ejemplo de cómo establecer la licencia de aspose en C#")
+> 
 
 ## Cómo cargar la licencia incrustada en tiempo de ejecución
 

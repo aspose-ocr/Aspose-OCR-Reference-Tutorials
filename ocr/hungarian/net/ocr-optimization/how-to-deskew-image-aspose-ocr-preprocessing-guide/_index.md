@@ -213,4 +213,4 @@ Készen állsz a következő kihívásra? Próbáld meg ugyanazzal a csővezeté
 
 Van kérdésed vagy egy furcsa edge case‑ed? Hagyj egy megjegyzést, és oldjuk meg együtt. Boldog kódolást!  
 
-![how to deskew image example](deskew-example.png "how to deskew image example")
+

@@ -179,7 +179,7 @@ Below is a tiny screenshot of the console output.
 
 아래는 콘솔 출력의 작은 스크린샷입니다.
 
-![recognize text png example](path/to/console_screenshot.png "Console output after running the OCR script – recognize text png")
+
 
 ## 일반적인 질문 및 엣지 케이스
 

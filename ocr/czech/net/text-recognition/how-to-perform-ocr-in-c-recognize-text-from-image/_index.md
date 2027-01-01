@@ -212,7 +212,7 @@ Pokud běžíte uvnitř Docker kontejneru s omezenou RAM, nastavte `ocrEngine.Ma
 
 ## Vizuální přehled
 
-![jak provést OCR příklad v C#](ocr-example.png "jak provést OCR příklad v C#")
+
 
 *Snímek obrazovky ukazuje kompletní výstup konzole po spuštění ukázkového kódu.*
 

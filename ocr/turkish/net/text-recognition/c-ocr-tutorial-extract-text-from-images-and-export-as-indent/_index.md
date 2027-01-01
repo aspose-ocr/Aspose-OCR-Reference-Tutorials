@@ -237,4 +237,4 @@ Kodlamaktan keyif alın ve OCR veri akışlarınız her zaman doğru olsun!
 
 ---  
 
-![c# ocr tutorial diyagramı](image.png "OCR akışını gösteren diyagram")
+

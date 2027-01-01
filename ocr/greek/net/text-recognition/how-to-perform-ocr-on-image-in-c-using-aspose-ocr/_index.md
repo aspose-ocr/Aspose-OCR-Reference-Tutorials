@@ -226,6 +226,6 @@ class Program
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Extract Text from Image in C# – Complete Aspose OCR Guide](/ocr/english/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-guide/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Extract Text from Image in C# – Complete Aspose OCR Guide](/ocr/el/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-guide/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/el/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/el/net/image-and-drawing-recognition/recognize-image-from-stream/)

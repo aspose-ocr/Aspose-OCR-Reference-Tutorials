@@ -62,7 +62,7 @@ url: /el/python-java/general/improve-ocr-accuracy-in-python-complete-step-by-ste
 
 ---
 
-![Διάγραμμα που δείχνει τα βήματα για βελτίωση της ακρίβειας OCR σε Python](image.png "Ροή εργασίας βελτίωσης ακρίβειας OCR")
+
 
 *Alt text: διάγραμμα ροής βελτίωσης ακρίβειας OCR που απεικονίζει τα βήματα προεπεξεργασίας και αναγνώρισης.*
 
@@ -244,5 +244,5 @@ if __name__ == "__main__":
 
 ## Τι Να Μάθετε Στη Σύντομη Μελλοντική
 
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/el/net/ocr-optimization/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/el/net/ocr-optimization/prepare-rectangles/)

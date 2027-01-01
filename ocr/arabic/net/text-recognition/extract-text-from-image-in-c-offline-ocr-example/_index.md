@@ -41,7 +41,7 @@ url: /ar/net/text-recognition/extract-text-from-image-in-c-offline-ocr-example/
 
 ---
 
-![استخراج النص من الصورة باستخدام Aspose OCR على صورة جواز سفر](/images/ocr-passport.jpg "استخراج النص من الصورة")
+
 
 ## الخطوة 1: إعداد المشروع لاستخراج النص من الصورة
 

@@ -229,7 +229,7 @@ namespace ReceiptOcrDemo
 
 Kaydedin, `dotnet run` çalıştırın ve makbuzun içeriğinin konsola yazdırıldığını göreceksiniz.
 
-![png'den metin çıkarma örneği](receipt.png "png'den metin çıkarma örneği")
+
 
 *Yukarıdaki görüntü, kodun işleyebileceği örnek bir makbuz PNG'sini gösterir.*
 

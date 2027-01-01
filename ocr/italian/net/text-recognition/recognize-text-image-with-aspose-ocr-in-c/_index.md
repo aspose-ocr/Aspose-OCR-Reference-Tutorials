@@ -261,6 +261,6 @@ Buon coding, e ricorda che un OCR accurato parte da un'immagine chiara e dal mod
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come estrarre testo da immagine usando Aspose.OCR per .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Estrarre testo immagine C# con selezione della lingua usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Come eseguire estrazione testo immagine da stream usando Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Come estrarre testo da immagine usando Aspose.OCR per .NET](/ocr/it/net/text-recognition/get-recognition-result/)
+- [Estrarre testo immagine C# con selezione della lingua usando Aspose.OCR](/ocr/it/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Come eseguire estrazione testo immagine da stream usando Aspose OCR](/ocr/it/net/image-and-drawing-recognition/recognize-image-from-stream/)

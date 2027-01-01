@@ -276,6 +276,6 @@ Chúc lập trình vui vẻ, và hy vọng bộ ký tự của bạn luôn đầ
 
 Các tutorial dưới đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã nguồn hoạt động đầy đủ cùng các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Specify Allowed Characters OCR – Using Aspose.OCR for .NET](/ocr/english/net/ocr-settings/specify-allowed-characters/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
+- [Specify Allowed Characters OCR – Using Aspose.OCR for .NET](/ocr/vi/net/ocr-settings/specify-allowed-characters/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/vi/java/ocr-operations/perform-ocr-language-selection/)
+- [OCR Post Processing – Get Character Choices](/ocr/vi/net/text-recognition/get-choices-for-recognized-characters/)

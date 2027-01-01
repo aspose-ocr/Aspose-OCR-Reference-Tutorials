@@ -38,7 +38,7 @@ url: /hi/python/general/free-ai-resources-ocr-text-from-png-using-aspose-python/
 
 कोई भुगतान वाली सदस्यता नहीं, कोई छिपी फीस नहीं—सिर्फ नि:शुल्क AI संसाधन जो आप स्वयं नियंत्रित करते हैं।
 
-![नि:शुल्क AI संसाधन चित्र जिसमें एक लैपटॉप PNG छवि को प्रोसेस कर रहा है](/images/free-ai-resources.png "नि:शुल्क AI संसाधन")
+
 
 ## नि:शुल्क AI संसाधन: Aspose OCR Python का उपयोग
 

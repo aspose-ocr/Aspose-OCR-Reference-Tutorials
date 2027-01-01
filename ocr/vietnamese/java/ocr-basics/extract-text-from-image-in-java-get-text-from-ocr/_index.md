@@ -76,7 +76,7 @@ Kết thúc hướng dẫn này, bạn sẽ có một chương trình tự chứ
 
 ---
 
-![Diagram showing the flow of extracting text from image using Java OCR engine](/images/extract-text-from-image-java.png)
+
 
 *Alt text: Flow diagram of extract text from image process in Java.*
 
@@ -289,6 +289,6 @@ Chúng ta đã đi qua mọi thứ bạn cần để **extract text from image**
 
 ## Các Tutorial Liên quan
 
-- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/vi/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/vi/java/ocr-operations/perform-ocr-language-selection/)
+- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/vi/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

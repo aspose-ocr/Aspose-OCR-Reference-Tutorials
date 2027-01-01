@@ -254,6 +254,6 @@ Thank you for your business!  -->  {X=12,Y=112,Width=300,Height=22}
 
 以下教學涵蓋與本指南緊密相關的主題，建立在所示技巧之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通其他 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何使用 AspOCR：為 .NET 前處理圖像 OCR 濾鏡](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [從圖像提取文字 – 使用 Aspose.OCR 於 .NET 的 OCR 最佳化](/ocr/english/net/ocr-optimization/)
-- [如何使用 Aspose.OCR for .NET 提取圖像文字](/ocr/english/net/text-recognition/get-recognition-result/)
+- [如何使用 AspOCR：為 .NET 前處理圖像 OCR 濾鏡](/ocr/zh-hant/net/ocr-optimization/preprocessing-filters-for-image/)
+- [從圖像提取文字 – 使用 Aspose.OCR 於 .NET 的 OCR 最佳化](/ocr/zh-hant/net/ocr-optimization/)
+- [如何使用 Aspose.OCR for .NET 提取圖像文字](/ocr/zh-hant/net/text-recognition/get-recognition-result/)

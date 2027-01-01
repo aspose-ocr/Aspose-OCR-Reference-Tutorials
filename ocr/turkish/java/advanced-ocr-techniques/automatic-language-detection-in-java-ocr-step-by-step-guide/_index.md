@@ -91,7 +91,7 @@ Aspose OCR **70+ dili** destekler ve bir görüntü karışık betikler içerd
 
 > **İpucu:** Test görüntünüz yoksa, kısa bir İngilizce ifadeyi Rusça çevirisiyle yan yana içeren bir PNG oluşturun. OCR motoru yalnızca piksel verilerine bakar, görüntünün kaynağına bakmaz.
 
-![Karışık‑dilli PNG'de otomatik dil algılama](/images/mixed-eng-rus.png "otomatik dil algılama örneği")
+
 
 ## java ocr maven bağımlılığını nasıl eklenir?
 Maven bağımlılığı, Maven'ın hangi kütüphaneyi indirmesi gerektiğini belirten kısa bir XML kod parçacığıdır.  

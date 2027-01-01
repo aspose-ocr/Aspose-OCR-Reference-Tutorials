@@ -202,7 +202,7 @@ OCR 정확도는 300 dpi 이하에서 급격히 떨어집니다. 적절한 보
 
 아래는 데이터 흐름을 나타낸 간단한 다이어그램입니다. 접근성과 SEO를 위해 alt 텍스트에 주요 키워드를 포함했습니다.
 
-![Diagram showing image input → Aspose OCR engine → DOCX output (create docx from image)](ocr-flow.png "OCR flow – create docx from image")
+
 
 ---
 

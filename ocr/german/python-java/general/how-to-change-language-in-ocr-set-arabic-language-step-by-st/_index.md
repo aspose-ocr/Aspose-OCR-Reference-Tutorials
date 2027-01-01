@@ -270,6 +270,6 @@ Nächste Schritte? Unterstützen Sie weitere Sprachen, experimentieren Sie mit m
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/de/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/de/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Extract OCR – OCR Configuration](/ocr/de/net/ocr-configuration/)

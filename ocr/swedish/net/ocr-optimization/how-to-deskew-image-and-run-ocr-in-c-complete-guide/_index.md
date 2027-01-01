@@ -40,7 +40,7 @@ Allt detta fungerar med det senaste Aspose.OCR .NET NuGet‑paketet (v23.11 
 
 ---
 
-![Exempel på hur man räter upp bild](/images/deskew-example.png "hur man räter upp bild")
+
 
 *Bilden ovan visar ett skannat dokument före och efter räta upp.*
 

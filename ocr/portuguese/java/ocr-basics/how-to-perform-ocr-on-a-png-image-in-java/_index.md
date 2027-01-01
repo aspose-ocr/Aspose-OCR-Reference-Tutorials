@@ -295,6 +295,6 @@ String cleaned = recognizedText.replaceAll("[\\r\\n]+", " ").trim();
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como ler texto de uma imagem em Java usando Aspose OCR – Guia completo](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
-- [Como usar OCR em Java – Reconheça texto de imagem rapidamente](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-recognize-text-from-image-quickly/)
-- [OCR em lote de imagens em Java – Extraia texto de arquivos PNG rapidamente](/ocr/english/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
+- [Como ler texto de uma imagem em Java usando Aspose OCR – Guia completo](/ocr/pt/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
+- [Como usar OCR em Java – Reconheça texto de imagem rapidamente](/ocr/pt/java/ocr-operations/how-to-use-ocr-in-java-recognize-text-from-image-quickly/)
+- [OCR em lote de imagens em Java – Extraia texto de arquivos PNG rapidamente](/ocr/pt/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)

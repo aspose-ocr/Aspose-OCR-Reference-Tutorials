@@ -192,12 +192,12 @@ Sie haben jetzt ein vollständiges, sofort einsatzbereites Beispiel, das zeigt, 
 
 Probieren Sie es mit Ihren eigenen Formularen aus, passen Sie die Koordinaten an, und bald automatisieren Sie die Dateneingabe aus gescannten Dokumenten wie ein Profi. Haben Sie Fragen oder ein kniffliges Formular, das nicht mitarbeiten will? Hinterlassen Sie unten einen Kommentar – happy coding!
 
-![Java OCR ROI Beispiel – Text in ROI erkennen](/images/ocr-roi-example.png){alt="Text in ROI mit Aspose OCR Java erkennen"}
+
 
 ---
 
 ## Was Sie als Nächstes lernen sollten
 
-- [Wie man Seitenrechtecke für OCR‑Texterkennung in Aspose.OCR erkennt](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-- [Text aus Bild in Java mit Aspose.OCR Detect Areas‑Modus extrahieren](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Bild in Text konvertieren – Text aus Bild erkennen und Textbereich‑Rechtecke abrufen](/ocr/english/java/ocr-basics/get-rectangles-with-text-areas/)
+- [Wie man Seitenrechtecke für OCR‑Texterkennung in Aspose.OCR erkennt](/ocr/de/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [Text aus Bild in Java mit Aspose.OCR Detect Areas‑Modus extrahieren](/ocr/de/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Bild in Text konvertieren – Text aus Bild erkennen und Textbereich‑Rechtecke abrufen](/ocr/de/java/ocr-basics/get-rectangles-with-text-areas/)

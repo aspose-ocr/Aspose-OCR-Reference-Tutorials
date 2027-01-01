@@ -69,7 +69,7 @@ Avant de commencer, assurez‑vous d'avoir les éléments suivants :
 
 Pas de binaires natifs supplémentaires, pas de fichiers de configuration obscurs — juste du Java pur et une seule coordonnée Maven.
 
-![diagramme du flux de travail pour effectuer de l'ocr sur pdf](images/ocr-workflow.png "diagramme du flux de travail pour effectuer de l'ocr sur pdf")
+
 
 *(Texte alternatif de l'image : diagramme du flux de travail pour effectuer de l'ocr sur pdf)*
 
@@ -235,6 +235,6 @@ Happy coding, and may your PDFs always be searchable!
 
 ## Related Tutorials
 
-- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-- [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/fr/java/ocr-operations/)
+- [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/fr/java/ocr-operations/recognize-pdf/)
+- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/fr/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

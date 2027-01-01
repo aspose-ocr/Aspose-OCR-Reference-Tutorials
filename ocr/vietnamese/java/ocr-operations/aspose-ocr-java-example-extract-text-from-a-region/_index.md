@@ -37,7 +37,7 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn đã có:
 
 Đó là tất cả. Không cần engine OCR bổ sung, không có binary gốc, chỉ Java thuần và Aspose.
 
-![Ví dụ Aspose OCR Java](/images/aspose-ocr-java-example.png "Aspose OCR Java ví dụ hiển thị việc trích xuất vùng")
+
 
 ## Aspose OCR Java Example – Khởi tạo Engine OCR
 

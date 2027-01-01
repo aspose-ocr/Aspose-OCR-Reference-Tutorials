@@ -257,6 +257,6 @@ Zapoznaj się z dokumentacją Aspose.OCR, aby poznać zaawansowane funkcje, taki
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz wyjaśnienia krok po kroku, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/pl/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/pl/net/ocr-optimization/)
+- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/pl/net/image-and-drawing-recognition/recognize-image-from-stream/)

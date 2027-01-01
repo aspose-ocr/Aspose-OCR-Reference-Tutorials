@@ -181,4 +181,4 @@ Hãy thử với các bản scan nhiễu của bạn—điều chỉnh các tham
 
 Chúc lập trình vui vẻ, và chúc OCR của bạn luôn rõ ràng như pha lê!
 
-![preprocess image OCR example](/images/ocr-preprocess-example.png "Illustration of preprocessing steps for OCR")
+

@@ -61,7 +61,7 @@ url: /ru/net/ocr-configuration/how-to-perform-ocr-with-aspose-ocr-complete-c-gui
 
 ---
 
-![Диаграмма, иллюстрирующая процесс OCR с Aspose.OCR на C#](ocr-flow.png "как выполнить OCR")
+
 
 ## Что вы узнаете
 
@@ -239,6 +239,6 @@ OCR complete! JSON saved to C:\Invoices\invoice.json
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогающими вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как использовать Aspose OCR для получения результата в формате JSON при распознавании изображений](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Извлечение текста из изображения на C# с выбором языка с помощью Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Как извлечь текст из изображения с помощью Aspose.OCR для .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Как использовать Aspose OCR для получения результата в формате JSON при распознавании изображений](/ocr/ru/net/text-recognition/get-result-as-json/)
+- [Извлечение текста из изображения на C# с выбором языка с помощью Aspose.OCR](/ocr/ru/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Как извлечь текст из изображения с помощью Aspose.OCR для .NET](/ocr/ru/net/text-recognition/get-recognition-result/)

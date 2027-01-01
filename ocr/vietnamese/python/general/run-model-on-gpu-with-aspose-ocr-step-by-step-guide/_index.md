@@ -128,7 +128,7 @@ print(result.text)
 
 ## Tóm tắt hình ảnh
 
-![Sơ đồ chạy mô hình trên GPU](run-model-on-gpu.png "Sơ đồ hiển thị quá trình tải mô hình, phân bổ lớp GPU và luồng inference")
+
 
 *Alt text:* *sơ đồ chạy mô hình trên GPU minh họa việc tải một Hugging Face repo, thiết lập GPU layers, và thực thi mô hình Qwen2.5 qua Aspose OCR.*
 

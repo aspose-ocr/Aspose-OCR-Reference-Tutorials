@@ -269,6 +269,6 @@ You should see a
 
 Następujące samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak wykonać OCR PDF w .NET przy użyciu Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Konwertowanie obrazów do PDF w C# – zapis wyniku OCR wielostronicowego](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
+- [Jak wykonać OCR PDF w .NET przy użyciu Aspose.OCR](/ocr/pl/net/text-recognition/recognize-pdf/)
+- [Konwertowanie obrazów do PDF w C# – zapis wyniku OCR wielostronicowego](/ocr/pl/net/ocr-optimization/save-multipage-result-as-document/)
 - [Rozpoznawanie dokumentów PDF w Aspose.OCR dla Java](/ocr/hongkong/java/ocr-operations/recognize-pdf/)

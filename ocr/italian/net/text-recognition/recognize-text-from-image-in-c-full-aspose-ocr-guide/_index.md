@@ -174,4 +174,4 @@ Passi successivi? Prova a importare il JSON in un indice di ricerca, combinarlo 
 
 Hai domande su casi limite o ottimizzazioni delle prestazioni? Lascia un commento qui sotto—buona programmazione! 
 
-![recognize text from image demo](/images/ocr-demo.png "Diagram showing how Aspose OCR recognizes text from image")
+

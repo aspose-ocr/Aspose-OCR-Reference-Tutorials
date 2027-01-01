@@ -274,6 +274,6 @@ if __name__ == "__main__":
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как пакетно обрабатывать изображения OCR со списком в Aspose.OCR для .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Как установить лицензию Aspose OCR и проверить её в Java](/ocr/english/java/ocr-basics/set-license/)
-- [Как извлечь текст из изображения с помощью Aspose.OCR для .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Как пакетно обрабатывать изображения OCR со списком в Aspose.OCR для .NET](/ocr/ru/net/ocr-configuration/ocr-operation-with-list/)
+- [Как установить лицензию Aspose OCR и проверить её в Java](/ocr/ru/java/ocr-basics/set-license/)
+- [Как извлечь текст из изображения с помощью Aspose.OCR для .NET](/ocr/ru/net/text-recognition/get-recognition-result/)

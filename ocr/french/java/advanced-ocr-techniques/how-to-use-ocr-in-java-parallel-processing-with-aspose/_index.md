@@ -77,7 +77,7 @@ Aspose OCR prend en charge **plus de 50 formats d'entrée** (y compris PDF, TIFF
 
 Si vous avez tout cela, plongeons‑y.
 
-![Diagramme montrant le pipeline OCR – comment utiliser l'OCR en Java avec traitement parallèle](how-to-use-ocr-pipeline.png)
+
 
 *Texte alternatif de l'image : diagramme d'exemple d'utilisation de l'OCR*
 

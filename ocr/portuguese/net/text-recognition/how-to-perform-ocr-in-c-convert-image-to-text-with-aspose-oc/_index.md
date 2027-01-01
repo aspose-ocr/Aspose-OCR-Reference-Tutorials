@@ -225,10 +225,10 @@ Qual o próximo passo? Experimente alimentar o motor com PDFs (convertendo cada 
 
 Sinta‑se à vontade para deixar um comentário se encontrar algum obstáculo ou descobrir um truque inteligente — feliz codificação!
 
-![Exemplo de como realizar OCR](/images/ocr-example.png "Como realizar OCR em C# – visão geral visual")
+
 
 ## Tutoriais Relacionados
 
-- [Extrair texto de imagem C# com seleção de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Converter Imagem em Texto – Realizar OCR em Imagem a partir de URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Como OCR Imagem – Realizar OCR em Imagem no Reconhecimento de Imagem OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Extrair texto de imagem C# com seleção de idioma usando Aspose.OCR](/ocr/pt/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Converter Imagem em Texto – Realizar OCR em Imagem a partir de URL](/ocr/pt/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Como OCR Imagem – Realizar OCR em Imagem no Reconhecimento de Imagem OCR](/ocr/pt/net/image-and-drawing-recognition/perform-ocr-on-image/)

@@ -146,7 +146,7 @@ Page 2: Additional text recognized on the second page.
 
 La sortie console démontre que la chaîne fonctionne de bout en bout pour **how to run OCR** sur un grand document numérisé.  
 
-![comment exécuter l'OCR sur une image TIFF numérisée](/images/ocr-java-example.png "Illustration de la façon d'exécuter l'OCR sur une image TIFF numérisée")  
+  
 
 [comment exécuter l'OCR sur une image TIFF numérisée](/images/ocr-java-example.png "Illustration de la façon d'exécuter l'OCR sur une image TIFF numérisée")  
 

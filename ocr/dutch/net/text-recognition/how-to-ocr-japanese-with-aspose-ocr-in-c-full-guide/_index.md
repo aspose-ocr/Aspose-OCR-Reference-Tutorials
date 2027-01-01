@@ -39,7 +39,7 @@ We lopen stap voor stap door het installeren van Aspose OCR, het configureren va
 
 Als een van deze je onbekend voorkomt, geen zorgen — een NuGet‑package installeren is net zo simpel als met de rechtermuisknop op je project klikken → **Manage NuGet Packages** → zoeken naar **Aspose.OCR** en op **Install** klikken.  
 
-![voorbeeld van hoe je Japans OCR toepast](/images/ocr-japanese-demo.png "demonstratie van hoe je Japans OCR toepast")
+
 
 ## Stap 1: Maak de OCR‑engine – de kern van **hoe je Japans OCR**
 

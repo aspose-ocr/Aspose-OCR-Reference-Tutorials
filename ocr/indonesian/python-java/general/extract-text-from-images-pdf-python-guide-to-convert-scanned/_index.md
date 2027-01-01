@@ -202,5 +202,5 @@ Ada variasi yang ingin Anda bagikan—mungkin OCR pada catatan tulisan tangan at
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Ekstrak Teks dari Gambar Menggunakan Operasi OCR pada Folder](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Ekstrak Teks dari Gambar Menggunakan Aspose.OCR – Karakter yang Diizinkan](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
+- [Ekstrak Teks dari Gambar Menggunakan Operasi OCR pada Folder](/ocr/id/net/ocr-configuration/ocr-operation-with-folder/)
+- [Ekstrak Teks dari Gambar Menggunakan Aspose.OCR – Karakter yang Diizinkan](/ocr/id/java/advanced-ocr-techniques/specify-allowed-characters/)

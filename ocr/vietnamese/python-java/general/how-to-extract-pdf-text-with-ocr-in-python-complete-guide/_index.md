@@ -213,12 +213,12 @@ Bước tiếp theo? Hãy thử đổi ngôn ngữ sang tiếng Tây Ban Nha (`o
 
 Có câu hỏi hoặc gặp PDF lạ? Hãy để lại bình luận, và chúc bạn lập trình vui vẻ!  
 
-![Cách trích xuất PDF bằng OCR trong Python](image.png "Cách trích xuất PDF bằng OCR trong Python")
+
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
 Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Trích Xuất Văn Bản Từ Hình Ảnh với Aspose OCR – Hướng Dẫn Từng Bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Nhận Dạng Văn Bản PDF – Các Hoạt Động OCR với Aspose.OCR cho Java](/ocr/english/java/ocr-operations/)
-- [Trích Xuất Văn Bản Hình Ảnh C# với Lựa Chọn Ngôn Ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Trích Xuất Văn Bản Từ Hình Ảnh với Aspose OCR – Hướng Dẫn Từng Bước](/ocr/vi/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Nhận Dạng Văn Bản PDF – Các Hoạt Động OCR với Aspose.OCR cho Java](/ocr/vi/java/ocr-operations/)
+- [Trích Xuất Văn Bản Hình Ảnh C# với Lựa Chọn Ngôn Ngữ bằng Aspose.OCR](/ocr/vi/net/ocr-configuration/ocr-operation-with-language-selection/)

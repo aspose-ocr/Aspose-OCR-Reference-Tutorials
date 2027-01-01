@@ -221,4 +221,4 @@ Od tego momentu możesz eksplorować:
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz krok‑po‑kroku wyjaśnienia, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/pl/java/ocr-operations/perform-ocr-language-selection/)

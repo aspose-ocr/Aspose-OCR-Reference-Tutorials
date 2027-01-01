@@ -201,12 +201,12 @@ Próbáld ki, finomhangold a batch méretet, és nézd, ahogy az OCR áteresztő
 
 Van kérdésed vagy egy nehéz képed, ami nem akar együttműködni? Hagyj egy megjegyzést alább, és együtt megoldjuk. Boldog kódolást!  
 
-![hogyan ismerjünk fel szöveget képről Aspose OCR GPU-val](ocr_gpu_example.png)
+
 
 ## Mit érdemes legközelebb megtanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan OCR‑eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Hogyan nyerjünk ki szöveget képről URL‑ről az Aspose.OCR for Java segítségével](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [Hogyan használjuk az Aspose OCR‑t JSON eredményhez képfelismerésben](/ocr/english/net/text-recognition/get-result-as-json/)
+- [Hogyan OCR‑eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)
+- [Hogyan nyerjünk ki szöveget képről URL‑ről az Aspose.OCR for Java segítségével](/ocr/hu/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Hogyan használjuk az Aspose OCR‑t JSON eredményhez képfelismerésben](/ocr/hu/net/text-recognition/get-result-as-json/)

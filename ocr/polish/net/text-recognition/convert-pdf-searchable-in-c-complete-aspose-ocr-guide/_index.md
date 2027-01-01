@@ -49,7 +49,7 @@ Zanim zaczniemy, upewnij się, że masz następujące:
 
 Jeśli którekolwiek z nich brakuje, zdobądź je teraz — w przeciwnym razie kod się nie skompiluje.
 
-![przykład konwersji PDF na przeszukiwalny](convert-pdf-searchable.png){: .center alt="przykład konwersji PDF na przeszukiwalny"}
+
 
 ## Krok 1: Inicjalizacja silnika OCR (serce **convert pdf searchable**)
 

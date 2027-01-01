@@ -194,4 +194,4 @@ Ahora sabes **cómo hacer OCR de árabe** en C# usando Aspose OCR, cómo **con
 
 Si encuentras algún problema o tienes una optimización ingeniosa para compartir, deja un comentario abajo. ¡Feliz codificación!  
 
-![how to ocr arabic example](arabic-ocr-example.png){alt="ejemplo de cómo hacer OCR de árabe"}
+

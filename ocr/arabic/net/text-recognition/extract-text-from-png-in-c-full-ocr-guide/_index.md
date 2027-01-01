@@ -242,4 +242,4 @@ receipt-202.png: Thank you for your purchase!   Order #12345   Amount: $89.99...
 
 هل لديك أسئلة حول حالات الحافة، تحسين الأداء، أو الترخيص؟ اترك تعليقًا أو تواصل مع مجتمع Aspose—برمجة سعيدة!  
 
-![مثال على استخراج النص من PNG](extract-text-png.png "استخراج النص من PNG باستخدام Aspose OCR")
+

@@ -287,6 +287,6 @@ Masz własny pomysł, którym chciałbyś się podzielić — może OCR PDF‑ó
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [Extract Text from Images Using OCR Operation on Folders](/ocr/pl/net/ocr-configuration/ocr-operation-with-folder/)
+- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/pl/net/ocr-configuration/ocr-operation-with-list/)
+- [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/pl/net/ocr-configuration/ocr-operation-with-archive/)

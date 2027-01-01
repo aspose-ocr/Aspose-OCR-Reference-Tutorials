@@ -255,6 +255,6 @@ Experimentera med olika indata­källor—PDF‑filer, Word‑dokument eller rå
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [OCR‑efterbehandling – Hämta teckenval](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [Hur man OCR‑ar bildtext med språk med Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Hur man beräknar OCR med Aspose.OCR för .NET](/ocr/english/net/)
+- [OCR‑efterbehandling – Hämta teckenval](/ocr/sv/net/text-recognition/get-choices-for-recognized-characters/)
+- [Hur man OCR‑ar bildtext med språk med Aspose.OCR](/ocr/sv/java/ocr-operations/perform-ocr-language-selection/)
+- [Hur man beräknar OCR med Aspose.OCR för .NET](/ocr/sv/net/)

@@ -239,4 +239,4 @@ Redo för nästa utmaning? Prova att byta språk till engelska, mata in en PDF�
 
 Har du frågor eller en knepig bild som inte samarbetar? Lämna en kommentar nedan, så felsöker vi tillsammans. Lycka till med kodandet!  
 
-![how to perform OCR example](images/ocr-example.png "how to perform OCR example")
+

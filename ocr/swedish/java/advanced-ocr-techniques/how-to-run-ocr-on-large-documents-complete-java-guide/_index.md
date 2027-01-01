@@ -146,7 +146,7 @@ Page 2: Additional text recognized on the second page.
 
 Konsolutdata visar att pipeline fungerar från början till slut för **how to run OCR** på ett stort skannat dokument.  
 
-![hur man kör OCR på en skannad TIFF-bild](/images/ocr-java-example.png "Illustration av hur man kör OCR på en skannad TIFF-bild")  
+  
 [hur man kör OCR på en skannad TIFF-bild](/images/ocr-java-example.png "Illustration av hur man kör OCR på en skannad TIFF-bild")  
 
 *Bildens alt‑text innehåller huvudnyckelordet, vilket hjälper både sökmotorer och AI‑assistenter att förstå den visuella kontexten.*  

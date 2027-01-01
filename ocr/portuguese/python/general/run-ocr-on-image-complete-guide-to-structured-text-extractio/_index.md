@@ -150,7 +150,7 @@ img.save("annotated_output.png")
 img.show()
 ```
 
-![exemplo de execução de OCR em imagem mostrando caixas delimitadoras](/images/ocr-bounding-boxes.png "execução de OCR em imagem – sobreposição de caixas delimitadoras")
+
 
 O texto alternativo acima contém a **palavra‑chave principal**, atendendo ao requisito de SEO para atributos alt de imagens.
 

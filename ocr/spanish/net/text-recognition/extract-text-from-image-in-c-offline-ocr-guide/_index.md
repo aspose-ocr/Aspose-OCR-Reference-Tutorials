@@ -148,7 +148,7 @@ class OfflineModeTutorial
 
 Ejecuta el programa (`dotnet run` desde la terminal o pulsa F5 en Visual Studio) y observa la salida en la consola. Si todo está conectado correctamente, acabas de **extraer texto de una imagen** sin que la información salga de tu máquina.
 
-![extraer texto de la imagen usando el modo offline de Aspose OCR](extract-text-image.png)
+
 
 *Texto alternativo de la imagen: “extraer texto de la imagen usando el modo offline de Aspose OCR”*  
 

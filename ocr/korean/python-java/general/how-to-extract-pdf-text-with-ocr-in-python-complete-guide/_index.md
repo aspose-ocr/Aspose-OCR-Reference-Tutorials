@@ -212,12 +212,12 @@ print(full_text)
 
 질문이 있거나 특이한 PDF에 부딪혔다면 댓글을 남겨 주세요. 즐거운 코딩 되세요!  
 
-![파이썬에서 OCR을 사용해 PDF 추출하기](image.png "파이썬에서 OCR을 사용해 PDF 추출하기")
+
 
 ## 다음에 배울 내용은?
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 숙달하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose OCR을 사용해 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [PDF 텍스트 인식 – Aspose.OCR for Java를 사용한 OCR 작업](/ocr/english/java/ocr-operations/)
-- [Aspose.OCR을 사용한 언어 선택이 가능한 C# 이미지 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose OCR을 사용해 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/ko/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [PDF 텍스트 인식 – Aspose.OCR for Java를 사용한 OCR 작업](/ocr/ko/java/ocr-operations/)
+- [Aspose.OCR을 사용한 언어 선택이 가능한 C# 이미지 텍스트 추출](/ocr/ko/net/ocr-configuration/ocr-operation-with-language-selection/)

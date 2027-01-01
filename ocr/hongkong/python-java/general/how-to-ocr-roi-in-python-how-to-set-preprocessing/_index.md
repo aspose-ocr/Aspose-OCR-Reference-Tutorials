@@ -41,7 +41,7 @@ url: /zh-hant/python-java/general/how-to-ocr-roi-in-python-how-to-set-preprocess
 
 ---
 
-![如何 OCR ROI 示意圖](ocr-roi.png "如何 OCR ROI 範例圖")
+
 
 *Alt text: 顯示發票圖像上 ROI 方框的如何 OCR ROI 示意圖*
 

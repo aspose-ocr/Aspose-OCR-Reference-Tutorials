@@ -148,7 +148,7 @@ Page 2: Additional text recognized on the second page.
 
 Die Konsolenausgabe zeigt, dass die Pipeline End‑zu‑End für **how to run OCR** auf einem großen gescannten Dokument funktioniert.  
 
-![wie man OCR auf einem gescannten TIFF‑Bild ausführt](/images/ocr-java-example.png "Illustration, wie man OCR auf einem gescannten TIFF‑Bild ausführt")  
+  
 [wie man OCR auf einem gescannten TIFF‑Bild ausführt](/images/ocr-java-example.png "Illustration, wie man OCR auf einem gescannten TIFF‑Bild ausführt")  
 
 *Der Alt‑Text des Bildes enthält das Haupt‑Keyword und hilft sowohl Suchmaschinen als auch KI‑Assistenten, den visuellen Kontext zu verstehen.*  

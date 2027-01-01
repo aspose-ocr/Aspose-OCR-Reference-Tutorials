@@ -231,6 +231,6 @@ Ahora sabes **cómo habilitar GPU** para Aspose OCR en Java, **reconocer texto d
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo leer texto de una imagen en Java usando Aspose OCR – Guía completa](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
-- [reconocer texto en imagen con Aspose OCR – Tutorial completo de OCR en Java](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [imagen a texto java: Convertir Imagen a Texto con Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Cómo leer texto de una imagen en Java usando Aspose OCR – Guía completa](/ocr/es/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
+- [reconocer texto en imagen con Aspose OCR – Tutorial completo de OCR en Java](/ocr/es/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [imagen a texto java: Convertir Imagen a Texto con Aspose.OCR](/ocr/es/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

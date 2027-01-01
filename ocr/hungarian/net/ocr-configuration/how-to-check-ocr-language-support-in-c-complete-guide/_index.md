@@ -98,7 +98,7 @@ Megtanulod, hogyan:
 
 Nem szükséges külső dokumentáció – csak másold be a kódot és kövesd a néhány bevált gyakorlatot.
 
-![Hogyan ellenőrizhető az OCR nyelvtámogatás diagram](image.png "Diagram, amely bemutatja, hogyan ellenőrizhető az OCR nyelvtámogatás egy C# konzolalkalmazásban")
+
 [Hogyan ellenőrizhető az OCR nyelvtámogatás diagram](image.png "Diagram, amely bemutatja, hogyan ellenőrizhető az OCR nyelvtámogatás egy C# konzolalkalmazásban")
 
 ## Gyors válaszok

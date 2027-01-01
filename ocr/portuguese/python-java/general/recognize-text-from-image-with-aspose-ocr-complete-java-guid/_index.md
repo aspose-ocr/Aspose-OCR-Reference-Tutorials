@@ -223,6 +223,6 @@ Qual o próximo passo? Experimente alimentar o texto extraído em um pipeline de
 
 Boa codificação! Se encontrou algum obstáculo, sinta‑se à vontade para deixar um comentário abaixo—vamos solucionar juntos. 
 
-![Captura de tela do resultado OCR no console – reconhecer texto de imagem](/images/ocr_console_result.png "exemplo de reconhecer texto de imagem")
+
 
 ---

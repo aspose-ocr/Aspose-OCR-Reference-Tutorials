@@ -198,7 +198,7 @@ Aspose OCR funciona con flujos de imagen, por lo que primero deberás rasterizar
 
 ## Resumen visual
 
-![cómo habilitar la GPU para el motor OCR en Java](/images/gpu-ocr.png "Diagrama que muestra la canalización OCR acelerada por GPU")
+
 
 *El diagrama ilustra el flujo desde la carga de la imagen → OCR con GPU habilitada → extracción de texto.*
 

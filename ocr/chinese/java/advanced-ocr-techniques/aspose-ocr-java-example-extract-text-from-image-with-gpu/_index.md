@@ -213,6 +213,6 @@ Total          $5.85
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并探索在项目中的其他实现方式，每篇都包含完整可运行的代码示例和逐步说明。
 
-- [如何在 Java 中设置并验证 Aspose.OCR 授权](/ocr/english/java/ocr-basics/set-license/)
-- [使用 Aspose.OCR 检测区域模式在 Java 中提取图像文本](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [在 Java 中使用 Aspose.OCR BufferedImage 将图像转换为文本](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [如何在 Java 中设置并验证 Aspose.OCR 授权](/ocr/zh/java/ocr-basics/set-license/)
+- [使用 Aspose.OCR 检测区域模式在 Java 中提取图像文本](/ocr/zh/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [在 Java 中使用 Aspose.OCR BufferedImage 将图像转换为文本](/ocr/zh/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

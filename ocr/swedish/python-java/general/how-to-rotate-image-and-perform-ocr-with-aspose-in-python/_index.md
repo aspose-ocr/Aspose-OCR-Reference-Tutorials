@@ -72,7 +72,7 @@ rotated_image = source_image.rotate_flip(RotateFlipType.ROTATE_90_CLOCKWISE)
 > **Edge case:** Om du är osäker på om bilden behöver en 90°, 180° eller 270° rotation, kan du inspektera `source_image.width` vs `source_image.height` eller använda `exif`‑orienteringstaggar. Asposes `rotate_flip`‑metod stödjer också `ROTATE_180` och `ROTATE_270_CLOCKWISE`.
 
 > **Bildförhandsgranskning (valfritt):**  
-> ![how to rotate image example](/assets/rotate-demo.png "How to rotate image – before and after rotation")
+> 
 
 ---
 

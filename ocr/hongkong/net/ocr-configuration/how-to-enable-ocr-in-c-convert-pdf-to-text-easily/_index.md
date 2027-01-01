@@ -76,7 +76,7 @@ public class OcrDemo
 > **小技巧：** 若你的文件只包含單一語言，請將旗標限制於該語言，可提升最高 30 % 的處理速度。
 
 ### 圖片 – 啟用 OCR 的視覺概覽  
-![Screenshot of OCR engine configuration showing how to enable OCR in C#](/images/enable-ocr-csharp.png)
+
 
 *Alt text: 使用 Aspose.OCR 在 C# 中啟用 OCR 的示意圖。*
 

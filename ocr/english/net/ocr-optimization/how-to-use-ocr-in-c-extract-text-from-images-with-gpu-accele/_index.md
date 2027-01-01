@@ -43,7 +43,7 @@ We'll also sprinkle in the secondary topics you might be hunting for: **extract 
 
 ---
 
-![How to use OCR with GPU acceleration in C#](ocr-gpu.png "how to use OCR example showing GPU usage")
+
 
 *Image alt text: how to use OCR illustration with GPU acceleration*
 

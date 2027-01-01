@@ -41,7 +41,7 @@ Tidak diperlukan pengalaman sebelumnya dengan Aspose; cukup .NET 6 (atau lebih
 
 ---
 
-![Extract text from image using Aspose OCR on a passport photo](/images/ocr-passport.jpg "extract text from image")
+
 
 ## Langkah 1: Siapkan Proyek untuk Ekstrak Teks dari Gambar
 

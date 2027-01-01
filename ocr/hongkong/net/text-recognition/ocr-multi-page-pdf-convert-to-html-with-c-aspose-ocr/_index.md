@@ -199,7 +199,7 @@ public class OcrController : ControllerBase
 
 ## 視覺概覽
 
-![ocr 多頁 pdf 轉換流程圖](/images/ocr-multi-page-pdf-flow.png "ocr 多頁 pdf 轉換流程")
+
 
 *圖示說明：載入 PDF → 設定 HTML 輸出 → 辨識 → 為每頁儲存 HTML。*
 

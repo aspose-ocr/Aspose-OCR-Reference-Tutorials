@@ -292,6 +292,6 @@ class Program
 
 Следующие учебники охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Извлечение текста из изображения C# с выбором языка с помощью Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Извлечение текста из изображения в C# – Офлайн OCR с Aspose (Пошаговое руководство)](/ocr/english/net/text-recognition/extract-text-from-image-in-c-offline-ocr-with-aspose-step-by/)
-- [Извлечение текста из изображения в C# – Полное руководство по Aspose OCR](/ocr/english/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-guide/)
+- [Извлечение текста из изображения C# с выбором языка с помощью Aspose.OCR](/ocr/ru/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Извлечение текста из изображения в C# – Офлайн OCR с Aspose (Пошаговое руководство)](/ocr/ru/net/text-recognition/extract-text-from-image-in-c-offline-ocr-with-aspose-step-by/)
+- [Извлечение текста из изображения в C# – Полное руководство по Aspose OCR](/ocr/ru/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-guide/)

@@ -69,7 +69,7 @@ url: /hi/python/general/how-to-perform-ocr-on-receipts-spell-checker-guide/
 
 यदि आपके पास ये सब है, तो चलिए शुरू करते हैं—कोई फालतू बात नहीं, सिर्फ एक काम करने वाला समाधान जिसे आप कॉपी‑पेस्ट कर सकते हैं।
 
-![OCR करने का उदाहरण आरेख](ocr_flow.png)
+
 
 ## रसीदों पर OCR कैसे करें – अवलोकन
 
@@ -238,5 +238,5 @@ Thank you for shopping!
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
 
-- [Aspose.OCR का उपयोग करके भाषा चयन के साथ इमेज टेक्स्ट निकालें (C#)](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [AspOCR का उपयोग कैसे करें: .NET के लिए इमेज OCR फ़िल्टर प्री‑प्रोसेसिंग](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Aspose.OCR का उपयोग करके भाषा चयन के साथ इमेज टेक्स्ट निकालें (C#)](/ocr/hi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [AspOCR का उपयोग कैसे करें: .NET के लिए इमेज OCR फ़िल्टर प्री‑प्रोसेसिंग](/ocr/hi/net/ocr-optimization/preprocessing-filters-for-image/)

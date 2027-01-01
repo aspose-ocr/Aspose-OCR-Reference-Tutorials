@@ -287,10 +287,10 @@ class Program
 
 ---
 
-![Deskewed image example](deskewed_example.png){alt="كيفية تصحيح انحراف الصورة باستخدام Aspose OCR"}
+
 
 ## دروس ذات صلة
 
-- [تحضير صورة OCR باستخدام فلاتر Aspose.OCR لـ .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [كيفية ضبط قيمة العتبة في التعرف على صورة OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [كيفية تنفيذ OCR على صورة – أداء OCR على صورة في التعرف على الصور](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [تحضير صورة OCR باستخدام فلاتر Aspose.OCR لـ .NET](/ocr/ar/net/ocr-optimization/preprocessing-filters-for-image/)
+- [كيفية ضبط قيمة العتبة في التعرف على صورة OCR](/ocr/ar/net/ocr-settings/set-threshold-value/)
+- [كيفية تنفيذ OCR على صورة – أداء OCR على صورة في التعرف على الصور](/ocr/ar/net/image-and-drawing-recognition/perform-ocr-on-image/)

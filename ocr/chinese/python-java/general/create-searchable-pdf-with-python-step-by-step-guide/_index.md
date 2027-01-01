@@ -220,10 +220,10 @@ pdf_save_options.compression = "None"
 
 对 **how to run OCR** 在其他语言或框架中的实现还有疑问？欢迎在下方留言，祝编码愉快！
 
-![Diagram showing the flow from scanned image → OCR engine → searchable PDF (create searchable pdf)](searchable-pdf-flow.png "Create searchable pdf flow diagram")
+
 
 ## 接下来该学习什么？
 
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/zh/net/text-recognition/recognize-pdf/)
+- [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/zh/net/ocr-optimization/save-multipage-result-as-document/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/zh/java/ocr-operations/perform-ocr-language-selection/)

@@ -246,6 +246,6 @@ my-ocr-project/
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [szöveg felismerése képből Aspose OCR‑rel – Teljes Java OCR tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Hogyan OCR‑eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Szöveg kinyerése képből Java‑ban az Aspose.OCR Detect Areas mód használatával](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [szöveg felismerése képből Aspose OCR‑rel – Teljes Java OCR tutorial](/ocr/hu/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Hogyan OCR‑eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)
+- [Szöveg kinyerése képből Java‑ban az Aspose.OCR Detect Areas mód használatával](/ocr/hu/java/ocr-operations/perform-ocr-detect-areas-mode/)

@@ -69,7 +69,7 @@ Den goda nyheten? Med Aspose.OCR kan du *convert images to text* i en enda, pryd
 
 Om du har kryssat i dessa rutor, låt oss dyka ner.
 
-![Diagram illustrating batch OCR processing flow](batch-ocr-workflow.png "Batch OCR processing flow")
+
 
 ## Steg 1: Installera Aspose.OCR via NuGet
 
@@ -262,6 +262,6 @@ Var och en av dessa ämnen bygger på samma grundkoncept vi gick igenom, så du 
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Extrahera text från bilder med OCR‑operation på mappar](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Hur man batch‑OCR‑bilder med lista i Aspose.OCR för .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Hur man extraherar text från ZIP‑arkiv med Aspose.OCR för .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [Extrahera text från bilder med OCR‑operation på mappar](/ocr/sv/net/ocr-configuration/ocr-operation-with-folder/)
+- [Hur man batch‑OCR‑bilder med lista i Aspose.OCR för .NET](/ocr/sv/net/ocr-configuration/ocr-operation-with-list/)
+- [Hur man extraherar text från ZIP‑arkiv med Aspose.OCR för .NET](/ocr/sv/net/ocr-configuration/ocr-operation-with-archive/)

@@ -252,6 +252,6 @@ Recuerda, el OCR depende tanto de una entrada limpia como de modelos potentes,
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Extraer texto de imagen usando Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
-- [Extraer texto de imagen en C# con selección de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Cómo usar OCR - Reconocer imagen sin detección de área de texto](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
+- [Extraer texto de imagen usando Aspose.OCR .NET](/ocr/es/net/image-and-drawing-recognition/)
+- [Extraer texto de imagen en C# con selección de idioma usando Aspose.OCR](/ocr/es/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Cómo usar OCR - Reconocer imagen sin detección de área de texto](/ocr/es/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)

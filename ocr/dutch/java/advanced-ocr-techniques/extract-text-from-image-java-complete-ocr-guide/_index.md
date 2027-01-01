@@ -203,7 +203,7 @@ Probeer het met verschillende talen, test batchverwerking, of koppel het aan een
 
 ---
 
-![voorbeeld van tekst uit afbeelding java](/images/ocr-sample.png "voorbeeld van tekst uit afbeelding java")  
+  
 [voorbeeld van tekst uit afbeelding java](/images/ocr-sample.png "voorbeeld van tekst uit afbeelding java")
 
 *Veel plezier met coderen! Als je tegen problemen aanloopt, laat dan gerust een reactie achter.*

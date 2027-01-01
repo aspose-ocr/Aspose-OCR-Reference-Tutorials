@@ -228,6 +228,6 @@ else
 
 ## 接下來該學什麼？
 
-- [如何使用 Aspose 從串流辨識影像於 OCR 影像辨識](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [如何使用 Aspose OCR 取得 JSON 結果於影像辨識](/ocr/english/net/text-recognition/get-result-as-json/)
-- [使用 Aspose.OCR 以語言選擇抽取影像文字（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [如何使用 Aspose 從串流辨識影像於 OCR 影像辨識](/ocr/zh-hant/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [如何使用 Aspose OCR 取得 JSON 結果於影像辨識](/ocr/zh-hant/net/text-recognition/get-result-as-json/)
+- [使用 Aspose.OCR 以語言選擇抽取影像文字（C#）](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)

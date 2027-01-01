@@ -323,6 +323,6 @@ A: EasyOCR automatycznie używa CUDA, jeśli zainstalowano kompatybilny GPU i Py
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/pl/net/ocr-settings/set-threshold-value/)
+- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/pl/net/text-recognition/get-result-as-json/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/pl/net/ocr-optimization/)

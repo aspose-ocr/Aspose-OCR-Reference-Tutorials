@@ -36,7 +36,7 @@ Neste tutorial vamos percorrer um exemplo autocontido que mostra **como realizar
 
 Se isso soa familiar, ótimo – vamos mergulhar.
 
-![exemplo de como realizar OCR](image.png){alt="exemplo de como realizar OCR"}
+
 
 ## Como Realizar OCR com Aspose.OCR em C#
 

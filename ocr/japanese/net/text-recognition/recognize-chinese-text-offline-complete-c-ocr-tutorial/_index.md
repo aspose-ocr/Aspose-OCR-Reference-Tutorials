@@ -193,6 +193,6 @@ class OfflineExample
 
 ---
 
-![recognize chinese text example](/images/recognize-chinese-text.png "コンソールに表示された中国語テキスト認識結果のスクリーンショット")
+
 
 ---

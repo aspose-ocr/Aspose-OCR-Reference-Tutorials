@@ -219,6 +219,6 @@ Varje av dessa bygger på grunden vi lagt här, så att du kan skala från ett e
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man extraherar OCR – OCR‑konfiguration](/ocr/english/net/ocr-configuration/)
-- [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Extrahera text från bilder med OCR‑operation på mappar](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
+- [Hur man extraherar OCR – OCR‑konfiguration](/ocr/sv/net/ocr-configuration/)
+- [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/sv/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extrahera text från bilder med OCR‑operation på mappar](/ocr/sv/net/ocr-configuration/ocr-operation-with-folder/)

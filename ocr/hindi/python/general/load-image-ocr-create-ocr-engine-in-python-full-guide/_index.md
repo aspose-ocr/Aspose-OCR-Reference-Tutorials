@@ -224,7 +224,7 @@ if __name__ == "__main__":
 
 ## दृश्य अवलोकन
 
-![Load image OCR आरेख जो engine निर्माण, त्रुटि संभालना, और टेक्स्ट निष्कर्षण दिखाता है](load_image_ocr_diagram.png "Load image OCR कार्यप्रवाह")
+
 
 *Alt text: OCR engine बनाने, इमेज लोड करने, त्रुटियों को संभालने, और टेक्स्ट निकालने के चरणों को दर्शाता load image OCR आरेख.*
 

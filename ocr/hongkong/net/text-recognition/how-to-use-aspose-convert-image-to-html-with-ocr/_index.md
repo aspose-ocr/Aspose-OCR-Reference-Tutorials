@@ -254,7 +254,7 @@ foreach (var file in Directory.GetFiles(@"YOUR_DIRECTORY", "*.jpg"))
 
 快去試試看，調整設定，體驗 Aspose 如何輕鬆將圖片變成可上網的內容。如有任何問題，歡迎留言——祝開發順利！
 
-![顯示從影像到 HTML 版面之 OCR 流程圖 – 如何使用 Aspose](/images/ocr-pipeline.png "如何使用 Aspose")
+
 
 ---
 
@@ -262,6 +262,6 @@ foreach (var file in Directory.GetFiles(@"YOUR_DIRECTORY", "*.jpg"))
 
 以下教學與本指南緊密相關，提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在專案中探索其他實作方式。
 
-- [使用 Aspose.OCR 於 C# 進行語言選擇的影像文字擷取](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [將影像轉換為文字 – 從 URL 執行 OCR](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [使用 Aspose OCR 進行多語言文字辨識](/ocr/english/net/ocr-settings/working-with-different-languages/)
+- [使用 Aspose.OCR 於 C# 進行語言選擇的影像文字擷取](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [將影像轉換為文字 – 從 URL 執行 OCR](/ocr/zh-hant/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [使用 Aspose OCR 進行多語言文字辨識](/ocr/zh-hant/net/ocr-settings/working-with-different-languages/)

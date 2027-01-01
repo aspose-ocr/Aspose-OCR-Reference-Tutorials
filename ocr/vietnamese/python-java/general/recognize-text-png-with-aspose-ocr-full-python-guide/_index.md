@@ -171,7 +171,7 @@ Xử lý batch là một kịch bản thực tế phổ biến khi bạn cần *
 
 Dưới đây là một ảnh chụp màn hình nhỏ của kết quả console.
 
-![recognize text png example](path/to/console_screenshot.png "Console output after running the OCR script – recognize text png")
+
 
 ---
 

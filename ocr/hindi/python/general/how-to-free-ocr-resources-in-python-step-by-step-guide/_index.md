@@ -236,4 +236,4 @@ if __name__ == "__main__":
 
 कोई प्रश्न या आपका खुद का कोई चतुर टिप है? टिप्पणी छोड़ें, अपना अनुभव साझा करें, और चलिए OCR समुदाय को सक्रिय रखें। कोडिंग का आनंद लें! 
 
-![Diagram showing how to free ocr resources after processing](image.png)
+

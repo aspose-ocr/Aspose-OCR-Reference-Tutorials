@@ -68,7 +68,7 @@ var image = Image.Load(imagePath);
 
 Ist die Datei nicht im selben Ordner wie Ihre ausführbare Datei, passen Sie den Pfad entsprechend an. Der Aufruf `Image.Load` führt **Bildtext konvertieren** in eine interne Repräsentation, die die OCR‑Engine verstehen kann.
 
-![how to use aspose OCR example](/images/aspose-ocr-korean.png "how to use aspose OCR to recognize Korean text")
+
 
 *Bild‑Alt‑Text: „how to use aspose OCR example showing a Korean street sign.“*
 

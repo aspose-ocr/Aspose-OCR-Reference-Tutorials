@@ -277,6 +277,6 @@ A: 請先將 PDF 頁面轉為圖像（例如使用 Aspose PDF 或任何 PDF‑to
 
 以下教學與本指南所示技術緊密相關，提供完整可執行的程式範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何使用 Aspose.OCR 進行語言選擇的圖像文字 OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [提取圖像文字 – Aspose.OCR for Java 基礎教學](/ocr/english/java/ocr-basics/)
-- [如何使用 OCR – Aspose.OCR for Java 進階技術](/ocr/english/java/advanced-ocr-techniques/)
+- [如何使用 Aspose.OCR 進行語言選擇的圖像文字 OCR](/ocr/zh-hant/java/ocr-operations/perform-ocr-language-selection/)
+- [提取圖像文字 – Aspose.OCR for Java 基礎教學](/ocr/zh-hant/java/ocr-basics/)
+- [如何使用 OCR – Aspose.OCR for Java 進階技術](/ocr/zh-hant/java/advanced-ocr-techniques/)

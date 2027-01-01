@@ -253,5 +253,5 @@ print("Structured JSON:", structured_result.text)
 
 以下教程涵盖与本指南技术紧密相关的主题，构建在本教程演示的技巧之上。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在自己的项目中探索替代实现方式。
 
-- [如何使用 Aspose.OCR 按语言 OCR 图像文本](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [如何在 Aspose.OCR 中识别页面矩形以进行 OCR 文本识别](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [如何使用 Aspose.OCR 按语言 OCR 图像文本](/ocr/zh/java/ocr-operations/perform-ocr-language-selection/)
+- [如何在 Aspose.OCR 中识别页面矩形以进行 OCR 文本识别](/ocr/zh/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)

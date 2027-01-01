@@ -213,7 +213,7 @@ Teraz, gdy wiesz **jak kompresować obrazy w pdf** i **konwertować png na pdf z
 
 Wszystko to jest tylko jedną metodą od Ciebie, dzięki płynnemu API Aspose.
 
-![przykład tworzenia przeszukiwalnego pdf](image.png "przykład tworzenia przeszukiwalnego pdf")
+
 
 *Ilustracja pokazuje, jak PNG jest zamieniany w przeszukiwalny, skompresowany PDF przy użyciu jednej linijki kodu Java.*
 
@@ -229,6 +229,6 @@ Szczęśliwego kodowania i niech Twoje PDF‑y będą zawsze przeszukiwalne i pr
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-- [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/pl/java/ocr-operations/)
+- [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/pl/java/ocr-operations/recognize-pdf/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/pl/net/text-recognition/recognize-pdf/)

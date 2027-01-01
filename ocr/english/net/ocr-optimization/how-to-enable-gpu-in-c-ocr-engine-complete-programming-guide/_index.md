@@ -204,7 +204,7 @@ Ready for the next level? Try feeding a batch of images through a `Parallel.ForE
 
 If you hit any snags or have ideas for improvement, drop a comment—happy coding!  
 
-![how to enable gpu in OCR engine](/images/ocr-gpu-setup.png "Diagram showing GPU‑enabled OCR pipeline – how to enable gpu")
+
 
 ---
 

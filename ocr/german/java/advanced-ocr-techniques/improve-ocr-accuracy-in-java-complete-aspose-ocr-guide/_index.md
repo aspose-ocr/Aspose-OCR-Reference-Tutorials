@@ -227,7 +227,7 @@ Sie sollten den korrigierten mehrsprachigen Text in der Konsole ausgegeben sehen
 - **Benutzerdefinierte Wörterbücher:** Wenn Ihr Anwendungsbereich spezialisierte Terminologie (medizinisch, rechtlich) verwendet, fügen Sie eine benutzerdefinierte Wortliste via `ocrEngine.getSpellCorrector().addUserDictionary(...)` hinzu.  
 - **Parallelität:** Das Java‑`ForkJoinPool` kann mehrere OCR‑Aufgaben gleichzeitig ausführen, achten Sie jedoch auf den Speicherverbrauch, da jede Engine Bildpuffer hält.
 
-![Beispiel zur Verbesserung der OCR-Genauigkeit](/images/ocr-example.png){alt="Screenshot zur Verbesserung der OCR-Genauigkeit, der korrigierten mehrsprachigen Text zeigt"}
+
 
 ## Fazit
 

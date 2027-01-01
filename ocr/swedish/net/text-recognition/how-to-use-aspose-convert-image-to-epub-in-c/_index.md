@@ -206,4 +206,4 @@ Vi har precis gått igenom **how to use Aspose** för att **convert image to epu
 
 Redo för nästa utmaning? Prova att lägga till OCR‑språkdetection, eller integrera detta flöde i ett web‑API så att användare kan ladda upp bilder och få ePub‑filer i realtid. Lycka till med kodningen, och njut av att förvandla dammiga skanningar till snygga digitala böcker!
 
-![how to use aspose OCR to create an ePub file](/images/aspose-ocr-epub.png)
+

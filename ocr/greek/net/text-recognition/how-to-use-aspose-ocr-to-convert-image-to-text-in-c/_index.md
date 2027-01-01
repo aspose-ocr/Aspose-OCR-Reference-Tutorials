@@ -234,4 +234,4 @@ namespace AsposeOcrDemo
 
 Καλό κώδικα, και οι εικόνες σας να είναι πάντα kristalline!
 
-![Παράδειγμα χρήσης Aspose OCR](/images/aspose-ocr-demo.png "στιγμιότυπο οθόνης χρήσης Aspose OCR που δείχνει την έξοδο της κονσόλας")
+

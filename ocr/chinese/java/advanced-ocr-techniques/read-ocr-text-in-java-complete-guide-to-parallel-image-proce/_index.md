@@ -75,7 +75,7 @@ url: /zh/java/advanced-ocr-techniques/read-ocr-text-in-java-complete-guide-to-pa
 
 如果上述任意项你不熟悉，请暂停并获取缺失的部分。其余指南假设你已经准备好这些。
 
-![读取 OCR 文本示意图，展示从图像到提取文本的批处理流程](read-ocr-text-diagram.png)
+
 
 *图示：展示如何并行读取多个图像的 OCR 文本的批处理流程。*
 
@@ -302,6 +302,6 @@ public class BatchOcrDemo {
 
 以下教程涵盖与本指南紧密相关的主题，基于本指南演示的技术。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [提取文本图像 – 使用 Aspose.OCR for Java 的 OCR 基础](/ocr/english/java/ocr-basics/)
-- [使用 Aspose.OCR 检测区域模式从图像中提取文本（Java）](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [使用 Aspose.OCR 按语言进行图像文本 OCR 的方法](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [提取文本图像 – 使用 Aspose.OCR for Java 的 OCR 基础](/ocr/zh/java/ocr-basics/)
+- [使用 Aspose.OCR 检测区域模式从图像中提取文本（Java）](/ocr/zh/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [使用 Aspose.OCR 按语言进行图像文本 OCR 的方法](/ocr/zh/java/ocr-operations/perform-ocr-language-selection/)

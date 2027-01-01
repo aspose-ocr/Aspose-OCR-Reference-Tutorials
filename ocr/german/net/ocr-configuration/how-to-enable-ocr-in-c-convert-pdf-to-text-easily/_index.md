@@ -78,7 +78,7 @@ public class OcrDemo
 > **Pro‑Tipp:** Wenn Ihre Dokumente nur eine einzige Sprache enthalten, beschränken Sie das Flag auf diese Sprache. Das beschleunigt die Verarbeitung um bis zu 30 %.
 
 ### Bild – Visueller Überblick über das Aktivieren von OCR  
-![Screenshot of OCR engine configuration showing how to enable OCR in C#](/images/enable-ocr-csharp.png)
+
 
 *Alt‑Text: Diagramm, das zeigt, wie man OCR in C# mit Aspose.OCR aktiviert.*
 

@@ -42,7 +42,7 @@ Bevor wir loslegen, stellen Sie sicher, dass Sie Folgendes haben:
 
 Das war’s – keine zusätzlichen Bibliotheken, keine verrückte Konfiguration. Bereit? Los geht’s.
 
-![Durchsuchbares PDF Beispiel](create-searchable-pdf.png "Durchsuchbares PDF Beispiel")
+
 
 ## Schritt 1 – OCR‑Engine initialisieren (Durchsuchbares PDF erstellen)
 

@@ -40,7 +40,7 @@ In questo tutorial percorreremo l'intero processo: dall'installazione della libr
 
 Non sono necessari altri strumenti di terze parti. La libreria gestisce la correzione dell'inclinazione, l'OCR e persino il rilevamento della lingua internamente.
 
-![esempio di correzione dell'inclinazione dell'immagine](/images/deskew-example.png "how to deskew image using Aspose OCR")
+
 
 ## Passo 1: Configurare il progetto e installare Aspose.OCR
 

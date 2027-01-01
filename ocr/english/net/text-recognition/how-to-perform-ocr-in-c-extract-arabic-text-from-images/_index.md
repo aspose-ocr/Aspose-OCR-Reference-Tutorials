@@ -225,4 +225,4 @@ Give it a try—swap the image path, change the language to Urdu, or hook the ou
 
 Feel free to drop a comment if you hit any snags, or share how you’ve adapted this pattern for your own projects. Happy coding!  
 
-![how to perform OCR example](images/ocr_flow.png "how to perform OCR example")
+

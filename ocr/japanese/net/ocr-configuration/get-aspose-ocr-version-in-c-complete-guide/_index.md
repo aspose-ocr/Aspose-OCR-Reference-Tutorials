@@ -278,6 +278,6 @@ C# 環境で **Aspose OCR のバージョンを取得** するために必要な
 
 以下のチュートリアルは、本ガイドで示した手法を応用した密接に関連するトピックを取り上げています。各リソースには、完全に動作するコード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Aspose.OCR for .NET で OCR 結果を取得する方法](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Aspose.OCR を使用した言語選択付き画像テキスト抽出（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose.OCR for .NET でリストを使って画像をバッチ OCR する方法](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
+- [Aspose.OCR for .NET で OCR 結果を取得する方法](/ocr/ja/net/text-recognition/get-recognition-result/)
+- [Aspose.OCR を使用した言語選択付き画像テキスト抽出（C#）](/ocr/ja/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose.OCR for .NET でリストを使って画像をバッチ OCR する方法](/ocr/ja/net/ocr-configuration/ocr-operation-with-list/)

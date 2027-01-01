@@ -151,7 +151,7 @@ Total: $1,299.00
 ```
 
 > **画像例**  
-> ![recognize text from png output](images/ocr_result.png)  
+>   
 > *Alt text:* *recognize text from png – コンソールに表示されたサンプル OCR 結果。*
 
 このスクリーンショットは、カスタム辞書のおかげで製品コードが正しく保持されたクリーンな抽出結果を示しています。
@@ -278,5 +278,5 @@ def main():
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装を試したりする際に役立ちます。
 
-- [Aspose OCR を使用したストリームからの画像テキスト抽出方法](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [画像を URL から取得して OCR を実行 – Image to Text 変換](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Aspose OCR を使用したストリームからの画像テキスト抽出方法](/ocr/ja/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [画像を URL から取得して OCR を実行 – Image to Text 変換](/ocr/ja/net/ocr-optimization/perform-ocr-on-image-from-url/)

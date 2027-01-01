@@ -192,6 +192,6 @@ class OfflineExample
 
 Jeśli interesuje Cię wyodrębnianie tekstu z innych formatów obrazów, ten sam schemat ma zastosowanie — po prostu zamień ścieżkę pliku i ewentualnie dostosuj opcje przetwarzania wstępnego. Szczęśliwego kodowania!
 
-![przykład rozpoznawania chińskiego tekstu](/images/recognize-chinese-text.png "Zrzut ekranu pokazujący wynik rozpoznawania chińskiego tekstu w konsoli")
+
 
 ---

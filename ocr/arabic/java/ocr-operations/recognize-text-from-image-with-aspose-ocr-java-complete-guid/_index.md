@@ -46,7 +46,7 @@ url: /ar/java/ocr-operations/recognize-text-from-image-with-aspose-ocr-java-comp
 
 ---
 
-![Diagram showing OCR pipeline – recognize text from image](ocr-pipeline.png)
+
 
 *نص بديل: مخطط يوضح خطوات التعرف على النص من الصورة باستخدام Aspose OCR.*
 

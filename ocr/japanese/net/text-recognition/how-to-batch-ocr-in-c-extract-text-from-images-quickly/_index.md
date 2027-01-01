@@ -35,7 +35,7 @@ url: /ja/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-images-qui
 
 外部サービスや隠し設定ファイルは不要です—今日コンパイルして実行できる純粋な C# コードだけです。
 
-![Diagram illustrating how to batch ocr processing flow](/images/how-to-batch-ocr-flow.png "how to batch ocr flow diagram")
+
 
 ## 手順 1: Aspose.OCR をインストールし、プロジェクトを設定する
 

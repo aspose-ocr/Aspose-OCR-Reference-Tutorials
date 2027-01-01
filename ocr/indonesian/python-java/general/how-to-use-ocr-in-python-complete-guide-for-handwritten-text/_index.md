@@ -253,6 +253,6 @@ Punya gambar sulit yang masih menolak bekerjasama? Tinggalkan komentar atau buka
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/id/net/ocr-optimization/preprocessing-filters-for-image/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/id/net/ocr-optimization/prepare-rectangles/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/id/net/ocr-configuration/ocr-operation-with-language-selection/)

@@ -187,7 +187,7 @@ if __name__ == "__main__":
 
 ## 시각적 요약
 
-![how to recognize handwriting example output](/images/handwriting_ocr_output.png)
+
 
 *Alt text:* 손글씨가 섞인 이미지에서 추출된 텍스트를 보여주는 예시 출력 화면.
 
@@ -205,6 +205,6 @@ if __name__ == "__main__":
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 단계별 코드 예제와 설명을 제공합니다.
 
-- [Aspose OCR로 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Aspose OCR을 사용해 스트림에서 이미지 텍스트 추출하기](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Aspose.OCR for .NET으로 OCR 최적화하기](/ocr/english/net/ocr-optimization/)
+- [Aspose OCR로 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/ko/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Aspose OCR을 사용해 스트림에서 이미지 텍스트 추출하기](/ocr/ko/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Aspose.OCR for .NET으로 OCR 최적화하기](/ocr/ko/net/ocr-optimization/)

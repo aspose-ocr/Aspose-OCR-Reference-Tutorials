@@ -215,4 +215,4 @@ Tam bir **Aspose OCR öğreticisi C#** üzerinden **PDF'yi OCR yapmanın** tam o
 
 Kendi PDF'lerinizde deneyin, sayfa listesini ayarlayın ve okunamaz taramaları ne kadar hızlı aranabilir metne dönüştürebileceğinizi görün. Kodlamanın tadını çıkarın!
 
-![pdf nasıl OCR yapılır](/images/how-to-ocr-pdf.png "PDF'yi OCR Yap – Aspose OCR örneği")
+

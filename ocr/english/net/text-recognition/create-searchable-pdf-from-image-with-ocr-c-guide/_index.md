@@ -181,4 +181,4 @@ All of these build on the same core pattern we covered: load, recognize, configu
 
 *Ready to turn your scanned archives into searchable PDFs? Grab the code, point it at your images, and let Aspose do the heavy lifting. Happy coding!*
 
-![Create searchable PDF example](/images/create-searchable-pdf.png "Illustration of a searchable PDF generated from an image")
+

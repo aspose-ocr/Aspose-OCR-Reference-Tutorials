@@ -203,4 +203,4 @@ Các phần mở rộng này dựa trên nền tảng `Aspose OCR AI` mà bạn 
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh kèm giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
+- [OCR Post Processing – Get Character Choices](/ocr/vi/net/text-recognition/get-choices-for-recognized-characters/)

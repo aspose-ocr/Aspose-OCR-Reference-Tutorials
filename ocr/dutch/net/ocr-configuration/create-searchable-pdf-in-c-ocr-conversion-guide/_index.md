@@ -47,7 +47,7 @@ Als je je afvraagt *waarom een zoekbare PDF*, zie het dan als het omzetten van e
 
 ---
 
-![Voorbeeld van zoekbare pdf](image.png "Schermafbeelding van een zoekbare PDF gemaakt met Aspose OCR")
+
 
 ## Stap 1 – Installeer Aspose OCR voor .NET  
 

@@ -207,4 +207,4 @@ class Program
 
 มีคำถามเกี่ยวกับการปรับตั้งค่า OCR หรือการจัดการสคริปต์อื่น ๆ หรือไม่? แสดงความคิดเห็นได้เลย และขอให้เขียนโค้ดสนุก! 
 
-![Run OCR on image example](image.png "Run OCR on image example")
+

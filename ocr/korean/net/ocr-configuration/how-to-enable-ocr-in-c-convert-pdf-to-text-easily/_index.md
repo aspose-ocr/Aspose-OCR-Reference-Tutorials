@@ -78,7 +78,7 @@ public class OcrDemo
 > **Pro tip:** 문서에 단일 언어만 포함되어 있다면 해당 언어 플래그만 지정하세요. 처리 속도가 최대 30 %까지 빨라집니다.
 
 ### Image – Visual Overview of Enabling OCR  
-![OCR 엔진 구성 화면( C#에서 OCR을 활성화하는 방법을 보여줌)](/images/enable-ocr-csharp.png)
+
 
 *Alt text: Aspose.OCR를 사용해 C#에서 OCR을 활성화하는 방법을 보여주는 엔진 구성 화면.*
 

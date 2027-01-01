@@ -60,7 +60,7 @@ Pokud vám knihovna chybí, stačí přidat tuto Maven závislost:
 
 Teď se ponořme.
 
-![OCR bounding box example](ocr-bounding-box.png "OCR bounding box example")
+
 
 ## OCR Bounding Box: Nastavení enginu
 
@@ -184,6 +184,6 @@ public class OcrBoundingBoxDemo {
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Extrahovat text z obrázku v Javě s Aspose.OCR – režim Detekce oblastí](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Extrahovat textové obrázky – Základy OCR s Aspose.OCR pro Javu](/ocr/english/java/ocr-basics/)
-- [Jak provést OCR textu na obrázku s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Extrahovat text z obrázku v Javě s Aspose.OCR – režim Detekce oblastí](/ocr/cs/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Extrahovat textové obrázky – Základy OCR s Aspose.OCR pro Javu](/ocr/cs/java/ocr-basics/)
+- [Jak provést OCR textu na obrázku s jazykem pomocí Aspose.OCR](/ocr/cs/java/ocr-operations/perform-ocr-language-selection/)

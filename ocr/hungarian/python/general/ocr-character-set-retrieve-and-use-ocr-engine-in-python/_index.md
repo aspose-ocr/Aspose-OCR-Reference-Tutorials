@@ -164,7 +164,7 @@ def plot_character_grid(chars, title="OCR Character Set"):
 plot_character_grid(latin_chars, title="Latin OCR Character Set")
 ```
 
-> **Kép alternatív szöveg:** ![OCR karakterkészlet diagram](ocr_character_set.png){alt="OCR karakterkészlet áttekintése"}
+> **Kép alternatív szöveg:** 
 
 A diagram nem kötelező a megoldáshoz, de bemutatja, hogyan használhatod a **OCR motor** metaadatait a tiszta kiírás mellett is.
 
@@ -216,6 +216,6 @@ Az alábbi egyetlen szkript mindent egyben tartalmaz, amit egyszerűen másolj �
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
-- [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Aspose OCR Tutorial – Optical Character Recognition](/ocr/hu/)
+- [OCR Post Processing – Get Character Choices](/ocr/hu/net/text-recognition/get-choices-for-recognized-characters/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/hu/net/ocr-settings/set-threshold-value/)

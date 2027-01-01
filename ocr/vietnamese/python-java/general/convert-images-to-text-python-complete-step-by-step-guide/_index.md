@@ -247,5 +247,5 @@ Có câu hỏi, hoặc gặp vấn đề với một loại tệp cụ thể? H�
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-- [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extract Text from Images Using OCR Operation on Folders](/ocr/vi/net/ocr-configuration/ocr-operation-with-folder/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/vi/net/ocr-configuration/ocr-operation-with-language-selection/)

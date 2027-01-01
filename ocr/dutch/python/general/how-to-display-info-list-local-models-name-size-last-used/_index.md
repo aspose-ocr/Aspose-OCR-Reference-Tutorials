@@ -109,7 +109,7 @@ whisper‑large‑audio – 1580 MB – last used 2025-09-30 22:41:02
 
 Als je een snelle visuele hint prefereert, illustreert het diagram hieronder de stroom van client‑initialisatie tot de uiteindelijke weergave.  
 
-![Diagram dat laat zien hoe je info weergeeft vanuit AsposeAI client](/images/how-to-display-info.png "diagram hoe info weergeven")
+
 
 *Alt‑tekst*: **hoe info weergeven** – schema van AsposeAI clientinitialisatie, modeloplist, en info‑weergave.
 

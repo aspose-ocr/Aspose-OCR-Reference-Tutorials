@@ -216,6 +216,6 @@ Ora hai una solida comprensione di **come correggere l'inclinazione di un'immagi
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come usare AspOCR: Filtri OCR per il preprocessing delle immagini per .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Calcolare l'angolo di inclinazione per il preprocessing delle immagini OCR](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
-- [Come impostare il valore di soglia nel riconoscimento OCR delle immagini](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Come usare AspOCR: Filtri OCR per il preprocessing delle immagini per .NET](/ocr/it/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Calcolare l'angolo di inclinazione per il preprocessing delle immagini OCR](/ocr/it/net/skew-angle-calculation/calculate-skew-angle/)
+- [Come impostare il valore di soglia nel riconoscimento OCR delle immagini](/ocr/it/net/ocr-settings/set-threshold-value/)

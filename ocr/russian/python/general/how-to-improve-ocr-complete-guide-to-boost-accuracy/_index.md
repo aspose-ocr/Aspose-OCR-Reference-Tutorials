@@ -65,7 +65,7 @@ url: /ru/python/general/how-to-improve-ocr-complete-guide-to-boost-accuracy/
 
 **Prerequisites** – вам нужен Python 3.8+, библиотека OCR, например `pytesseract`, и пакет проверки орфографии, такой как `pyspellchecker`. Если они у вас есть, давайте начнём.
 
-![Схема рабочего процесса OCR, показывающая необработанный текст, проверку орфографии и конечный результат](/images/ocr-workflow.png){.center width=600px alt="Схема рабочего процесса OCR с пост‑обработкой для исправления ошибок"}
+
 
 ## Шаг 1: Выполнить OCR изображения и извлечь текст
 
@@ -307,5 +307,5 @@ if __name__ == "__main__":
 
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/ru/net/ocr-optimization/)
 - [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)

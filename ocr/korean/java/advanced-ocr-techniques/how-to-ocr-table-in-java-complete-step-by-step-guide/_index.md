@@ -230,12 +230,12 @@ public class TableOcrDemo {
 
 코딩을 즐기시고, 질문이나 성공 사례가 있다면 아래 댓글에 남겨 주세요! 
 
-![how to ocr table example](ocr-table-diagram.png "how to ocr table example")
+
 
 ## 다음에 배울 내용은?
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 관련 API 기능을 마스터하고 다양한 구현 방식을 탐색할 수 있도록 단계별 코드 예제와 설명을 제공합니다.
 
-- [How to Recognize Page Rectangles for OCR Text Recognition in Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [How to Recognize Page Rectangles for OCR Text Recognition in Aspose.OCR](/ocr/ko/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/ko/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/ko/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

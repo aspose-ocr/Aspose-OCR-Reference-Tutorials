@@ -39,7 +39,7 @@ Dalam tutorial ini kami akan menjelaskan cara memuat gambar resolusi tinggi, men
 
 **Prasyarat:** Java 11+ (atau JDK terbaru apa pun), perpustakaan OCR yang menyediakan `OcrEngine` (mis., Tesseract‑Java atau SDK komersial), dan file TIFF yang ingin Anda pindai. Tidak diperlukan alat eksternal lainnya.
 
-![cara menjalankan OCR pada gambar TIFF resolusi tinggi](ocr-highres.png)
+
 
 *Teks alt gambar: cara menjalankan OCR pada gambar TIFF resolusi tinggi*
 

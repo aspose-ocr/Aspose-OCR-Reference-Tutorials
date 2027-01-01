@@ -160,4 +160,4 @@ Következő lépések? Próbálj meg egyszerű UI‑t hozzáadni WinForms vagy W
 
 Boldog kódolást, és legyenek hibamentesek az OCR kötegeid!  
 
-![A batch OCR képek folyamatának diagramja](batch-ocr-images-diagram.png "Batch OCR képek munkafolyamata")
+

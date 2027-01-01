@@ -222,6 +222,6 @@ Selamat coding, semoga hasil OCR Anda jernih seperti kristal!
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Melakukan Ekstraksi Teks Gambar dari Stream Menggunakan Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Cara Menggunakan Aspose OCR untuk Hasil JSON dalam Pengenalan Gambar](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Cara mengekstrak teks dari gambar via URL menggunakan Aspose.OCR untuk Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Cara Melakukan Ekstraksi Teks Gambar dari Stream Menggunakan Aspose OCR](/ocr/id/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Cara Menggunakan Aspose OCR untuk Hasil JSON dalam Pengenalan Gambar](/ocr/id/net/text-recognition/get-result-as-json/)
+- [Cara mengekstrak teks dari gambar via URL menggunakan Aspose.OCR untuk Java](/ocr/id/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

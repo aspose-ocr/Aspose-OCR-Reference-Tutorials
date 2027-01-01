@@ -47,7 +47,7 @@ url: /zh-hant/net/ocr-optimization/create-searchable-pdf-in-c-full-programming-g
 
 如果你已具備上述條件，讓我們開始吧。
 
-![Create searchable PDF with Aspose OCR](image.png "Create searchable PDF with Aspose OCR")
+
 
 ## 建立可搜尋的 PDF – 概觀
 

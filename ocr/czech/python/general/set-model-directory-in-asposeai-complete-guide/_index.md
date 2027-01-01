@@ -248,6 +248,6 @@ Nebojte se experimentovat, rozbít věci a pak použít výše uvedené tipy na 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční kódové příklady s podrobným vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
-- [Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [How to Set License and Verify Aspose.OCR License in Java](/ocr/cs/java/ocr-basics/set-license/)
+- [Set Threads Count to Improve OCR Accuracy in .NET](/ocr/cs/net/ocr-settings/set-threads-count/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/cs/net/ocr-settings/set-threshold-value/)

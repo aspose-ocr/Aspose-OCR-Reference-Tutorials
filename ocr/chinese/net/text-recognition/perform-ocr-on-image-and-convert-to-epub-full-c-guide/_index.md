@@ -46,7 +46,7 @@ url: /zh/net/text-recognition/perform-ocr-on-image-and-convert-to-epub-full-c-gu
 
 如果你已经准备好这些，端上一杯咖啡，让我们开始吧。
 
-![展示如何对图像执行 OCR、提取文本并生成 EPUB 文件的工作流图](perform-ocr-on-image-workflow.png "执行 OCR 工作流")
+
 
 ## 第 1 步：加载图像进行 OCR
 

@@ -204,6 +204,6 @@ Jeśli napotkasz problem, zostaw komentarz poniżej — powodzenia w OCR!
 
 ## Co powinieneś nauczyć się dalej?
 
-- [Jak wyodrębnić tekst z obrazu, przygotowując prostokąty w OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Wyodrębnij tekst z obrazu w Java z Aspose.OCR Tryb wykrywania obszarów](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Wyodrębnij tekst z obrazu – optymalizacja OCR z Aspose.OCR dla .NET](/ocr/english/net/ocr-optimization/)
+- [Jak wyodrębnić tekst z obrazu, przygotowując prostokąty w OCR](/ocr/pl/net/ocr-optimization/prepare-rectangles/)
+- [Wyodrębnij tekst z obrazu w Java z Aspose.OCR Tryb wykrywania obszarów](/ocr/pl/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Wyodrębnij tekst z obrazu – optymalizacja OCR z Aspose.OCR dla .NET](/ocr/pl/net/ocr-optimization/)

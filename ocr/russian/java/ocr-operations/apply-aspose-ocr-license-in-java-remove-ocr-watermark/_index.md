@@ -229,7 +229,7 @@ public class LicenseIntegrationTest {
 
 Если вам нравится видеть вещи графически, вот быстрая схема процесса:
 
-![Применение лицензии Aspose OCR в Java – диаграмма, показывающая загрузку лицензии и последующую обработку OCR без водяного знака.](apply-aspose-ocr-license.png "Применение лицензии Aspose OCR в Java")
+
 
 *Alt text: Применение лицензии Aspose OCR в Java – диаграмма, показывающая загрузку лицензии и последующую обработку OCR без водяного знака.*
 
@@ -249,6 +249,6 @@ public class LicenseIntegrationTest {
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как установить лицензию и проверить лицензию Aspose.OCR в Java](/ocr/english/java/ocr-basics/set-license/)
-- [Распознавание текста на изображении с Aspose OCR – Полный Java OCR учебник](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Вычисление угла наклона с Aspose OCR Java – Полное руководство](/ocr/english/java/)
+- [Как установить лицензию и проверить лицензию Aspose.OCR в Java](/ocr/ru/java/ocr-basics/set-license/)
+- [Распознавание текста на изображении с Aspose OCR – Полный Java OCR учебник](/ocr/ru/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Вычисление угла наклона с Aspose OCR Java – Полное руководство](/ocr/ru/java/)

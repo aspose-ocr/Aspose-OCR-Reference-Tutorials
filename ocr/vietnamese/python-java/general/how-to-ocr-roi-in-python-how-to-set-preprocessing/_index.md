@@ -43,7 +43,7 @@ Nếu bạn đã có những thứ này, tuyệt vời—hãy chuyển ngay sang
 
 ---
 
-![Sơ đồ cách OCR ROI](ocr-roi.png "Ví dụ cách OCR ROI")
+
 
 *Văn bản thay thế: sơ đồ cách OCR ROI hiển thị các hộp ROI trên hình ảnh hoá đơn*
 

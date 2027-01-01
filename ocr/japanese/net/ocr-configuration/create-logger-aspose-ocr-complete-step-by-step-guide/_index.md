@@ -276,6 +276,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれているので、API の追加機能を習得したり、別の実装アプローチを探求したりする際に役立ちます。
 
-- [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose OCR Tutorial – Optical Character Recognition](/ocr/ja/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/ja/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/ja/net/ocr-configuration/ocr-operation-with-language-selection/)

@@ -183,4 +183,4 @@ Tous ces éléments reposent sur le même schéma de base que nous avons couvert
 
 *Prêt à transformer vos archives numérisées en PDF consultables ? Prenez le code, pointez‑le vers vos images, et laissez Aspose faire le gros du travail. Bon codage !*
 
-![Create searchable PDF example](/images/create-searchable-pdf.png "Illustration of a searchable PDF generated from an image")
+

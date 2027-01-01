@@ -62,7 +62,7 @@ url: /hi/net/ocr-optimization/aspose-ocr-gpu-recognize-text-image-from-tiff-with
 
 ---
 
-![Aspose OCR GPU processing diagram showing CPU fallback](/images/aspose-ocr-gpu-diagram.png){: .align-center alt="aspose ocr gpu"}
+
 
 ## चरण 1: GPU एक्सेलेरेशन सक्षम करें (वैकल्पिक)
 
@@ -231,6 +231,6 @@ namespace AsposeOcrGpuDemo
 
 ## संबंधित ट्यूटोरियल
 
-- [इमेज से टेक्स्ट निकालें – .NET के लिए Aspose.OCR के साथ OCR ऑप्टिमाइज़ेशन](/ocr/english/net/ocr-optimization/)
-- [OCR में आयत तैयार करके इमेज से टेक्स्ट निकालने का तरीका](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [इमेज से टेक्स्ट निकालें – Aspose.OCR के साथ लाइन पहचानें](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
+- [इमेज से टेक्स्ट निकालें – .NET के लिए Aspose.OCR के साथ OCR ऑप्टिमाइज़ेशन](/ocr/hi/net/ocr-optimization/)
+- [OCR में आयत तैयार करके इमेज से टेक्स्ट निकालने का तरीका](/ocr/hi/net/ocr-optimization/prepare-rectangles/)
+- [इमेज से टेक्स्ट निकालें – Aspose.OCR के साथ लाइन पहचानें](/ocr/hi/net/image-and-drawing-recognition/recognize-line/)

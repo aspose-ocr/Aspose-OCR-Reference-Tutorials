@@ -212,4 +212,4 @@ Hemos cubierto **cómo enderezar una imagen**, **eliminar el ruido de la imagen*
 
 ¿Tienes preguntas o una imagen complicada que aún no coopera? Deja un comentario abajo y lo solucionaremos juntos. ¡Feliz codificación!
 
-![ejemplo de cómo enderezar una imagen](/images/deskew-example.png "Ilustración de cómo enderezar una imagen usando Aspose OCR")
+

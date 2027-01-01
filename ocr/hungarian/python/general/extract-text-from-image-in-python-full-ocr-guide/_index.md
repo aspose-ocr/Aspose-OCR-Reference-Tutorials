@@ -74,7 +74,7 @@ Előzetes OCR tapasztalat nem szükséges; csak egy alap Python környezet és e
 
 ---
 
-![Diagram a képből történő szövegkivonás folyamata Python OCR-rel](extract-text-from-image-python-ocr.png){alt="Diagram a képből történő szövegkivonás folyamata Python OCR-rel"}
+
 
 ## Kép szövegének kinyerése – Lépésről‑lépésre Python OCR
 
@@ -240,6 +240,6 @@ Van kérdésed vagy elakadtál? Írj egy megjegyzést alább, és jó kódolást
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat, és alternatív megvalósítási megközelítéseket fedezhess fel saját projektjeidben.
 
-- [Kép szövegének kinyerése Aspose OCR-rel – Lépésről‑lépésre útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Kép szövegének kinyerése – OCR optimalizálás Aspose.OCR-rel .NET-hez](/ocr/english/net/ocr-optimization/)
-- [Hogyan nyerj ki táblázatot képből Aspose.OCR használatával .NET-hez](/ocr/english/net/text-recognition/recognize-table/)
+- [Kép szövegének kinyerése Aspose OCR-rel – Lépésről‑lépésre útmutató](/ocr/hu/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Kép szövegének kinyerése – OCR optimalizálás Aspose.OCR-rel .NET-hez](/ocr/hu/net/ocr-optimization/)
+- [Hogyan nyerj ki táblázatot képből Aspose.OCR használatával .NET-hez](/ocr/hu/net/text-recognition/recognize-table/)

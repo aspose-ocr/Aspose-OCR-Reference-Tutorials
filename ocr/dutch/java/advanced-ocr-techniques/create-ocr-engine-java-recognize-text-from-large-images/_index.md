@@ -79,7 +79,7 @@ Aspose.OCR ondersteunt **meer dan 50 afbeeldingsformaten**, kan **TIFF‑bestand
 
 > **Pro tip:** Plaats het TIFF‑bestand in dezelfde map als je broncode of verwijs ernaar met een absoluut pad; de engine zal intern de tiling afhandelen, zodat je de afbeelding niet zelf hoeft te splitsen.
 
-![Create OCR Engine Java workflow](ocr-workflow.png){alt="Diagram van OCR‑engine Java workflow"}  
+  
 [Diagram van OCR‑engine Java workflow](ocr-workflow.png)
 
 ## Hoe tekst uit TIFF extraheren in Java?

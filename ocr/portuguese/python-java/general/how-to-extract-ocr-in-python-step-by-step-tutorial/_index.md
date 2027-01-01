@@ -42,7 +42,7 @@ pip install aocr
 
 É isso. Sem frameworks pesados, sem serviços externos, apenas Python puro.
 
-![Resultado de OCR de alta confiança – como extrair OCR de um recibo](/images/ocr-high-confidence.png)
+
 
 *Texto alternativo da imagem: como extrair OCR de um recibo usando Python OCR*
 

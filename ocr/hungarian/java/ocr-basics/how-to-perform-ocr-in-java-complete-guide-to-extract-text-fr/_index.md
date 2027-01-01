@@ -67,7 +67,7 @@ Az Optikai Karakterfelismerés (OCR) egy olyan technológia, amely a betűket á
 
 A végére egy önálló Java programod lesz, amelyet bármely projektbe beilleszthetsz és azonnal futtathatsz.
 
-![how to perform OCR example](ocr-example.png "how to perform OCR in Java illustration")
+
 
 ## 1. lépés – OCR könyvtár telepítése és importálása (ocr in java)
 
@@ -234,6 +234,6 @@ Ez a kódrészlet bemutatja, milyen egyszerű skálázni egyetlen JPG-ról egy t
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Képek szövegének kinyerése – OCR alapok Aspose.OCR Java-hoz](/ocr/english/java/ocr-basics/)
-- [Kép konvertálása szöveggé Java-ban az Aspose.OCR BufferedImage használatával](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [Hogyan OCR-eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Képek szövegének kinyerése – OCR alapok Aspose.OCR Java-hoz](/ocr/hu/java/ocr-basics/)
+- [Kép konvertálása szöveggé Java-ban az Aspose.OCR BufferedImage használatával](/ocr/hu/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Hogyan OCR-eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)

@@ -205,6 +205,6 @@ Bonjour le monde!
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行扩展。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/zh/java/ocr-operations/perform-ocr-language-selection/)
+- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/zh/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/zh/java/ocr-operations/perform-ocr-detect-areas-mode/)

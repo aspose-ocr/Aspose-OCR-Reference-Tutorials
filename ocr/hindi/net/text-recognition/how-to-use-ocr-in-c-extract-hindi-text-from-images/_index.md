@@ -39,7 +39,7 @@ url: /hi/net/text-recognition/how-to-use-ocr-in-c-extract-hindi-text-from-images
 
 बस इतना ही—कोई अतिरिक्त AI सेवाएँ नहीं, कोई क्लाउड कुंजियाँ नहीं, सिर्फ एक स्थानीय लाइब्रेरी जो भारी काम करती है।
 
-![रसीद से हिंदी टेक्स्ट पहचानें](/images/hindi_ocr_example.png "रसीद की छवि में हिंदी टेक्स्ट पहचानता OCR इंजन")
+
 
 *Image alt text: Aspose.OCR का उपयोग करके C# में रसीद से हिंदी टेक्स्ट पहचानें.*
 

@@ -124,7 +124,7 @@ Total: $1,234.56
 
 Παρακάτω υπάρχει μια μικρή προεπισκόπηση μιας κεκλιμένης, θορυβώδους απόδειξης. Παρατηρήστε την κλίση—ο κώδικάς μας θα την ευθυγραμμίσει για εσάς.
 
-![how to deskew image example](deskew-demo.png "how to deskew image")
+
 
 *Alt text: how to deskew image – before and after processing.*
 

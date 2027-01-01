@@ -209,7 +209,7 @@ Searchable PDF created.
 
 ทั้งหมดนี้เป็นเพียงการเรียกเมธอดเดียวเท่านั้น ขอบคุณ API ที่เป็น fluent ของ Aspose.
 
-![ตัวอย่างการสร้าง PDF ที่ค้นหาได้](image.png "ตัวอย่างการสร้าง PDF ที่ค้นหาได้")
+
 
 *ภาพแสดง PNG ที่ถูกแปลงเป็น PDF ที่ค้นหาได้และบีบอัดด้วยบรรทัดโค้ด Java เพียงหนึ่งบรรทัด.*
 
@@ -225,6 +225,6 @@ Searchable PDF created.
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโปรเจคของคุณ
 
-- [จดจำข้อความ PDF – การทำ OCR ด้วย Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-- [OCR จดจำเอกสาร PDF ใน Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [วิธีทำ OCR PDF ใน .NET ด้วย Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [จดจำข้อความ PDF – การทำ OCR ด้วย Aspose.OCR for Java](/ocr/th/java/ocr-operations/)
+- [OCR จดจำเอกสาร PDF ใน Aspose.OCR for Java](/ocr/th/java/ocr-operations/recognize-pdf/)
+- [วิธีทำ OCR PDF ใน .NET ด้วย Aspose.OCR](/ocr/th/net/text-recognition/recognize-pdf/)

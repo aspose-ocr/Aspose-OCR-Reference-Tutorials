@@ -72,7 +72,7 @@ En esta guía recorreremos un ejemplo listo‑para‑ejecutar que no solo **reco
 - Usar la opción **set GPU layers** para aprovechar tu tarjeta gráfica  
 - Limpiar los recursos de forma segura después del procesamiento  
 
-![Diagram of recognize text from png workflow](workflow.png){alt="diagrama del flujo de reconocimiento de texto de png"}
+
 
 ## Requisitos previos
 
@@ -286,6 +286,6 @@ Acabamos de recorrer un flujo de trabajo completo y listo para producción para 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/es/net/ocr-configuration/ocr-operation-with-list/)
+- [Extract Text from Images Using OCR Operation on Folders](/ocr/es/net/ocr-configuration/ocr-operation-with-folder/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/es/java/ocr-operations/perform-ocr-language-selection/)

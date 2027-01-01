@@ -226,10 +226,10 @@ This is a sample image for OCR testing.
 
 Не стесняйтесь оставить комментарий, если столкнётесь с проблемой или обнаружите хитрый приём — удачной разработки!
 
-![Пример выполнения OCR](/images/ocr-example.png "Как выполнить OCR в C# – визуальный обзор")
+
 
 ## Связанные руководства
 
-- [Извлечение текста из изображения C# с выбором языка с помощью Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Преобразовать изображение в текст — выполнить OCR на изображении из URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Как выполнить OCR изображения — выполнить OCR на изображении в распознавании изображений OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Извлечение текста из изображения C# с выбором языка с помощью Aspose.OCR](/ocr/ru/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Преобразовать изображение в текст — выполнить OCR на изображении из URL](/ocr/ru/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Как выполнить OCR изображения — выполнить OCR на изображении в распознавании изображений OCR](/ocr/ru/net/image-and-drawing-recognition/perform-ocr-on-image/)

@@ -179,6 +179,6 @@ Selanjutnya, pertimbangkan memperluas pipeline ini dengan post‑processor tamba
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Mengekstrak Teks dari Gambar Menggunakan Aspose.OCR untuk .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Cara Membuat PDF yang Dapat Dicari dengan Pemrosesan Batch Aspose OCR – Panduan C#](/ocr/english/net/ocr-optimization/create-searchable-pdf-with-batch-ocr-c-guide/)
+- [Cara Mengekstrak Teks dari Gambar Menggunakan Aspose.OCR untuk .NET](/ocr/id/net/text-recognition/get-recognition-result/)
+- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/id/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Cara Membuat PDF yang Dapat Dicari dengan Pemrosesan Batch Aspose OCR – Panduan C#](/ocr/id/net/ocr-optimization/create-searchable-pdf-with-batch-ocr-c-guide/)

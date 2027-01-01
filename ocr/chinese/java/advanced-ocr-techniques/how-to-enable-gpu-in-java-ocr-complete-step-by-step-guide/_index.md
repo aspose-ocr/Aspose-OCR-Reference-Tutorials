@@ -237,6 +237,6 @@ for (String path : imagePaths) {
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并探索其他实现思路：
 
-- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/zh/java/ocr-basics/)
+- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/zh/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/zh/java/ocr-operations/perform-ocr-language-selection/)

@@ -235,6 +235,6 @@ Happy coding, and may your digital notes be ever‑clear!
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/vi/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Convert Image to Text – Perform OCR on Image from URL](/ocr/vi/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/vi/net/ocr-optimization/prepare-rectangles/)

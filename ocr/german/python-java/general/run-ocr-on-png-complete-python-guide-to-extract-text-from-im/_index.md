@@ -273,4 +273,4 @@ Als Nächstes könnten Sie folgendes erkunden:
 
 Probieren Sie es aus, passen Sie die Vertrauens‑Schwellenwerte an und sehen Sie, wie Ihr Dokumenten‑Verarbeitungs‑Workflow zum Kinderspiel wird. Haben Sie weitere Fragen oder ein cooles Anwendungsbeispiel? Hinterlassen Sie unten einen Kommentar – happy OCRing!
 
-![run OCR on PNG example](run-ocr-on-png.png "run OCR on PNG – visual example of OCR result")
+

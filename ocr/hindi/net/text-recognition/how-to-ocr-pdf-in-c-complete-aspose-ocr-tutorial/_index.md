@@ -242,4 +242,4 @@ dotnet run > extracted_text.txt
 
 ---
 
-![PDF को OCR कैसे करें](/images/how-to-ocr-pdf.png "PDF को OCR कैसे करें – Aspose OCR उदाहरण")
+

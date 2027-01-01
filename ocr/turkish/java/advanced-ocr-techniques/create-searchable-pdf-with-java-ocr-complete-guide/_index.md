@@ -230,6 +230,6 @@ Performans ayarı, lisanslama veya bu iş akışını bir Spring Boot servisine 
 
 ## İlgili Öğreticiler
 
-- [PDF Metnini Tanıma – Aspose.OCR for Java ile OCR İşlemleri](/ocr/english/java/ocr-operations/)
-- [Aspose.OCR for Java'da PDF Belgelerini OCR ile Tanıma](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [.NET'te Aspose.OCR ile PDF OCR Nasıl Yapılır](/ocr/english/net/text-recognition/recognize-pdf/)
+- [PDF Metnini Tanıma – Aspose.OCR for Java ile OCR İşlemleri](/ocr/tr/java/ocr-operations/)
+- [Aspose.OCR for Java'da PDF Belgelerini OCR ile Tanıma](/ocr/tr/java/ocr-operations/recognize-pdf/)
+- [.NET'te Aspose.OCR ile PDF OCR Nasıl Yapılır](/ocr/tr/net/text-recognition/recognize-pdf/)

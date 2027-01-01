@@ -215,6 +215,6 @@ Farklı makbuz düzenleriyle denemeler yapın, yapılandırmayı ayarlayın ve b
 
 ## İlgili Öğreticiler
 
-- [Aspose.OCR kullanarak dil seçimiyle C# içinde görüntü metni çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose.OCR for .NET ile Görüntüden Metin Çıkarma – OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
-- [OCR'da Dikdörtgen Hazırlayarak Görüntüden Metin Çıkarma](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Aspose.OCR kullanarak dil seçimiyle C# içinde görüntü metni çıkarma](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose.OCR for .NET ile Görüntüden Metin Çıkarma – OCR Optimizasyonu](/ocr/tr/net/ocr-optimization/)
+- [OCR'da Dikdörtgen Hazırlayarak Görüntüden Metin Çıkarma](/ocr/tr/net/ocr-optimization/prepare-rectangles/)

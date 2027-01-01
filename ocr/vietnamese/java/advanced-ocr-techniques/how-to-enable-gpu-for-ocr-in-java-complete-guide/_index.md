@@ -68,7 +68,7 @@ Bạn sẽ cần các mục sau trước khi bắt đầu:
 
 Chỉ vậy thôi. Không có dịch vụ bên ngoài, không có tín dụng đám mây, chỉ cần máy của bạn và bộ driver phù hợp.
 
-![Luồng công việc GPU OCR – cách bật xử lý GPU](gpu-ocr-workflow.png)
+
 
 [Luồng công việc GPU OCR – cách bật xử lý GPU](gpu-ocr-workflow.png)
 

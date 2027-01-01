@@ -319,6 +319,6 @@ A: 라이브러리는 언어 팩을 제공합니다. 원하는 언어 모듈을 
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 확장하는 주제로, 완전한 코드 예제와 단계별 설명을 포함하고 있어 API 기능을 마스터하고 다양한 구현 방식을 직접 프로젝트에 적용하는 데 도움이 됩니다.
 
-- [Aspose OCR을 사용해 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [폴더에 대한 OCR 작업으로 이미지에서 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Aspose.OCR for .NET에서 리스트를 이용해 이미지 배치 OCR 수행](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
+- [Aspose OCR을 사용해 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/ko/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [폴더에 대한 OCR 작업으로 이미지에서 텍스트 추출](/ocr/ko/net/ocr-configuration/ocr-operation-with-folder/)
+- [Aspose.OCR for .NET에서 리스트를 이용해 이미지 배치 OCR 수행](/ocr/ko/net/ocr-configuration/ocr-operation-with-list/)

@@ -155,7 +155,7 @@ Total: $1,299.00
 ```
 
 > **Görsel Örneği**  
-> ![recognize text from png output](images/ocr_result.png)  
+>   
 > *Alt metin:* *recognize text from png – konsolda gösterilen örnek OCR sonucu.*
 
 Bu ekran görüntüsü, özel sözlüğümüzün ürün kodunu bozulmadan koruduğu temiz bir çıkarımı gösterir.
@@ -282,5 +282,5 @@ def main():
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen teknikleri temel alan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Aspose OCR Kullanarak Akıştan Görüntü Metni Çıkarma](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Görüntüyü Metne Dönüştür – URL'den Görüntü Üzerinde OCR Yapma](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Aspose OCR Kullanarak Akıştan Görüntü Metni Çıkarma](/ocr/tr/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Görüntüyü Metne Dönüştür – URL'den Görüntü Üzerinde OCR Yapma](/ocr/tr/net/ocr-optimization/perform-ocr-on-image-from-url/)

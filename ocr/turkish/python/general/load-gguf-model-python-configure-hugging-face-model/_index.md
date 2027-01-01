@@ -209,6 +209,6 @@ Benzer bir şey görürseniz, tebrikler—başarıyla **load gguf model python**
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Java’da Aspose.OCR Lisansını Ayarlama ve Doğrulama](/ocr/english/java/ocr-basics/set-license/)
-- [Aspose.OCR Kullanarak Dil Seçimiyle Görüntü Metni OCR Yapma](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Aspose OCR ile Akıştan Görüntü Metni Çıkarma](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Java’da Aspose.OCR Lisansını Ayarlama ve Doğrulama](/ocr/tr/java/ocr-basics/set-license/)
+- [Aspose.OCR Kullanarak Dil Seçimiyle Görüntü Metni OCR Yapma](/ocr/tr/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR ile Akıştan Görüntü Metni Çıkarma](/ocr/tr/net/image-and-drawing-recognition/recognize-image-from-stream/)

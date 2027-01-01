@@ -153,7 +153,7 @@ The quick brown fox jumps over the lazy dog.
 
 ## विज़ुअल ओवरव्यू (वैकल्पिक)
 
-![OCR flow diagram showing aspose ocr java example processing steps](/images/ocr-flow.png){alt="aspose ocr java example flow"}
+
 
 डायग्राम चार‑स्टेप पाइपलाइन दिखाता है: कॉन्फ़िगरेशन → इंजन इनिशियलाइज़ेशन → इमेज रिकग्निशन → सुधरा हुआ आउटपुट।
 
@@ -179,6 +179,6 @@ The quick brown fox jumps over the lazy dog.
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर कर सकें।
 
-- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/hi/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/hi/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/hi/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

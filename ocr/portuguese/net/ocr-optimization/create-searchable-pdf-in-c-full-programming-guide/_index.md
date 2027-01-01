@@ -47,7 +47,7 @@ Ao final deste guia você será capaz de:
 
 Se você tem tudo isso, vamos começar.
 
-![Create searchable PDF with Aspose OCR](image.png "Create searchable PDF with Aspose OCR")
+
 
 ## Criar PDF pesquisável – Visão geral
 

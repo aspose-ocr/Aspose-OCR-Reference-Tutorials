@@ -265,6 +265,6 @@ OCR result: The quick brown fox jumps over the lazy dog.
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में निपुण हो सकें और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण कर सकें।
 
-- [Aspose के साथ C# में OCR भाषा मॉडल डाउनलोड – पूर्ण गाइड](/ocr/english/net/ocr-configuration/download-ocr-language-model-in-c-with-aspose-full-guide/)
-- [C# में OCR भाषा समर्थन जांचें – पूर्ण गाइड](/ocr/english/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/)
-- [Aspose.OCR का उपयोग करके भाषा चयन के साथ छवि टेक्स्ट निकालें](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose के साथ C# में OCR भाषा मॉडल डाउनलोड – पूर्ण गाइड](/ocr/hi/net/ocr-configuration/download-ocr-language-model-in-c-with-aspose-full-guide/)
+- [C# में OCR भाषा समर्थन जांचें – पूर्ण गाइड](/ocr/hi/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/)
+- [Aspose.OCR का उपयोग करके भाषा चयन के साथ छवि टेक्स्ट निकालें](/ocr/hi/net/ocr-configuration/ocr-operation-with-language-selection/)

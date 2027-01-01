@@ -143,7 +143,7 @@ if __name__ == "__main__":
 
 PDF セクションのコメントアウトを外すと、`article_searchable.pdf` も生成されます。この PDF は任意のビューアで開き、**Ctrl + F** の検索ボックスで単語を即座に見つけることができます。
 
-![画像で OCR を実行した例の出力](example.png "画像で OCR – hOCR と PDF の結果")
+
 
 ## OcrEngine を使って PNG からテキストを抽出する方法
 

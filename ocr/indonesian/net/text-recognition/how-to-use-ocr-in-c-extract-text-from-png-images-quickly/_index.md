@@ -228,4 +228,4 @@ Cobalah dengan dokumen Anda sendiri, bereksperimen dengan bahasa berbeda, dan mu
 - **Pembersihan pasca‑OCR** menggunakan regular expression untuk menormalkan tanggal, jumlah, atau ID.  
 - **Integrasi dengan Azure Cognitive Services** jika Anda memerlukan OCR berbasis cloud dengan fitur tambahan.  
 
-Silakan tinggalkan komentar jika Anda mengalami kendala, atau bagikan bagaimana Anda memperluas alur dasar ini. Selamat coding!   (Image: ![OCR result screenshot showing extracted text](/images/ocr-result.png){.align-center alt="how to use OCR example output"} )
+Silakan tinggalkan komentar jika Anda mengalami kendala, atau bagikan bagaimana Anda memperluas alur dasar ini. Selamat coding!   (Image:  )

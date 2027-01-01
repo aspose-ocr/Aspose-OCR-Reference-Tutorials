@@ -86,7 +86,7 @@ var ocrEngine = new OcrEngine
 
 > **Pro‑Tipp:** Wenn Sie mit Aufnahmen bei schwachem Licht arbeiten, fügen Sie vor der Binarisierung einen `ContrastFilter` hinzu. Für unser Beispiel ist er nicht erforderlich, spart aber oft einige Kopfschmerzen.  
 
-![Diagramm der OCR-Pipeline](ocr-pipeline.png "Diagramm der OCR-Pipeline")  
+  
 
 > *Alt‑Text:* Diagramm der OCR-Pipeline  
 

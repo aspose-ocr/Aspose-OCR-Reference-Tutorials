@@ -138,7 +138,7 @@ Si el resultado contiene símbolos extraños, verifica que hayas habilitado el i
 
 Si prefieres un diagrama rápido del flujo, mira la imagen a continuación.
 
-![Improve OCR accuracy flow diagram](/images/ocr-accuracy-flow.png "Diagram showing steps to improve OCR accuracy")
+
 
 ## Consejos avanzados para seguir **mejorando la precisión OCR**
 

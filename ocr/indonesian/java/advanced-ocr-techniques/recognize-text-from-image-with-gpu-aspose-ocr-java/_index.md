@@ -116,7 +116,7 @@ System.out.println("GPU‑accelerated result:\n" + extractedText);
 
 Jika semuanya terhubung dengan benar, Anda akan melihat teks yang ditranskripsi muncul seketika. Pada RTX 2060 yang sederhana, gambar 3000 × 2000 px diproses dalam kurang dari satu detik.
 
-![mengenali teks dari gambar menggunakan GPU Aspose OCR](/images/gpu-ocr-demo.png "Demo OCR dipercepat GPU")
+
 
 *Teks alt gambar:* **recognize text from image** – tangkapan layar output konsol setelah OCR GPU.
 

@@ -244,6 +244,6 @@ engine.Language = Language.Arabic;             // For Arabic script
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Εξαγωγή κειμένου από εικόνα C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Αναγνώριση κειμένου σε εικόνα με Aspose OCR για πολλαπλές γλώσσες](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Εξαγωγή Κειμένου από Εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/english/net/ocr-optimization/)
+- [Εξαγωγή κειμένου από εικόνα C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/el/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Αναγνώριση κειμένου σε εικόνα με Aspose OCR για πολλαπλές γλώσσες](/ocr/el/net/ocr-settings/working-with-different-languages/)
+- [Εξαγωγή Κειμένου από Εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/el/net/ocr-optimization/)

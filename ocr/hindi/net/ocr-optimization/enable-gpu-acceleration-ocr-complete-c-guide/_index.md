@@ -242,6 +242,6 @@ class GpuDemo
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का अन्वेषण कर सकें।
 
-- [Aspose.OCR का उपयोग करके भाषा चयन के साथ C# में इमेज टेक्स्ट निकालें](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [एकाधिक भाषाओं के लिए Aspose OCR के साथ इमेज टेक्स्ट पहचानें](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Aspose.OCR for .NET का उपयोग करके इमेज से टेक्स्ट निकालने का तरीका](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Aspose.OCR का उपयोग करके भाषा चयन के साथ C# में इमेज टेक्स्ट निकालें](/ocr/hi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [एकाधिक भाषाओं के लिए Aspose OCR के साथ इमेज टेक्स्ट पहचानें](/ocr/hi/net/ocr-settings/working-with-different-languages/)
+- [Aspose.OCR for .NET का उपयोग करके इमेज से टेक्स्ट निकालने का तरीका](/ocr/hi/net/text-recognition/get-recognition-result/)

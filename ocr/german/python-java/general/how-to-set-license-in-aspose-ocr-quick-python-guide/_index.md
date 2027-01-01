@@ -161,7 +161,7 @@ Pro‑Tipp: Packen Sie den Aufruf `set_license` in einen eigenen `try/except`‑
 
 ## Visual Summary
 
-![how to set license in Aspose OCR example](/images/aspose-ocr-license.png "how to set license in Aspose OCR example")
+
 
 *Der Screenshot zeigt, dass das Skript nach einer erfolgreichen Aktivierung „License OK“ ausgibt.*
 

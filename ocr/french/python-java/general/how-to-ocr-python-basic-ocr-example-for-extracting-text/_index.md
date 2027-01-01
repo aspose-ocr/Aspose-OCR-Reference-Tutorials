@@ -182,4 +182,4 @@ N’hésitez pas à expérimenter — remplacez le backend OCR, ajustez le p
 
 Des questions sur les cas limites, les packs de langues ou l’optimisation des performances ? Laissez un commentaire ci‑dessous, et bon codage ! 
 
-![exemple de how to ocr python](/images/ocr-python-example.png "Capture d'écran de la sortie du script how to ocr python")
+

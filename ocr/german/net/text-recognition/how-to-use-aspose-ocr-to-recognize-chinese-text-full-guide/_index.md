@@ -42,7 +42,7 @@ Am Ende dieser Anleitung haben Sie eine ausführbare C#‑Konsolenanwendung, die
 
 Das war’s – nichts weiter. Lassen Sie uns beginnen.
 
-![Beispiel zur Verwendung von Aspose OCR](/images/how-to-use-aspose-ocr.png "Beispiel zur Verwendung von Aspose OCR")
+
 
 ## Schritt 1: Installieren des Aspose.OCR NuGet‑Pakets
 

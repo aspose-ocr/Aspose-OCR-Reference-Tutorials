@@ -205,7 +205,7 @@ Pokud potřebujete zkontrolovat, co OCR engine vidí po předzpracování, můž
         ImageIO.write(processed, "png", new File("processed.png"));
 ```
 
-![příklad předzpracování obrázku pro OCR](/images/ocr-preprocess-example.png "předzpracování obrázku pro OCR – před a po zvýšení kontrastu")
+
 [preprocess image for OCR example](/images/ocr-preprocess-example.png "preprocess image for OCR – before and after contrast boost")
 
 *Obrázek výše ukazuje, jak zvýšení kontrastu a odšumění promění rozmazaný sken na čistý, připravený pro OCR obrázek.*

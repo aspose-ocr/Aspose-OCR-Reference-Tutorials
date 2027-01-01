@@ -302,6 +302,6 @@ Happy coding, en moge je applicaties altijd de wereld correct lezen!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑aanpakken in je eigen projecten te verkennen.
 
-- [Hoe OCR‑beeldtekst met taal te gebruiken met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Tekst uit afbeeldingen extraheren – OCR‑basis met Aspose.OCR voor Java](/ocr/english/java/ocr-basics/)
-- [Hoe OCR te gebruiken - Geavanceerde technieken met Aspose.OCR voor Java](/ocr/english/java/advanced-ocr-techniques/)
+- [Hoe OCR‑beeldtekst met taal te gebruiken met Aspose.OCR](/ocr/nl/java/ocr-operations/perform-ocr-language-selection/)
+- [Tekst uit afbeeldingen extraheren – OCR‑basis met Aspose.OCR voor Java](/ocr/nl/java/ocr-basics/)
+- [Hoe OCR te gebruiken - Geavanceerde technieken met Aspose.OCR voor Java](/ocr/nl/java/advanced-ocr-techniques/)

@@ -200,6 +200,6 @@ Welcome to our multilingual brochure.
 
 다음 튜토리얼들은 이번 가이드에서 다룬 기술을 기반으로 하여 관련 주제를 심도 있게 다룹니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 다양한 구현 방식을 직접 프로젝트에 적용할 수 있도록 도와줍니다.
 
-- [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
+- [Convert Image to Text – Perform OCR on Image from URL](/ocr/ko/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/ko/net/ocr-optimization/)
+- [recognize text image with Aspose OCR for multiple languages](/ocr/ko/net/ocr-settings/working-with-different-languages/)

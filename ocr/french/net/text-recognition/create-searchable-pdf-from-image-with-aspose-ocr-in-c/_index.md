@@ -167,7 +167,7 @@ namespace SearchablePdfDemo
 
 Enregistrez, compilez et exécutez (`dotnet run`). Si tout est correctement configuré, vous verrez le message ✅ et un tout nouveau PDF consultable dans `YOUR_DIRECTORY`.
 
-![Exemple de création de PDF consultable](/images/searchable-pdf.png "Créer un PDF consultable à partir d'une image avec Aspose OCR")
+
 
 ## Questions fréquentes
 

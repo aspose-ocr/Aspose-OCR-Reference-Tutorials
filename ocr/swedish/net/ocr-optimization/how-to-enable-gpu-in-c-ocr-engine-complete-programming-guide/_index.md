@@ -210,7 +210,7 @@ Redo för nästa nivå? Prova att mata in en bildbatch genom en `Parallel.ForEac
 
 Om du stöter på problem eller har idéer för förbättringar, lämna en kommentar—lycka till med kodandet!  
 
-![hur man aktiverar gpu i OCR‑motor](/images/ocr-gpu-setup.png "Diagram som visar GPU‑aktiverad OCR‑pipeline – hur man aktiverar gpu")
+
 
 ---
 
@@ -218,6 +218,6 @@ Om du stöter på problem eller har idéer för förbättringar, lämna en komme
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [How to Use Aspose to Recognize Image from Stream in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/sv/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [How to Use Aspose to Recognize Image from Stream in OCR Image Recognition](/ocr/sv/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/sv/net/ocr-settings/set-threshold-value/)

@@ -156,7 +156,7 @@ def plot_character_grid(chars, title="OCR Character Set"):
 plot_character_grid(latin_chars, title="Latin OCR Character Set")
 ```
 
-> **Teks alt gambar:** ![diagram set karakter OCR](ocr_character_set.png){alt="ikhtisar set karakter OCR"}
+> **Teks alt gambar:** 
 
 Diagram tidak diperlukan untuk solusi inti, tetapi ini menunjukkan bagaimana Anda dapat **use OCR engine** metadata di luar pencetakan biasa.
 
@@ -202,6 +202,6 @@ Menggabungkan semuanya, berikut satu skrip yang dapat Anda salin‑tempel dan ja
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Tutorial Aspose OCR – Pengenalan Karakter Optik](/ocr/english/)
-- [Pemrosesan Pasca OCR – Dapatkan Pilihan Karakter](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [Cara Mengatur Nilai Ambang pada Pengenalan Gambar OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Tutorial Aspose OCR – Pengenalan Karakter Optik](/ocr/id/)
+- [Pemrosesan Pasca OCR – Dapatkan Pilihan Karakter](/ocr/id/net/text-recognition/get-choices-for-recognized-characters/)
+- [Cara Mengatur Nilai Ambang pada Pengenalan Gambar OCR](/ocr/id/net/ocr-settings/set-threshold-value/)

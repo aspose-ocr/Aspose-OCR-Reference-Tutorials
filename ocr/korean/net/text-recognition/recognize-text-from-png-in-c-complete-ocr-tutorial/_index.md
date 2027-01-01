@@ -250,6 +250,6 @@ OCR은 강력한 모델만큼이나 깨끗한 입력이 중요하다는 점을 �
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스에는 단계별 설명과 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.OCR .NET을 사용한 이미지에서 텍스트 추출](/ocr/english/net/image-and-drawing-recognition/)
-- [Aspose.OCR을 이용한 언어 선택이 가능한 이미지 텍스트 추출 C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [OCR 사용 방법 - 텍스트 영역 감지 없이 이미지 인식](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
+- [Aspose.OCR .NET을 사용한 이미지에서 텍스트 추출](/ocr/ko/net/image-and-drawing-recognition/)
+- [Aspose.OCR을 이용한 언어 선택이 가능한 이미지 텍스트 추출 C#](/ocr/ko/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [OCR 사용 방법 - 텍스트 영역 감지 없이 이미지 인식](/ocr/ko/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)

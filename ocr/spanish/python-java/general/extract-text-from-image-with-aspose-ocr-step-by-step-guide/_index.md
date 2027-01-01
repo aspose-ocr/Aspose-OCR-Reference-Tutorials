@@ -192,4 +192,4 @@ Ahora dispones de un método sólido y listo para producción para **extraer tex
 
 ¡Feliz codificación, y que tu texto extraído siempre sea limpio!  
 
-![Diagrama de flujo que muestra cómo extraer texto de una imagen usando Aspose OCR](workflow.png){: .center-image alt="Diagrama de flujo para extraer texto de una imagen usando Aspose OCR"}
+

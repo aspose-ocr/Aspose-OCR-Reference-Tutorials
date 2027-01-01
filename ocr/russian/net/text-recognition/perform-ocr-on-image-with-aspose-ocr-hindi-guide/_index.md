@@ -258,6 +258,6 @@ Recognized text:
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Извлечение текста из изображения C# с выбором языка с использованием Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Распознавание текста на изображении с Aspose OCR для нескольких языков](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Извлечение текста из изображения — оптимизация OCR с Aspose.OCR для .NET](/ocr/english/net/ocr-optimization/)
+- [Извлечение текста из изображения C# с выбором языка с использованием Aspose.OCR](/ocr/ru/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Распознавание текста на изображении с Aspose OCR для нескольких языков](/ocr/ru/net/ocr-settings/working-with-different-languages/)
+- [Извлечение текста из изображения — оптимизация OCR с Aspose.OCR для .NET](/ocr/ru/net/ocr-optimization/)

@@ -41,7 +41,7 @@ In questa guida percorreremo l'intero processo: dall'installazione dell'SDK alla
 
 > **Pro tip:** Se sei su una macchina nuova, esegui `dotnet restore` dopo aver aggiunto il pacchetto per assicurarti che tutte le dipendenze vengano scaricate correttamente.
 
-![esempio di riconoscimento del testo cinese](/images/ocr-chinese.png "Esempio di riconoscimento del testo cinese da un JPG")
+
 
 *Testo alternativo dell'immagine: “riconoscere testo cinese da un JPEG usando Aspose.OCR”*
 

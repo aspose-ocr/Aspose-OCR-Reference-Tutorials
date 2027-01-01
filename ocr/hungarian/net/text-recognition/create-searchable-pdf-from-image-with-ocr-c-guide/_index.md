@@ -183,4 +183,4 @@ Ezek mind ugyanarra az alapmintára épülnek, amit bemutattunk: betöltés, fel
 
 *Készen állsz, hogy a beolvasott archívumaidat kereshető PDF‑ekké alakítsd? Szerezd meg a kódot, irányítsd a képeidre, és hagyd, hogy az Aspose végezze a nehéz munkát. Boldog kódolást!*
 
-![Kereshető PDF példa](/images/create-searchable-pdf.png "Illusztráció egy képből generált kereshető PDF-ről")
+

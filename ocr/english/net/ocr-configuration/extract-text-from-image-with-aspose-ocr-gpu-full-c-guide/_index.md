@@ -41,7 +41,7 @@ We'll walk through a complete, ready‑to‑run C# example, explain why each lin
 
 ---
 
-![Diagram showing the flow of extracting text from image using Aspose OCR GPU engine](extract-text-from-image-aspose-ocr-gpu.png "extract text from image using Aspose OCR GPU")
+
 
 ## Step 1: Initialize the Aspose OCR Engine for GPU Processing
 

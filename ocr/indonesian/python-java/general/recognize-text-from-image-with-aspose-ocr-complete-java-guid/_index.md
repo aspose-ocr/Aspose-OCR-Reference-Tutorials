@@ -223,6 +223,6 @@ Apa selanjutnya? Cobalah mengalirkan teks yang diekstrak ke pipeline pemrosesan 
 
 Selamat coding! Jika Anda mengalami kendala, silakan tinggalkan komentar di bawah—mari kita selesaikan bersama.
 
-![Screenshot hasil OCR di konsol – mengenali teks dari gambar](/images/ocr_console_result.png "contoh mengenali teks dari gambar")
+
 
 ---

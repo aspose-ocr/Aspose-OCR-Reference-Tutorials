@@ -159,7 +159,7 @@ The quick brown fox jumps over the lazy dog.
 
 ## Οπτική Επισκόπηση
 
-![Διάγραμμα ροής εξαγωγής κειμένου από εικόνα](ocr_flow.png "Εξαγωγή κειμένου από εικόνα")
+
 
 Το παραπάνω διάγραμμα απεικονίζει τη ροή εργασίας: **create OCR engine → apply median filter → load image for OCR → run OCR recognition → get text**. Είναι μια γρήγορη αναφορά που μπορείτε να καρφιτσώσετε στο γραφείο σας.
 

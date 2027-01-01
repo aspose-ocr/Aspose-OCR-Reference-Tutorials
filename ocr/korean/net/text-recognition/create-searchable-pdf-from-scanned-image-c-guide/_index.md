@@ -40,7 +40,7 @@ url: /ko/net/text-recognition/create-searchable-pdf-from-scanned-image-c-guide/
 
 이것만 있으면 됩니다—추가 라이브러리나 복잡한 설정은 필요 없습니다. 준비됐나요? 시작해봅시다.
 
-![Create searchable PDF example](create-searchable-pdf.png "create searchable pdf example")
+
 
 ## Step 1 – OCR 엔진 초기화 (Create Searchable PDF)
 

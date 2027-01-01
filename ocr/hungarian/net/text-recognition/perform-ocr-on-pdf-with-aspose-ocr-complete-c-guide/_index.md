@@ -282,6 +282,6 @@ Most mutattuk meg, **hogyan kell OCR-t végrehajtani PDF** fájlokon az Aspose.O
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [PDF szöveg felismerése – OCR műveletek Aspose.OCR for Java-val](/ocr/english/java/ocr-operations/)
-- [Hogyan OCR-elj PDF-et .NET-ben az Aspose.OCR-rel](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Képek konvertálása PDF‑é C#‑ban – Többoldalas OCR eredmény mentése](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
+- [PDF szöveg felismerése – OCR műveletek Aspose.OCR for Java-val](/ocr/hu/java/ocr-operations/)
+- [Hogyan OCR-elj PDF-et .NET-ben az Aspose.OCR-rel](/ocr/hu/net/text-recognition/recognize-pdf/)
+- [Képek konvertálása PDF‑é C#‑ban – Többoldalas OCR eredmény mentése](/ocr/hu/net/ocr-optimization/save-multipage-result-as-document/)

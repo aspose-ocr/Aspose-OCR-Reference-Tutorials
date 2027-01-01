@@ -141,7 +141,7 @@ Jetzt haben Sie erfolgreich **download ocr model** durchgeführt, das Verzeichni
 
 Unten sehen Sie ein einfaches Diagramm, das den Ablauf von der Konfiguration bis zum einsatzbereiten Modell zeigt.  
 
-![Download‑OCR‑Modell‑Flussdiagramm, das Konfiguration, automatischen Download und lokalen Pfad zeigt](/images/download-ocr-model-flow.png)
+
 
 *Alt‑Text enthält das Haupt‑Keyword für SEO.*
 

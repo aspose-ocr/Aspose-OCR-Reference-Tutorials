@@ -224,7 +224,7 @@ Each `.txt` contains the raw OCR output. Open any file and you’ll see the extr
 
 Есть вопросы? Оставляйте комментарии ниже, и счастливого кодинга!
 
-![Workflow diagram of python batch ocr tutorial processing multiple PNG files in parallel](/images/python-batch-ocr-workflow.png){.center width=600 alt="Схема рабочего процесса python batch ocr tutorial по обработке нескольких PNG‑файлов параллельно"}
+
 
 ---
 
@@ -232,6 +232,6 @@ Each `.txt` contains the raw OCR output. Open any file and you’ll see the extr
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Aspose OCR Tutorial – Оптическое распознавание символов](/ocr/english/)
-- [Как пакетно распознавать изображения OCR со списком в Aspose.OCR для .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Извлечение текста из изображения C# с выбором языка с помощью Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose OCR Tutorial – Оптическое распознавание символов](/ocr/ru/)
+- [Как пакетно распознавать изображения OCR со списком в Aspose.OCR для .NET](/ocr/ru/net/ocr-configuration/ocr-operation-with-list/)
+- [Извлечение текста из изображения C# с выбором языка с помощью Aspose.OCR](/ocr/ru/net/ocr-configuration/ocr-operation-with-language-selection/)

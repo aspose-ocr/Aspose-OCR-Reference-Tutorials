@@ -40,7 +40,7 @@ Chúng ta sẽ đề cập cách **load image for OCR**, cách **create OCR engi
 
 Nếu bạn đã có những thứ trên, tuyệt vời — bạn đã sẵn sàng. Nếu chưa, tải Python từ python.org và chạy lệnh pip; chỉ mất một phút.
 
-![perform OCR on image example](/images/ocr-example.png)
+
 
 *Alt text: ví dụ thực hiện OCR trên hình ảnh – kết quả mẫu hiển thị văn bản đã trích xuất.*
 

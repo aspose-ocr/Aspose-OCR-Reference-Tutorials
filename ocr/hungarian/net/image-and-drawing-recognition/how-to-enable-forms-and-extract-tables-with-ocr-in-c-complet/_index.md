@@ -210,7 +210,7 @@ You now know **how to enable forms c#**, **how to extract tables c#**, and the e
 
 Next, try swapping the sample image for a multi‑page invoice PDF, experiment with `ocrEngine.Config.AutoRotate`, or pipe the extracted data into a database. Those extensions will deepen your mastery of **detect tables OCR** and **use OCR C#** in production scenarios.
 
-![hogyan engedélyezzük az űrlapokat OCR C#-val](image.png)
+
 [hogyan engedélyezzük az űrlapokat OCR C#-val](image.png)
 
 ---

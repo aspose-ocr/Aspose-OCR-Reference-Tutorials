@@ -308,7 +308,7 @@ Sekarang bagian mana pun dari sistem Anda—API web, layanan latar belakang, ata
 
 ## Ikhtisar Visual (Gambar)
 
-![Diagram yang menunjukkan pipeline pra‑pemrosesan gambar untuk OCR: input → binary threshold → denoise → OCR engine → output text](preprocess-ocr-pipeline.png "pipeline pra‑pemrosesan gambar untuk OCR")
+
 
 *Alt text:* *ilustrasi pipeline pra‑pemrosesan gambar untuk OCR*
 
@@ -333,6 +333,6 @@ Jika Anda mengikuti langkah‑langkah di atas, Anda akan melihat akurasi yang ja
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menggunakan AspOCR: Filter OCR Pra‑pemrosesan Gambar untuk .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Cara Mengatur Nilai Ambang pada Pengakuan Gambar OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [Cara Mengekstrak Teks dari Gambar Menggunakan Aspose.OCR untuk .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Cara Menggunakan AspOCR: Filter OCR Pra‑pemrosesan Gambar untuk .NET](/ocr/id/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Cara Mengatur Nilai Ambang pada Pengakuan Gambar OCR](/ocr/id/net/ocr-settings/set-threshold-value/)
+- [Cara Mengekstrak Teks dari Gambar Menggunakan Aspose.OCR untuk .NET](/ocr/id/net/text-recognition/get-recognition-result/)

@@ -240,12 +240,12 @@ Sorularınız mı var ya da sonuçlarınızı paylaşmak mı istiyorsunuz? Aşa�
 
 ---
 
-![Java’da OCR kullanımı örneği](/images/ocr-java-example.png "Java’da OCR Kullanımı – Aspose demo ekran görüntüsü")
+
 
 ## Sonraki Öğrenmeniz Gerekenler
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Aspose.OCR Kullanarak Görüntü Metnini Dil ile OCR Yapma](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Aspose.OCR Detect Areas Modu ile Java’da Görüntüden Metin Çıkarma](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [OCR Kullanımı - Java için Aspose.OCR ile İleri Teknikler](/ocr/english/java/advanced-ocr-techniques/)
+- [Aspose.OCR Kullanarak Görüntü Metnini Dil ile OCR Yapma](/ocr/tr/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose.OCR Detect Areas Modu ile Java’da Görüntüden Metin Çıkarma](/ocr/tr/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [OCR Kullanımı - Java için Aspose.OCR ile İleri Teknikler](/ocr/tr/java/advanced-ocr-techniques/)

@@ -178,6 +178,6 @@ public class GpuOcrExample {
 
 以下教學與本篇內容緊密相關，能進一步深化你的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，或在專案中探索替代實作方式。
 
-- [使用 Aspose OCR 識別文字圖像 – 完整 Java OCR 教學](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [使用 Aspose.OCR Detect Areas Mode 從 Java 圖片擷取文字](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [使用 Aspose.OCR BufferedImage 在 Java 中將圖像轉換為文字](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [使用 Aspose OCR 識別文字圖像 – 完整 Java OCR 教學](/ocr/zh-hant/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [使用 Aspose.OCR Detect Areas Mode 從 Java 圖片擷取文字](/ocr/zh-hant/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [使用 Aspose.OCR BufferedImage 在 Java 中將圖像轉換為文字](/ocr/zh-hant/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

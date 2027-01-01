@@ -177,7 +177,7 @@ Se tudo estiver conectado corretamente, você verá uma string de caracteres rec
 
 ## Visão Geral Visual (Opcional)
 
-![Diagrama mostrando o fluxo de configuração do modelo Aspose OCR](image.png)
+
 
 *O diagrama ilustra o fluxo de import → configuração → inicialização do motor → execução do OCR, destacando a etapa de download automático.*
 
@@ -225,6 +225,6 @@ Cada um desses tópicos se baseia na fundação que acabamos de construir, e tod
 
 Os tutoriais abaixo cobrem tópicos intimamente relacionados que expandem as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Extrair Texto de Imagem com Aspose OCR – Guia Passo‑a‑Passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Como Extrair Texto de Imagem Usando Aspose.OCR para .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Extrair texto de imagem em C# com seleção de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extrair Texto de Imagem com Aspose OCR – Guia Passo‑a‑Passo](/ocr/pt/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Como Extrair Texto de Imagem Usando Aspose.OCR para .NET](/ocr/pt/net/text-recognition/get-recognition-result/)
+- [Extrair texto de imagem em C# com seleção de idioma usando Aspose.OCR](/ocr/pt/net/ocr-configuration/ocr-operation-with-language-selection/)

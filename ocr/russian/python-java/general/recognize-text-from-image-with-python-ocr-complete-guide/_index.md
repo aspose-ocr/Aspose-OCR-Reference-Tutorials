@@ -235,6 +235,6 @@ if __name__ == "__main__":
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/ru/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/ru/net/ocr-optimization/prepare-rectangles/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/ru/net/ocr-optimization/)

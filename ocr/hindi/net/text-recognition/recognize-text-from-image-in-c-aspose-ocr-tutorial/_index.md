@@ -120,7 +120,7 @@ Hello World
 
 यदि इमेज धुंधली है, तो आप देखेंगे कि रॉ टेक्स्ट में अजीब कैरेक्टर्स होते हैं, जबकि स्पेल‑चेक्ड लाइन आमतौर पर अधिक स्वाभाविक पढ़ती है।
 
-![Diagram showing the flow to recognize text from image using Aspose OCR](/images/ocr-flow.png "recognize text from image workflow")
+
 
 *ध्यान दें कि alt टेक्स्ट में मुख्य कीवर्ड शामिल है, जो सर्च क्रॉलर्स और स्क्रीन रीडर्स दोनों की मदद करता है।*
 

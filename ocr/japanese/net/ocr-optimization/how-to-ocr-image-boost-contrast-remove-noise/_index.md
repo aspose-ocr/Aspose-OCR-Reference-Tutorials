@@ -35,7 +35,7 @@ url: /ja/net/ocr-optimization/how-to-ocr-image-boost-contrast-remove-noise/
 
 以上です。 これらが揃っていれば、すぐにコードに取り掛かれます。
 
-![画像の OCR 例](/images/ocr-demo.png){alt="画像の OCR 例"}
+
 
 ## ステップ 1: OCR エンジンの初期化 – 正しく画像の OCR を行う方法  
 

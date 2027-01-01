@@ -193,7 +193,7 @@ Substitua as chamadas `Console.WriteLine` por `File.AppendAllText("output.txt", 
 
 ## Ilustração da Imagem
 
-![exemplo de reconhecimento de texto russo](/images/recognize-russian-text.png "Captura de tela mostrando a saída OCR para texto russo")
+
 
 *A imagem acima demonstra a saída do console quando **reconhecer texto russo** é realizado em um PDF de idiomas mistos.*
 

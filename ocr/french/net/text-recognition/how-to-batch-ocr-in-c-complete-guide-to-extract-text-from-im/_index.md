@@ -110,7 +110,7 @@ YOUR_DIRECTORY/doc3.tif: Shipping Manifest – Batch 07 – Items:
 
 L’extrait ci‑dessus affiche un aperçu court, pratique lorsque vous avez des dizaines de fichiers et que vous voulez simplement vérifier que l’OCR capte bien le texte.
 
-![how to batch OCR preview](/images/batch-ocr-preview.png "Illustration of how to batch OCR results in console")
+
 
 > **Cas limite :** Si `result.Text` est vide, le rappel est tout de même déclenché. Vous pouvez choisir de consigner un avertissement ou de déplacer le fichier vers un dossier « needs‑review ». Cela évite de perdre silencieusement des données pendant l’**extraction de texte par lots**.
 

@@ -67,7 +67,7 @@ url: /zh/net/text-recognition/how-to-ocr-arabic-text-in-c-complete-guide/
 
 不需要额外的 OCR 引擎或外部工具；Aspose.OCR 会在首次运行代码时自动下载阿拉伯语言数据。
 
-![OCR 阿拉伯语示例](/images/how-to-ocr-arabic.png "OCR 阿拉伯语示例")
+
 
 *图片替代文字：OCR 阿拉伯语示例，显示识别出的阿拉伯文本在控制台的输出。*
 
@@ -241,6 +241,6 @@ engine.Configuration.Language = Language.Arabic | Language.English;
 
 ## 相关教程
 
-- [使用 Aspose.OCR 进行语言选择的 C# 图像文本提取](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [使用 Aspose OCR 识别多语言文本图像](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [通过准备矩形在 OCR 中提取图像文本的方法](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [使用 Aspose.OCR 进行语言选择的 C# 图像文本提取](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [使用 Aspose OCR 识别多语言文本图像](/ocr/zh/net/ocr-settings/working-with-different-languages/)
+- [通过准备矩形在 OCR 中提取图像文本的方法](/ocr/zh/net/ocr-optimization/prepare-rectangles/)

@@ -187,7 +187,7 @@ Pokud OCR engine nenašel žádný text, `ocrResult.getText()` vrátí prázdný
 
 Všechny tyto rozšíření staví na základním vzoru, který jsme právě probrali: **load image for OCR**, konfigurace **how to set OCR**, definování oblasti, spuštění engine a zpracování výsledku.
 
-![Screenshot showing ROI highlighted on a form – load image for OCR example](roi-screenshot.png "příklad load image for OCR")
+
 
 *Text alternativy obrázku: load image for OCR – zvýrazněná oblast zájmu na ukázkovém formuláři.*
 

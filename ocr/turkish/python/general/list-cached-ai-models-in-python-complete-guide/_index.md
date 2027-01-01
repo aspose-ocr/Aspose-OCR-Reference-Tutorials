@@ -302,6 +302,6 @@ Bir sonraki adıma hazır mısınız? Betiği eksik modelleri otomatik olarak in
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere yakın konuları kapsar ve adım‑adım açıklamalarla tam çalışan kod örnekleri içerir; böylece ek API özelliklerini ustalaşabilir ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Aspose.OCR for .NET ile List Kullanarak OCR Görüntülerini Toplu İşleme](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Aspose.OCR ile Dil Seçimi Kullanarak Görüntü Metni Çıkarma C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose.OCR for .NET ile ZIP Arşivlerinden Metin Çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [Aspose.OCR for .NET ile List Kullanarak OCR Görüntülerini Toplu İşleme](/ocr/tr/net/ocr-configuration/ocr-operation-with-list/)
+- [Aspose.OCR ile Dil Seçimi Kullanarak Görüntü Metni Çıkarma C#](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose.OCR for .NET ile ZIP Arşivlerinden Metin Çıkarma](/ocr/tr/net/ocr-configuration/ocr-operation-with-archive/)

@@ -235,7 +235,7 @@ Sekarang Anda memiliki file persisten yang dapat Anda kirim ke layanan lain.
 
 ## Ringkasan Visual
 
-![contoh mengonversi gambar ke json](convert-image-to-json.png "contoh mengonversi gambar ke json")
+
 
 *Tangkapan layar menunjukkan output konsol dari payload JSON setelah menjalankan demo.*
 

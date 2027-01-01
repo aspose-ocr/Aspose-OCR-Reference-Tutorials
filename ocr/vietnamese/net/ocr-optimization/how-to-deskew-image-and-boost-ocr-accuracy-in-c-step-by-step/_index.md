@@ -37,7 +37,7 @@ Nếu bạn từng hướng camera điện thoại vào một hoá đơn, một 
 
 Không cần công cụ bên thứ ba phức tạp—chỉ cần thư viện Aspose.OCR và một chút kiến thức C#.
 
-![Ví dụ cách định hướng lại hình ảnh](/images/deskew-demo.png "Cách định hướng lại hình ảnh – gốc vs đã chỉnh")
+
 
 ---
 

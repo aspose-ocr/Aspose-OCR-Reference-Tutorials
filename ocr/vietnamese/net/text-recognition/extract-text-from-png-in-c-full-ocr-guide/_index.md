@@ -244,4 +244,4 @@ Nếu bạn đã sẵn sàng bước tiếp, hãy thử đưa các tệp JPEG ho
 
 Có câu hỏi về các trường hợp biên, tối ưu hiệu năng, hoặc giấy phép? Để lại bình luận hoặc liên hệ cộng đồng Aspose—chúc lập trình vui!  
 
-![Extract text from PNG example](extract-text-png.png "Extract text from PNG using Aspose OCR")
+

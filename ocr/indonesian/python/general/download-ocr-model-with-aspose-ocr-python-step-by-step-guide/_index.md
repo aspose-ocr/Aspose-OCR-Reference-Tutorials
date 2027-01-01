@@ -141,7 +141,7 @@ Sekarang Anda telah berhasil **download ocr model**, mengatur direktori, dan men
 
 Berikut diagram sederhana yang menunjukkan alur dari konfigurasi hingga model siap pakai.  
 
-![diagram alur download ocr model yang menunjukkan konfigurasi, unduhan otomatis, dan jalur lokal](/images/download-ocr-model-flow.png)
+
 
 ---
 

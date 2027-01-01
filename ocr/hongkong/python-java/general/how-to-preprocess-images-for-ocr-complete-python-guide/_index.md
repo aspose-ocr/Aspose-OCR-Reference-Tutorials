@@ -76,7 +76,7 @@ url: /zh-hant/python-java/general/how-to-preprocess-images-for-ocr-complete-pyth
 
 以下逐步說明每個步驟的意義，並提供完整程式碼。
 
-![如何為 OCR 前處理圖像範例](image.png "如何為 OCR 前處理圖像範例")
+
 
 ## 步驟 1：建立 OCR 引擎實例
 
@@ -218,6 +218,6 @@ Die schnelle braune Füchsin springt über den faulen Hund.
 
 以下教學與本指南緊密相關，能在此基礎上延伸技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在專案中探索其他實作方式。
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/zh-hant/net/ocr-settings/set-threshold-value/)
+- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/zh-hant/net/image-and-drawing-recognition/perform-ocr-on-image/)

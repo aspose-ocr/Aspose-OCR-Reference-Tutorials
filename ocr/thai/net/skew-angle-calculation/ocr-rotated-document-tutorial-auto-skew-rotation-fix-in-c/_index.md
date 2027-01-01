@@ -256,6 +256,6 @@ dotnet run
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบต่าง ๆ ในโครงการของคุณ  
 
-- [โหมดเอกสาร OCR – โหมดตรวจจับพื้นที่ใน OCR Image Recognition](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)  
-- [สกัดข้อความจากภาพ C# ด้วยการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)  
-- [Aspose OCR Tutorial – การจดจำอักขระด้วยแสง (Optical Character Recognition)](/ocr/english/)  
+- [โหมดเอกสาร OCR – โหมดตรวจจับพื้นที่ใน OCR Image Recognition](/ocr/th/net/text-recognition/ocr-detect-areas-mode/)  
+- [สกัดข้อความจากภาพ C# ด้วยการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/th/net/ocr-configuration/ocr-operation-with-language-selection/)  
+- [Aspose OCR Tutorial – การจดจำอักขระด้วยแสง (Optical Character Recognition)](/ocr/th/)  

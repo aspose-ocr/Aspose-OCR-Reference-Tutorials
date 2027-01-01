@@ -205,4 +205,4 @@ Právě jsme prošli **jak používat Aspose** k **převodu obrázku na epub**, 
 
 Připraveni na další výzvu? Zkuste přidat detekci jazyka OCR, nebo integrovat tento tok do webového API, aby uživatelé mohli nahrávat obrázky a okamžitě dostávat ePub soubory. Šťastné programování a užívejte si převod těch zaprášených skenů na elegantní digitální knihy! 
 
-![how to use aspose OCR to create an ePub file](/images/aspose-ocr-epub.png)
+

@@ -251,11 +251,11 @@ Vanaf hier kun je:
 
 De mogelijkheden zijn net zo breed als de documenten die je moet digitaliseren. Heb je een lastige afbeelding die niet wil meewerken? Laat een reactie achter, en we lossen het samen op. Veel plezier met coderen! 
 
-![voorbeeld van tekstherkenning uit afbeelding](/images/ocr_example.png "tekstherkenning uit afbeelding – Aspose OCR output")
+
 
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [recognize text image with Aspose OCR for multiple languages](/ocr/nl/net/ocr-settings/working-with-different-languages/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/nl/net/ocr-settings/set-threshold-value/)

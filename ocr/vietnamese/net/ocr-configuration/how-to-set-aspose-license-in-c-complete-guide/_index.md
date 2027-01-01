@@ -96,7 +96,7 @@ Việc nhúng loại bỏ nhu cầu gửi kèm một tệp giấy phép riêng, 
 
 > **Mẹo chuyên nghiệp:** Mở *Object Browser* hoặc chạy `Assembly.GetExecutingAssembly().GetManifestResourceNames()` trong một ứng dụng console nhanh để liệt kê mọi tài nguyên đã nhúng. Điều này giúp bạn tránh lỗi đánh máy khi sau này **lấy luồng tài nguyên manifest**.  
 > 
-> ![cách thiết lập giấy phép aspose trong C# ví dụ](path/to/image.png "cách thiết lập giấy phép aspose trong C# ví dụ")
+> 
 
 ## Cách tải giấy phép đã nhúng tại thời gian chạy
 

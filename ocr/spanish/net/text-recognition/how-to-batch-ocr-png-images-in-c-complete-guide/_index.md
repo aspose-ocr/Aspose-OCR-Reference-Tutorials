@@ -109,7 +109,7 @@ class Program
 
 > **Salida esperada:** Por cada `image01.png` encontrarás un `image01.txt` que contiene los caracteres reconocidos. La consola listará cada archivo a medida que se escribe.
 
-![Cómo procesar OCR por lotes diagrama](how-to-batch-ocr-diagram.png "Diagrama que ilustra cómo procesar OCR por lotes de imágenes PNG usando C#")
+
 
 ---
 

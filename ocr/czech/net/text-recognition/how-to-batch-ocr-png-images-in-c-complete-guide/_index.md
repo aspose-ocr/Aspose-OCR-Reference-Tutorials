@@ -109,7 +109,7 @@ class Program
 
 > **Očekávaný výstup:** Pro každý `image01.png` najdete `image01.txt` obsahující rozpoznané znaky. Konzole vypíše každý soubor při jeho zápisu.
 
-![Diagram hromadného OCR](how-to-batch-ocr-diagram.png "Diagram ilustrující hromadné OCR PNG obrázků pomocí C#")
+
 
 ---
 

@@ -78,7 +78,7 @@ public class OcrDemo
 > **Pro tip :** Si vous savez que vos documents ne contiennent qu’une seule langue, limitez le drapeau à cette langue. Cela accélère le traitement jusqu’à 30 %.
 
 ### Image – Aperçu visuel de l'activation de l'OCR  
-![Capture d'écran de la configuration du moteur OCR montrant comment activer l'OCR en C#](/images/enable-ocr-csharp.png)
+
 
 *Texte alternatif : Diagramme illustrant comment activer l'OCR en C# avec Aspose.OCR.*
 

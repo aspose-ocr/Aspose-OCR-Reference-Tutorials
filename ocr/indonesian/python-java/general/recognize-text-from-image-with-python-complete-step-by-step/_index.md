@@ -253,6 +253,6 @@ Punya pertanyaan atau kasus penggunaan menarik? Tinggalkan komentar di bawah, da
 
 Tutorial berikut membahas topik terkait yang memperluas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/id/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/id/net/ocr-settings/set-threshold-value/)
+- [Convert Image to Text – Perform OCR on Image from URL](/ocr/id/net/ocr-optimization/perform-ocr-on-image-from-url/)

@@ -40,7 +40,7 @@ url: /ar/python-java/general/how-to-perform-ocr-on-a-tiff-document-step-by-step-
 
 بدون خدمات خارجية، بدون مفاتيح سحابة—فقط كود محلي يعمل في ثوانٍ.
 
-![كيفية إجراء OCR على مستند TIFF – معاينة للنص المستخرج](/images/ocr-example.png "كيفية إجراء OCR على مستند TIFF")
+
 
 *نص بديل للصورة: كيفية إجراء OCR على مستند TIFF – معاينة للنص المستخرج.*
 

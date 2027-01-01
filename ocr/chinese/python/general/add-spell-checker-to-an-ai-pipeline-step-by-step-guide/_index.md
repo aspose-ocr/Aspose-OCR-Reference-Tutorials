@@ -200,6 +200,6 @@ if __name__ == "__main__":
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并在项目中探索替代实现方式。每个资源都提供了完整可运行的代码示例和逐步解释。
 
-- [Improve OCR Accuracy with Spell Checking in Images](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
-- [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Improve OCR Accuracy with Spell Checking in Images](/ocr/zh/net/ocr-optimization/result-correction-with-spell-checking/)
+- [OCR Post Processing – Get Character Choices](/ocr/zh/net/text-recognition/get-choices-for-recognized-characters/)
+- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/zh/net/ocr-optimization/preprocessing-filters-for-image/)

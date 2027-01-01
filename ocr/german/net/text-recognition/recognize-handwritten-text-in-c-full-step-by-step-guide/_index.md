@@ -230,12 +230,12 @@ Haben Sie ein kniffliges Bild, das sich immer noch weigert? Hinterlassen Sie ein
 
 ---
 
-![recognize handwritten text example](/images/recognize-handwritten-text.png "Screenshot showing OCR engine recognizing handwritten text")
+
 
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [Extract Text from Image – Recognize Line with Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Extract Text from Image – Recognize Line with Aspose.OCR](/ocr/de/net/image-and-drawing-recognition/recognize-line/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/de/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/de/net/ocr-optimization/prepare-rectangles/)

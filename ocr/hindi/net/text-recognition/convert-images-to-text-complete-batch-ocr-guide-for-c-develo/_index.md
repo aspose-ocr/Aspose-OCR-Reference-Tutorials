@@ -179,7 +179,7 @@ Console.ReadLine();
 
 ## दृश्य सारांश
 
-![convert images to text example](/images/convert-images-to-text.png "convert images to text workflow diagram")
+
 
 *ऊपर का डायग्राम एंड‑टू‑एंड फ्लो को विज़ुअलाइज़ करता है: इनकमिंग इमेजेज → बैच OCR → साधारण‑टेक्स्ट फ़ाइलें।*
 

@@ -41,7 +41,7 @@ Cubriremos todo, desde la configuración del paquete NuGet hasta el ajuste del m
 
 Eso es todo. Si tienes esos requisitos marcados, estás listo para comenzar.
 
-![Diagrama que muestra el flujo de trabajo de OCR – cómo usar OCR para extraer texto de una imagen](/images/ocr-workflow.png)
+
 
 ## Paso 1: Instalar Aspose.OCR y agregar espacios de nombres
 

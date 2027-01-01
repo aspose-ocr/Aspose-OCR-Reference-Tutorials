@@ -133,7 +133,7 @@ Thank you for your business!
 
 Se a saída parecer confusa, verifique a imagem original—desfoque excessivo ou escuridão extrema podem exigir pré‑processamento adicional (por exemplo, um `SharpenFilter`).
 
-![exemplo de como corrigir inclinação de imagem](images/deskewed_example.png "como corrigir inclinação de imagem – antes e depois do processamento")
+
 
 *A imagem acima mostra a digitalização original inclinada à esquerda e a versão corrigida, sem ruído e com alto contraste à direita.*
 

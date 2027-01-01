@@ -228,6 +228,6 @@ A: Δεν είναι δυνατό εξ αρχής. Μετατρέψτε πρώτ
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Μετατροπή εικόνας σε κείμενο – Εκτέλεση OCR σε εικόνα από URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Πώς να εξάγετε κείμενο από εικόνα προετοιμάζοντας ορθογώνια στην OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/el/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Μετατροπή εικόνας σε κείμενο – Εκτέλεση OCR σε εικόνα από URL](/ocr/el/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Πώς να εξάγετε κείμενο από εικόνα προετοιμάζοντας ορθογώνια στην OCR](/ocr/el/net/ocr-optimization/prepare-rectangles/)

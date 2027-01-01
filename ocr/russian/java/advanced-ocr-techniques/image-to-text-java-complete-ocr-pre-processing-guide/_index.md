@@ -168,7 +168,7 @@ ocrEngine.setLanguage(OcrLanguage.FRENCH); // or OcrLanguage.GERMAN, etc.
 
 Ниже простая диаграмма, показывающая поток обработки **image to text java**.  
 
-![Диаграмма рабочего процесса image to text java – загрузка изображения, предобработка (deskew, binarization), OCR, вывод текста](image-to-text-java-workflow.png)
+
 
 *(Текст alt‑описания содержит основной ключевой запрос, удовлетворяя SEO‑требования.)*
 

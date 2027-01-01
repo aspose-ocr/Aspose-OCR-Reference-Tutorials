@@ -73,7 +73,7 @@ I den här handledningen går vi igenom ett komplett, färdigt‑att‑köra‑e
 
 I slutet av den här guiden har du ett självständigt program som läser en JPEG (eller PNG) som innehåller ukrainska tecken och skriver ut den igenkända strängen till konsolen. Känn dig fri att byta språk eller bild—allt är modulärt.
 
-![Diagram showing the flow of extracting text from image using Java OCR engine](/images/extract-text-from-image-java.png)
+
 
 *Alt text: Flödesdiagram för processen att extrahera text från bild i Java.*
 
@@ -272,6 +272,6 @@ Vi har gått igenom allt du behöver för att **extrahera text från bild** med 
 
 ## Relaterade handledningar
 
-- [igenkänna textbild med Aspose OCR – Full Java OCR‑handledning](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Hur man OCR‑läser bildtext med språk med Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Konvertera bild till text i Java med Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [igenkänna textbild med Aspose OCR – Full Java OCR‑handledning](/ocr/sv/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Hur man OCR‑läser bildtext med språk med Aspose.OCR](/ocr/sv/java/ocr-operations/perform-ocr-language-selection/)
+- [Konvertera bild till text i Java med Aspose.OCR BufferedImage](/ocr/sv/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

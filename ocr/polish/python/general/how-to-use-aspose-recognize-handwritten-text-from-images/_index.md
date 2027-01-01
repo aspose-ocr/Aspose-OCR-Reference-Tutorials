@@ -175,4 +175,4 @@ Gotowy na kolejne wyzwanie? Spróbuj wprowadzić wynik OCR do przeszukiwalnej ba
 
 ---
 
-![how to use aspose OCR example](/images/aspose-ocr-handwriting.png "how to use aspose OCR to read handwritten notes")
+

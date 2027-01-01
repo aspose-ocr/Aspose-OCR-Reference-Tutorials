@@ -71,7 +71,7 @@ rotated_image = source_image.rotate_flip(RotateFlipType.ROTATE_90_CLOCKWISE)
 > **एज केस:** यदि आपको नहीं पता कि इमेज को 90°, 180° या 270° घुमाना है, तो `source_image.width` बनाम `source_image.height` देख सकते हैं या `exif` ओरिएंटेशन टैग्स का उपयोग कर सकते हैं। Aspose की `rotate_flip` मेथड `ROTATE_180` और `ROTATE_270_CLOCKWISE` को भी सपोर्ट करती है।
 
 > **इमेज प्रीव्यू (वैकल्पिक):**  
-> ![इमेज को घुमाने का उदाहरण](/assets/rotate-demo.png "इमेज को घुमाना – घुमाने से पहले और बाद") 
+>  
 
 ---
 

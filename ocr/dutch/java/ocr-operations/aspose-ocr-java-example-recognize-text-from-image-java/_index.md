@@ -153,7 +153,7 @@ Deze vroeg aanpakken bespaart je later uren aan debuggen.
 
 ## Visueel overzicht (optioneel)
 
-![OCR‑stroomdiagram dat de aspose ocr java voorbeeld verwerkingsstappen toont](/images/ocr-flow.png){alt="aspose ocr java voorbeeld stroom"}
+
 
 Het diagram illustreert de vier‑stappen‑pipeline: configuratie → engine‑initialisatie → afbeeldingherkenning → gecorrigeerde output.
 
@@ -177,6 +177,6 @@ Voel je vrij om het afbeeldingspad aan te passen, met andere talen te experiment
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [tekst uit afbeelding herkennen met Aspose OCR – Volledige Java OCR‑tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Tekst extraheren uit afbeelding Java met Aspose.OCR Detect Areas‑modus](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Afbeelding naar tekst converteren in Java met Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [tekst uit afbeelding herkennen met Aspose OCR – Volledige Java OCR‑tutorial](/ocr/nl/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Tekst extraheren uit afbeelding Java met Aspose.OCR Detect Areas‑modus](/ocr/nl/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Afbeelding naar tekst converteren in Java met Aspose.OCR BufferedImage](/ocr/nl/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

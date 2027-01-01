@@ -204,7 +204,7 @@ Essayez avec vos propres images, ajustez le DPI et expérimentez le traitement p
 
 ---
 
-![Capture d'écran montrant la sortie OCR arabe dans la console](/images/ocr-arabic-output.png "exemple d'OCR arabe")
+
 
 *Texte alternatif de l'image : exemple de sortie console d'OCR arabe*
 

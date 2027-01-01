@@ -249,6 +249,6 @@ except Exception as e:
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक रिसोर्स में पूर्ण कार्यशील कोड उदाहरण और स्टेप‑बाय‑स्टेप एक्सप्लानेशन होते हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
 
-- [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
-- [Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [How to Set License and Verify Aspose.OCR License in Java](/ocr/hi/java/ocr-basics/set-license/)
+- [Set Threads Count to Improve OCR Accuracy in .NET](/ocr/hi/net/ocr-settings/set-threads-count/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/hi/net/ocr-settings/set-threshold-value/)

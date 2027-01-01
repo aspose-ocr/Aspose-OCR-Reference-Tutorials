@@ -211,7 +211,7 @@ Ora sai **come abilitare i moduli c#**, **come estrarre le tabelle c#**, e i pas
 
 Successivamente, prova a sostituire l'immagine di esempio con un PDF di fattura multi‑pagina, sperimenta con `ocrEngine.Config.AutoRotate`, o invia i dati estratti a un database. queste estensioni approfondiranno la tua padronanza di **detect tables OCR** e **use OCR C#** in scenari di produzione.
 
-![how to enable forms with OCR C#](image.png)
+
 [how to enable forms with OCR C#](image.png)
 
 **Ultimo aggiornamento:** 2026-09-03  

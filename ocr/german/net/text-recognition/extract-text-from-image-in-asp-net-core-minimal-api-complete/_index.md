@@ -290,6 +290,6 @@ Haben Sie Fragen zur Verarbeitung von PDFs, Batch‑Verarbeitung oder GPU‑Opti
 
 ## Verwandte Tutorials
 
-- [Text aus Bild mit Aspose.OCR .NET extrahieren](/ocr/english/net/image-and-drawing-recognition/)
-- [Text aus Bild – OCR‑Optimierung mit Aspose.OCR für .NET](/ocr/english/net/ocr-optimization/)
-- [Bildtext in C# mit Sprachauswahl mithilfe von Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Text aus Bild mit Aspose.OCR .NET extrahieren](/ocr/de/net/image-and-drawing-recognition/)
+- [Text aus Bild – OCR‑Optimierung mit Aspose.OCR für .NET](/ocr/de/net/ocr-optimization/)
+- [Bildtext in C# mit Sprachauswahl mithilfe von Aspose.OCR](/ocr/de/net/ocr-configuration/ocr-operation-with-language-selection/)

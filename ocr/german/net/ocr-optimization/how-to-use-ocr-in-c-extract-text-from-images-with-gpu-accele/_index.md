@@ -45,7 +45,7 @@ Wir streuen außerdem die sekundären Themen ein, nach denen Sie vielleicht such
 
 ---
 
-![Wie man OCR mit GPU‑Beschleunigung in C# verwendet](ocr-gpu.png "Beispiel für die Verwendung von OCR mit GPU‑Nutzung")
+
 
 *Bild‑Alt‑Text: Illustration zur Verwendung von OCR mit GPU‑Beschleunigung*
 

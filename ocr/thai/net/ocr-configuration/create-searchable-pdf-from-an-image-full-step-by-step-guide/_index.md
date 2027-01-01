@@ -74,7 +74,7 @@ url: /th/net/ocr-configuration/create-searchable-pdf-from-an-image-full-step-by-
 
 ---
 
-![Create searchable PDF example showing an invoice image turned into a PDF with hidden text layer](/images/create-searchable-pdf.png)
+
 
 ## ขั้นตอนที่ 1: เริ่มต้นเครื่องมือ OCR – **วิธี OCR ภาพ**
 
@@ -230,6 +230,6 @@ namespace SearchablePdfDemo
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/th/net/text-recognition/recognize-pdf/)
+- [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/th/net/ocr-optimization/save-multipage-result-as-document/)
+- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/th/net/image-and-drawing-recognition/perform-ocr-on-image/)

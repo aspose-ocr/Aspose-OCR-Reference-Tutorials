@@ -247,6 +247,6 @@ Got questions or a cool use case? Drop a comment below, and happy coding!
 
 ## 接下來您應該學習什麼？
 
-- [從圖像提取文字（Aspose OCR） – 步驟指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [如何在 OCR 圖像辨識中設定閾值](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [Convert Image to Text – 從 URL 執行 OCR](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [從圖像提取文字（Aspose OCR） – 步驟指南](/ocr/zh-hant/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [如何在 OCR 圖像辨識中設定閾值](/ocr/zh-hant/net/ocr-settings/set-threshold-value/)
+- [Convert Image to Text – 從 URL 執行 OCR](/ocr/zh-hant/net/ocr-optimization/perform-ocr-on-image-from-url/)

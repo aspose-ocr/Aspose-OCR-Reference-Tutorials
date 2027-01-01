@@ -174,4 +174,4 @@ If you’re curious about the next logical step, try swapping the ePub output fo
 
 Got questions about a particular image format, or want to see a multi‑page ePub example? Drop a comment, and I’ll be happy to help. Happy coding, and enjoy turning pictures into books!  
 
-![how to OCR image example](/images/ocr-image-to-epub.png)
+

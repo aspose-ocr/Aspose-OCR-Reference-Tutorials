@@ -255,4 +255,4 @@ model_cfg = AsposeAIModelConfig(
 
 Happy coding, and may your OCR results always be crystal‑clear! 
 
-![วิธีการรัน OCR บนภาพใบแจ้งหนี้](ocr_invoice_example.png "วิธีการรัน OCR บนใบแจ้งหนี้")
+

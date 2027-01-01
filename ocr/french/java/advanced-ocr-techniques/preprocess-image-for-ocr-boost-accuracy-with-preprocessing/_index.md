@@ -168,7 +168,7 @@ Si vous obtenez encore des caractères étranges, revérifiez l'ordre des filtre
 
 Ci‑dessous se trouve un schéma montrant comment l'image circule à travers chaque filtre. Cela peut vous aider à expliquer le processus à vos coéquipiers ou à l'intégrer dans la documentation.
 
-![schéma du prétraitement d'image pour OCR](pipeline.png "Diagramme montrant les étapes AutoDeskew → DenoiseMedian → ContrastStretch pour preprocess image for OCR")
+
 
 *Texte alternatif :* *diagramme preprocess image for OCR illustrant les trois filtres appliqués avant la reconnaissance.*
 
@@ -228,6 +228,6 @@ Enregistrez ceci sous le nom `PreprocessDemo.java`, ajoutez le JAR Aspose OCR à
 
 ## Que devriez‑vous apprendre ensuite ?
 
-- [Comment OCR du texte d'image avec la langue en utilisant Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extraire du texte d'une image Java avec Aspose.OCR en mode Détection de zones](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Comment calculer l'angle d'inclinaison en Java avec Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
+- [Comment OCR du texte d'image avec la langue en utilisant Aspose.OCR](/ocr/fr/java/ocr-operations/perform-ocr-language-selection/)
+- [Extraire du texte d'une image Java avec Aspose.OCR en mode Détection de zones](/ocr/fr/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Comment calculer l'angle d'inclinaison en Java avec Aspose.OCR](/ocr/fr/java/ocr-basics/calculate-skew-angle/)

@@ -214,7 +214,7 @@ Tất cả những điều này được gói trong một script độc lập, b
 
 Nếu bạn tò mò về **how to OCR image** hàng loạt, hãy xem xét việc lặp qua một thư mục và nối mỗi kết quả JSON vào một tệp chính. Mẫu tương tự cũng áp dụng cho PDF — chỉ cần chuyển mỗi trang thành ảnh trước.
 
-![Sơ đồ quy trình OCR có cấu trúc – hiển thị load image OCR, tiền xử lý, engine OCR, AI post‑processing và đầu ra](/images/structured_ocr_pipeline.png "pipeline OCR văn bản có cấu trúc")
+
 
 *Văn bản thay thế ảnh: minh họa pipeline OCR văn bản có cấu trúc*  
 
@@ -226,5 +226,5 @@ Nếu bạn gặp khó khăn, hãy để lại bình luận bên dưới hoặc 
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách sử dụng Aspose OCR để nhận kết quả JSON trong nhận dạng ảnh](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Cách OCR văn bản ảnh với ngôn ngữ bằng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Cách sử dụng Aspose OCR để nhận kết quả JSON trong nhận dạng ảnh](/ocr/vi/net/text-recognition/get-result-as-json/)
+- [Cách OCR văn bản ảnh với ngôn ngữ bằng Aspose.OCR](/ocr/vi/java/ocr-operations/perform-ocr-language-selection/)

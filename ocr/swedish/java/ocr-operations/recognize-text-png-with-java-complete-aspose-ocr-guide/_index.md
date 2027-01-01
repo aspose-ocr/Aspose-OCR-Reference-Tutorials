@@ -203,6 +203,6 @@ Har du frågor eller vill dela ett coolt användningsfall? Lämna en kommentar n
 
 Följande handledningar täcker nära besläktade ämnen som bygger vidare på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Konvertera bild till text i Java med Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [Hur man OCR:ar bildtext med språk med Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extrahera text från bild Java med Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Konvertera bild till text i Java med Aspose.OCR BufferedImage](/ocr/sv/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Hur man OCR:ar bildtext med språk med Aspose.OCR](/ocr/sv/java/ocr-operations/perform-ocr-language-selection/)
+- [Extrahera text från bild Java med Aspose.OCR Detect Areas Mode](/ocr/sv/java/ocr-operations/perform-ocr-detect-areas-mode/)

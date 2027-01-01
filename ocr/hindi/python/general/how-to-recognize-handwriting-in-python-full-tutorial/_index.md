@@ -39,7 +39,7 @@ url: /hi/python/general/how-to-recognize-handwriting-in-python-full-tutorial/
 
 यदि आपके पास ये सब तैयार हैं, तो चलिए शुरू करते हैं।
 
-![हस्तलेख पहचान का उदाहरण](/images/handwritten-sample.jpg "हस्तलेख पहचान का उदाहरण")
+
 
 *(Alt text: “हस्तलेख पहचान का उदाहरण जिसमें स्कैन किया हुआ हस्तलेखित नोट दिखाया गया है”)*
 

@@ -118,7 +118,7 @@ var ocrEngine = new OcrEngine
 
 ### 시각적 개요  
 
-![GPU가 설정될 때 OCR 엔진이 작업을 GPU로 오프로드하는 방식을 보여주는 다이어그램](/images/enable-gpu-diagram.png){: .center .responsive alt="GPU 활성화 방법"}
+
 
 [GPU가 설정될 때 OCR 엔진이 작업을 GPU로 오프로드하는 방식을 보여주는 다이어그램](/images/enable-gpu-diagram.png)
 

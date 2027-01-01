@@ -248,6 +248,6 @@ PDF、マルチページ TIFF の取り扱いや Azure Functions との統合に
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした関連トピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、代替実装アプローチを自分のプロジェクトに取り入れたりするのに役立ちます。
 
-- [ocr document mode – Detect Areas Mode in OCR Image Recognition](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
+- [ocr document mode – Detect Areas Mode in OCR Image Recognition](/ocr/ja/net/text-recognition/ocr-detect-areas-mode/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/ja/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose OCR Tutorial – Optical Character Recognition](/ocr/ja/)

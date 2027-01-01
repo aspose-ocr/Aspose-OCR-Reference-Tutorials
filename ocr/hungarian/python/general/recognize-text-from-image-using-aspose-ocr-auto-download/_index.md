@@ -101,5 +101,5 @@ Itt történik a varázslat. Néhány tulajdonság beállításával azt mondod 
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit, és alternatív megvalósítási módokat is felfedezhess saját projektjeidben.
 
-- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/hu/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)

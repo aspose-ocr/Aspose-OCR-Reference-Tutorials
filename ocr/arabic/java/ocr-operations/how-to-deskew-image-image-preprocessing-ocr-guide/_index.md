@@ -214,6 +214,6 @@ Please remit payment within 30 days.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [كيفية استخدام AspOCR: فلاتر معالجة صورة OCR لـ .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [حساب زاوية الإمالة لمعالجة صورة OCR](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
-- [كيفية ضبط قيمة العتبة في التعرف على صورة OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [كيفية استخدام AspOCR: فلاتر معالجة صورة OCR لـ .NET](/ocr/ar/net/ocr-optimization/preprocessing-filters-for-image/)
+- [حساب زاوية الإمالة لمعالجة صورة OCR](/ocr/ar/net/skew-angle-calculation/calculate-skew-angle/)
+- [كيفية ضبط قيمة العتبة في التعرف على صورة OCR](/ocr/ar/net/ocr-settings/set-threshold-value/)

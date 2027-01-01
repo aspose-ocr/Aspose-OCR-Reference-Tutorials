@@ -48,7 +48,7 @@ No external services, no manual copy‑pasting—just pure C# and a reliable OCR
 
 If you’re missing any of those, pause now and install them; the rest of the guide assumes they’re already in place.
 
-![How to batch OCR example](/images/how-to-batch-ocr.png "how to batch ocr diagram")
+
 
 ## Step 1: Install the Aspose.OCR NuGet Package
 

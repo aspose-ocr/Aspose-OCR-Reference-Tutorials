@@ -221,6 +221,6 @@ What’s next? Try feeding the extracted text into a natural‑language‑proces
 
 Happy coding! If you ran into any snags, feel free to leave a comment below—let’s troubleshoot together. 
 
-![Screenshot of OCR result in console – recognize text from image](/images/ocr_console_result.png "recognize text from image example")
+
 
 ---

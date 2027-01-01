@@ -119,7 +119,7 @@ Meeting notes:
 - Review budget next week
 ```
 
-![손글씨 OCR 예시 출력](handwriting_ocr_result.png)
+
 
 *이미지 대체 텍스트: 손글씨 OCR 예시 출력 – 손글씨 메모에서 인식된 텍스트 표시.*
 
@@ -220,6 +220,6 @@ if __name__ == "__main__":
 
 아래 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 완전한 코드 예제와 단계별 설명을 제공해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 도와줍니다.
 
-- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/ko/java/ocr-basics/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/ko/java/ocr-operations/perform-ocr-language-selection/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/ko/net/ocr-optimization/prepare-rectangles/)

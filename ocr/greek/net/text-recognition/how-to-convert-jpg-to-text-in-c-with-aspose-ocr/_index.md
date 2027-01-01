@@ -210,6 +210,6 @@ Console.WriteLine("Text saved to output.txt");
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικότες θεματικές που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να εκτελέσετε OCR σε C# – Εξαγωγή κειμένου από εικόνα με το Aspose OCR](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-with-aspose/)
-- [Μετατροπή εικόνας σε κείμενο σε C# με το Aspose OCR – Οδηγός βήμα‑βήμα](/ocr/english/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
-- [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Πώς να εκτελέσετε OCR σε C# – Εξαγωγή κειμένου από εικόνα με το Aspose OCR](/ocr/el/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-with-aspose/)
+- [Μετατροπή εικόνας σε κείμενο σε C# με το Aspose OCR – Οδηγός βήμα‑βήμα](/ocr/el/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
+- [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/el/net/ocr-configuration/ocr-operation-with-language-selection/)

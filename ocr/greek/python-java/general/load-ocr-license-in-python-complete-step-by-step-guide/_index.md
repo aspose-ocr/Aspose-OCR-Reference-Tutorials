@@ -199,6 +199,6 @@ load_license_from_path(user_selected_path)
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [How to Set Aspose OCR License and Verify It in Java](/ocr/english/java/ocr-basics/set-license/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [How to extract text from tiff with Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-tiff/)
+- [How to Set Aspose OCR License and Verify It in Java](/ocr/el/java/ocr-basics/set-license/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/el/java/ocr-operations/perform-ocr-language-selection/)
+- [How to extract text from tiff with Aspose.OCR for Java](/ocr/el/java/ocr-operations/recognize-tiff/)

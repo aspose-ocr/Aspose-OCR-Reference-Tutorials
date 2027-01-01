@@ -109,7 +109,7 @@ YOUR_DIRECTORY/doc3.tif: Shipping Manifest – Batch 07 – Items:
 
 Ukázka výše vypíše krátký náhled, což je užitečné, když máte desítky souborů a jen chcete ověřit, že OCR skutečně zachycuje text.
 
-![how to batch OCR preview](/images/batch-ocr-preview.png "Illustration of how to batch OCR results in console")
+
 
 > **Okrajový případ:** Pokud je `result.Text` prázdný, callback se stále spustí. Můžete chtít zaznamenat varování nebo přesunout soubor do složky „needs‑review“. Tím zajistíte, že během **hromadné extrakce textu** neztratíte data tiše.
 

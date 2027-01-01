@@ -52,7 +52,7 @@ Khi kết thúc hướng dẫn này, bạn sẽ có thể:
 
 Nếu bạn đã có những thứ trên, hãy bắt đầu.
 
-![how to deskew image example](deskew_before_after.png){alt="cách định hướng lại hình ảnh – trước và sau khi chỉnh sửa"}
+
 
 ## Bước 1: Cài Đặt Engine OCR – Cách Định Hướng Lại Hình Ảnh Bằng Python
 
@@ -215,6 +215,6 @@ Bạn sẽ làm gì tiếp theo trong hành trình OCR? Hãy thử:
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ, cùng các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/vi/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/vi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/vi/net/image-and-drawing-recognition/perform-ocr-on-image/)

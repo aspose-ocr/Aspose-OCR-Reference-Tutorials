@@ -200,7 +200,7 @@ Cobalah dengan bahasa yang berbeda, coba pemrosesan batch, atau hubungkan ke lay
 
 ---
 
-![extract text from image java example](/images/ocr-sample.png "extract text from image java")  
+  
 [extract text from image java example](/images/ocr-sample.png "extract text from image java")
 
 *Selamat coding! Jika Anda mengalami kendala, silakan tinggalkan komentar di bawah.*

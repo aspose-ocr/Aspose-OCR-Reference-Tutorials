@@ -304,6 +304,6 @@ namespace OcrDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [كيفية تنزيل نموذج Aspose.OCR واستخراج النص من PNG في C#](/ocr/english/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)
-- [كيفية إجراء OCR في C# – التعرف على النص السيريلي باستخدام Aspose](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
-- [كيفية تنفيذ OCR دفعيًا في C# – طريقة سريعة لاستخراج نص ملفات PNG](/ocr/english/net/ocr-optimization/how-to-batch-ocr-in-c-fast-way-to-extract-text-png-files/)
+- [كيفية تنزيل نموذج Aspose.OCR واستخراج النص من PNG في C#](/ocr/ar/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)
+- [كيفية إجراء OCR في C# – التعرف على النص السيريلي باستخدام Aspose](/ocr/ar/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
+- [كيفية تنفيذ OCR دفعيًا في C# – طريقة سريعة لاستخراج نص ملفات PNG](/ocr/ar/net/ocr-optimization/how-to-batch-ocr-in-c-fast-way-to-extract-text-png-files/)

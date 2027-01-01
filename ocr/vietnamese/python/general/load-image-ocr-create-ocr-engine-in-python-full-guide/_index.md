@@ -224,7 +224,7 @@ Nếu ảnh bị thiếu, script sẽ báo lỗi một cách nhẹ nhàng thay v
 
 ## Tổng Quan Trực Quan
 
-![Load image OCR diagram showing engine creation, error handling, and text extraction](load_image_ocr_diagram.png "Load image OCR workflow")
+
 
 *Alt text: sơ đồ load image OCR minh họa các bước tạo engine OCR, tải ảnh, xử lý lỗi, và trích xuất văn bản.*
 

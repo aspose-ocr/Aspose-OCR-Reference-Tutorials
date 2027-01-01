@@ -203,7 +203,7 @@ Extracted text: ПАСПОРТ РФ № 1234567890 ИМЯ ФАМИЛИЯ ДАТ�
 
 ---
 
-![perform OCR on image example](ocr_example.png "perform OCR on image example")
+
 
 *替代文字：*「執行影像 OCR 範例，展示 Python 程式碼從護照掃描圖中擷取西里爾文字。」
 
@@ -232,6 +232,6 @@ Extracted text: ПАСПОРТ РФ № 1234567890 ИМЯ ФАМИЛИЯ ДАТ�
 
 以下教學與本篇內容密切相關，能進一步擴展你的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，助你掌握更多 API 功能，並探索替代實作方式。
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/zh-hant/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Convert Image to Text – Perform OCR on Image from URL](/ocr/zh-hant/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)

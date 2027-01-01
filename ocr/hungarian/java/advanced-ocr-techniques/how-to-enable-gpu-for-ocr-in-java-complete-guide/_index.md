@@ -69,7 +69,7 @@ A következő elemekre lesz szükséged a kezdés előtt:
 
 Ennyi. Nincs külső szolgáltatás, nincs felhő kreditet, csak a géped és a megfelelő driver stack.
 
-![GPU OCR workflow – hogyan engedélyezzük a GPU feldolgozást](gpu-ocr-workflow.png)
+
 
 [GPU OCR workflow – hogyan engedélyezzük a GPU feldolgozást](gpu-ocr-workflow.png)
 

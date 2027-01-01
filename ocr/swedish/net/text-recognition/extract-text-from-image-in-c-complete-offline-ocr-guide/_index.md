@@ -120,7 +120,7 @@ This is an English line.
 
 Om du ser förvrängda tecken, dubbelkolla att det kyrilliska språkpaketet är korrekt placerat i resursmappen och att bilden inte är för suddig.
 
-![exempel på att extrahera text från bild](extract_text_image.png "extrahera text från bild")
+
 
 *Bildtext: extrahera text från bild – OCR‑resultat som visar engelska och kyrilliska rader.*
 

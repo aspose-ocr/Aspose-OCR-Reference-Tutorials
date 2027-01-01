@@ -84,7 +84,7 @@ var ocrEngine = new OcrEngine
 
 > **Pro tip:** यदि आप कम‑रोशनी वाली तस्वीरों से निपट रहे हैं, तो बाइनराइज़ेशन से पहले `ContrastFilter` जोड़ें। यह हमारे नमूने के लिए आवश्यक नहीं है, लेकिन अक्सर कई समस्याओं से बचाता है।  
 
-![OCR पाइपलाइन आरेख कैसे करें](ocr-pipeline.png "How to perform OCR pipeline diagram")  
+  
 
 > *Alt text:* OCR पाइपलाइन आरेख कैसे करें  
 

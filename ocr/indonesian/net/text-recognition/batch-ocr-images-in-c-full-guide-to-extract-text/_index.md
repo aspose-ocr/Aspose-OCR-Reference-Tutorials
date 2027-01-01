@@ -161,4 +161,4 @@ Langkah selanjutnya? Coba tambahkan UI sederhana dengan WinForms atau WPF, integ
 
 Selamat coding, semoga batch OCR Anda bebas error!  
 
-![Diagram of batch OCR images process](batch-ocr-images-diagram.png "Batch OCR images workflow")
+

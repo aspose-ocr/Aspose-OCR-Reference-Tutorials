@@ -194,4 +194,4 @@ Happy coding, and enjoy the extra horsepower that GPU acceleration brings to you
 
 ---
 
-![how to enable gpu illustration](gpu-ocr-diagram.png "how to enable gpu illustration")
+

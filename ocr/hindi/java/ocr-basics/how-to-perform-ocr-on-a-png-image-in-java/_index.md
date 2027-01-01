@@ -285,6 +285,6 @@ String cleaned = recognizedText.replaceAll("[\\r\\n]+", " ").trim();
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर करने में मदद करती हैं।
 
-- [Java में Aspose OCR का उपयोग करके इमेज से टेक्स्ट पढ़ना – पूर्ण गाइड](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
-- [Java में OCR का उपयोग कैसे करें – इमेज से तेज़ी से टेक्स्ट पहचानें](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-recognize-text-from-image-quickly/)
-- [Java में बैच इमेज OCR – PNG फ़ाइलों से तेज़ी से टेक्स्ट निकालें](/ocr/english/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
+- [Java में Aspose OCR का उपयोग करके इमेज से टेक्स्ट पढ़ना – पूर्ण गाइड](/ocr/hi/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
+- [Java में OCR का उपयोग कैसे करें – इमेज से तेज़ी से टेक्स्ट पहचानें](/ocr/hi/java/ocr-operations/how-to-use-ocr-in-java-recognize-text-from-image-quickly/)
+- [Java में बैच इमेज OCR – PNG फ़ाइलों से तेज़ी से टेक्स्ट निकालें](/ocr/hi/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)

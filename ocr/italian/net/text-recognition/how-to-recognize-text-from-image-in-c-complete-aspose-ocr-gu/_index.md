@@ -205,12 +205,12 @@ Provalo, regola la dimensione del batch e osserva il tuo throughput OCR aumentar
 
 Hai domande o un'immagine difficile che si rifiuta di collaborare? Lascia un commento qui sotto e risolviamo insieme. Buon coding!
 
-![come riconoscere il testo da immagine usando Aspose OCR GPU](ocr_gpu_example.png)
+
 
 ## Cosa Dovresti Imparare Dopo?
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/it/java/ocr-operations/perform-ocr-language-selection/)
+- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/it/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/it/net/text-recognition/get-result-as-json/)

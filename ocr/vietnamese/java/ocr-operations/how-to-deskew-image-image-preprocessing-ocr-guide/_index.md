@@ -213,6 +213,6 @@ Bây giờ bạn đã nắm vững **cách định hướng lại hình ảnh** 
 
 Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn thành thạo các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Sử Dụng AspOCR: Bộ Lọc Tiền Xử Lý Ảnh OCR cho .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Tính Góc Nghiêng cho Tiền Xử Lý Ảnh OCR](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
-- [Cách Đặt Giá Trị Ngưỡng trong Nhận Diện Ảnh OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Cách Sử Dụng AspOCR: Bộ Lọc Tiền Xử Lý Ảnh OCR cho .NET](/ocr/vi/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Tính Góc Nghiêng cho Tiền Xử Lý Ảnh OCR](/ocr/vi/net/skew-angle-calculation/calculate-skew-angle/)
+- [Cách Đặt Giá Trị Ngưỡng trong Nhận Diện Ảnh OCR](/ocr/vi/net/ocr-settings/set-threshold-value/)

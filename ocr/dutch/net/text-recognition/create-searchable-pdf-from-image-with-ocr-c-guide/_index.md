@@ -183,4 +183,4 @@ Al deze scenario's bouwen voort op hetzelfde kernpatroon dat we hebben behandeld
 
 *Klaar om je gescande archieven om te zetten in doorzoekbare PDF's? Pak de code, wijs je afbeeldingen aan, en laat Aspose het zware werk doen. Veel programmeerplezier!*
 
-![Voorbeeld van doorzoekbare PDF maken](/images/create-searchable-pdf.png "Illustratie van een doorzoekbare PDF gegenereerd uit een afbeelding")
+

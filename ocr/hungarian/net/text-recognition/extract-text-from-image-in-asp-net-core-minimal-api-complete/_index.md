@@ -290,6 +290,6 @@ Van kérdésed a PDF‑ek kezelésével, kötegelt feldolgozással vagy GPU hang
 
 ## Kapcsolódó útmutatók
 
-- [Kép szövegének kinyerése Aspose.OCR .NET használatával](/ocr/english/net/image-and-drawing-recognition/)
-- [Kép szövegének kinyerése – OCR optimalizálás Aspose.OCR .NET‑hez](/ocr/english/net/ocr-optimization/)
-- [Kép szövegének kinyerése C#‑ben nyelvválasztással Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Kép szövegének kinyerése Aspose.OCR .NET használatával](/ocr/hu/net/image-and-drawing-recognition/)
+- [Kép szövegének kinyerése – OCR optimalizálás Aspose.OCR .NET‑hez](/ocr/hu/net/ocr-optimization/)
+- [Kép szövegének kinyerése C#‑ben nyelvválasztással Aspose.OCR használatával](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)

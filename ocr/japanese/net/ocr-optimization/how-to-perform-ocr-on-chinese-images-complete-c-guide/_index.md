@@ -98,7 +98,7 @@ var ocrEngine = new OcrEngine
 
 > **Pro tip:** 低照度の写真を扱う場合は、二値化の前に `ContrastFilter` を追加してください。サンプルでは必須ではありませんが、トラブルを防げることが多いです。  
 
-![OCR パイプラインの実行方法図](ocr-pipeline.png "OCR パイプラインの実行方法図")  
+  
 
 > *Alt text:* OCR パイプラインの実行方法図  
 

@@ -292,6 +292,6 @@ ai_processor.set_dictionary(custom_dict)
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شاملة من الكود مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [Improve OCR Accuracy with Spell Checking in Images](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
-- [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/ar/net/ocr-optimization/)
+- [Improve OCR Accuracy with Spell Checking in Images](/ocr/ar/net/ocr-optimization/result-correction-with-spell-checking/)
+- [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/ar/net/text-recognition/ocr-detect-areas-mode/)

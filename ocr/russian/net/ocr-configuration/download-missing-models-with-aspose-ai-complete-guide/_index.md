@@ -257,6 +257,6 @@ class Program
 
 Следующие учебники охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [How to Calculate OCR with Aspose.OCR for .NET](/ocr/english/net/)
+- [OCR Post Processing – Get Character Choices](/ocr/ru/net/text-recognition/get-choices-for-recognized-characters/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/ru/java/ocr-operations/perform-ocr-language-selection/)
+- [How to Calculate OCR with Aspose.OCR for .NET](/ocr/ru/net/)

@@ -214,7 +214,7 @@ Aspose OCR lavora con stream di immagine, quindi dovrai rasterizzare ogni pagina
 
 ## Riepilogo Visivo
 
-![come abilitare gpu per il motore OCR Java](/images/gpu-ocr.png "Diagramma che mostra la pipeline OCR accelerata dalla GPU")
+
 
 *Il diagramma illustra il flusso dal caricamento dell'immagine → OCR abilitato GPU → estrazione del testo.*
 

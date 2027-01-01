@@ -42,7 +42,7 @@ Zastanawiałeś się kiedyś, jak **uruchomić OCR na obrazie** bez walki z nisk
 
 W tym przewodniku przeprowadzimy praktyczny przykład, który nie tylko **uruchomi OCR na obrazie**, ale także pokaże, jak **wyodrębnić czysty tekst z obrazu** przy użyciu silnika OCR Aspose, a następnie dopracować wynik za pomocą małego procesora post‑AI. Po zakończeniu będziesz mieć gotowy do uruchomienia skrypt, jasne zrozumienie każdego elementu oraz kilka wskazówek, jak uniknąć typowych pułapek.
 
-![Run OCR on Image example](/images/run-ocr-on-image.png){: .align-center alt="Wyjście konsoli Run OCR na obrazie pokazujące oryginalny i ulepszony przez AI tekst"}
+
 
 ## Czego będziesz potrzebować
 
@@ -242,5 +242,5 @@ Udało nam się **uruchomić OCR na obrazach** przy użyciu Aspose OCR, pokazali
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Wyodrębnij tekst obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Wyodrębnij tekst z obrazu – optymalizacja OCR z Aspose.OCR dla .NET](/ocr/english/net/ocr-optimization/)
+- [Wyodrębnij tekst obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/pl/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Wyodrębnij tekst z obrazu – optymalizacja OCR z Aspose.OCR dla .NET](/ocr/pl/net/ocr-optimization/)

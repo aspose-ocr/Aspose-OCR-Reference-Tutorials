@@ -185,7 +185,7 @@ Total: $1,250.00
 
 所有这些扩展都基于我们刚才讲解的核心模式：**load image for OCR**、配置 **how to set OCR**、定义区域、运行引擎并处理结果。
 
-![截图显示表单上突出显示的 ROI – load image for OCR 示例](roi-screenshot.png "load image for OCR 示例")
+
 
 *图片替代文字：load image for OCR – 在示例表单上突出显示的感兴趣区域。*
 

@@ -241,4 +241,4 @@ Pronto para o próximo desafio? Experimente trocar o idioma para inglês, alimen
 
 Tem dúvidas ou uma imagem complicada que não colabora? Deixe um comentário abaixo, e vamos solucionar juntos. Feliz codificação!  
 
-![exemplo de como realizar OCR](images/ocr-example.png "exemplo de como realizar OCR")
+

@@ -241,6 +241,6 @@ Készen állsz a továbblépésre? Fontold meg:
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan olvassunk szöveget egy képről Java-ban az Aspose OCR használatával – Teljes útmutató](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
-- [image to text java: Kép szöveggé konvertálása Aspose.OCR-rel](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [Hogyan OCR-eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Hogyan olvassunk szöveget egy képről Java-ban az Aspose OCR használatával – Teljes útmutató](/ocr/hu/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
+- [image to text java: Kép szöveggé konvertálása Aspose.OCR-rel](/ocr/hu/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Hogyan OCR-eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)

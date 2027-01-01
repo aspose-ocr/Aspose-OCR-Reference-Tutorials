@@ -240,7 +240,7 @@ Você deverá ver o texto multilíngue corrigido impresso no console.
 - **Dicionários personalizados:** Se seu domínio usa terminologia especializada (médica, jurídica), forneça uma lista de palavras personalizada em `ocrEngine.getSpellCorrector().addUserDictionary(...)`.  
 - **Paralelismo:** O `ForkJoinPool` do Java pode executar múltiplas tarefas de OCR simultaneamente, mas fique atento ao uso de memória, pois cada motor mantém buffers de imagem.  
 
-![Improve OCR accuracy example](/images/ocr-example.png){alt="Captura de tela mostrando texto multilíngue corrigido"}
+
 
 ---
 

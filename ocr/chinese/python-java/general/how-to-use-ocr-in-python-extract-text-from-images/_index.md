@@ -256,5 +256,5 @@ print("Recognized text:\n", ocr_result.text)
 
 以下教程涵盖了与本指南紧密相关的主题，帮助你在已有技术之上进一步提升。每篇资源都提供完整可运行的代码示例和逐步解释，帮助你掌握更多 API 功能并探索替代实现方式。
 
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/zh/net/ocr-optimization/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)

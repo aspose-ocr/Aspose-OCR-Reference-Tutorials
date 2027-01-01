@@ -180,6 +180,6 @@ Veel plezier met coderen, en moge je afbeeldingen altijd leesbaar zijn!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Afbeeldingstekst extraheren C# met taalkeuze met Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [tekst uit afbeelding herkennen met Aspose OCR voor meerdere talen](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Afbeelding naar tekst converteren – OCR op afbeelding uitvoeren vanaf URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Afbeeldingstekst extraheren C# met taalkeuze met Aspose.OCR](/ocr/nl/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [tekst uit afbeelding herkennen met Aspose OCR voor meerdere talen](/ocr/nl/net/ocr-settings/working-with-different-languages/)
+- [Afbeelding naar tekst converteren – OCR op afbeelding uitvoeren vanaf URL](/ocr/nl/net/ocr-optimization/perform-ocr-on-image-from-url/)

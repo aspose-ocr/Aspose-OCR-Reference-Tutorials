@@ -93,7 +93,7 @@ Dalam tutorial ini Anda akan menemukan **cara menggunakan contoh Aspose OCR Java
 
 Anda juga akan belajar kapan menyesuaikan jumlah thread untuk kinerja optimal, cara menangani PDF terenkripsi, dan mengapa pendekatan ini ideal untuk mengonversi dokumen PDF yang dipindai menjadi arsip yang dapat dicari.
 
-![cara menggunakan OCR dengan Aspose OCR Java](/images/ocr-parallel.png "Ilustrasi pemrosesan OCR paralel di Java – cara menggunakan OCR")
+
 [cara menggunakan OCR dengan Aspose OCR Java](/images/ocr-parallel.png "Ilustrasi pemrosesan OCR paralel di Java – cara menggunakan OCR")
 
 ## Jawaban Cepat

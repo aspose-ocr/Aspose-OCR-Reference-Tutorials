@@ -279,6 +279,6 @@ Máte otázky ohledně cest k modelům, integrace loggeru nebo ladění výkonu?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Aspose OCR Tutorial – Optické rozpoznávání znaků](/ocr/english/)
-- [Jak OCR obrázkový text s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extrahování textu z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose OCR Tutorial – Optické rozpoznávání znaků](/ocr/cs/)
+- [Jak OCR obrázkový text s jazykem pomocí Aspose.OCR](/ocr/cs/java/ocr-operations/perform-ocr-language-selection/)
+- [Extrahování textu z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/cs/net/ocr-configuration/ocr-operation-with-language-selection/)

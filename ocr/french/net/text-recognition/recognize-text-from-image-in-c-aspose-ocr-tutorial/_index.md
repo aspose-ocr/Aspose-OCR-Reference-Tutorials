@@ -121,7 +121,7 @@ Hello World
 
 Si l’image est floue, vous remarquerez que le texte brut contient des caractères étranges, tandis que la ligne corrigée se lit généralement de façon plus naturelle.
 
-![Diagramme montrant le flux pour reconnaître du texte à partir d'une image avec Aspose OCR](/images/ocr-flow.png "flux de reconnaissance de texte à partir d'une image")
+
 
 *Notez que le texte alternatif inclut le mot‑clé principal, aidant à la fois les robots d’exploration et les lecteurs d’écran.*
 

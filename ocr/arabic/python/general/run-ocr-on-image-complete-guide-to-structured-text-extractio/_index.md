@@ -150,7 +150,7 @@ img.save("annotated_output.png")
 img.show()
 ```
 
-![run OCR on image example showing bounding boxes](/images/ocr-bounding-boxes.png "run OCR on image – bounding box overlay")
+
 
 النص البديل أعلاه يحتوي على **الكلمة المفتاحية الأساسية**، لتلبية متطلبات تحسين محركات البحث لسمات alt في الصور.
 

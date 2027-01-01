@@ -256,5 +256,5 @@ Ada pertanyaan tentang bahasa tertentu atau membutuhkan bantuan debugging gambar
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/id/java/ocr-operations/perform-ocr-language-selection/)
+- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/id/net/ocr-configuration/ocr-operation-with-language-selection/)

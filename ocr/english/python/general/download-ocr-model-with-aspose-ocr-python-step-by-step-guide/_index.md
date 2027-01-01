@@ -139,7 +139,7 @@ Now you’ve successfully **download ocr model**, set the directory, and confirm
 
 Below is a simple diagram that shows the flow from configuration to a ready‑to‑use model.  
 
-![download ocr model flow diagram showing configuration, automatic download, and local path](/images/download-ocr-model-flow.png)
+
 
 ---
 

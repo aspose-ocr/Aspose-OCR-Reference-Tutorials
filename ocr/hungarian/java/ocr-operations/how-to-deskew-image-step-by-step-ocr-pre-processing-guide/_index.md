@@ -120,7 +120,7 @@ Ha a kimenet még mindig torz karaktereket tartalmaz, ellenőrizd a következők
 
 Alább egy kis előnézet egy ferde, zajos nyugtáról. Figyeld meg a dőlést – a kódunk kiegyenesíti azt számodra.
 
-![hogyan korrigáljuk a kép dőlését példakép](deskew-demo.png "hogyan korrigáljuk a kép dőlését")
+
 
 *Alt szöveg: hogyan korrigáljuk a kép dőlését – elő és utófeldolgozás.*
 

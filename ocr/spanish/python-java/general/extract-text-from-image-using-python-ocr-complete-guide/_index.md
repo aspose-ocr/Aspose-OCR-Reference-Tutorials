@@ -202,6 +202,6 @@ Si encuentras alguna peculiaridad, revisita la sección “Problemas Comunes” 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
+- [Convert Image to Text – Perform OCR on Image from URL](/ocr/es/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/es/net/ocr-optimization/)
+- [recognize text image with Aspose OCR for multiple languages](/ocr/es/net/ocr-settings/working-with-different-languages/)

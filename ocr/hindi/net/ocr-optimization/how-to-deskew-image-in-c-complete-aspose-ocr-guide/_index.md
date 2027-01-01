@@ -114,7 +114,7 @@ class DeskewExample
 ```
 
 > **इमेज उदाहरण**  
-> ![इमेज डेस्क्यू उदाहरण](/images/deskew-example.png "इमेज डेस्क्यू उदाहरण")
+> 
 
 ### डेस्क्यू फ़िल्टर पहले क्यों?
 
@@ -275,6 +275,6 @@ Total: $1,250.00
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण-दर-चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [AspOCR का उपयोग कैसे करें: .NET के लिए इमेज OCR फ़िल्टर को प्रीप्रोसेस करना](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [इमेज को OCR कैसे करें – OCR इमेज रिकग्निशन में इमेज पर OCR करना](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [OCR इमेज रिकग्निशन में थ्रेशहोल्ड वैल्यू कैसे सेट करें](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [AspOCR का उपयोग कैसे करें: .NET के लिए इमेज OCR फ़िल्टर को प्रीप्रोसेस करना](/ocr/hi/net/ocr-optimization/preprocessing-filters-for-image/)
+- [इमेज को OCR कैसे करें – OCR इमेज रिकग्निशन में इमेज पर OCR करना](/ocr/hi/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [OCR इमेज रिकग्निशन में थ्रेशहोल्ड वैल्यू कैसे सेट करें](/ocr/hi/net/ocr-settings/set-threshold-value/)

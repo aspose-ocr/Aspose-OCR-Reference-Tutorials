@@ -316,6 +316,6 @@ Boldog kódolást, és legyen a szövegkinyerés gyors és pontos!
 
 ## Mit érdemes még megtanulni?
 
-- [Képek szövegének kinyerése – OCR alapok Aspose.OCR for Java használatával](/ocr/english/java/ocr-basics/)
-- [Hogyan OCR-eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [recognize text image with Aspose OCR – Teljes Java OCR bemutató](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Képek szövegének kinyerése – OCR alapok Aspose.OCR for Java használatával](/ocr/hu/java/ocr-basics/)
+- [Hogyan OCR-eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)
+- [recognize text image with Aspose OCR – Teljes Java OCR bemutató](/ocr/hu/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

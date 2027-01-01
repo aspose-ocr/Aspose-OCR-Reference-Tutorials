@@ -78,7 +78,7 @@ public class OcrDemo
 > **प्रो टिप:** यदि आपके दस्तावेज़ केवल एक ही भाषा में हैं, तो फ़्लैग को उसी भाषा तक सीमित रखें। इससे प्रोसेसिंग गति में लगभग 30 % तक सुधार हो सकता है।
 
 ### Image – OCR सक्षम करने का दृश्य अवलोकन  
-![Screenshot of OCR engine configuration showing how to enable OCR in C#](/images/enable-ocr-csharp.png)
+
 
 *Alt text: Aspose.OCR का उपयोग करके C# में OCR कैसे सक्षम करें, इसका चित्रण।*
 

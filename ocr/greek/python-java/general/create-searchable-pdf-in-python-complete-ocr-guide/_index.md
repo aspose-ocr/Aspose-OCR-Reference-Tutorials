@@ -279,6 +279,6 @@ if __name__ == "__main__":
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε σε πρόσθετα χαρακτηριστικά API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Αναγνώριση κειμένου PDF – Λειτουργίες OCR με Aspose.OCR για Java](/ocr/english/java/ocr-operations/)
-- [Πώς να κάνετε OCR PDF σε .NET με Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Μετατροπή εικόνων σε PDF C# – Αποθήκευση αποτελέσματος OCR πολλαπλών σελίδων](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
+- [Αναγνώριση κειμένου PDF – Λειτουργίες OCR με Aspose.OCR για Java](/ocr/el/java/ocr-operations/)
+- [Πώς να κάνετε OCR PDF σε .NET με Aspose.OCR](/ocr/el/net/text-recognition/recognize-pdf/)
+- [Μετατροπή εικόνων σε PDF C# – Αποθήκευση αποτελέσματος OCR πολλαπλών σελίδων](/ocr/el/net/ocr-optimization/save-multipage-result-as-document/)

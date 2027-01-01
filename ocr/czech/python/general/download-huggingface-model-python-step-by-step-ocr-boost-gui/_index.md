@@ -41,7 +41,7 @@ To je vše – žádné těžké frameworky, žádné GPU‑specifické ovladač
 
 Nyní se ponořme do samotné implementace.
 
-![download huggingface model python workflow](image.png "download huggingface model python diagram")
+
 
 ## Krok 1: Nastavení OCR enginu a výběr jazyka  
 *(Zde začínáme **extract text from image python**.)*

@@ -222,6 +222,6 @@ Happy coding, and may your OCR results be crystal‑clear!
 
 निम्नलिखित ट्यूटोरियल्स उन संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
 
-- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
-- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/hi/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/hi/net/text-recognition/get-result-as-json/)
+- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/hi/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

@@ -251,6 +251,6 @@ Vous avez une mise en page compliquée qui vous pose problème ? Laissez un co
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment reconnaître les rectangles de page pour la reconnaissance de texte OCR avec Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-- [Extraire du texte d’une image Java avec le mode Détection de zones d’Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Comment faire de l’OCR de texte d’image avec sélection de langue en utilisant Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Comment reconnaître les rectangles de page pour la reconnaissance de texte OCR avec Aspose.OCR](/ocr/fr/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [Extraire du texte d’une image Java avec le mode Détection de zones d’Aspose.OCR](/ocr/fr/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Comment faire de l’OCR de texte d’image avec sélection de langue en utilisant Aspose.OCR](/ocr/fr/java/ocr-operations/perform-ocr-language-selection/)

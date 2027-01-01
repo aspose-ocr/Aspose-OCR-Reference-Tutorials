@@ -274,6 +274,6 @@ Van kérdésed egy konkrét szituációval kapcsolatban — például kézírás
 
 ## Mit érdemes még tanulni?
 
-- [Kép szövegének kinyerése Java‑val az Aspose.OCR Detect Areas Mode használatával](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Hogyan OCR‑eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Kép konvertálása szöveggé Java‑ban az Aspose.OCR BufferedImage használatával](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Kép szövegének kinyerése Java‑val az Aspose.OCR Detect Areas Mode használatával](/ocr/hu/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Hogyan OCR‑eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)
+- [Kép konvertálása szöveggé Java‑ban az Aspose.OCR BufferedImage használatával](/ocr/hu/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

@@ -162,7 +162,7 @@ Si la sortie apparaît illisible, vérifiez que l’image est nette et que la la
 
 Voici un diagramme simple qui décrit le flux du fichier image au texte extrait.  
 
-![How to use OCR flow diagram – image to text conversion](/images/ocr-flow.png)
+
 
 *Texte alternatif :* *Diagramme du flux d'utilisation de l'OCR montrant la conversion d'image en texte en C#.*
 

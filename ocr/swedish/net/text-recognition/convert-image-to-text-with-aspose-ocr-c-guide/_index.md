@@ -206,7 +206,7 @@ Kör programmet med `dotnet run` så ser du den arabiska texten skriven i konsol
 
 Nedan är en platshållar‑skärmdump som illustrerar konsolutskriften. **Alt‑texten** innehåller huvudnyckelordet för SEO‑efterlevnad.
 
-![convert image to text example – console showing Arabic OCR result](convert-image-to-text-example.png)
+
 
 ---
 

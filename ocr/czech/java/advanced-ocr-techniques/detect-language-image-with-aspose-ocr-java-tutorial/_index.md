@@ -150,7 +150,7 @@ Další kroky? Předat extrahovaný text do API Google Translate, indexovat jej 
 
 ---
 
-![detect language image example](detect-language-image.png "detect language image example")
+
 [detect language image example](detect-language-image.png "detect language image example")
 
 **Poslední aktualizace:** 2026-12-29  

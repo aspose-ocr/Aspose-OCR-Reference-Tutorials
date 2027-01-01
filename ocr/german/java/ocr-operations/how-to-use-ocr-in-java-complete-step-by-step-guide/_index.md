@@ -194,4 +194,4 @@ Bereit für den nächsten Schritt? Probiere, das ROI‑Rechteck zu ändern, um a
 
 Hast du weitere Fragen zu OCR, Bildvorverarbeitung oder Java‑Integration? Hinterlasse einen Kommentar – happy coding!
 
-![How to use OCR example](/images/ocr-demo.png "wie man OCR – Java‑Beispiel mit Vorverarbeitung und Ergebnis")
+

@@ -37,7 +37,7 @@ url: /ar/python-java/general/run-ocr-on-image-complete-python-ocr-example/
 
 هذا كل شيء. لا تبعيات ثقيلة، لا خدمات خارجية، فقط Python نقي.
 
-![مثال تشغيل OCR على صورة يظهر فاتورة ممسوحة](/images/run-ocr-on-image.png)
+
 
 *نص بديل: مثال تشغيل OCR على صورة – فاتورة ممسوحة يتم معالجتها*
 

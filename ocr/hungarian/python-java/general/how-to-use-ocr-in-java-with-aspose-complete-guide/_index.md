@@ -239,12 +239,12 @@ Próbáld ki a saját képeiddel – legyen az egy beolvasott szerződés vagy e
 
 Van kérdésed vagy szeretnéd megosztani az eredményeidet? Hagyj egy megjegyzést alább, vagy jelezz a GitHub-on. Boldog kódolást!
 
-![Hogyan használjuk az OCR-t Java példában](/images/ocr-java-example.png "Hogyan használjuk az OCR-t Java – Aspose demo képernyőkép")
+
 
 ## Mit érdemes még megtanulni?
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan OCR-eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Szöveg kinyerése képből Java-val az Aspose.OCR Detect Areas Mode használatával](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Hogyan használjuk az OCR-t – Fejlett technikák az Aspose.OCR for Java-val](/ocr/english/java/advanced-ocr-techniques/)
+- [Hogyan OCR-eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)
+- [Szöveg kinyerése képből Java-val az Aspose.OCR Detect Areas Mode használatával](/ocr/hu/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Hogyan használjuk az OCR-t – Fejlett technikák az Aspose.OCR for Java-val](/ocr/hu/java/advanced-ocr-techniques/)

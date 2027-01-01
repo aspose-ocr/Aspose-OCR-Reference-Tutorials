@@ -267,6 +267,6 @@ Aspose.OCR에서는 `Language = Language.AutoDetect`로 자동 감지를 사용�
 
 ## Related Tutorials
 
-- [Aspose.OCR를 사용한 언어 선택 이미지 텍스트 추출 (C#)](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [다중 언어를 위한 Aspose OCR 이미지 텍스트 인식](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [이미지에서 텍스트 추출 – .NET용 Aspose.OCR OCR 최적화](/ocr/english/net/ocr-optimization/)
+- [Aspose.OCR를 사용한 언어 선택 이미지 텍스트 추출 (C#)](/ocr/ko/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [다중 언어를 위한 Aspose OCR 이미지 텍스트 인식](/ocr/ko/net/ocr-settings/working-with-different-languages/)
+- [이미지에서 텍스트 추출 – .NET용 Aspose.OCR OCR 최적화](/ocr/ko/net/ocr-optimization/)

@@ -61,7 +61,7 @@ url: /ar/python/general/run-model-on-cpu-reduce-gpu-memory-usage-with-aspose-ai/
 
 إذا كنت تفتقد أيًا من هذه المتطلبات، قم بتثبيت الـ SDK أولًا؛ باقي الدرس يفترض أن الاستيراد يعمل.
 
-![Diagram illustrating how to run model on cpu instead of gpu](run-model-on-cpu-diagram.png)
+
 
 ## الخطوة 1: إرفاق معالج التدقيق الإملائي (لا حاجة لإعدادات مخصصة)
 
@@ -202,6 +202,6 @@ def switch_to_gpu(layers=12):
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك الخاصة.
 
-- [دروس Aspose OCR – التعرف الضوئي على الأحرف](/ocr/english/)
-- [استخراج النص من صورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [كيفية التعرف على نص الصورة باستخدام اللغة مع Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [دروس Aspose OCR – التعرف الضوئي على الأحرف](/ocr/ar/)
+- [استخراج النص من صورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/ar/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [كيفية التعرف على نص الصورة باستخدام اللغة مع Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-language-selection/)

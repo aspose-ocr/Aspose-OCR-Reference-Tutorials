@@ -228,6 +228,6 @@ Sinta‑se à vontade para experimentar: troque `Language.Spanish` por um docume
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que expandem as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Extrair texto de imagem C# com seleção de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Definir Contagem de Threads para Melhorar a Precisão do OCR em .NET](/ocr/english/net/ocr-settings/set-threads-count/)
-- [Calcular Ângulo de Inclinação para Pré‑processamento de Imagem OCR](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
+- [Extrair texto de imagem C# com seleção de idioma usando Aspose.OCR](/ocr/pt/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Definir Contagem de Threads para Melhorar a Precisão do OCR em .NET](/ocr/pt/net/ocr-settings/set-threads-count/)
+- [Calcular Ângulo de Inclinação para Pré‑processamento de Imagem OCR](/ocr/pt/net/skew-angle-calculation/calculate-skew-angle/)

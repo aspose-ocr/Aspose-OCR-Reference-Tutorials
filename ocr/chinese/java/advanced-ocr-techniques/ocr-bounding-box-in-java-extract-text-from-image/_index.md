@@ -57,7 +57,7 @@ Text: "Hello World"  Confidence: 0.97  Box: (x=12, y=45, width=210, height=30)
 
 现在让我们开始吧。
 
-![OCR bounding box example](ocr-bounding-box.png "OCR bounding box example")
+
 
 ## OCR 边界框：设置引擎
 
@@ -181,6 +181,6 @@ public class OcrBoundingBoxDemo {
 
 以下教程涵盖与本指南紧密相关的主题，基于本教程演示的技术。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [使用 Aspose.OCR 检测区域模式的 Java 图像文本提取](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [提取文本图像 – 使用 Aspose.OCR for Java 的 OCR 基础](/ocr/english/java/ocr-basics/)
-- [使用 Aspose.OCR 进行语言识别的图像文字 OCR 方法](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [使用 Aspose.OCR 检测区域模式的 Java 图像文本提取](/ocr/zh/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [提取文本图像 – 使用 Aspose.OCR for Java 的 OCR 基础](/ocr/zh/java/ocr-basics/)
+- [使用 Aspose.OCR 进行语言识别的图像文字 OCR 方法](/ocr/zh/java/ocr-operations/perform-ocr-language-selection/)

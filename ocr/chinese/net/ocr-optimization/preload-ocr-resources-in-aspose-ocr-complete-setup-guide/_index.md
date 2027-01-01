@@ -267,6 +267,6 @@ A: 需要，`OcrEngine` 实现了 `IDisposable`。在真实应用中请使用 `u
 
 以下教程与本指南紧密相关，帮助你在自己的项目中进一步掌握 API 功能并探索替代实现方式。
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/zh/java/ocr-operations/perform-ocr-language-selection/)
+- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/zh/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/zh/net/image-and-drawing-recognition/recognize-image-from-stream/)

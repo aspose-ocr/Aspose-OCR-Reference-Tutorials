@@ -62,7 +62,7 @@ ocr_engine.recognize_handwritten = True
 
 > **Profi‑Tipp:** Wenn Sie Dokumente in mehreren Sprachen verarbeiten, erstellen Sie für jede Sprache eine separate Engine oder wechseln Sie `ocr_engine.language` dynamisch vor jedem Aufruf. So vermeiden Sie den Overhead beim Laden nicht benötigter Zeichensätze.
 
-![Screenshot der OCR‑Engine‑Konfiguration, die zeigt, wie man die Sprache einstellt](/images/ocr-set-language.png "Wie man die Sprache auf der OCR‑Engine einstellt")
+
 
 *Bild‑Alt‑Text: „Wie man die Sprache im OCR‑Engine‑Konfigurationsbildschirm einstellt.“*
 

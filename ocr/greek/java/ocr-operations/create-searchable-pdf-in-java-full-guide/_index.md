@@ -211,7 +211,7 @@ Searchable PDF created.
 
 Όλα αυτά είναι μόνο μια κλήση μεθόδου μακριά, χάρη στο fluent API του Aspose.
 
-![παράδειγμα δημιουργίας αναζητήσιμου pdf](image.png "παράδειγμα δημιουργίας αναζητήσιμου pdf")
+
 
 *Η εικονογράφηση δείχνει ένα PNG να μετατρέπεται σε αναζητήσιμο, συμπιεσμένο PDF με μια μόνο γραμμή κώδικα Java.*
 
@@ -227,6 +227,6 @@ Searchable PDF created.
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-- [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/el/java/ocr-operations/)
+- [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/el/java/ocr-operations/recognize-pdf/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/el/net/text-recognition/recognize-pdf/)

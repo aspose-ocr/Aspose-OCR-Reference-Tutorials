@@ -172,4 +172,4 @@ Next steps? Try feeding the JSON into a search index, combine it with language d
 
 Got questions about edge cases or performance tuning? Drop a comment below—happy coding! 
 
-![recognize text from image demo](/images/ocr-demo.png "Diagram showing how Aspose OCR recognizes text from image")
+

@@ -47,7 +47,7 @@ url: /ko/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-and-re
 
 ---
 
-![사진에서 OCR 프로세스를 보여주는 다이어그램](path/to/ocr-diagram.png "사진에서 OCR 프로세스를 보여주는 다이어그램")
+
 
 ## OCR 사용 방법: 엔진 설정하기
 

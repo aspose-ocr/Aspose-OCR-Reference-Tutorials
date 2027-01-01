@@ -52,7 +52,7 @@ At a high level the program does three things:
 
 That’s it. The code is deliberately tiny, yet it showcases best practices like explicit language selection, proper resource disposal, and error handling for the most common edge cases.
 
-![How to use OCR in C# example](/images/how-to-use-ocr-csharp.png "Illustration of how to use OCR in C# to extract text from scans")
+
 
 ## Step 1: Initialise the OCR Engine (How to Use OCR)
 

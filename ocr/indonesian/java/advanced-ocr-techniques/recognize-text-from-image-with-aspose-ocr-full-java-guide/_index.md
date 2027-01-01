@@ -197,7 +197,7 @@ Dari sini Anda dapat menjelajahi:
 
 Cobalah langkah‑langkah tersebut, bereksperimen dengan opsi konfigurasi, dan Anda akan segera melihat berapa banyak waktu yang dihemat dibandingkan membangun pipeline OCR dari nol. Selamat coding!
 
-![Diagram yang menunjukkan alur kerja OCR untuk mengekstrak teks dari gambar](/images/ocr-workflow.png "alur kerja mengenali teks dari gambar")
+
 
 ---
 

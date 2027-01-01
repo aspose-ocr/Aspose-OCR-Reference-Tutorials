@@ -48,7 +48,7 @@ Ebben a tutorialban lépésről‑lépésre végigvezetünk minden soron, amely 
 
 Előzetes Aspose tapasztalat nem szükséges, csak egy Java‑kompatibilis IDE és egy kis képfájl. Kezdjünk bele.
 
-![Diagram showing the flow of loading an image for OCR, applying spell correction, and retrieving text](load-image-ocr.png "load image for OCR diagram")
+
 
 ## 1. lépés – Kép betöltése OCR-hez
 
@@ -164,6 +164,6 @@ Jó kódolást, és legyen az OCR eredményed mindig kristálytiszta!
 
 ## Mit tanulj meg legközelebb?
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/hu/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/hu/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

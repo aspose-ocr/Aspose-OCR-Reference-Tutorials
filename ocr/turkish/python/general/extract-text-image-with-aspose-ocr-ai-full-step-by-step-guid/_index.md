@@ -277,6 +277,6 @@ def fix_with_formatting(text, _):
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakın konuları kapsar. Her kaynak, adım‑adım açıklamalarla tam çalışan kod örnekleri içerir; böylece ek API özelliklerini ustalaşabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Görüntüden Metin Çıkarma – Aspose.OCR ile OCR Optimizasyonu (.NET)](/ocr/english/net/ocr-optimization/)
-- [C# ile Görüntü Metni Çıkarma – Dil Seçimiyle Aspose.OCR Kullanımı](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Görüntüyü Metne Dönüştür – URL’den Görüntü Üzerinde OCR Yapma](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Görüntüden Metin Çıkarma – Aspose.OCR ile OCR Optimizasyonu (.NET)](/ocr/tr/net/ocr-optimization/)
+- [C# ile Görüntü Metni Çıkarma – Dil Seçimiyle Aspose.OCR Kullanımı](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Görüntüyü Metne Dönüştür – URL’den Görüntü Üzerinde OCR Yapma](/ocr/tr/net/ocr-optimization/perform-ocr-on-image-from-url/)

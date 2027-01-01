@@ -38,7 +38,7 @@ In diesem Tutorial führen wir Sie durch eine vollständige End‑to‑End‑Lö
 
 Das war's. Wenn Sie das haben, können wir direkt zum Code springen.
 
-![Beispiel für Bild‑OCR](/images/ocr-demo.png){alt="Beispiel für Bild‑OCR"}
+
 
 ## Schritt 1: OCR‑Engine initialisieren – Bild‑OCR korrekt durchführen  
 

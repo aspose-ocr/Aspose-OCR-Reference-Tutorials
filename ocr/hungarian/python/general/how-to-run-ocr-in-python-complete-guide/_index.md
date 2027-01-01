@@ -264,6 +264,6 @@ Ha kíváncsi vagy a következő lépésekre, fontold meg az alábbi fejlesztés
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan OCR-eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Hogyan használjunk OCR-t – Haladó technikák az Aspose.OCR-rel Java-ban](/ocr/english/java/advanced-ocr-techniques/)
+- [Hogyan OCR-eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)
+- [Hogyan használjunk OCR-t – Haladó technikák az Aspose.OCR-rel Java-ban](/ocr/hu/java/advanced-ocr-techniques/)
 - [OCR pontosság javítása – Területek felismerése mód OCR-ban](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)

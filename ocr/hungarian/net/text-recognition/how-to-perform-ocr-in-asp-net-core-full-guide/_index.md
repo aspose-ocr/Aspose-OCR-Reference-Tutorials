@@ -152,7 +152,7 @@ Ha a kép nem tartalmaz felismerhető karaktereket, a string üres lesz – semm
 
 Az alábbi egy helyőrző képernyőkép, amely bemutatja a JSON választ, amelyet egy sikeres OCR kérés után kapsz.
 
-![Hogyan végezzünk OCR eredmény – képernyőkép a JSON válaszról, amely a kivont szöveget mutatja](/images/ocr-result.png)
+
 
 *Alt szöveg:* **hogyan végezzünk OCR eredmény képernyőkép, amely a képről kivont szöveget mutatja**
 
@@ -229,6 +229,6 @@ Boldog kódolást, és legyen a szöveged mindig olvasható!
 
 ## Kapcsolódó útmutatók
 
-- [Hogyan OCR‑eljünk képet – OCR képfelismerés végrehajtása](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [Hogyan használjuk az Aspose‑t kép felismerésére streamből az OCR képfelismerésben](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Hogyan állítsuk be a küszöbértéket az OCR képfelismerésben](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Hogyan OCR‑eljünk képet – OCR képfelismerés végrehajtása](/ocr/hu/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Hogyan használjuk az Aspose‑t kép felismerésére streamből az OCR képfelismerésben](/ocr/hu/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Hogyan állítsuk be a küszöbértéket az OCR képfelismerésben](/ocr/hu/net/ocr-settings/set-threshold-value/)

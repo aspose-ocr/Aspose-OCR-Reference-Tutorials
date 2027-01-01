@@ -201,4 +201,4 @@ Aspose.OCR은 PDF를 직접 처리할 수 있지만 먼저 Aspose.PDF 라이브�
 
 ---  
 
-![Screenshot of console output showing recognized Chinese text](/images/recognize-chinese-text-console.png "recognize chinese text console output")
+

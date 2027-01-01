@@ -234,6 +234,6 @@ Du vet nu **hur man utför OCR** i C# med Aspose.OCR, från att installera paket
 
 ## Vad bör du lära dig härnäst?
 
-- [Hur man använder OCR i C# – Extrahera text från bildfiler](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-files/)
-- [Konvertera bild till text i C# med Aspose OCR – Steg‑för‑steg‑guide](/ocr/english/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
-- [Hur man utför OCR i C# – Extrahera text och skriv JSON](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-and-write-json/)
+- [Hur man använder OCR i C# – Extrahera text från bildfiler](/ocr/sv/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-files/)
+- [Konvertera bild till text i C# med Aspose OCR – Steg‑för‑steg‑guide](/ocr/sv/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
+- [Hur man utför OCR i C# – Extrahera text och skriv JSON](/ocr/sv/net/text-recognition/how-to-perform-ocr-in-c-extract-text-and-write-json/)

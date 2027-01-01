@@ -269,6 +269,6 @@ Ha bármilyen problémába ütköztél, hagyj megjegyzést alább. Boldog kódol
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Kép szövegének felismerése Aspose OCR-rel – Teljes Java OCR útmutató](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Hogyan OCR-ozzunk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Hogyan nyerjünk ki szöveget képből URL-ről az Aspose.OCR for Java segítségével](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Kép szövegének felismerése Aspose OCR-rel – Teljes Java OCR útmutató](/ocr/hu/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Hogyan OCR-ozzunk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)
+- [Hogyan nyerjünk ki szöveget képből URL-ről az Aspose.OCR for Java segítségével](/ocr/hu/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

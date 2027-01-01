@@ -261,6 +261,6 @@ Van kérdésed egy konkrét képformátummal kapcsolatban, vagy szeretnéd tudni
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy mesteri szintre emeld az API funkciókat, és alternatív megvalósítási megközelítéseket fedezhess fel saját projektjeidben.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/hu/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/hu/net/ocr-optimization/)
+- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/hu/net/image-and-drawing-recognition/perform-ocr-on-image/)

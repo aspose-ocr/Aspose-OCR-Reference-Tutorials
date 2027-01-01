@@ -230,6 +230,6 @@ A continuación, podrías querer:
 
 ## ¿Qué deberías aprender a continuación?
 
-- [Cómo usar Aspose para reconocer imágenes desde un flujo en el reconocimiento de imágenes OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Cómo usar Aspose OCR para obtener resultados JSON en reconocimiento de imágenes](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Extraer texto de imagen en C# con selección de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Cómo usar Aspose para reconocer imágenes desde un flujo en el reconocimiento de imágenes OCR](/ocr/es/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Cómo usar Aspose OCR para obtener resultados JSON en reconocimiento de imágenes](/ocr/es/net/text-recognition/get-result-as-json/)
+- [Extraer texto de imagen en C# con selección de idioma usando Aspose.OCR](/ocr/es/net/ocr-configuration/ocr-operation-with-language-selection/)

@@ -261,6 +261,6 @@ Des questions sur les cas limites, la licence ou l'optimisation des performances
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Extraire le texte d'une image C# avec sélection de langue en utilisant Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Comment extraire du texte d'une image avec Aspose.OCR pour .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Comment extraire du texte d'une image en préparant des rectangles dans l'OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Extraire le texte d'une image C# avec sélection de langue en utilisant Aspose.OCR](/ocr/fr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Comment extraire du texte d'une image avec Aspose.OCR pour .NET](/ocr/fr/net/text-recognition/get-recognition-result/)
+- [Comment extraire du texte d'une image en préparant des rectangles dans l'OCR](/ocr/fr/net/ocr-optimization/prepare-rectangles/)

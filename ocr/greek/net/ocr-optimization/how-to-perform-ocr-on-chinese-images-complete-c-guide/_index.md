@@ -86,7 +86,7 @@ var ocrEngine = new OcrEngine
 
 > **Συμβουλή επαγγελματία:** Αν εργάζεστε με φωτογραφίες χαμηλού φωτισμού, προσθέστε ένα `ContrastFilter` πριν από τη δυαδικοποίηση. Δεν απαιτείται για το παράδειγμά μας, αλλά συχνά σας εξοικονομεί μερικά προβλήματα.
 
-![How to perform OCR pipeline diagram](ocr-pipeline.png "How to perform OCR pipeline diagram")  
+  
 
 > *Alt text:* Διάγραμμα σωλήνα OCR  
 

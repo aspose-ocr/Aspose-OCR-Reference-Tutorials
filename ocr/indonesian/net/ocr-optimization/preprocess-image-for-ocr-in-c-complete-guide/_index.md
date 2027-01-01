@@ -122,7 +122,7 @@ class PreprocessDemo
 
 Menambahkan filter itu satu hal; melihat efeknya adalah hal lain. Di bawah ini ilustrasi sederhana sebelum‑dan‑sesudah (ganti dengan tangkapan layar Anda sendiri saat menguji).
 
-![Diagram alur preprocess image for OCR](image.png){alt="Diagram alur preprocess image for OCR"}
+
 
 Sisi kiri menampilkan pemindaian mentah yang berisik, sementara sisi kanan menampilkan gambar yang sama setelah **enhance image contrast**, **remove noise from scanned image**, dan deskewing. Perhatikan bagaimana karakter menjadi tajam dan terisolasi—tepat apa yang dibutuhkan mesin OCR.
 
@@ -160,6 +160,6 @@ Memiliki gambar sulit yang masih tidak mau bekerja? Tinggalkan komentar, dan kam
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menggunakan AspOCR: Filter OCR Pratinjau Gambar untuk .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/english/net/ocr-optimization/)
-- [Cara Mengekstrak Teks dari Gambar Menggunakan Aspose.OCR untuk .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Cara Menggunakan AspOCR: Filter OCR Pratinjau Gambar untuk .NET](/ocr/id/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/id/net/ocr-optimization/)
+- [Cara Mengekstrak Teks dari Gambar Menggunakan Aspose.OCR untuk .NET](/ocr/id/net/text-recognition/get-recognition-result/)

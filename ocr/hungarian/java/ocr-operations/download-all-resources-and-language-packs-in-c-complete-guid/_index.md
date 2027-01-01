@@ -265,6 +265,6 @@ A program bemutatja a **összes erőforrás letöltését**, a **tömeges letöl
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Download OCR Language Model in C# with Aspose – Full Guide](/ocr/english/net/ocr-configuration/download-ocr-language-model-in-c-with-aspose-full-guide/)
-- [How to Check OCR Language Support in C# – Complete Guide](/ocr/english/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Download OCR Language Model in C# with Aspose – Full Guide](/ocr/hu/net/ocr-configuration/download-ocr-language-model-in-c-with-aspose-full-guide/)
+- [How to Check OCR Language Support in C# – Complete Guide](/ocr/hu/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)

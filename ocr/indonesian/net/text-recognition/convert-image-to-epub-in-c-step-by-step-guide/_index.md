@@ -40,7 +40,7 @@ Kami akan membahas setiap langkah—dari memuat gambar, menjalankan **ocr image 
 
 Tip profesional: Kedua pustaka Aspose memerlukan lisensi untuk penggunaan produksi, tetapi mereka menyediakan percobaan gratis selama 30 hari yang sangat cocok untuk belajar.
 
-![diagram alur mengonversi gambar ke epub](image.png "diagram alur mengonversi gambar ke epub")
+
 
 ## Langkah 1 – Mengonversi Gambar ke ePub: Muat dan OCR JPG
 

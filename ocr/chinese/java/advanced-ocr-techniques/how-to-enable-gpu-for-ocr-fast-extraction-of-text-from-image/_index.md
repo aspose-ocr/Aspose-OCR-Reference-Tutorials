@@ -209,7 +209,7 @@ That’s the whole program—no external services, no hidden configuration files
 
 ## 可视化概览
 
-![如何为 OCR 启用 GPU](gpu-ocr-diagram.png "展示从图像加载到 GPU 加速 OCR 流程的图示")
+
 
 [如何为 OCR 启用 GPU](gpu-ocr-diagram.png "展示从图像加载到 GPU 加速 OCR 流程的图示")
 

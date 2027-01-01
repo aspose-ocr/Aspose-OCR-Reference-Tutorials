@@ -189,7 +189,7 @@ foreach (var path in images)
 
 Tüm bu uzantılar aynı temel deseni izler: lisansı yükle, motoru oluştur, bir görüntü besle ve metni oku.
 
-![Screenshot of console showing recognized text from image](/images/ocr-result.png "recognize text from image result screenshot")
+
 
 ## Sonuç  
 

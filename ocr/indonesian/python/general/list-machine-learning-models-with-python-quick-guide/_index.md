@@ -166,7 +166,7 @@ Tidak se‑readable versi multi‑langkah, namun menunjukkan bahwa **list models
 
 ## Image illustration
 
-![diagram menampilkan daftar model machine learning yang menunjukkan alur import → query → output](image.png "Diagram proses penampilan daftar model")
+
 
 *Alt text*: “diagram menampilkan daftar model machine learning yang menunjukkan alur import, query, dan output”
 

@@ -203,7 +203,7 @@ Hãy thử với các ngôn ngữ khác nhau, xử lý hàng loạt, hoặc tíc
 
 ---
 
-![ví dụ trích xuất văn bản từ hình ảnh java](/images/ocr-sample.png "ví dụ trích xuất văn bản từ hình ảnh java")  
+  
 [ví dụ trích xuất văn bản từ hình ảnh java](/images/ocr-sample.png "ví dụ trích xuất văn bản từ hình ảnh java")
 
 *Chúc lập trình vui vẻ! Nếu bạn gặp bất kỳ vấn đề nào, hãy thoải mái để lại bình luận bên dưới.*

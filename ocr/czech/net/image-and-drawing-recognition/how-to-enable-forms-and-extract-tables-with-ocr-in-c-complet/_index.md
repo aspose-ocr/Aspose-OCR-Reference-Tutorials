@@ -212,7 +212,7 @@ Nyní víte **jak povolit formuláře c#**, **jak extrahovat tabulky c#** a pře
 
 Dále vyzkoušejte výměnu ukázkového obrázku za vícestránkový PDF fakturu, experimentujte s `ocrEngine.Config.AutoRotate` nebo připojte extrahovaná data do databáze. Tyto rozšíření prohloubí vaše znalosti o **detekci tabulek OCR** a **používání OCR C#** v produkčních scénářích.
 
-![jak povolit formuláře s OCR C#](image.png)
+
 [jak povolit formuláře s OCR C#](image.png)
 
 ---

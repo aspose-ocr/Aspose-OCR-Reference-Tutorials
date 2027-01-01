@@ -38,7 +38,7 @@ url: /el/net/text-recognition/recognize-text-image-with-aspose-ocr-full-c-guide/
 
 Τα καλά νέα; Με το Aspose OCR μπορείτε να **αναγνωρίσετε κείμενο σε εικόνα** με λίγες γραμμές κώδικα, μετά άμεσα να **μετατρέψετε την εικόνα σε ePub**, να αποθηκεύσετε ένα αρχείο **image to txt OCR** και ακόμη να **εξάγετε OCR Excel** φύλλα εργασίας για ανάλυση downstream. Ας περάσουμε κατευθείαν σε μια λειτουργική λύση.
 
-![παράδειγμα αναγνώρισης κειμένου σε εικόνα](ocr_flow.png "παράδειγμα αναγνώρισης κειμένου σε εικόνα")
+
 
 ## Τι Θα Χρειαστείτε
 
@@ -202,6 +202,6 @@ class ExportDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Εξάγετε Κείμενο από Εικόνα Χρησιμοποιώντας Aspose.OCR για .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Μετατροπή Εικόνας σε Κείμενο – Εκτέλεση OCR σε Εικόνα από URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Πώς να Εξάγετε Κείμενο από Εικόνα Χρησιμοποιώντας Aspose.OCR για .NET](/ocr/el/net/text-recognition/get-recognition-result/)
+- [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/el/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Μετατροπή Εικόνας σε Κείμενο – Εκτέλεση OCR σε Εικόνα από URL](/ocr/el/net/ocr-optimization/perform-ocr-on-image-from-url/)

@@ -309,6 +309,6 @@ Heb je een variant waar je nieuwsgierig naar bent—zoals handgeschreven notitie
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
-- [How to Perform OCR on Archive Images with Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/nl/net/text-recognition/recognize-pdf/)
+- [How to Extract OCR – OCR Configuration](/ocr/nl/net/ocr-configuration/)
+- [How to Perform OCR on Archive Images with Aspose.OCR for .NET](/ocr/nl/net/ocr-configuration/ocr-operation-with-archive/)

@@ -229,4 +229,4 @@ Ready for the next step? Try experimenting with:
 
 Feel free to drop a comment if you hit any snags, and happy coding!
 
-![Diagram showing how to set GPU device for OCR processing](set-gpu-device.png "set GPU device")
+

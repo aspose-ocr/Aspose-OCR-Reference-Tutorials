@@ -223,6 +223,6 @@ Arabic OCR Output:
 
 다음 튜토리얼들은 이번 가이드에서 다룬 기술을 기반으로 하며, 단계별 코드 예제와 상세 설명을 제공합니다.
 
-- [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [Extract Text from Image – Recognize Line with Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
+- [recognize text image with Aspose OCR for multiple languages](/ocr/ja/net/ocr-settings/working-with-different-languages/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/ja/net/ocr-optimization/)
+- [Extract Text from Image – Recognize Line with Aspose.OCR](/ocr/ja/net/image-and-drawing-recognition/recognize-line/)

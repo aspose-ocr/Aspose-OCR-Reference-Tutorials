@@ -227,4 +227,4 @@ Kendi belgelerinizle deneyin, farklı dilleri test edin ve çıktıyı bir arama
 - **OCR sonrası temizlik** tarih, tutar veya kimlik gibi değerleri normalize etmek için düzenli ifadeler kullanma.  
 - **Azure Cognitive Services entegrasyonu** bulut tabanlı OCR ve ek özellikler gerektiğinde.  
 
-Herhangi bir sorunla karşılaşırsanız yorum bırakın ya da bu temel akışı nasıl genişlettiğinizi paylaşın. Mutlu kodlamalar!   ![OCR sonucu ekran görüntüsü, çıkarılan metni gösteriyor](/images/ocr-result.png){.align-center alt="OCR örneği çıktısı nasıl kullanılır"}
+Herhangi bir sorunla karşılaşırsanız yorum bırakın ya da bu temel akışı nasıl genişlettiğinizi paylaşın. Mutlu kodlamalar!   

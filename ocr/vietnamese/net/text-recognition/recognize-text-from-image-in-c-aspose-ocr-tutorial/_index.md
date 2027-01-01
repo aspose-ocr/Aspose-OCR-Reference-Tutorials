@@ -122,7 +122,7 @@ Hello World
 
 Nếu hình ảnh mờ, bạn sẽ thấy văn bản thô chứa các ký tự lạ, trong khi dòng đã kiểm tra chính tả thường đọc tự nhiên hơn.
 
-![Diagram showing the flow to recognize text from image using Aspose OCR](/images/ocr-flow.png "recognize text from image workflow")
+
 
 *Lưu ý văn bản thay thế (alt) bao gồm từ khóa chính, giúp cả công cụ tìm kiếm và trình đọc màn hình.*
 

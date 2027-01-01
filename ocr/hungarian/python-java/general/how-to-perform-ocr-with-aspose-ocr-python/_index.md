@@ -269,5 +269,5 @@ Ennek futtatása ugyanazt a tömör kimenetet adja, mint korábban,
 
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
-- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/hu/net/text-recognition/get-result-as-json/)
+- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/hu/net/image-and-drawing-recognition/recognize-image-from-stream/)

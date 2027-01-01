@@ -254,6 +254,6 @@ ai.free_resources()
 
 ## 接下来您应该学习什么？
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [How to Get OCR Results with Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/zh/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [How to Get OCR Results with Aspose.OCR for .NET](/ocr/zh/net/text-recognition/get-recognition-result/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/zh/net/text-recognition/recognize-pdf/)

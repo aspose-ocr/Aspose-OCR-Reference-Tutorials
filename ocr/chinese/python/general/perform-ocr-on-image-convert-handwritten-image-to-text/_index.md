@@ -35,7 +35,7 @@ url: /zh/python/general/perform-ocr-on-image-convert-handwritten-image-to-text/
 
 就这些。无需外部服务、API 密钥，只需一个本地引擎即可 **perform OCR on image** 数据。
 
-![perform OCR on image screenshot](example.png)
+
 
 *Alt text: perform OCR on image screenshot showing code editor with OCR script.*
 

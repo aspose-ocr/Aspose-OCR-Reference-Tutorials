@@ -250,6 +250,6 @@ public class OcrAccuracyDemo {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك الخاصة.
 
-- [كيفية استخراج نص صورة باستخدام اللغة مع Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [استخراج نص من صورة جافا باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [التعرف على نص الصورة باستخدام Aspose OCR – دليل OCR كامل لجافا](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [كيفية استخراج نص صورة باستخدام اللغة مع Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-language-selection/)
+- [استخراج نص من صورة جافا باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [التعرف على نص الصورة باستخدام Aspose OCR – دليل OCR كامل لجافا](/ocr/ar/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

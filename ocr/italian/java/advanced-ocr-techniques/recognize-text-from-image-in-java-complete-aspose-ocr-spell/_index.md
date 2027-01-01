@@ -270,6 +270,6 @@ Se hai incontrato problemi, lascia un commento qui sotto. Buona programmazione, 
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [riconoscere testo immagine con Aspose OCR – Tutorial Completo OCR Java](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Come Eseguire OCR su Testo Immagine con Lingua Usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Come estrarre testo da immagine da URL usando Aspose.OCR per Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [riconoscere testo immagine con Aspose OCR – Tutorial Completo OCR Java](/ocr/it/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Come Eseguire OCR su Testo Immagine con Lingua Usando Aspose.OCR](/ocr/it/java/ocr-operations/perform-ocr-language-selection/)
+- [Come estrarre testo da immagine da URL usando Aspose.OCR per Java](/ocr/it/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

@@ -280,10 +280,10 @@ Har du frågor om prestandaoptimering, licensiering eller att integrera OCR i en
 
 ---
 
-![Skärmbild av konsolutdata som visar hur man använder OCR i C# för att känna igen kinesisk text från en JPG‑bild](ocr-chinese-demo.png "hur man använder OCR konsolutdata")
+
 
 ## Relaterade handledningar
 
-- [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [känna igen text i bild med Aspose OCR för flera språk](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Hur man extraherar text från bild genom att förbereda rektanglar i OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/sv/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [känna igen text i bild med Aspose OCR för flera språk](/ocr/sv/net/ocr-settings/working-with-different-languages/)
+- [Hur man extraherar text från bild genom att förbereda rektanglar i OCR](/ocr/sv/net/ocr-optimization/prepare-rectangles/)

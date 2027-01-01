@@ -46,7 +46,7 @@ Pada akhir tutorial, Anda akan memiliki skrip mandiri yang dapat dijalankan pada
 
 Jika Anda menggunakan perpustakaan OCR nyata seperti `pytesseract`, Anda dapat mengganti `OcrEngine` dengan kelas yang sesuai—semua hal lain tetap sama.
 
-![](how-to-run-ocr-example.png "contoh cara menjalankan OCR yang menampilkan formulir hasil scan dan teks yang diekstrak")
+
 
 *Teks alternatif: cara menjalankan OCR pada dokumen hasil scan dan melihat teks yang diekstrak.*
 

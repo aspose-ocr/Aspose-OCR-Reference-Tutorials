@@ -148,7 +148,7 @@ public class ThaiOcrDemo {
 }
 ```
 
-![Beispiel für OCR auf Bild](image.png "Beispiel für OCR auf Bild – Java-Code, der thailändischen Text aus PNG extrahiert")
+
 
 ## Schritt 5: Häufige Varianten & Sonderfälle
 

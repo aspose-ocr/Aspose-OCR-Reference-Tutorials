@@ -42,7 +42,7 @@ pip install aocr
 
 Det är allt. Inga tunga ramverk, inga externa tjänster, bara ren Python.
 
-![Högkonfidens OCR-resultat – hur man extraherar ocr från ett kvitto](/images/ocr-high-confidence.png)
+
 
 *Bildtext: hur man extraherar ocr från ett kvitto med Python OCR*
 

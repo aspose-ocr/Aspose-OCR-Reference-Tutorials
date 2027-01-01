@@ -296,6 +296,6 @@ A: 在乾淨且高解析度的圖片上，支援語言的偵測準確度超過 9
 
 以下教學與本指南主題緊密相關，提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，或在專案中探索其他實作方式。
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [recognize text image with Aspose OCR for multiple languages](/ocr/zh-hant/net/ocr-settings/working-with-different-languages/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/zh-hant/net/text-recognition/get-recognition-result/)

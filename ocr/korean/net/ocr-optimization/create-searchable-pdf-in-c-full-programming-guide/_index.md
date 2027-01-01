@@ -47,7 +47,7 @@ url: /ko/net/ocr-optimization/create-searchable-pdf-in-c-full-programming-guide/
 
 위 조건을 갖추었다면, 바로 시작해봅시다.
 
-![Aspose OCR으로 검색 가능한 PDF 만들기](image.png "Aspose OCR으로 검색 가능한 PDF 만들기")
+
 
 ## 검색 가능한 PDF 만들기 – 개요
 

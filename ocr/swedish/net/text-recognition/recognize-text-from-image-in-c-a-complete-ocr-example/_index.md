@@ -59,7 +59,7 @@ I den här handledningen går vi igenom ett **c# OCR‑exempel** som använder A
 
 ---
 
-![Diagram som illustrerar arbetsflödet för att känna igen text från bild med Aspose OCR i C#](/images/ocr-workflow.png "diagram för arbetsflöde att känna igen text från bild")
+
 
 ## Steg 1: Installera Aspose.OCR NuGet‑paket
 
@@ -208,6 +208,6 @@ Om du fann den här guiden hjälpsam, ge den ett stjärnmärke på GitHub, dela 
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/sv/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [recognize text image with Aspose OCR for multiple languages](/ocr/sv/net/ocr-settings/working-with-different-languages/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/sv/net/text-recognition/get-recognition-result/)

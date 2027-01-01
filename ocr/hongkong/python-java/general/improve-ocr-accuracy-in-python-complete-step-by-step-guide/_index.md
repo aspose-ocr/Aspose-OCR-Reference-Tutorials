@@ -58,7 +58,7 @@ url: /zh-hant/python-java/general/improve-ocr-accuracy-in-python-complete-step-b
 
 ---
 
-![Diagram showing steps to improve OCR accuracy in Python](image.png "Improve OCR accuracy workflow")
+
 
 *Alt text: 展示提升 OCR 準確度工作流程的圖示，說明前處理與辨識步驟。*
 
@@ -240,5 +240,5 @@ if __name__ == "__main__":
 
 ## 接下來該學什麼？
 
-- [從影像中擷取文字 – Aspose.OCR for .NET OCR 最佳化](/ocr/english/net/ocr-optimization/)
-- [如何透過在 OCR 中準備矩形來擷取文字](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [從影像中擷取文字 – Aspose.OCR for .NET OCR 最佳化](/ocr/zh-hant/net/ocr-optimization/)
+- [如何透過在 OCR 中準備矩形來擷取文字](/ocr/zh-hant/net/ocr-optimization/prepare-rectangles/)

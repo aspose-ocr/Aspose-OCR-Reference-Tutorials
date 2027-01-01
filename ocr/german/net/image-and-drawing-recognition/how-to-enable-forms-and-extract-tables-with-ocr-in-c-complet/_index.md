@@ -204,7 +204,7 @@ Sie wissen jetzt, **wie man enable forms c#** verwendet, **wie man extract table
 
 Versuchen Sie als Nächstes, das Beispielbild durch ein mehrseitiges Rechnungs‑PDF zu ersetzen, experimentieren Sie mit `ocrEngine.Config.AutoRotate` oder leiten Sie die extrahierten Daten in eine Datenbank weiter. Diese Erweiterungen vertiefen Ihr Verständnis von **detect tables OCR** und **use OCR C#** in Produktionsszenarien.
 
-![wie man Formulare mit OCR C# aktiviert](image.png)
+
 [wie man Formulare mit OCR C# aktiviert](image.png)
 
 ---

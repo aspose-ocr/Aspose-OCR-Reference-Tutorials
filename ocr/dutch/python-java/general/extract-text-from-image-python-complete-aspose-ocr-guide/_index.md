@@ -209,6 +209,6 @@ Vanaf hier kun je geavanceerde onderwerpen verkennen zoals **image to text conve
 
 Heb je een ander gebruiksscenario of loop je tegen een probleem aan? Laat een reactie achter, deel je ervaring, en laten we het gesprek gaande houden. Veel plezier met coderen!  
 
-![Voorbeeld van tekst uit afbeelding halen met Python](/images/extract-text-from-image-python.png "Schermafbeelding die OCR‑output toont – extract text from image python")
+
 
 ---

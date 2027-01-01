@@ -289,6 +289,6 @@ OCR 신뢰도가 낮을 때는 다음과 같은 방법을 시도해 보세요:
 
 ## 다음에 배울 내용
 
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/ko/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/ko/java/ocr-operations/perform-ocr-language-selection/)
+- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/ko/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

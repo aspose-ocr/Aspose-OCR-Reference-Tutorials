@@ -305,5 +305,5 @@ Wir haben ein einfaches Snippet genommen und in einen robusten **ocr png image**
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man den Schwellenwert in OCR‑Bilderkennung einstellt](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [Textbild mit Aspose OCR für mehrere Sprachen erkennen](/ocr/english/net/ocr-settings/working-with-different-languages/)
+- [Wie man den Schwellenwert in OCR‑Bilderkennung einstellt](/ocr/de/net/ocr-settings/set-threshold-value/)
+- [Textbild mit Aspose OCR für mehrere Sprachen erkennen](/ocr/de/net/ocr-settings/working-with-different-languages/)

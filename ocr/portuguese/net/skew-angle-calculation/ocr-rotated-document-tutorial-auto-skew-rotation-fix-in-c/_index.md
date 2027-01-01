@@ -260,6 +260,6 @@ Tem perguntas sobre como lidar com PDFs, TIFFs de várias páginas ou integrar c
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [modo de documento OCR – Detectar Modo de Áreas no Reconhecimento de Imagem OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
-- [Extrair texto de imagem C# com seleção de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Tutorial Aspose OCR – Reconhecimento Óptico de Caracteres](/ocr/english/)
+- [modo de documento OCR – Detectar Modo de Áreas no Reconhecimento de Imagem OCR](/ocr/pt/net/text-recognition/ocr-detect-areas-mode/)
+- [Extrair texto de imagem C# com seleção de idioma usando Aspose.OCR](/ocr/pt/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Tutorial Aspose OCR – Reconhecimento Óptico de Caracteres](/ocr/pt/)

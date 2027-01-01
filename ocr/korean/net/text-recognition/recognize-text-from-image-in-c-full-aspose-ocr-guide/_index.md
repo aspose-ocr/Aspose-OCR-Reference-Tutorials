@@ -171,4 +171,4 @@ foreach (var file in pngFiles)
 
 에지 케이스나 성능 튜닝에 대한 질문이 있나요? 아래에 댓글을 남겨 주세요—행복한 코딩 되세요! 
 
-![recognize text from image demo](/images/ocr-demo.png "Diagram showing how Aspose OCR recognizes text from image")
+

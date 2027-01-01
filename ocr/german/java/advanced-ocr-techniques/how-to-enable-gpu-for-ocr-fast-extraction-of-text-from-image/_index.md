@@ -213,7 +213,7 @@ Das ist das gesamte Programm – keine externen Dienste, keine versteckten Konfi
 
 ## Visuelle Übersicht
 
-![wie man GPU für OCR aktiviert](gpu-ocr-diagram.png "Diagramm, das den Ablauf vom Laden des Bildes bis zur GPU‑beschleunigten OCR zeigt")
+
 
 [wie man GPU für OCR aktiviert](gpu-ocr-diagram.png "Diagramm, das den Ablauf vom Laden des Bildes bis zur GPU‑beschleunigten OCR zeigt")
 

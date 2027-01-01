@@ -206,7 +206,7 @@ Cet extrait montre comment **extraire du texte d'une image en utilisant l'OCR** 
 
 Si vous aimez voir la sortie OCR superposée sur l'image originale, de nombreuses bibliothèques offrent une utilité `draw_boxes`. Ci-dessous se trouve une balise d'image placeholder – remplacez `handwritten_ocr_result.png` par votre capture d'écran générée.
 
-![Résultat OCR manuscrit montrant des boîtes englobantes autour des mots reconnus – convertir une note manuscrite en texte](/images/handwritten_ocr_result.png)
+
 
 ## Questions fréquemment posées
 
@@ -249,6 +249,6 @@ Bon codage, et que vos notes deviennent instantanément consultables !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code fonctionnels complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Extraire du texte d'une image avec Aspose OCR – Guide étape par étape](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Convertir une image en texte – Effectuer l'OCR sur une image depuis une URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Comment OCR le texte d'une image avec la langue en utilisant Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Extraire du texte d'une image avec Aspose OCR – Guide étape par étape](/ocr/fr/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Convertir une image en texte – Effectuer l'OCR sur une image depuis une URL](/ocr/fr/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Comment OCR le texte d'une image avec la langue en utilisant Aspose.OCR](/ocr/fr/java/ocr-operations/perform-ocr-language-selection/)

@@ -247,5 +247,5 @@ Hai domande, o hai notato un intoppo con un tipo di file particolare? Lascia un 
 
 ## Cosa dovresti imparare dopo?
 
-- [Estrai Testo da Immagini Usando Operazione OCR su Cartelle](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Estrai testo immagine C# con selezione lingua usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Estrai Testo da Immagini Usando Operazione OCR su Cartelle](/ocr/it/net/ocr-configuration/ocr-operation-with-folder/)
+- [Estrai testo immagine C# con selezione lingua usando Aspose.OCR](/ocr/it/net/ocr-configuration/ocr-operation-with-language-selection/)

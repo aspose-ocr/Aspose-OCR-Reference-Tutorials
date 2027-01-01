@@ -194,4 +194,4 @@ Prêt pour l'étape suivante ? Essayez d'intégrer ce script dans une API Flas
 
 Bon codage, et que votre texte extrait soit toujours propre !  
 
-![Diagramme du flux montrant comment extraire du texte d'une image avec Aspose OCR](workflow.png){: .center-image alt="Diagramme du flux montrant comment extraire du texte d'une image avec Aspose OCR"}
+

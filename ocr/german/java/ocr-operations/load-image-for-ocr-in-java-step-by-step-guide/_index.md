@@ -188,7 +188,7 @@ Wenn die OCR‑Engine keinen Text finden konnte, gibt `ocrResult.getText()` eine
 
 All diese Erweiterungen basieren auf dem Kernmuster, das wir gerade behandelt haben: **load image for OCR**, **how to set OCR** konfigurieren, eine Region definieren, die Engine ausführen und das Ergebnis verarbeiten.
 
-![Screenshot, der die ROI auf einem Formular hervorgehoben zeigt – Beispiel für load image for OCR](roi-screenshot.png "Beispiel für load image for OCR")
+
 
 *Bild‑Alt‑Text: load image for OCR – hervorgehobene Region of Interest auf einem Beispiel‑Formular.*
 

@@ -137,7 +137,7 @@ Console.WriteLine(ocrResult);
 
 ## ภาพรวมเชิงภาพ (ตัวเลือก)
 
-![Improve OCR accuracy flow diagram](/images/ocr-accuracy-flow.png "แผนภาพแสดงขั้นตอนเพื่อปรับปรุงความแม่นยำของ OCR")
+
 
 ## เคล็ดลับขั้นสูงเพื่อ **ปรับปรุงความแม่นยำของ OCR** ต่อไป
 

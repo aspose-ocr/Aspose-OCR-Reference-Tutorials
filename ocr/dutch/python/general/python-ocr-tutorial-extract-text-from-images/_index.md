@@ -46,7 +46,7 @@ Dit **python ocr tutorial** leidt je door elke stap—het laden van een afbeeldi
 
 > **Pro tip:** Als je al een virtualenv gebruikt, activeer deze dan nu. Het houdt je afhankelijkheden netjes en voorkomt versieconflicten.
 
-![Python OCR tutorial screenshot die herkende tekst toont](path/to/ocr_example.png "Python OCR tutorial – weergave van geëxtraheerde platte tekst")
+
 
 ## Stap 1 – Installeer de Aspose OCR Cloud SDK
 

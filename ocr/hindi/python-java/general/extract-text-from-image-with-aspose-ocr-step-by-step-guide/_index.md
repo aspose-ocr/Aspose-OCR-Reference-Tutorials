@@ -192,4 +192,4 @@ ocr_engine.language = ocr.Language.French  # Example for French invoices
 
 Happy coding, and may your extracted text always be clean!  
 
-![Workflow diagram showing how to extract text from image using Aspose OCR](workflow.png){: .center-image alt="Aspose OCR का उपयोग करके छवि से टेक्स्ट निकालने की कार्यप्रवाह"}  
+  

@@ -226,6 +226,6 @@ Hello, Aspose OCR!
 
 ## 接下來您可以學習什麼？
 
-- [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
-- [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR Tutorial – Optical Character Recognition](/ocr/zh-hant/)
+- [How to Set License and Verify Aspose.OCR License in Java](/ocr/zh-hant/java/ocr-basics/set-license/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/zh-hant/java/ocr-operations/perform-ocr-language-selection/)

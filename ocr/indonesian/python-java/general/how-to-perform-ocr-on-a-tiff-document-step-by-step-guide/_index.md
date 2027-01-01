@@ -45,7 +45,7 @@ Tanpa layanan eksternal, tanpa kunci cloud—hanya kode lokal yang berjalan dala
 
 ---
 
-![contoh cara melakukan ocr](/images/ocr-example.png "cara melakukan OCR pada dokumen TIFF")
+
 
 *Teks alt gambar: cara melakukan OCR pada dokumen TIFF – pratinjau teks yang diekstrak.*
 

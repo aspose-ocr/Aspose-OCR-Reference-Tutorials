@@ -50,7 +50,7 @@ A folyamat három logikai lépésre redukálható:
 
 Az alábbiakban kibontjuk minden lépést, elmagyarázzuk, *miért* fontos, és megmutatjuk a szükséges pontos kódot.
 
-![Ábra, amely bemutatja a folyamatot: JPG → OCR motor → kereshető PDF](/images/create-searchable-pdf-flow.png "Ábra, amely bemutatja, hogyan készítsünk OCR‑rel kereshető PDF-et JPG‑ből")
+
 
 *Alt text: Ábra, amely bemutatja, hogyan készítsünk OCR‑rel kereshető PDF-et JPG‑ből.*
 

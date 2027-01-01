@@ -261,6 +261,6 @@ Belirli bir görüntü türü hakkında sorularınız mı var, ya da PDF’leri 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Görüntüden Metin Çıkarma – Aspose OCR ile Adım‑Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Görüntüden Metin Çıkarma – .NET için Aspose.OCR ile OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
-- [Görüntü OCR – OCR Görüntü Tanıma’da Görüntü Üzerinde OCR Yapma](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Görüntüden Metin Çıkarma – Aspose OCR ile Adım‑Adım Kılavuz](/ocr/tr/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Görüntüden Metin Çıkarma – .NET için Aspose.OCR ile OCR Optimizasyonu](/ocr/tr/net/ocr-optimization/)
+- [Görüntü OCR – OCR Görüntü Tanıma’da Görüntü Üzerinde OCR Yapma](/ocr/tr/net/image-and-drawing-recognition/perform-ocr-on-image/)

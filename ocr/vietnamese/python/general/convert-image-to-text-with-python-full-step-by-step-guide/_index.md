@@ -85,7 +85,7 @@ print(ocr_result.text[:200])  # Show first 200 characters for sanity check
 
 Thuộc tính `ocr_result.text` chứa chuỗi thô được trích xuất từ hình ảnh. Ở giai đoạn này bạn có thể sẽ nhận thấy các dấu câu lạc lõng, ngắt dòng kỳ quặc, hoặc thậm chí một vài từ sai chính tả—đúng là vấn đề chúng ta muốn giải quyết.
 
-![convert image to text workflow](image.png){alt="sơ đồ quy trình chuyển đổi hình ảnh thành văn bản"}
+
 
 ---
 

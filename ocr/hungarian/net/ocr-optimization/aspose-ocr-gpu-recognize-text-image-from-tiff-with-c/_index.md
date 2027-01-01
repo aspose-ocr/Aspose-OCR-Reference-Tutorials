@@ -63,7 +63,7 @@ A végére megérted, **miért** fontos minden lépés, hogyan kezeld a gyakori 
 
 > **Előfeltételek** – .NET 6+ (vagy .NET Framework 4.7+), az Aspose.OCR NuGet csomag, és egy GPU‑t támogató gép, ha szeretnéd látni a sebességjavulást. Különleges hardver nem szükséges; a kód egyszerűen a CPU-t használja, ha a GPU nem észlelhető.
 
-![Aspose OCR GPU processing diagram showing CPU fallback](/images/aspose-ocr-gpu-diagram.png){: .align-center alt="aspose ocr gpu"}
+
 
 ## 1. lépés: GPU gyorsítás engedélyezése (opcionális)
 
@@ -232,6 +232,6 @@ Van kérdésed egy konkrét dokumentumtípussal kapcsolatban, vagy segítségre 
 
 ## Kapcsolódó bemutatók
 
-- [Képből szöveg kinyerése – OCR optimalizálás Aspose.OCR-rel .NET-hez](/ocr/english/net/ocr-optimization/)
-- [Hogyan nyerjünk ki szöveget képből téglalapok előkészítésével OCR-ben](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Képből szöveg kinyerése – Sor felismerése Aspose.OCR-rel](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
+- [Képből szöveg kinyerése – OCR optimalizálás Aspose.OCR-rel .NET-hez](/ocr/hu/net/ocr-optimization/)
+- [Hogyan nyerjünk ki szöveget képből téglalapok előkészítésével OCR-ben](/ocr/hu/net/ocr-optimization/prepare-rectangles/)
+- [Képből szöveg kinyerése – Sor felismerése Aspose.OCR-rel](/ocr/hu/net/image-and-drawing-recognition/recognize-line/)

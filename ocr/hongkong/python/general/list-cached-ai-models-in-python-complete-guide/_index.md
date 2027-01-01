@@ -290,6 +290,6 @@ A: 將匯入行改為實際的套件名稱，例如 `import myai as ai`。之後
 
 以下教學涵蓋與本指南緊密相關的主題，建立在本篇示範的技巧之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在專案中探索替代實作方式。
 
-- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-list/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-archive/)

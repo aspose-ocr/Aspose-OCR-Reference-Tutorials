@@ -47,7 +47,7 @@ url: /ar/java/ocr-operations/load-image-for-ocr-with-aspose-ocr-java-complete-gu
 
 لا تحتاج إلى أي خبرة سابقة مع Aspose، فقط بيئة تطوير متوافقة مع Java وصورة صغيرة. لنبدأ.
 
-![Diagram showing the flow of loading an image for OCR, applying spell correction, and retrieving text](load-image-ocr.png "load image for OCR diagram")
+
 
 ## الخطوة 1 – تحميل صورة للتعرف الضوئي على الحروف
 
@@ -163,6 +163,6 @@ for (String path : imagePaths) {
 
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
-- [كيفية استخراج نص من صورة باستخدام Aspose.OCR مع اختيار اللغة](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [استخراج النص من صورة Java باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [تحويل الصورة إلى نص في Java باستخدام Aspose.OCR و BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [كيفية استخراج نص من صورة باستخدام Aspose.OCR مع اختيار اللغة](/ocr/ar/java/ocr-operations/perform-ocr-language-selection/)
+- [استخراج النص من صورة Java باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [تحويل الصورة إلى نص في Java باستخدام Aspose.OCR و BufferedImage](/ocr/ar/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

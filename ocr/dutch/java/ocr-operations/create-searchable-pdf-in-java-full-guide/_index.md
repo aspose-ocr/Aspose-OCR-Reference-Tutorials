@@ -231,7 +231,7 @@ Nu je weet **hoe pdf‑afbeeldingen te comprimeren** en **afbeelding naar pdf me
 
 Al deze zijn slechts één methode‑aanroep verwijderd, dankzij de vloeiende API van Aspose.
 
-![voorbeeld van zoekbare pdf maken](image.png "voorbeeld van zoekbare pdf maken")
+
 
 *De illustratie toont een PNG die wordt omgezet in een zoekbare, gecomprimeerde PDF met één regel Java‑code.*
 
@@ -249,6 +249,6 @@ Veel programmeerplezier, en moge je PDF‑s altijd doorzoekbaar en heerlijk lich
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [PDF‑tekst herkennen – OCR‑bewerkingen met Aspose.OCR voor Java](/ocr/english/java/ocr-operations/)
-- [OCR‑herkenning van PDF‑documenten in Aspose.OCR voor Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [Hoe PDF OCR‑en in .NET met Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [PDF‑tekst herkennen – OCR‑bewerkingen met Aspose.OCR voor Java](/ocr/nl/java/ocr-operations/)
+- [OCR‑herkenning van PDF‑documenten in Aspose.OCR voor Java](/ocr/nl/java/ocr-operations/recognize-pdf/)
+- [Hoe PDF OCR‑en in .NET met Aspose.OCR](/ocr/nl/net/text-recognition/recognize-pdf/)

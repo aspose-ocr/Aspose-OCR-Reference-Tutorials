@@ -71,7 +71,7 @@ Ever needed to **OCR protected pdf** files but weren’t sure where to start? Yo
 
 준비가 되었다면, 시작해 봅시다.
 
-![ocr protected pdf workflow](ocr-protected-pdf.png "ocr protected pdf workflow")
+
 
 ## OCR 보호된 PDF: 환경 설정
 
@@ -277,6 +277,6 @@ dotnet run -- "C:\Docs\protected.pdf" "mySecret"
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose.OCR을 사용한 .NET에서 PDF OCR 방법](/ocr/english/net/text-recognition/recognize-pdf/)
-- [이미지를 PDF C#으로 변환 – 다중 페이지 OCR 결과 저장](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
+- [Aspose.OCR을 사용한 .NET에서 PDF OCR 방법](/ocr/ko/net/text-recognition/recognize-pdf/)
+- [이미지를 PDF C#으로 변환 – 다중 페이지 OCR 결과 저장](/ocr/ko/net/ocr-optimization/save-multipage-result-as-document/)
 - [Aspose.OCR을 사용하여 .NET에서 PDF OCR 수행 방법](/ocr/hongkong/net/text-recognition/recognize-pdf/)

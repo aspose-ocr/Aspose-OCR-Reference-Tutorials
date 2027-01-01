@@ -84,7 +84,7 @@ Date: 2024-07-15
 
 Harflerin önündeki *sıfırları* fark ettiniz mi? Bu, daha sonra temizleyeceğimiz klasik bir OCR artefaktıdır.
 
-![basic ocr python iş akışı](/images/ocr-workflow.png "basic ocr python iş akışı diyagramı")
+
 
 ---
 

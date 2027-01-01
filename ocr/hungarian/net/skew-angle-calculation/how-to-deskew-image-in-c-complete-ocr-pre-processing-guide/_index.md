@@ -224,7 +224,7 @@ Ha a kimenet összezavarodottnak tűnik, ellenőrizd, hogy a forráskép nem for
 
 ## Kép példa (Vizuális segédlet)
 
-![hogyan korrigáljuk a kép ferdeségét példa](/images/deskew-example.png)
+
 
 *A kép egy 12°-ra elforgatott, zajos beolvasás előtte/utána állapotát mutatja, amelyet korrigáltak és megtisztítottak.*
 

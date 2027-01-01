@@ -236,6 +236,6 @@ Készen áll a következő kihívásra? Próbálja meg összekapcsolni ezt a mun
 
 ---
 
-![Excel létrehozása képből példa](image.png "Excel létrehozása képből - Aspose OCR kimenet")
+
 
 *Képaláírás: A generált Excel fájl tükrözi az eredeti PNG-ben rögzített táblázatot.*

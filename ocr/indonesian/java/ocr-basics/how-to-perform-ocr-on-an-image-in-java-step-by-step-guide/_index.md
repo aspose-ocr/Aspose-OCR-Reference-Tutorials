@@ -214,6 +214,6 @@ Selamat coding, dan nikmati mengubah gambar menjadi teks yang dapat dicari!
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Menggunakan OCR di Java – Ekstrak Teks dari Gambar dengan Koreksi Ejaan](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-image-with-spell-co/)
-- [Konversi Gambar ke Teks di Java Menggunakan Aspose OCR – Panduan Lengkap](/ocr/english/java/ocr-operations/convert-image-to-text-in-java-using-aspose-ocr-full-guide/)
-- [Cara Mengaktifkan GPU untuk OCR di Java – Ekstrak Teks dari Gambar](/ocr/english/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
+- [Cara Menggunakan OCR di Java – Ekstrak Teks dari Gambar dengan Koreksi Ejaan](/ocr/id/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-image-with-spell-co/)
+- [Konversi Gambar ke Teks di Java Menggunakan Aspose OCR – Panduan Lengkap](/ocr/id/java/ocr-operations/convert-image-to-text-in-java-using-aspose-ocr-full-guide/)
+- [Cara Mengaktifkan GPU untuk OCR di Java – Ekstrak Teks dari Gambar](/ocr/id/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)

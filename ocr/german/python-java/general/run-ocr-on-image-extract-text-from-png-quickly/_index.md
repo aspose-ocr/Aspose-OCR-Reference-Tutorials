@@ -147,7 +147,7 @@ Die **erwartete Ausgabe** ist eine UTF‑8‑kodierte `.hocr`‑Datei, die etwa 
 
 Wenn Sie den PDF‑Abschnitt auskommentieren, erhalten Sie außerdem `article_searchable.pdf`, das Sie in jedem PDF‑Betrachter öffnen und mit der **Strg + F**‑Suche sofort Wörter finden können.
 
-![Run OCR on image example output](example.png "Run OCR on image – hOCR und PDF Ergebnisse")
+
 
 ## Wie man Text aus PNG mit OcrEngine extrahiert
 

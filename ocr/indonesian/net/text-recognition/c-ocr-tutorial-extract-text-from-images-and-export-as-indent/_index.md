@@ -237,4 +237,4 @@ Selamat coding, semoga pipeline OCR Anda selalu akurat!
 
 ---  
 
-![c# ocr tutorial diagram](image.png "Diagram illustrating OCR flow")
+

@@ -228,4 +228,4 @@ Aspose.OCR 能將 PDF 頁面讀取為影像，但必須先使用 Aspose.PDF 套�
 
 --- 
 
-![how to deskew image example](/images/deskew-example.png "how to deskew image")
+

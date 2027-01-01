@@ -122,7 +122,7 @@ Die meisten gescannten Dokumente sind mehrseitige PDFs, daher müssen wir die ei
 
 Die resultierende Datei (`combined_searchable.pdf`) enthält auswählbaren, durchsuchbaren Text unter jedem Seitenbild – genau das, was Sie benötigen, um **ein durchsuchbares PDF** aus gescannten Quellen zu erstellen.
 
-![Beispiel für durchsuchbares PDF](/images/create-searchable-pdf.png "Beispiel für durchsuchbares PDF")
+
 
 *Bildbeschreibung: Beispiel für durchsuchbares PDF, das ein kombiniertes PDF mit durchsuchbarem Text zeigt.*
 

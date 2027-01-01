@@ -129,7 +129,7 @@ print(result.text)
 
 ## Vizuální shrnutí
 
-![Diagram spuštění modelu na GPU](run-model-on-gpu.png "Diagram ukazující stažení repozitáře Hugging Face, nastavení GPU vrstev a tok inferencí")
+
 
 *Alt text:* *Diagram spuštění modelu na GPU ilustrující stažení repozitáře Hugging Face, nastavení GPU vrstev a provedení modelu Qwen2.5 pomocí Aspose OCR.*
 

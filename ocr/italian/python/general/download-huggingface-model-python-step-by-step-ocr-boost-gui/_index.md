@@ -43,7 +43,7 @@ Questo è tutto—nessun framework pesante, nessun driver specifico per GPU a me
 
 Ora, immergiamoci nell'implementazione reale.
 
-![download huggingface model python workflow](image.png "download huggingface model python diagram")
+
 
 ## Passo 1: Configura il motore OCR e scegli una lingua  
 *(Qui è dove iniziamo a **extract text from image python**.)*

@@ -198,4 +198,4 @@ class Program
 
 성능, 언어 지원, 오류 처리 등에 대한 질문이 있으면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되시고, 사진을 일반 텍스트로 변환하는 재미를 누리세요!  
 
-![how to use OCR diagram](ocr-process.png "Diagram showing the OCR workflow from image loading to text extraction")
+

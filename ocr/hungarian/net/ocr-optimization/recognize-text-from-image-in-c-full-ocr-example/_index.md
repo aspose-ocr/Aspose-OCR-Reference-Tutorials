@@ -257,6 +257,6 @@ Ha ez az útmutató segített megoldani a problémát, hagyj egy megjegyzést, o
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan használjuk az AspOCR‑t: Kép OCR szűrők előfeldolgozása .NET‑hez](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Szöveg kinyerése képről – OCR optimalizálás Aspose.OCR‑rel .NET‑hez](/ocr/english/net/ocr-optimization/)
-- [Hogyan nyerjünk ki szöveget képről az Aspose.OCR .NET‑hez használatával](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Hogyan használjuk az AspOCR‑t: Kép OCR szűrők előfeldolgozása .NET‑hez](/ocr/hu/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Szöveg kinyerése képről – OCR optimalizálás Aspose.OCR‑rel .NET‑hez](/ocr/hu/net/ocr-optimization/)
+- [Hogyan nyerjünk ki szöveget képről az Aspose.OCR .NET‑hez használatával](/ocr/hu/net/text-recognition/get-recognition-result/)

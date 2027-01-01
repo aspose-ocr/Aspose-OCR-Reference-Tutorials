@@ -123,7 +123,7 @@ Thank you for your business!
 
 如果输出仍然是乱码，请再次确认图像路径是否正确，以及预处理选项是否已启用。通常是细微的旋转或严重的噪声导致问题。
 
-![从扫描中提取文本示例](/images/ocr-example.png)
+
 
 *Alt text: 使用 Aspose OCR 在 C# 中从扫描中提取文本的截图*
 

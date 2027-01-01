@@ -265,6 +265,6 @@ Ovládnutím těchto vzorů budete schopni
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohly zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/cs/java/ocr-operations/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/cs/net/text-recognition/recognize-pdf/)
+- [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/cs/net/ocr-configuration/ocr-operation-with-archive/)

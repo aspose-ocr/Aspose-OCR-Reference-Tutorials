@@ -198,7 +198,7 @@ A: Igen. Használd az `ai_processor.set_custom_dictionary(["Invoice", "VAT", "Su
 
 ---
 
-![Képből szöveg kinyerése példa](extract_text_image.png "Képből szöveg kinyerése az Aspose OCR-rel")
+
 
 ---
 

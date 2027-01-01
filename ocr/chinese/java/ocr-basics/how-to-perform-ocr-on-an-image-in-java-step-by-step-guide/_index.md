@@ -213,6 +213,6 @@ The quick brown fox jumps over the lazy dog.
 
 以下教程涵盖了与本指南密切相关的主题，帮助您在已有技术的基础上进一步扩展。每个资源都提供完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并探索替代实现方式。
 
-- [How to Use OCR in Java – Extract Text from Image with Spell Correction](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-image-with-spell-co/)
-- [Convert Image to Text in Java Using Aspose OCR – Full Guide](/ocr/english/java/ocr-operations/convert-image-to-text-in-java-using-aspose-ocr-full-guide/)
-- [How to Enable GPU for OCR in Java – Extract Text from Image](/ocr/english/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
+- [How to Use OCR in Java – Extract Text from Image with Spell Correction](/ocr/zh/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-image-with-spell-co/)
+- [Convert Image to Text in Java Using Aspose OCR – Full Guide](/ocr/zh/java/ocr-operations/convert-image-to-text-in-java-using-aspose-ocr-full-guide/)
+- [How to Enable GPU for OCR in Java – Extract Text from Image](/ocr/zh/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)

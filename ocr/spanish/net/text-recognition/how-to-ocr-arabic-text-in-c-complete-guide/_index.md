@@ -69,7 +69,7 @@ En este tutorial recorreremos un ejemplo completamente funcional que **reconoce 
 
 No se requieren motores OCR adicionales ni herramientas externas; Aspose.OCR descarga los datos del idioma árabe automáticamente la primera vez que ejecutas el código.
 
-![Ejemplo de cómo hacer OCR de árabe](/images/how-to-ocr-arabic.png "ejemplo de cómo hacer OCR de árabe")
+
 
 *Texto alternativo de la imagen: ejemplo de cómo hacer OCR de árabe mostrando la salida de consola del texto árabe reconocido.*
 
@@ -245,6 +245,6 @@ A partir de aquí, prueba alimentar al motor con un lote de fotos de señales ca
 
 ## Tutoriales relacionados
 
-- [Extraer texto de imagen C# con selección de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Reconocer texto en imagen con Aspose OCR para varios idiomas](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Cómo extraer texto de una imagen preparando rectángulos en OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Extraer texto de imagen C# con selección de idioma usando Aspose.OCR](/ocr/es/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Reconocer texto en imagen con Aspose OCR para varios idiomas](/ocr/es/net/ocr-settings/working-with-different-languages/)
+- [Cómo extraer texto de una imagen preparando rectángulos en OCR](/ocr/es/net/ocr-optimization/prepare-rectangles/)

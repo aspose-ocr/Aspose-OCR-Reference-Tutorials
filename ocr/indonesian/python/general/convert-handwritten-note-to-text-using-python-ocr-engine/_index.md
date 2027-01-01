@@ -208,7 +208,7 @@ Potongan kode ini menunjukkan cara **mengekstrak teks dari gambar menggunakan OC
 
 Jika Anda suka melihat output OCR ditumpangkan pada gambar asli, banyak perpustakaan menyediakan utilitas `draw_boxes`. Di bawah ini adalah tag gambar placeholder—ganti `handwritten_ocr_result.png` dengan screenshot yang Anda hasilkan.
 
-![Handwritten OCR result showing bounding boxes around recognized words – convert handwritten note to text](/images/handwritten_ocr_result.png)
+
 
 ## Pertanyaan yang Sering Diajukan
 
@@ -251,6 +251,6 @@ Selamat coding, semoga catatan Anda menjadi dapat dicari secara instan!
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/id/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Convert Image to Text – Perform OCR on Image from URL](/ocr/id/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/id/java/ocr-operations/perform-ocr-language-selection/)

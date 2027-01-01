@@ -159,7 +159,7 @@ Dávkové zpracování je běžný reálný scénář, když potřebujete **extr
 
 Níže je malý snímek obrazovky výstupu v konzoli.
 
-![příklad rozpoznání textu png](path/to/console_screenshot.png "Výstup v konzoli po spuštění OCR skriptu – recognize text png")
+
 
 ## Časté otázky a okrajové případy
 

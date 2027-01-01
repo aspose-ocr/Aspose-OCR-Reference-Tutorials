@@ -49,7 +49,7 @@ url: /ru/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-and-re
 
 ---
 
-![Диаграмма, показывающая процесс OCR на фотографии](path/to/ocr-diagram.png "Диаграмма, показывающая процесс OCR на фотографии")
+
 
 ## Как использовать OCR: настройка движка
 

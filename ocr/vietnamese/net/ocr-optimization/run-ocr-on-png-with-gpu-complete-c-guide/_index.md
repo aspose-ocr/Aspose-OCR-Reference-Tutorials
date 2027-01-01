@@ -42,7 +42,7 @@ Chúng tôi cũng sẽ đề cập đến “cách” và “tại sao của m�
 
 Khi kết thúc hướng dẫn này, bạn sẽ có thể **run OCR on PNG** với tốc độ GPU và tự tin kiểm soát dung lượng bộ nhớ của các công việc OCR.
 
-![Sơ đồ cho việc chạy OCR trên PNG với tăng tốc GPU](run-ocr-on-png-diagram.png "ví dụ chạy OCR trên PNG")
+
 
 ## Yêu cầu trước
 

@@ -220,6 +220,6 @@ A: はい。`result.getWords()` はコレクションを返し、各 `OcrWord` �
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Aspose OCR で画像テキストを認識 – 完全な Java OCR チュートリアル](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Aspose.OCR Detect Areas モードで画像からテキストを抽出（Java）](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Aspose.OCR BufferedImage を使用して Java で画像をテキストに変換](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Aspose OCR で画像テキストを認識 – 完全な Java OCR チュートリアル](/ocr/ja/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Aspose.OCR Detect Areas モードで画像からテキストを抽出（Java）](/ocr/ja/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Aspose.OCR BufferedImage を使用して Java で画像をテキストに変換](/ocr/ja/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

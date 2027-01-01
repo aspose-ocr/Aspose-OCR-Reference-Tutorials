@@ -179,7 +179,7 @@ Nu verwerkt je applicatie **afbeeldingen OCR** in realtime, waardoor elke nieuwe
 
 ## Visuele samenvatting
 
-![convert images to text example](/images/convert-images-to-text.png "convert images to text workflow diagram")
+
 
 *Het diagram hierboven visualiseert de end‑to‑end stroom: inkomende afbeeldingen → batch OCR → platte‑tekstbestanden.*
 

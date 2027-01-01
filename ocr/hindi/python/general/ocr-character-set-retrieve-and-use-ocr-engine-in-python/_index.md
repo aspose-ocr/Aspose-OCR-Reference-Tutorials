@@ -162,7 +162,7 @@ def plot_character_grid(chars, title="OCR Character Set"):
 plot_character_grid(latin_chars, title="Latin OCR Character Set")
 ```
 
-> **Image alt text:** ![OCR कैरेक्टर सेट डायग्राम](ocr_character_set.png){alt="OCR कैरेक्टर सेट का अवलोकन"}
+> **Image alt text:** 
 
 डायग्राम कोर समाधान के लिए आवश्यक नहीं है, लेकिन यह दर्शाता है कि आप **use OCR engine** मेटाडेटा को साधारण प्रिंटिंग से आगे कैसे उपयोग कर सकते हैं।
 
@@ -212,6 +212,6 @@ else:
 
 ## अब आप क्या सीखें?
 
-- [Aspose OCR ट्यूटोरियल – ऑप्टिकल कैरेक्टर रिकग्निशन](/ocr/english/)
-- [OCR पोस्ट प्रोसेसिंग – कैरेक्टर विकल्प प्राप्त करें](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [OCR इमेज रिकग्निशन में थ्रेशहोल्ड वैल्यू कैसे सेट करें](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Aspose OCR ट्यूटोरियल – ऑप्टिकल कैरेक्टर रिकग्निशन](/ocr/hi/)
+- [OCR पोस्ट प्रोसेसिंग – कैरेक्टर विकल्प प्राप्त करें](/ocr/hi/net/text-recognition/get-choices-for-recognized-characters/)
+- [OCR इमेज रिकग्निशन में थ्रेशहोल्ड वैल्यू कैसे सेट करें](/ocr/hi/net/ocr-settings/set-threshold-value/)

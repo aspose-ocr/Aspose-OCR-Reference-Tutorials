@@ -199,7 +199,7 @@ public class OcrController : ControllerBase
 
 ## Vizualizace
 
-![schéma toku převodu ocr multi page pdf](/images/ocr-multi-page-pdf-flow.png "tok převodu ocr multi page pdf")
+
 
 *Diagram ukazuje: Načíst PDF → Nastavit výstup HTML → Rozpoznat → Uložit HTML pro každou stránku.*
 

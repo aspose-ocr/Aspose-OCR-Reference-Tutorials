@@ -40,7 +40,7 @@ Omówimy wszystko, od instalacji biblioteki po dostosowywanie progów pewności 
 
 Jeśli masz już te elementy, zanurzmy się w temat.
 
-![Przykład rozpoznawania odręcznego pisma](/images/handwritten-sample.jpg "Przykład rozpoznawania odręcznego pisma")
+
 
 *(Alt text: „przykład rozpoznawania odręcznego pisma pokazujący zeskanowaną odręczną notatkę”)*
 

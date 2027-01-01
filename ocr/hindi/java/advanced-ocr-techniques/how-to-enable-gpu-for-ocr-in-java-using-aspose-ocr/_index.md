@@ -63,7 +63,7 @@ url: /hi/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-using-as
 
 ---
 
-![जावा में OCR के लिए GPU को सक्षम करने का तरीका](/images/ocr-gpu.png){alt="जावा में OCR के लिए GPU को सक्षम करने का तरीका"}
+
 
 ## आपको क्या चाहिए
 
@@ -309,6 +309,6 @@ mvn compile exec:java -Dexec.mainClass=com.example.HelloWorldOcr
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का अन्वेषण कर सकें।
 
-- [जावा में Aspose OCR का उपयोग करके इमेज से टेक्स्ट पढ़ने का तरीका – पूर्ण गाइड](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
-- [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट OCR करना](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [जावा में Aspose OCR के साथ इमेज OCR को प्रीप्रोसेस करें – सटीकता बढ़ाएँ और टेक्स्ट निकालें](/ocr/english/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
+- [जावा में Aspose OCR का उपयोग करके इमेज से टेक्स्ट पढ़ने का तरीका – पूर्ण गाइड](/ocr/hi/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
+- [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट OCR करना](/ocr/hi/java/ocr-operations/perform-ocr-language-selection/)
+- [जावा में Aspose OCR के साथ इमेज OCR को प्रीप्रोसेस करें – सटीकता बढ़ाएँ और टेक्स्ट निकालें](/ocr/hi/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)

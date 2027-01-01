@@ -153,7 +153,7 @@ Menangani hal‑hal ini sejak awal menghemat jam debugging di kemudian hari.
 
 ## Gambaran Visual (Opsional)
 
-![Diagram alur contoh aspose ocr java](/images/ocr-flow.png){alt="Diagram alur contoh aspose ocr java"}
+
 
 Diagram ini menggambarkan pipeline empat langkah: konfigurasi → inisialisasi mesin → pengenalan gambar → output yang telah dikoreksi.
 
@@ -179,6 +179,6 @@ Silakan sesuaikan jalur gambar, coba bahasa lain, atau sambungkan potongan kode 
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [mengenali teks gambar dengan Aspose OCR – Tutorial OCR Java Lengkap](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Ekstrak Teks dari Gambar Java dengan Aspose.OCR Deteksi Mode Area](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Konversi Gambar ke Teks di Java menggunakan Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [mengenali teks gambar dengan Aspose OCR – Tutorial OCR Java Lengkap](/ocr/id/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Ekstrak Teks dari Gambar Java dengan Aspose.OCR Deteksi Mode Area](/ocr/id/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Konversi Gambar ke Teks di Java menggunakan Aspose.OCR BufferedImage](/ocr/id/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

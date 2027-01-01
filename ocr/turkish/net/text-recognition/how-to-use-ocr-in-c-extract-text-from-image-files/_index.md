@@ -193,4 +193,4 @@ Bir sonraki adıma hazır mısınız? PDF sayfasını görüntüye dönüştüre
 
 Performans, dil desteği veya hata yönetimi hakkında sorularınız varsa, aşağıya bir yorum bırakmaktan çekinmeyin. Kodlamaktan keyif alın ve bu resimleri düz metne dönüştürmenin tadını çıkarın!  
 
-![OCR nasıl kullanılır diyagramı](ocr-process.png "Görüntü yüklemeden metin çıkarımına kadar OCR iş akışını gösteren diyagram")
+

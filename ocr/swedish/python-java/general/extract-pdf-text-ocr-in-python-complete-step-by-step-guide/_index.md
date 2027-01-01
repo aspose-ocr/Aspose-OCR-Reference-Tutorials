@@ -44,7 +44,7 @@ I den här handledningen går vi igenom ett **python ocr example** som **convert
 
 > **Förutsättningar:** Python 3.8+ installerat, grundläggande kunskap om pip, och en PDF‑fil du vill bearbeta. Ingen tidigare OCR‑erfarenhet krävs.
 
-![Diagram som illustrerar arbetsflödet för extract pdf text OCR i Python](extract-pdf-text-ocr.png "Diagram över extract pdf text OCR‑processen")
+
 
 *Alt text: Diagram som illustrerar arbetsflödet för extract pdf text OCR i Python.*
 
@@ -206,5 +206,5 @@ Om du stöter på problem, dubbelkolla att PDF‑filen faktiskt innehåller rast
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig behärska ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Extrahera textbilder – OCR‑grunder med Aspose.OCR för Java](/ocr/english/java/ocr-basics/)
-- [Hur man OCR‑text från bild med språk med Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Extrahera textbilder – OCR‑grunder med Aspose.OCR för Java](/ocr/sv/java/ocr-basics/)
+- [Hur man OCR‑text från bild med språk med Aspose.OCR](/ocr/sv/java/ocr-operations/perform-ocr-language-selection/)

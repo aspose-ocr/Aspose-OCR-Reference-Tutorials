@@ -300,7 +300,7 @@ Des questions sur un cas particulier, ou vous souhaitez partager comment vous av
 
 ---
 
-![exemple d'OCR d'image](/images/ocr-handwritten-example.png "exemple d'OCR d'image de notes manuscrites")
+
 
 **Dernière mise à jour :** 2026-09-28  
 **Testé avec :** Aspose OCR for Java 24.11  

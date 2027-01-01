@@ -195,4 +195,4 @@ Hemos cubierto **cómo habilitar GPU** para Aspose OCR, te hemos mostrado cómo 
 
 ---
 
-![ilustración de cómo habilitar GPU](gpu-ocr-diagram.png "ilustración de cómo habilitar GPU")
+

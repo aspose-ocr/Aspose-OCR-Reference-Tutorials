@@ -50,7 +50,7 @@ Proces lze zjednodušit na tři logické kroky:
 
 Níže rozbalíme každý krok, vysvětlíme *proč* je důležitý a ukážeme přesný kód, který potřebujete.
 
-![Diagram znázorňující tok: JPG → OCR engine → prohledávatelné PDF](/images/create-searchable-pdf-flow.png "Diagram ukazující, jak vytvořit prohledávatelné PDF z JPG pomocí OCR")
+
 
 *Alt text: Diagram ukazující, jak vytvořit prohledávatelný PDF z JPG pomocí OCR.*
 

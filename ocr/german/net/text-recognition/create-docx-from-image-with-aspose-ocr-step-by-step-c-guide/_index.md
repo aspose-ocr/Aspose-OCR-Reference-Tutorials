@@ -204,7 +204,7 @@ Jeder dieser Punkte baut auf den gleichen Kernkonzepten auf, die wir behandelt h
 
 Unten sehen Sie ein einfaches Diagramm des Datenflusses. Der Alt‑Text enthält bewusst das Haupt‑Keyword für Barrierefreiheit und SEO.
 
-![Diagram showing image input → Aspose OCR engine → DOCX output (create docx from image)](ocr-flow.png "OCR flow – create docx from image")
+
 
 ---
 

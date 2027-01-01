@@ -207,7 +207,7 @@ Aspose OCR, bir PDF’den çıkarılan bitmap üzerinde çalışabilir. Sayfayı
 
 ## Görsel Yardım
 
-![how to use aspose OCR example](/images/aspose-ocr-arabic.png "how to use aspose OCR example – C# code screenshot")
+
 
 Yukarıdaki ekran görüntüsü, tam örnek çalıştırıldıktan sonra konsol çıktısını gösterir. Alt metin, anahtar kelimeyi içerir ve SEO gereksinimlerini karşılar.
 

@@ -40,7 +40,7 @@ Al termine di questo tutorial avrai uno script che **estrae testo da PDF** in mo
 
 ---
 
-![Diagramma che mostra l'OCR engine elaborare un PDF e produrre testo strutturato.](images/ocr_flow.png "diagramma estrazione testo da pdf")
+
 
 *Testo alternativo dell'immagine: diagramma di estrazione testo da pdf che illustra i passaggi di elaborazione OCR.*
 

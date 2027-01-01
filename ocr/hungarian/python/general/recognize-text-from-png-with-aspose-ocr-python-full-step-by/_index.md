@@ -262,6 +262,6 @@ Van kérdésed a színes háttér vagy a többnyelvű dokumentumok kezelésével
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Szöveg kinyerése képből Aspose OCR‑rel – Lépésről‑lépésre útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Hogyan OCR‑eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Hogyan nyerjünk ki szöveget képből URL‑ről az Aspose.OCR Java verzióval](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Szöveg kinyerése képből Aspose OCR‑rel – Lépésről‑lépésre útmutató](/ocr/hu/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Hogyan OCR‑eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)
+- [Hogyan nyerjünk ki szöveget képből URL‑ről az Aspose.OCR Java verzióval](/ocr/hu/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

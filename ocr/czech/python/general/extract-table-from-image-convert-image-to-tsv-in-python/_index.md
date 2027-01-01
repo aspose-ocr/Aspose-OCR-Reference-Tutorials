@@ -260,6 +260,6 @@ def main(image_path: str, output_tsv: str = "extracted_table.tsv"):
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich vlastních projektech.
 
-- [Extrahovat text z obrázku pomocí Aspose OCR – Průvodce krok za krokem](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Jak extrahovat tabulku z obrázku pomocí Aspose.OCR pro .NET](/ocr/english/net/text-recognition/recognize-table/)
-- [Jak extrahovat text z obrázku přípravou obdélníků v OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Extrahovat text z obrázku pomocí Aspose OCR – Průvodce krok za krokem](/ocr/cs/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Jak extrahovat tabulku z obrázku pomocí Aspose.OCR pro .NET](/ocr/cs/net/text-recognition/recognize-table/)
+- [Jak extrahovat text z obrázku přípravou obdélníků v OCR](/ocr/cs/net/ocr-optimization/prepare-rectangles/)

@@ -30,7 +30,7 @@ Ti è mai capitato di dover elaborare una pila di fatture scannerizzate in un la
 
 Pensalo come una dimostrazione da pausa caffè—senza fronzoli, solo i passaggi che puoi copiare‑incollare in Visual Studio e vedere la magia accadere. Alla fine avrai un’app console C# autonoma che gira su qualsiasi PC Windows moderno con GPU NVIDIA o AMD.
 
-![how to use aspose OCR with GPU](/images/aspose-gpu-example.png)
+
 
 ## Cosa ti servirà
 

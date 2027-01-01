@@ -288,10 +288,10 @@ Cobalah, eksperimen dengan filter tambahan, dan saksikan hasil OCR Anda melompat
 
 ---
 
-![Deskewed image example](deskewed_example.png){alt="cara mengoreksi kemiringan gambar menggunakan Aspose OCR"}
+
 
 ## Tutorial Terkait
 
-- [Memproses Gambar OCR dengan Filter Aspose.OCR untuk .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Cara Menetapkan Nilai Ambang pada Pengenalan Gambar OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [Cara OCR Gambar – Lakukan OCR pada Gambar dalam Pengenalan Gambar OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Memproses Gambar OCR dengan Filter Aspose.OCR untuk .NET](/ocr/id/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Cara Menetapkan Nilai Ambang pada Pengenalan Gambar OCR](/ocr/id/net/ocr-settings/set-threshold-value/)
+- [Cara OCR Gambar – Lakukan OCR pada Gambar dalam Pengenalan Gambar OCR](/ocr/id/net/image-and-drawing-recognition/perform-ocr-on-image/)

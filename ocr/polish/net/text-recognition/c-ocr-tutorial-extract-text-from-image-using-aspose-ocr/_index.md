@@ -233,7 +233,7 @@ Ten fragment pokazuje scenariusz rzeczywisty, w którym *extract text from image
 
 If you’d like a visual cue in the article, you can embed a screenshot of the console output:
 
-![wyjście konsoli tutorialu c# OCR pokazujące wyodrębniony tekst](/images/ocr-console.png)
+
 
 ## Common Questions & Edge Cases
 

@@ -40,7 +40,7 @@ Inga extra inhemska bibliotek, inga moln‑nycklar—bara ren Java.
 
 ---
 
-![recognize text from image using Aspose OCR](image.png)
+
 
 *Alt text: igenkänna text från bild med Aspose OCR*
 

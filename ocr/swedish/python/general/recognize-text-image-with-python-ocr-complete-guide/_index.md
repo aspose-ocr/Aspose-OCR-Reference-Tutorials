@@ -240,5 +240,5 @@ Kör det med dina egna skärmklipp, lek med bildförbehandling, så kommer du sn
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig behärska ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man utför bildtextextraktion från ström med Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Konvertera bild till text – Utför OCR på bild från URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Hur man utför bildtextextraktion från ström med Aspose OCR](/ocr/sv/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Konvertera bild till text – Utför OCR på bild från URL](/ocr/sv/net/ocr-optimization/perform-ocr-on-image-from-url/)

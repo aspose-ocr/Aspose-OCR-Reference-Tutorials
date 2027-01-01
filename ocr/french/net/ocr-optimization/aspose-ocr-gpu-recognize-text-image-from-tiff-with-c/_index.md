@@ -65,7 +65,7 @@ Nous allons parcourir un programme C# complet, prêt à copier‑coller, qui :
 
 ---
 
-![Aspose OCR GPU processing diagram showing CPU fallback](/images/aspose-ocr-gpu-diagram.png){: .align-center alt="Diagramme de traitement Aspose OCR GPU montrant le repli sur le CPU"}
+
 
 ## Étape 1 : Activer l’accélération GPU (Optionnel)
 
@@ -236,6 +236,6 @@ Vous avez des questions sur un type de document spécifique ou besoin d’aide p
 
 ## Tutoriels associés
 
-- [Extraire du texte d’une image – Optimisation OCR avec Aspose.OCR pour .NET](/ocr/english/net/ocr-optimization/)
-- [Comment extraire du texte d’une image en préparant des rectangles dans l’OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Extraire du texte d’une image – Reconnaître la ligne avec Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
+- [Extraire du texte d’une image – Optimisation OCR avec Aspose.OCR pour .NET](/ocr/fr/net/ocr-optimization/)
+- [Comment extraire du texte d’une image en préparant des rectangles dans l’OCR](/ocr/fr/net/ocr-optimization/prepare-rectangles/)
+- [Extraire du texte d’une image – Reconnaître la ligne avec Aspose.OCR](/ocr/fr/net/image-and-drawing-recognition/recognize-line/)

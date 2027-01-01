@@ -39,7 +39,7 @@ Végigvezetünk az Aspose OCR telepítésén, a motor japán nyelvi támogatásr
 
 Ha bármelyik is ismeretlennek tűnik, ne aggódj – egy NuGet csomag telepítése olyan egyszerű, mint a projekt jobb‑klikk → **Manage NuGet Packages** → keresd a **Aspose.OCR**-t és kattints a **Install** gombra.  
 
-![hogyan OCR-eljünk japánt példa](/images/ocr-japanese-demo.png "hogyan OCR-eljünk japánt bemutató")
+
 
 ## 1. lépés: Az OCR motor létrehozása – a **hogyan OCR-eljünk japánt** magja
 

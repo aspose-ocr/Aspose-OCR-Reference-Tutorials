@@ -197,6 +197,6 @@ Thử nghiệm các biến thể này để phù hợp quy trình với dự án
 
 Các tutorial sau đây bao phủ các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách sử dụng OCR trong Java – Hướng dẫn chi tiết từng bước](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-complete-step-by-step-guide/)
-- [Chạy OCR trên hình ảnh với Java – Hướng dẫn Aspose OCR đầy đủ](/ocr/english/java/ocr-operations/run-ocr-on-image-with-java-complete-aspose-ocr-guide/)
-- [Cách thực hiện OCR với Aspose OCR trong Java – Hướng dẫn chi tiết từng bước](/ocr/english/java/ocr-operations/how-to-perform-ocr-with-aspose-ocr-in-java-step-by-step-guid/)
+- [Cách sử dụng OCR trong Java – Hướng dẫn chi tiết từng bước](/ocr/vi/java/ocr-operations/how-to-use-ocr-in-java-complete-step-by-step-guide/)
+- [Chạy OCR trên hình ảnh với Java – Hướng dẫn Aspose OCR đầy đủ](/ocr/vi/java/ocr-operations/run-ocr-on-image-with-java-complete-aspose-ocr-guide/)
+- [Cách thực hiện OCR với Aspose OCR trong Java – Hướng dẫn chi tiết từng bước](/ocr/vi/java/ocr-operations/how-to-perform-ocr-with-aspose-ocr-in-java-step-by-step-guid/)

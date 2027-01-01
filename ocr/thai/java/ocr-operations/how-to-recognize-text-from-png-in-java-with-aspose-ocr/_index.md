@@ -187,6 +187,6 @@ Hello World
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณเอง.
 
-- [ตัวอย่าง Java OCR – โหลดภาพและจดจำข้อความด้วย Aspose](/ocr/english/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/)
-- [OCR ภาพแบบชุดใน Java – ดึงข้อความจากไฟล์ PNG อย่างรวดเร็ว](/ocr/english/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-- [ดึงข้อความจากภาพ java ด้วย Aspose OCR – คู่มือ](/ocr/english/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)
+- [ตัวอย่าง Java OCR – โหลดภาพและจดจำข้อความด้วย Aspose](/ocr/th/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/)
+- [OCR ภาพแบบชุดใน Java – ดึงข้อความจากไฟล์ PNG อย่างรวดเร็ว](/ocr/th/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
+- [ดึงข้อความจากภาพ java ด้วย Aspose OCR – คู่มือ](/ocr/th/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)

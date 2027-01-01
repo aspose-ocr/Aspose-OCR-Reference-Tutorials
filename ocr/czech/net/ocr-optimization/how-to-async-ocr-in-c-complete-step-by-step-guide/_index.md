@@ -178,4 +178,4 @@ Další kroky? Zkuste zpracovat dávku PDF souborů, experimentujte s různými 
 
 Máte otázky ohledně **Aspose OCR async** nebo potřebujete pomoc s úpravou kódu pro konkrétní případ? Zanechte komentář níže a šťastné programování! 
 
-![Screenshot of console output showing async OCR completed and text length](/images/async-ocr-output.png "async OCR console result")
+

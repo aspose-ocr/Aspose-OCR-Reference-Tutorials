@@ -203,4 +203,4 @@ Redo för nästa utmaning? Prova att kedja ihop flera bilder för att skapa ett 
 
 Har du frågor om en specifik filtyp eller behöver hjälp med att justera `ContrastBoost`‑värdet? Lämna en kommentar nedan eller bege dig till Aspose‑forumen. Lycka till med kodandet, och må din OCR alltid vara prick‑perfekt!  
 
-![Diagram som visar originalsned bild till vänster och den räta, rengjorda resultatet till höger](deskew-diagram.png "Diagram som visar originalsned bild och räta resultat – exempel på hur man räta upp bild")
+

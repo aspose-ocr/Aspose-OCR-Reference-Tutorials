@@ -147,7 +147,7 @@ A: Yes, a valid Aspose OCR license is needed for production use; a free 30‑day
 
 ---
 
-![detect language image example](detect-language-image.png "detect language image example")
+
 [detect language image example](detect-language-image.png "detect language image example")
 
 **最后更新：** 2026-12-29  

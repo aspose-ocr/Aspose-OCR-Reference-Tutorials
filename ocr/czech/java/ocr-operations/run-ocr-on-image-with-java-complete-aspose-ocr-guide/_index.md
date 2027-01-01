@@ -185,7 +185,7 @@ Ano. `RecognitionResult` obsahuje `getConfidence()`, která vrací float mezi 0 
 
 ## Vizualizace
 
-![Run OCR on image example diagram](ocr_flow.png "Run OCR on image example diagram")
+
 
 Diagram výše ilustruje tok: **run OCR on image → language configuration → auto detect language OCR (optional) → extract text from PNG**.
 

@@ -231,7 +231,7 @@ Att köra detta test ger dig förtroende för att din distributionspipeline inte
 
 Om du gillar att se saker grafiskt, här är ett snabbt schema över flödet:
 
-![Apply Aspose OCR License in Java](apply-aspose-ocr-license.png "Apply Aspose OCR License in Java")
+
 
 *Alt text: Applicera Aspose OCR-licens i Java – diagram som visar licensladdning och sedan OCR‑bearbetning utan vattenstämpel.*
 
@@ -251,6 +251,6 @@ Nu kan du integrera Aspose OCR i vilket Java‑projekt som helst, med förtroend
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man ställer in licens och verifierar Aspose.OCR-licens i Java](/ocr/english/java/ocr-basics/set-license/)
-- [Känna igen text i bild med Aspose OCR – Fullständig Java OCR‑handledning](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Beräkna snedvinkel med Aspose OCR Java – Fullständig guide](/ocr/english/java/)
+- [Hur man ställer in licens och verifierar Aspose.OCR-licens i Java](/ocr/sv/java/ocr-basics/set-license/)
+- [Känna igen text i bild med Aspose OCR – Fullständig Java OCR‑handledning](/ocr/sv/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Beräkna snedvinkel med Aspose OCR Java – Fullständig guide](/ocr/sv/java/)

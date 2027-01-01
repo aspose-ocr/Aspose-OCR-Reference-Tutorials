@@ -42,7 +42,7 @@ url: /zh/python-java/general/how-to-run-ocr-and-preprocess-images-extract-text-f
 
 如果你使用的是实际的 OCR 库，如 `pytesseract`，只需将 `OcrEngine` 替换为相应的类——其他代码保持不变。
 
-![](how-to-run-ocr-example.png "如何运行 OCR 示例，展示扫描表单及提取的文本")
+
 
 *Alt text: 如何在扫描文档上运行 OCR 并查看提取的文本。*
 

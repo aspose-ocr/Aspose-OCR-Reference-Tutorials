@@ -165,7 +165,7 @@ except ocr.OcrError as e:
 
 Below is a screenshot of the sample invoice we used in the demo. Notice the slight tilt—exactly what `auto_skew` fixes.
 
-![cómo realizar OCR en una factura](/images/ocr-example.png)
+
 
 *Texto alternativo:* cómo realizar OCR en una imagen de factura mostrando la corrección automática de inclinación.
 

@@ -39,7 +39,7 @@ Aspose OCR में लाइसेंस सेट करना डेवल�
 
 कोई अतिरिक्त थर्ड‑पार्टी लाइब्रेरी आवश्यक नहीं है; सब कुछ Aspose पैकेज के अंदर रहता है।
 
-![How to set license illustration](image.png "How to set license")
+
 
 ## चरण 1: Aspose.OCR NuGet पैकेज स्थापित करें
 

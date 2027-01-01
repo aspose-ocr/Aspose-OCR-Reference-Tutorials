@@ -240,4 +240,4 @@ Kami telah menelusuri tutorial lengkap **Aspose OCR tutorial C#** yang menunjukk
 
 Cobalah pada PDF Anda sendiri, sesuaikan daftar halaman, dan lihat seberapa cepat Anda dapat mengubah pemindaian yang tidak dapat dibaca menjadi teks yang dapat dicari. Selamat coding!
 
-![how to ocr pdf](/images/how-to-ocr-pdf.png "how to OCR PDF – Aspose OCR example")
+

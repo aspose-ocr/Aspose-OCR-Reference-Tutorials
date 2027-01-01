@@ -65,7 +65,7 @@ W tym samouczku przeprowadzimy praktyczny przykład od początku do końca, któ
 
 Bez dodatkowych natywnych binarek, bez niejasnych plików konfiguracyjnych — tylko czysta Java i pojedyncza współrzędna Maven.
 
-![diagram przepływu OCR na PDF](images/ocr-workflow.png "przepływ OCR na PDF")
+
 
 *(Tekst alternatywny obrazu: diagram przepływu OCR na PDF)*
 
@@ -231,6 +231,6 @@ Miłego kodowania i niech Twoje PDF-y zawsze będą przeszukiwalne!
 
 ## Powiązane samouczki
 
-- [Rozpoznawanie tekstu PDF – operacje OCR z Aspose.OCR dla Javy](/ocr/english/java/ocr-operations/)
-- [Rozpoznawanie dokumentów PDF w Aspose.OCR dla Javy](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [Jak wyodrębnić tekst z obrazu z URL przy użyciu Aspose.OCR dla Javy](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Rozpoznawanie tekstu PDF – operacje OCR z Aspose.OCR dla Javy](/ocr/pl/java/ocr-operations/)
+- [Rozpoznawanie dokumentów PDF w Aspose.OCR dla Javy](/ocr/pl/java/ocr-operations/recognize-pdf/)
+- [Jak wyodrębnić tekst z obrazu z URL przy użyciu Aspose.OCR dla Javy](/ocr/pl/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

@@ -202,6 +202,6 @@ try {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تحويل الصورة إلى نص في Java باستخدام Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [كيفية إجراء OCR لنص الصورة مع اللغة باستخدام Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [استخراج نص من صورة Java باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [تحويل الصورة إلى نص في Java باستخدام Aspose.OCR BufferedImage](/ocr/ar/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [كيفية إجراء OCR لنص الصورة مع اللغة باستخدام Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-language-selection/)
+- [استخراج نص من صورة Java باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-detect-areas-mode/)

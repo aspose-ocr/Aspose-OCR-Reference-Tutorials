@@ -210,4 +210,4 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử mở rộng pipeline để 
 
 Có câu hỏi hoặc ảnh khó xử lý vẫn không hợp? Để lại bình luận bên dưới, chúng tôi sẽ cùng bạn khắc phục. Chúc lập trình vui vẻ!
 
-![ví dụ cách deskew image](/images/deskew-example.png "Minh hoạ cách deskew image bằng Aspose OCR")
+

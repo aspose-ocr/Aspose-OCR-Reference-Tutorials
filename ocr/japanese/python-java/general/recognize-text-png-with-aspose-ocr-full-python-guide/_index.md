@@ -167,7 +167,7 @@ def ocr_folder(folder_path: str, output_folder: str):
 
 以下はコンソール出力の小さなスクリーンショットです。
 
-![テキストPNG認識例](path/to/console_screenshot.png "OCRスクリプト実行後のコンソール出力 – テキストPNG認識")
+
 
 ---
 

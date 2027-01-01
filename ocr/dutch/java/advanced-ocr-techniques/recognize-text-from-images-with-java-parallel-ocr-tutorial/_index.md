@@ -79,7 +79,7 @@ Aan het einde van deze gids heb je een copy‑paste‑oplossing die je kunt aanp
 
 Als je een van deze mist, download dan de nieuwste JDK van Oracle of AdoptOpenJDK en zet een eenvoudig Maven‑project op — niets bijzonders.
 
-![recognize text from images diagram](image.png){alt="herken tekst van afbeeldingen diagram"}
+
 [herken tekst van afbeeldingen diagram](image.png)
 
 ## Definitie van de Aspose OCR‑bibliotheek

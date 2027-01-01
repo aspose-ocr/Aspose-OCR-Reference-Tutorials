@@ -79,7 +79,7 @@ Khi kết thúc hướng dẫn này, bạn sẽ có một giải pháp sao chép
 
 Nếu bạn thiếu bất kỳ mục nào trong số này, hãy tải JDK mới nhất từ Oracle hoặc AdoptOpenJDK và thiết lập một dự án Maven đơn giản—không cần gì phức tạp.
 
-![recognize text from images diagram](image.png){alt="recognize text from images diagram"}
+
 [recognize text from images diagram](image.png)
 
 ## Định nghĩa thư viện Aspose OCR

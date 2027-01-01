@@ -209,7 +209,7 @@ Chắc chắn. Đặt `MaxDegreeOfParallelism` thành `1` hoặc `2`. Batch sẽ
 
 Nếu bạn thích một sơ đồ nhanh, hãy hình dung luồng này:
 
-![Create searchable pdf workflow – shows input folder → preprocessing → OCR → searchable PDF output](/images/ocr-workflow.png)
+
 
 *Alt text hình ảnh:* **Sơ đồ quy trình tạo PDF có thể tìm kiếm** – minh họa quá trình OCR hàng loạt, chuyển đổi và các bước làm thẳng.
 

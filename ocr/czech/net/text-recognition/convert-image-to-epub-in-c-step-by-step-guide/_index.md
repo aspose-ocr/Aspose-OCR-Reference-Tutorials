@@ -40,7 +40,7 @@ Provedeme vás každým krokem – od načtení obrázku, přes spuštění **oc
 
 Tip: Obě knihovny Aspose vyžadují licenci pro produkční použití, ale jsou dodávány s 30denní bezplatnou zkušební verzí, která je ideální pro učení.
 
-![convert image to epub workflow diagram](image.png "convert image to epub workflow diagram")
+
 
 ## Krok 1 – Převod obrázku na ePub: Načtení a OCR JPG
 

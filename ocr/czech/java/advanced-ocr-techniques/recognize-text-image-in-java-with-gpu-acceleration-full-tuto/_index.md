@@ -253,6 +253,6 @@ Pokud se vám tento průvodce líbil, podívejte se na naše související tutor
 
 ## Související tutoriály
 
-- [Extrahování textu z obrázků – Základy OCR s Aspose.OCR pro Java](/ocr/english/java/ocr-basics/)
-- [Extrahování textu z obrázku v Javě s Aspose.OCR Detekční režim oblastí](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Jak OCR text z obrázku s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Extrahování textu z obrázků – Základy OCR s Aspose.OCR pro Java](/ocr/cs/java/ocr-basics/)
+- [Extrahování textu z obrázku v Javě s Aspose.OCR Detekční režim oblastí](/ocr/cs/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Jak OCR text z obrázku s jazykem pomocí Aspose.OCR](/ocr/cs/java/ocr-operations/perform-ocr-language-selection/)

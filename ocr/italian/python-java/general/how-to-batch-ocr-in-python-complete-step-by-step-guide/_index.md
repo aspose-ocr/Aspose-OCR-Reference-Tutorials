@@ -288,5 +288,5 @@ Provalo, modifica le impostazioni della lingua, e magari sostituisci `pyocr` con
 
 ## Cosa dovresti imparare dopo?
 
-- [Estrarre testo da immagini usando l'operazione OCR su cartelle](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Come eseguire OCR batch su immagini con lista in Aspose.OCR per .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
+- [Estrarre testo da immagini usando l'operazione OCR su cartelle](/ocr/it/net/ocr-configuration/ocr-operation-with-folder/)
+- [Come eseguire OCR batch su immagini con lista in Aspose.OCR per .NET](/ocr/it/net/ocr-configuration/ocr-operation-with-list/)

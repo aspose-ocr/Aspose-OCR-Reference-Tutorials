@@ -274,5 +274,5 @@ N’hésitez pas à adapter le script à votre environnement, à expérimenter a
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Lister les modèles mis en cache – comment voir le dossier cache et afficher le répertoire du cache](/ocr/english/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
-- [Comment supprimer des fichiers en Python – tutoriel de nettoyage du cache de modèles](/ocr/english/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)
+- [Lister les modèles mis en cache – comment voir le dossier cache et afficher le répertoire du cache](/ocr/fr/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
+- [Comment supprimer des fichiers en Python – tutoriel de nettoyage du cache de modèles](/ocr/fr/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)

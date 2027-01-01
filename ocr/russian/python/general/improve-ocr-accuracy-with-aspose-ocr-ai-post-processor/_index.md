@@ -281,6 +281,6 @@ ai_processor.set_dictionary(custom_dict)
 
 Следующие руководства охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Извлечение текста из изображения — оптимизация OCR с Aspose.OCR для .NET](/ocr/english/net/ocr-optimization/)
-- [Улучшение точности OCR с проверкой орфографии в изображениях](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
-- [Улучшение точности OCR — режим обнаружения областей в OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
+- [Извлечение текста из изображения — оптимизация OCR с Aspose.OCR для .NET](/ocr/ru/net/ocr-optimization/)
+- [Улучшение точности OCR с проверкой орфографии в изображениях](/ocr/ru/net/ocr-optimization/result-correction-with-spell-checking/)
+- [Улучшение точности OCR — режим обнаружения областей в OCR](/ocr/ru/net/text-recognition/ocr-detect-areas-mode/)

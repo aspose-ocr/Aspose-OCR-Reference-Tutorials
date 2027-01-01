@@ -48,7 +48,7 @@ url: /el/net/ocr-configuration/how-to-create-ocr-engine-in-c-offline-setup-guide
 
 Αυτό είναι όλο — χωρίς πακέτα NuGet που κάνουν κλήσεις στο διαδίκτυο κατά την εκτέλεση.
 
-![Διάγραμμα που δείχνει τη ροή OCR εκτός σύνδεσης – πώς να δημιουργήσετε μηχανή OCR χωρίς κλήσεις δικτύου](offline-ocr-diagram.png)
+
 
 *Image alt text: διάγραμμα δημιουργίας μηχανής OCR εκτός σύνδεσης*
 

@@ -40,7 +40,7 @@ Nessuna libreria nativa aggiuntiva, nessuna chiave cloud—solo puro Java.
 
 ---
 
-![riconoscere testo da immagine usando Aspose OCR](image.png)
+
 
 *Testo alternativo: riconoscere testo da immagine usando Aspose OCR*
 

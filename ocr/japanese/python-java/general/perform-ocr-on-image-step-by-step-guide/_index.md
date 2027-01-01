@@ -36,7 +36,7 @@ url: /ja/python-java/general/perform-ocr-on-image-step-by-step-guide/
 
 これらがすでに揃っていれば完了です。まだの場合は python.org から Python を取得し、pip コマンドを実行してください。数分で準備できます。
 
-![perform OCR on image example](/images/ocr-example.png)
+
 
 *Alt text: 画像で OCR を実行する – 抽出されたテキストを示すサンプル出力。*
 

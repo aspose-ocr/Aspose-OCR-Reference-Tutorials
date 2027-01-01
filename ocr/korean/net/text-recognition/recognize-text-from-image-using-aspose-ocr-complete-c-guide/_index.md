@@ -242,6 +242,6 @@ engine.Language = Language.Arabic;             // For Arabic script
 
 다음 튜토리얼들은 이번 가이드에서 배운 기술을 확장하고, 추가 API 기능을 마스터하거나 대체 구현 방법을 탐구하는 데 도움이 됩니다.
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/ko/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [recognize text image with Aspose OCR for multiple languages](/ocr/ko/net/ocr-settings/working-with-different-languages/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/ko/net/ocr-optimization/)

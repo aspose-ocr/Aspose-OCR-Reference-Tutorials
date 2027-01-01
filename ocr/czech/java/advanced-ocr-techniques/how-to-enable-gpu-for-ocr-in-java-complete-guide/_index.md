@@ -68,7 +68,7 @@ Budete potřebovat následující položky před zahájením:
 
 To je vše. Žádné externí služby, žádné cloudové kredity, jen váš počítač a správná sada ovladačů.
 
-![GPU OCR workflow – jak povolit GPU zpracování](gpu-ocr-workflow.png)
+
 
 [GPU OCR workflow – jak povolit GPU zpracování](gpu-ocr-workflow.png)
 

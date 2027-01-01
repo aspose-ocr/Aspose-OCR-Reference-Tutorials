@@ -122,7 +122,7 @@ A legtöbb beolvasott dokumentum többoldalas PDF, ezért össze kell varrni az 
 
 Az eredményül kapott fájl (`combined_searchable.pdf`) minden oldalkép alatt kiválasztható, kereshető szöveget tartalmaz – pontosan ez kell a beolvasott forrásokból **kereshető PDF** létrehozásához.
 
-![Kereshető PDF példa](/images/create-searchable-pdf.png "kereshető pdf példa")
+
 
 *Kép alternatív szövege: kereshető pdf példa, amely egy kombinált PDF‑et mutat kereshető szöveggel.*
 

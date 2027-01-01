@@ -43,7 +43,7 @@ pip install aocr
 
 C'est tout. Aucun framework lourd, aucun service externe, juste du Python pur.
 
-![Résultat OCR à haute confiance – comment extraire l'ocr d'un reçu](/images/ocr-high-confidence.png)
+
 
 *Texte alternatif de l'image : comment extraire l'ocr d'un reçu en utilisant Python OCR*
 

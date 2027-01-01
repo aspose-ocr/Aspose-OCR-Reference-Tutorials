@@ -261,6 +261,6 @@ Chúc lập trình vui vẻ, và nhớ rằng OCR chính xác bắt đầu từ 
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh kèm giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách trích xuất văn bản từ hình ảnh bằng Aspose.OCR cho .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Trích xuất văn bản hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Cách thực hiện trích xuất văn bản hình ảnh từ stream bằng Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Cách trích xuất văn bản từ hình ảnh bằng Aspose.OCR cho .NET](/ocr/vi/net/text-recognition/get-recognition-result/)
+- [Trích xuất văn bản hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/vi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Cách thực hiện trích xuất văn bản hình ảnh từ stream bằng Aspose OCR](/ocr/vi/net/image-and-drawing-recognition/recognize-image-from-stream/)

@@ -191,6 +191,6 @@ Experimentujte s různou kvalitou obrázků a jazykovými balíčky, abyste dola
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak provést OCR v C# – Rozpoznat cyrilický text s Aspose](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
-- [číst text z png – extrahovat cyrilický text s Aspose OCR](/ocr/english/net/ocr-configuration/read-text-from-png-extract-cyrillic-text-with-aspose-ocr/)
-- [Extrahovat text z obrázku v C# – Kompletní příklad Aspose OCR](/ocr/english/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-example/)
+- [Jak provést OCR v C# – Rozpoznat cyrilický text s Aspose](/ocr/cs/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
+- [číst text z png – extrahovat cyrilický text s Aspose OCR](/ocr/cs/net/ocr-configuration/read-text-from-png-extract-cyrillic-text-with-aspose-ocr/)
+- [Extrahovat text z obrázku v C# – Kompletní příklad Aspose OCR](/ocr/cs/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-example/)

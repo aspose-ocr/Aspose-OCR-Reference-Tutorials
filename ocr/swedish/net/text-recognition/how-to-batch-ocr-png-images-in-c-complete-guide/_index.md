@@ -109,7 +109,7 @@ class Program
 
 > **Förväntat resultat:** För varje `image01.png` hittar du en `image01.txt` som innehåller de igenkända tecknen. Konsolen listar varje fil när den skrivs.
 
-![Diagram för batch OCR](how-to-batch-ocr-diagram.png "Diagram som illustrerar hur man batch-OCR:ar PNG‑bilder med C#")
+
 
 ---
 

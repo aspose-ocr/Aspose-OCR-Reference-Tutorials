@@ -220,6 +220,6 @@ A: Сначала конвертируйте каждую страницу в и
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Извлечение текста из изображения с Aspose OCR – пошаговое руководство](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Как извлечь текст из изображения, подготовив прямоугольники в OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Как использовать AspOCR: предобработка фильтров OCR для изображений в .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Извлечение текста из изображения с Aspose OCR – пошаговое руководство](/ocr/ru/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Как извлечь текст из изображения, подготовив прямоугольники в OCR](/ocr/ru/net/ocr-optimization/prepare-rectangles/)
+- [Как использовать AspOCR: предобработка фильтров OCR для изображений в .NET](/ocr/ru/net/ocr-optimization/preprocessing-filters-for-image/)

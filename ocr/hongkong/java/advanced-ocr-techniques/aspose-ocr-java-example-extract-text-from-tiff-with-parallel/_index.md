@@ -227,6 +227,6 @@ Give it a spin, tweak the settings, and let the OCR engine do the heavy lifting 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [提取文字圖像 – Aspose.OCR for Java OCR 基礎](/ocr/english/java/ocr-basics/)
-- [如何使用 Aspose.OCR for Java 識別 TIFF](/ocr/english/java/ocr-operations/recognize-tiff/)
-- [如何使用 OCR - Aspose.OCR for Java 進階技術](/ocr/english/java/advanced-ocr-techniques/)
+- [提取文字圖像 – Aspose.OCR for Java OCR 基礎](/ocr/zh-hant/java/ocr-basics/)
+- [如何使用 Aspose.OCR for Java 識別 TIFF](/ocr/zh-hant/java/ocr-operations/recognize-tiff/)
+- [如何使用 OCR - Aspose.OCR for Java 進階技術](/ocr/zh-hant/java/advanced-ocr-techniques/)

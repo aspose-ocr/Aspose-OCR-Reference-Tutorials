@@ -42,7 +42,7 @@ url: /ja/net/text-recognition/convert-image-to-json-with-aspose-ocr-step-by-step
 
 ## Aspose OCRで画像をJSONに変換
 
-![画像をJSONに変換する例](image.png "画像をJSONに変換する例")
+
 
 以下は **完全に自己完結したプログラム** で、エンジンの作成からファイル書き込みまでをすべて行います。各ブロックには *なぜ* その処理を行うのかがコメントで示されています。
 

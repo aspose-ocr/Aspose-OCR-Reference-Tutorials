@@ -245,4 +245,4 @@ Sentiti libero di sperimentare con diverse tecniche di pre‑elaborazione dell�
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/it/net/ocr-optimization/)

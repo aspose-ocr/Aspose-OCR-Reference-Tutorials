@@ -79,7 +79,7 @@ url: /ar/java/advanced-ocr-techniques/read-ocr-text-in-java-complete-guide-to-pa
 
 إذا كان أي من هذه غير مألوف لك، توقف هنا واحصل على العنصر المفقود. باقي الدليل يفترض أنك جاهز بهذه المتطلبات.
 
-![مخطط يوضح تدفق قراءة نص OCR من الصور إلى النص المستخرج](read-ocr-text-diagram.png)
+
 
 *نص بديل للصورة: مخطط يوضح كيفية قراءة نص OCR من عدة صور بشكل متوازي.*
 
@@ -306,6 +306,6 @@ public class BatchOcrDemo {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/ar/java/ocr-basics/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/ar/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-language-selection/)

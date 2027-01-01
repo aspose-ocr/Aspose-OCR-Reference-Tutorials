@@ -222,4 +222,4 @@ Bir sonraki adım için hazır mısınız? Dili Fransızcaya değiştirin, özel
 
 İyi kodlamalar, metin çıkarımınız hızlı ve kusursuz olsun! 
 
-![Diagram showing parallel OCR workers handling multiple PNG files](/images/batch-ocr-diagram.png){: .center alt="Paralel OCR çalışanlarının birden çok PNG dosyasını işlediği diyagram"}
+

@@ -216,7 +216,7 @@ mvn compile exec:java -Dexec.mainClass=SpellCorrectExample
 
 ## 視覺摘要
 
-![Perform OCR on image example](/images/ocr-example.png){alt="執行 OCR 圖像示例 – 文字校正前後"}
+
 
 左側為噪點 PNG，右側則為經過拼寫校正後的乾淨文字輸出。
 

@@ -207,11 +207,11 @@ We’ve walked through a complete, production‑ready example of how to **perfor
 
 Give the script a spin, tweak the thresholds, and watch your documents become searchable in minutes. Got questions or a tricky form that refuses to cooperate? Drop a comment below, and let’s troubleshoot together. Happy coding! 
 
-![Perform OCR on image example](example.png "Perform OCR on image")
+
 
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)

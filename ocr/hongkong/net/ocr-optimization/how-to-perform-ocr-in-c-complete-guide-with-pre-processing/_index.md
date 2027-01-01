@@ -26,7 +26,7 @@ url: /zh-hant/net/ocr-optimization/how-to-perform-ocr-in-c-complete-guide-with-p
 
 好消息是？只要加入幾個聰明的前處理步驟——**preprocess image for OCR**、**remove noise from image**、**auto deskew image** 與 **boost image contrast**——就能在數秒內把雜亂的影像變成可讀的文字。以下提供一個即時可執行的 C# 範例，完整示範這些步驟，並說明每個濾鏡的原理。
 
-![如何執行 OCR 範例](ocr-example.png "如何執行 OCR 範例")
+
 
 ## 您將學會
 

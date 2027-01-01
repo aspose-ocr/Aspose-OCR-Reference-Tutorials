@@ -40,7 +40,7 @@ Trong hướng dẫn này, bạn sẽ thấy một giải pháp hoàn chỉnh, c
 
 Đó là tất cả. Không cần SDK nặng, không cần khóa cloud, chỉ vài dòng C#.
 
-![how to perform OCR on Arabic sign](/images/arabic_sign.jpg)
+
 
 *Image alt text: how to perform OCR on Arabic sign*
 

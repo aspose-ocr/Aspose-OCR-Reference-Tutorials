@@ -205,4 +205,4 @@ class Program
 
 OCR 설정 조정이나 다른 스크립트 처리에 대한 질문이 있나요? 댓글을 남겨 주세요. 즐거운 코딩 되세요! 
 
-![Run OCR on image example](image.png "Run OCR on image example")
+

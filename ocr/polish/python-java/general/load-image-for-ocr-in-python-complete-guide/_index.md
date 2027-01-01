@@ -247,6 +247,6 @@ Masz pytania dotyczące konkretnego typu obrazu lub chcesz wiedzieć, jak obsłu
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Wyodrębnij tekst z obrazu przy użyciu Aspose OCR – przewodnik krok po kroku](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Wyodrębnij tekst z obrazu – optymalizacja OCR z Aspose.OCR dla .NET](/ocr/english/net/ocr-optimization/)
-- [Jak wykonać OCR obrazu – wykonaj OCR na obrazie w rozpoznawaniu obrazów OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Wyodrębnij tekst z obrazu przy użyciu Aspose OCR – przewodnik krok po kroku](/ocr/pl/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Wyodrębnij tekst z obrazu – optymalizacja OCR z Aspose.OCR dla .NET](/ocr/pl/net/ocr-optimization/)
+- [Jak wykonać OCR obrazu – wykonaj OCR na obrazie w rozpoznawaniu obrazów OCR](/ocr/pl/net/image-and-drawing-recognition/perform-ocr-on-image/)

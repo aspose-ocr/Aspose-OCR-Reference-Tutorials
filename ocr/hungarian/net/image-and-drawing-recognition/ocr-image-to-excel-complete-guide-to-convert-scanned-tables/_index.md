@@ -219,12 +219,12 @@ Most már magabiztosan mondhatod, hogy tudod, hogyan kell **ocr image to excel**
 
 Van kérdésed a szélsőséges esetekkel kapcsolatban, vagy szeretnél egy sikertörténetet megosztani? Írj egy megjegyzést alább – tartsuk a beszélgetést élőben. Boldog kódolást!  
 
-![Diagram showing the OCR Image to Excel workflow – the scanned table image is processed and turned into an Excel file](/images/ocr-image-to-excel-workflow.png){: .center alt="ocr image to excel workflow diagram"}
+
 
 ## What Should You Learn Next?
 
 A következő oktatóanyagok szorosan kapcsolódnak ehhez a bemutatóhoz, és tovább építik a bemutatott technikákra. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy további API‑funkciókat saját projektjeidben is könnyedén alkalmazhass.
 
-- [How to extract table from image using Aspose.OCR for .NET](/ocr/english/net/text-recognition/recognize-table/)
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [How to extract table from image using Aspose.OCR for .NET](/ocr/hu/net/text-recognition/recognize-table/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/hu/net/text-recognition/get-recognition-result/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/hu/net/ocr-optimization/prepare-rectangles/)

@@ -112,7 +112,7 @@ This is an offline test.
 
 Eğer çıktı boşsa, `ResourcesPath`'i iki kez kontrol edin ve dil modülünün (ör. `English`) mevcut olduğundan emin olun.
 
-![Aspose OCR kullanarak görselden metin tanıma](/images/offline_ocr_demo.png "görselden metin tanıma")
+
 
 *Yukarıdaki ekran görüntüsü, png'den metin çıkarıldıktan sonra konsol çıktısını gösterir.*
 

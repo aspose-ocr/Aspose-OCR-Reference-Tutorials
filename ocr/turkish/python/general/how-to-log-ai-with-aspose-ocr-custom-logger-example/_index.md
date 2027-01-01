@@ -227,4 +227,4 @@ Keyifli kodlamalar, ve loglarınız OCR sonuçlarınız kadar net olsun!
 
 ---
 
-![how to log ai screenshot](image.png "how to log ai örneği")
+

@@ -40,7 +40,7 @@ pip install aocr
 
 就这么简单。无需重量级框架、外部服务，仅仅是纯 Python。
 
-![高置信度 OCR 结果 – 如何从收据中提取 OCR](/images/ocr-high-confidence.png)
+
 
 *图片说明：使用 Python OCR 从收据中提取 OCR*
 

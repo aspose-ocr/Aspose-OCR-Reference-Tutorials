@@ -80,7 +80,7 @@ url: /el/java/advanced-ocr-techniques/extract-text-from-scanned-image-in-java-co
 
 ---
 
-![εξαγωγή κειμένου από σαρωμένη εικόνα παράδειγμα](example.png "Στιγμιότυπο που δείχνει το εξαγόμενο κείμενο από μια σαρωμένη εικόνα TIFF")
+
 
 ## Προαπαιτούμενα
 
@@ -258,6 +258,6 @@ System.out.println("Text saved to output.txt");
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας projects.
 
-- [How to recognize tiff with Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-tiff/)
-- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [How to recognize tiff with Aspose.OCR for Java](/ocr/el/java/ocr-operations/recognize-tiff/)
+- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/el/java/ocr-basics/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/el/java/ocr-operations/perform-ocr-detect-areas-mode/)

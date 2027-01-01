@@ -275,6 +275,6 @@ class Program
 
 以下教學與本指南緊密相關，能進一步深化您對 API 的運用與不同實作方式的了解，每篇皆附完整可執行的程式碼範例與逐步說明。
 
-- [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose OCR Tutorial – Optical Character Recognition](/ocr/zh-hant/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/zh-hant/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)

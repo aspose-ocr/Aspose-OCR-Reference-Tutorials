@@ -228,4 +228,4 @@ Boldog kódolást, és legyenek az OCR csővezetékeid mindig gyorsak!
 
 ---
 
-![Diagram, amely bemutatja egy c# ocr tutorial folyamatát: TIFF betöltése, kép GPU-val történő feldolgozása, OCR futtatása és szöveg kiírása](csharp-ocr-tutorial-diagram.png "c# ocr tutorial diagram – process image using GPU to extract text from tiff")
+

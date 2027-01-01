@@ -281,5 +281,5 @@ Vous avez une variante à partager ? Laissez un commentaire, fork
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Convertir des images en PDF C# – Enregistrer le résultat OCR multipage](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [Comment OCR une image – Effectuer l'OCR sur une image dans la reconnaissance d'images OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Convertir des images en PDF C# – Enregistrer le résultat OCR multipage](/ocr/fr/net/ocr-optimization/save-multipage-result-as-document/)
+- [Comment OCR une image – Effectuer l'OCR sur une image dans la reconnaissance d'images OCR](/ocr/fr/net/image-and-drawing-recognition/perform-ocr-on-image/)

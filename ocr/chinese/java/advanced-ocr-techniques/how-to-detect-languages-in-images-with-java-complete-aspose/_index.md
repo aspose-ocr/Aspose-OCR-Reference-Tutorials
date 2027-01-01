@@ -299,6 +299,6 @@ public class MixedLangDemo {
 
 以下教程涵盖了与本指南紧密相关的主题，帮助你进一步掌握 API 功能并在项目中尝试其他实现方式。每篇资源都提供完整的可运行代码示例和逐步解释。
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/zh/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/zh/java/ocr-basics/)
+- [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/zh/java/advanced-ocr-techniques/)

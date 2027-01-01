@@ -43,7 +43,7 @@ Als je dit al hebt, geweldig—laten we direct naar de code gaan.
 
 ---
 
-![how to OCR ROI diagram showing ROI boxes on an invoice image](ocr-roi.png "Voorbeeld van hoe ROI OCR’en")  
+  
 *Alt‑tekst: diagram dat laat zien hoe ROI‑vakken op een factuurafbeelding worden weergegeven*
 
 ---

@@ -79,7 +79,7 @@ url: /ko/java/advanced-ocr-techniques/extract-text-from-scanned-image-in-java-co
 
 ---
 
-![extract text from scanned image example](example.png "Screenshot showing extracted text from a scanned TIFF image")
+
 
 ## 사전 요구 사항
 
@@ -255,6 +255,6 @@ A: 이미지가 완전히 흰색인지, 올바른 언어를 설정했는지, 해
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하여 관련 주제를 자세히 다룹니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [How to recognize tiff with Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-tiff/)
-- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [How to recognize tiff with Aspose.OCR for Java](/ocr/ko/java/ocr-operations/recognize-tiff/)
+- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/ko/java/ocr-basics/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/ko/java/ocr-operations/perform-ocr-detect-areas-mode/)

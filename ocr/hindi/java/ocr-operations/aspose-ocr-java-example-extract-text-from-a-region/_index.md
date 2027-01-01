@@ -35,7 +35,7 @@ url: /hi/java/ocr-operations/aspose-ocr-java-example-extract-text-from-a-region/
 
 बस इतना ही। कोई अतिरिक्त OCR इंजन नहीं, कोई नेटिव बाइनरी नहीं, सिर्फ शुद्ध Java और Aspose।
 
-![Aspose OCR Java example screenshot](/images/aspose-ocr-java-example.png "Aspose OCR Java example showing region extraction")
+
 
 ## Aspose OCR Java Example – OCR इंजन को इनिशियलाइज़ करें
 

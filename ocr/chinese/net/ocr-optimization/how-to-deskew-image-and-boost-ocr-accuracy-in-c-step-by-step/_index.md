@@ -34,7 +34,7 @@ url: /zh/net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-in-c-st
 
 无需任何第三方工具——只要 Aspose.OCR 库和一点 C# 基础即可。
 
-![如何校正图像倾斜示例](/images/deskew-demo.png "如何校正图像倾斜 – 原始 vs 校正后")
+
 
 ---
 

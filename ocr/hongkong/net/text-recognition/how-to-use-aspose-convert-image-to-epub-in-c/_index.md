@@ -203,4 +203,4 @@ ePub created successfully at: C:\MyBooks\book.epub
 
 準備好接受下一個挑戰了嗎？試試加入 OCR 語言偵測，或將此流程整合至 Web API，讓使用者即時上傳圖像並取得 ePub 檔案。祝開發順利，盡情把那些塵封的掃描稿轉變成精緻的數位書籍！
 
-![使用 Aspose OCR 建立 ePub 檔案的示意圖](/images/aspose-ocr-epub.png)
+

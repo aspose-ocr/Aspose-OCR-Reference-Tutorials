@@ -259,5 +259,5 @@ print("Structured JSON:", structured_result.text)
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικούς τομείς που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας projects.
 
-- [Πώς να Εκτελέσετε OCR Κειμένου Εικόνας με Γλώσσα Χρησιμοποιώντας Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Πώς να Αναγνωρίσετε Ορθογώνια Σελίδας για OCR Αναγνώριση Κειμένου σε Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [Πώς να Εκτελέσετε OCR Κειμένου Εικόνας με Γλώσσα Χρησιμοποιώντας Aspose.OCR](/ocr/el/java/ocr-operations/perform-ocr-language-selection/)
+- [Πώς να Αναγνωρίσετε Ορθογώνια Σελίδας για OCR Αναγνώριση Κειμένου σε Aspose.OCR](/ocr/el/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)

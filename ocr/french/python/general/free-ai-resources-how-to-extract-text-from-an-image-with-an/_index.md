@@ -298,5 +298,5 @@ Bon codage, et que vos pipelines OCR restent toujours précis et légers !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités d’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/fr/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/fr/net/ocr-configuration/ocr-operation-with-language-selection/)

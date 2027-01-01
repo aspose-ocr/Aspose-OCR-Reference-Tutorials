@@ -40,7 +40,7 @@ Mindent lefedünk a könyvtár telepítésétől a megbízhatósági küszöbök
 
 Ha ezek megvannak, merüljünk el benne.
 
-![Kézírás felismerésének példája](/images/handwritten-sample.jpg "Kézírás felismerésének példája")
+
 
 *(Alt szöveg: “kézírás felismerésének példája, amely egy beolvasott kézírásos jegyzetet mutat”)*
 

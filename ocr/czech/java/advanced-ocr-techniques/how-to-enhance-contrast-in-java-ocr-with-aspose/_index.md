@@ -215,6 +215,6 @@ Máte otázky nebo zajímavý případ použití? Zanechte komentář níže a �
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [rozpoznat text z obrázku pomocí Aspose OCR – kompletní Java OCR tutoriál](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Jak vypočítat úhel zkosení v Java pomocí Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
-- [Extrahovat text z obrázku v Java s Aspose.OCR Detekční režim oblastí](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [rozpoznat text z obrázku pomocí Aspose OCR – kompletní Java OCR tutoriál](/ocr/cs/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Jak vypočítat úhel zkosení v Java pomocí Aspose.OCR](/ocr/cs/java/ocr-basics/calculate-skew-angle/)
+- [Extrahovat text z obrázku v Java s Aspose.OCR Detekční režim oblastí](/ocr/cs/java/ocr-operations/perform-ocr-detect-areas-mode/)

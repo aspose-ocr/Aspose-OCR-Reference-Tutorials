@@ -70,7 +70,7 @@ url: /zh-hant/java/ocr-basics/extract-text-from-image-in-java-get-text-from-ocr/
 
 閱讀完本指南後，你將擁有一個獨立的程式，可讀取包含烏克蘭文字的 JPEG（或 PNG），並將辨識出的字串印到主控台。隨意更換語言或影像——所有功能皆模組化。
 
-![使用 Java OCR 引擎從影像提取文字的流程圖](/images/extract-text-from-image-java.png)
+
 
 *Alt text: 使用 Java OCR 引擎從影像提取文字的流程圖*
 
@@ -269,6 +269,6 @@ public class FullDemo {
 
 ## 相關教學
 
-- [使用 Aspose OCR 識別文字影像 – 完整 Java OCR 教學](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [如何使用 Aspose.OCR 以語言進行影像文字 OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [使用 Aspose.OCR BufferedImage 在 Java 中將影像轉換為文字](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [使用 Aspose OCR 識別文字影像 – 完整 Java OCR 教學](/ocr/zh-hant/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [如何使用 Aspose.OCR 以語言進行影像文字 OCR](/ocr/zh-hant/java/ocr-operations/perform-ocr-language-selection/)
+- [使用 Aspose.OCR BufferedImage 在 Java 中將影像轉換為文字](/ocr/zh-hant/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

@@ -277,5 +277,5 @@ print(final_text)
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в своих проектах.
 
-- [Как выполнять OCR текста изображения с указанием языка с помощью Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Как распознавать прямоугольники страниц для OCR‑распознавания текста в Aspose.OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Как выполнять OCR текста изображения с указанием языка с помощью Aspose.OCR](/ocr/ru/java/ocr-operations/perform-ocr-language-selection/)
+- [Как распознавать прямоугольники страниц для OCR‑распознавания текста в Aspose.OCR](/ocr/ru/net/ocr-optimization/prepare-rectangles/)

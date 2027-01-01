@@ -41,7 +41,7 @@ Kami akan membahas semuanya mulai dari menyiapkan paket NuGet hingga menyesuaika
 
 Itu saja. Jika semua poin di atas sudah terpenuhi, Anda siap untuk memulai.
 
-![Diagram yang menunjukkan alur kerja OCR – cara menggunakan OCR untuk mengekstrak teks dari gambar](/images/ocr-workflow.png)
+
 
 ## Langkah 1: Instal Aspose.OCR dan Tambahkan Namespace
 

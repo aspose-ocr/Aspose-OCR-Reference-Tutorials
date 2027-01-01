@@ -109,7 +109,7 @@ YOUR_DIRECTORY/doc3.tif: Shipping Manifest – Batch 07 – Items:
 
 위 스니펫은 짧은 미리 보기를 출력합니다. 파일이 수십 개일 때 OCR이 실제로 텍스트를 인식하고 있는지 확인하기에 편리합니다.
 
-![배치 OCR 미리보기](/images/batch-ocr-preview.png "콘솔에서 배치 OCR 결과를 보여주는 예시")
+
 
 > **Edge case:** `result.Text`가 비어 있어도 콜백은 호출됩니다. 경고를 로그에 남기거나 파일을 “needs‑review” 폴더로 이동하는 것이 좋습니다. 이렇게 하면 **배치 텍스트 추출** 중에 데이터를 조용히 잃는 상황을 방지할 수 있습니다.
 

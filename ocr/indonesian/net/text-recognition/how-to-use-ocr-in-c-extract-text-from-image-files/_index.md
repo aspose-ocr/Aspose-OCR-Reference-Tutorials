@@ -200,4 +200,4 @@ Siap untuk langkah selanjutnya? Cobalah memberi halaman PDF yang dikonversi menj
 
 Jika Anda memiliki pertanyaan tentang performa, dukungan bahasa, atau penanganan error, silakan tinggalkan komentar di bawah. Selamat coding, dan nikmati mengubah gambar menjadi teks biasa!  
 
-![diagram cara menggunakan OCR](ocr-process.png "Diagram yang menunjukkan alur kerja OCR dari pemuatan gambar hingga ekstraksi teks")
+

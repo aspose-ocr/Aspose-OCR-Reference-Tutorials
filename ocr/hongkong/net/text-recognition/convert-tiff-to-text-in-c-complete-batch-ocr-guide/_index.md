@@ -60,7 +60,7 @@ url: /zh-hant/net/text-recognition/convert-tiff-to-text-in-c-complete-batch-ocr-
 
 就這些。無需外部服務、API 金鑰，只要純粹的 C# 與 Aspose。
 
-![處理中的 TIFF 檔案及其產生的文字檔案之螢幕截圖](/images/ocr-result.png "OCR 結果顯示已轉換的 TIFF 為文字輸出")
+
 
 *(Alt text: 螢幕截圖顯示已將 TIFF 轉換為文字的輸出結果)*
 
@@ -187,6 +187,6 @@ Aspose.OCR 支援數十種語言。如果你的掃描文件是多語言，只要
 
 ## 相關教學
 
-- [使用 OCR 操作於資料夾中擷取影像文字](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [影像文字擷取 – 使用 Aspose.OCR for .NET 進行 OCR 最佳化](/ocr/english/net/ocr-optimization/)
-- [C# 以語言選擇擷取影像文字 – Aspose.OCR 範例](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [使用 OCR 操作於資料夾中擷取影像文字](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-folder/)
+- [影像文字擷取 – 使用 Aspose.OCR for .NET 進行 OCR 最佳化](/ocr/zh-hant/net/ocr-optimization/)
+- [C# 以語言選擇擷取影像文字 – Aspose.OCR 範例](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)

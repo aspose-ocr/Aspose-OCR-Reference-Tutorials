@@ -198,6 +198,6 @@ class Program
 
 Следующие учебники охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [How to Perform OCR in C# – Recognize Cyrillic Text with Aspose](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
-- [read text from png – extract Cyrillic text with Aspose OCR](/ocr/english/net/ocr-configuration/read-text-from-png-extract-cyrillic-text-with-aspose-ocr/)
-- [Extract Text from Image in C# – Complete Aspose OCR Example](/ocr/english/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-example/)
+- [How to Perform OCR in C# – Recognize Cyrillic Text with Aspose](/ocr/ru/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
+- [read text from png – extract Cyrillic text with Aspose OCR](/ocr/ru/net/ocr-configuration/read-text-from-png-extract-cyrillic-text-with-aspose-ocr/)
+- [Extract Text from Image in C# – Complete Aspose OCR Example](/ocr/ru/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-example/)

@@ -71,7 +71,7 @@ url: /ar/net/text-recognition/extract-text-from-png-with-aspose-ocr-complete-c-g
 
 ---
 
-![مخطط سير عمل OCR – استخراج النص من PNG](/images/ocr-workflow.png "مخطط يوضح كيفية معالجة صورة PNG وتحويلها إلى نص باستخدام Aspose OCR")
+
 
 *نص بديل للصورة: “مخطط يوضح عملية استخراج النص من PNG باستخدام Aspose OCR في C#.”*
 
@@ -237,6 +237,6 @@ Console.WriteLine("Text saved to extracted_text.txt");
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [استخراج نص الصورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [كيفية استخراج النص من الصورة عبر إعداد المستطيلات في OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [تحويل الصورة إلى نص – إجراء OCR على الصورة من URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [استخراج نص الصورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/ar/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [كيفية استخراج النص من الصورة عبر إعداد المستطيلات في OCR](/ocr/ar/net/ocr-optimization/prepare-rectangles/)
+- [تحويل الصورة إلى نص – إجراء OCR على الصورة من URL](/ocr/ar/net/ocr-optimization/perform-ocr-on-image-from-url/)

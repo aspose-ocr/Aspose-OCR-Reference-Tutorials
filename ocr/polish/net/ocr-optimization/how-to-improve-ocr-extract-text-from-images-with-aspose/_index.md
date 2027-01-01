@@ -190,4 +190,4 @@ Kolejne kroki? Spróbuj zmienić siłę `Denoise`, eksperymentuj z innymi filtra
 
 ---  
 
-![przykład poprawy OCR](/images/aspose-ocr-example.png "poprawa OCR – przed i po zastosowaniu filtru")
+

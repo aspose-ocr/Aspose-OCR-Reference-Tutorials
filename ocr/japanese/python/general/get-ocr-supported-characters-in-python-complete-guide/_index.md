@@ -274,6 +274,6 @@ Happy coding, and may your character sets always be complete!
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した、密接に関連するテーマを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれているので、API の追加機能を習得したり、別の実装アプローチを自分のプロジェクトに取り入れたりするのに最適です。
 
-- [Specify Allowed Characters OCR – Using Aspose.OCR for .NET](/ocr/english/net/ocr-settings/specify-allowed-characters/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
+- [Specify Allowed Characters OCR – Using Aspose.OCR for .NET](/ocr/ja/net/ocr-settings/specify-allowed-characters/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/ja/java/ocr-operations/perform-ocr-language-selection/)
+- [OCR Post Processing – Get Character Choices](/ocr/ja/net/text-recognition/get-choices-for-recognized-characters/)

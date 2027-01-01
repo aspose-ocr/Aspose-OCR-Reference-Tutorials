@@ -93,7 +93,7 @@ In deze tutorial ontdek je **hoe je een Aspose OCR Java‑voorbeeld** kunt gebru
 
 Je leert ook wanneer je het aantal threads moet aanpassen voor optimale prestaties, hoe je versleutelde PDF's afhandelt, en waarom deze aanpak ideaal is voor het omzetten van gescande PDF‑documenten naar doorzoekbare archieven.
 
-![hoe OCR te gebruiken met Aspose OCR Java](/images/ocr-parallel.png "Illustratie van parallelle OCR‑verwerking in Java – hoe OCR te gebruiken")
+
 [hoe OCR te gebruiken met Aspose OCR Java](/images/ocr-parallel.png "Illustratie van parallelle OCR‑verwerking in Java – hoe OCR te gebruiken")
 
 ## Snelle antwoorden

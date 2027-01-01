@@ -224,6 +224,6 @@ Co dál? Zkuste rozšířit ROI tak, aby zachytil více polí, experimentujte s 
 
 ## Související tutoriály
 
-- [Extrahování textu z obrázků – Základy OCR s Aspose.OCR pro Java](/ocr/english/java/ocr-basics/)
-- [Extrahování textu z obrázku v Javě s Aspose.OCR Detekcí oblastí](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Jak OCR text z obrázku s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Extrahování textu z obrázků – Základy OCR s Aspose.OCR pro Java](/ocr/cs/java/ocr-basics/)
+- [Extrahování textu z obrázku v Javě s Aspose.OCR Detekcí oblastí](/ocr/cs/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Jak OCR text z obrázku s jazykem pomocí Aspose.OCR](/ocr/cs/java/ocr-operations/perform-ocr-language-selection/)

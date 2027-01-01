@@ -40,7 +40,7 @@ url: /ko/python-java/general/extract-text-from-image-with-python-async-ocr-compl
 
 ---
 
-![이미지에서 텍스트 추출 워크플로우](workflow.png){: .align-center alt="이미지에서 텍스트 추출 워크플로우"}
+
 
 ## 이미지에서 텍스트 추출 – Async OCR 개요
 

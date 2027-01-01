@@ -179,4 +179,4 @@ namespace AsposeOcrDemo
 
 ---  
 
-![OCR को कैसे सुधारें उदाहरण](/images/aspose-ocr-example.png "OCR को कैसे सुधारें – फ़िल्टर लागू करने से पहले और बाद")
+

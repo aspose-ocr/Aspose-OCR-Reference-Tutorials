@@ -271,6 +271,6 @@ Als deze gids je heeft geholpen, laat dan een reactie achter, deel je resultaten
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑aanpakken in je eigen projecten te verkennen.
 
-- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/nl/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/nl/net/ocr-optimization/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/nl/net/text-recognition/get-recognition-result/)

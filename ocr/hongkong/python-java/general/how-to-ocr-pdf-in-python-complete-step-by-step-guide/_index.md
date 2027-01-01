@@ -179,7 +179,7 @@ In the beginning God created the heavens and the earth. Now the earth was formle
 
 以下是一張工作流程的快速示意圖。alt 文字特意設計為 SEO 友好。
 
-![如何 OCR PDF 工作流程圖，顯示引擎初始化、語言設定、渲染選項、辨識與文字提取](/images/ocr-workflow.png)
+
 
 *此圖示對程式執行並非必要，但有助於視覺學習者了解每個步驟的定位。*
 
@@ -201,6 +201,6 @@ In the beginning God created the heavens and the earth. Now the earth was formle
 
 以下教學涵蓋與本指南密切相關的主題，建立在此處示範的技巧之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [辨識 PDF 文字 – 使用 Aspose.OCR for Java 的 OCR 操作](/ocr/english/java/ocr-operations/)
-- [如何使用 Aspose.OCR 以語言辨識圖像文字](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [如何在 .NET 使用 Aspose.OCR OCR PDF](/ocr/english/net/text-recognition/recognize-pdf/)
+- [辨識 PDF 文字 – 使用 Aspose.OCR for Java 的 OCR 操作](/ocr/zh-hant/java/ocr-operations/)
+- [如何使用 Aspose.OCR 以語言辨識圖像文字](/ocr/zh-hant/java/ocr-operations/perform-ocr-language-selection/)
+- [如何在 .NET 使用 Aspose.OCR OCR PDF](/ocr/zh-hant/net/text-recognition/recognize-pdf/)

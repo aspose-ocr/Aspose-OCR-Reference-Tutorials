@@ -216,4 +216,4 @@ Aspose OCR で **how to OCR PDF** をマスターしたので、次のことを�
 
 ぜひご自身の PDF で試してみて、ページリストを調整し、読めないスキャンをどれだけ速く検索可能なテキストに変換できるか確認してください。コーディングを楽しんで！
 
-![how to ocr pdf](/images/how-to-ocr-pdf.png "how to OCR PDF – Aspose OCR example")
+

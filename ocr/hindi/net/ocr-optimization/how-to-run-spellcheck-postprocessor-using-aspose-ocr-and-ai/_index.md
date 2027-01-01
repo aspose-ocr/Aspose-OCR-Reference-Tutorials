@@ -285,6 +285,6 @@ class Program
 
 निम्न ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दर्शाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोचेज़ को एक्सप्लोर करने में मदद करेंगे।
 
-- [Aspose OCR AI के साथ स्पेल चेक प्रोसेसर बनाएं – पूर्ण गाइड](/ocr/english/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/)
-- [Aspose के साथ OCR कैसे चलाएँ – पोस्टप्रोसेसर जोड़ने का पूर्ण गाइड](/ocr/english/python/general/how-to-run-ocr-with-aspose-complete-guide-to-adding-a-postpr/)
-- [Aspose AI के साथ OCR कैसे चलाएँ – चरण‑दर‑चरण गाइड](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
+- [Aspose OCR AI के साथ स्पेल चेक प्रोसेसर बनाएं – पूर्ण गाइड](/ocr/hi/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/)
+- [Aspose के साथ OCR कैसे चलाएँ – पोस्टप्रोसेसर जोड़ने का पूर्ण गाइड](/ocr/hi/python/general/how-to-run-ocr-with-aspose-complete-guide-to-adding-a-postpr/)
+- [Aspose AI के साथ OCR कैसे चलाएँ – चरण‑दर‑चरण गाइड](/ocr/hi/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)

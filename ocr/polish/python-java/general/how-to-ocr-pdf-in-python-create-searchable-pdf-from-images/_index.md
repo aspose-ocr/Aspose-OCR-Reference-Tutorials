@@ -259,6 +259,6 @@ Give it a spin with your own invoices, receipts, or scanned contracts. If you hi
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Jak OCR-ować PDF w .NET z Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Rozpoznawanie tekstu PDF – operacje OCR z Aspose.OCR dla Javy](/ocr/english/java/ocr-operations/)
-- [Konwertowanie obrazów do PDF C# – zapisywanie wyniku OCR wielostronicowego](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
+- [Jak OCR-ować PDF w .NET z Aspose.OCR](/ocr/pl/net/text-recognition/recognize-pdf/)
+- [Rozpoznawanie tekstu PDF – operacje OCR z Aspose.OCR dla Javy](/ocr/pl/java/ocr-operations/)
+- [Konwertowanie obrazów do PDF C# – zapisywanie wyniku OCR wielostronicowego](/ocr/pl/net/ocr-optimization/save-multipage-result-as-document/)

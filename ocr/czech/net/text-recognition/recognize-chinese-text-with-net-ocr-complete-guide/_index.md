@@ -226,6 +226,6 @@ Vyzkoušejte to, dolaďte předzpracování obrázku a nechte OCR engine udělat
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [Extract Text from Image – Recognize Line with Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
+- [recognize text image with Aspose OCR for multiple languages](/ocr/cs/net/ocr-settings/working-with-different-languages/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/cs/net/ocr-optimization/)
+- [Extract Text from Image – Recognize Line with Aspose.OCR](/ocr/cs/net/image-and-drawing-recognition/recognize-line/)

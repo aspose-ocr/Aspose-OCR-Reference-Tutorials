@@ -154,7 +154,7 @@ The quick brown fox jumps over the lazy dog.
 
 ## Визуальный обзор (по желанию)
 
-![Схема потока OCR, показывающая шаги обработки aspose ocr java example](/images/ocr-flow.png){alt="aspose ocr java example flow"}
+
 
 Диаграмма иллюстрирует четырёхшаговый конвейер: настройка → инициализация движка → распознавание изображения → исправленный вывод.
 
@@ -178,6 +178,6 @@ The quick brown fox jumps over the lazy dog.
 
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [распознавание текста на изображении с Aspose OCR – Полное руководство по Java OCR](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Извлечение текста из изображения Java с Aspose.OCR в режиме Detect Areas](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Преобразование изображения в текст в Java с использованием Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [распознавание текста на изображении с Aspose OCR – Полное руководство по Java OCR](/ocr/ru/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Извлечение текста из изображения Java с Aspose.OCR в режиме Detect Areas](/ocr/ru/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Преобразование изображения в текст в Java с использованием Aspose.OCR BufferedImage](/ocr/ru/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

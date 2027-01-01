@@ -40,7 +40,7 @@ Bu öğreticide, **downloads a HuggingFace model in Python** yapan, Aspose OCR
 
 Ek sistem düzeyinde bağımlılıklar gerekmez; Aspose OCR motoru ihtiyacınız olan her şeyi içinde barındırır.
 
-![perform OCR on image example](image.png "Example of performing OCR on image with Aspose OCR and an LLM post‑processor")
+
 
 *Image alt text: “görüntü üzerinde OCR – AI temizlemeden önce ve sonra Aspose OCR çıktısı”*
 

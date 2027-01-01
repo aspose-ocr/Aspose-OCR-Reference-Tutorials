@@ -214,4 +214,4 @@ Miłego kodowania i przyjemności z przekształcania zdjęć w przeszukiwalny te
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu wraz z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i poznać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [How to Run OCR on Invoices – Extract Text from Image with Python](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
+- [How to Run OCR on Invoices – Extract Text from Image with Python](/ocr/pl/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)

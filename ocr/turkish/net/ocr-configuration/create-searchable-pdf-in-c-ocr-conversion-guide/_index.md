@@ -47,7 +47,7 @@ Eğer *neden aranabilir bir PDF oluşturmalısınız* diye merak ediyorsanız, b
 
 ---
 
-![Aranabilir PDF örneği oluşturma](image.png "Aspose OCR ile oluşturulmuş bir aranabilir PDF'nin ekran görüntüsü")
+
 
 ## 1. Adım – Aspose OCR for .NET'i Kurun  
 

@@ -129,7 +129,7 @@ Hello, world!
 This is a sample image containing text.
 ```
 
-![Convert image to text console output](convert-image-to-text.png){alt="Kết quả console chuyển đổi hình ảnh thành văn bản hiển thị văn bản đã nhận dạng từ một hình mẫu"}
+
 
 ## Xử Lý Các Trường Hợp Đặc Biệt Thông Thường
 
@@ -250,6 +250,6 @@ Tiếp theo
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Trích Xuất Văn Bản Từ Hình Ảnh Sử Dụng Aspose.OCR cho .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Cách Thực Hiện Trích Xuất Văn Bản Ảnh Từ Stream Sử Dụng Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Cách Trích Xuất Văn Bản Từ Hình Ảnh Sử Dụng Aspose.OCR cho .NET](/ocr/vi/net/text-recognition/get-recognition-result/)
+- [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/vi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Cách Thực Hiện Trích Xuất Văn Bản Ảnh Từ Stream Sử Dụng Aspose OCR](/ocr/vi/net/image-and-drawing-recognition/recognize-image-from-stream/)

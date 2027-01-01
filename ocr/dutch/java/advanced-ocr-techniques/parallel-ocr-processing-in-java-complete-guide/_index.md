@@ -213,6 +213,6 @@ Heb je vragen of wil je je eigen prestatie‑trucs delen? Laat een reactie achte
 
 ## Gerelateerde tutorials
 
-- [herken tekst afbeelding met Aspose OCR – Volledige Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Tekstafbeeldingen extraheren – OCR Basics met Aspose.OCR voor Java](/ocr/english/java/ocr-basics/)
-- [Afbeelding naar tekst converteren in Java met Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [herken tekst afbeelding met Aspose OCR – Volledige Java OCR Tutorial](/ocr/nl/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Tekstafbeeldingen extraheren – OCR Basics met Aspose.OCR voor Java](/ocr/nl/java/ocr-basics/)
+- [Afbeelding naar tekst converteren in Java met Aspose.OCR BufferedImage](/ocr/nl/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

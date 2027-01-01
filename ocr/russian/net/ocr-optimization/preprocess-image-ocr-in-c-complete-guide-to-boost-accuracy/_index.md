@@ -180,4 +180,4 @@ Aspose.OCR поставляется с множеством фильтров: `G
 
 Счастливого кодинга, и пусть ваш OCR всегда будет кристально чистым! 
 
-![preprocess image OCR example](/images/ocr-preprocess-example.png "Иллюстрация шагов предобработки для OCR")
+

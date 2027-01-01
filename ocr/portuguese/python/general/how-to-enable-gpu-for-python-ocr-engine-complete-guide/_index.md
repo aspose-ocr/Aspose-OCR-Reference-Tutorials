@@ -207,7 +207,7 @@ engine.load_image(downscaled_path)
 
 ## Resumo Visual
 
-![Captura de tela de como habilitar GPU OCR](how_to_enable_gpu_ocr.png "como habilitar gpu para motor ocr python")
+
 
 *O diagrama ilustra o fluxo desde o carregamento da imagem → OCR habilitado para GPU → saída de texto.*
 
@@ -236,6 +236,6 @@ Cada um desses tópicos se baseia na fundação que você acabou de criar, e ele
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Extrair texto de imagem com Aspose OCR – Guia passo a passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Extrair imagens de texto – Conceitos básicos de OCR com Aspose.OCR para Java](/ocr/english/java/ocr-basics/)
-- [Converter imagem em texto – Executar OCR em imagem a partir de URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Extrair texto de imagem com Aspose OCR – Guia passo a passo](/ocr/pt/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Extrair imagens de texto – Conceitos básicos de OCR com Aspose.OCR para Java](/ocr/pt/java/ocr-basics/)
+- [Converter imagem em texto – Executar OCR em imagem a partir de URL](/ocr/pt/net/ocr-optimization/perform-ocr-on-image-from-url/)

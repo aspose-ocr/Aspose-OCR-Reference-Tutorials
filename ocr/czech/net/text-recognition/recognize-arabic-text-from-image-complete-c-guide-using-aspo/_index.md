@@ -286,6 +286,6 @@ Nyní víte, jak **recognize arabic text from image** pomocí Aspose OCR v C#, j
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Extrahovat text z obrázku C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [rozpoznat textový obrázek s Aspose OCR pro více jazyků](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Jak extrahovat text z obrázku pomocí Aspose.OCR pro .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Extrahovat text z obrázku C# s výběrem jazyka pomocí Aspose.OCR](/ocr/cs/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [rozpoznat textový obrázek s Aspose OCR pro více jazyků](/ocr/cs/net/ocr-settings/working-with-different-languages/)
+- [Jak extrahovat text z obrázku pomocí Aspose.OCR pro .NET](/ocr/cs/net/text-recognition/get-recognition-result/)

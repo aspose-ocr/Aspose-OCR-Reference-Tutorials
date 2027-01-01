@@ -162,7 +162,7 @@ Ahora no solo has **ejecutado OCR en una imagen**, sino que también has creado 
 
 A continuación se muestra una captura de pantalla de marcador de posición de la salida de la consola.
 
-![Ejemplo de salida de OCR en imagen](example.png "OCR en imagen – resultado de consola mostrando texto hindi reconocido")
+
 
 ---
 

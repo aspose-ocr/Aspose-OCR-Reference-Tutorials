@@ -98,7 +98,7 @@ Gerçek dünya projelerinin çoğunda OCR motoru, taranmış görüntüleri aran
 
 Harici bir belgeye gerek yok—yalnızca kodu kopyala‑yapıştır ve birkaç en iyi uygulama ipucunu izleyin.
 
-![OCR dil desteğini kontrol etme diyagramı](image.png "C# konsol uygulamasında OCR dil desteğini nasıl kontrol edeceğinizi gösteren diyagram")
+
 [OCR dil desteğini kontrol etme diyagramı](image.png "C# konsol uygulamasında OCR dil desteğini nasıl kontrol edeceğinizi gösteren diyagram")
 
 ## Hızlı cevaplar

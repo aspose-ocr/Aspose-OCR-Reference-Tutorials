@@ -187,4 +187,4 @@ namespace ExtractCyrillicDemo
 
 इसे अपने स्क्रीनशॉट्स पर आज़माएँ, भाषा पैक को अरबी या चीनी के लिए बदलें, और देखें कि यह पैटर्न विश्व भर में कैसे काम करता है। कोडिंग का आनंद लें, और आपका OCR परिणाम हमेशा स्पष्ट रहे! 
 
-![Extract text from image example](extract-text-from-image.png "Extract text from image example")
+

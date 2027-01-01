@@ -46,7 +46,7 @@ Dalam tutorial ini kami akan membimbing Anda melalui contoh **Aspose OCR Java** 
 
 > **Tip pro:** Jika Anda berencana memproses banyak gambar, pertimbangkan memuatnya sebagai stream untuk menghindari kebocoran handle file.
 
-![Diagram yang menunjukkan alur OCR – mengenali teks dari gambar](ocr-pipeline.png)
+
 
 *Alt text: diagram illustrating the steps to recognize text from image using Aspose OCR.*
 

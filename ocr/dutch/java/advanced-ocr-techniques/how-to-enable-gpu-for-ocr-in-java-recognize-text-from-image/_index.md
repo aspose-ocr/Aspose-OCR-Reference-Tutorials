@@ -92,7 +92,7 @@ Je hebt een GPU‑enabled machine, de Aspose OCR for Java bibliotheek, en een Ja
 
 > **Pro tip:** On laptops with both integrated and discrete graphics, force the JVM to use the discrete GPU via the driver control panel; otherwise the library silently falls back to CPU.
 
-![voorbeeld van hoe GPU in te schakelen](image.png "voorbeeld van hoe GPU in te schakelen")
+
 [voorbeeld van hoe GPU in te schakelen](image.png "voorbeeld van hoe GPU in te schakelen")
 
 *Alt‑tekst: voorbeeld van hoe GPU in te schakelen toont Java‑codefragment.*

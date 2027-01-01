@@ -218,6 +218,6 @@ Bir sorunla karşılaşırsanız, yukarıdaki sorun giderme bölümüne geri dö
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [How to Extract OCR – OCR Configuration](/ocr/tr/net/ocr-configuration/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/tr/net/ocr-settings/set-threshold-value/)

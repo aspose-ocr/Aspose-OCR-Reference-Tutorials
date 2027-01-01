@@ -64,7 +64,7 @@ In this tutorial we’ll walk through a practical workflow that **extracts text 
 
 **Prerequisites** – you need Python 3.8+, an OCR library such as `pytesseract`, and a spell‑checking package like `pyspellchecker`. If you’ve got those, let’s get started.
 
-![OCR workflow diagram showing raw text, spell‑checker, and final output](/images/ocr-workflow.png){.center width=600px alt="Diagram showing OCR workflow with post‑processing for error correction"}
+
 
 ## Step 1: Run OCR Image and Extract Text
 
@@ -306,5 +306,5 @@ We’ve covered a complete, end‑to‑end recipe for **how to improve OCR** res
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/net/ocr-optimization/)
 - [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)

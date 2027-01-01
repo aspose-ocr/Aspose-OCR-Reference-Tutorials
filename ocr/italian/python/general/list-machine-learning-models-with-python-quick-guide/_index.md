@@ -166,7 +166,7 @@ Non è leggibile come la versione a più passaggi, ma dimostra che **elencare i 
 
 ## Illustrazione
 
-![list machine learning models diagram showing import → query → output flow](image.png "Diagram of the model‑listing process")
+
 
 *Testo alternativo*: “diagramma che illustra l'importazione, l'interrogazione e l'output dei modelli di machine learning”
 

@@ -255,6 +255,6 @@ engine.getPdfExportSettings().setImageQuality(80); // 0‑100
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κυριαρχήσεις επιπλέον δυνατότητες API και να εξερευνήσεις εναλλακτικές προσεγγίσεις στα δικά σου πρότζεκτ.
 
-- [Αναγνώριση Κειμένου PDF – Λειτουργίες OCR με Aspose.OCR για Java](/ocr/english/java/ocr-operations/)
-- [OCR Αναγνώριση Εγγράφων PDF σε Aspose.OCR για Java](/ocr/english/java/ocr-operations/recognize-pdf/)
+- [Αναγνώριση Κειμένου PDF – Λειτουργίες OCR με Aspose.OCR για Java](/ocr/el/java/ocr-operations/)
+- [OCR Αναγνώριση Εγγράφων PDF σε Aspose.OCR για Java](/ocr/el/java/ocr-operations/recognize-pdf/)
 - [Reconocimiento OCR de documentos PDF en Aspose.OCR para Java](/ocr/spanish/java/ocr-operations/recognize-pdf/)

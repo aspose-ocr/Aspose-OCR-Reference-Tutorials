@@ -214,7 +214,7 @@ Aspose OCR, görüntü akışlarıyla çalışır; bu nedenle önce her PDF sayf
 
 ## Görsel Özet
 
-![Java OCR motoru için GPU'yu nasıl etkinleştireceğiniz](/images/gpu-ocr.png "GPU hızlandırmalı OCR hattını gösteren diyagram")
+
 
 *Diyagram, görüntü yüklemeden → GPU‑destekli OCR → metin çıkarımına kadar olan akışı gösterir.*
 

@@ -250,6 +250,6 @@ if (engine == null)
 
 ## บทแนะนำที่เกี่ยวข้อง
 
-- [วิธีการดึงข้อมูล OCR – การตั้งค่า OCR](/ocr/english/net/ocr-configuration/)
-- [วิธีรับผลลัพธ์ OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [วิธี OCR PDF ใน .NET ด้วย Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [วิธีการดึงข้อมูล OCR – การตั้งค่า OCR](/ocr/th/net/ocr-configuration/)
+- [วิธีรับผลลัพธ์ OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/th/net/text-recognition/get-recognition-result/)
+- [วิธี OCR PDF ใน .NET ด้วย Aspose.OCR](/ocr/th/net/text-recognition/recognize-pdf/)

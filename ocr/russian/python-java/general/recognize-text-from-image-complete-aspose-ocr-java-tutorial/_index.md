@@ -40,7 +40,7 @@ url: /ru/python-java/general/recognize-text-from-image-complete-aspose-ocr-java-
 
 ---
 
-![распознавание текста с изображения с помощью Aspose OCR](image.png)
+
 
 *Alt text: распознавание текста с изображения с помощью Aspose OCR*
 

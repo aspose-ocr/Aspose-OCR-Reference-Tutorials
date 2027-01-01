@@ -216,4 +216,4 @@ Acabamos de crear un **ocr preprocessing pipeline** en C# que **auto deskews ima
 
 ---
 
-![Diagrama de un ocr preprocessing pipeline que muestra los pasos: load image → smart deskew → noise reduction → OCR → output text](ocr-preprocessing-pipeline.png "diagrama del pipeline de preprocesamiento OCR")
+

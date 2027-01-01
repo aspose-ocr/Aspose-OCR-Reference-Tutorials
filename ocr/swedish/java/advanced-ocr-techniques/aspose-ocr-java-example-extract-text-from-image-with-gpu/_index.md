@@ -213,6 +213,6 @@ Har du frågor eller behöver hjälp med att justera minnesinställningarna för
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man ställer in licens och verifierar Aspose.OCR‑licens i Java](/ocr/english/java/ocr-basics/set-license/)
-- [Extrahera text från bild Java med Aspose.OCR Detect Areas‑läge](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Konvertera bild till text i Java med Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Hur man ställer in licens och verifierar Aspose.OCR‑licens i Java](/ocr/sv/java/ocr-basics/set-license/)
+- [Extrahera text från bild Java med Aspose.OCR Detect Areas‑läge](/ocr/sv/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Konvertera bild till text i Java med Aspose.OCR BufferedImage](/ocr/sv/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

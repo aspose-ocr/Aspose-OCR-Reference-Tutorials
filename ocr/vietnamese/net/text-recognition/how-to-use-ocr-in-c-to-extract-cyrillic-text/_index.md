@@ -172,6 +172,6 @@ Bây giờ bạn đã biết **cách sử dụng OCR** trong C# để **trích x
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách sử dụng AspOCR: Tiền xử lý bộ lọc OCR cho hình ảnh cho .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Cách trích xuất văn bản OCR trong C# – Hướng dẫn từng bước hoàn chỉnh](/ocr/english/net/text-recognition/how-to-extract-ocr-text-in-c-complete-step-by-step-guide/)
-- [Cách sử dụng Aspose OCR để nhận kết quả JSON trong nhận dạng hình ảnh](/ocr/english/net/text-recognition/get-result-as-json/)
+- [Cách sử dụng AspOCR: Tiền xử lý bộ lọc OCR cho hình ảnh cho .NET](/ocr/vi/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Cách trích xuất văn bản OCR trong C# – Hướng dẫn từng bước hoàn chỉnh](/ocr/vi/net/text-recognition/how-to-extract-ocr-text-in-c-complete-step-by-step-guide/)
+- [Cách sử dụng Aspose OCR để nhận kết quả JSON trong nhận dạng hình ảnh](/ocr/vi/net/text-recognition/get-result-as-json/)

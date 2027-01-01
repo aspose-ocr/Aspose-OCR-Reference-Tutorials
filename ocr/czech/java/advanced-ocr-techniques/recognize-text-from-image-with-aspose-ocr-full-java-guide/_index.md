@@ -212,7 +212,7 @@ Dále můžete zkusit:
 
 Vyzkoušejte kroky, experimentujte s konfiguračními možnostmi a rychle uvidíte, kolik času ušetříte oproti budování OCR pipeline od nuly. Šťastné programování!
 
-![Diagram showing OCR workflow to extract text from image](/images/ocr-workflow.png "recognize text from image workflow")
+
 
 ---
 

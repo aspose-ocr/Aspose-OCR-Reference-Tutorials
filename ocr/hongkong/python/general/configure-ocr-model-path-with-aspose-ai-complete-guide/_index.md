@@ -190,6 +190,6 @@ ai.free_resources()
 
 以下教學涵蓋與本指南緊密相關的主題，建立在此處示範的技巧之上。每個資源皆提供完整可運作的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何使用 Aspose.OCR 進行語言 OCR 影像文字辨識](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [使用 Aspose.OCR 從影像提取文字 – 限定字元](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
-- [如何使用 Aspose.OCR for Java 從 URL 提取影像文字](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [如何使用 Aspose.OCR 進行語言 OCR 影像文字辨識](/ocr/zh-hant/java/ocr-operations/perform-ocr-language-selection/)
+- [使用 Aspose.OCR 從影像提取文字 – 限定字元](/ocr/zh-hant/java/advanced-ocr-techniques/specify-allowed-characters/)
+- [如何使用 Aspose.OCR for Java 從 URL 提取影像文字](/ocr/zh-hant/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

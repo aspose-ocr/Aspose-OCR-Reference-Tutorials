@@ -216,12 +216,12 @@ Készen állsz a következő kihívásra? Próbáld meg az OCR eredményt CSV-be
 
 Boldog kódolást, és nyugodtan oszd meg kérdéseidet vagy sikertörténeteidet a megjegyzésekben! 
 
-![how to ocr table example](ocr-table-diagram.png "how to ocr table example")
+
 
 ## Mit érdemes legközelebb megtanulni?
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan ismerjünk fel oldal téglalapokat OCR szövegfelismeréshez az Aspose.OCR-ban](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-- [Szöveg kinyerése képből Java-val az Aspose.OCR Detect Areas mód használatával](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [szöveg kép felismerése Aspose OCR-rel – Teljes Java OCR útmutató](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Hogyan ismerjünk fel oldal téglalapokat OCR szövegfelismeréshez az Aspose.OCR-ban](/ocr/hu/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [Szöveg kinyerése képből Java-val az Aspose.OCR Detect Areas mód használatával](/ocr/hu/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [szöveg kép felismerése Aspose OCR-rel – Teljes Java OCR útmutató](/ocr/hu/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

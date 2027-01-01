@@ -104,7 +104,7 @@ Görüntü Fransızca bölümler içeriyorsa, tespit edilen dil olarak `FRENCH` 
 
 ## Görsel Örneği (SEO için Alt Metin)
 
-![how to detect language in mixed language OCR image](mixed_lang_invoice.png)
+
 
 *Yukarıdaki ekran görüntüsü, hem İngilizce hem de Fransızca metin içeren örnek bir faturayı gösterir; OCR motorunun **dili algılayabildiğini** ve içeriği tek bir geçişte çıkarabildiğini ortaya koyar.*
 

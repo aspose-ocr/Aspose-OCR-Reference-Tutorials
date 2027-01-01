@@ -228,12 +228,12 @@ Bir sonraki adımlar şunları içerebilir:
 
 Hâlâ işbirliği yapmayan zor bir görüntünüz mü var? Aşağıya yorum bırakın, birlikte sorunu çözelim. İyi kodlamalar!
 
-![el yazısı tanıma örneği](/images/recognize-handwritten-text.png "OCR motorunun el yazısını tanıdığını gösteren ekran görüntüsü")
+
 
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Görüntüden Metin Çıkarma – Aspose.OCR ile Satır Tanıma](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-- [Aspose.OCR kullanarak dil seçimiyle C# görüntü metni çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [OCR'da Dikdörtgen Hazırlayarak Görüntüden Metin Çıkarma](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Görüntüden Metin Çıkarma – Aspose.OCR ile Satır Tanıma](/ocr/tr/net/image-and-drawing-recognition/recognize-line/)
+- [Aspose.OCR kullanarak dil seçimiyle C# görüntü metni çıkarma](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [OCR'da Dikdörtgen Hazırlayarak Görüntüden Metin Çıkarma](/ocr/tr/net/ocr-optimization/prepare-rectangles/)

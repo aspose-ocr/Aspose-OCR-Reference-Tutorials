@@ -75,7 +75,7 @@ Aspose OCR podporuje **více než 50 vstupních formátů** (včetně PDF, TIFF,
 
 Pokud je máte, pojďme se ponořit.
 
-![Diagram zobrazující OCR pipeline – jak použít OCR v Javě s paralelním zpracováním](how-to-use-ocr-pipeline.png)
+
 
 *Alt text obrázku: příklad diagramu použití OCR*
 

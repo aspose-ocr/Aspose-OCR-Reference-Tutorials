@@ -228,4 +228,4 @@ Kodu çalıştırın, örnek görüntüleri kendi dosyalarınızla değiştirin 
 
 Kodlamaktan keyif alın ve metin‑çıkarma maceralarınız hatasız olsun! 
 
-![OCR nasıl yapılır örneği](/images/ocr-demo.png "OCR nasıl yapılır örneği")
+

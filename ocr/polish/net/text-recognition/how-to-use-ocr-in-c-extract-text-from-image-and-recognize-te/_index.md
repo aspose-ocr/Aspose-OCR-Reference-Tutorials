@@ -47,7 +47,7 @@ To dlatego ten przewodnik pokazuje krok po kroku, jak **wyodrębnić tekst z obr
 
 ---
 
-![Diagram pokazujący proces OCR na zdjęciu](path/to/ocr-diagram.png "Diagram pokazujący proces OCR na zdjęciu")
+
 
 ## Jak używać OCR: konfiguracja silnika
 

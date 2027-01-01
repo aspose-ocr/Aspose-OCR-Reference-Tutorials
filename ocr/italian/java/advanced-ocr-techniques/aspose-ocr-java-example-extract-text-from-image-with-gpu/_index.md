@@ -198,6 +198,6 @@ Hai domande o hai bisogno di aiuto per regolare le impostazioni di memoria per i
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come impostare la licenza e verificare la licenza Aspose.OCR in Java](/ocr/english/java/ocr-basics/set-license/)
-- [Estrarre testo da immagine Java con modalità Rileva Aree di Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Convertire immagine in testo in Java usando Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Come impostare la licenza e verificare la licenza Aspose.OCR in Java](/ocr/it/java/ocr-basics/set-license/)
+- [Estrarre testo da immagine Java con modalità Rileva Aree di Aspose.OCR](/ocr/it/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Convertire immagine in testo in Java usando Aspose.OCR BufferedImage](/ocr/it/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

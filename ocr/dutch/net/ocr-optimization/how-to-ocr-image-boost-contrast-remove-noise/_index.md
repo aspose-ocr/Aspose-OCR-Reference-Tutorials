@@ -38,7 +38,7 @@ In deze tutorial lopen we stap voor stap door een volledige end‑to‑end oplos
 
 Dat is alles. Als je dit hebt, kunnen we direct naar de code gaan.
 
-![how to ocr image example](/images/ocr-demo.png){alt="voorbeeld van hoe een afbeelding OCR'en"}
+
 
 ## Stap 1: Initialiseer de OCR‑engine – hoe een afbeelding OCR'en correct
 

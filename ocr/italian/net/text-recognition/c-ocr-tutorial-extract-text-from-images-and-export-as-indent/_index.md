@@ -237,4 +237,4 @@ Buona programmazione, e che le tue pipeline OCR siano sempre accurate!
 
 ---  
 
-![diagramma tutorial c# ocr](image.png "Diagramma che illustra il flusso OCR")
+

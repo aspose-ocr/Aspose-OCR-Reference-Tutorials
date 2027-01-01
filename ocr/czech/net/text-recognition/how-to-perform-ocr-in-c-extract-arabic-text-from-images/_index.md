@@ -225,4 +225,4 @@ Vyzkoušejte to — změňte cestu k obrázku, přepněte jazyk na urdštinu
 
 Neváhejte zanechat komentář, pokud narazíte na problémy, nebo podělit se, jak jste tento vzor přizpůsobili ve svých projektech. Šťastné kódování!  
 
-![jak provést OCR příklad](images/ocr_flow.png "jak provést OCR příklad")
+

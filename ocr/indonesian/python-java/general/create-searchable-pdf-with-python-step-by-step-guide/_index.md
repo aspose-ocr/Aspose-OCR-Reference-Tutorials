@@ -223,10 +223,10 @@ Langkah selanjutnya? Coba sambungkan skrip ini dengan file‑watcher sehingga se
 
 Ada pertanyaan lebih lanjut tentang **how to run OCR** di bahasa atau kerangka kerja lain? Tinggalkan komentar di bawah, dan selamat coding! 
 
-![Diagram showing the flow from scanned image → OCR engine → searchable PDF (create searchable pdf)](searchable-pdf-flow.png "Create searchable pdf flow diagram")
+
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-- [Cara OCR PDF di .NET dengan Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Konversi Gambar ke PDF C# – Simpan Hasil OCR Multi‑halaman](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Cara OCR PDF di .NET dengan Aspose.OCR](/ocr/id/net/text-recognition/recognize-pdf/)
+- [Konversi Gambar ke PDF C# – Simpan Hasil OCR Multi‑halaman](/ocr/id/net/ocr-optimization/save-multipage-result-as-document/)
+- [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/id/java/ocr-operations/perform-ocr-language-selection/)

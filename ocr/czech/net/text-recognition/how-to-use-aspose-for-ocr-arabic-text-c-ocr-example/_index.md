@@ -205,7 +205,7 @@ Aspose OCR může pracovat s bitmapou extrahovanou z PDF. Nejprve stránku přev
 
 ## Vizuální pomůcka
 
-![how to use aspose OCR example](/images/aspose-ocr-arabic.png "how to use aspose OCR example – C# code screenshot")
+
 
 Snímek obrazovky výše ukazuje výstup v konzoli po spuštění kompletního příkladu.
 

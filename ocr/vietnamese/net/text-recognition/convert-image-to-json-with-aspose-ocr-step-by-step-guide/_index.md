@@ -45,7 +45,7 @@ Chỉ vậy—không có dịch vụ bổ sung, không có khóa API bên ngoài
 
 ## Chuyển đổi hình ảnh sang JSON với Aspose OCR
 
-![convert image to json example](image.png "convert image to json example")
+
 
 Dưới đây là một **complete, self‑contained program** thực hiện mọi thứ từ việc tạo engine đến ghi tệp. Mỗi khối được chú thích để bạn có thể thấy *tại sao* chúng ta làm như vậy.
 

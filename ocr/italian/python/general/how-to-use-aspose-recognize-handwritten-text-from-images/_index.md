@@ -177,4 +177,4 @@ Pronto per la prossima sfida? Prova a inserire l’output OCR in un database ric
 
 ---
 
-![esempio di come usare aspose OCR](/images/aspose-ocr-handwriting.png "come usare aspose OCR per leggere appunti scritti a mano")
+

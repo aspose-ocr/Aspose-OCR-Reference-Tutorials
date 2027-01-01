@@ -192,7 +192,7 @@ Hello World!
         ImageIO.write(processed, "png", new File("processed.png"));
 ```
 
-![OCR için görüntü ön işleme örneği](/images/ocr-preprocess-example.png "OCR için görüntü ön işleme – kontrast artırmadan önce ve sonra")
+
 [OCR için görüntü ön işleme örneği](/images/ocr-preprocess-example.png "OCR için görüntü ön işleme – kontrast artırmadan önce ve sonra")
 
 *Yukarıdaki görüntü, kontrast artırma ve gürültü giderme işlemlerinin bulanık bir taramayı temiz, OCR‑hazır bir resme nasıl dönüştürdüğünü gösterir.*

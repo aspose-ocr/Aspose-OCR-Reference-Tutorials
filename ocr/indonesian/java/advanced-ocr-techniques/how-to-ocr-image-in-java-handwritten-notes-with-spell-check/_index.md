@@ -314,7 +314,7 @@ Ada pertanyaan tentang kasus tepi tertentu, atau ingin berbagi bagaimana Anda me
 
 ---
 
-![how to OCR image example](/images/ocr-handwritten-example.png "how to OCR image of handwritten notes")
+
 
 **Terakhir Diperbarui:** 2026-09-28  
 **Diuji Dengan:** Aspose OCR for Java 24.11  

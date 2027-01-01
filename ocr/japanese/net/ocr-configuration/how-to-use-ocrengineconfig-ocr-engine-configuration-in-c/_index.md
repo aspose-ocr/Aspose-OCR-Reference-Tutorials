@@ -215,6 +215,6 @@ OCR エンジンが提供する詳細ログ機能（ある場合）を有効に�
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれているので、API の追加機能をマスターしたり、別の実装アプローチを探求したりする際に役立ちます。
 
-- [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [How to Extract OCR – OCR Configuration](/ocr/ja/net/ocr-configuration/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/ja/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/ja/net/ocr-settings/set-threshold-value/)

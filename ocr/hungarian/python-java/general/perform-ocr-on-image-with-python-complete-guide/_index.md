@@ -209,11 +209,11 @@ Mindezek az ötletek természetesen ugyanazokat az alapfunkciókat érintik, ame
 
 Futtasd a szkriptet, állítsd be a küszöböket, és nézd, ahogy a dokumentumaid percek alatt kereshetővé válnak. Van kérdésed vagy egy nehéz űrlap, amely nem akar együttműködni? Hagyj egy megjegyzést alább, és együtt megoldjuk a problémát. Boldog kódolást! 
 
-![Perform OCR on image example](example.png "Perform OCR on image")
+
 
 ## Mi legyen a következő tanulnivalód?
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan használjuk az AspOCR‑t: Kép előfeldolgozása OCR szűrőkkel .NET‑hez](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Hogyan használjuk az AspOCR‑t: Kép előfeldolgozása OCR szűrőkkel .NET‑hez](/ocr/hu/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)

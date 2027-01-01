@@ -37,7 +37,7 @@ Trong hướng dẫn này, chúng ta sẽ đi qua việc tải một hình ảnh
 
 **Yêu cầu trước:** Java 11+ (hoặc bất kỳ JDK nào mới), một thư viện OCR cung cấp `OcrEngine` (ví dụ, Tesseract‑Java hoặc SDK thương mại), và một tệp TIFF bạn muốn quét. Không cần công cụ bên ngoài nào khác.
 
-![cách chạy OCR trên hình ảnh TIFF độ phân giải cao](ocr-highres.png)
+
 
 *Văn bản thay thế hình ảnh: cách chạy OCR trên hình ảnh TIFF độ phân giải cao*
 

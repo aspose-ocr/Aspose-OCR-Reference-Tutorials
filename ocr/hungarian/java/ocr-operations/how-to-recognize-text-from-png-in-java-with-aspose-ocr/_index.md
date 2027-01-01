@@ -189,6 +189,6 @@ Ezek a kiterjesztések az ebben az útmutatóban bemutatott alapelveken épülne
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Java OCR Example – Load Image and Recognize Text with Aspose](/ocr/english/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/)
-- [Batch Image OCR in Java – Extract Text from PNG Files Fast](/ocr/english/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-- [Extract text from image java using Aspose OCR – guide](/ocr/english/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)
+- [Java OCR Example – Load Image and Recognize Text with Aspose](/ocr/hu/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/)
+- [Batch Image OCR in Java – Extract Text from PNG Files Fast](/ocr/hu/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
+- [Extract text from image java using Aspose OCR – guide](/ocr/hu/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)

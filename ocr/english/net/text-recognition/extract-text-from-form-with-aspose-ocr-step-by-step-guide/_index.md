@@ -60,7 +60,7 @@ Before we dive into code, let’s make sure the environment is ready. The steps 
 
 That’s it. The rest of the tutorial assumes those three steps are done.
 
-![extract text from form example](form-region.png "extract text from form example")
+
 
 *Image alt text: extract text from form example showing a highlighted region on a scanned document.*
 

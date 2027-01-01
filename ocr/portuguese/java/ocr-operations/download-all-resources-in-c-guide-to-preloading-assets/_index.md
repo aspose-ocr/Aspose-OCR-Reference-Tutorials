@@ -221,6 +221,6 @@ Sinta‑se à vontade para experimentar o código, adaptá‑lo ao seu próprio 
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como Extrair OCR – Configuração de OCR](/ocr/english/net/ocr-configuration/)
-- [Como Definir a Contagem de Threads para Melhorar a Precisão do OCR no .NET](/ocr/english/net/ocr-settings/set-threads-count/)
-- [Como Processar em Lote Imagens OCR com List no Aspose.OCR para .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
+- [Como Extrair OCR – Configuração de OCR](/ocr/pt/net/ocr-configuration/)
+- [Como Definir a Contagem de Threads para Melhorar a Precisão do OCR no .NET](/ocr/pt/net/ocr-settings/set-threads-count/)
+- [Como Processar em Lote Imagens OCR com List no Aspose.OCR para .NET](/ocr/pt/net/ocr-configuration/ocr-operation-with-list/)

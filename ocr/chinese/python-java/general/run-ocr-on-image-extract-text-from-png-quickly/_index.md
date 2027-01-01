@@ -143,7 +143,7 @@ if __name__ == "__main__":
 
 如果取消注释 PDF 部分，还会生成 `article_searchable.pdf`，你可以在任意 PDF 阅读器中打开，并使用 **Ctrl + F** 搜索框即时定位单词。
 
-![在图像上运行 OCR 示例输出](example.png "在图像上运行 OCR – hOCR 与 PDF 结果")
+
 
 ## 使用 OcrEngine 从 PNG 提取文本
 

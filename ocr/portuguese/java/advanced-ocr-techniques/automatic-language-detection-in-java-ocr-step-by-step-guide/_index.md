@@ -90,7 +90,7 @@ Aspose OCR suporta **70+ languages** e pode mudar automaticamente entre eles q
 
 > **Dica profissional:** Se você não tem uma imagem de teste, crie um PNG que contenha uma curta frase em English ao lado de sua tradução em Russian. O motor OCR se importa apenas com os dados de pixel, não com a origem da imagem.
 
-![Detecção automática de idioma em um PNG de idioma misto](/images/mixed-eng-rus.png "exemplo de detecção automática de idioma")
+
 
 ## Como adicionar a java ocr maven dependency?
 A dependência Maven é um pequeno trecho XML que informa ao Maven qual biblioteca baixar.  

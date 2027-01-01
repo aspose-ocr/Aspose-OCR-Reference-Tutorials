@@ -225,6 +225,6 @@ A: 先將每頁轉成影像（使用 `pdf2image` 或類似套件），再對每�
 
 以下教學與本篇內容密切相關，能進一步深化你所學的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並探索在專案中使用的不同實作方式。
 
-- [使用 Aspose OCR 從影像擷取文字 – 步驟教學](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [透過 OCR 準備矩形以擷取影像文字](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [使用 AspOCR：.NET 影像前處理 OCR 濾鏡](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [使用 Aspose OCR 從影像擷取文字 – 步驟教學](/ocr/zh-hant/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [透過 OCR 準備矩形以擷取影像文字](/ocr/zh-hant/net/ocr-optimization/prepare-rectangles/)
+- [使用 AspOCR：.NET 影像前處理 OCR 濾鏡](/ocr/zh-hant/net/ocr-optimization/preprocessing-filters-for-image/)

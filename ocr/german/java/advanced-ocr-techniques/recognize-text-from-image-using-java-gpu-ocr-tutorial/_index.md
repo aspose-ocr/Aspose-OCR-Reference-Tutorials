@@ -259,6 +259,6 @@ A: Aspose OCR gibt eine Genauigkeit von >95 % bei sauberen 300 DPI‑Scans a
 
 ## Was sollten Sie als Nächstes lernen?
 
-- [Texte aus Bildern extrahieren – OCR‑Grundlagen mit Aspose.OCR für Java](/ocr/english/java/ocr-basics/)
-- [Texte aus Bild (Java) mit Aspose.OCR Detect Areas‑Modus extrahieren](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Wie man Bildtext mit Sprache mittels Aspose.OCR OCR‑verarbeitet](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Texte aus Bildern extrahieren – OCR‑Grundlagen mit Aspose.OCR für Java](/ocr/de/java/ocr-basics/)
+- [Texte aus Bild (Java) mit Aspose.OCR Detect Areas‑Modus extrahieren](/ocr/de/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Wie man Bildtext mit Sprache mittels Aspose.OCR OCR‑verarbeitet](/ocr/de/java/ocr-operations/perform-ocr-language-selection/)

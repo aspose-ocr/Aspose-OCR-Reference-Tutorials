@@ -84,7 +84,7 @@ In the beginning God created the heavens and the earth.
 
 这就是你的第一次成功 **从 DJVU 提取文本** 操作。
 
-![如何使用 OCR 示例](/images/ocr-demo.png "显示在 C# 控制台应用中使用 OCR 的截图")
+
 
 *替代文字：“如何使用 OCR” 控制台输出截图。*
 

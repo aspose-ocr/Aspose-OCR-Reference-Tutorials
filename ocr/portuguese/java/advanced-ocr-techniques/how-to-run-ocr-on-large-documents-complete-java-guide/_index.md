@@ -148,7 +148,7 @@ Page 2: Additional text recognized on the second page.
 
 A saída no console demonstra que o pipeline funciona de ponta a ponta para **executar OCR** em um documento escaneado grande.  
 
-![como executar OCR em uma imagem TIFF digitalizada](/images/ocr-java-example.png "Ilustração de como executar OCR em uma imagem TIFF digitalizada")  
+  
 
 [como executar OCR em uma imagem TIFF digitalizada](/images/ocr-java-example.png "Ilustração de como executar OCR em uma imagem TIFF digitalizada")  
 

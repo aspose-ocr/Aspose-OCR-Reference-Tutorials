@@ -227,4 +227,4 @@ class GpuDemo
 
 如有任何問題，歡迎留言討論，祝開發順利！
 
-![顯示如何為 OCR 處理設定 GPU 裝置的圖示](set-gpu-device.png "設定 GPU 裝置")
+

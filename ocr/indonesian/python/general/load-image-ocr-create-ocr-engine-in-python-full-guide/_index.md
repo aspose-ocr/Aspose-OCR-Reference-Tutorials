@@ -225,7 +225,7 @@ Jika gambar tidak ada, skrip melaporkan masalah dengan elegan alih-alih crash—
 
 ## Gambaran Visual
 
-![Diagram OCR gambar yang menunjukkan pembuatan mesin, penanganan kesalahan, dan ekstraksi teks](load_image_ocr_diagram.png "Alur kerja OCR gambar")
+
 
 *Alt text: diagram OCR gambar yang menggambarkan langkah‑langkah untuk membuat mesin OCR, memuat gambar, menangani kesalahan, dan mengekstrak teks.*
 

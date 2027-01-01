@@ -128,7 +128,7 @@ Son olarak sonucu konsola yazdırın. Gerçek bir uygulamada bunu bir veritaban�
 
 İşte tüm süreç—**görüntüden metin çıkarma**, **görüntüyü metne dönüştürme**, **fiş görüntüsünü okuma**, **rusça metni tanıma** ve **dosyadan metin tanıma**—tek bir konsol uygulamasında bir araya getirildi.
 
-![görüntüden metin çıkarma örneği](/images/ocr-receipt-example.png "Aspose OCR kullanarak görüntüden metin çıkarma örneği")
+
 
 ---
 

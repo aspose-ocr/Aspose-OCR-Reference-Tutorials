@@ -268,6 +268,6 @@ class GpuDemo
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并探索在项目中的其他实现方式。
 
-- [使用 Aspose.OCR .NET 提取图像文字](/ocr/english/net/image-and-drawing-recognition/)
-- [使用 Aspose.OCR for .NET 进行 OCR 优化](/ocr/english/net/ocr-optimization/)
-- [使用 Aspose.OCR 在 C# 中进行语言选择的图像文字提取](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [使用 Aspose.OCR .NET 提取图像文字](/ocr/zh/net/image-and-drawing-recognition/)
+- [使用 Aspose.OCR for .NET 进行 OCR 优化](/ocr/zh/net/ocr-optimization/)
+- [使用 Aspose.OCR 在 C# 中进行语言选择的图像文字提取](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)

@@ -144,7 +144,7 @@ Ha a kimenet értelmezhetetlennek tűnik, ellenőrizd, hogy az egyedi szótár �
 
 ## Vizuális áttekintés
 
-![how to run OCR diagram](ocr-workflow.png){alt="how to run OCR diagram"}
+
 
 A fenti diagram illusztrálja a folyamatot a kép betöltésétől a tiszta szöveg eléréséig, kiemelve, hol lehet egyedi szótárakat és karakterkészleteket beilleszteni.
 

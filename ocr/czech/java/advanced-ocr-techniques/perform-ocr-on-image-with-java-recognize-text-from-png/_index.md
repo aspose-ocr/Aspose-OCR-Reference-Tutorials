@@ -218,7 +218,7 @@ Měli byste vidět vytištěný **opravený text**, což potvrzuje, že jste ús
 
 ## Vizualizace
 
-![Perform OCR on image example](/images/ocr-example.png){alt="provedení OCR na obrázku – před a po korekci pravopisu"}
+
 
 Snímek obrazovky ukazuje špinavý PNG vlevo a čistý, opravený výstup vpravo.
 

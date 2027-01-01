@@ -201,7 +201,7 @@ Nu kan vilken klient som helst POSTa en PDF och få tillbaka en array av HTML‑
 
 ## Visuell översikt
 
-![ocr multi page pdf konverteringsflödesdiagram](/images/ocr-multi-page-pdf-flow.png "ocr multi page pdf konverteringsflöde")
+
 
 *Diagrammet visar: Läs PDF → Sätt HTML‑utdata → Recognize → Spara HTML per sida.*
 

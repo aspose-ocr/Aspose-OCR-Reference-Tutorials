@@ -37,7 +37,7 @@ Vi går igenom allt du behöver: från att välja rätt GPU‑enhet, till att ko
 
 > **Förutsättningar** – .NET 6+ (eller .NET Core 3.1+), Visual Studio 2022 (eller någon IDE), ett NVIDIA‑GPU med CUDA‑stöd, och en Aspose.OCR för .NET‑licens. Om du ännu inte har en licens kan du begära en gratis tillfällig nyckel från Aspose.
 
-![ta bort bakgrund ocr exempel](remove-background-ocr.png "ta bort bakgrund ocr"){: .align-center alt="ta bort bakgrund ocr"}
+
 
 ## Steg 1: Ta bort bakgrund OCR – Initiera GPU‑motorn
 

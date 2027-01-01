@@ -114,7 +114,7 @@ class DeskewExample
 ```
 
 > **Exemple d'image**  
-> ![exemple de redressement d'image](/images/deskew-example.png "exemple de redressement d'image")
+> 
 
 ### Pourquoi appliquer d'abord un filtre de redressement ?
 
@@ -275,6 +275,6 @@ Essayez-le sur votre propre jeu de documents, ajustez les paramètres des filtre
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment utiliser AspOCR : filtres de prétraitement d'image OCR pour .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Comment OCR une image – Effectuer l'OCR sur une image dans la reconnaissance d'images OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [Comment définir la valeur de seuil dans la reconnaissance d'images OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Comment utiliser AspOCR : filtres de prétraitement d'image OCR pour .NET](/ocr/fr/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Comment OCR une image – Effectuer l'OCR sur une image dans la reconnaissance d'images OCR](/ocr/fr/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Comment définir la valeur de seuil dans la reconnaissance d'images OCR](/ocr/fr/net/ocr-settings/set-threshold-value/)

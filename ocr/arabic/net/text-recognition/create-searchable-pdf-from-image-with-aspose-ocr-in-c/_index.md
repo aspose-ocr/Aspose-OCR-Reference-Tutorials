@@ -167,7 +167,7 @@ namespace SearchablePdfDemo
 
 احفظ، ابنِ، وشغّله (`dotnet run`). إذا تم إعداد كل شيء بشكل صحيح، سترى رسالة ✅ وملف PDF قابل للبحث جديد في `YOUR_DIRECTORY`.
 
-![مثال على إنشاء PDF قابل للبحث](/images/searchable-pdf.png "إنشاء PDF قابل للبحث من صورة باستخدام Aspose OCR")
+
 
 ## الأسئلة المتكررة
 

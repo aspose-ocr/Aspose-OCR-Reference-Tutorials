@@ -279,5 +279,5 @@ Har du ett eget knep du vill dela? Kommentera gärna, fork
 
 De följande handledningarna täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/sv/net/ocr-optimization/save-multipage-result-as-document/)
+- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/sv/net/image-and-drawing-recognition/perform-ocr-on-image/)

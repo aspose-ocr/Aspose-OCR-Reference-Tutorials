@@ -216,7 +216,7 @@ foreach (var file in Directory.GetFiles(@"images", "*.jpg"))
 
 ## ภาพรวมเชิงภาพ
 
-![ตัวอย่างการทำ OCR ใน C#](ocr-example.png "ตัวอย่างการทำ OCR ใน C#")
+
 
 *ภาพหน้าจอแสดงผลลัพธ์คอนโซลเต็มหลังจากรันโค้ดตัวอย่าง*
 

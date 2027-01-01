@@ -72,7 +72,7 @@ url: /ja/java/ocr-basics/extract-text-from-image-in-java-get-text-from-ocr/
 
 ---
 
-![Java OCRエンジンを使用した画像からテキスト抽出プロセスのフローダイアグラム](/images/extract-text-from-image-java.png)
+
 
 *Alt text: Javaでの画像からテキスト抽出プロセスのフローダイアグラム*
 
@@ -285,6 +285,6 @@ Java を使用して **extract text from image** するために必要なすべ�
 
 ## 関連チュートリアル
 
-- [Aspose OCR を使用したテキスト画像認識 – 完全な Java OCR チュートリアル](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Aspose.OCR を使用した言語別画像テキスト OCR の方法](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Aspose.OCR BufferedImage を使用した Java での画像からテキストへの変換](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Aspose OCR を使用したテキスト画像認識 – 完全な Java OCR チュートリアル](/ocr/ja/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Aspose.OCR を使用した言語別画像テキスト OCR の方法](/ocr/ja/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose.OCR BufferedImage を使用した Java での画像からテキストへの変換](/ocr/ja/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

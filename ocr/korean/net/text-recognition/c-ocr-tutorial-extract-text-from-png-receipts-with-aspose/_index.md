@@ -69,7 +69,7 @@ url: /ko/net/text-recognition/c-ocr-tutorial-extract-text-from-png-receipts-with
 
 준비가 되었다면, 시작해봅시다.
 
-![c# OCR tutorial screenshot](ocr-demo.png "c# OCR tutorial result showing JSON output")
+
 
 ## c# OCR 튜토리얼 – Aspose OCR 엔진 설정
 
@@ -206,6 +206,6 @@ Console.WriteLine(jsonResult);
 
 ## 관련 튜토리얼
 
-- [Aspose.OCR를 사용한 언어 선택 C# 이미지 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [이미지에서 텍스트 추출 – .NET용 Aspose.OCR OCR 최적화](/ocr/english/net/ocr-optimization/)
-- [OCR 사용 방법 - 텍스트 영역 감지 없이 이미지 인식](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
+- [Aspose.OCR를 사용한 언어 선택 C# 이미지 텍스트 추출](/ocr/ko/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [이미지에서 텍스트 추출 – .NET용 Aspose.OCR OCR 최적화](/ocr/ko/net/ocr-optimization/)
+- [OCR 사용 방법 - 텍스트 영역 감지 없이 이미지 인식](/ocr/ko/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)

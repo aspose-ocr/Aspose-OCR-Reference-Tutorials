@@ -71,7 +71,7 @@ No prior experience with Aspose is required; just a basic Java setup and an imag
 
 If you prefer a quick start, just download the JAR from the Aspose website and add it to your classpath.
 
-![Diagram showing OCR workflow that recognize text from image and extracts technical content](ocr-workflow.png){alt="recognize text from image workflow diagram"}
+
 
 ## Step 1: initialize the aspose OCR engine
 

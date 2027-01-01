@@ -190,4 +190,4 @@ namespace AsposeOcrDemo
 
 ---  
 
-![مثال تحسين OCR](/images/aspose-ocr-example.png "تحسين OCR – قبل وبعد تطبيق الفلتر")
+

@@ -61,7 +61,7 @@ Antes de mergulharmos no código, vamos garantir que o ambiente esteja pronto. A
 
 É isso. O resto do tutorial assume que essas três etapas foram concluídas.
 
-![exemplo de extração de texto de formulário](form-region.png "exemplo de extração de texto de formulário")
+
 
 *Texto alternativo da imagem: exemplo de extração de texto de formulário mostrando uma região destacada em um documento escaneado.*
 

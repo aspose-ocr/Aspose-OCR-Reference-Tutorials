@@ -291,6 +291,6 @@ Heb je vragen over een specifiek scenario—bijvoorbeeld OCR op handgeschreven n
 
 ## Wat moet je hierna leren?
 
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/nl/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/nl/java/ocr-operations/perform-ocr-language-selection/)
+- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/nl/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

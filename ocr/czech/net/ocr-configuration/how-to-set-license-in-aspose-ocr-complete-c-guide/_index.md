@@ -37,7 +37,7 @@ Už jste někdy zkusili spustit úlohu OCR a místo toho se zobrazil banner „E
 
 Žádné další knihovny třetích stran nejsou potřeba; vše je součástí balíčku Aspose.  
 
-![How to set license illustration](image.png "How to set license")  
+  
 
 ## Krok 1: Nainstalujte NuGet balíček Aspose.OCR  
 

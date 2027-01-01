@@ -199,7 +199,7 @@ class SpellCheckDemo
 
 ## 시각적 개요 (이미지 Alt 텍스트)
 
-![이미지에서 OCR 수행, 이미지에서 텍스트 추출, 그리고 맞춤법 오류 감지 및 맞춤법 제안 흐름을 보여주는 다이어그램](perform-ocr-on-image-flow.png)
+
 
 *위 다이어그램은 이미지 → OCR 엔진 → 원시 텍스트 → 맞춤법 검사기 → 제안이라는 엔드‑투‑엔드 파이프라인을 보여줍니다.*
 
@@ -225,6 +225,6 @@ class SpellCheckDemo
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.OCR을 사용한 언어 선택이 가능한 이미지 텍스트 추출 C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose.OCR .NET을 사용한 이미지에서 텍스트 추출](/ocr/english/net/image-and-drawing-recognition/)
-- [Aspose.OCR for .NET을 사용한 이미지 텍스트 추출 – OCR 최적화](/ocr/english/net/ocr-optimization/)
+- [Aspose.OCR을 사용한 언어 선택이 가능한 이미지 텍스트 추출 C#](/ocr/ko/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose.OCR .NET을 사용한 이미지에서 텍스트 추출](/ocr/ko/net/image-and-drawing-recognition/)
+- [Aspose.OCR for .NET을 사용한 이미지 텍스트 추출 – OCR 최적화](/ocr/ko/net/ocr-optimization/)

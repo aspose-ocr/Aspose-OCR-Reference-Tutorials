@@ -40,7 +40,7 @@ Przejdziemy przez każdy krok — od wczytania obrazu, po uruchomienie **ocr ima
 
 Wskazówka: Obie biblioteki Aspose wymagają licencji do użytku produkcyjnego, ale są dostarczane z 30‑dniową darmową wersją próbną, idealną do nauki.
 
-![convert image to epub workflow diagram](image.png "convert image to epub workflow diagram")
+
 
 ## Krok 1 – Konwertowanie obrazu do ePub: wczytanie i OCR JPG
 

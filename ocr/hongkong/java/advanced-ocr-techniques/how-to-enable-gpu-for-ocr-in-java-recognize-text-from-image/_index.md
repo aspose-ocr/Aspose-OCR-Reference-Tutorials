@@ -90,7 +90,7 @@ url: /zh-hant/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-rec
 
 > **Pro tip:** 在同時具備整合式與獨立顯示卡的筆記型電腦上，請透過驅動程式控制面板強制 JVM 使用獨立 GPU；否則函式庫會默默回退至 CPU。
 
-![how to enable gpu example](image.png "how to enable gpu example")
+
 [how to enable gpu example](image.png "how to enable gpu example")
 
 *Alt text: 顯示 Java 程式碼片段的如何啟用 GPU 範例。*

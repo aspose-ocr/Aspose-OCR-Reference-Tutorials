@@ -174,6 +174,6 @@ Heb je vragen of loop je tegen een probleem aan? Laat een reactie achter, en vee
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Afbeelding naar tekst converteren in Java met Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [Tekst uit afbeelding extraheren in Java met Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Hoe OCR‑tekst van afbeelding met taal te gebruiken met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Afbeelding naar tekst converteren in Java met Aspose.OCR BufferedImage](/ocr/nl/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Tekst uit afbeelding extraheren in Java met Aspose.OCR Detect Areas Mode](/ocr/nl/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Hoe OCR‑tekst van afbeelding met taal te gebruiken met Aspose.OCR](/ocr/nl/java/ocr-operations/perform-ocr-language-selection/)

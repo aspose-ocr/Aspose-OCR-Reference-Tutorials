@@ -74,7 +74,7 @@ Trong hướng dẫn này, chúng tôi sẽ đi qua một ví dụ đã sẵn s�
 
 Không có dịch vụ bên ngoài, không có phép màu ẩn — chỉ có mã Python thuần túy mà bạn có thể đặt vào file `.py` và chạy.
 
-![Diagram of recognize text from png workflow](workflow.png){alt="sơ đồ quy trình nhận dạng văn bản từ png"}
+
 
 ## Yêu cầu trước
 
@@ -304,6 +304,6 @@ Chúng ta vừa đi qua một quy trình hoàn chỉnh, sẵn sàng sản xuất
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong bài viết này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/vi/net/ocr-configuration/ocr-operation-with-list/)
+- [Extract Text from Images Using OCR Operation on Folders](/ocr/vi/net/ocr-configuration/ocr-operation-with-folder/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/vi/java/ocr-operations/perform-ocr-language-selection/)

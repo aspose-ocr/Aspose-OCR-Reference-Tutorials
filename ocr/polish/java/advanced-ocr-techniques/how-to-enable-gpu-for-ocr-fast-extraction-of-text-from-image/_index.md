@@ -223,7 +223,7 @@ To cały program — bez zewnętrznych usług, bez ukrytych plików konfiguracyj
 
 ## Visual overview
 
-![jak włączyć gpu dla OCR](gpu-ocr-diagram.png "Diagram pokazujący przepływ od wczytywania obrazu do przyspieszonego GPU OCR")
+
 
 [jak włączyć gpu dla OCR](gpu-ocr-diagram.png "Diagram pokazujący przepływ od wczytywania obrazu do przyspieszonego GPU OCR")
 

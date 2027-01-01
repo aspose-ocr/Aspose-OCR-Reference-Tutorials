@@ -35,7 +35,7 @@ url: /zh/net/text-recognition/how-to-perform-ocr-in-c-extract-text-and-write-jso
 
 就这些。如果你已经准备好这些组件，就可以开始了。
 
-![如何执行 OCR 示例](ocr-example.png "在 C# 中执行 OCR")
+
 
 *图片替代文字：展示 C# 控制台应用处理 PNG 的 OCR 示意图。*
 

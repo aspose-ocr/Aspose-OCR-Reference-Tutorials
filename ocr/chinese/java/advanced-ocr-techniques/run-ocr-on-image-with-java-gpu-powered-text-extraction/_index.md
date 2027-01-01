@@ -199,4 +199,4 @@ TOTAL           $8.30
 
 祝编码愉快，愿你的收据永远可读！  
 
-![run OCR on image example](/images/run-ocr-on-image.png "run OCR on image – Java example")
+

@@ -41,7 +41,7 @@ url: /ar/python/general/perform-ocr-on-image-with-python-complete-guide/
 
 لا توجد تبعيات نظامية إضافية مطلوبة؛ محرك Aspose OCR يضم كل ما تحتاجه.
 
-![مثال على تنفيذ OCR على صورة](image.png "مثال على تنفيذ OCR على صورة باستخدام Aspose OCR ومعالج ما بعد LLM")
+
 
 *نص بديل للصورة: “perform OCR on image – Aspose OCR output before and after AI cleaning”*
 

@@ -180,4 +180,4 @@ Wypróbuj go na własnych zaszumionych skanach — dostosuj parametry filtrów, 
 
 Miłego kodowania i niech Twój OCR zawsze będzie krystalicznie czysty!
 
-![preprocess image OCR example](/images/ocr-preprocess-example.png "Illustration of preprocessing steps for OCR")
+

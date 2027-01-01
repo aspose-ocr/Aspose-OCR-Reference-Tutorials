@@ -42,7 +42,7 @@ To je vše—žádné extra služby, žádné externí API klíče. Připravení
 
 ## Převod obrázku na JSON pomocí Aspose OCR
 
-![convert image to json example](image.png "convert image to json example")
+
 
 Níže je **complete, self‑contained program** který dělá vše od vytvoření enginu po zápis souboru. Každý blok je anotován, abyste viděli *proč* děláme to, co děláme.
 

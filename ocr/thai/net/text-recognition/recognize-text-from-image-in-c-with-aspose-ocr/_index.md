@@ -188,7 +188,7 @@ foreach (var path in images)
 
 ส่วนขยายทั้งหมดนี้ยังคงใช้รูปแบบหลักเดียวกัน: โหลดใบอนุญาต, สร้าง engine, ป้อนภาพ, แล้วอ่านข้อความ
 
-![Screenshot of console showing recognized text from image](/images/ocr-result.png "recognize text from image result screenshot")
+
 
 ## สรุป  
 

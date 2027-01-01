@@ -41,7 +41,7 @@ url: /hi/net/ocr-configuration/extract-text-from-image-with-aspose-ocr-gpu-full-
 
 ---
 
-![Diagram showing the flow of extracting text from image using Aspose OCR GPU engine](extract-text-from-image-aspose-ocr-gpu.png "extract text from image using Aspose OCR GPU")
+
 
 ## Step 1: Initialize the Aspose OCR Engine for GPU Processing
 

@@ -196,7 +196,7 @@ print(result)
 
 ### Visual Overview  
 
-![Diagram showing two ROI polygons on a sample image](roi_diagram.png){alt="サンプル画像上の 2 つの ROI ポリゴンを示す図"}
+
 
 この図は、青と緑の 2 つの矩形が画像上にどのように配置され、OCR エンジンが読み取る領域が正確にどこかを示しています。
 

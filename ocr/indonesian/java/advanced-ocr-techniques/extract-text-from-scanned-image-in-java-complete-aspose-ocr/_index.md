@@ -77,7 +77,7 @@ Berita baik: dengan Aspose OCR untuk Java Anda dapat **mengenali teks dari tiff*
 
 Pada akhir tutorial Anda akan dapat **mengekstrak teks dari gambar yang dipindai** secara andal, dan Anda akan memahami mengapa penyesuaian jumlah thread penting saat Anda *mengenali teks dari tiff* dalam alur produksi.
 
-![extract text from scanned image example](example.png "Screenshot showing extracted text from a scanned TIFF image")
+
 
 ## Prasyarat
 
@@ -251,6 +251,6 @@ Selamat coding, dan jangan ragu meninggalkan komentar jika Anda mengalami kendal
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [How to recognize tiff with Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-tiff/)
-- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [How to recognize tiff with Aspose.OCR for Java](/ocr/id/java/ocr-operations/recognize-tiff/)
+- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/id/java/ocr-basics/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/id/java/ocr-operations/perform-ocr-detect-areas-mode/)

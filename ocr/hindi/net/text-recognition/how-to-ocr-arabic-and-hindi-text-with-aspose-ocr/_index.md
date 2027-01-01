@@ -32,7 +32,7 @@ url: /hi/net/text-recognition/how-to-ocr-arabic-and-hindi-text-with-aspose-ocr/
 
 > **Pro tip:** यदि आपने पहले कभी Aspose OCR का उपयोग नहीं किया है, तो पहले NuGet पैकेज `Aspose.OCR` इंस्टॉल करें। यह Visual Studio में एक क्लिक की प्रक्रिया है, और यह सभी नेटिव बाइनरीज़ को लाता है जो आपको CPU‑आधारित पहचान के लिए चाहिए।
 
-![how to ocr arabic उदाहरण](/images/arabic-ocr-sample.png "how to ocr arabic – नमूना अरबी संकेत")
+
 
 *Image alt text:* **how to ocr arabic – नमूना अरबी संकेत**  
 

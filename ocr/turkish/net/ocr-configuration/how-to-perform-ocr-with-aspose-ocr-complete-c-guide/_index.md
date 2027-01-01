@@ -60,7 +60,7 @@ Bu öğreticide, Aspose.OCR kütüphanesini kullanarak **OCR nasıl yapılır** 
 
 ---
 
-![Aspose.OCR ile C#'ta OCR nasıl yapılır gösteren diyagram](ocr-flow.png "OCR nasıl yapılır")
+
 
 ## Öğrenecekleriniz
 
@@ -226,6 +226,6 @@ Kodlamaktan keyif alın, ve metin çıkarımınız her zaman doğru olsun!
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Görüntü Tanıma'da JSON Sonucu İçin Aspose OCR Nasıl Kullanılır](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Aspose.OCR Kullanarak Dil Seçimiyle Görüntü Metni Çıkarma (C#)](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose.OCR for .NET ile Görüntüden Metin Nasıl Çıkarılır](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Görüntü Tanıma'da JSON Sonucu İçin Aspose OCR Nasıl Kullanılır](/ocr/tr/net/text-recognition/get-result-as-json/)
+- [Aspose.OCR Kullanarak Dil Seçimiyle Görüntü Metni Çıkarma (C#)](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose.OCR for .NET ile Görüntüden Metin Nasıl Çıkarılır](/ocr/tr/net/text-recognition/get-recognition-result/)

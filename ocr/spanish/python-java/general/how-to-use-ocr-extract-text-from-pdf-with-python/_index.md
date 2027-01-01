@@ -217,6 +217,6 @@ Hemos recorrido **cómo usar OCR** para **extraer texto de PDF**, **run OCR on P
 
 ¡Feliz codificación, y que tus PDFs siempre sean buscables! 
 
-![cómo usar OCR ejemplo](/images/ocr_workflow.png "cómo usar OCR")
+
 
 ---

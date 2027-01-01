@@ -84,7 +84,7 @@ Date: 2024-07-15
 
 ¿Notas los *ceros* antes de las letras? Ese es un artefacto clásico del OCR que limpiaremos más adelante.
 
-![flujo de trabajo de basic ocr python](/images/ocr-workflow.png "diagrama del flujo de trabajo de basic ocr python")
+
 
 ---
 

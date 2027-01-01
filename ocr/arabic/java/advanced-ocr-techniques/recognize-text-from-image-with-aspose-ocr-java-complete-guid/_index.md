@@ -65,7 +65,7 @@ url: /ar/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-
 
 > **المتطلبات المسبقة** – Java 8 أو أحدث، بيئة Maven/Gradle أساسية، وصورة (JPEG, PNG, BMP) تريد مسحها. لا تحتاج إلى خبرة سابقة في OCR.
 
-![مثال على التعرف على النص من الصورة](/images/ocr-example.png "مثال على التعرف على النص من الصورة باستخدام Aspose OCR")
+
 
 ## التعرف على النص من الصورة – مثال Java كامل
 
@@ -239,6 +239,6 @@ my-ocr-project/
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية التعرف على نص الصورة مع اللغة باستخدام Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [استخراج النص من صورة Java باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [تحويل الصورة إلى نص في Java باستخدام Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [كيفية التعرف على نص الصورة مع اللغة باستخدام Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-language-selection/)
+- [استخراج النص من صورة Java باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [تحويل الصورة إلى نص في Java باستخدام Aspose.OCR BufferedImage](/ocr/ar/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

@@ -86,7 +86,7 @@ var ocrEngine = new OcrEngine
 
 > **Pro tipp:** Ha gyenge fényviszonyú fotókkal dolgozol, adj hozzá egy `ContrastFilter`‑t a binarizáció előtt. A mintánkhoz nem kötelező, de gyakran megkímél néhány fejfájást.
 
-![Hogyan működik az OCR folyamatábra](ocr-pipeline.png "Hogyan működik az OCR folyamatábra")  
+  
 
 > *Alt szöveg:* Hogyan működik az OCR folyamatábra
 

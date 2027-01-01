@@ -252,6 +252,6 @@ Jika Anda menyukai panduan ini, lihat tutorial terkait kami tentang **java ocr t
 
 ## Tutorial Terkait
 
-- [Ekstrak Gambar Teks – Dasar OCR dengan Aspose.OCR untuk Java](/ocr/english/java/ocr-basics/)
-- [Ekstrak Teks dari Gambar Java dengan Mode Deteksi Area Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Ekstrak Gambar Teks – Dasar OCR dengan Aspose.OCR untuk Java](/ocr/id/java/ocr-basics/)
+- [Ekstrak Teks dari Gambar Java dengan Mode Deteksi Area Aspose.OCR](/ocr/id/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/id/java/ocr-operations/perform-ocr-language-selection/)

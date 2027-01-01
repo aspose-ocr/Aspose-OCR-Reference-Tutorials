@@ -174,6 +174,6 @@ Hieronder staat het volledige, kant‑klaar script dat alle onderdelen samenvoeg
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Tekst uit Afbeelding Extracten met Aspose OCR – Stapsgewijze Gids](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Afbeelding naar Tekst Converteren – OCR Uitvoeren op Afbeelding van URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Hoe Tekst uit Afbeelding Extracten door Rechthoeken Voor te Bereiden in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Tekst uit Afbeelding Extracten met Aspose OCR – Stapsgewijze Gids](/ocr/nl/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Afbeelding naar Tekst Converteren – OCR Uitvoeren op Afbeelding van URL](/ocr/nl/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Hoe Tekst uit Afbeelding Extracten door Rechthoeken Voor te Bereiden in OCR](/ocr/nl/net/ocr-optimization/prepare-rectangles/)

@@ -60,7 +60,7 @@ ocr_engine.recognize_handwritten = True
 
 > **Pro tip:** If you’re processing documents in multiple languages, instantiate a separate engine per language or dynamically switch `ocr_engine.language` before each call. This avoids the overhead of loading unused character sets.
 
-![Screenshot of OCR engine configuration showing how to set language](/images/ocr-set-language.png "How to set language on OCR engine")
+
 
 *Image alt text: “How to set language on OCR engine configuration screen.”*
 

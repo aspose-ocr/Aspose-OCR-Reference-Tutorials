@@ -226,6 +226,6 @@ Känn dig fri att experimentera: byt `Language.Spanish` mot ett flerspråkigt do
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Ställ in trådräkning för att förbättra OCR‑noggrannhet i .NET](/ocr/english/net/ocr-settings/set-threads-count/)
-- [Beräkna snedvinkel för OCR‑bildförbehandling](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
+- [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/sv/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Ställ in trådräkning för att förbättra OCR‑noggrannhet i .NET](/ocr/sv/net/ocr-settings/set-threads-count/)
+- [Beräkna snedvinkel för OCR‑bildförbehandling](/ocr/sv/net/skew-angle-calculation/calculate-skew-angle/)

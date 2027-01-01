@@ -97,7 +97,7 @@ ocrEngine.Filters.Add(new ContrastBoostFilter { Level = 1.5 });
 หากคุณฝังรูปภาพ อย่าลืมให้ข้อความ alt มีคีย์เวิร์ดหลัก:
 
 ```markdown
-![c# ocr tutorial preprocessing example](/images/ocr-preprocess.png)
+
 ```
 
 ## ขั้นตอนที่ 4: จดจำข้อความจากรูปภาพ – ช่วงเวลาที่สำคัญ

@@ -41,7 +41,7 @@ Không cần đăng ký trả phí, không phí ẩn—chỉ có tài nguyên AI
 
 ---
 
-![Minh hoạ tài nguyên AI miễn phí cho thấy một laptop xử lý hình ảnh PNG](/images/free-ai-resources.png "Tài nguyên AI miễn phí")
+
 
 ## Tài Nguyên AI Miễn Phí: Sử Dụng Aspose OCR Python
 

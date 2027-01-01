@@ -278,6 +278,6 @@ Se questo tutorial ti ha aiutato a superare i soliti ostacoli dell'OCR, metti un
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑a‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Estrai Testo da Immagine – Ottimizzazione OCR con Aspose.OCR per .NET](/ocr/english/net/ocr-optimization/)
-- [Come Usare AspOCR: Filtri di Pre‑elaborazione Immagine OCR per .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Estrai testo da immagine C# con selezione della lingua usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Estrai Testo da Immagine – Ottimizzazione OCR con Aspose.OCR per .NET](/ocr/it/net/ocr-optimization/)
+- [Come Usare AspOCR: Filtri di Pre‑elaborazione Immagine OCR per .NET](/ocr/it/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Estrai testo da immagine C# con selezione della lingua usando Aspose.OCR](/ocr/it/net/ocr-configuration/ocr-operation-with-language-selection/)

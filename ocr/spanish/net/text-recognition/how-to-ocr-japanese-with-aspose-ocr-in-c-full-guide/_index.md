@@ -39,7 +39,7 @@ Recorreremos la instalación de Aspose OCR, la configuración del motor para sop
 
 Si alguno de estos te resulta desconocido, no te preocupes: instalar un paquete NuGet es tan fácil como hacer clic derecho en tu proyecto → **Manage NuGet Packages** → buscar **Aspose.OCR** y pulsar **Install**.  
 
-![ejemplo de cómo hacer OCR de japonés](/images/ocr-japanese-demo.png "demostración de cómo hacer OCR de japonés")
+
 
 ## Paso 1: Crear el motor OCR – el núcleo de **cómo hacer OCR de japonés**
 

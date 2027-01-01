@@ -92,7 +92,7 @@ Potrzebujesz maszyny z obsługą GPU, biblioteki Aspose OCR dla Javy oraz środo
 
 > **Wskazówka:** Na laptopach z zintegrowaną i dedykowaną grafiką wymuś użycie dedykowanego GPU przez panel sterowania sterownika; w przeciwnym razie biblioteka cicho przełączy się na CPU.
 
-![jak włączyć gpu przykład](image.png "jak włączyć gpu przykład")
+
 [jak włączyć gpu przykład](image.png "jak włączyć gpu przykład")
 
 *Alt text: przykład włączenia gpu pokazujący fragment kodu Java.*

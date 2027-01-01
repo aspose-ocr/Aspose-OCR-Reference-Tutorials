@@ -72,7 +72,7 @@ url: /ko/net/text-recognition/extract-text-from-png-with-aspose-ocr-complete-c-g
 
 ---
 
-![Diagram of OCR workflow – extract text from png](/images/ocr-workflow.png "Diagram illustrating how a PNG image is processed and converted to text using Aspose OCR")
+
 
 *Image alt text: “Diagram showing the process to extract text from PNG using Aspose OCR in C#.”* → *이미지 대체 텍스트: “Aspose OCR을 사용해 C#에서 PNG에서 텍스트를 추출하는 과정을 보여주는 다이어그램.”*
 
@@ -238,6 +238,6 @@ Console.WriteLine("Text saved to extracted_text.txt");
 
 아래 튜토리얼들은 이번 가이드에서 다룬 기술을 확장하거나 대체 구현 방식을 탐구할 수 있도록 구성되었습니다. 각각 완전한 코드 예제와 단계별 설명을 포함하고 있어 추가 API 기능을 마스터하는 데 도움이 됩니다.
 
-- [Aspose.OCR을 사용한 언어 선택 C# 이미지 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [OCR에서 사각형 영역을 준비해 이미지 텍스트 추출하기](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [URL에서 이미지 가져와 OCR 수행 – 이미지에서 텍스트 변환](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Aspose.OCR을 사용한 언어 선택 C# 이미지 텍스트 추출](/ocr/ko/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [OCR에서 사각형 영역을 준비해 이미지 텍스트 추출하기](/ocr/ko/net/ocr-optimization/prepare-rectangles/)
+- [URL에서 이미지 가져와 OCR 수행 – 이미지에서 텍스트 변환](/ocr/ko/net/ocr-optimization/perform-ocr-on-image-from-url/)

@@ -283,6 +283,6 @@ connection.Execute(
 
 以下教學涵蓋與本指南緊密相關的主題，建立在此處示範的技巧之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [從資料夾使用 OCR 操作提取影像文字](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [如何在 Aspose.OCR for .NET 中使用清單批次 OCR 影像](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [如何使用 Aspose.OCR for .NET 從 ZIP 壓縮檔提取文字](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [從資料夾使用 OCR 操作提取影像文字](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-folder/)
+- [如何在 Aspose.OCR for .NET 中使用清單批次 OCR 影像](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-list/)
+- [如何使用 Aspose.OCR for .NET 從 ZIP 壓縮檔提取文字](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-archive/)

@@ -294,6 +294,6 @@ Vi har gått igenom hela livscykeln för **recognize text from png** med Aspose 
 
 ## Relaterade handledningar
 
-- [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Extrahera text från bild – känna igen rad med Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-- [Extrahera text från bild – OCR‑optimering med Aspose.OCR för .NET](/ocr/english/net/ocr-optimization/)
+- [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/sv/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extrahera text från bild – känna igen rad med Aspose.OCR](/ocr/sv/net/image-and-drawing-recognition/recognize-line/)
+- [Extrahera text från bild – OCR‑optimering med Aspose.OCR för .NET](/ocr/sv/net/ocr-optimization/)

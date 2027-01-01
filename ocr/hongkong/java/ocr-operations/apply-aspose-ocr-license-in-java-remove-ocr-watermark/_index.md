@@ -229,7 +229,7 @@ public class LicenseIntegrationTest {
 
 如果你喜歡圖形化的說明，以下是一張流程示意圖：
 
-![在 Java 中套用 Aspose OCR 授權](apply-aspose-ocr-license.png "在 Java 中套用 Aspose OCR 授權")
+
 
 *Alt text: 在 Java 中套用 Aspose OCR 授權 – 示意圖顯示授權載入後 OCR 處理不會產生水印。*
 
@@ -249,6 +249,6 @@ public class LicenseIntegrationTest {
 
 以下教學與本指南所示技巧緊密相關，能幫助你進一步掌握 API 功能，並在自己的專案中探索其他實作方式。每個資源皆提供完整可執行的程式碼範例與逐步說明。
 
-- [如何在 Java 中設定與驗證 Aspose.OCR 授權](/ocr/english/java/ocr-basics/set-license/)
-- [使用 Aspose OCR 文字辨識 – 完整 Java OCR 教學](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [使用 Aspose OCR Java 計算傾斜角度 – 完整指南](/ocr/english/java/)
+- [如何在 Java 中設定與驗證 Aspose.OCR 授權](/ocr/zh-hant/java/ocr-basics/set-license/)
+- [使用 Aspose OCR 文字辨識 – 完整 Java OCR 教學](/ocr/zh-hant/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [使用 Aspose OCR Java 計算傾斜角度 – 完整指南](/ocr/zh-hant/java/)

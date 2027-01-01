@@ -263,6 +263,6 @@ Bu öğretici, yaygın OCR engellerini aşmanıza yardımcı olduysa, GitHub'da 
 
 Bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsayan aşağıdaki öğreticiler bulunmaktadır. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Görselden Metin Çıkarma – Aspose.OCR ile .NET için OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
-- [AspOCR Nasıl Kullanılır: .NET için Görsel OCR Filtrelerini Ön İşleme](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Aspose.OCR Kullanarak Dil Seçimiyle Görsel Metni C#'ta Çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Görselden Metin Çıkarma – Aspose.OCR ile .NET için OCR Optimizasyonu](/ocr/tr/net/ocr-optimization/)
+- [AspOCR Nasıl Kullanılır: .NET için Görsel OCR Filtrelerini Ön İşleme](/ocr/tr/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Aspose.OCR Kullanarak Dil Seçimiyle Görsel Metni C#'ta Çıkarma](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)

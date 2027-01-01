@@ -222,4 +222,4 @@ Press any key to exit...
 
 문제가 발생하면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되시고, OCR 작업이 항상 정식 라이선스로 실행되길 바랍니다! 
 
-![check license flag screenshot](/images/check-license-flag.png "check license flag in Aspose OCR console output")
+

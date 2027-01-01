@@ -151,7 +151,7 @@ curl -X POST http://localhost:5000/ocr/upload \
 
 فيما يلي لقطة شاشة توضيحية تُظهر استجابة JSON التي ستحصل عليها بعد طلب OCR ناجح.
 
-![How to perform OCR result – screenshot of JSON response showing extracted text](/images/ocr-result.png)
+
 
 *Alt text:* **لقطة شاشة لنتيجة تنفيذ OCR تُظهر النص المستخرج من الصورة**
 
@@ -228,6 +228,6 @@ public async Task<IActionResult> BatchUpload([FromForm] List<IFormFile> files)
 
 ## دروس ذات صلة
 
-- [كيفية تنفيذ OCR على صورة – تنفيذ OCR على صورة في التعرف على الصور](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [كيفية استخدام Aspose للتعرف على صورة من تدفق في التعرف على الصور](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [كيفية ضبط قيمة العتبة في التعرف على الصور OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [كيفية تنفيذ OCR على صورة – تنفيذ OCR على صورة في التعرف على الصور](/ocr/ar/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [كيفية استخدام Aspose للتعرف على صورة من تدفق في التعرف على الصور](/ocr/ar/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [كيفية ضبط قيمة العتبة في التعرف على الصور OCR](/ocr/ar/net/ocr-settings/set-threshold-value/)

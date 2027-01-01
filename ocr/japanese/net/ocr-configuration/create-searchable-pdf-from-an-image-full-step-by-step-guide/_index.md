@@ -72,7 +72,7 @@ url: /ja/net/ocr-configuration/create-searchable-pdf-from-an-image-full-step-by-
 
 ---
 
-![隠しテキストレイヤー付きで請求書画像が PDF に変換された検索可能な PDF の例](/images/create-searchable-pdf.png)
+
 
 ## ステップ 1: OCR エンジンの初期化 – **how to ocr image**
 
@@ -226,6 +226,6 @@ OCR なしで **convert image to PDF**（単なる画像 PDF）を作成する�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.OCR を使用した .NET での PDF OCR 方法](/ocr/english/net/text-recognition/recognize-pdf/)
-- [画像を PDF に変換 C# – マルチページ OCR 結果の保存](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [画像の OCR 方法 – OCR 画像認識で画像に OCR を実行](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Aspose.OCR を使用した .NET での PDF OCR 方法](/ocr/ja/net/text-recognition/recognize-pdf/)
+- [画像を PDF に変換 C# – マルチページ OCR 結果の保存](/ocr/ja/net/ocr-optimization/save-multipage-result-as-document/)
+- [画像の OCR 方法 – OCR 画像認識で画像に OCR を実行](/ocr/ja/net/image-and-drawing-recognition/perform-ocr-on-image/)

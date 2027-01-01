@@ -144,7 +144,7 @@ Si la salida se ve desordenada, verifica que tu diccionario personalizado y los 
 
 ## Visión general visual
 
-![diagrama de cómo ejecutar OCR](ocr-workflow.png){alt="diagrama de cómo ejecutar OCR"}
+
 
 El diagrama anterior ilustra el flujo desde cargar una imagen hasta obtener texto limpio, resaltando dónde puedes inyectar diccionarios personalizados y conjuntos de caracteres.
 

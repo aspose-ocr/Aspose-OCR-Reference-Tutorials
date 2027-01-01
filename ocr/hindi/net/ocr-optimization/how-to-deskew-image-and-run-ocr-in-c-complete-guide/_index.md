@@ -42,7 +42,7 @@ url: /hi/net/ocr-optimization/how-to-deskew-image-and-run-ocr-in-c-complete-guid
 
 ---
 
-![छवि को डेस्क्यू करने का उदाहरण](/images/deskew-example.png "छवि को डेस्क्यू करने का तरीका")
+
 
 *ऊपर की छवि में स्कैन किए गए दस्तावेज़ को डेस्क्यू करने से पहले और बाद दिखाया गया है।*
 

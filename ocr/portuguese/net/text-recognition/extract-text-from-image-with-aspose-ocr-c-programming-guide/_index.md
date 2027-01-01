@@ -187,4 +187,4 @@ Acabamos de mostrar como **extrair texto de imagem** com Aspose OCR, cobrindo 
 
 Experimente em suas próprias capturas de tela, troque o pacote de idioma por Árabe ou Chinês, e veja como o mesmo padrão funciona ao redor do mundo. Boa codificação, e que seus resultados de OCR sejam sempre cristalinos! 
 
-![Exemplo de extração de texto de imagem](extract-text-from-image.png "Exemplo de extração de texto de imagem")
+

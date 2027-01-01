@@ -262,6 +262,6 @@ Happy coding, and enjoy the power of on‑the‑fly OCR language downloads!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Perform OCR in C# – Recognize Cyrillic Text with Aspose](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
-- [How to Download OCR Resources and Recognize Text from Image in C#](/ocr/english/net/text-recognition/how-to-download-ocr-resources-and-recognize-text-from-image/)
-- [How to Download Aspose.OCR Model and Extract Text from PNG in C#](/ocr/english/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)
+- [How to Perform OCR in C# – Recognize Cyrillic Text with Aspose](/ocr/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
+- [How to Download OCR Resources and Recognize Text from Image in C#](/ocr/net/text-recognition/how-to-download-ocr-resources-and-recognize-text-from-image/)
+- [How to Download Aspose.OCR Model and Extract Text from PNG in C#](/ocr/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)

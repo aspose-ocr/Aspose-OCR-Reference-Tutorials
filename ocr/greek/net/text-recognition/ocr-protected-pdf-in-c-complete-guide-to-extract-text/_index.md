@@ -73,7 +73,7 @@ url: /el/net/text-recognition/ocr-protected-pdf-in-c-complete-guide-to-extract-t
 
 Αν τα έχεις αυτά, ας βουτήξουμε.
 
-![ocr protected pdf workflow](ocr-protected-pdf.png "ροή εργασίας OCR προστατευμένου PDF")
+
 
 ## OCR Protected PDF: Setting Up the Environment
 
@@ -279,6 +279,6 @@ dotnet run -- "C:\Docs\protected.pdf" "mySecret"
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κυριαρχήσεις επιπλέον δυνατότητες API και να εξερευνήσεις εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σου έργα.
 
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/el/net/text-recognition/recognize-pdf/)
+- [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/el/net/ocr-optimization/save-multipage-result-as-document/)
 - [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)

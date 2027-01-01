@@ -159,7 +159,7 @@ Batch‑bearbetning är ett vanligt verkligt scenario när du behöver **extract
 
 Nedan är en liten skärmdump av konsolutskriften. Alt‑texten innehåller huvudnyckelordet, vilket uppfyller SEO‑kravet.
 
-![recognize text png example](path/to/console_screenshot.png "Console output after running the OCR script – recognize text png")
+
 
 ## Vanliga frågor & kantfall
 

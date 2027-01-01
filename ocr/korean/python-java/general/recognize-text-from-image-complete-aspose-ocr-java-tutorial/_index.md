@@ -38,7 +38,7 @@ url: /ko/python-java/general/recognize-text-from-image-complete-aspose-ocr-java-
 
 ---
 
-![Aspose OCR을 사용한 이미지에서 텍스트 인식](image.png)
+
 
 *Alt text: Aspose OCR을 사용한 이미지에서 텍스트 인식*
 

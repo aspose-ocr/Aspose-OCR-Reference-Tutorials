@@ -97,7 +97,7 @@ Jeśli obraz zawiera fragmenty po francusku, zobaczysz `FRENCH` jako wykryty ję
 
 ## Przykład obrazu (tekst alternatywny dla SEO)
 
-![jak wykrywać język w obrazie OCR z mieszanym językiem](mixed_lang_invoice.png)
+
 
 *Powyższy zrzut ekranu przedstawia przykładową fakturę zawierającą zarówno tekst po angielsku, jak i po francusku, ilustrując, jak silnik OCR może **detect language** i wyodrębnić zawartość w jednym przebiegu.*
 

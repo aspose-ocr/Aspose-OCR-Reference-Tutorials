@@ -276,6 +276,6 @@ Kami telah membahas semua yang Anda perlukan untuk **menampilkan daftar model** 
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Memproses Batch Gambar OCR dengan List di Aspose.OCR untuk .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Cara Mengatur Lisensi Aspose OCR dan Memverifikasinya di Java](/ocr/english/java/ocr-basics/set-license/)
-- [Cara Mengekstrak Teks dari Gambar Menggunakan Aspose.OCR untuk .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Cara Memproses Batch Gambar OCR dengan List di Aspose.OCR untuk .NET](/ocr/id/net/ocr-configuration/ocr-operation-with-list/)
+- [Cara Mengatur Lisensi Aspose OCR dan Memverifikasinya di Java](/ocr/id/java/ocr-basics/set-license/)
+- [Cara Mengekstrak Teks dari Gambar Menggunakan Aspose.OCR untuk .NET](/ocr/id/net/text-recognition/get-recognition-result/)

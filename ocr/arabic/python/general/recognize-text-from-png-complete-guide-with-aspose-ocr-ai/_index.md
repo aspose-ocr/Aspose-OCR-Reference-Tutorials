@@ -71,7 +71,7 @@ url: /ar/python/general/recognize-text-from-png-complete-guide-with-aspose-ocr-a
 - استخدام خيار **set GPU layers** للاستفادة من بطاقة الرسوميات الخاصة بك  
 - تنظيف الموارد بأمان بعد المعالجة  
 
-![Diagram of recognize text from png workflow](workflow.png){alt="مخطط سير عمل التعرف على النص من PNG"}
+
 
 ## المتطلبات المسبقة
 
@@ -301,6 +301,6 @@ python recognize_text_from_png_batch.py
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يحتوي على أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [كيفية معالجة مجموعة من صور OCR باستخدام List في Aspose.OCR لـ .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [استخراج النص من الصور باستخدام عملية OCR على المجلدات](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [كيفية التعرف على نص الصورة باستخدام اللغة عبر Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [كيفية معالجة مجموعة من صور OCR باستخدام List في Aspose.OCR لـ .NET](/ocr/ar/net/ocr-configuration/ocr-operation-with-list/)
+- [استخراج النص من الصور باستخدام عملية OCR على المجلدات](/ocr/ar/net/ocr-configuration/ocr-operation-with-folder/)
+- [كيفية التعرف على نص الصورة باستخدام اللغة عبر Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-language-selection/)

@@ -104,7 +104,7 @@ Aspose OCR รองรับ **รูปแบบภาพเข้า 50+** (P
 
 เท่านี้เอง. ไม่มีเฟรมเวิร์กเพิ่มเติม, ไม่มีการพึ่งพา native ที่หนัก.
 
-![Extract text from image Java example](extract-text-from-image-java.png "extract text from image java example")
+
 
 ดูภาพตัวอย่าง: [Extract text from image Java example](extract-text-from-image-java.png "extract text from image java example")
 

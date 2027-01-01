@@ -165,7 +165,7 @@ import ai_engine_module as ai_engine; print("Models:", ai_engine.list_local())
 
 ## ภาพประกอบ
 
-![list machine learning models diagram showing import → query → output flow](image.png "Diagram of the model‑listing process")
+
 
 *Alt text*: “แผนภาพรายการโมเดลแมชชีนเลิร์นนิง แสดงขั้นตอน import, query, และ output”
 

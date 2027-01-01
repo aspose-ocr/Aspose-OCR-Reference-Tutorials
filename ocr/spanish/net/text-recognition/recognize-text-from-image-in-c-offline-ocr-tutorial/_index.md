@@ -112,7 +112,7 @@ This is an offline test.
 
 Si la salida está vacía, verifica nuevamente `ResourcesPath` y asegúrate de que el módulo de idioma (p. ej., `English`) esté presente.
 
-![reconocer texto de imagen usando Aspose OCR](/images/offline_ocr_demo.png "reconocer texto de imagen")
+
 
 *La captura de pantalla anterior muestra la salida de la consola después de extraer texto de png.*
 

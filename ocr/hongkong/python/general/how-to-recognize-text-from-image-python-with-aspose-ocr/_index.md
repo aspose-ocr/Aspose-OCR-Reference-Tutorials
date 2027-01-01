@@ -254,4 +254,4 @@ ai.free_resources()
 
 以下教學涵蓋與本指南技術緊密相關的主題，並提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，或在自己的專案中探索替代實作方式。
 
-- [如何在發票上執行 OCR – 使用 Python 從影像擷取文字](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
+- [如何在發票上執行 OCR – 使用 Python 從影像擷取文字](/ocr/zh-hant/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)

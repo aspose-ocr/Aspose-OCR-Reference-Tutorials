@@ -69,7 +69,7 @@ url: /th/net/text-recognition/batch-ocr-processing-in-c-complete-guide-to-extrac
 
 ถ้าคุณทำเครื่องหมายครบแล้ว, ไปต่อกันเลย
 
-![Diagram illustrating batch OCR processing flow](batch-ocr-workflow.png "Batch OCR processing flow")
+
 
 ## ขั้นตอนที่ 1: ติดตั้ง Aspose.OCR ผ่าน NuGet
 
@@ -264,6 +264,6 @@ Batch processor จะสตรีมแต่ละภาพ, ทำให้�
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้. แต่ละแหล่งข้อมูลมีโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจคของคุณ
 
-- [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [Extract Text from Images Using OCR Operation on Folders](/ocr/th/net/ocr-configuration/ocr-operation-with-folder/)
+- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/th/net/ocr-configuration/ocr-operation-with-list/)
+- [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/th/net/ocr-configuration/ocr-operation-with-archive/)

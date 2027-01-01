@@ -47,7 +47,7 @@ url: /ja/net/ocr-configuration/how-to-create-ocr-engine-in-c-offline-setup-guide
 
 以上です—実行時にインターネットにアクセスする NuGet パッケージは不要です。
 
-![オフラインOCRフロー図 – ネットワーク呼び出しなしでOCRエンジンを作成する方法](offline-ocr-diagram.png)
+
 
 *画像の代替テキスト: オフラインでOCRエンジンを作成する図*
 

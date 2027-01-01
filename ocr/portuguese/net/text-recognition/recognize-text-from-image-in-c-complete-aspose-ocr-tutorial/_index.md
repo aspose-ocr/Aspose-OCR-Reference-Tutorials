@@ -217,6 +217,6 @@ Pronto para o próximo desafio? Tente processar um lote de imagens em paralelo, 
 
 ---
 
-![reconhecer texto de imagem](/images/ocr-sample.png "exemplo de reconhecer texto de imagem")
+
 
 ---

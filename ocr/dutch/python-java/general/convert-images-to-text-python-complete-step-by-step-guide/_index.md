@@ -247,5 +247,5 @@ Heb je vragen, of ben je een probleem tegengekomen met een specifiek bestandstyp
 
 ## Wat moet je hierna leren?
 
-- [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extract Text from Images Using OCR Operation on Folders](/ocr/nl/net/ocr-configuration/ocr-operation-with-folder/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/nl/net/ocr-configuration/ocr-operation-with-language-selection/)

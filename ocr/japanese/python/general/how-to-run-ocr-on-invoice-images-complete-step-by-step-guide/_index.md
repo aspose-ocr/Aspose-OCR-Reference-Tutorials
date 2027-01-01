@@ -253,4 +253,4 @@ model_cfg = AsposeAIModelConfig(
 
 Happy coding, and may your OCR results always be crystal‑clear! 
 
-![請求書画像でOCRを実行する方法](ocr_invoice_example.png "請求書でOCRを実行する方法")
+

@@ -42,7 +42,7 @@ Dans ce tutoriel, vous verrez une solution complète et exécutable qui **extrai
 
 C’est tout. Pas de SDK lourds, pas de clés cloud, juste quelques lignes de C#.
 
-![comment effectuer une OCR sur un panneau arabe](/images/arabic_sign.jpg)
+
 
 *Texte alternatif de l'image : comment effectuer une OCR sur un panneau arabe*
 

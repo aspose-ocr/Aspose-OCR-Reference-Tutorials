@@ -159,7 +159,7 @@ ocrEngine.DetectOrientation = true;
 
 Az alábbi egyszerű diagram szemlélteti, **hogyan használjunk OCR-t** opcionális GPU gyorsítással. Nem szükséges a kód futtatásához, de segít átlátni a nagy képet.
 
-![Diagram, amely bemutatja, hogyan használjunk OCR-t GPU feldolgozással](/images/ocr-gpu-flow.png)
+
 
 *Alt szöveg:* *Diagram, amely bemutatja, hogyan használjunk OCR-t GPU feldolgozással, kiemelve a CPU-ra való visszalépést, ha szükséges.*
 

@@ -50,7 +50,7 @@ At a high level the program does three things:
 
 That’s it. The code is deliberately tiny, yet it showcases best practices like explicit language selection, proper resource disposal, and error handling for the most common edge cases.
 
-![如何在 C# 中使用 OCR 示例](/images/how-to-use-ocr-csharp.png "展示如何在 C# 中使用 OCR 从扫描件中提取文本的示意图")
+
 
 ## 步骤 1：初始化 OCR 引擎（How to Use OCR）
 

@@ -318,5 +318,5 @@ def box_to_rect(box):
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que expandem as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Como Usar Aspose OCR para Resultado JSON no Reconhecimento de Imagem](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Como Extrair Texto de Imagem Preparando Retângulos no OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Como Usar Aspose OCR para Resultado JSON no Reconhecimento de Imagem](/ocr/pt/net/text-recognition/get-result-as-json/)
+- [Como Extrair Texto de Imagem Preparando Retângulos no OCR](/ocr/pt/net/ocr-optimization/prepare-rectangles/)

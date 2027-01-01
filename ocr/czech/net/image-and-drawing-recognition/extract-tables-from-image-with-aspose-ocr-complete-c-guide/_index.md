@@ -329,6 +329,6 @@ Právě jsme vám ukázali, jak
 
 ## Co byste se měli naučit dál?  
 
-- [Jak extrahovat tabulku z obrázku pomocí Aspose.OCR pro .NET](/ocr/english/net/text-recognition/recognize-table/)  
-- [Extrahovat text z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)  
-- [Jak extrahovat text z obrázku přípravou obdélníků v OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)  
+- [Jak extrahovat tabulku z obrázku pomocí Aspose.OCR pro .NET](/ocr/cs/net/text-recognition/recognize-table/)  
+- [Extrahovat text z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/cs/net/ocr-optimization/)  
+- [Jak extrahovat text z obrázku přípravou obdélníků v OCR](/ocr/cs/net/ocr-optimization/prepare-rectangles/)  

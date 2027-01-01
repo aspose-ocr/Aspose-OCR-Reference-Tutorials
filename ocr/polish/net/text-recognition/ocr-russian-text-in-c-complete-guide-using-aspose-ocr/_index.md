@@ -289,10 +289,10 @@ Pamiętaj, kluczem do niezawodnego OCR jest dobre źródło: wyraźne czcionki, 
 
 Masz pytania lub trudny obraz, który nie współpracuje? Dodaj komentarz poniżej i powodzenia w kodowaniu!  
 
-![ocr russian text example](ocr-russian-example.png){alt="ocr russian text example"}
+
 
 ## Powiązane samouczki
 
-- [Wyodrębnij tekst z obrazu C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [rozpoznaj tekst obrazu przy użyciu Aspose OCR dla wielu języków](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Wyodrębnij tekst z obrazu przy użyciu Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
+- [Wyodrębnij tekst z obrazu C# z wyborem języka przy użyciu Aspose.OCR](/ocr/pl/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [rozpoznaj tekst obrazu przy użyciu Aspose OCR dla wielu języków](/ocr/pl/net/ocr-settings/working-with-different-languages/)
+- [Wyodrębnij tekst z obrazu przy użyciu Aspose.OCR .NET](/ocr/pl/net/image-and-drawing-recognition/)

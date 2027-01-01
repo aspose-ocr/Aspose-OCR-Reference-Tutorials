@@ -173,6 +173,6 @@ public class Downloader {
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak ustawić licencję Aspose OCR i zweryfikować ją w Javie](/ocr/english/java/ocr-basics/set-license/)
-- [Jak odczytać tekst z obrazu w Javie przy użyciu Aspose OCR – Kompletny przewodnik](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
-- [Jak włączyć OCR w Javie – Przewodnik krok po kroku](/ocr/english/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/)
+- [Jak ustawić licencję Aspose OCR i zweryfikować ją w Javie](/ocr/pl/java/ocr-basics/set-license/)
+- [Jak odczytać tekst z obrazu w Javie przy użyciu Aspose OCR – Kompletny przewodnik](/ocr/pl/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
+- [Jak włączyć OCR w Javie – Przewodnik krok po kroku](/ocr/pl/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/)

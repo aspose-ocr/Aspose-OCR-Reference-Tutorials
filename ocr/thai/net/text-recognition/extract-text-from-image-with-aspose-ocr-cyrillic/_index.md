@@ -245,6 +245,6 @@ using (OcrEngine engine = new OcrEngine())
 
 ## สิ่งที่คุณควรเรียนต่อไป?
 
-- [ดึงข้อความจากรูปภาพ C# ด้วยการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [จดจำข้อความรูปภาพด้วย Aspose OCR สำหรับหลายภาษา](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [ดึงข้อความจากรูปภาพ – การเพิ่มประสิทธิภาพ OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-optimization/)
+- [ดึงข้อความจากรูปภาพ C# ด้วยการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/th/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [จดจำข้อความรูปภาพด้วย Aspose OCR สำหรับหลายภาษา](/ocr/th/net/ocr-settings/working-with-different-languages/)
+- [ดึงข้อความจากรูปภาพ – การเพิ่มประสิทธิภาพ OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/th/net/ocr-optimization/)

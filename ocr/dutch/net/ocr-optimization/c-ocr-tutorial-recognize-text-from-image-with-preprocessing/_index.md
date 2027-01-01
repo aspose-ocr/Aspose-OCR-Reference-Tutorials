@@ -99,7 +99,7 @@ ocrEngine.Filters.Add(new ContrastBoostFilter { Level = 1.5 });
 Als je een afbeelding insluit, zorg er dan voor dat de alt‑tekst het belangrijkste trefwoord bevat:
 
 ```markdown
-![c# ocr tutorial preprocessing example](/images/ocr-preprocess.png)
+
 ```
 
 ## Stap 4: Tekst herkennen uit afbeelding – het moment van de waarheid

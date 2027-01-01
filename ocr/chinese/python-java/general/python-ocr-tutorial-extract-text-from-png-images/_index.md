@@ -247,7 +247,7 @@ python ocr_extract.py ./sample.png
 
 ## 可视化概览
 
-![Python OCR 教程 – 加载图像进行 OCR 并从 PNG 中提取文本](/images/python-ocr-flow.png)
+
 
 *Alt text:* *Python OCR 教程图示，展示从 load image for OCR 到 extract text PNG 的流程。*
 
@@ -267,5 +267,5 @@ python ocr_extract.py ./sample.png
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在已有技巧的基础上进一步提升。每个资源都提供完整可运行的代码示例和逐步解释，助你掌握更多 API 功能并探索项目中的替代实现方式。
 
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/zh/net/ocr-optimization/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/zh/java/ocr-operations/perform-ocr-language-selection/)

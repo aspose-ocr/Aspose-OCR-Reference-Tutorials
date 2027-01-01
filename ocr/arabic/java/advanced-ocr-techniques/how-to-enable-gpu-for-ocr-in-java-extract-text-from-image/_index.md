@@ -242,7 +242,7 @@ A: بعد إنشاء المحرك، استدعِ `ocrEngine.getConfig().setRequi
 
 ---
 
-![مخطط يوضح كيفية تمكين GPU في كود Aspose OCR Java – كيفية تمكين gpu](gpu-ocr-diagram.png)
+
 
 [مخطط يوضح كيفية تمكين GPU في كود Aspose OCR Java – كيفية تمكين gpu](gpu-ocr-diagram.png)
 

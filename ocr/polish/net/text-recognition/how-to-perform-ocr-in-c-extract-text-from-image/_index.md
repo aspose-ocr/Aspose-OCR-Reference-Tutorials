@@ -243,4 +243,4 @@ Gotowy na kolejne wyzwanie? Spróbuj zamienić język na angielski, podać stron
 
 Masz pytania lub trudny obraz, który nie współpracuje? Dodaj komentarz poniżej, a wspólnie rozwiążemy problem. Szczęśliwego kodowania!  
 
-![przykład wykonania OCR](images/ocr-example.png "przykład wykonania OCR")
+

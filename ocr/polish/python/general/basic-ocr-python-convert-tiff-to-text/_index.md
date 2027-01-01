@@ -84,7 +84,7 @@ Date: 2024-07-15
 
 Zauważ *zera* przed literami? To klasyczny artefakt OCR, który wyczyścimy później.
 
-![przepływ pracy basic ocr python](/images/ocr-workflow.png "diagram przepływu pracy basic ocr python")
+
 
 ---
 

@@ -204,7 +204,7 @@ public class RoiOcr {
 
 Save the Java file, run `mvn compile exec:java -Dexec.mainClass=RoiOcr`, and you should see the extracted value printed to the console.
 
-![OCR için görüntü yükleme ve bölge tanımlama diyagramı](/images/ocr-region-diagram.png "OCR için görüntü yükleme örneği")
+
 
 *Yukarıdaki illüstrasyon, örnek bir form üzerindeki (120, 340, 560, 80) dikdörtgeni gösterir.*
 
@@ -225,6 +225,6 @@ Save the Java file, run `mvn compile exec:java -Dexec.mainClass=RoiOcr`, and you
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar ve tam çalışan kod örnekleri içerir.
 
-- [Metin Görüntülerini Çıkar – Aspose.OCR for Java ile OCR Temelleri](/ocr/english/java/ocr-basics/)
-- [Aspose.OCR Detect Areas Mode ile Java'da Görüntüden Metin Çıkarma](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Aspose.OCR Kullanarak Dil ile Görüntü Metnini OCR Yapma](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Metin Görüntülerini Çıkar – Aspose.OCR for Java ile OCR Temelleri](/ocr/tr/java/ocr-basics/)
+- [Aspose.OCR Detect Areas Mode ile Java'da Görüntüden Metin Çıkarma](/ocr/tr/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Aspose.OCR Kullanarak Dil ile Görüntü Metnini OCR Yapma](/ocr/tr/java/ocr-operations/perform-ocr-language-selection/)

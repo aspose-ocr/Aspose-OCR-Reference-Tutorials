@@ -227,6 +227,6 @@ Har du frågor om hantering av fler‑sidiga TIFF‑filer, eller vill veta hur d
 
 ## Relaterade handledningar
 
-- [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Hur man extraherar text från bild genom att förbereda rektanglar i OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Extrahera text från bild – känna igen rad med Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
+- [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/sv/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Hur man extraherar text från bild genom att förbereda rektanglar i OCR](/ocr/sv/net/ocr-optimization/prepare-rectangles/)
+- [Extrahera text från bild – känna igen rad med Aspose.OCR](/ocr/sv/net/image-and-drawing-recognition/recognize-line/)

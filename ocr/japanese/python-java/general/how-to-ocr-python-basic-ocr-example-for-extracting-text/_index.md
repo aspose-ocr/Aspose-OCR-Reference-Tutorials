@@ -177,4 +177,4 @@ Your scanned document’s text appears here, line by line.
 
 質問やエッジケース、言語パック、パフォーマンスチューニングに関する疑問があれば、ぜひコメントで教えてください。Happy coding!
 
-![how to ocr python example](/images/ocr-python-example.png "how to ocr python スクリプト出力のスクリーンショット")
+

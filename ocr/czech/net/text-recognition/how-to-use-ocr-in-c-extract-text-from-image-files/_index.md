@@ -196,4 +196,4 @@ Jste připraveni na další krok? Zkuste předat stránku PDF převedenou na obr
 
 Pokud máte otázky ohledně výkonu, podpory jazyků nebo zpracování chyb, neváhejte zanechat komentář níže. Šťastné programování a užívejte si převod obrázků na prostý text!  
 
-![jak používat OCR diagram](ocr-process.png "Diagram ukazující OCR workflow od načtení obrázku po extrakci textu")
+

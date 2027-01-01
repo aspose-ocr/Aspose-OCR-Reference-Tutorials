@@ -251,6 +251,6 @@ Chúc lập trình vui!
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách thiết lập giấy phép Aspose OCR và xác minh trong Java](/ocr/english/java/ocr-basics/set-license/)
-- [Cách OCR tài liệu PDF với Aspose.OCR cho Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [Cách trích xuất văn bản từ ảnh qua URL bằng Aspose.OCR cho Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Cách thiết lập giấy phép Aspose OCR và xác minh trong Java](/ocr/vi/java/ocr-basics/set-license/)
+- [Cách OCR tài liệu PDF với Aspose.OCR cho Java](/ocr/vi/java/ocr-operations/recognize-pdf/)
+- [Cách trích xuất văn bản từ ảnh qua URL bằng Aspose.OCR cho Java](/ocr/vi/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

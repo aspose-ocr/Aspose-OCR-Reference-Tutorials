@@ -292,6 +292,6 @@ Essayez, ajustez les chemins, et vous verrez à quel point le raffinement OCR pe
 
 Les tutoriels suivants abordent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [How to Extract OCR – OCR Configuration](/ocr/fr/net/ocr-configuration/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/fr/net/ocr-settings/set-threshold-value/)
+- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/fr/net/ocr-optimization/preprocessing-filters-for-image/)

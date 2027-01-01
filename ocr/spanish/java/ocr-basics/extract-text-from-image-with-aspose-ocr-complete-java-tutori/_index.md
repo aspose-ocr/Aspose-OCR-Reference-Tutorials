@@ -290,6 +290,6 @@ Ahora que dominas lo básico, ¿por qué no experimentar? Prueba cambiar `OcrLan
 
 ## ¿Qué deberías aprender a continuación?
 
-- [Extraer texto de una imagen Java con Aspose.OCR modo detección de áreas](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Cómo OCR texto de imagen con idioma usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Convertir imagen a texto en Java usando Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Extraer texto de una imagen Java con Aspose.OCR modo detección de áreas](/ocr/es/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Cómo OCR texto de imagen con idioma usando Aspose.OCR](/ocr/es/java/ocr-operations/perform-ocr-language-selection/)
+- [Convertir imagen a texto en Java usando Aspose.OCR BufferedImage](/ocr/es/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

@@ -211,7 +211,7 @@ Chociaż podstawowa linia **set gpu layers** (`cfg.gpu_layers = 30`) działa w w
 
 ## Przegląd wizualny
 
-![Diagram ilustrujący **jak załadować model z Hugging Face** przy użyciu Aspose AI i gdzie stosowane są warstwy GPU](image.png)
+
 
 ## Częste pytania
 
@@ -244,6 +244,6 @@ Wypróbuj go,
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Wyodrębnij tekst z obrazu przy użyciu Aspose OCR – przewodnik krok po kroku](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Jak ustawić licencję Aspose OCR i zweryfikować ją w Javie](/ocr/english/java/ocr-basics/set-license/)
-- [Jak wykonać OCR tekstu obrazu w określonym języku przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Wyodrębnij tekst z obrazu przy użyciu Aspose OCR – przewodnik krok po kroku](/ocr/pl/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Jak ustawić licencję Aspose OCR i zweryfikować ją w Javie](/ocr/pl/java/ocr-basics/set-license/)
+- [Jak wykonać OCR tekstu obrazu w określonym języku przy użyciu Aspose.OCR](/ocr/pl/java/ocr-operations/perform-ocr-language-selection/)

@@ -220,7 +220,7 @@ java -cp ".:aspose-ocr-23.12.jar" SpellCorrectionTutorial
 - **Custom dictionaries:** 医療・法務など専門用語が多い場合は、`ocrEngine.getSpellCorrector().addUserDictionary(...)` でカスタム単語リストを投入。  
 - **Parallelism:** Java の `ForkJoinPool` で複数の OCR タスクを同時実行可能。ただし、各エンジンが画像バッファを保持するためメモリ使用量に注意。
 
-![Improve OCR accuracy example](/images/ocr-example.png){alt="改善された OCR 精度のスクリーンショット、補正された多言語テキストを表示"}
+
 
 ## Conclusion
 

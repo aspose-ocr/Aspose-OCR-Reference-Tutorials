@@ -42,7 +42,7 @@ url: /ru/net/ocr-optimization/run-ocr-on-png-with-gpu-complete-c-guide/
 
 К концу этого руководства вы сможете **запускать OCR на PNG**‑файлах на скорости GPU и уверенно управлять объёмом памяти ваших OCR‑задач.
 
-![Диаграмма, показывающая запуск OCR на PNG с ускорением GPU](run-ocr-on-png-diagram.png "пример запуска OCR на PNG")
+
 
 ## Предварительные требования
 

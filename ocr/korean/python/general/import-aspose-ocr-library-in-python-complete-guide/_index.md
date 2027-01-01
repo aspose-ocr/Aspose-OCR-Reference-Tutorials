@@ -221,6 +221,6 @@ Happy coding, and may your OCR results be crystal‑clear!
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 단계별 예제 코드를 제공합니다.
 
-- [Aspose OCR를 사용한 스트림에서 이미지 텍스트 추출 방법](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Aspose OCR를 이용한 이미지 인식 결과를 JSON으로 받는 방법](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Aspose.OCR for Java를 사용해 URL에서 이미지 OCR 수행하기](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Aspose OCR를 사용한 스트림에서 이미지 텍스트 추출 방법](/ocr/ko/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Aspose OCR를 이용한 이미지 인식 결과를 JSON으로 받는 방법](/ocr/ko/net/text-recognition/get-result-as-json/)
+- [Aspose.OCR for Java를 사용해 URL에서 이미지 OCR 수행하기](/ocr/ko/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

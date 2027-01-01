@@ -228,7 +228,7 @@ namespace ReceiptOcrDemo
 
 บันทึก, รัน `dotnet run`, แล้วคุณจะเห็นเนื้อหาใบเสร็จแสดงบนคอนโซล.
 
-![extract text from png example](receipt.png "extract text from png example")
+
 
 *รูปภาพด้านบนแสดงตัวอย่างใบเสร็จ PNG ที่โค้ดสามารถประมวลผลได้.*
 

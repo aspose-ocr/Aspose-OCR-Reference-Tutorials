@@ -38,7 +38,7 @@ We behandelen alles, van het installeren van de bibliotheek tot het afstemmen va
 
 Als je deze items klaar hebt, laten we dan beginnen.
 
-![Voorbeeld van handgeschreven herkenning](/images/handwritten-sample.jpg "Voorbeeld van handgeschreven herkenning")
+
 
 *(Alt‑tekst: “voorbeeld van hoe handgeschreven tekst te herkennen, toont een gescande handgeschreven notitie”)*
   

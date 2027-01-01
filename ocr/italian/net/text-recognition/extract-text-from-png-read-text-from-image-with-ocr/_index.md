@@ -230,7 +230,7 @@ namespace ReceiptOcrDemo
 
 Salva, esegui `dotnet run` e vedrai il contenuto della ricevuta stampato sulla console.
 
-![estrai testo da png esempio](receipt.png "estrai testo da png esempio")
+
 
 *L'immagine sopra mostra una ricevuta PNG di esempio che il codice può elaborare.*
 

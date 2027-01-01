@@ -226,6 +226,6 @@ Hello, Aspose OCR!
 
 ## สิ่งที่คุณควรเรียนต่อไป?
 
-- [บทแนะนำ Aspose OCR – การจดจำอักขระด้วยแสง](/ocr/english/)
-- [วิธีตั้งค่า License และตรวจสอบ Aspose.OCR License ใน Java](/ocr/english/java/ocr-basics/set-license/)
-- [วิธี OCR ข้อความในรูปภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [บทแนะนำ Aspose OCR – การจดจำอักขระด้วยแสง](/ocr/th/)
+- [วิธีตั้งค่า License และตรวจสอบ Aspose.OCR License ใน Java](/ocr/th/java/ocr-basics/set-license/)
+- [วิธี OCR ข้อความในรูปภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/th/java/ocr-operations/perform-ocr-language-selection/)

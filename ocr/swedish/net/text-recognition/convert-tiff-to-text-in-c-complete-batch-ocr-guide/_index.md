@@ -61,7 +61,7 @@ Vi kommer också att beröra bästa praxis för **batch bild‑till‑text‑kon
 
 Det är allt. Inga externa tjänster, inga API‑nycklar, bara ren C# och Aspose.
 
-![Skärmbild av en TIFF‑fil som bearbetas och den resulterande textfilen](/images/ocr-result.png "OCR‑resultat som visar konverterad TIFF till text‑utdata")
+
 
 *(Alt‑text: Skärmbild som visar konverterad TIFF till text‑utdata på skärmen)*
 
@@ -188,6 +188,6 @@ Prova den, justera parallellismen, och börja mata in de nygenererade textfilern
 
 ## Relaterade handledningar
 
-- [Extrahera text från bilder med OCR‑operation på mappar](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Extrahera text från bild – OCR‑optimering med Aspose.OCR för .NET](/ocr/english/net/ocr-optimization/)
-- [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extrahera text från bilder med OCR‑operation på mappar](/ocr/sv/net/ocr-configuration/ocr-operation-with-folder/)
+- [Extrahera text från bild – OCR‑optimering med Aspose.OCR för .NET](/ocr/sv/net/ocr-optimization/)
+- [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/sv/net/ocr-configuration/ocr-operation-with-language-selection/)

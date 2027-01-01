@@ -60,7 +60,7 @@ url: /ar/python/general/create-asposeai-instance-in-python-concise-ocr-guide/
 
 مكتبة Aspose AI OCR بايثون تجعل دمج OCR بسيطًا، لكن العديد من المطورين يتساءلون كيف **يتم تهيئة AsposeAI** بشكل صحيح والتقاط رسائل التشخيص. في الأقسام أدناه ستحصل على مثال كامل قابل للتنفيذ، وتفسيرات لأهمية كل سطر، ونصائح لتجنب الأخطاء الشائعة.
 
-![Create AsposeAI instance in Python code example](image.png "كود بايثون ينشئ كائن AsposeAI مع تسجيل اختياري")
+
 
 ## ما ستحتاجه
 
@@ -198,4 +198,4 @@ OCR succeeded, detected text length: 42
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [كيفية OCR نص الصورة مع اللغة باستخدام Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [كيفية OCR نص الصورة مع اللغة باستخدام Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-language-selection/)

@@ -242,6 +242,6 @@ Nếu bạn thấy hướng dẫn này hữu ích, hãy cân nhắc star repo As
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách sử dụng Aspose OCR để nhận kết quả JSON trong nhận dạng hình ảnh](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Cách trích xuất văn bản từ hình ảnh bằng Aspose.OCR cho .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Chuyển đổi hình ảnh thành văn bản – Thực hiện OCR trên hình ảnh từ URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Cách sử dụng Aspose OCR để nhận kết quả JSON trong nhận dạng hình ảnh](/ocr/vi/net/text-recognition/get-result-as-json/)
+- [Cách trích xuất văn bản từ hình ảnh bằng Aspose.OCR cho .NET](/ocr/vi/net/text-recognition/get-recognition-result/)
+- [Chuyển đổi hình ảnh thành văn bản – Thực hiện OCR trên hình ảnh từ URL](/ocr/vi/net/ocr-optimization/perform-ocr-on-image-from-url/)

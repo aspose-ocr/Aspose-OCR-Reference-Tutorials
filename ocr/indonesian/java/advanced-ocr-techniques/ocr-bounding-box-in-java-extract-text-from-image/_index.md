@@ -61,7 +61,7 @@ Jika Anda belum memiliki perpustakaan tersebut, cukup tambahkan dependensi Maven
 
 Sekarang mari kita mulai.
 
-![OCR bounding box example](ocr-bounding-box.png "OCR bounding box example")
+
 
 ## OCR Bounding Box: Menyiapkan Engine
 
@@ -185,6 +185,6 @@ public class OcrBoundingBoxDemo {
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Ekstrak Teks dari Gambar Java dengan Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Ekstrak Gambar Teks – Dasar OCR dengan Aspose.OCR untuk Java](/ocr/english/java/ocr-basics/)
-- [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Ekstrak Teks dari Gambar Java dengan Aspose.OCR Detect Areas Mode](/ocr/id/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Ekstrak Gambar Teks – Dasar OCR dengan Aspose.OCR untuk Java](/ocr/id/java/ocr-basics/)
+- [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/id/java/ocr-operations/perform-ocr-language-selection/)

@@ -268,6 +268,6 @@ Current OCR language: ar
 
 以下教學與本指南所示技術密切相關，能進一步擴展你的能力。每個資源都包含完整可執行的程式範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/zh-hant/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Extract OCR – OCR Configuration](/ocr/zh-hant/net/ocr-configuration/)

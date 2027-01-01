@@ -177,4 +177,4 @@ Aspose.OCR 附带多种滤镜：`GammaCorrectionFilter`、`ColorInversionFilter`
 
 祝编码愉快，愿你的 OCR 永远清晰如晶！
 
-![preprocess image OCR example](/images/ocr-preprocess-example.png "OCR 预处理步骤示意图")
+

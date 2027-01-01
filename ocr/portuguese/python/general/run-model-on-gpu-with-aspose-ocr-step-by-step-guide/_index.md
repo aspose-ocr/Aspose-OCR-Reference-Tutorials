@@ -129,7 +129,7 @@ print(result.text)
 
 ## Resumo visual
 
-![Run model on GPU diagram](run-model-on-gpu.png "Diagram showing model download, GPU layer allocation, and inference flow")
+
 
 *Alt text:* *diagrama de execução do modelo na GPU ilustrando o download de um repositório Hugging Face, a definição das camadas GPU e a execução do modelo Qwen2.5 via Aspose OCR.*
 

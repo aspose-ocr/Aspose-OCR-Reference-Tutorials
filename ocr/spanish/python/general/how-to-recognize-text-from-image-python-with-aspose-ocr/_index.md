@@ -257,4 +257,4 @@ Estas extensiones te permiten construir pipelines de procesamiento de documentos
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo ejecutar OCR en facturas – extraer texto de una imagen con Python](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
+- [Cómo ejecutar OCR en facturas – extraer texto de una imagen con Python](/ocr/es/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)

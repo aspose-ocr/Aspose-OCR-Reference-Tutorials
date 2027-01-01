@@ -111,7 +111,7 @@ Bây giờ engine đã sẵn sàng, chúng ta cần một hình ảnh để đư
 ```
 
 > **Image example**  
-> ![Sample PNG containing Cyrillic text used to recognize text from image](cyrillic_sample.png)
+> 
 
 Phương thức `OcrImage.FromFile` hỗ trợ PNG, JPEG, BMP và một số định dạng khác. Nếu bạn cần làm việc với một `Stream` (ví dụ, từ một web API), cũng có overload chấp nhận đối tượng `Stream`.
 
@@ -246,6 +246,6 @@ Nếu hướng dẫn này đã giúp bạn giải quyết vấn đề, hãy cho 
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã nguồn hoàn chỉnh cùng giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/vi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [recognize text image with Aspose OCR for multiple languages](/ocr/vi/net/ocr-settings/working-with-different-languages/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/vi/net/ocr-optimization/)

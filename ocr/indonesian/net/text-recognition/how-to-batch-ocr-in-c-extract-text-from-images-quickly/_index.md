@@ -38,7 +38,7 @@ Dalam tutorial ini kami akan menelusuri contoh lengkap yang siap dijalankan yang
 
 Tidak ada layanan eksternal, tidak ada file konfigurasi tersembunyi—hanya kode C# murni yang dapat Anda kompilasi dan jalankan hari ini.
 
-![Diagram illustrating how to batch ocr processing flow](/images/how-to-batch-ocr-flow.png "how to batch ocr flow diagram")
+
 
 ## Langkah 1: Instal Aspose.OCR dan Siapkan Proyek
 

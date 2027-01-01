@@ -227,4 +227,4 @@ Miłego kodowania i niech Twoje logi będą zawsze tak przejrzyste, jak wyniki O
 
 ---
 
-![how to log ai screenshot](image.png "how to log ai example")
+

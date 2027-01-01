@@ -263,6 +263,6 @@ def main(image_path: str, output_tsv: str = "extracted_table.tsv"):
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Aspose.OCR for .NET ile Görüntüden Tablo Nasıl Çıkarılır](/ocr/english/net/text-recognition/recognize-table/)
-- [OCR’da Dikdörtgenler Hazırlayarak Görüntüden Metin Nasıl Çıkarılır](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/tr/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Aspose.OCR for .NET ile Görüntüden Tablo Nasıl Çıkarılır](/ocr/tr/net/text-recognition/recognize-table/)
+- [OCR’da Dikdörtgenler Hazırlayarak Görüntüden Metin Nasıl Çıkarılır](/ocr/tr/net/ocr-optimization/prepare-rectangles/)

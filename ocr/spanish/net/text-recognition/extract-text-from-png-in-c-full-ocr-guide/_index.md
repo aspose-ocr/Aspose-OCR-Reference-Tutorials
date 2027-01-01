@@ -242,4 +242,4 @@ Si ya estás listo para el siguiente paso, prueba alimentar el mismo pipeline co
 
 ¿Tienes preguntas sobre casos límite, afinación de rendimiento o licencias? Deja un comentario o contacta a la comunidad de Aspose—¡feliz codificación!  
 
-![Ejemplo de extracción de texto de PNG](extract-text-png.png "Extracción de texto de PNG usando Aspose OCR")
+

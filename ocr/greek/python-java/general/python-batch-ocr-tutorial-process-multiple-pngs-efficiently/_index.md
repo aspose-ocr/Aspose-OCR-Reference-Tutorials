@@ -230,7 +230,7 @@ Output folder set to YOUR_DIRECTORY/ocr_results
 
 Έχετε ερωτήσεις; Μη διστάσετε να σχολιάσετε παρακάτω, και καλή προγραμματιστική!
 
-![Διάγραμμα ροής του python batch ocr tutorial που επεξεργάζεται πολλαπλά PNG αρχεία παράλληλα](/images/python-batch-ocr-workflow.png){.center width=600 alt="διαγράμματα ροής python batch ocr tutorial"}
+
 
 ---
 
@@ -238,6 +238,6 @@ Output folder set to YOUR_DIRECTORY/ocr_results
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Aspose OCR Tutorial – Οπτική Αναγνώριση Χαρακτήρων](/ocr/english/)
-- [Πώς να Batch OCR Εικόνες με Λίστα στο Aspose.OCR για .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose OCR Tutorial – Οπτική Αναγνώριση Χαρακτήρων](/ocr/el/)
+- [Πώς να Batch OCR Εικόνες με Λίστα στο Aspose.OCR για .NET](/ocr/el/net/ocr-configuration/ocr-operation-with-list/)
+- [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/el/net/ocr-configuration/ocr-operation-with-language-selection/)

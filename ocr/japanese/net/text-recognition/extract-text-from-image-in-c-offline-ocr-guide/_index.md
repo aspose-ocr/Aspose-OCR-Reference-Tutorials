@@ -145,7 +145,7 @@ class OfflineModeTutorial
 
 プログラムを実行します（ターミナルから `dotnet run`、または Visual Studio で F5）。正しく設定されていれば、**画像からテキストを抽出**した結果がコンソールに表示されます。
 
-![Extract text from image using Aspose OCR offline mode](extract-text-image.png)
+
 
 *画像の代替テキスト: 「Aspose OCR オフラインモードを使用した画像からのテキスト抽出」*  
 

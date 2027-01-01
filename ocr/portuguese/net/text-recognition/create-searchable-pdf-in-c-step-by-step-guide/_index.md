@@ -46,7 +46,7 @@ Nenhum hardware especial, nenhum serviço externo e nenhum arquivo de configura�
 
 ---
 
-![Exemplo de PDF pesquisável](/images/create-searchable-pdf.png "Criar PDF pesquisável a partir de um TIFF digitalizado usando Aspose OCR")
+
 
 ---
 

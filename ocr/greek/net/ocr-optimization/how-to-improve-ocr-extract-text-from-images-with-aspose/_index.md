@@ -192,4 +192,4 @@ namespace AsposeOcrDemo
 
 ---  
 
-![παράδειγμα βελτίωσης OCR](/images/aspose-ocr-example.png "βελτίωση OCR – πριν και μετά την εφαρμογή φίλτρων")
+

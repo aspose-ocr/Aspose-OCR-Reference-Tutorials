@@ -256,6 +256,6 @@ Có câu hỏi hoặc trường hợp sử dụng thú vị? Để lại bình l
 
 ## Bạn nên học gì tiếp theo?
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [How to Get OCR Results with Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/vi/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [How to Get OCR Results with Aspose.OCR for .NET](/ocr/vi/net/text-recognition/get-recognition-result/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/vi/net/text-recognition/recognize-pdf/)

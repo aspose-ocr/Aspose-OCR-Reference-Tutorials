@@ -76,7 +76,7 @@ Az Aspose‑s tapasztalat nem szükséges; csak egy alap Java környezet és egy
 
 Ha gyors indulást szeretnél, egyszerűen töltsd le a JAR-t az Aspose weboldaláról, és add hozzá a classpath-hez.
 
-![Diagram, amely bemutatja az OCR munkafolyamatot, amely szöveget felismer képről és technikai tartalmat nyer ki](ocr-workflow.png){alt="szöveg felismerése képről munkafolyamat diagram"}
+
 
 ## 1. lépés: Az Aspose OCR motor inicializálása
 
@@ -200,6 +200,6 @@ Nyugodtan hagyj megjegyzést, ha elakadsz, vagy oszd meg, hogyan szabadtad testr
 
 ## Kapcsolódó útmutatók
 
-- [szöveg felismerése képről Aspose OCR-rel – Teljes Java OCR útmutató](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Szöveg kinyerése képről Java-val Aspose.OCR Detect Areas mód használatával](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Hogyan OCR-eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [szöveg felismerése képről Aspose OCR-rel – Teljes Java OCR útmutató](/ocr/hu/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Szöveg kinyerése képről Java-val Aspose.OCR Detect Areas mód használatával](/ocr/hu/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Hogyan OCR-eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)

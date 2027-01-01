@@ -199,6 +199,6 @@ Ahora sabes exactamente cómo **cargar la licencia OCR**, aplicar instantáneame
 
 Los tutoriales siguientes cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funcionalidades adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo establecer la licencia Aspose OCR y verificarla en Java](/ocr/english/java/ocr-basics/set-license/)
-- [Cómo hacer OCR de texto en imágenes con idioma usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Cómo extraer texto de un TIFF con Aspose.OCR para Java](/ocr/english/java/ocr-operations/recognize-tiff/)
+- [Cómo establecer la licencia Aspose OCR y verificarla en Java](/ocr/es/java/ocr-basics/set-license/)
+- [Cómo hacer OCR de texto en imágenes con idioma usando Aspose.OCR](/ocr/es/java/ocr-operations/perform-ocr-language-selection/)
+- [Cómo extraer texto de un TIFF con Aspose.OCR para Java](/ocr/es/java/ocr-operations/recognize-tiff/)

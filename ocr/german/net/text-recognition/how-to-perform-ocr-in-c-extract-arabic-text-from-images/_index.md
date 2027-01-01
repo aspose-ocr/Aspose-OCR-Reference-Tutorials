@@ -223,4 +223,4 @@ Probieren Sie es aus – ändern Sie den Bildpfad, wechseln Sie die Sprache zu U
 
 Hinterlassen Sie gern einen Kommentar, falls Sie auf Probleme stoßen, oder teilen Sie, wie Sie dieses Muster für Ihre eigenen Projekte angepasst haben. Viel Spaß beim Coden!  
 
-![how to perform OCR example](images/ocr_flow.png "how to perform OCR example")
+

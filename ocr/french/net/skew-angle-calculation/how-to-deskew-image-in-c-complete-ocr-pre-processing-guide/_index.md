@@ -225,7 +225,7 @@ Si la sortie semble brouillée, vérifiez que l’image source n’est pas tourn
 
 ## Exemple d’image (Aide visuelle)
 
-![exemple de how to deskew image](/images/deskew-example.png)
+
 
 *L’image montre un avant/après d’un scan tourné de 12°, bruyant, qui a été deskewed et nettoyé.*
 

@@ -281,6 +281,6 @@ print("After first line  :", cleaned_struct["
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετα χαρακτηριστικά API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία προσαρμοσμένου OCR post‑processor σε Python με Aspose AI](/ocr/english/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/)
-- [Καθαρισμός κειμένου OCR με προσαρμοσμένο OCR Post Processor – Πλήρης οδηγός Python](/ocr/english/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/)
-- [Πώς να βελτιώσετε την ακρίβεια OCR με Aspose AI post‑processor](/ocr/english/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/)
+- [Δημιουργία προσαρμοσμένου OCR post‑processor σε Python με Aspose AI](/ocr/el/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/)
+- [Καθαρισμός κειμένου OCR με προσαρμοσμένο OCR Post Processor – Πλήρης οδηγός Python](/ocr/el/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/)
+- [Πώς να βελτιώσετε την ακρίβεια OCR με Aspose AI post‑processor](/ocr/el/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/)

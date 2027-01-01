@@ -44,7 +44,7 @@ Ebben az útmutatóban végigvezetünk a teljes folyamaton – beolvasott kép b
 
 Nincs szükség speciális hardverre, külső szolgáltatásokra, és nincs titkos konfigurációs fájl. Csak néhány NuGet hivatkozás, és már indulhatsz.
 
-![Create searchable PDF example](/images/create-searchable-pdf.png "Create searchable PDF from a scanned TIFF using Aspose OCR")
+
 
 ---
 

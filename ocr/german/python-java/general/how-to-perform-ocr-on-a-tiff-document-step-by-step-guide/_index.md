@@ -43,7 +43,7 @@ In diesem Tutorial führen wir Sie durch alles, was Sie wissen müssen: von der 
 
 Keine externen Dienste, keine Cloud‑Schlüssel – nur lokaler Code, der in Sekunden läuft.
 
-![Beispiel für OCR‑Ausführung](/images/ocr-example.png "Wie man OCR auf einem TIFF-Dokument durchführt")
+
 
 *Bildbeschreibung: Wie man OCR auf einem TIFF-Dokument durchführt – Vorschau des extrahierten Textes.*
 

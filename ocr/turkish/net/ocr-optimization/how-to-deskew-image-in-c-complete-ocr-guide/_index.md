@@ -232,4 +232,4 @@ Kodlamaktan keyif alın, ve OCR sonuçlarınız kristal gibi net olsun!
 
 --- 
 
-![görüntüyü nasıl düzeltiriz örneği](/images/deskew-example.png "görüntüyü nasıl düzeltiriz")
+

@@ -44,7 +44,7 @@ url: /th/java/ocr-operations/recognize-text-from-image-with-aspose-ocr-java-comp
 
 > **เคล็ดลับมืออาชีพ:** หากคุณวางแผนจะประมวลผลภาพจำนวนมาก, ควรโหลดเป็นสตรีมเพื่อหลีกเลี่ยงการรั่วของ file‑handle.
 
-![Diagram showing OCR pipeline – recognize text from image](ocr-pipeline.png)
+
 
 *ข้อความแทนภาพ: แผนภาพที่แสดงขั้นตอนการจดจำข้อความจากภาพโดยใช้ Aspose OCR.*
 

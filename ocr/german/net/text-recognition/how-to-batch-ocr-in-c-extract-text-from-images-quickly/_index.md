@@ -38,7 +38,7 @@ In diesem Tutorial führen wir Sie durch ein komplettes, sofort ausführbares Be
 
 Keine externen Dienste, keine versteckten Konfigurationsdateien – nur reiner C#‑Code, den Sie noch heute kompilieren und ausführen können.
 
-![Diagramm, das den Ablauf der Batch‑OCR‑Verarbeitung veranschaulicht](/images/how-to-batch-ocr-flow.png "Diagramm zum Batch‑OCR‑Fluss")
+
 
 ## Schritt 1: Aspose.OCR installieren und das Projekt einrichten
 

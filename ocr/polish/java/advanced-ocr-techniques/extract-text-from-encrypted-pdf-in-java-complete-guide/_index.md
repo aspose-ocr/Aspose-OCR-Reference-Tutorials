@@ -60,7 +60,7 @@ W tym tutorialu pokażemy dokładnie, jak **konwertować PDF na tekst w Javie**,
 
 Jeśli masz już te elementy, świetnie — przechodzimy do działania.
 
-![przykład wyodrębniania tekstu z zaszyfrowanego pdf w Javie](image.png)  
+  
 *Alt text: przykład wyodrębniania tekstu z zaszyfrowanego pdf w Javie pokazujący fragment kodu i wynik*
 
 ## Krok 1: Zastosuj licencję Aspose OCR  
@@ -225,6 +225,6 @@ Jeśli interesują Cię inne sposoby **konwertowania PDF na tekst w Javie**, zaj
 
 ## Co powinieneś nauczyć się dalej?
 
-- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/pl/java/ocr-operations/)
+- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/pl/java/ocr-basics/)
+- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/pl/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

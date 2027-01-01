@@ -243,4 +243,4 @@ Ha hasznosnak találtad ezt az útmutatót, adj egy csillagot, oszd meg egy koll
 
 ---  
 
-![how to recognize hindi example](images/hindi_ocr_demo.png)
+

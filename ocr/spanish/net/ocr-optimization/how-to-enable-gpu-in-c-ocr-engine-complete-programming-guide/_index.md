@@ -210,7 +210,7 @@ Hemos cubierto **cómo habilitar GPU** en un motor OCR de C#, te mostramos cómo
 
 Si encuentras algún obstáculo o tienes ideas de mejora, deja un comentario—¡feliz codificación!  
 
-![cómo habilitar gpu en motor OCR](/images/ocr-gpu-setup.png "Diagrama que muestra la canalización OCR con GPU habilitada – cómo habilitar gpu")
+
 
 ---
 
@@ -218,6 +218,6 @@ Si encuentras algún obstáculo o tienes ideas de mejora, deja un comentario—�
 
 Los tutoriales siguientes cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [How to Use Aspose to Recognize Image from Stream in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/es/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [How to Use Aspose to Recognize Image from Stream in OCR Image Recognition](/ocr/es/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/es/net/ocr-settings/set-threshold-value/)

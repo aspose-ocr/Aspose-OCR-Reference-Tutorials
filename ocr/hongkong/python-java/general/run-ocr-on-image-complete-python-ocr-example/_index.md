@@ -36,7 +36,7 @@ url: /zh-hant/python-java/general/run-ocr-on-image-complete-python-ocr-example/
 
 就這樣。沒有大型相依套件、沒有外部服務，純粹使用 Python。
 
-![run OCR on image example showing a scanned invoice](/images/run-ocr-on-image.png)
+
 
 *Alt text: 執行影像 OCR 範例 – 正在處理的掃描發票*
 

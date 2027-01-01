@@ -185,4 +185,4 @@ public class CreateSearchablePdf {
 
 有關邊緣案例、授權或效能調校的問題嗎？歡迎在下方留言，祝開發順利！
 
-![Diagram illustrating OCR pipeline – create searchable pdf](/images/ocr-pipeline.png "建立可搜尋 PDF 流程圖")
+

@@ -175,4 +175,4 @@ Készen állsz a következő kihívásra? Próbáld meg az OCR kimenetet egy ker
 
 ---
 
-![példa az aspose OCR használatára](/images/aspose-ocr-handwriting.png "hogyan használjuk az aspose OCR-t kézírásos jegyzetek olvasásához")
+

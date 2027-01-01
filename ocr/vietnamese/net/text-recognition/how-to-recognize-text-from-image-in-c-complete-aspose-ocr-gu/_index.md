@@ -225,12 +225,12 @@ Hãy thử, điều chỉnh batch size, và quan sát tốc độ OCR của bạ
 
 Có câu hỏi hay hình ảnh khó xử lý? Để lại bình luận bên dưới, chúng ta cùng giải quyết. Chúc bạn lập trình vui vẻ!  
 
-![cách nhận diện văn bản từ hình ảnh bằng Aspose OCR GPU](ocr_gpu_example.png)
+
 
 ## What Should You Learn Next?
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/vi/java/ocr-operations/perform-ocr-language-selection/)
+- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/vi/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/vi/net/text-recognition/get-result-as-json/)

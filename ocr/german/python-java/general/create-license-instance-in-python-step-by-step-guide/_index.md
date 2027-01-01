@@ -229,6 +229,6 @@ Haben Sie Fragen zu Deployment, Docker oder dem Umgang mit mehreren Lizenzen? Hi
 
 ## Was Sie als Nächstes lernen sollten
 
-- [Aspose OCR Tutorial – Optische Zeichenerkennung](/ocr/english/)
-- [Wie man Lizenz setzt und Aspose.OCR Lizenz in Java überprüft](/ocr/english/java/ocr-basics/set-license/)
-- [Wie man Bildtext mit Sprache mittels Aspose.OCR OCRt](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR Tutorial – Optische Zeichenerkennung](/ocr/de/)
+- [Wie man Lizenz setzt und Aspose.OCR Lizenz in Java überprüft](/ocr/de/java/ocr-basics/set-license/)
+- [Wie man Bildtext mit Sprache mittels Aspose.OCR OCRt](/ocr/de/java/ocr-operations/perform-ocr-language-selection/)

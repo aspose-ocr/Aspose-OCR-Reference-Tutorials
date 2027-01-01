@@ -327,6 +327,6 @@ class Program
 
 ## What Should You Learn Next?
 
-- [Aspose.OCR for .NET を使用した画像からテーブルを抽出する方法](/ocr/english/net/text-recognition/recognize-table/)
-- [画像からテキストを抽出 – Aspose.OCR for .NET による OCR 最適化](/ocr/english/net/ocr-optimization/)
-- [OCR で矩形領域を準備して画像からテキストを抽出する方法](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Aspose.OCR for .NET を使用した画像からテーブルを抽出する方法](/ocr/ja/net/text-recognition/recognize-table/)
+- [画像からテキストを抽出 – Aspose.OCR for .NET による OCR 最適化](/ocr/ja/net/ocr-optimization/)
+- [OCR で矩形領域を準備して画像からテキストを抽出する方法](/ocr/ja/net/ocr-optimization/prepare-rectangles/)

@@ -195,7 +195,7 @@ R: Elabora le immagini in blocchi, scrivi ogni risultato in un database o in una
 **D: È possibile personalizzare il dizionario del correttore ortografico?**  
 R: Sì. Usa `ai_processor.set_custom_dictionary(["Invoice", "VAT", "Subtotal"])` prima di eseguire il post‑processore.
 
-![Esempio di estrazione testo da immagine](extract_text_image.png "Estrai testo da immagine con Aspose OCR")
+
 
 ---
 

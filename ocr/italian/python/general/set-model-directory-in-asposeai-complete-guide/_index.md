@@ -250,6 +250,6 @@ Sperimenta, prova a rompere le cose, poi applica i consigli di pulizia sopra. Se
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API e a esplorare approcci alternativi nei tuoi progetti.
 
-- [Come Impostare la Licenza e Verificare la Licenza Aspose.OCR in Java](/ocr/english/java/ocr-basics/set-license/)
-- [Imposta il Numero di Thread per Migliorare la Precisione OCR in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
-- [Come Impostare il Valore di Soglia nel Riconoscimento Immagini OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Come Impostare la Licenza e Verificare la Licenza Aspose.OCR in Java](/ocr/it/java/ocr-basics/set-license/)
+- [Imposta il Numero di Thread per Migliorare la Precisione OCR in .NET](/ocr/it/net/ocr-settings/set-threads-count/)
+- [Come Impostare il Valore di Soglia nel Riconoscimento Immagini OCR](/ocr/it/net/ocr-settings/set-threshold-value/)

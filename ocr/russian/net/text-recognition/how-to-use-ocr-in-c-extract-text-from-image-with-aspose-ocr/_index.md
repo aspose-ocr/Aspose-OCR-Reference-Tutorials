@@ -42,7 +42,7 @@ url: /ru/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-with-a
 
 Вот и всё. Если у вас отмечены все пункты, вы готовы приступать.
 
-![Диаграмма, показывающая рабочий процесс OCR – как использовать OCR для извлечения текста из изображения](/images/ocr-workflow.png)
+
 
 ## Шаг 1: Установите Aspose.OCR и добавьте пространства имён
 

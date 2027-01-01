@@ -165,7 +165,7 @@ Nem olyan olvasható, mint a többlépéses változat, de bemutatja, hogy a **mo
 
 ## Képillusztráció
 
-![gépi tanulási modellek diagramja, amely bemutatja az import → lekérdezés → kimenet folyamatot](image.png "A modell‑listázási folyamat diagramja")
+
 
 *Alt szöveg*: “gépi tanulási modellek diagram, amely bemutatja az import, lekérdezés és kimenet lépéseit”
 

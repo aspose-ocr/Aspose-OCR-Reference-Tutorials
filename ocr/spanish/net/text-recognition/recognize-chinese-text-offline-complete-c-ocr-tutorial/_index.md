@@ -196,6 +196,6 @@ Si te interesa extraer texto de otros formatos de imagen, el mismo patrón se ap
 
 ---
 
-![recognize chinese text example](/images/recognize-chinese-text.png "Screenshot showing recognize chinese text output in console")
+
 
 ---

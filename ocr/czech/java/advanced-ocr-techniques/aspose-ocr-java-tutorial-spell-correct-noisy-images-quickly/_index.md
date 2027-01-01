@@ -191,12 +191,12 @@ Právě jsme dokončili **aspose ocr java tutorial**, který vás provede načí
 
 Vyzkoušejte kód, experimentujte s různými obrázky a nechte engine pro opravu pravopisu, aby vás překvapila. Máte otázky nebo obtížný obrázek, který odmítá spolupracovat? Zanechte komentář níže — šťastné kódování!  
 
-![Snímek obrazovky výstupu OCR v konzoli – aspose ocr java tutorial](/images/ocr-console-output.png "výstup aspose ocr java tutorial")
+
 
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak nastavit licenci a ověřit licenci Aspose.OCR v Javě](/ocr/english/java/ocr-basics/set-license/)
-- [Extrahování textu z obrázků – základy OCR s Aspose.OCR pro Java](/ocr/english/java/ocr-basics/)
-- [Extrahování textu z obrázku v Javě s Aspose.OCR Detekční režim oblastí](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Jak nastavit licenci a ověřit licenci Aspose.OCR v Javě](/ocr/cs/java/ocr-basics/set-license/)
+- [Extrahování textu z obrázků – základy OCR s Aspose.OCR pro Java](/ocr/cs/java/ocr-basics/)
+- [Extrahování textu z obrázku v Javě s Aspose.OCR Detekční režim oblastí](/ocr/cs/java/ocr-operations/perform-ocr-detect-areas-mode/)

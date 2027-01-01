@@ -182,4 +182,4 @@ Känn dig fri att experimentera – byt ut OCR‑bakänden, justera förbehandli
 
 Har du frågor om kantfall, språkpaket eller prestandaoptimering? Lämna en kommentar nedan, och lycka till med kodandet! 
 
-![hur man OCR:ar i Python‑exempel](/images/ocr-python-example.png "Skärmbild av hur man OCR:ar i Python‑skriptets utskrift")
+

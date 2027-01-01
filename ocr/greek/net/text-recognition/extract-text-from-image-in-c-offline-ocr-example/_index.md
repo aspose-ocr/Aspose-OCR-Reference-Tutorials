@@ -41,7 +41,7 @@ url: /el/net/text-recognition/extract-text-from-image-in-c-offline-ocr-example/
 
 ---
 
-![Εξαγωγή κειμένου από εικόνα χρησιμοποιώντας Aspose OCR σε φωτογραφία διαβατηρίου](/images/ocr-passport.jpg "εξαγωγή κειμένου από εικόνα")
+
 
 ## Βήμα 1: Ρύθμιση του Έργου για Εξαγωγή Κειμένου από Εικόνα
 

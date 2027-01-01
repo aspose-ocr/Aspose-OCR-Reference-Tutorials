@@ -217,5 +217,5 @@ python ocr_receipt.py
 
 このガイドで示した手法を基に、密接に関連するトピックを扱う以下のチュートリアルをご覧ください。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Aspose.OCR を使用した言語別画像テキスト OCR の方法](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [C# で OCR を実行する方法 – Aspose OCR を使用して画像からテキストを抽出](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
+- [Aspose.OCR を使用した言語別画像テキスト OCR の方法](/ocr/ja/java/ocr-operations/perform-ocr-language-selection/)
+- [C# で OCR を実行する方法 – Aspose OCR を使用して画像からテキストを抽出](/ocr/ja/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)

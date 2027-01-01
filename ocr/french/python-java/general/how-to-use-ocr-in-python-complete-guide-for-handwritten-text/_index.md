@@ -253,6 +253,6 @@ Vous avez une image difficile qui refuse toujours de coopérer ? Laissez un co
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment utiliser AspOCR : filtres de prétraitement d'image OCR pour .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Comment extraire du texte d'une image en préparant des rectangles dans OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Extraire le texte d'une image C# avec sélection de langue en utilisant Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Comment utiliser AspOCR : filtres de prétraitement d'image OCR pour .NET](/ocr/fr/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Comment extraire du texte d'une image en préparant des rectangles dans OCR](/ocr/fr/net/ocr-optimization/prepare-rectangles/)
+- [Extraire le texte d'une image C# avec sélection de langue en utilisant Aspose.OCR](/ocr/fr/net/ocr-configuration/ocr-operation-with-language-selection/)

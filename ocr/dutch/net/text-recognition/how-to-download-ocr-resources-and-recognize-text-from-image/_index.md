@@ -129,7 +129,7 @@ Het uitvoeren van het programma zou iets moeten weergeven zoals:
 
 Dat is de Hindi‑zin “Hello World” die uit de afbeelding is geëxtraheerd—bewijs dat je succesvol **OCR**‑bronnen hebt **gedownload**, de engine hebt geconfigureerd, en **tekst uit afbeelding** hebt herkend.
 
-![How to download OCR resources diagram](images/ocr-download-diagram.png "How to download OCR resources")
+
 
 *Afbeeldings‑alt‑tekst: Hoe OCR‑bronnen te downloaden voor offline verwerking.*
 

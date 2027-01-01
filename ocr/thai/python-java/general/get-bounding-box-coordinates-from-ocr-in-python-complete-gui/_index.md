@@ -296,5 +296,5 @@ def box_to_rect(box):
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโครงการของคุณ
 
-- [วิธีใช้ Aspose OCR เพื่อรับผลลัพธ์เป็น JSON ในการจดจำภาพ](/ocr/english/net/text-recognition/get-result-as-json/)
-- [วิธีดึงข้อความจากภาพโดยเตรียมสี่เหลี่ยมใน OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [วิธีใช้ Aspose OCR เพื่อรับผลลัพธ์เป็น JSON ในการจดจำภาพ](/ocr/th/net/text-recognition/get-result-as-json/)
+- [วิธีดึงข้อความจากภาพโดยเตรียมสี่เหลี่ยมใน OCR](/ocr/th/net/ocr-optimization/prepare-rectangles/)

@@ -75,7 +75,7 @@ url: /ru/net/ocr-configuration/create-searchable-pdf-from-an-image-full-step-by-
 
 ---
 
-![Пример создания поискового PDF, показывающий изображение счета, преобразованное в PDF с скрытым текстовым слоем](/images/create-searchable-pdf.png)
+
 
 ## Шаг 1: Инициализация OCR‑движка – **how to ocr image**
 
@@ -231,6 +231,6 @@ namespace SearchablePdfDemo
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом материале. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/ru/net/text-recognition/recognize-pdf/)
+- [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/ru/net/ocr-optimization/save-multipage-result-as-document/)
+- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/ru/net/image-and-drawing-recognition/perform-ocr-on-image/)

@@ -34,7 +34,7 @@ I den här handledningen går vi igenom ett komplett, körbart C#‑exempel som 
 
 ---
 
-![hur man ocr arabisk exempel](/images/arabic-ocr-sample.png "hur man ocr arabisk – exempel på arabisk skylt")
+
 
 *Bildtext:* **hur man ocr arabisk – exempel på arabisk skylt**  
 

@@ -240,4 +240,4 @@ Bir sonraki meydan okumaya hazır mısınız? **Dil algılama** adımı ekleyin 
 
 Kodlamanın tadını çıkarın, ve görüntüleriniz her zaman mükemmel düz olsun!
 
-![Illustration of a corrected document after deskewing](deskewed_example.png "how to deskew image")
+

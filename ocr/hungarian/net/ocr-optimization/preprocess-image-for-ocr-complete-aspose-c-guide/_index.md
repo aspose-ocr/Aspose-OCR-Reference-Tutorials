@@ -61,7 +61,7 @@ Ebben az útmutatóban egy valós példán keresztül mutatjuk be, hogyan **run 
 
 Az Aspose-s tapasztalat nem szükséges; elegendő egy alap C# háttér és a Visual Studio (vagy a kedvenc IDE-d). Kezdjünk is.
 
-![Kép előfeldolgozása OCR példája](preprocess-ocr.png "Preprocess image for OCR")
+
 
 ## 1. lépés: Az Aspose.OCR motor beállítása – Preprocess Image for OCR
 
@@ -217,6 +217,6 @@ Nyugodtan kísérletezz a szűrőértékekkel, próbálj ki különböző képfo
 
 ## Kapcsolódó oktatóanyagok
 
-- [Kép előfeldolgozása OCR-hez Aspose.OCR szűrőkkel .NET-hez](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Szöveg kinyerése képből – OCR optimalizálás Aspose.OCR-rel .NET-hez](/ocr/english/net/ocr-optimization/)
-- [Képszöveg kinyerése C#‑ban nyelvválasztással Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Kép előfeldolgozása OCR-hez Aspose.OCR szűrőkkel .NET-hez](/ocr/hu/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Szöveg kinyerése képből – OCR optimalizálás Aspose.OCR-rel .NET-hez](/ocr/hu/net/ocr-optimization/)
+- [Képszöveg kinyerése C#‑ban nyelvválasztással Aspose.OCR használatával](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)

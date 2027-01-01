@@ -194,6 +194,6 @@ Wenn Sie daran interessiert sind, Text aus anderen Bildformaten zu extrahieren, 
 
 ---
 
-![recognize chinese text example](/images/recognize-chinese-text.png "Screenshot showing recognize chinese text output in console")
+
 
 ---

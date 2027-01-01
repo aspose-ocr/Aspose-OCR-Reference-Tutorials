@@ -246,6 +246,6 @@ engine.dispose()
 
 以下教學與本指南緊密相關，能進一步深化你對 API 功能的掌握，並探索其他實作方式。
 
-- [使用 Aspose.OCR 以語言選擇抽取影像文字（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [使用 Aspose.OCR for .NET 進行影像 OCR 最佳化](/ocr/english/net/ocr-optimization/)
-- [從 URL 執行影像 OCR – 轉換影像為文字](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [使用 Aspose.OCR 以語言選擇抽取影像文字（C#）](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [使用 Aspose.OCR for .NET 進行影像 OCR 最佳化](/ocr/zh-hant/net/ocr-optimization/)
+- [從 URL 執行影像 OCR – 轉換影像為文字](/ocr/zh-hant/net/ocr-optimization/perform-ocr-on-image-from-url/)

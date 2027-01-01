@@ -199,7 +199,7 @@ print(result)
 
 ### Visual Overview  
 
-![Diagram showing two ROI polygons on a sample image](roi_diagram.png){alt="παράδειγμα δημιουργίας roi polygon που δείχνει δύο επιλεγμένες περιοχές"}
+
 
 Το διάγραμμα απεικονίζει πώς τα δύο ορθογώνια (μπλε και πράσινο) τοποθετούνται πάνω στην υποκείμενη εικόνα, επισημαίνοντας ακριβώς τι θα διαβάσει η μηχανή OCR.
 

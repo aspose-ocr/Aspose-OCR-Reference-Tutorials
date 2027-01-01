@@ -279,12 +279,12 @@ if __name__ == "__main__":
 
 에지 케이스에 대한 질문이 있거나 멋진 활용 사례를 공유하고 싶다면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되시고, 이미지를 검색 가능한 텍스트로 변환하는 재미를 만끽하세요!  
 
-![이미지에서 언어 감지 방법](ocr-demo.png "Python OCR을 사용해 이미지에서 언어를 감지하는 화면 캡처")
+
 
 ## 다음에 배울 내용은 무엇인가요?
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하며, 밀접하게 연관된 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공해 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [Aspose OCR을 사용해 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Aspose.OCR을 이용한 언어 선택 이미지 텍스트 추출 (C#)](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [AspOCR 사용법: .NET용 이미지 전처리 OCR 필터](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Aspose OCR을 사용해 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/ko/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Aspose.OCR을 이용한 언어 선택 이미지 텍스트 추출 (C#)](/ocr/ko/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [AspOCR 사용법: .NET용 이미지 전처리 OCR 필터](/ocr/ko/net/ocr-optimization/preprocessing-filters-for-image/)

@@ -172,7 +172,7 @@ print(result.text)   # assuming the result object has a `text` attribute
 
 ## ビジュアル概要（任意）
 
-![Diagram showing configure aspose ocr model workflow](image.png)
+
 
 *この図は import → configuration → engine initialization → OCR execution の流れを示し、特に自動ダウンロードのステップをハイライトしています。*
 
@@ -220,6 +220,6 @@ print(result.text)   # assuming the result object has a `text` attribute
 
 以下のチュートリアルは、本ガイドで示した手法に密接に関連するテーマを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを試したりするのに役立ちます。
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/ja/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/ja/net/text-recognition/get-recognition-result/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/ja/net/ocr-configuration/ocr-operation-with-language-selection/)

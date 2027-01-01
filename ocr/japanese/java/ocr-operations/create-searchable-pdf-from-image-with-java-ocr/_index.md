@@ -104,7 +104,7 @@ Aspose ではこのステップがシンプルです。`recognizeToPdf` が認�
 
 プログラムを実行し、`french_invoice_searchable.pdf` を開きます。請求書に確実に存在する単語（例: “Total”）で検索してみてください。ハイライトが正しい位置に表示されれば **検索可能な PDF を作成** できています。  
 
-![検索可能なPDFの例](example.png)<!-- alt text includes primary keyword -->
+<!-- alt text includes primary keyword -->
 
 ### 期待される出力
 

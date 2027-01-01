@@ -121,7 +121,7 @@ Meeting notes:
 - Review budget next week
 ```
 
-![how to ocr handwriting example output](handwriting_ocr_result.png)
+
 
 *Kép alternatív szövege: how to ocr handwriting example output, amely a kézírásos jegyzetből felismert szöveget mutatja.*
 
@@ -220,6 +220,6 @@ Most, hogy megtanultad **hogyan OCR‑elj kézírást**, gondolj ezekre a bőví
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, és a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatot tartalmaz, hogy további API‑funkciókat saját projektjeidben is felfedezhess.
 
-- [Képek szövegének kinyerése – OCR alapok Aspose.OCR‑ral Java‑hoz](/ocr/english/java/ocr-basics/)
-- [Hogyan OCR‑elj képet nyelvvel az Aspose.OCR‑ban](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Hogyan nyerj ki szöveget képből téglalapok előkészítésével az OCR‑ban](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Képek szövegének kinyerése – OCR alapok Aspose.OCR‑ral Java‑hoz](/ocr/hu/java/ocr-basics/)
+- [Hogyan OCR‑elj képet nyelvvel az Aspose.OCR‑ban](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)
+- [Hogyan nyerj ki szöveget képből téglalapok előkészítésével az OCR‑ban](/ocr/hu/net/ocr-optimization/prepare-rectangles/)

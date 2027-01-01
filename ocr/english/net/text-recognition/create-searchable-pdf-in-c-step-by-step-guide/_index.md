@@ -44,7 +44,7 @@ No special hardware, no external services, and no secret configuration files. Ju
 
 ---
 
-![Create searchable PDF example](/images/create-searchable-pdf.png "Create searchable PDF from a scanned TIFF using Aspose OCR")
+
 
 ---
 

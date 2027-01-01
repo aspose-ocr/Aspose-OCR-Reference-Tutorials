@@ -118,7 +118,7 @@ Wenn Sie das Programm ausführen, sollten Sie etwa Folgendes sehen:
 
 Das ist der **Bild in Text umwandeln**‑Moment, auf den Sie gewartet haben.
 
-![c# OCR tutorial – Beispielausgabe des erkannten Textes](/images/ocr-sample-output.png)
+
 
 *Alt-Text: c# OCR tutorial zeigt extrahierten Text aus einem JPEG‑Bild.*
 

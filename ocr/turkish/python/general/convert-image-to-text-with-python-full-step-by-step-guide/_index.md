@@ -85,7 +85,7 @@ print(ocr_result.text[:200])  # Show first 200 characters for sanity check
 
 `ocr_result.text` özelliği, fotoğraftan çıkarılan ham dizeyi içerir. Bu aşamada muhtemelen rastgele noktalama işaretleri, satır sonu tuhaflıkları veya birkaç yazım hatası göreceksiniz — tam da çözmek istediğimiz sorun.
 
-![convert image to text workflow](image.png){alt="görüntüyü metne dönüştürme iş akışı diyagramı"}
+
 
 ---
 

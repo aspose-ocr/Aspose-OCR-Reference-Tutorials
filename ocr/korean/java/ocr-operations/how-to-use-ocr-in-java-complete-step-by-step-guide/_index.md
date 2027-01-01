@@ -192,4 +192,4 @@ public class OcrDemo {
 
 OCR, 이미지 전처리, 혹은 Java 통합에 대해 더 궁금한 점이 있나요? 댓글을 남겨 주세요. 즐거운 코딩 되세요! 
 
-![OCR 사용 예시](/images/ocr-demo.png "how to use OCR – 전처리와 결과를 보여주는 Java 예시")
+

@@ -197,7 +197,7 @@ Alla dessa tillägg bygger fortfarande på de grundsteg vi gick igenom: initiera
 
 ## Visuell sammanfattning
 
-![exempel på hur man använder OCR](/images/ocr-example.png "hur man använder OCR i C# med Aspose OCR")
+
 
 *Diagrammet ovan illustrerar flödet från att ladda en bild till att mottaga den igenkända texten.*
 

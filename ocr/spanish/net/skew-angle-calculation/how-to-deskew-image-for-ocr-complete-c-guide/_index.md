@@ -221,4 +221,4 @@ Desde la primera línea de código hasta la salida final limpia, los pasos son s
 
 ¡Feliz codificación, y que tus imágenes estén siempre perfectamente rectas! 
 
-![Illustration of a corrected document after deskewing](deskewed_example.png "how to deskew image")
+

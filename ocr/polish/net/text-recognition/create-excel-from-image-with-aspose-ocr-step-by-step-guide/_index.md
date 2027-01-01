@@ -234,6 +234,6 @@ Wypróbuj to na kilku przykładowych zrzutach ekranu — może paragon sprzedaż
 
 Gotowy na kolejne wyzwanie? Spróbuj połączyć ten przepływ pracy z automatycznym procesorem załączników e‑mail, lub eksperymentuj z Aspose PDF, aby wyciągać tabele bezpośrednio z PDF‑ów. Nie ma ograniczeń.
 
-![Create Excel from Image example](image.png "Create Excel from image - Aspose OCR output")
+
 
 *Podpis obrazu: Wygenerowany plik Excel odzwierciedla oryginalną tabelę uchwyconą w PNG.*

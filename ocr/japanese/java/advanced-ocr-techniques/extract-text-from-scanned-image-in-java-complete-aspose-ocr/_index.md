@@ -75,7 +75,7 @@ url: /ja/java/advanced-ocr-techniques/extract-text-from-scanned-image-in-java-co
 
 このチュートリアルの最後までに、**スキャン画像からテキストを抽出** できるようになり、プロダクションパイプラインで *tiff からテキストを認識* する際にスレッド数を調整する重要性が理解できるようになります。
 
-![スキャン画像からテキストを抽出した例](example.png "スキャンされた TIFF 画像から抽出されたテキストを示すスクリーンショット")
+
 
 ## 前提条件
 
@@ -253,6 +253,6 @@ A: 画像が完全に白くないか、正しい言語が設定されている�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.OCR for Java で tiff を認識する方法](/ocr/english/java/ocr-operations/recognize-tiff/)
-- [テキスト画像抽出 – Aspose.OCR for Java の OCR 基礎](/ocr/english/java/ocr-basics/)
-- [Aspose.OCR Detect Areas モードで Java の画像からテキストを抽出](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Aspose.OCR for Java で tiff を認識する方法](/ocr/ja/java/ocr-operations/recognize-tiff/)
+- [テキスト画像抽出 – Aspose.OCR for Java の OCR 基礎](/ocr/ja/java/ocr-basics/)
+- [Aspose.OCR Detect Areas モードで Java の画像からテキストを抽出](/ocr/ja/java/ocr-operations/perform-ocr-detect-areas-mode/)

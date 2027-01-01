@@ -260,12 +260,12 @@ python ocr_pdf.py > extracted_text.txt
 
 암호화된 PDF 처리나 클라우드 스토리지와의 연동에 관한 질문이 있나요? 아래 댓글로 남겨 주세요—행복한 코딩 되세요! 
 
-![OCR PDF 워크플로우 다이어그램 – PDF OCR 방법, 스트림에서 PDF 로드, 페이지 인식, 텍스트 추출](ocr-pdf-workflow.png "PDF OCR 방법 워크플로우 다이어그램")
+
 
 ## 다음에 배울 내용은 무엇인가요?
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하며, 밀접하게 연관된 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 제공해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [Aspose.OCR를 이용한 .NET에서 PDF OCR 방법](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Aspose.OCR for .NET을 사용해 이미지에서 텍스트 추출하는 방법](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Aspose.OCR for .NET을 사용해 ZIP 아카이브에서 텍스트 추출하는 방법](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [Aspose.OCR를 이용한 .NET에서 PDF OCR 방법](/ocr/ko/net/text-recognition/recognize-pdf/)
+- [Aspose.OCR for .NET을 사용해 이미지에서 텍스트 추출하는 방법](/ocr/ko/net/text-recognition/get-recognition-result/)
+- [Aspose.OCR for .NET을 사용해 ZIP 아카이브에서 텍스트 추출하는 방법](/ocr/ko/net/ocr-configuration/ocr-operation-with-archive/)

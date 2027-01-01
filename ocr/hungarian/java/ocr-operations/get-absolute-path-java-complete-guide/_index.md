@@ -249,6 +249,6 @@ Boldog kódolást!
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek az ebben az útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan állíts be Aspose OCR licencet és ellenőrizd Java-ban](/ocr/english/java/ocr-basics/set-license/)
-- [Hogyan OCR-elj PDF dokumentumokat az Aspose.OCR for Java segítségével](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [Hogyan nyerj ki szöveget URL‑ről származó képből az Aspose.OCR for Java használatával](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Hogyan állíts be Aspose OCR licencet és ellenőrizd Java-ban](/ocr/hu/java/ocr-basics/set-license/)
+- [Hogyan OCR-elj PDF dokumentumokat az Aspose.OCR for Java segítségével](/ocr/hu/java/ocr-operations/recognize-pdf/)
+- [Hogyan nyerj ki szöveget URL‑ről származó képből az Aspose.OCR for Java használatával](/ocr/hu/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

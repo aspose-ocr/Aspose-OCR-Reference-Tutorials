@@ -63,7 +63,7 @@ Omówimy także najlepsze praktyki **batch image to text conversion**, więc na 
 
 To wszystko. Żadnych zewnętrznych usług, żadnych kluczy API, tylko czysty C# i Aspose.
 
-![Zrzut ekranu pliku TIFF przetwarzanego i wynikowego pliku tekstowego](/images/ocr-result.png "Wynik OCR pokazujący konwersję TIFF na tekst")
+
 
 *(Alt text: Zrzut ekranu pokazujący konwersję TIFF na tekst na ekranie)*
 
@@ -190,6 +190,6 @@ Wypróbuj je, dostosuj poziom równoległości i zacznij wprowadzać nowo powsta
 
 ## Powiązane tutoriale
 
-- [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extract Text from Images Using OCR Operation on Folders](/ocr/pl/net/ocr-configuration/ocr-operation-with-folder/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/pl/net/ocr-optimization/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/pl/net/ocr-configuration/ocr-operation-with-language-selection/)

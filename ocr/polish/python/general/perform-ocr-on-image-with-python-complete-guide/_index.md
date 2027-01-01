@@ -43,7 +43,7 @@ Nie są wymagane dodatkowe zależności systemowe; silnik Aspose OCR zawiera wsz
 
 ---
 
-![perform OCR on image example](image.png "Example of performing OCR on image with Aspose OCR and an LLM post‑processor")
+
 
 *Image alt text: “perform OCR on image – Aspose OCR output before and after AI cleaning”*  
 *Tekst alternatywny obrazu: “przykład wykonywania OCR na obrazie – wynik Aspose OCR przed i po czyszczeniu AI”*

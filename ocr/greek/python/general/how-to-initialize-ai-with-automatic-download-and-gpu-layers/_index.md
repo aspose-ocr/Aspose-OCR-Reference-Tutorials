@@ -255,5 +255,5 @@ Model is ready for inference.
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [Λίστα μοντέλων μηχανικής μάθησης με Python – Γρήγορος Οδηγός](/ocr/indonesian/python/general/list-machine-learning-models-with-python-quick-guide/)
-- [Πώς να διορθώσετε την κλίση εικόνας – Οδηγός OCR με επιτάχυνση GPU](/ocr/english/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/)
-- [Πώς να ορίσετε αριθμό νημάτων για βελτίωση ακρίβειας OCR σε .NET](/ocr/english/net/ocr-settings/set-threads-count/)
+- [Πώς να διορθώσετε την κλίση εικόνας – Οδηγός OCR με επιτάχυνση GPU](/ocr/el/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/)
+- [Πώς να ορίσετε αριθμό νημάτων για βελτίωση ακρίβειας OCR σε .NET](/ocr/el/net/ocr-settings/set-threads-count/)

@@ -217,6 +217,6 @@ O que vem a seguir? Experimente alimentar o texto extraído em um pipeline de li
 
 Feliz codificação, e que seus PDFs estejam sempre pesquisáveis! 
 
-![exemplo de como usar OCR](/images/ocr_workflow.png "como usar OCR")
+
 
 ---

@@ -93,7 +93,7 @@ Neste tutorial você descobrirá **como usar um exemplo Aspose OCR Java** para t
 
 Você também aprenderá quando ajustar a contagem de threads para desempenho ideal, como lidar com PDFs criptografados e por que essa abordagem é ideal para converter documentos PDF digitalizados em arquivos pesquisáveis.
 
-![como usar OCR com Aspose OCR Java](/images/ocr-parallel.png "Ilustração do processamento OCR paralelo em Java – como usar OCR")
+
 [como usar OCR com Aspose OCR Java](/images/ocr-parallel.png "Ilustração do processamento OCR paralelo em Java – como usar OCR")
 
 ## Respostas rápidas

@@ -218,4 +218,4 @@ Kom ihåg att nyckeln till smidig **auto detect language OCR** är att låta mot
 
 Har du ett scenario som inte täcks här? Lämna en kommentar så felsöker vi tillsammans. Lycka till med kodandet!  
 
-![exempel på hur man utför OCR](/images/ocr-demo.png "Skärmbild som visar hur man utför OCR med Aspose OCR i Java")
+

@@ -298,7 +298,7 @@ Hãy thử nghiệm, khám phá, và quay lại hướng dẫn này khi cần nh
 
 ---
 
-![enable GPU OCR workflow diagram](workflow.png "Diagram illustrating the enable GPU OCR process from image loading to text output")
+
 
 ---
 
@@ -306,6 +306,6 @@ Hãy thử nghiệm, khám phá, và quay lại hướng dẫn này khi cần nh
 
 Các hướng dẫn sau đây liên quan chặt chẽ tới các kỹ thuật đã trình bày trong bài viết này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Extract Text from Image Using Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/vi/net/ocr-optimization/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/vi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extract Text from Image Using Aspose.OCR .NET](/ocr/vi/net/image-and-drawing-recognition/)

@@ -226,10 +226,10 @@ Sırada ne var? Motoru PDF'lerle (her sayfayı önce görüntüye çevirerek) be
 
 Herhangi bir sorunla karşılaşırsanız ya da akıllı bir püf noktası keşfettiyseniz yorum bırakın—mutlu kodlamalar!
 
-![How to perform OCR example](/images/ocr-example.png "C#'ta OCR Nasıl Yapılır – görsel özet")
+
 
 ## İlgili Öğreticiler
 
-- [Aspose.OCR ile dil seçimi kullanarak C#'ta görüntü metni çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Görüntüyü Metne Dönüştür – URL'den Görüntü Üzerinde OCR Yapma](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Görüntü OCR – Görüntü Tanıma İçinde OCR Yapma](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Aspose.OCR ile dil seçimi kullanarak C#'ta görüntü metni çıkarma](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Görüntüyü Metne Dönüştür – URL'den Görüntü Üzerinde OCR Yapma](/ocr/tr/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Görüntü OCR – Görüntü Tanıma İçinde OCR Yapma](/ocr/tr/net/image-and-drawing-recognition/perform-ocr-on-image/)

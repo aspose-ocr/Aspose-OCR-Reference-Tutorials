@@ -243,7 +243,7 @@ and the OCR engine has correctly read them.
 
 ## Παράδειγμα Εικόνας (Οπτική Βοήθεια)
 
-![how to deskew image example](/images/deskew-example.png)
+
 
 *Η εικόνα δείχνει πριν/μετά από ένα σκαν 12° περιστρεφόμενο, θορυβώδες, που έχει διορθωθεί και καθαριστεί.*
 

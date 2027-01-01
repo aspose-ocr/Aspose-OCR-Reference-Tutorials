@@ -196,6 +196,6 @@ Ada pertanyaan tentang skala, lisensi, atau penanganan PDF? Tinggalkan komentar 
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Batch OCR Gambar dengan Daftar di Aspose.OCR untuk .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Ekstrak Teks dari Gambar Menggunakan Operasi OCR pada Folder](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Cara Batch OCR Gambar dengan Daftar di Aspose.OCR untuk .NET](/ocr/id/net/ocr-configuration/ocr-operation-with-list/)
+- [Ekstrak Teks dari Gambar Menggunakan Operasi OCR pada Folder](/ocr/id/net/ocr-configuration/ocr-operation-with-folder/)
+- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/id/net/ocr-configuration/ocr-operation-with-language-selection/)

@@ -285,4 +285,4 @@ Próximos passos? Experimente alimentar o JSON em um front‑end que desenha as 
 
 Tem mais perguntas sobre OCR, Aspose ou manipulação de JSON? Deixe um comentário abaixo, e feliz codificação! 
 
-![Exemplo de imagem de recibo para reconhecer texto a partir de imagem](receipt.jpg "Exemplo de imagem de recibo")
+

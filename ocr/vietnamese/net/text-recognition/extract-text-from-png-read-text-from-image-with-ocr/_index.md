@@ -228,7 +228,7 @@ namespace ReceiptOcrDemo
 
 Lưu, chạy `dotnet run`, và bạn sẽ thấy nội dung biên lai được in ra console.
 
-![ví dụ trích xuất văn bản từ png](receipt.png "ví dụ trích xuất văn bản từ png")
+
 
 *Hình ảnh trên hiển thị một mẫu biên lai PNG mà mã có thể xử lý.*
 

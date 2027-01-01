@@ -215,6 +215,6 @@ python ocr_pdf.py YOUR_DIRECTORY/contract.pdf -o YOUR_DIRECTORY/contract_searcha
 
 祝编码愉快，愿你的 PDF 永远可搜索！
 
-![如何使用 OCR 示例](/images/ocr_workflow.png "如何使用 OCR")
+
 
 ---

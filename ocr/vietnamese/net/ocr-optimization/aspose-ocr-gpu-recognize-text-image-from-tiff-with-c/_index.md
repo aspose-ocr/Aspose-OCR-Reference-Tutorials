@@ -64,7 +64,7 @@ Cuối cùng bạn sẽ hiểu **tại sao** mỗi bước quan trọng, cách x
 
 ---
 
-![Aspose OCR GPU processing diagram showing CPU fallback](/images/aspose-ocr-gpu-diagram.png){: .align-center alt="aspose ocr gpu"}
+
 
 ## Bước 1: Kích hoạt tăng tốc GPU (Tùy chọn)
 
@@ -237,6 +237,6 @@ Có câu hỏi về loại tài liệu cụ thể hoặc cần trợ giúp tích
 
 ## Các hướng dẫn liên quan
 
-- [Trích xuất văn bản từ hình ảnh – Tối ưu hóa OCR với Aspose.OCR cho .NET](/ocr/english/net/ocr-optimization/)
-- [Cách trích xuất văn bản từ hình ảnh bằng cách chuẩn bị các hình chữ nhật trong OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Trích xuất văn bản từ hình ảnh – Nhận dạng dòng với Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
+- [Trích xuất văn bản từ hình ảnh – Tối ưu hóa OCR với Aspose.OCR cho .NET](/ocr/vi/net/ocr-optimization/)
+- [Cách trích xuất văn bản từ hình ảnh bằng cách chuẩn bị các hình chữ nhật trong OCR](/ocr/vi/net/ocr-optimization/prepare-rectangles/)
+- [Trích xuất văn bản từ hình ảnh – Nhận dạng dòng với Aspose.OCR](/ocr/vi/net/image-and-drawing-recognition/recognize-line/)

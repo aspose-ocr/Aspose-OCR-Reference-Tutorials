@@ -38,7 +38,7 @@ In this tutorial we’ll walk through a complete, ready‑to‑run example that 
 
 That’s it—no extra AI services, no cloud keys, just a local library that does the heavy lifting.
 
-![Detect Hindi text from receipt](/images/hindi_ocr_example.png "OCR engine detecting Hindi text in a receipt image")
+
 
 *Image alt text: Detect Hindi text from receipt using Aspose.OCR in C#.*
 

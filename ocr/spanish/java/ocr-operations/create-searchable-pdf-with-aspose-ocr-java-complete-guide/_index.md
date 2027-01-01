@@ -212,6 +212,6 @@ Desde aquí puedes **convertir lotes de PDF de imagen escaneada**, experimentar 
 
 ## Tutoriales relacionados
 
-- [Reconocer texto PDF – Operaciones OCR con Aspose.OCR para Java](/ocr/english/java/ocr-operations/)
-- [OCR Reconociendo documentos PDF en Aspose.OCR para Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [Reconocer texto PDF – Operaciones OCR con Aspose.OCR para Java](/ocr/es/java/ocr-operations/)
+- [OCR Reconociendo documentos PDF en Aspose.OCR para Java](/ocr/es/java/ocr-operations/recognize-pdf/)
+- [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/es/net/text-recognition/recognize-pdf/)

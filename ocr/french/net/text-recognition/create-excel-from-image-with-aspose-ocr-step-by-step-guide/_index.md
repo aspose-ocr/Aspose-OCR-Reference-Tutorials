@@ -234,6 +234,6 @@ Testez‑le avec quelques captures d'écran d'exemple—peut‑être un reçu de
 
 Prêt pour le prochain défi ? Essayez d'enchaîner ce flux de travail avec un processeur d'attachements d'e‑mail automatisé, ou expérimentez Aspose PDF pour extraire directement les tableaux des PDF. Les possibilités sont infinies.
 
-![Exemple de création d'Excel à partir d'une image](image.png "Créer un Excel à partir d'une image - sortie Aspose OCR")
+
 
 *Légende de l'image : Le fichier Excel généré reflète le tableau original capturé dans le PNG.*

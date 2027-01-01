@@ -220,4 +220,4 @@ A: 能——只要把包含 Aspose 函式庫的 JAR 打包，即可部署至 AWS
 
 祝開發順利，願你的文字提取又快又準！ 
 
-![Diagram showing parallel OCR workers handling multiple PNG files](/images/batch-ocr-diagram.png){: .center alt="Batch image OCR processing diagram"}
+

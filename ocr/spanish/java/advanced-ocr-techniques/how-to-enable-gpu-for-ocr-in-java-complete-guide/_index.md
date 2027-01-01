@@ -69,7 +69,7 @@ Necesitarás los siguientes elementos antes de comenzar:
 
 Eso es todo. Sin servicios externos, sin créditos en la nube, solo tu máquina y la pila de controladores adecuada.
 
-![Flujo de trabajo de OCR con GPU – cómo habilitar el procesamiento con GPU](gpu-ocr-workflow.png)
+
 
 [Flujo de trabajo de OCR con GPU – cómo habilitar el procesamiento con GPU](gpu-ocr-workflow.png)
 

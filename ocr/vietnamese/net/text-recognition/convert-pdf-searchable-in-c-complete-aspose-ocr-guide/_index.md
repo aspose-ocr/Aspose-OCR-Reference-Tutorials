@@ -49,7 +49,7 @@ Trước khi bắt đầu, hãy chắc chắn bạn có những thứ sau:
 
 Nếu bất kỳ mục nào còn thiếu, hãy tải về ngay—không thì mã sẽ không biên dịch được.
 
-![ví dụ chuyển đổi PDF có thể tìm kiếm](convert-pdf-searchable.png){: .center alt="ví dụ chuyển đổi PDF có thể tìm kiếm"}
+
 
 ## Bước 1: Khởi Tạo Engine OCR (trái tim của **chuyển đổi pdf có thể tìm kiếm**)
 

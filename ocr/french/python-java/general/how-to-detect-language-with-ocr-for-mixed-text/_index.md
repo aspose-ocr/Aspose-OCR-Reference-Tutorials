@@ -106,7 +106,7 @@ Si l'image contient des sections en français, vous verrez `FRENCH` comme langue
 
 ## Exemple d'image (texte alternatif pour le SEO)
 
-![comment détecter la langue dans une image OCR multilingue](mixed_lang_invoice.png)
+
 
 *La capture d'écran ci‑dessus montre une facture d'exemple contenant à la fois du texte anglais et français, illustrant comment le moteur OCR peut **détecter la langue** et extraire le contenu en une seule passe.*
 

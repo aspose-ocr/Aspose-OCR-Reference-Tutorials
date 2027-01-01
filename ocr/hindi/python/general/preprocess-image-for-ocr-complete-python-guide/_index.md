@@ -180,7 +180,7 @@ JSON का एक स्निपेट इस तरह दिख सकता
 
 नीचे प्रीप्रोसेसिंग पाइपलाइन की पहले‑और‑बाद की स्नैपशॉट है। देखें कैसे कंट्रास्ट बढ़ता है और शोर गायब हो जाता है।
 
-![OCR के लिए इमेज प्रीप्रोसेस – मूल बनाम साफ़](/images/ocr_preprocess_example.png){: .align-center alt="OCR के लिए इमेज प्रीप्रोसेस उदाहरण"}
+
 
 *If you’re curious:* `ocrutil.preprocess` को अपने OpenCV रूटीन से बदलें और आप अभी भी वही **preprocess image for OCR** सिद्धांत का पालन करेंगे—threshold, filter, फिर फीड।
 
@@ -212,6 +212,6 @@ JSON का एक स्निपेट इस तरह दिख सकता
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर करने में मदद करेंगे।
 
-- [Aspose OCR के साथ इमेज से टेक्स्ट निकालें – चरण‑दर‑चरण गाइड](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [इमेज से टेक्स्ट निकालें – Aspose.OCR for .NET के साथ OCR ऑप्टिमाइज़ेशन](/ocr/english/net/ocr-optimization/)
-- [OCR इमेज रिकग्निशन में थ्रेशोल्ड वैल्यू कैसे सेट करें](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Aspose OCR के साथ इमेज से टेक्स्ट निकालें – चरण‑दर‑चरण गाइड](/ocr/hi/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [इमेज से टेक्स्ट निकालें – Aspose.OCR for .NET के साथ OCR ऑप्टिमाइज़ेशन](/ocr/hi/net/ocr-optimization/)
+- [OCR इमेज रिकग्निशन में थ्रेशोल्ड वैल्यू कैसे सेट करें](/ocr/hi/net/ocr-settings/set-threshold-value/)

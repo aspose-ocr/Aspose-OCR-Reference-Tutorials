@@ -241,4 +241,4 @@ A: ใช้อินสแตนซ์ `OcrEngine` เดียวกัน; �
 
 ---  
 
-![วิธีการจดจำ Hindi ตัวอย่าง](images/hindi_ocr_demo.png)
+

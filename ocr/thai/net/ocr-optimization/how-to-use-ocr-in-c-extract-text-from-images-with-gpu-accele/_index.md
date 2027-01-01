@@ -43,7 +43,7 @@ url: /th/net/ocr-optimization/how-to-use-ocr-in-c-extract-text-from-images-with-
 
 ---
 
-![วิธีใช้ OCR พร้อมการเร่งความเร็วด้วย GPU ใน C#](ocr-gpu.png "ตัวอย่างการใช้ OCR แสดงการใช้ GPU")
+
 
 *ข้อความแทนภาพ: ภาพประกอบการใช้ OCR พร้อมการเร่งความเร็วด้วย GPU*
 

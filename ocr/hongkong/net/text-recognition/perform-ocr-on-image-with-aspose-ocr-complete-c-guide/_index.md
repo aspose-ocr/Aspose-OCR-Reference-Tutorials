@@ -176,6 +176,6 @@ OCR 品質在低於 72 dpi 時會下降。若你的螢幕截圖模糊，建議
 
 以下教學涵蓋與本指南密切相關的主題，並以此為基礎。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [使用 Aspose.OCR 以語言選擇提取圖像文字（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [使用 Aspose OCR 辨識多語言圖像文字](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [將圖像轉換為文字 – 從 URL 執行 OCR](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [使用 Aspose.OCR 以語言選擇提取圖像文字（C#）](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [使用 Aspose OCR 辨識多語言圖像文字](/ocr/zh-hant/net/ocr-settings/working-with-different-languages/)
+- [將圖像轉換為文字 – 從 URL 執行 OCR](/ocr/zh-hant/net/ocr-optimization/perform-ocr-on-image-from-url/)

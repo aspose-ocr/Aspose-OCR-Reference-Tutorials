@@ -278,6 +278,6 @@ print("After first line  :", cleaned_struct["
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 단계별 설명과 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 다양한 구현 방식을 탐색할 수 있도록 도와줍니다.
 
-- [Python에서 Aspose AI를 사용해 맞춤형 OCR 후처리기 만들기](/ocr/english/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/)
-- [맞춤형 OCR 후처리기로 OCR 텍스트 정리 – 전체 Python 가이드](/ocr/english/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/)
-- [Aspose AI 후처리기로 OCR 정확도 향상하기](/ocr/english/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/)
+- [Python에서 Aspose AI를 사용해 맞춤형 OCR 후처리기 만들기](/ocr/ko/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/)
+- [맞춤형 OCR 후처리기로 OCR 텍스트 정리 – 전체 Python 가이드](/ocr/ko/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/)
+- [Aspose AI 후처리기로 OCR 정확도 향상하기](/ocr/ko/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/)

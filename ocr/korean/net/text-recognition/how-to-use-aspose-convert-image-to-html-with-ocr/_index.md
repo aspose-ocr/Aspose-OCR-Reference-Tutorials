@@ -255,7 +255,7 @@ foreach (var file in Directory.GetFiles(@"YOUR_DIRECTORY", "*.jpg"))
 
 한 번 시도해 보고 설정을 조정해 보면 Aspose가 사진을 웹 준비 콘텐츠로 얼마나 손쉽게 변환하는지 확인할 수 있습니다. 문제가 발생하면 댓글을 남겨 주세요—행복한 코딩 되세요!  
 
-![이미지에서 HTML 레이아웃으로 변환되는 OCR 파이프라인 다이어그램 – Aspose 사용 방법](/images/ocr-pipeline.png "Aspose 사용 방법")
+
 
 ---
 
@@ -263,6 +263,6 @@ foreach (var file in Directory.GetFiles(@"YOUR_DIRECTORY", "*.jpg"))
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 리소스는 단계별 설명과 함께 완전한 작동 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색할 수 있도록 돕습니다.
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/ko/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Convert Image to Text – Perform OCR on Image from URL](/ocr/ko/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [recognize text image with Aspose OCR for multiple languages](/ocr/ko/net/ocr-settings/working-with-different-languages/)

@@ -192,6 +192,6 @@ with open("extracted.txt", "w", encoding="utf-8") as f:
 
 以下のチュートリアルは本ガイドで示した手法を応用した、密接に関連するトピックを扱っています。各リソースは完全なコード例とステップバイステップの解説を含み、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Aspose OCR を使用した画像からのテキスト抽出 – ステップバイステップガイド](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [画像からテキストへ変換 – URL から画像に OCR を実行](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [画像からテキスト抽出 – .NET 用 Aspose OCR による OCR 最適化](/ocr/english/net/ocr-optimization/)
+- [Aspose OCR を使用した画像からのテキスト抽出 – ステップバイステップガイド](/ocr/ja/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [画像からテキストへ変換 – URL から画像に OCR を実行](/ocr/ja/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [画像からテキスト抽出 – .NET 用 Aspose OCR による OCR 最適化](/ocr/ja/net/ocr-optimization/)

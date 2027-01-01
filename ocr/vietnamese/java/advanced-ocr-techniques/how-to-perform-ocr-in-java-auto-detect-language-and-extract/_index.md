@@ -237,4 +237,4 @@ Hãy nhớ, chìa khóa để **auto detect language OCR** hoạt động mượ
 
 Có trường hợp nào chưa được đề cập? Hãy để lại bình luận, chúng ta cùng nhau giải quyết. Chúc lập trình vui vẻ!  
 
-![ví dụ cách thực hiện OCR](/images/ocr-demo.png "Ảnh chụp màn hình cho thấy cách thực hiện OCR với Aspose OCR trong Java")
+

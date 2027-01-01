@@ -36,7 +36,7 @@ url: /zh-hant/python-java/general/perform-ocr-on-image-step-by-step-guide/
 
 如果你已經具備上述條件，太好了——已經可以開始。如果還沒有，請從 python.org 下載 Python，並執行 pip 指令；只需要一分鐘。
 
-![在圖像上執行 OCR 範例 – 顯示提取文字的樣本輸出](/images/ocr-example.png)
+
 
 *Alt text: 在圖像上執行 OCR – 顯示提取文字的樣本輸出.*
 

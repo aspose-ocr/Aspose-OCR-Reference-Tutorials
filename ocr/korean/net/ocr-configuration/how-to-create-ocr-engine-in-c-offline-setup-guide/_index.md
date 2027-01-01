@@ -47,7 +47,7 @@ url: /ko/net/ocr-configuration/how-to-create-ocr-engine-in-c-offline-setup-guide
 
 이것만 있으면 됩니다—런타임에 인터넷에 연결되는 NuGet 패키지는 없습니다.
 
-![오프라인 OCR 흐름 – 네트워크 호출 없이 OCR 엔진을 만드는 방법](offline-ocr-diagram.png)
+
 
 *이미지 대체 텍스트: 오프라인에서 OCR 엔진을 만드는 다이어그램*
 

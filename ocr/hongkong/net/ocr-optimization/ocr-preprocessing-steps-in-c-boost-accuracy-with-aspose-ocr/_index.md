@@ -224,6 +224,6 @@ Feel free to experiment: swap `Language.Spanish` for a multilingual document, or
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [使用 Aspose.OCR 的 C# 圖像文字提取與語言選擇](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [設定執行緒數量以提升 .NET 中的 OCR 準確度](/ocr/english/net/ocr-settings/set-threads-count/)
-- [計算 OCR 圖像前處理的傾斜角度](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
+- [使用 Aspose.OCR 的 C# 圖像文字提取與語言選擇](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [設定執行緒數量以提升 .NET 中的 OCR 準確度](/ocr/zh-hant/net/ocr-settings/set-threads-count/)
+- [計算 OCR 圖像前處理的傾斜角度](/ocr/zh-hant/net/skew-angle-calculation/calculate-skew-angle/)

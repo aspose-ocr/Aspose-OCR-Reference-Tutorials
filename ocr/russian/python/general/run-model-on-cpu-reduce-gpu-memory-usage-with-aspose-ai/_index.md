@@ -59,7 +59,7 @@ url: /ru/python/general/run-model-on-cpu-reduce-gpu-memory-usage-with-aspose-ai/
 
 Если чего‑то не хватает, установите SDK сначала; дальше в руководстве предполагается, что импорт работает.
 
-![Диаграмма, показывающая, как запустить модель на CPU вместо GPU](run-model-on-cpu-diagram.png)
+
 
 ## Step 1: Attach the Spell‑Check Post‑Processor (No Custom Settings Needed)
 
@@ -200,6 +200,6 @@ Got questions about a specific model architecture or need help tweaking the laye
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR Tutorial – Optical Character Recognition](/ocr/ru/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/ru/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/ru/java/ocr-operations/perform-ocr-language-selection/)

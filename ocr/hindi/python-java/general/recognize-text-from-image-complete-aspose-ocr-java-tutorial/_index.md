@@ -37,7 +37,7 @@ url: /hi/python-java/general/recognize-text-from-image-complete-aspose-ocr-java-
 
 कोई अतिरिक्त नेटिव लाइब्रेरी नहीं, कोई क्लाउड कुंजी नहीं—सिर्फ शुद्ध Java।
 
-![Aspose OCR का उपयोग करके छवि से टेक्स्ट पहचानें](image.png)
+
 
 *Alt text: Aspose OCR का उपयोग करके छवि से टेक्स्ट पहचानें*
 

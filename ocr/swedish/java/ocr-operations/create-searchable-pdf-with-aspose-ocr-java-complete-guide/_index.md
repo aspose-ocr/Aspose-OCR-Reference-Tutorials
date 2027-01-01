@@ -212,6 +212,6 @@ Har du frågor om **hur du använder OCR** i ett annat sammanhang, eller behöve
 
 ## Relaterade handledningar
 
-- [Känn igen PDF‑text – OCR‑operationer med Aspose.OCR för Java](/ocr/english/java/ocr-operations/)
-- [OCR‑igenkänning av PDF‑dokument i Aspose.OCR för Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [Hur man OCR‑ar PDF i .NET med Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [Känn igen PDF‑text – OCR‑operationer med Aspose.OCR för Java](/ocr/sv/java/ocr-operations/)
+- [OCR‑igenkänning av PDF‑dokument i Aspose.OCR för Java](/ocr/sv/java/ocr-operations/recognize-pdf/)
+- [Hur man OCR‑ar PDF i .NET med Aspose.OCR](/ocr/sv/net/text-recognition/recognize-pdf/)

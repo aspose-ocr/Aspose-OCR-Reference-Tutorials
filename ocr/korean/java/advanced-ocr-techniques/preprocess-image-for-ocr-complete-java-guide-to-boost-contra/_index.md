@@ -203,7 +203,7 @@ Hello World!
         ImageIO.write(processed, "png", new File("processed.png"));
 ```
 
-![OCR용 이미지 전처리 예시](/images/ocr-preprocess-example.png "OCR용 이미지 전처리 – 대비 향상 전후")
+
 [OCR용 이미지 전처리 예시](/images/ocr-preprocess-example.png "OCR용 이미지 전처리 – 대비 향상 전후")
 
 *위 이미지는 대비를 높이고 노이즈를 제거하면 흐릿한 스캔이 깨끗하고 OCR 준비가 된 이미지로 변환되는 과정을 보여줍니다.*

@@ -267,6 +267,6 @@ Deberías ver un
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo hacer OCR de PDF en .NET con Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Convertir imágenes a PDF en C# – Guardar resultado OCR multipágina](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
+- [Cómo hacer OCR de PDF en .NET con Aspose.OCR](/ocr/es/net/text-recognition/recognize-pdf/)
+- [Convertir imágenes a PDF en C# – Guardar resultado OCR multipágina](/ocr/es/net/ocr-optimization/save-multipage-result-as-document/)
 - [Reconocimiento OCR de documentos PDF en Aspose.OCR para Java](/ocr/hongkong/java/ocr-operations/recognize-pdf/)

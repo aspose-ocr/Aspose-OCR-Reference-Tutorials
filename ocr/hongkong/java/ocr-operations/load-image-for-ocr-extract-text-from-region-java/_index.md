@@ -204,7 +204,7 @@ public class RoiOcr {
 
 將 Java 檔案儲存後，執行 `mvn compile exec:java -Dexec.mainClass=RoiOcr`，即可在主控台看到提取出的值。
 
-![顯示如何載入影像進行 OCR 並定義區域](/images/ocr-region-diagram.png "載入影像進行 OCR 範例")
+
 
 *上圖示範了在範例表單上以矩形 (120, 340, 560, 80) 標示的區域。*
 
@@ -225,6 +225,6 @@ public class RoiOcr {
 
 以下教學與本指南的技巧密切相關，提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/zh-hant/java/ocr-basics/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/zh-hant/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/zh-hant/java/ocr-operations/perform-ocr-language-selection/)

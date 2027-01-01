@@ -193,7 +193,7 @@ Ganti pemanggilan `Console.WriteLine` dengan `File.AppendAllText("output.txt", â
 
 ## Ilustrasi Gambar
 
-![contoh mengenali teks Rusia](/images/recognize-russian-text.png "Tangkapan layar yang menunjukkan output OCR untuk teks Rusia")
+
 
 *Gambar di atas memperlihatkan output konsol ketika **mengenali teks Rusia** dilakukan pada PDF berbahasa campuran.*
 

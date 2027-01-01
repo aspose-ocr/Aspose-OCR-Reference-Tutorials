@@ -249,6 +249,6 @@ Boldog kódolást, és legyenek a megbízhatósági pontszámaid mindig magasak!
 
 ## Mit érdemes még megtanulni?
 
-- [Képszöveg kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Hogyan kapjunk OCR karakterválasztásokat a felismert karakterekhez képfelismerésben](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [Hogyan használjuk az Aspose OCR‑t JSON eredményhez képfelismerésben](/ocr/english/net/text-recognition/get-result-as-json/)
+- [Képszöveg kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Hogyan kapjunk OCR karakterválasztásokat a felismert karakterekhez képfelismerésben](/ocr/hu/net/text-recognition/get-choices-for-recognized-characters/)
+- [Hogyan használjuk az Aspose OCR‑t JSON eredményhez képfelismerésben](/ocr/hu/net/text-recognition/get-result-as-json/)

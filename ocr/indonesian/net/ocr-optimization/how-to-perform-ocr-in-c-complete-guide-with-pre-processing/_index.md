@@ -30,7 +30,7 @@ Pernah bertanya‑tanya **bagaimana cara melakukan OCR** pada pemindaian yang bu
 
 Kabar baik? Dengan menambahkan beberapa langkah pra‑pemrosesan yang cerdas—**preprocess image for OCR**, **remove noise from image**, **auto deskew image**, dan **boost image contrast**—Anda dapat mengubah kekacauan menjadi teks yang dapat dibaca dalam hitungan detik. Di bawah ini Anda akan mendapatkan contoh C# siap‑jalankan yang melakukan hal itu, beserta alasan di balik setiap filter.
 
-![how to perform OCR example](ocr-example.png "how to perform OCR example")
+
 
 ## Apa yang Akan Anda Pelajari
 

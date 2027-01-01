@@ -220,7 +220,7 @@ ocrEngine.LoadImage("temp.png");
 
 ## Οπτική Σύνοψη
 
-![πώς να βελτιώσετε την αντίθεση στην προεπεξεργασία OCR](/images/ocr-contrast-pipeline.png "Απεικόνιση του pipeline επεξεργασίας εικόνας που ενισχύει την αντίθεση, αφαιρεί θόρυβο και προετοιμάζει την εικόνα για OCR")
+
 
 *Το διάγραμμα δείχνει τη ροή από την ακατέργαστη είσοδο → deskew → denoise → contrast boost → binarization → OCR.*
 

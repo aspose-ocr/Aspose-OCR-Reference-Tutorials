@@ -221,4 +221,4 @@ Mi a következő? Próbálj ki:
 
 Nyugodtan hagyj megjegyzést, ha elakadsz vagy találsz egy okos trükköt. Boldog kódolást, és élvezd a pillanatokban kereshető PDF-eket!
 
-![Kereshető PDF folyamatábra, amely bemutatja: OCR motor → nyelvi beállítás → PDF mentési opciók → kereshető PDF kimenet](create-searchable-pdf-flow.png)
+

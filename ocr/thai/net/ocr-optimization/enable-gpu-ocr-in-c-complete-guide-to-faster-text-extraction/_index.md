@@ -275,12 +275,12 @@ A: สร้างหลายอินสแตนซ์ของ `OcrEngine` �
 
 ลองทดลอง ปรับแต่ง แล้วกลับมาที่คู่มือนี้เพื่อรีเฟรชความรู้ได้เสมอ ขอให้เขียนโค้ดอย่างสนุกและ OCR ของคุณทำงานเร็วขึ้นเรื่อย ๆ!
 
-![แผนภาพการทำงาน enable GPU OCR workflow diagram](workflow.png "แผนภาพอธิบายกระบวนการ enable GPU OCR ตั้งแต่การโหลดภาพจนถึงผลลัพธ์ข้อความ")
+
 
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑ต่อ‑ขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบต่าง ๆ ในโปรเจกต์ของคุณ
 
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Extract Text from Image Using Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/th/net/ocr-optimization/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/th/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extract Text from Image Using Aspose.OCR .NET](/ocr/th/net/image-and-drawing-recognition/)

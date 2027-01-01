@@ -222,7 +222,7 @@ Elk van deze uitbreidingen bouwt voort op hetzelfde kernpatroon dat we net hebbe
 
 Hieronder staat een eenvoudig stroomdiagram dat de offline OCR‑pipeline samenvat.  
 
-![Diagram van tekst uit afbeelding workflow met download → configureren → afbeelding laden → herkennen → output](/images/ocr-flow.png)
+
 
 *Afbeeldingsalt‑tekst:* *Tekst uit afbeelding – offline OCR‑pipeline illustratie.*
 

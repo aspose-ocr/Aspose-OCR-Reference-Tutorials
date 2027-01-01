@@ -40,7 +40,7 @@ In diesem Tutorial führen wir Sie durch ein komplettes, sofort ausführbares Be
 
 Das war's – keine zusätzlichen KI‑Dienste, keine Cloud‑Schlüssel, nur eine lokale Bibliothek, die die schwere Arbeit übernimmt.
 
-![Hindi-Text aus Kassenbon erkennen](/images/hindi_ocr_example.png "OCR‑Engine erkennt Hindi‑Text in einem Kassenbon‑Bild")
+
 
 *Bild‑Alt‑Text: Hindi‑Text aus Kassenbon mit Aspose.OCR in C# erkennen.*
 

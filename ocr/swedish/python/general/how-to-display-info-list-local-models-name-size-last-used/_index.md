@@ -108,7 +108,7 @@ whisper‑large‑audio – 1580 MB – last used 2025-09-30 22:41:02
 
 Om du föredrar en snabb visuell ledtråd visar diagrammet nedan flödet från klientinitiering till slutlig visning.  
 
-![Diagram som visar hur man visar info från AsposeAI‑klienten](/images/how-to-display-info.png "diagram för hur man visar info")
+
 
 *Alt‑text*: **how to display info** – schematisk bild av AsposeAI‑klientinitiering, modelluppräkning och informationsvisning.
 

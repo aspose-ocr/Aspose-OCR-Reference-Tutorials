@@ -258,6 +258,6 @@ Sorularınız veya ilginç bir kullanım senaryonuz mu var? Yorum bırakın ve s
 
 ## Sonra Ne Öğrenmelisiniz?
 
-- [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Aspose.OCR for .NET ile OCR Sonuçlarını Alma](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Aspose.OCR ile .NET'te PDF OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/tr/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Aspose.OCR for .NET ile OCR Sonuçlarını Alma](/ocr/tr/net/text-recognition/get-recognition-result/)
+- [Aspose.OCR ile .NET'te PDF OCR](/ocr/tr/net/text-recognition/recognize-pdf/)

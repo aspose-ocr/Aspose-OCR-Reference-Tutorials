@@ -166,7 +166,7 @@ Den är inte lika läsbar som versionen med flera steg, men den visar att **list
 
 ## Bildillustration
 
-![list machine learning models diagram showing import → query → output flow](image.png "Diagram of the model‑listing process")
+
 
 *Alt‑text*: “lista maskininlärningsmodeller‑diagram som illustrerar import, fråga och utskriftssteg”
 

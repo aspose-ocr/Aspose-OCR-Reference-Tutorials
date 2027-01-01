@@ -32,7 +32,7 @@ url: /th/net/text-recognition/how-to-ocr-arabic-and-hindi-text-with-aspose-ocr/
 
 ---
 
-![ตัวอย่างการทำ OCR ภาษาอาหรับ](/images/arabic-ocr-sample.png "ทำ OCR ภาษาอาหรับ – ตัวอย่างป้ายภาษาอาหรับ")
+
 
 *ข้อความแทนภาพ:* **ทำ OCR ภาษาอาหรับ – ตัวอย่างป้ายภาษาอาหรับ**  
 

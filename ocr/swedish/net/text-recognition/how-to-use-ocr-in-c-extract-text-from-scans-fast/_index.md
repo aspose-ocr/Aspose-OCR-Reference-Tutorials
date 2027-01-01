@@ -52,7 +52,7 @@ På en hög nivå gör programmet tre saker:
 
 Det är allt. Koden är avsiktligt liten, men den visar bästa praxis som explicit språkval, korrekt resursrensning och felhantering för de vanligaste kantfallen.
 
-![How to use OCR in C# example](/images/how-to-use-ocr-csharp.png "Illustration of how to use OCR in C# to extract text from scans")
+
 
 ## Steg 1: Initiera OCR‑motorn (Hur man använder OCR)
 

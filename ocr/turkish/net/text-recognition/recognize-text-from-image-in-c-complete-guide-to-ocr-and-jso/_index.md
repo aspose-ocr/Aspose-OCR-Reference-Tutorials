@@ -285,4 +285,4 @@ Sonraki adımlar? JSON'ı sınırlayıcı kutuları çizen bir ön‑yüze besle
 
 OCR, Aspose veya JSON işleme hakkında daha fazla sorunuz mu var? Aşağıya yorum bırakın, iyi kodlamalar! 
 
-![Görüntüden metin tanıma örnek fiş görüntüsü](receipt.jpg "Fiş görüntüsü örneği")
+

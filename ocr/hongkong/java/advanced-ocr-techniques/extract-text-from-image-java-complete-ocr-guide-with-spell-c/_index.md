@@ -101,7 +101,7 @@ Aspose OCR 支援 **50+ 輸入影像格式**（PNG、JPEG、TIFF、BMP、GIF、P
 
 就這樣。無需額外框架，亦無沉重的原生依賴。
 
-![從影像提取文字 Java 範例](extract-text-from-image-java.png "從影像提取文字 Java 範例")
+
 
 請參考範例影像：[從影像提取文字 Java 範例](extract-text-from-image-java.png "從影像提取文字 Java 範例")
 

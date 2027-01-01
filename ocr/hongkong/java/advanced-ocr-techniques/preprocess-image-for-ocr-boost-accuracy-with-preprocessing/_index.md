@@ -165,7 +165,7 @@ This is a sample text line for OCR testing.
 
 以下為圖像在各濾鏡間流動的示意圖。可協助你向團隊說明流程或嵌入文件中。
 
-![preprocess image for OCR 管線圖](pipeline.png "顯示 AutoDeskew → DenoiseMedian → ContrastStretch 階段的圖示，說明 preprocess image for OCR")
+
 
 *替代文字:* *preprocess image for OCR 圖示說明在辨識前套用的三個濾鏡。*
 
@@ -225,6 +225,6 @@ Save this as `PreprocessDemo.java`, add the Aspose OCR JAR to your classpath (or
 
 ## 接下來該學什麼？
 
-- [如何使用 Aspose.OCR 以語言 OCR 圖像文字](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [使用 Aspose.OCR 偵測區域模式從 Java 圖像提取文字](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [如何使用 Aspose.OCR 計算 Java 傾斜角度](/ocr/english/java/ocr-basics/calculate-skew-angle/)
+- [如何使用 Aspose.OCR 以語言 OCR 圖像文字](/ocr/zh-hant/java/ocr-operations/perform-ocr-language-selection/)
+- [使用 Aspose.OCR 偵測區域模式從 Java 圖像提取文字](/ocr/zh-hant/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [如何使用 Aspose.OCR 計算 Java 傾斜角度](/ocr/zh-hant/java/ocr-basics/calculate-skew-angle/)

@@ -282,6 +282,6 @@ Wenn Sie neugierig auf die nächsten Schritte sind, betrachten Sie die folgenden
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Bildtext mit Sprache mit Aspose.OCR OCR‑t](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Wie man OCR verwendet – Fortgeschrittene Techniken mit Aspose.OCR für Java](/ocr/english/java/advanced-ocr-techniques/)
+- [Wie man Bildtext mit Sprache mit Aspose.OCR OCR‑t](/ocr/de/java/ocr-operations/perform-ocr-language-selection/)
+- [Wie man OCR verwendet – Fortgeschrittene Techniken mit Aspose.OCR für Java](/ocr/de/java/advanced-ocr-techniques/)
 - [OCR‑Genauigkeit verbessern – Erkennungs‑Bereich‑Modus in OCR](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)

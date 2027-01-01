@@ -131,7 +131,7 @@ Artık **download ocr model** işlemini başarıyla tamamladınız, dizini ayarl
 
 Aşağıda, yapılandırmadan kullanıma hazır bir modele kadar olan akışı gösteren basit bir diyagram yer alıyor.  
 
-![download ocr model akış diyagramı, yapılandırma, otomatik indirme ve yerel yolu gösteriyor](/images/download-ocr-model-flow.png)
+
 
 *Alt metin, SEO için anahtar kelimeyi içerir.*
 

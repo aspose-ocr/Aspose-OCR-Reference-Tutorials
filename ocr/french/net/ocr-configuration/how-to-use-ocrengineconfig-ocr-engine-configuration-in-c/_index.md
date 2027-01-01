@@ -219,6 +219,6 @@ Si vous rencontrez un problème, revenez à la section de dépannage ci‑dessus
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment extraire OCR – Configuration OCR](/ocr/english/net/ocr-configuration/)
-- [Extraire le texte d’une image C# avec sélection de langue en utilisant Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Comment définir la valeur du seuil dans la reconnaissance d’image OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Comment extraire OCR – Configuration OCR](/ocr/fr/net/ocr-configuration/)
+- [Extraire le texte d’une image C# avec sélection de langue en utilisant Aspose.OCR](/ocr/fr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Comment définir la valeur du seuil dans la reconnaissance d’image OCR](/ocr/fr/net/ocr-settings/set-threshold-value/)

@@ -192,7 +192,7 @@ Kesinlikle mümkündür. `languageMap`’i ek indeksler ve desteklenen `OcrLangu
 
 ## Görsel Açıklama
 
-![rusça metin tanıma örneği](/images/recognize-russian-text.png "Karışık‑dilli PDF üzerinde **rusça metin tanıma** çıktısını gösteren ekran görüntüsü")
+
 
 *Yukarıdaki görsel, **rusça metin tanıma** gerçekleştirildiğinde konsol çıktısını göstermektedir.*
 

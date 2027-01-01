@@ -39,7 +39,7 @@ url: /hi/net/text-recognition/create-searchable-pdf-from-scanned-image-c-guide/
 
 बस इतना ही—कोई अतिरिक्त लाइब्रेरी नहीं, कोई जटिल कॉन्फ़िगरेशन नहीं। तैयार हैं? चलिए शुरू करते हैं।
 
-![Create searchable PDF example](create-searchable-pdf.png "create searchable pdf example")
+
 
 ## चरण 1 – OCR इंजन को इनिशियलाइज़ करें (Create Searchable PDF)
 

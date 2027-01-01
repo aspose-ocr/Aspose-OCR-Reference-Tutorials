@@ -165,7 +165,7 @@ namespace SearchablePdfDemo
 
 Lưu, biên dịch và chạy (`dotnet run`). Nếu mọi thứ được cấu hình đúng, bạn sẽ thấy thông báo ✅ và một PDF có thể tìm kiếm mới nằm trong `YOUR_DIRECTORY`.
 
-![Ví dụ tạo PDF có thể tìm kiếm](/images/searchable-pdf.png "Tạo PDF có thể tìm kiếm từ hình ảnh bằng Aspose OCR")
+
 
 ## Câu hỏi thường gặp
 

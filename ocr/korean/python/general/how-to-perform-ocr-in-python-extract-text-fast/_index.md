@@ -167,7 +167,7 @@ except ocr.OcrError as e:
 
 아래는 데모에 사용한 샘플 청구서 스크린샷입니다. 약간 기울어져 있는 부분이 `auto_skew`가 바로 잡아주는 부분이죠.
 
-![how to perform OCR on an invoice](/images/ocr-example.png)
+
 
 *Alt text:* 자동 기울기 보정이 적용된 청구서 이미지에서 OCR 수행 예시.
 

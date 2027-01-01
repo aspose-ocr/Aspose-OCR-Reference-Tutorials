@@ -214,4 +214,4 @@ De följande handledningarna täcker närbesläktade ämnen som bygger på tekni
 
 - [Känna igen PDF‑text – OCR‑operationer med Aspose.OCR för Java](/ocr/spanish/java/ocr-operations/)
 - [OCR‑igenkänning av PDF‑dokument i Aspose.OCR för Java](/ocr/spanish/java/ocr-operations/recognize-pdf/)
-- [Känn igen PDF‑text – OCR‑operationer med Aspose.OCR för Java](/ocr/english/java/ocr-operations/)
+- [Känn igen PDF‑text – OCR‑operationer med Aspose.OCR för Java](/ocr/sv/java/ocr-operations/)

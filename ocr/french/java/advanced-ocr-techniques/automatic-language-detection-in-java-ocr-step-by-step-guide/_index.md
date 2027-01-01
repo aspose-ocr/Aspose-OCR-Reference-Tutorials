@@ -90,7 +90,7 @@ Aspose OCR prend en charge **plus de 70 langues** et peut basculer automatique
 
 > **Astuce :** Si vous n'avez pas d'image de test, créez un PNG contenant une courte phrase en anglais à côté de sa traduction russe. Le moteur OCR ne se soucie que des données pixel, pas de la source de l'image.
 
-![Détection automatique de la langue sur un PNG multilingue](/images/mixed-eng-rus.png "exemple de détection automatique de la langue")
+
 
 ## Comment ajouter la dépendance Maven java ocr ?
 La dépendance Maven est un petit extrait XML qui indique à Maven quelle bibliothèque télécharger.  

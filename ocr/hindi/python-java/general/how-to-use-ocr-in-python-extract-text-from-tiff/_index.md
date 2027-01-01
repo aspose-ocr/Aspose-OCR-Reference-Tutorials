@@ -190,7 +190,7 @@ for page, result in zip(tiff_image.pages, page_results):
     page.show()   # Opens the annotated page
 ```
 
-![Python में OCR का उपयोग कैसे करें – TIFF पेज पर OCR ओवरले](ocr_overlay_example.png)
+
 
 *Alt text:* Python में OCR का उपयोग कैसे करें – TIFF पेज पर OCR ओवरले।
 
@@ -228,6 +228,6 @@ for page, result in zip(tiff_image.pages, page_results):
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर कर सकें।
 
-- [Aspose OCR के साथ इमेज से टेक्स्ट निकालें – चरण‑दर‑चरण गाइड](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Java के लिए Aspose.OCR के साथ tiff से टेक्स्ट निकालें](/ocr/english/java/ocr-operations/recognize-tiff/)
-- [Aspose OCR का उपयोग करके स्ट्रीम से इमेज टेक्स्ट एक्सट्रैक्शन कैसे करें](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Aspose OCR के साथ इमेज से टेक्स्ट निकालें – चरण‑दर‑चरण गाइड](/ocr/hi/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Java के लिए Aspose.OCR के साथ tiff से टेक्स्ट निकालें](/ocr/hi/java/ocr-operations/recognize-tiff/)
+- [Aspose OCR का उपयोग करके स्ट्रीम से इमेज टेक्स्ट एक्सट्रैक्शन कैसे करें](/ocr/hi/net/image-and-drawing-recognition/recognize-image-from-stream/)

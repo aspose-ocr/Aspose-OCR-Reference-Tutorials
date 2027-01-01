@@ -79,7 +79,7 @@ Ao final deste guia, você terá uma solução copiar‑colar que pode adaptar a
 
 Se você não tem algum desses, obtenha o JDK mais recente da Oracle ou AdoptOpenJDK e configure um projeto Maven simples — nada complicado.
 
-![diagrama de reconhecimento de texto em imagens](image.png){alt="diagrama de reconhecimento de texto em imagens"}
+
 [diagrama de reconhecimento de texto em imagens](image.png)
 
 ## Definição da biblioteca Aspose OCR

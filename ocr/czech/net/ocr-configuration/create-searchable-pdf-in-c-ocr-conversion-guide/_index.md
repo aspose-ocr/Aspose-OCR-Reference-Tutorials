@@ -47,7 +47,7 @@ Pokud se ptáte, *proč vůbec potřebovat prohledávatelné PDF*, představte s
 
 ---
 
-![Vytvoření prohledávatelného PDF příklad](image.png "Screenshot ukazující prohledávatelné PDF vytvořené pomocí Aspose OCR")
+
 
 ## Krok 1 – Instalace Aspose OCR pro .NET  
 

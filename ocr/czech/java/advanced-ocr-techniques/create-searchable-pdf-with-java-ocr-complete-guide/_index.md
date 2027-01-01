@@ -229,6 +229,6 @@ Máte otázky ohledně ladění výkonu, licencování nebo integrace tohoto wor
 
 ## Související tutoriály
 
-- [Rozpoznání textu v PDF – OCR operace s Aspose.OCR pro Java](/ocr/english/java/ocr-operations/)
-- [OCR rozpoznávání PDF dokumentů v Aspose.OCR pro Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [Jak OCR PDF v .NET s Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [Rozpoznání textu v PDF – OCR operace s Aspose.OCR pro Java](/ocr/cs/java/ocr-operations/)
+- [OCR rozpoznávání PDF dokumentů v Aspose.OCR pro Java](/ocr/cs/java/ocr-operations/recognize-pdf/)
+- [Jak OCR PDF v .NET s Aspose.OCR](/ocr/cs/net/text-recognition/recognize-pdf/)

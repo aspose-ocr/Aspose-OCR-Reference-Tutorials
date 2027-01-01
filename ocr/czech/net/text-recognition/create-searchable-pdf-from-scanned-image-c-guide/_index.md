@@ -40,7 +40,7 @@ V tomto tutoriálu vám ukážeme přesně **jak OCR dokument** a převést sken
 
 To je vše — žádné extra knihovny, žádná složitá konfigurace. Připravení? Jdeme na to.
 
-![Create searchable PDF example](create-searchable-pdf.png "create searchable pdf example")
+
 
 ## Krok 1 – Inicializace OCR enginu (Vytvoření prohledávatelného PDF)
 

@@ -190,6 +190,6 @@ Her sayfanın metninin konsola döküldüğünü ve bir dizi PNG dosyası oluşt
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.OCR ile .NET'te PDF OCR Nasıl Yapılır](/ocr/english/net/text-recognition/recognize-pdf/)
-- [PDF Metni Tanıma – Java için Aspose.OCR ile OCR İşlemleri](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [Görüntüleri PDF'ye Dönüştür C# – Çok Sayfalı OCR Sonucunu Kaydet](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
+- [Aspose.OCR ile .NET'te PDF OCR Nasıl Yapılır](/ocr/tr/net/text-recognition/recognize-pdf/)
+- [PDF Metni Tanıma – Java için Aspose.OCR ile OCR İşlemleri](/ocr/tr/java/ocr-operations/recognize-pdf/)
+- [Görüntüleri PDF'ye Dönüştür C# – Çok Sayfalı OCR Sonucunu Kaydet](/ocr/tr/net/ocr-optimization/save-multipage-result-as-document/)

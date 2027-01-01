@@ -256,5 +256,5 @@ Python で画像からテキストを **recognize text from image** するため
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、API の追加機能をマスターしたり、別の実装アプローチを自分のプロジェクトに取り入れたりするのに役立ちます。
 
-- [Aspose.OCR で画像からテキストを抽出 – 行認識](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-- [OCR で矩形を準備して画像からテキストを抽出する方法](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Aspose.OCR で画像からテキストを抽出 – 行認識](/ocr/ja/net/image-and-drawing-recognition/recognize-line/)
+- [OCR で矩形を準備して画像からテキストを抽出する方法](/ocr/ja/net/ocr-optimization/prepare-rectangles/)

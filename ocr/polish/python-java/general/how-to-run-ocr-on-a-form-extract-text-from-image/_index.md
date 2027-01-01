@@ -39,7 +39,7 @@ Otóż Aspose OCR for Java sprawia, że cały proces jest prawie bezbolesny. W
 
 Nie wymagana jest wcześniejsza znajomość Aspose, wystarczy podstawowe środowisko Java (JDK 11+ i dowolne IDE). Zaczynajmy.
 
-![przykład uruchamiania OCR](/images/ocr-demo.png){alt="przykład uruchamiania OCR na zeskanowanym formularzu"}
+
 
 ## Krok 1: Inicjalizacja silnika OCR – **jak uruchomić OCR**
 

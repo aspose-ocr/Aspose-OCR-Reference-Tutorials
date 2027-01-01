@@ -238,4 +238,4 @@ Jste připraveni na další výzvu? Zkuste přidat **krok detekce jazyka** nebo 
 
 Šťastné kódování a ať jsou vaše obrázky vždy dokonale rovné! 
 
-![Ilustrace opraveného dokumentu po narovnání](deskewed_example.png "jak narovnat obrázek")
+

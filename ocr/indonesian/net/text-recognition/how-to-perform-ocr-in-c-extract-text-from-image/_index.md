@@ -245,4 +245,4 @@ Siap untuk tantangan berikutnya? Coba ganti bahasa ke Inggris, gunakan halaman P
 
 Punya pertanyaan atau gambar sulit yang tidak mau bekerja? Tinggalkan komentar di bawah, dan mari kita selesaikan bersama. Selamat coding!  
 
-![contoh cara melakukan OCR](images/ocr-example.png "contoh cara melakukan OCR")
+

@@ -163,7 +163,7 @@ Nếu kết quả xuất ra bị rối, hãy kiểm tra lại rằng ảnh rõ r
 
 Dưới đây là một sơ đồ đơn giản mô tả luồng từ tệp ảnh tới văn bản đã trích xuất.  
 
-![How to use OCR flow diagram – image to text conversion](/images/ocr-flow.png)
+
 
 *Alt text:* *Sơ đồ luồng sử dụng OCR cho việc chuyển đổi ảnh sang văn bản trong C#.*
 

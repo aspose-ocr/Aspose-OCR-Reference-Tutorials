@@ -71,7 +71,7 @@ url: /th/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/
 
 เท่านี้แหละ ไม่ต้องใช้เฟรมเวิร์กหนัก ๆ ไม่ต้องพึ่งบริการภายนอก เพียง Java ธรรมดาและ Aspose  
 
-![วิธีเปิดใช้งาน OCR ตัวอย่าง](/images/ocr-example.png "ภาพประกอบแสดงวิธีเปิดใช้งาน OCR ใน Java")  
+  
 [วิธีเปิดใช้งาน OCR ตัวอย่าง](/images/ocr-example.png "ภาพประกอบแสดงวิธีเปิดใช้งาน OCR ใน Java")
 
 ## คลาส AsposeOCR

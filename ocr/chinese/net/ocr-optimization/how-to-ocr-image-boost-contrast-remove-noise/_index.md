@@ -35,7 +35,7 @@ url: /zh/net/ocr-optimization/how-to-ocr-image-boost-contrast-remove-noise/
 
 就这些。如果你已经准备好，就可以直接进入代码部分。
 
-![如何进行图像 OCR 示例](/images/ocr-demo.png){alt="如何进行图像 OCR 示例"}
+
 
 ## 步骤 1：初始化 OCR 引擎 – 正确进行图像 OCR  
 

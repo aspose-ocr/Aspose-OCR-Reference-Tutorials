@@ -39,7 +39,7 @@ Trong hướng dẫn này, chúng ta sẽ đi qua toàn bộ quy trình: từ c�
 
 Không cần bất kỳ công cụ bên thứ ba nào khác. Thư viện tự xử lý việc định hướng lại, OCR và thậm chí phát hiện ngôn ngữ bên trong.
 
-![ví dụ cách định hướng lại ảnh](/images/deskew-example.png "cách định hướng lại ảnh bằng Aspose OCR")
+
 
 ## Bước 1: Thiết Lập Dự Án và Cài Đặt Aspose.OCR
 

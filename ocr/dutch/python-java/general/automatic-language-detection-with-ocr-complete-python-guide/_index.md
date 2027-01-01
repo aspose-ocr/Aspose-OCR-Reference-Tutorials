@@ -229,6 +229,6 @@ Voel je vrij om te experimenteren met verschillende afbeeldingsformaten (`.jpg`,
 
 ## Wat moet je hierna leren?
 
-- [Hoe OCR-beeldtekst met taal te gebruiken met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Afbeeldingstekst extraheren C# met taalkeuze met Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [tekst uit afbeelding herkennen met Aspose OCR voor meerdere talen](/ocr/english/net/ocr-settings/working-with-different-languages/)
+- [Hoe OCR-beeldtekst met taal te gebruiken met Aspose.OCR](/ocr/nl/java/ocr-operations/perform-ocr-language-selection/)
+- [Afbeeldingstekst extraheren C# met taalkeuze met Aspose.OCR](/ocr/nl/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [tekst uit afbeelding herkennen met Aspose OCR voor meerdere talen](/ocr/nl/net/ocr-settings/working-with-different-languages/)

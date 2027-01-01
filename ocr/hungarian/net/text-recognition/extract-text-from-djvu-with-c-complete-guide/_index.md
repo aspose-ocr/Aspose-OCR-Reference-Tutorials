@@ -201,6 +201,6 @@ Nyugodtan kísérletezz: próbálj ki különböző DPI értékeket, cseréld a 
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan nyerjünk ki szöveget képből az Aspose.OCR for .NET használatával](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Képszöveg kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Szöveg kinyerése képből – OCR optimalizálás az Aspose.OCR for .NET segítségével](/ocr/english/net/ocr-optimization/)
+- [Hogyan nyerjünk ki szöveget képből az Aspose.OCR for .NET használatával](/ocr/hu/net/text-recognition/get-recognition-result/)
+- [Képszöveg kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Szöveg kinyerése képből – OCR optimalizálás az Aspose.OCR for .NET segítségével](/ocr/hu/net/ocr-optimization/)

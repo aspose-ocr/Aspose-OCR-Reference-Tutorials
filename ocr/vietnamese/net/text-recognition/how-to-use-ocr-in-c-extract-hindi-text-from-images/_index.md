@@ -40,7 +40,7 @@ Trong tutorial này chúng ta sẽ đi qua một ví dụ hoàn chỉnh, sẵn s
 
 Đó là tất cả—không cần dịch vụ AI bổ sung, không cần khóa cloud, chỉ một thư viện cục bộ thực hiện phần việc nặng.
 
-![Phát hiện văn bản Hindi từ biên lai](/images/hindi_ocr_example.png "Công cụ OCR phát hiện văn bản Hindi trong hình ảnh biên lai")
+
 
 *Văn bản thay thế ảnh: Phát hiện văn bản Hindi từ biên lai bằng Aspose.OCR trong C#.*
 

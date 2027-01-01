@@ -191,7 +191,7 @@ A: ประมวลผลรูปภาพเป็นชิ้นส่ว�
 **Q: Is there a way to customize the spell‑check dictionary?**  
 A: ใช่. ใช้ `ai_processor.set_custom_dictionary(["Invoice", "VAT", "Subtotal"])` ก่อนรัน post‑processor.
 
-![ตัวอย่างการดึงข้อความจากรูปภาพ](extract_text_image.png "ดึงข้อความจากรูปภาพด้วย Aspose OCR")
+
 
 ---
 

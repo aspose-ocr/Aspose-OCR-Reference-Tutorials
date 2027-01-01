@@ -160,7 +160,7 @@ Perhatikan bagaimana LLM telah:
 
 ## 🎨 Ikhtisar Visual (Alur Kerja Jalankan OCR pada Gambar)
 
-![Jalankan OCR pada gambar workflow](run_ocr_on_image_workflow.png "Diagram yang menunjukkan alur kerja jalankan OCR pada gambar mulai dari pengunduhan model hingga output yang sudah dibersihkan")
+
 
 Diagram di atas merangkum seluruh pipeline: **unduh model Hugging Face → konfigurasikan LLM → inisialisasi AI → mesin OCR → post‑processor AI → bersihkan teks OCR**.
 

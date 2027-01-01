@@ -81,7 +81,7 @@ Java アプリケーションで **全 CPU コアを使用** したいのに、�
 
 上記を満たしていれば、すぐに始められます。
 
-![Use all CPU cores diagram](cpu-cores.png){alt="Javaで全CPUコアを使用する"}
+
 
 ## 手順 1: エンジン設定へのアクセス
 
@@ -249,6 +249,6 @@ Happy coding, and may every core be fully utilized!
 
 以下のチュートリアルは、本ガイドで示した手法を応用した、密接に関連するトピックを扱っています。各リソースは完全なコード例とステップバイステップの解説を含んでおり、API の追加機能習得や代替実装アプローチの探求に役立ちます。
 
-- [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
-- [How to Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
-- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/ja/java/advanced-ocr-techniques/)
+- [How to Set Threads Count to Improve OCR Accuracy in .NET](/ocr/ja/net/ocr-settings/set-threads-count/)
+- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/ja/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

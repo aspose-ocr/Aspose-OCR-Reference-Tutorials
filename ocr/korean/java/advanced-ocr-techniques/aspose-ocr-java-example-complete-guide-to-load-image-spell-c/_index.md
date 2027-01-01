@@ -69,7 +69,7 @@ public class AsposeOcrDemo {
 
 > **왜 중요한가:** `setImage` 호출은 **이미지 OCR 로드**의 핵심입니다. 유효한 이미지가 없으면 엔진은 인식할 것이 없으며, 빈 문자열이나 예외가 발생합니다.  
 
-![aspose ocr java example loading image](image.png){alt="Aspose OCR Java 예제 이미지 로드"}
+
 
 ---
 
@@ -177,6 +177,6 @@ The OCR engine has successfully recognized and corrected the content.
 
 다음 튜토리얼들은 이번 가이드에서 다룬 기술을 기반으로 하며, 단계별 코드 예제와 상세 설명을 제공해 추가 API 기능을 마스터하고 다양한 구현 방식을 탐색할 수 있도록 도와줍니다.
 
-- [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/) → **Java에서 Aspose.OCR 라이선스 설정 및 확인 방법**
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/) → **Aspose.OCR을 사용해 언어별 이미지 텍스트 OCR 수행 방법**
-- [Aspose OCR Java Example – Recognizing Lines in Images](/ocr/english/java/advanced-ocr-techniques/recognize-lines/) → **Aspose OCR Java 예제 – 이미지에서 라인 인식하기**
+- [How to Set License and Verify Aspose.OCR License in Java](/ocr/ko/java/ocr-basics/set-license/) → **Java에서 Aspose.OCR 라이선스 설정 및 확인 방법**
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/ko/java/ocr-operations/perform-ocr-language-selection/) → **Aspose.OCR을 사용해 언어별 이미지 텍스트 OCR 수행 방법**
+- [Aspose OCR Java Example – Recognizing Lines in Images](/ocr/ko/java/advanced-ocr-techniques/recognize-lines/) → **Aspose OCR Java 예제 – 이미지에서 라인 인식하기**

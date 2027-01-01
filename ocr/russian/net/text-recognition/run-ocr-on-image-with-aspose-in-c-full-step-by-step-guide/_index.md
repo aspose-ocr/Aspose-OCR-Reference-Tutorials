@@ -162,7 +162,7 @@ Console.WriteLine($"Text saved to {Path.GetFullPath(outputPath)}");
 
 Ниже заглушка скриншота вывода консоли. Alt‑текст намеренно содержит основной ключевой запрос для SEO.
 
-![Run OCR on image example output](example.png "Run OCR on image – console result showing recognized Hindi text")
+
 
 ---
 

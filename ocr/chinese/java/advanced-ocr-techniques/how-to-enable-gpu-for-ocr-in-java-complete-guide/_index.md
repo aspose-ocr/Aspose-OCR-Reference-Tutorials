@@ -65,7 +65,7 @@ url: /zh/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-complete
 
 就这些。无需外部服务、无需云积分，只需您的机器和正确的驱动堆栈。
 
-![GPU OCR 工作流 – 如何启用 GPU 处理](gpu-ocr-workflow.png)
+
 
 [GPU OCR 工作流 – 如何启用 GPU 处理](gpu-ocr-workflow.png)
 

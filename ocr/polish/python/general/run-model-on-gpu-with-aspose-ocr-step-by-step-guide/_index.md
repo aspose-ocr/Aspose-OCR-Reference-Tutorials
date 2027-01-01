@@ -129,7 +129,7 @@ print(result.text)
 
 ## Wizualne podsumowanie
 
-![Run model on GPU diagram](run-model-on-gpu.png "Diagram pokazujący pobieranie modelu, przydział warstw GPU i przepływ wnioskowania")
+
 
 *Alt text:* *diagram uruchamiania modelu na GPU ilustrujący pobieranie repozytorium Hugging Face, ustawianie warstw GPU oraz wykonywanie modelu Qwen2.5 przy użyciu Aspose OCR.*
 

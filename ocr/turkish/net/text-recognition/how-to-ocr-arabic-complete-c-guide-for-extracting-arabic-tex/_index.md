@@ -204,7 +204,7 @@ Kendi görüntülerinizle deneyin, DPI'yi ayarlayın ve toplu işleme deneyin. K
 
 ---
 
-![Konsolda OCR Arapça çıktısını gösteren ekran görüntüsü](/images/ocr-arabic-output.png "how to OCR Arabic örneği")
+
 
 *Görsel alt metni: konsolda OCR Arapça çıktı örneği*
 

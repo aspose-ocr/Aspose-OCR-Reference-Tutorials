@@ -190,4 +190,4 @@ Sentiti libero di lasciare un commento se incontri un problema, o condividi i tu
 
 ---  
 
-![esempio di come migliorare l'OCR](/images/aspose-ocr-example.png "come migliorare l'OCR – prima e dopo l'applicazione del filtro")
+

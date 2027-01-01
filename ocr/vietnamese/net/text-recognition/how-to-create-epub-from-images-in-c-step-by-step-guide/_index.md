@@ -42,7 +42,7 @@ Không cần thêm bất kỳ gói NuGet nào; Aspose.OCR đã bao gồm mọi t
 
 ---
 
-![Cách tạo ePub từ ảnh đã quét](/images/how-to-create-epub.png "Cách tạo ePub từ một ảnh đã quét bằng Aspose OCR")
+
 
 ## Bước 1 – Thiết Lập Dự Án và Cài Đặt Aspose.OCR
 

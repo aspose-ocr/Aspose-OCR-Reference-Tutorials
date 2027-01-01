@@ -43,7 +43,7 @@ Még belecsempészünk néhány másodlagos témát is, amelyet kereshetsz: **ex
 
 > **Előfeltétel:** .NET 6+ (vagy .NET Framework 4.7.2) és egy kompatibilis GPU. Ha nincs GPU-d, a kód elegánsan visszaesik CPU módba.
 
-![Hogyan használjunk OCR-t GPU gyorsítással C#-ban](ocr-gpu.png "OCR használati példa GPU használatával")
+
 
 *Kép alternatív szöveg: OCR illusztráció GPU gyorsítással*
 

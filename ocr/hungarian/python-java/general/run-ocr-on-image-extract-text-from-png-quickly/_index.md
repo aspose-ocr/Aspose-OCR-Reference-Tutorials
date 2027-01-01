@@ -146,7 +146,7 @@ A **várt kimenet** egy UTF‑8‑kódolt `.hocr` fájl, amely nagyjából így 
 
 Ha feloldod a PDF szekciót, akkor egy `article_searchable.pdf` fájlt is kapsz, amelyet bármely PDF‑olvasóval megnyithatsz, és a **Ctrl + F** keresőmezővel azonnal megtalálhatod a szavakat.
 
-![OCR futtatása képen példakimenet](example.png "OCR futtatása képen – hOCR és PDF eredmények")
+
 
 ## Hogyan nyerjünk ki szöveget PNG‑ből az OcrEngine‑nel
 

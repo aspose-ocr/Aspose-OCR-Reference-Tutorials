@@ -205,7 +205,7 @@ Se precisar inspecionar o que o motor OCR vê após o pré‑processamento, voc�
         ImageIO.write(processed, "png", new File("processed.png"));
 ```
 
-![exemplo de pré-processamento de imagem para OCR](/images/ocr-preprocess-example.png "pré-processamento de imagem para OCR – antes e depois do aumento de contraste")
+
 [exemplo de pré-processamento de imagem para OCR](/images/ocr-preprocess-example.png "pré-processamento de imagem para OCR – antes e depois do aumento de contraste")
 
 *A imagem acima ilustra como aumentar o contraste e remover ruído transforma uma digitalização borrada em uma foto limpa, pronta para OCR.*

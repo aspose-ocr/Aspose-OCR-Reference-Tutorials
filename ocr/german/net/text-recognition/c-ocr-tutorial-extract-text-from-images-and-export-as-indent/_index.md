@@ -237,4 +237,4 @@ Viel Spaß beim Coden, und mögen Ihre OCR‑Pipelines stets präzise sein!
 
 ---  
 
-![c# ocr tutorial Diagramm](image.png "Diagramm, das den OCR‑Ablauf veranschaulicht")
+

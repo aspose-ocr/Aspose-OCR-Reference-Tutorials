@@ -47,7 +47,7 @@ In den nächsten Minuten gehen wir ein einsatzbereites Beispiel durch, das **ext
 
 Falls einer dieser Punkte fehlt, holen Sie ihn jetzt – sonst lässt sich der Code nicht kompilieren.
 
-![Beispiel für konvertierbares durchsuchbares PDF](convert-pdf-searchable.png){: .center alt="Beispiel für konvertierbares durchsuchbares PDF"}
+
 
 ## Schritt 1: Initialisieren der OCR‑Engine (das Herz von **convert pdf searchable**)
 

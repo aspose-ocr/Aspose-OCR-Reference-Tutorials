@@ -245,5 +245,5 @@ Haben Sie Fragen oder haben Sie ein Problem mit einem bestimmten Dateityp bemerk
 
 ## Was sollten Sie als Nächstes lernen?
 
-- [Text aus Bildern extrahieren mittels OCR‑Operation auf Ordnern](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Bildtext in C# extrahieren mit Sprachauswahl mittels Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Text aus Bildern extrahieren mittels OCR‑Operation auf Ordnern](/ocr/de/net/ocr-configuration/ocr-operation-with-folder/)
+- [Bildtext in C# extrahieren mit Sprachauswahl mittels Aspose.OCR](/ocr/de/net/ocr-configuration/ocr-operation-with-language-selection/)

@@ -185,7 +185,7 @@ Každý z nich staví na stejných základních konceptech, které jsme probíra
 
 Níže je jednoduchý diagram datového toku.
 
-![Diagram showing image input → Aspose OCR engine → DOCX output (create docx from image)](ocr-flow.png "OCR flow – create docx from image")
+
 
 ## Závěr  
 

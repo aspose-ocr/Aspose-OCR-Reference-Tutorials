@@ -78,7 +78,7 @@ url: /zh-hant/python/general/perform-ocr-on-image-with-aspose-ai-full-python-gui
 
 基礎建設完成後，讓我們深入程式碼。
 
-![在圖像上執行 OCR 示例](image.png)
+
 
 ## 在圖像上執行 OCR – 步驟 1：初始化 OCR 引擎並載入圖像
 
@@ -260,5 +260,5 @@ python perform_ocr_on_image.py
 
 以下教學與本指南的技巧密切相關，提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Convert Image to Text – Perform OCR on Image from URL](/ocr/zh-hant/net/ocr-optimization/perform-ocr-on-image-from-url/)

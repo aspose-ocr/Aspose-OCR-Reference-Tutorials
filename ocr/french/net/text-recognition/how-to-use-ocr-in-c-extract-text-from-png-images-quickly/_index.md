@@ -209,4 +209,4 @@ Testez-le avec vos propres documents, expérimentez différentes langues, et peu
 - **Nettoyage post‑OCR** à l'aide d'expressions régulières pour normaliser les dates, montants ou identifiants.  
 - **Intégrer avec Azure Cognitive Services** si vous avez besoin d'un OCR basé sur le cloud avec des fonctionnalités supplémentaires.  
 
-N'hésitez pas à laisser un commentaire si vous rencontrez des problèmes, ou à partager comment vous avez étendu ce flux de base. Bon codage !   (Image: ![Capture d'écran du résultat OCR montrant le texte extrait](/images/ocr-result.png){.align-center alt="exemple de sortie d'utilisation de l'OCR"} )
+N'hésitez pas à laisser un commentaire si vous rencontrez des problèmes, ou à partager comment vous avez étendu ce flux de base. Bon codage !   (Image:  )

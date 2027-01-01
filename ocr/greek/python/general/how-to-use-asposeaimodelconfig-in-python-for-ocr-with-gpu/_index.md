@@ -211,5 +211,5 @@ finally:
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να εκτελέσετε OCR σε εικόνα χρησιμοποιώντας Aspose OCR και AI post‑processor σε Python](/ocr/english/python/general/how-to-perform-ocr-on-image-using-aspose-ocr-and-ai-post-pro/)
-- [Πώς να ορίσετε γλώσσα στο Aspose OCR με Python – Πλήρης Οδηγός](/ocr/english/python-java/general/how-to-set-language-in-aspose-ocr-with-python-full-guide/)
+- [Πώς να εκτελέσετε OCR σε εικόνα χρησιμοποιώντας Aspose OCR και AI post‑processor σε Python](/ocr/el/python/general/how-to-perform-ocr-on-image-using-aspose-ocr-and-ai-post-pro/)
+- [Πώς να ορίσετε γλώσσα στο Aspose OCR με Python – Πλήρης Οδηγός](/ocr/el/python-java/general/how-to-set-language-in-aspose-ocr-with-python-full-guide/)

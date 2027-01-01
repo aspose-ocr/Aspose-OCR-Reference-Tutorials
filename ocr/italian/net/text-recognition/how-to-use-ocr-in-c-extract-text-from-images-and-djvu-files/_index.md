@@ -87,7 +87,7 @@ In the beginning God created the heavens and the earth.
 
 Questo è tutto—la tua prima operazione di **estrazione testo da DJVU** riuscita.
 
-![come usare l'OCR example](/images/ocr-demo.png "Screenshot che mostra come usare l'OCR in un'app console C#")
+
 
 *Testo alternativo: “come usare l'OCR” screenshot dell'output della console.*
 

@@ -252,5 +252,5 @@ Varje av dessa ämnen bygger på konfigurationskoncepten som behandlats här, oc
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Lista över maskininlärningsmodeller med Python – Snabbguide](/ocr/indonesian/python/general/list-machine-learning-models-with-python-quick-guide/)
-- [Hur man räta upp bild – GPU‑accelererad OCR‑guide](/ocr/english/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/)
-- [Hur man ställer in trådräkning för att förbättra OCR‑noggrannhet i .NET](/ocr/english/net/ocr-settings/set-threads-count/)
+- [Hur man räta upp bild – GPU‑accelererad OCR‑guide](/ocr/sv/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/)
+- [Hur man ställer in trådräkning för att förbättra OCR‑noggrannhet i .NET](/ocr/sv/net/ocr-settings/set-threads-count/)

@@ -42,7 +42,7 @@ url: /ru/net/text-recognition/create-searchable-pdf-from-scanned-image-c-guide/
 
 Вот и всё — никаких дополнительных библиотек, без сложных настроек. Готовы? Поехали.
 
-![Create searchable PDF example](create-searchable-pdf.png "create searchable pdf example")
+
 
 ## Шаг 1 – Инициализация OCR‑движка (Создание поискового PDF)
 

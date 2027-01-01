@@ -75,7 +75,7 @@ url: /el/java/advanced-ocr-techniques/how-to-use-ocr-in-java-parallel-processing
 
 Αν τα έχετε, ας ξεκινήσουμε.
 
-![Διάγραμμα που δείχνει τη ροή OCR – πώς να χρησιμοποιήσετε OCR σε Java με παράλληλη επεξεργασία](how-to-use-ocr-pipeline.png)
+
 
 *Κείμενο alt εικόνας: παράδειγμα διαγράμματος χρήσης OCR*
 

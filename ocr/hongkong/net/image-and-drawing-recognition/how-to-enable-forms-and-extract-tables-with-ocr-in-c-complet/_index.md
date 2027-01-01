@@ -206,7 +206,7 @@ A: 需要。試用授權每月僅限 100 頁，完整授權則取消此限制，
 
 接下來，可嘗試將範例影像換成多頁發票 PDF、實驗 `ocrEngine.Config.AutoRotate`，或將抽取的資料寫入資料庫。這些延伸練習將深化您在 **detect tables OCR** 與 **use OCR C#** 的實務應用。
 
-![如何使用 OCR C# 啟用表單](image.png)
+
 [如何使用 OCR C# 啟用表單](image.png)
 
 ---

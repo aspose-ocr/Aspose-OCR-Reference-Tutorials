@@ -28,7 +28,7 @@ url: /ko/net/ocr-optimization/how-to-perform-ocr-in-c-complete-guide-with-pre-pr
 
 좋은 소식은? 몇 가지 스마트한 전처리 단계—**preprocess image for OCR**, **remove noise from image**, **auto deskew image**, **boost image contrast**—를 추가하면 몇 초 만에 엉망인 이미지를 읽을 수 있는 텍스트로 바꿀 수 있습니다. 아래에서는 정확히 그 작업을 수행하는 바로 실행 가능한 C# 예제와 각 필터에 대한 설명을 제공합니다.
 
-![OCR 수행 예시](ocr-example.png "OCR 수행 예시")
+
 
 ## 배울 내용
 

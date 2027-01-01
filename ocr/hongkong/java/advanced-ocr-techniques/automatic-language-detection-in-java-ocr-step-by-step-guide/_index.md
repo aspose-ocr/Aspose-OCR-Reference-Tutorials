@@ -87,7 +87,7 @@ Aspose OCR 支援 **70+ 種語言**，且在影像包含混合腳本時可自�
 
 > **Pro tip:** 若沒有測試影像，可自行建立一張 PNG，內含英文短句與其俄文翻譯。OCR 引擎只關心像素資料，與影像來源無關。
 
-![自動語言偵測於混合語言 PNG](/images/mixed-eng-rus.png "自動語言偵測範例")
+
 
 ## 如何加入 java ocr maven dependency？
 Maven 依賴是一段簡短的 XML 片段，告訴 Maven 要下載哪個函式庫。  

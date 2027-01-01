@@ -218,7 +218,7 @@ You should see the **corrected text** printed, confirming that you have successf
 
 ## Visual Summary
 
-![Perform OCR on image example](/images/ocr-example.png){alt="perform OCR on image – before and after spell correction"}
+
 
 The screenshot illustrates a noisy PNG on the left and the clean, spell‑corrected output on the right.
 

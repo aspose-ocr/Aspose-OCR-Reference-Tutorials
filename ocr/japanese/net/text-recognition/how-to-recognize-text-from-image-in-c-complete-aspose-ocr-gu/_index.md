@@ -220,12 +220,12 @@ Aspose.OCR の GPU モードを使用して **画像からテキストを認識�
 
 質問や処理しにくい画像があれば、下のコメント欄に書き込んでください。一緒にトラブルシューティングしましょう。コーディングを楽しんで！
 
-![Aspose OCR GPU を使用した画像からテキストを認識する方法](ocr_gpu_example.png)
+
 
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Aspose.OCR を使用した言語別画像テキスト OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Aspose.OCR for Java を使用して URL から画像テキストを抽出する](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [Aspose OCR を使用した画像認識の JSON 結果取得](/ocr/english/net/text-recognition/get-result-as-json/)
+- [Aspose.OCR を使用した言語別画像テキスト OCR](/ocr/ja/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose.OCR for Java を使用して URL から画像テキストを抽出する](/ocr/ja/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Aspose OCR を使用した画像認識の JSON 結果取得](/ocr/ja/net/text-recognition/get-result-as-json/)

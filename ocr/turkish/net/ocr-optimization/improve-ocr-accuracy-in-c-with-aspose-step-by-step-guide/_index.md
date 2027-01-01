@@ -140,7 +140,7 @@ Sonuçta garip semboller varsa, doğru dili ve ön‑işleme filtrelerini etkinl
 
 Akış diyagramını görmek isterseniz aşağıdaki görsele bakın. Alt metin, temel anahtar kelimemizi içeriyor, SEO gereksinimlerini karşılıyor.
 
-![OCR doğruluğunu artırma akış diyagramı](/images/ocr-accuracy-flow.png "OCR doğruluğunu artırma adımlarını gösteren diyagram")
+
 
 ## **OCR Doğruluğunu Daha da Artırmak** İçin İleri Düzey İpuçları
 

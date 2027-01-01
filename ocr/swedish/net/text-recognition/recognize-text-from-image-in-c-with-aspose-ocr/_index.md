@@ -190,7 +190,7 @@ foreach (var path in images)
 
 Alla dessa tillägg bygger fortfarande på samma grundmönster: ladda en licens, skapa en motor, mata in en bild och läsa texten.
 
-![Screenshot of console showing recognized text from image](/images/ocr-result.png "recognize text from image result screenshot")
+
 
 ## Slutsats  
 

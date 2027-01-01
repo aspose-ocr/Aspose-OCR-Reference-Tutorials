@@ -164,7 +164,7 @@ def plot_character_grid(chars, title="OCR Character Set"):
 plot_character_grid(latin_chars, title="Latin OCR Character Set")
 ```
 
-> **Tekst alternatywny obrazu:** ![Diagram zestawu znaków OCR](ocr_character_set.png){alt="Przegląd zestawu znaków OCR"}
+> **Tekst alternatywny obrazu:** 
 
 Diagram nie jest wymagany dla podstawowego rozwiązania, ale pokazuje, jak można **use OCR engine** metadane poza zwykłym wypisywaniem.
 
@@ -243,6 +243,6 @@ def plot_character_grid(chars, title="OCR Character Set"):
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i zbadać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Samouczek Aspose OCR – Rozpoznawanie znaków optycznych](/ocr/english/)
-- [Postprocessing OCR – Pobieranie wyborów znaków](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [Jak ustawić wartość progową w rozpoznawaniu obrazu OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Samouczek Aspose OCR – Rozpoznawanie znaków optycznych](/ocr/pl/)
+- [Postprocessing OCR – Pobieranie wyborów znaków](/ocr/pl/net/text-recognition/get-choices-for-recognized-characters/)
+- [Jak ustawić wartość progową w rozpoznawaniu obrazu OCR](/ocr/pl/net/ocr-settings/set-threshold-value/)

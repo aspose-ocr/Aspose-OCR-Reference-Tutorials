@@ -254,6 +254,6 @@ PDF、Word、プレーンテキストなどさまざまな入力ソースで実�
 
 以下のチュートリアルは、本ガイドで示した手法に密接に関連するトピックを扱っており、ステップバイステップのコード例と解説が含まれています。これらを活用して、さらに多くの API 機能を習得し、独自プロジェクトで代替実装アプローチを探求してください。
 
-- [OCR 後処理 – 文字候補の取得](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [Aspose.OCR で画像テキストを言語指定して OCR する方法](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Aspose.OCR for .NET で OCR を計算する方法](/ocr/english/net/)
+- [OCR 後処理 – 文字候補の取得](/ocr/ja/net/text-recognition/get-choices-for-recognized-characters/)
+- [Aspose.OCR で画像テキストを言語指定して OCR する方法](/ocr/ja/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose.OCR for .NET で OCR を計算する方法](/ocr/ja/net/)

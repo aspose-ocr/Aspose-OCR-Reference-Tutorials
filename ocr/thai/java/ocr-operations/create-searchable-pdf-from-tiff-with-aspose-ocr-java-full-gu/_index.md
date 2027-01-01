@@ -229,6 +229,6 @@ Searchable PDF generated at YOUR_DIRECTORY/searchable.pdf
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโครงการของคุณ
 
-- [จดจำข้อความ PDF – การทำงาน OCR ด้วย Aspose.OCR สำหรับ Java](/ocr/english/java/ocr-operations/)
-- [OCR การจดจำเอกสาร PDF ใน Aspose.OCR สำหรับ Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [วิธี OCR PDF ใน .NET ด้วย Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [จดจำข้อความ PDF – การทำงาน OCR ด้วย Aspose.OCR สำหรับ Java](/ocr/th/java/ocr-operations/)
+- [OCR การจดจำเอกสาร PDF ใน Aspose.OCR สำหรับ Java](/ocr/th/java/ocr-operations/recognize-pdf/)
+- [วิธี OCR PDF ใน .NET ด้วย Aspose.OCR](/ocr/th/net/text-recognition/recognize-pdf/)

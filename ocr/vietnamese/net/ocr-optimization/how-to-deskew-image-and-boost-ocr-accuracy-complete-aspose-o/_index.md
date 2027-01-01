@@ -287,10 +287,10 @@ Hãy thử nghiệm, thêm các bộ lọc khác, và quan sát kết quả OCR 
 
 ---
 
-![Ví dụ ảnh đã chỉnh nghiêng](deskewed_example.png){alt="cách chỉnh nghiêng ảnh bằng Aspose OCR"}
+
 
 ## Hướng dẫn liên quan
 
-- [Tiền xử lý OCR ảnh với bộ lọc Aspose.OCR cho .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Cách đặt giá trị ngưỡng trong nhận dạng ảnh OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [Cách OCR ảnh – Thực hiện OCR trên ảnh trong nhận dạng ảnh OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Tiền xử lý OCR ảnh với bộ lọc Aspose.OCR cho .NET](/ocr/vi/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Cách đặt giá trị ngưỡng trong nhận dạng ảnh OCR](/ocr/vi/net/ocr-settings/set-threshold-value/)
+- [Cách OCR ảnh – Thực hiện OCR trên ảnh trong nhận dạng ảnh OCR](/ocr/vi/net/image-and-drawing-recognition/perform-ocr-on-image/)

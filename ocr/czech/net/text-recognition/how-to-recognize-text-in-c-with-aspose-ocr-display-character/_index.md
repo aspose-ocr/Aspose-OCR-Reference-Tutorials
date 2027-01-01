@@ -149,7 +149,7 @@ Evaluation limit remaining: 9873
 
 Vaše čísla se budou lišit podle obsahu obrázku a vaší aktuální kvóty, ale struktura zůstane stejná.
 
-![jak rozpoznat text příklad](ocr-screenshot.png "jak rozpoznat text příklad")
+
 
 ## Časté otázky a okrajové případy
 

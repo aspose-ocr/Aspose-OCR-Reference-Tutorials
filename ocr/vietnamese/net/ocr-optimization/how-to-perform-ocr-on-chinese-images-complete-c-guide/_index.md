@@ -85,7 +85,7 @@ var ocrEngine = new OcrEngine
 
 > **Mẹo chuyên nghiệp:** Nếu bạn đang làm việc với ảnh chụp trong điều kiện ánh sáng yếu, hãy thêm `ContrastFilter` trước khi nhị phân hoá. Không bắt buộc cho mẫu của chúng ta, nhưng thường giúp giảm bớt rắc rối.
 
-![Sơ đồ quy trình OCR](ocr-pipeline.png "Sơ đồ quy trình OCR")  
+  
 
 > *Alt text:* Sơ đồ quy trình OCR
 

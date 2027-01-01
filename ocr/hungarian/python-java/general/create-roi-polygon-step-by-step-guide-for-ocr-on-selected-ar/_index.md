@@ -200,7 +200,7 @@ Ha érdekel a **ocr on selected area** összetettebb dokumentumoknál – gondol
 
 ### Vizuális áttekintés  
 
-![Diagram showing two ROI polygons on a sample image](roi_diagram.png){alt="ROI sokszög példa, amely két kiválasztott területet mutat"}  
+  
 
 A diagram azt szemlélteti, hogyan helyezkednek el a két téglalap (kék és zöld) a háttérképen, és pontosan mely részeket fogja olvasni az OCR motor.
 

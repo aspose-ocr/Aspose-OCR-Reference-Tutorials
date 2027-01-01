@@ -308,7 +308,7 @@ A: 可將 OCR 步驟包在 `for (File file : folder.listFiles())` 迴圈中，�
 
 對特定邊緣案例有疑問，或想分享您如何將此整合至行動應用程式？歡迎在下方留言——祝開發順利！  
 
-![如何 OCR 圖像範例](/images/ocr-handwritten-example.png "如何 OCR 手寫筆記的圖像")
+
 
 **最後更新：** 2026-09-28  
 **測試環境：** Aspose OCR for Java 24.11  

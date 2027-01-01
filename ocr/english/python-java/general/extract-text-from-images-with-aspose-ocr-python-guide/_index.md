@@ -41,7 +41,7 @@ By the end, you’ll have a reusable script that can **extract text from images*
 
 ---
 
-![Extract text from images example](/images/ocr-extract-text.png "extract text from images")
+
 
 *Image alt text: “extract text from images using Aspose OCR in Python”*
 

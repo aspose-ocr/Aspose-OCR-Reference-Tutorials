@@ -162,7 +162,7 @@ Agora você não apenas **executou OCR em imagem**, mas também criou um pipelin
 
 Abaixo está uma captura de tela de espaço reservado da saída do console. O texto alternativo contém intencionalmente a palavra‑chave principal para fins de SEO.
 
-![Exemplo de saída de execução de OCR em imagem](example.png "Execução de OCR em imagem – resultado do console mostrando texto Hindi reconhecido")
+
 
 ---
 

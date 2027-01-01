@@ -36,7 +36,7 @@ In deze tutorial lopen we een zelfstandig voorbeeld door dat laat zien **hoe je 
 
 Als dat bekend klinkt, geweldig – laten we beginnen.
 
-![voorbeeld van hoe OCR uit te voeren](image.png){alt="hoe OCR uit te voeren"}
+
 
 ## Hoe OCR uit te voeren met Aspose.OCR in C#
 

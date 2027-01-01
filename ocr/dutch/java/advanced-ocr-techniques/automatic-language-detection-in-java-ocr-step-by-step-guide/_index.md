@@ -91,7 +91,7 @@ Aspose OCR ondersteunt **70+ talen** en kan automatisch schakelen tussen deze 
 
 > **Pro tip:** Als je geen testafbeelding hebt, maak dan een PNG die een korte Engelse zin naast de Russische vertaling bevat. De OCR‑engine kijkt alleen naar pixeldata, niet naar de bron van de afbeelding.
 
-![Automatische taaldetectie op een gemengde‑taal PNG](/images/mixed-eng-rus.png "voorbeeld van automatische taaldetectie")
+
 
 ## Hoe voeg je de java ocr maven dependency toe?
 De Maven‑dependency is een kort XML‑fragment dat Maven vertelt welke bibliotheek te downloaden.  

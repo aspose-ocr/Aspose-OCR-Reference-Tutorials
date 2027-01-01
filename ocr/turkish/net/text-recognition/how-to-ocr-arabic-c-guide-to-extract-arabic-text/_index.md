@@ -191,4 +191,4 @@ Bir sonraki meydan okumaya hazır mısınız? Bunu çok dilli belgeler için **P
 
 Eğer bir sorunla karşılaşırsanız veya paylaşacak akıllı bir optimizasyonunuz varsa, aşağıya yorum bırakın. Kodlamanın tadını çıkarın!  
 
-![Arabic OCR örneği](arabic-ocr-example.png){alt="Arabic OCR örneği"}
+

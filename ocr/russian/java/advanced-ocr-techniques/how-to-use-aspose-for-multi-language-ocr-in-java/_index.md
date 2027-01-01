@@ -279,7 +279,7 @@ public class MultiLangOcrDemo {
 
 ---
 
-![how to use aspose OCR screenshot](/images/aspose-ocr-demo.png){alt="пример использования aspose OCR, показывающий код Java"}
+
 
 [скриншот использования aspose OCR](/images/aspose-ocr-demo.png)
 

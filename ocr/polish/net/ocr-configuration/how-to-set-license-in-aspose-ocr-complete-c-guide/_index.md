@@ -38,7 +38,7 @@ Czy kiedykolwiek próbowałeś uruchomić zadanie OCR i zobaczyłeś baner „Ev
 
 Nie są wymagane żadne dodatkowe biblioteki zewnętrzne; wszystko znajduje się w pakiecie Aspose.
 
-![Ilustracja jak ustawić licencję](image.png "Jak ustawić licencję")
+
 
 ## Krok 1: Zainstaluj pakiet NuGet Aspose.OCR
 

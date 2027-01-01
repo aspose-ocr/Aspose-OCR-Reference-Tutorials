@@ -56,7 +56,7 @@ Her şeyi ilk kod satırından modelin gerçekten istediğiniz yapılandırmayı
 - Sinir ağı çıkarım (inference) kavramlarına temel aşinalık (PhD'ye ihtiyacınız yok, sadece merak)
 - İsteğe bağlı: CPU ve GPU çalıştırmalarının karşılaştırmasını test etmek için GPU destekli bir makine
 
-![Diagram illustrating how to run model on cpu instead of gpu](run-model-on-cpu-diagram.png)
+
 
 ## Adım 1: Yazım Denetimi Post‑İşlemcisini Ekleyin (Özel Ayar Gerekmez)
 
@@ -197,6 +197,6 @@ Belirli bir model mimarisi hakkında sorularınız mı var ya da katman sayısı
 
 Bu rehberde gösterilen tekniklere dayanan, yakından ilgili konuları kapsayan aşağıdaki öğreticiler bulunmaktadır. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR Tutorial – Optical Character Recognition](/ocr/tr/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/tr/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/tr/java/ocr-operations/perform-ocr-language-selection/)

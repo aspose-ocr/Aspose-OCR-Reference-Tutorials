@@ -173,7 +173,7 @@ Si l’image est complètement blanche, `ocrResult.Text` sera une chaîne vide�
 
 ## Vue d’ensemble visuelle
 
-![Diagramme du flux d'extraction de texte d'image](ocr_flow.png "Extract text from image")
+
 
 Le diagramme ci‑dessus illustre le pipeline : **créer le moteur OCR → appliquer le filtre médian → charger l’image pour l’OCR → exécuter la reconnaissance OCR → obtenir le texte**. C’est une référence rapide que vous pouvez épingler à votre bureau.
 

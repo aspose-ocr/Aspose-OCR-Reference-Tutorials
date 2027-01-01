@@ -229,6 +229,6 @@ Masz pytania dotyczące wdrożenia, Dockera lub obsługi wielu licencji? Zostaw 
 
 ## Co powinieneś nauczyć się dalej?
 
-- [Samouczek Aspose OCR – Rozpoznawanie znaków optycznych](/ocr/english/)
-- [Jak ustawić licencję i zweryfikować licencję Aspose.OCR w Javie](/ocr/english/java/ocr-basics/set-license/)
-- [Jak wykonać OCR tekstu obrazu z językiem przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Samouczek Aspose OCR – Rozpoznawanie znaków optycznych](/ocr/pl/)
+- [Jak ustawić licencję i zweryfikować licencję Aspose.OCR w Javie](/ocr/pl/java/ocr-basics/set-license/)
+- [Jak wykonać OCR tekstu obrazu z językiem przy użyciu Aspose.OCR](/ocr/pl/java/ocr-operations/perform-ocr-language-selection/)

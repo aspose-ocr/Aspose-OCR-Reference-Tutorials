@@ -198,7 +198,7 @@ for page, result in zip(tiff_image.pages, page_results):
     page.show()   # Opens the annotated page
 ```
 
-![如何在 Python 中使用 OCR – TIFF 頁面的 OCR 覆蓋](ocr_overlay_example.png)
+
 
 *替代文字:* 如何在 Python 中使用 OCR – 在 TIFF 頁面上視覺化覆蓋已辨識文字。
 
@@ -236,6 +236,6 @@ for page, result in zip(tiff_image.pages, page_results):
 
 以下教學涵蓋與本指南技術密切相關的主題，並提供完整可執行的程式碼範例與逐步說明，協助你精通額外的 API 功能，並在自己的專案中探索替代實作方式。
 
-- [使用 Aspose OCR 從圖像提取文字 – 步驟說明指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [如何使用 Aspose.OCR for Java 從 TIFF 提取文字](/ocr/english/java/ocr-operations/recognize-tiff/)
-- [如何使用 Aspose OCR 從串流執行圖像文字提取](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [使用 Aspose OCR 從圖像提取文字 – 步驟說明指南](/ocr/zh-hant/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [如何使用 Aspose.OCR for Java 從 TIFF 提取文字](/ocr/zh-hant/java/ocr-operations/recognize-tiff/)
+- [如何使用 Aspose OCR 從串流執行圖像文字提取](/ocr/zh-hant/net/image-and-drawing-recognition/recognize-image-from-stream/)

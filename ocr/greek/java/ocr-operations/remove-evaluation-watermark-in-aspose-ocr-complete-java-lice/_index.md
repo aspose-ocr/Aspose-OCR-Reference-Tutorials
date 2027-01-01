@@ -161,7 +161,7 @@ try {
 
 ## Εικονογραφική Παράσταση
 
-![Διάγραμμα που δείχνει πώς η εφαρμογή Java επικοινωνεί με τον διακομιστή αδειών για να λάβει το αρχείο .lic και στη συνέχεια εκτελεί OCR χωρίς υδατογράφημα – ροή αφαίρεσης υδατογραφήματος αξιολόγησης](/images/remove-evaluation-watermark-diagram.png)
+
 
 *Alt text:* *remove evaluation watermark diagram illustrating server‑based license retrieval for Aspose OCR Java.*
 

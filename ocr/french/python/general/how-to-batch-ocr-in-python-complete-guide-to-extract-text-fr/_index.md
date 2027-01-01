@@ -195,5 +195,5 @@ R : Absolument. Convertissez chaque page PDF en image d'abord (par ex., avec `
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Extraire du texte d'images en utilisant l'opération OCR sur des dossiers](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Comment extraire du texte d'archives ZIP en utilisant Aspose.OCR pour .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [Extraire du texte d'images en utilisant l'opération OCR sur des dossiers](/ocr/fr/net/ocr-configuration/ocr-operation-with-folder/)
+- [Comment extraire du texte d'archives ZIP en utilisant Aspose.OCR pour .NET](/ocr/fr/net/ocr-configuration/ocr-operation-with-archive/)

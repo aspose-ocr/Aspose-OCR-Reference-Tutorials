@@ -38,7 +38,7 @@ Už jste někdy potřebovali **rozpoznat text na obrázku**, ale nebyli jste si 
 
 Dobrá zpráva? S Aspose OCR můžete **rozpoznat text na obrázku** během několika řádků, pak okamžitě **převést obrázek na ePub**, uložit soubor **image to txt OCR** a dokonce **exportovat OCR Excel** tabulky pro následnou analýzu. Pojďme rovnou k fungujícímu řešení.
 
-![recognize text image example](ocr_flow.png "recognize text image example")
+
 
 ## Co budete potřebovat
 
@@ -202,6 +202,6 @@ Nebojte se experimentovat: vyzkoušejte různé formáty obrázků, upravte nast
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak extrahovat text z obrázku pomocí Aspose.OCR pro .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Převést obrázek na text – provést OCR na obrázku z URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Jak extrahovat text z obrázku pomocí Aspose.OCR pro .NET](/ocr/cs/net/text-recognition/get-recognition-result/)
+- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/cs/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Převést obrázek na text – provést OCR na obrázku z URL](/ocr/cs/net/ocr-optimization/perform-ocr-on-image-from-url/)

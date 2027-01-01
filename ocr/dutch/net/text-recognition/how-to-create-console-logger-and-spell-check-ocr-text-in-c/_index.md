@@ -179,6 +179,6 @@ Vervolgens kun je deze pijplijn uitbreiden met extra post‑processors, zoals ta
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe tekst uit een afbeelding te extraheren met Aspose.OCR voor .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Afbeeldingstekst extraheren in C# met taalkeuze via Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Hoe een doorzoekbare PDF te maken met Aspose OCR batchverwerking – C#‑gids](/ocr/english/net/ocr-optimization/create-searchable-pdf-with-batch-ocr-c-guide/)
+- [Hoe tekst uit een afbeelding te extraheren met Aspose.OCR voor .NET](/ocr/nl/net/text-recognition/get-recognition-result/)
+- [Afbeeldingstekst extraheren in C# met taalkeuze via Aspose.OCR](/ocr/nl/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Hoe een doorzoekbare PDF te maken met Aspose OCR batchverwerking – C#‑gids](/ocr/nl/net/ocr-optimization/create-searchable-pdf-with-batch-ocr-c-guide/)

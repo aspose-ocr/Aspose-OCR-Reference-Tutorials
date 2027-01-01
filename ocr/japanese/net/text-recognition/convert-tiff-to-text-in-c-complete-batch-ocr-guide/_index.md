@@ -60,7 +60,7 @@ You’ll also touch on **batch image to text conversion** best practices, so by 
 
 以上です。外部サービスや API キーは不要で、純粋な C# と Aspose だけです。
 
-![TIFF ファイルが処理され、結果のテキストファイルが生成されるスクリーンショット](/images/ocr-result.png "OCR 結果：変換された TIFF からテキストへの出力")
+
 
 *(Alt text: 画面上で変換された TIFF からテキストへの出力を示すスクリーンショット)*
 
@@ -187,6 +187,6 @@ Aspose.OCR は数十の言語をサポートしています。多言語のスキ
 
 ## 関連チュートリアル
 
-- [フォルダー上で OCR 操作を使用して画像からテキストを抽出](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [画像からテキストを抽出 – Aspose.OCR for .NET を使用した OCR 最適化](/ocr/english/net/ocr-optimization/)
-- [Aspose.OCR を使用した言語選択付き C# で画像テキストを抽出](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [フォルダー上で OCR 操作を使用して画像からテキストを抽出](/ocr/ja/net/ocr-configuration/ocr-operation-with-folder/)
+- [画像からテキストを抽出 – Aspose.OCR for .NET を使用した OCR 最適化](/ocr/ja/net/ocr-optimization/)
+- [Aspose.OCR を使用した言語選択付き C# で画像テキストを抽出](/ocr/ja/net/ocr-configuration/ocr-operation-with-language-selection/)

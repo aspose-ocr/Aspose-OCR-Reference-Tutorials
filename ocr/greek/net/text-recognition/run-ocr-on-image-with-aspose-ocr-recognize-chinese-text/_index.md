@@ -207,4 +207,4 @@ class Program
 
 Έχετε ερωτήσεις σχετικά με τη ρύθμιση του OCR ή τη διαχείριση άλλων γραφών; Αφήστε ένα σχόλιο, και καλή προγραμματιστική! 
 
-![Run OCR on image example](image.png "Run OCR on image example")
+

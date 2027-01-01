@@ -306,5 +306,5 @@ Vezmeme jednoduchý úryvek a proměnili jsme jej v robustní **ocr png image** 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak nastavit hodnotu prahu v OCR rozpoznávání obrázků](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [rozpoznat textový obrázek pomocí Aspose OCR pro více jazyků](/ocr/english/net/ocr-settings/working-with-different-languages/)
+- [Jak nastavit hodnotu prahu v OCR rozpoznávání obrázků](/ocr/cs/net/ocr-settings/set-threshold-value/)
+- [rozpoznat textový obrázek pomocí Aspose OCR pro více jazyků](/ocr/cs/net/ocr-settings/working-with-different-languages/)

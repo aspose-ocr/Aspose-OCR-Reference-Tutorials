@@ -56,7 +56,7 @@ url: /zh-hant/python/general/run-model-on-cpu-reduce-gpu-memory-usage-with-aspos
 
 如果缺少上述任一項，請先安裝 SDK；接下來的教學假設匯入可以順利完成。
 
-![Diagram illustrating how to run model on cpu instead of gpu](run-model-on-cpu-diagram.png)
+
 
 ## 步驟 1：掛載拼寫檢查後處理器（不需要自訂設定）
 
@@ -197,6 +197,6 @@ def switch_to_gpu(layers=12):
 
 以下教學與本篇內容緊密相關，能進一步延伸本指南所示的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你熟悉更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [Aspose OCR 教程 – 光學字元辨識](/ocr/english/)
-- [使用 Aspose OCR 從影像擷取文字 – 步驟說明](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [使用 Aspose.OCR 依語言執行影像文字辨識](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR 教程 – 光學字元辨識](/ocr/zh-hant/)
+- [使用 Aspose OCR 從影像擷取文字 – 步驟說明](/ocr/zh-hant/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [使用 Aspose.OCR 依語言執行影像文字辨識](/ocr/zh-hant/java/ocr-operations/perform-ocr-language-selection/)

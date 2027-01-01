@@ -83,7 +83,7 @@ Date: 2024-07-15
 
 Bạn có nhận thấy *các số 0* trước các chữ cái không? Đó là một hiện tượng thường gặp của OCR mà chúng ta sẽ làm sạch sau.
 
-![luồng công việc basic ocr python](/images/ocr-workflow.png "sơ đồ luồng công việc basic ocr python")
+
 
 ---
 

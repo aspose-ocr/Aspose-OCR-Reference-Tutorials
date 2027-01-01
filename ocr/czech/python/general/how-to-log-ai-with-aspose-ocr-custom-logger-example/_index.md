@@ -223,4 +223,4 @@ Pokud chcete jít dál, zkuste nahradit logger založený na `print` modulem `lo
 
 Šťastné programování a ať jsou vaše logy vždy tak jasné jako výsledky OCR!
 
-![screenshot jak zaznamenávat AI](image.png "příklad jak zaznamenávat AI")
+

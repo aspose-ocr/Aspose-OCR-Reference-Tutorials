@@ -193,12 +193,12 @@ Thank you for your business!
 
 Αν αντιμετωπίσετε προβλήματα, αφήστε ένα σχόλιο παρακάτω ή ελέγξτε την επίσημη τεκμηρίωση Java της Aspose για τις τελευταίες αλλαγές API. Καλό προγραμματισμό, και εύχομαι οι σαρώσεις σας να παραμένουν πάντα επίπεδες! 
 
-![Διάγραμμα που απεικονίζει την αυτόματη διόρθωση στρέψης μιας λοξής εικόνας πριν την εξαγωγή OCR – διαδικασία auto deskew image](auto-deskew-diagram.png "ροή εργασίας auto deskew image")
+
 
 ## Τι Πρέπει Να Μάθετε Στη Σειρά;
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετα χαρακτηριστικά API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να υπολογίσετε τη γωνία στρέψης java χρησιμοποιώντας Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
-- [Αναγνώριση κειμένου εικόνας με Aspose OCR – Πλήρης Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Εξαγωγή Κειμένου από Εικόνα Java με Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Πώς να υπολογίσετε τη γωνία στρέψης java χρησιμοποιώντας Aspose.OCR](/ocr/el/java/ocr-basics/calculate-skew-angle/)
+- [Αναγνώριση κειμένου εικόνας με Aspose OCR – Πλήρης Java OCR Tutorial](/ocr/el/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Εξαγωγή Κειμένου από Εικόνα Java με Aspose.OCR Detect Areas Mode](/ocr/el/java/ocr-operations/perform-ocr-detect-areas-mode/)

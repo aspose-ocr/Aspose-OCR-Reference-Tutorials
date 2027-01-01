@@ -213,7 +213,7 @@ A partir de aquí podría explorar:
 
 Pruebe los pasos, experimente con las opciones de configuración, y verá rápidamente cuánto tiempo ahorra en comparación con construir una canalización OCR desde cero. ¡Feliz codificación!
 
-![Diagrama que muestra el flujo de trabajo OCR para extraer texto de una imagen](/images/ocr-workflow.png "flujo de trabajo de reconocimiento de texto de imagen")
+
 
 ---
 

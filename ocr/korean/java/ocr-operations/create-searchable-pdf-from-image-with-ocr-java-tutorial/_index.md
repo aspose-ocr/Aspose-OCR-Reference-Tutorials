@@ -184,4 +184,4 @@ public class CreateSearchablePdf {
 
 에지 케이스, 라이선스, 성능 튜닝 등에 대한 질문이 있나요? 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요! 
 
-![OCR 파이프라인을 보여주는 다이어그램 – 검색 가능한 PDF 생성](/images/ocr-pipeline.png "검색 가능한 PDF 다이어그램")
+

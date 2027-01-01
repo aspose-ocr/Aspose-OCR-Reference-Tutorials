@@ -191,6 +191,6 @@ Happy coding, and may your OCR pipelines be ever accurate!
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、API の追加機能をマスターしたり、別の実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extract Text from Images Using Aspose.OCR – Allowed Characters](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
-- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/ja/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text from Images Using Aspose.OCR – Allowed Characters](/ocr/ja/java/advanced-ocr-techniques/specify-allowed-characters/)
+- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/ja/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

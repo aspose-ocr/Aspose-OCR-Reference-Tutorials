@@ -178,7 +178,7 @@ Jika semuanya terhubung dengan benar, Anda akan mendapatkan string karakter yang
 
 ## Ikhtisar Visual (Opsional)
 
-![Diagram showing configure aspose ocr model workflow](image.png)
+
 
 *Diagram menggambarkan alur dari import → konfigurasi → inisialisasi mesin → eksekusi OCR, menyoroti langkah unduhan otomatis.*
 
@@ -226,6 +226,6 @@ Setiap topik tersebut membangun di atas fondasi yang baru saja kita buat, dan se
 
 Tutorial berikut mencakup topik terkait yang erat dengan teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang dapat dijalankan beserta penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/id/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/id/net/text-recognition/get-recognition-result/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/id/net/ocr-configuration/ocr-operation-with-language-selection/)

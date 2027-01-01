@@ -187,4 +187,4 @@ Giờ bạn có thể **chuyển đổi hình ảnh sang PDF**, **nhận dạng 
 
 Có câu hỏi về các trường hợp đặc biệt, giấy phép, hoặc tối ưu hiệu năng? Hãy để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ! 
 
-![Sơ đồ mô tả quy trình OCR – tạo PDF có thể tìm kiếm](/images/ocr-pipeline.png "Sơ đồ tạo PDF có thể tìm kiếm")
+

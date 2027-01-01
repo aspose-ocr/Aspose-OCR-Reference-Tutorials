@@ -188,7 +188,7 @@ async def safe_async_ocr(image_path):
 
 ## विज़ुअल ओवरव्यू
 
-![Async OCR tutorial diagram](async-ocr-diagram.png){alt="Async OCR ट्यूटोरियल फ्लोचार्ट जिसमें async_ocr हेल्पर, इवेंट लूप, और Aspose OCR इंजन दिखाया गया है"}
+
 
 ऊपर का डायग्राम फ्लो को विज़ुअलाइज़ करता है: इवेंट लूप → `async_ocr` → `OcrEngine` → बैकग्राउंड थ्रेड → परिणाम लूप में वापस।
 
@@ -226,5 +226,5 @@ async def safe_async_ocr(image_path):
 
 ## आगे आप क्या सीखें?
 
-- [Aspose OCR ट्यूटोरियल – ऑप्टिकल कैरेक्टर रिकग्निशन](/ocr/english/)
-- [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट OCR कैसे करें](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR ट्यूटोरियल – ऑप्टिकल कैरेक्टर रिकग्निशन](/ocr/hi/)
+- [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट OCR कैसे करें](/ocr/hi/java/ocr-operations/perform-ocr-language-selection/)

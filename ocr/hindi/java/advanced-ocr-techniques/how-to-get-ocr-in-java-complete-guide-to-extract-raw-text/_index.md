@@ -62,7 +62,7 @@ url: /hi/java/advanced-ocr-techniques/how-to-get-ocr-in-java-complete-guide-to-e
 
 Prerequisites are minimal: Java 8+ installed, a Maven‑compatible IDE (IntelliJ, Eclipse, or VS Code), and a sample image containing handwritten characters. If you’re missing any of those, just grab the JDK from Oracle and the image from your phone—no problem.
 
-![छवि से OCR कार्यप्रवाह को दर्शाने वाला आरेख, जिसमें OCR कच्चा टेक्स्ट प्राप्त करने का तरीका दिखाया गया है](/images/ocr-workflow.png){: .center alt="OCR कच्चा टेक्स्ट कार्यप्रवाह"}
+
 
 ---
 
@@ -275,6 +275,6 @@ mvn compile exec:java -Dexec.mainClass=SpellCorrectDemo
 
 ## संबंधित ट्यूटोरियल
 
-- [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट OCR कैसे करें](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Aspose.OCR डिटेक्ट एरिया मोड के साथ जावा में इमेज से टेक्स्ट निकालें](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Aspose OCR के साथ टेक्स्ट इमेज पहचानें – पूर्ण जावा OCR ट्यूटोरियल](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट OCR कैसे करें](/ocr/hi/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose.OCR डिटेक्ट एरिया मोड के साथ जावा में इमेज से टेक्स्ट निकालें](/ocr/hi/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Aspose OCR के साथ टेक्स्ट इमेज पहचानें – पूर्ण जावा OCR ट्यूटोरियल](/ocr/hi/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

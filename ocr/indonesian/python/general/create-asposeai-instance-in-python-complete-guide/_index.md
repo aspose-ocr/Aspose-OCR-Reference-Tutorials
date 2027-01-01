@@ -219,6 +219,6 @@ Masing‑masing topik ini membangun di atas fondasi yang telah kami letakkan, me
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengekstrak OCR – Konfigurasi OCR](/ocr/english/net/ocr-configuration/)
-- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Ekstrak Teks dari Gambar Menggunakan Operasi OCR pada Folder](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
+- [Cara Mengekstrak OCR – Konfigurasi OCR](/ocr/id/net/ocr-configuration/)
+- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/id/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Ekstrak Teks dari Gambar Menggunakan Operasi OCR pada Folder](/ocr/id/net/ocr-configuration/ocr-operation-with-folder/)

@@ -121,7 +121,7 @@ This is an English line.
 
 Wenn Sie unleserliche Zeichen sehen, prüfen Sie, ob das kyrillische Sprachpaket korrekt im Ressourcenordner liegt und das Bild nicht zu unscharf ist.
 
-![Text aus Bild extrahieren Beispiel](extract_text_image.png "Text aus Bild extrahieren")
+
 
 *Bild-Alt-Text: Text aus Bild extrahieren – OCR‑Ergebnis, das englische und kyrillische Zeilen zeigt.*
 

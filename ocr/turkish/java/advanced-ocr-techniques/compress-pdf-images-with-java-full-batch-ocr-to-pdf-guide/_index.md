@@ -286,6 +286,6 @@ Sorularınız mı var ya da kendi ayarlamalarınızı paylaşmak mı istiyorsunu
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve benzer konuları kapsayan içerikler sunar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [PDF Metin Tanıma – Aspose.OCR for Java ile OCR İşlemleri](/ocr/english/java/ocr-operations/)
-- [Aspose OCR ile metin görüntüsü tanıma – Tam Java OCR Öğreticisi](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Java'da Aspose.OCR BufferedImage kullanarak Görüntüyü Metne Dönüştürme](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [PDF Metin Tanıma – Aspose.OCR for Java ile OCR İşlemleri](/ocr/tr/java/ocr-operations/)
+- [Aspose OCR ile metin görüntüsü tanıma – Tam Java OCR Öğreticisi](/ocr/tr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Java'da Aspose.OCR BufferedImage kullanarak Görüntüyü Metne Dönüştürme](/ocr/tr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

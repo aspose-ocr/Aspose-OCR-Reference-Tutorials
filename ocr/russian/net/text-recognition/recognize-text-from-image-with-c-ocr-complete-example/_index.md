@@ -242,7 +242,7 @@ class Program
 
 ## Визуальный обзор
 
-![Diagram illustrating the recognize text from image pipeline: load image → configure OCR engine → run recognition → get extracted text](/images/ocr-pipeline.png)
+
 
 *Текст alt:* *иллюстрация конвейера распознавания текста с изображения*
 
@@ -265,6 +265,6 @@ class Program
 
 Следующие руководства охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Извлечение текста из изображения C# с выбором языка с помощью Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Как выполнить извлечение текста из изображения из потока с использованием Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Извлечение текста из изображения — оптимизация OCR с Aspose.OCR для .NET](/ocr/english/net/ocr-optimization/)
+- [Извлечение текста из изображения C# с выбором языка с помощью Aspose.OCR](/ocr/ru/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Как выполнить извлечение текста из изображения из потока с использованием Aspose OCR](/ocr/ru/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Извлечение текста из изображения — оптимизация OCR с Aspose.OCR для .NET](/ocr/ru/net/ocr-optimization/)

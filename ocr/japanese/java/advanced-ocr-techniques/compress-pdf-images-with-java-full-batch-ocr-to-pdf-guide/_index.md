@@ -283,6 +283,6 @@ name.toLowerCase().endsWith(".bmp")
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、別の実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
 
-- [PDF テキスト認識 – Aspose.OCR for Java の OCR 操作](/ocr/english/java/ocr-operations/)
-- [Aspose OCR で画像テキストを認識 – 完全 Java OCR チュートリアル](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Aspose.OCR BufferedImage を使用した Java での画像からテキストへの変換](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [PDF テキスト認識 – Aspose.OCR for Java の OCR 操作](/ocr/ja/java/ocr-operations/)
+- [Aspose OCR で画像テキストを認識 – 完全 Java OCR チュートリアル](/ocr/ja/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Aspose.OCR BufferedImage を使用した Java での画像からテキストへの変換](/ocr/ja/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

@@ -300,6 +300,6 @@ A: 먼저 PDF 페이지를 이미지(PNG/JPEG)로 변환한 뒤 OCR 엔진에 �
 
 다음 튜토리얼들은 이번 가이드에서 배운 기술을 확장하는 데 도움이 되는 관련 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함하고 있어, 추가 API 기능을 마스터하고 다양한 구현 방식을 탐색할 수 있습니다.
 
-- [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [텍스트 이미지 추출 – Java용 Aspose.OCR OCR 기본](/ocr/english/java/ocr-basics/)
-- [OCR 사용 방법 - Java용 Aspose.OCR 고급 기술](/ocr/english/java/advanced-ocr-techniques/)
+- [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/ko/java/ocr-operations/perform-ocr-language-selection/)
+- [텍스트 이미지 추출 – Java용 Aspose.OCR OCR 기본](/ocr/ko/java/ocr-basics/)
+- [OCR 사용 방법 - Java용 Aspose.OCR 고급 기술](/ocr/ko/java/advanced-ocr-techniques/)

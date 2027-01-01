@@ -43,7 +43,7 @@ Trong hướng dẫn này, chúng ta sẽ đi qua toàn bộ quy trình — tả
 
 Không cần phần cứng đặc biệt, không cần dịch vụ bên ngoài và không có tệp cấu hình bí mật. Chỉ cần một vài tham chiếu NuGet và bạn đã sẵn sàng.
 
-![Ví dụ tạo PDF có thể tìm kiếm](/images/create-searchable-pdf.png "Create searchable PDF from a scanned TIFF using Aspose OCR")
+
 
 ---
 

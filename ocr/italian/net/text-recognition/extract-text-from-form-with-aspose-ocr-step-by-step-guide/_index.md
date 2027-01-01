@@ -61,7 +61,7 @@ Prima di immergerci nel codice, assicuriamoci che l'ambiente sia pronto. I passa
 
 È tutto. Il resto del tutorial presuppone che questi tre passaggi siano stati completati.
 
-![estrazione testo da modulo esempio](form-region.png "estrazione testo da modulo esempio")
+
 
 *Testo alternativo dell'immagine: estrazione testo da modulo esempio che mostra un'area evidenziata su un documento scannerizzato.*
 

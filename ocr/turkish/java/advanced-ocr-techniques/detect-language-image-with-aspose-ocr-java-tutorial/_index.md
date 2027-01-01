@@ -150,7 +150,7 @@ Kodlamaktan keyif alın, ve OCR hatlarınız her zaman doğru olsun!
 
 ---
 
-![dil algılama görüntüsü örneği](detect-language-image.png "dil algılama görüntüsü örneği")
+
 [dil algılama görüntüsü örneği](detect-language-image.png "dil algılama görüntüsü örneği")
 
 **Son Güncelleme:** 2026-12-29  

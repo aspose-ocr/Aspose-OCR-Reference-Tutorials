@@ -209,6 +209,6 @@ Từ đây bạn có thể khám phá các chủ đề nâng cao như **image to
 
 Có trường hợp sử dụng khác hoặc gặp vấn đề? Để lại bình luận, chia sẻ trải nghiệm, và chúng ta sẽ tiếp tục trao đổi. Chúc lập trình vui vẻ!  
 
-![Extract text from image python example](/images/extract-text-from-image-python.png "Screenshot showing OCR output – extract text from image python")
+
 
 ---

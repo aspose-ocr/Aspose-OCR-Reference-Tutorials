@@ -252,7 +252,7 @@ System.IO.File.WriteAllText("receipt.json", ocrResult.Json);
 
 ## 可视化概览
 
-![将图像转换为 JSON 示例](convert-image-to-json.png "将图像转换为 JSON 示例")
+
 
 *该截图展示了运行演示后控制台输出的 JSON 负载。*
 

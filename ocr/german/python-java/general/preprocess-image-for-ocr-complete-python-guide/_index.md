@@ -261,7 +261,7 @@ def batch_extract(folder: str):
 
 ## Visuelle Zusammenfassung
 
-![preprocess image for OCR example](/images/ocr_preprocess_example.png "Diagramm, das die preprocess image for OCR‑Pipeline zeigt: deskew → binarize → denoise → OCR engine")
+
 
 *Das Diagramm veranschaulicht jede Phase des **preprocess image for OCR**‑Workflows, vom Rohscan bis zur finalen Textausgabe.*
 
@@ -279,6 +279,6 @@ Viel Spaß beim Coden, und mögen Ihre OCR‑Ergebnisse stets kristallklar sein!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Text aus Bild mit Aspose OCR extrahieren – Schritt‑für‑Schritt‑Anleitung](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Schrägwinkel für OCR‑Bildvorverarbeitung berechnen](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
-- [Wie man den Schwellenwert in OCR‑Bilderkennung einstellt](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Text aus Bild mit Aspose OCR extrahieren – Schritt‑für‑Schritt‑Anleitung](/ocr/de/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Schrägwinkel für OCR‑Bildvorverarbeitung berechnen](/ocr/de/net/skew-angle-calculation/calculate-skew-angle/)
+- [Wie man den Schwellenwert in OCR‑Bilderkennung einstellt](/ocr/de/net/ocr-settings/set-threshold-value/)

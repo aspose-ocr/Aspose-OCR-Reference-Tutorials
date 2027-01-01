@@ -49,7 +49,7 @@ Bạn đã bao giờ tự hỏi **cách sử dụng OCR** để lấy các từ 
 
 ---
 
-![Diagram showing OCR process on a photo](path/to/ocr-diagram.png "Sơ đồ quy trình OCR trên ảnh")
+
 
 ## Cách Sử Dụng OCR: Thiết Lập Engine
 

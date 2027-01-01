@@ -313,6 +313,6 @@ Ezek a kiegészítések mind ugyanazokra az alapelvekre épülnek, amelyeket bem
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Szöveg kinyerése képből Java-val az Aspose.OCR Detect Areas Mode használatával](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [image to text java: Kép konvertálása szöveggé az Aspose.OCR segítségével](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [Hogyan OCR-eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Szöveg kinyerése képből Java-val az Aspose.OCR Detect Areas Mode használatával](/ocr/hu/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [image to text java: Kép konvertálása szöveggé az Aspose.OCR segítségével](/ocr/hu/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Hogyan OCR-eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)

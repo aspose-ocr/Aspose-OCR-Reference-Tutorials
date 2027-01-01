@@ -203,7 +203,7 @@ Hello World!
         ImageIO.write(processed, "png", new File("processed.png"));
 ```
 
-![预处理图像用于 OCR 示例](/images/ocr-preprocess-example.png "预处理图像用于 OCR – 对比度提升前后")
+
 [预处理图像用于 OCR 示例](/images/ocr-preprocess-example.png "预处理图像用于 OCR – 对比度提升前后")
 
 *上图展示了通过提升对比度和去噪声，将模糊扫描件转化为干净、适合 OCR 的图片的过程。*

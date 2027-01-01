@@ -200,4 +200,4 @@ Készen állsz a következő lépésre? Próbáld ki egy PDF oldal képbe konver
 
 Ha kérdésed van a teljesítménnyel, nyelvi támogatással vagy hibakezeléssel kapcsolatban, nyugodtan írj egy kommentet alább. Boldog kódolást, és élvezd a képek egyszerű szöveggé alakítását!  
 
-![hogyan használjuk az OCR diagramot](ocr-process.png "Diagram a OCR munkafolyamatáról a kép betöltésétől a szöveg kinyeréséig")
+

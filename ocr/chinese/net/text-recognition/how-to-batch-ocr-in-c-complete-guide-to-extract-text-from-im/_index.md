@@ -107,7 +107,7 @@ YOUR_DIRECTORY/doc3.tif: Shipping Manifest – Batch 07 – Items:
 
 上面的代码片段会打印一个简短的预览，当你有数十个文件并只想验证 OCR 是否真的捕获到了文本时，这非常方便。
 
-![批量 OCR 预览](/images/batch-ocr-preview.png "在控制台中批量 OCR 结果的示例")
+
 
 > **边缘情况：** 如果 `result.Text` 为空，回调仍会触发。你可能需要记录警告或将文件移动到 “needs‑review” 文件夹。这样可以确保在 **批量文本提取** 过程中不会悄然丢失数据。
 

@@ -35,7 +35,7 @@ url: /zh/net/skew-angle-calculation/how-to-deskew-image-in-c-complete-guide-usin
 
 不需要其他第三方工具。该库内部处理去倾斜、OCR 以及语言检测。
 
-![how to deskew image example](/images/deskew-example.png "how to deskew image using Aspose OCR")
+
 
 ## 步骤 1：设置项目并安装 Aspose.OCR
 

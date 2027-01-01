@@ -207,7 +207,7 @@ Aspose OCR PDF से निकाली गई बिटमैप पर भी
 
 ## विज़ुअल एइड
 
-![how to use aspose OCR example](/images/aspose-ocr-arabic.png "how to use aspose OCR example – C# code screenshot")
+
 
 ऊपर का स्क्रीनशॉट पूर्ण उदाहरण चलाने के बाद कंसोल आउटपुट दिखाता है। अल्ट टेक्स्ट में मुख्य कीवर्ड शामिल है, जिससे SEO आवश्यकताएँ पूरी होती हैं।
 

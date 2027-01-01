@@ -195,4 +195,4 @@ Lycka till med kodandet, och njut av den extra hästkraften som GPU‑accelerati
 
 ---
 
-![hur du aktiverar gpu‑illustration](gpu-ocr-diagram.png "hur du aktiverar gpu‑illustration")
+

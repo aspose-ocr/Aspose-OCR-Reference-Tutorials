@@ -81,7 +81,7 @@ Harici hizmetler, API anahtarları yok—sadece birkaç satır Python ve Aspose�
 
 Temel hazırlıklar tamam, şimdi koda dalalım.
 
-![görselde OCR gerçekleştirme örneği](image.png)
+
 
 ## Görselde OCR Gerçekleştirme – Adım 1: OCR motorunu başlatma ve görseli yükleme
 
@@ -263,5 +263,5 @@ Ham ve temizlenmiş çıktıları konsolda göreceksiniz.
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili konuları daha derinlemesine ele alan örnekler sunar. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece API özelliklerini daha iyi kavrayabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Aspose.OCR ile Dil Seçimi Yaparak C#’ta Görsel Metin Çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Görseli Metne Dönüştür – URL’den Görselde OCR Gerçekleştirme](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Aspose.OCR ile Dil Seçimi Yaparak C#’ta Görsel Metin Çıkarma](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Görseli Metne Dönüştür – URL’den Görselde OCR Gerçekleştirme](/ocr/tr/net/ocr-optimization/perform-ocr-on-image-from-url/)

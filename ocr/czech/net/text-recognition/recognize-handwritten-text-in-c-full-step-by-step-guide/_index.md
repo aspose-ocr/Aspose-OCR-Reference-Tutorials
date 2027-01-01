@@ -212,12 +212,12 @@ Neváhejte ladit příznaky předzpracování, vyměnit poskytovatele OCR nebo p
 
 Máte obtížný obrázek, který stále ne spolupracuje? Zanechte komentář níže a společně to vyřešíme. Šťastné programování!  
 
-![příklad rozpoznání ručně psaného textu](/images/recognize-handwritten-text.png "Snímek obrazovky ukazující OCR engine rozpoznávající ručně psaný text")
+
 
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Extrahovat text z obrázku — rozpoznat řádek s Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Jak extrahovat text z obrázku přípravou obdélníků v OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Extrahovat text z obrázku — rozpoznat řádek s Aspose.OCR](/ocr/cs/net/image-and-drawing-recognition/recognize-line/)
+- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/cs/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Jak extrahovat text z obrázku přípravou obdélníků v OCR](/ocr/cs/net/ocr-optimization/prepare-rectangles/)

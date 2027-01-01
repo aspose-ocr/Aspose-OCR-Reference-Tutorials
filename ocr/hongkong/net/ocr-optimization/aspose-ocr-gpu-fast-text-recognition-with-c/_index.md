@@ -196,7 +196,7 @@ class Program
 
 ## 視覺摘要
 
-![Aspose OCR GPU 範例顯示控制台輸出字元計數](aspose-ocr-gpu-example.png "Aspose OCR GPU")
+
 
 ## 結論
 

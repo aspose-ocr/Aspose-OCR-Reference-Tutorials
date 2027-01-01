@@ -40,7 +40,7 @@ url: /ar/python-java/general/perform-ocr-on-image-step-by-step-guide/
 
 إذا كان لديك كل ذلك، ممتاز—أنت جاهز. إذا لا، احصل على بايثون من python.org وشغّل أمر الـ pip؛ الأمر لا يستغرق سوى دقيقة.
 
-![مثال على إجراء OCR على الصورة](/images/ocr-example.png)
+
 
 *نص بديل: إجراء OCR على الصورة – عينة من الإخراج تُظهر النص المستخرج.*
 

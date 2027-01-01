@@ -79,7 +79,7 @@ I slutet av den här guiden har du en kopiera‑och‑klistra‑lösning som du 
 
 Om du saknar någon av dessa, hämta den senaste JDK:n från Oracle eller AdoptOpenJDK och sätt upp ett enkelt Maven‑projekt – inget krångligt.
 
-![igenkänna text från bilder diagram](image.png){alt="igenkänna text från bilder diagram"}
+
 [igenkänna text från bilder diagram](image.png)
 
 ## Definition av Aspose OCR‑biblioteket

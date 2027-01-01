@@ -46,7 +46,7 @@ If you’re wondering *why bother with a searchable PDF*, think of it as turning
 
 ---
 
-![Create searchable pdf example](image.png "Screenshot showing a searchable PDF created with Aspose OCR")
+
 
 ## Step 1 – Install Aspose OCR for .NET  
 

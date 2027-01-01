@@ -126,7 +126,7 @@ class PreprocessDemo
 
 Bir filtre eklemek bir şey, etkisini görmek başka bir şey. Aşağıda basit bir önce‑ve‑son illüstrasyonu (kendi ekran görüntülerinizi ekleyin) yer alıyor.
 
-![OCR için görüntü ön işleme hattının diyagramı](image.png){alt="OCR için görüntü ön işleme hattının diyagramı"}
+
 
 Sol tarafta ham, gürültülü tarama, sağ tarafta ise **görüntü kontrastını artırma**, **tarama görüntüsünden gürültüyü kaldırma** ve eğim düzeltme sonrası aynı görüntü gösteriliyor. Karakterlerin net ve izole hâle geldiğine dikkat edin—tam da OCR motorunun ihtiyaç duyduğu durum.
 
@@ -170,6 +170,6 @@ Zor bir görüntünüz hâlâ işbirliği yapmıyorsa, yorum bırakın; birlikte
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [AspOCR Nasıl Kullanılır: .NET için Görüntü OCR Filtrelerini Ön İşleme](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Görüntüden Metin Çıkarma – Aspose.OCR for .NET ile OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
-- [Aspose.OCR for .NET Kullanarak Görüntüden Metin Nasıl Çıkarılır](/ocr/english/net/text-recognition/get-recognition-result/)
+- [AspOCR Nasıl Kullanılır: .NET için Görüntü OCR Filtrelerini Ön İşleme](/ocr/tr/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Görüntüden Metin Çıkarma – Aspose.OCR for .NET ile OCR Optimizasyonu](/ocr/tr/net/ocr-optimization/)
+- [Aspose.OCR for .NET Kullanarak Görüntüden Metin Nasıl Çıkarılır](/ocr/tr/net/text-recognition/get-recognition-result/)

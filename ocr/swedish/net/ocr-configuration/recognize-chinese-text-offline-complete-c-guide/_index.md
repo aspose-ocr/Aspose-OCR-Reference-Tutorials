@@ -203,4 +203,4 @@ Har du fler scenarier du är nyfiken på—som att hantera flersidiga PDF‑file
 
 ---  
 
-![Skärmbild av konsolutdata som visar igenkänd kinesisk text](/images/recognize-chinese-text-console.png "igenkänd kinesisk text konsolutdata")
+

@@ -161,7 +161,7 @@ class Program
 
 ด้านล่างเป็นแผนภาพง่าย ๆ ที่แสดงกระบวนการจากไฟล์ภาพไปยังข้อความที่สกัดออกมา  
 
-![How to use OCR flow diagram – image to text conversion](/images/ocr-flow.png)
+
 
 *Alt text:* *แผนภาพการไหลของการใช้ OCR แสดงการแปลงภาพเป็นข้อความใน C#.*
 

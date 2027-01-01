@@ -186,7 +186,7 @@ If the OCR engine couldn’t find any text, `ocrResult.getText()` will return an
 
 All of these extensions build on the core pattern we just covered: **load image for OCR**, configure **how to set OCR**, define a region, run the engine, and handle the result.
 
-![Screenshot showing ROI highlighted on a form – load image for OCR example](roi-screenshot.png "load image for OCR example")
+
 
 *Image alt text: load image for OCR – highlighted region of interest on a sample form.*
 

@@ -177,4 +177,4 @@ Pronto para o próximo desafio? Experimente alimentar a saída do OCR em um banc
 
 ---
 
-![exemplo de como usar aspose OCR](/images/aspose-ocr-handwriting.png "como usar aspose OCR para ler notas manuscritas")
+

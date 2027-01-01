@@ -67,7 +67,7 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 
 Đó là tất cả. Nếu bạn đã có những thành phần trên, chúng ta có thể bắt đầu viết code ngay lập tức.
 
-![ví dụ cách sử dụng aspose OCR](ocr-example.png "Minh họa cách sử dụng aspose OCR để xử lý các tệp PNG")
+
 
 ## Bước 1: Tạo Dự Án và Cài Đặt Aspose.OCR
 
@@ -281,6 +281,6 @@ Có câu hỏi hoặc gặp khó khăn? Hãy để lại bình luận bên dư�
 
 ## Các Bài Hướng Dẫn Liên Quan
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/vi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extract Text from Images Using OCR Operation on Folders](/ocr/vi/net/ocr-configuration/ocr-operation-with-folder/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/vi/net/ocr-optimization/)

@@ -61,7 +61,7 @@ ocr_engine.recognize_handwritten = True
 
 > **Pro ipucu:** Birden fazla dilde belge işliyorsanız, dil başına ayrı bir motor örneği oluşturun ya da her çağrıdan önce dinamik olarak `ocr_engine.language`i değiştirin. Böylece kullanılmayan karakter setlerini yüklemenin getirdiği yükten kaçınırsınız.
 
-![Screenshot of OCR engine configuration showing how to set language](/images/ocr-set-language.png "How to set language on OCR engine")
+
 
 *Image alt text: “How to set language on OCR engine configuration screen.”*
 

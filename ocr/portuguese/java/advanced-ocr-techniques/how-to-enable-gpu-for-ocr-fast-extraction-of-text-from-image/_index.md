@@ -213,7 +213,7 @@ Esse é o programa completo — sem serviços externos, sem arquivos de configur
 
 ## Visão geral visual
 
-![como habilitar gpu para OCR](gpu-ocr-diagram.png "Diagrama mostrando o fluxo desde o carregamento da imagem até o OCR acelerado por GPU")
+
 
 [como habilitar gpu para OCR](gpu-ocr-diagram.png "Diagrama mostrando o fluxo desde o carregamento da imagem até o OCR acelerado por GPU")
 

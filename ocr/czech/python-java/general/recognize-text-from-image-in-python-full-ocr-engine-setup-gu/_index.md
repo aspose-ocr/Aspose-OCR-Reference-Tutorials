@@ -245,5 +245,5 @@ Co dál? Zkuste dávkové zpracování složky s účtenkami, přidejte detekci 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Extract Text from Image – Recognize Line with Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Extract Text from Image – Recognize Line with Aspose.OCR](/ocr/cs/net/image-and-drawing-recognition/recognize-line/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/cs/net/ocr-optimization/prepare-rectangles/)

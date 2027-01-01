@@ -46,7 +46,7 @@ Keine spezielle Hardware, keine externen Dienste und keine geheimen Konfiguratio
 
 ---
 
-![Beispiel für durchsuchbares PDF](/images/create-searchable-pdf.png "Durchsuchbares PDF aus einem gescannten TIFF mit Aspose OCR")
+
 
 ---
 

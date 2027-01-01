@@ -289,6 +289,6 @@ ai_processor.set_dictionary(custom_dict)
 
 다음 튜토리얼들은 이 가이드에서 소개한 기술을 기반으로 하며, 단계별 설명과 완전한 코드 예제를 포함하고 있어 추가 API 기능을 마스터하고 다양한 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [이미지에서 텍스트 추출 – Aspose.OCR for .NET을 활용한 OCR 최적화](/ocr/english/net/ocr-optimization/)
-- [이미지 내 맞춤법 검사를 통한 OCR 정확도 향상](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
-- [OCR 정확도 향상 – 영역 감지 모드](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
+- [이미지에서 텍스트 추출 – Aspose.OCR for .NET을 활용한 OCR 최적화](/ocr/ko/net/ocr-optimization/)
+- [이미지 내 맞춤법 검사를 통한 OCR 정확도 향상](/ocr/ko/net/ocr-optimization/result-correction-with-spell-checking/)
+- [OCR 정확도 향상 – 영역 감지 모드](/ocr/ko/net/text-recognition/ocr-detect-areas-mode/)

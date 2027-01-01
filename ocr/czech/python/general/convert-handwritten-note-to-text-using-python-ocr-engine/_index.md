@@ -206,7 +206,7 @@ Tento úryvek ukazuje, jak **extrahovat text z obrázku pomocí OCR** v celém a
 
 Pokud chcete vidět výstup OCR překrytý na originálním obrázku, mnoho knihoven poskytuje utilitu `draw_boxes`. Níže je zástupný tag obrázku – nahraďte `handwritten_ocr_result.png` svým vygenerovaným snímkem.
 
-![Výsledek ručně psaného OCR zobrazující ohraničující rámečky kolem rozpoznaných slov – převod ručně psané poznámky na text](/images/handwritten_ocr_result.png)
+
 
 ## Často kladené otázky
 
@@ -247,6 +247,6 @@ Pokud máte zájem o podrobnější informace, podívejte se na tutoriály o **e
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Extrahovat text z obrázku s Aspose OCR – krok za krokem](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Převést obrázek na text – provést OCR na obrázku z URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Jak OCR text z obrázku s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Extrahovat text z obrázku s Aspose OCR – krok za krokem](/ocr/cs/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Převést obrázek na text – provést OCR na obrázku z URL](/ocr/cs/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Jak OCR text z obrázku s jazykem pomocí Aspose.OCR](/ocr/cs/java/ocr-operations/perform-ocr-language-selection/)

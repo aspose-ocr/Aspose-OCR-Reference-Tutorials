@@ -263,6 +263,6 @@ def main(image_path: str, output_tsv: str = "extracted_table.tsv"):
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑a‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Estrarre testo da immagine con Aspose OCR – Guida passo‑a‑passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Come estrarre una tabella da immagine usando Aspose.OCR per .NET](/ocr/english/net/text-recognition/recognize-table/)
-- [Come estrarre testo da immagine preparando rettangoli in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Estrarre testo da immagine con Aspose OCR – Guida passo‑a‑passo](/ocr/it/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Come estrarre una tabella da immagine usando Aspose.OCR per .NET](/ocr/it/net/text-recognition/recognize-table/)
+- [Come estrarre testo da immagine preparando rettangoli in OCR](/ocr/it/net/ocr-optimization/prepare-rectangles/)

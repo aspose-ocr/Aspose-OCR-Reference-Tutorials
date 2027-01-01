@@ -40,7 +40,7 @@ url: /ru/python/general/extract-text-from-pdf-with-ocr-engine-python-step-by-ste
 
 ---
 
-![Диаграмма извлечения текста из PDF, показывающая шаги обработки OCR.](images/ocr_flow.png "диаграмма извлечения текста из pdf")
+
 
 *Текст альтернативного изображения: диаграмма извлечения текста из pdf, иллюстрирующая шаги обработки OCR.*
 

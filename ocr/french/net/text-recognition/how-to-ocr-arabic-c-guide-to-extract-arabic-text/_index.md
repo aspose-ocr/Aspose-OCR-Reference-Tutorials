@@ -193,4 +193,4 @@ Prêt pour le prochain défi ? Essayez de combiner cela avec **extraire du tex
 
 Si vous rencontrez un problème ou avez une optimisation astucieuse à partager, laissez un commentaire ci‑dessous. Bon codage !  
 
-![exemple d'OCR arabe](arabic-ocr-example.png){alt="exemple d'OCR arabe"}
+

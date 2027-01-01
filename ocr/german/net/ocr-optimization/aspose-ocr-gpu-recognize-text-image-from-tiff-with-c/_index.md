@@ -63,7 +63,7 @@ Am Ende verstehen Sie **warum** jeder Schritt wichtig ist, wie man gängige Sond
 
 > **Voraussetzungen** – .NET 6+ (oder .NET Framework 4.7+), das Aspose.OCR‑NuGet‑Paket und ein GPU‑fähiger Rechner, wenn Sie den Geschwindigkeitsvorteil sehen wollen. Keine spezielle Hardware ist nötig; der Code verwendet einfach die CPU, wenn keine GPU erkannt wird.
 
-![Aspose OCR GPU processing diagram showing CPU fallback](/images/aspose-ocr-gpu-diagram.png){: .align-center alt="aspose ocr gpu"}
+
 
 ## Schritt 1: GPU‑Beschleunigung aktivieren (optional)
 
@@ -232,6 +232,6 @@ Haben Sie Fragen zu einem bestimmten Dokumenttyp oder benötigen Hilfe bei der I
 
 ## Verwandte Tutorials
 
-- [Text aus Bild extrahieren – OCR‑Optimierung mit Aspose.OCR für .NET](/ocr/english/net/ocr-optimization/)
-- [Wie man Text aus Bild extrahiert, indem man Rechtecke für OCR vorbereitet](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Text aus Bild extrahieren – Zeile mit Aspose.OCR erkennen](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
+- [Text aus Bild extrahieren – OCR‑Optimierung mit Aspose.OCR für .NET](/ocr/de/net/ocr-optimization/)
+- [Wie man Text aus Bild extrahiert, indem man Rechtecke für OCR vorbereitet](/ocr/de/net/ocr-optimization/prepare-rectangles/)
+- [Text aus Bild extrahieren – Zeile mit Aspose.OCR erkennen](/ocr/de/net/image-and-drawing-recognition/recognize-line/)

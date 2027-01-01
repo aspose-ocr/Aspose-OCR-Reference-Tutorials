@@ -249,7 +249,7 @@ You should see the recognized string printed and a file `sample_extracted.txt` c
 
 ## Visual Overview
 
-![Python OCR tutorial – load image for OCR and extract text from PNG](/images/python-ocr-flow.png)
+
 
 *Alt text:* *แผนภาพ Python OCR tutorial แสดงกระบวนการจากการโหลดภาพสำหรับ OCR ไปจนถึงการดึงข้อความ PNG.*
 
@@ -269,5 +269,5 @@ Got questions or a tricky image you can’t crack? Drop a comment below, and let
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [ดึงข้อความจากภาพ – การปรับแต่ง OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-optimization/)
-- [วิธี OCR ข้อความภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [ดึงข้อความจากภาพ – การปรับแต่ง OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/th/net/ocr-optimization/)
+- [วิธี OCR ข้อความภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/th/java/ocr-operations/perform-ocr-language-selection/)

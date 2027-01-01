@@ -263,6 +263,6 @@ if __name__ == "__main__":
 
 以下教學與本指南的技術緊密相關，提供完整的程式碼範例與逐步說明，幫助你深入了解其他 API 功能，並在自己的專案中探索不同的實作方式。
 
-- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/zh-hant/java/ocr-operations/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/zh-hant/net/text-recognition/recognize-pdf/)
+- [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-archive/)

@@ -270,6 +270,6 @@ python create_searchable_pdf.py
 
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в своих проектах.
 
-- [Как выполнить OCR PDF в .NET с помощью Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Конвертировать изображения в PDF C# — Сохранить многостраничный результат OCR](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
+- [Как выполнить OCR PDF в .NET с помощью Aspose.OCR](/ocr/ru/net/text-recognition/recognize-pdf/)
+- [Конвертировать изображения в PDF C# — Сохранить многостраничный результат OCR](/ocr/ru/net/ocr-optimization/save-multipage-result-as-document/)
 - [OCR распознавание PDF‑документов в Aspose.OCR для Java](/ocr/hongkong/java/ocr-operations/recognize-pdf/)

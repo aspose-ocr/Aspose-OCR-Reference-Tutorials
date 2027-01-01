@@ -72,7 +72,7 @@ Ingen tidigare erfarenhet av Aspose krävs—bara en grundläggande Java‑insta
 
 ---
 
-![Diagram illustrating how to batch OCR multiple image files](/images/batch-ocr-diagram.png "how to batch ocr")
+
 
 *Bildtext: diagram som visar hur man batch‑OCR flera bildfiler som bearbetas tillsammans.*
 

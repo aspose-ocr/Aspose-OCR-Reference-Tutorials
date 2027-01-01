@@ -198,7 +198,7 @@ ocrEngine.getLanguage().setSpanish(true);
 
 ## Visual Summary
 
-![πώς να ενεργοποιήσετε το gpu για τη μηχανή Java OCR engine](/images/gpu-ocr.png "Διάγραμμα που δείχνει τη ροή εργασίας OCR με επιτάχυνση GPU")
+
 
 *Το διάγραμμα απεικονίζει τη ροή από τη φόρτωση της εικόνας → OCR με ενεργό GPU → εξαγωγή κειμένου.*
 

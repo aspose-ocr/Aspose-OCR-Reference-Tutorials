@@ -224,6 +224,6 @@ Gotowy, by rozbudować to rozwiązanie? Rozważ:
 
 Poniższe tutoriale dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
-- [How to Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
-- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
+- [How to Extract OCR – OCR Configuration](/ocr/pl/net/ocr-configuration/)
+- [How to Set Threads Count to Improve OCR Accuracy in .NET](/ocr/pl/net/ocr-settings/set-threads-count/)
+- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/pl/net/ocr-configuration/ocr-operation-with-list/)

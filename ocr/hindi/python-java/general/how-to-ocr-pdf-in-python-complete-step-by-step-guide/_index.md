@@ -184,7 +184,7 @@ In the beginning God created the heavens and the earth. Now the earth was formle
 
 नीचे वर्कफ़्लो का एक त्वरित दृश्य दिया गया है। alt टेक्स्ट जानबूझकर SEO‑फ़्रेंडली है।
 
-![how to ocr pdf कार्यप्रवाह आरेख जिसमें इंजन इनिशियलाइज़ेशन, भाषा सेटिंग, रेंडरिंग विकल्प, पहचान, और टेक्स्ट एक्सट्रैक्शन](/images/ocr-workflow.png)
+
 
 *यह आरेख कोड चलाने के लिए आवश्यक नहीं है, लेकिन यह विज़ुअल लर्नर्स को दिखाता है कि प्रत्येक चरण कहाँ फिट होता है।*
 
@@ -206,6 +206,6 @@ Next, you might want to explore:
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोचेज़ को एक्सप्लोर करने में मदद करती हैं।
 
-- [PDF टेक्स्ट को पहचानें – OCR ऑपरेशन्स with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-- [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट को OCR कैसे करें](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [.NET में Aspose.OCR के साथ PDF को OCR कैसे करें](/ocr/english/net/text-recognition/recognize-pdf/)
+- [PDF टेक्स्ट को पहचानें – OCR ऑपरेशन्स with Aspose.OCR for Java](/ocr/hi/java/ocr-operations/)
+- [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट को OCR कैसे करें](/ocr/hi/java/ocr-operations/perform-ocr-language-selection/)
+- [.NET में Aspose.OCR के साथ PDF को OCR कैसे करें](/ocr/hi/net/text-recognition/recognize-pdf/)

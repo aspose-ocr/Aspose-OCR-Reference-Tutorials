@@ -126,7 +126,7 @@ class PreprocessDemo
 
 إضافة فلتر شيء، ورؤية التأثير شيء آخر. فيما يلي توضيح بسيط قبل‑ وبعد (استبدله بلقطات الشاشة الخاصة بك عند الاختبار).
 
-![Diagram of preprocess image for OCR pipeline](image.png){alt="مخطط عملية معالجة الصورة للتعرف الضوئي على الأحرف"}
+
 
 الجانب الأيسر يظهر المسح الخام المليء بالضوضاء، بينما الجانب الأيمن يعرض نفس الصورة بعد **enhance image contrast** و **remove noise from scanned image** وتصحيح الميل. لاحظ كيف أصبحت الأحرف واضحة ومعزولة — بالضبط ما يحتاجه محرك OCR.
 
@@ -170,6 +170,6 @@ The quick brown fox jumps over the lazy dog.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية استخدام AspOCR: فلاتر معالجة الصورة للتعرف الضوئي على الأحرف (OCR) لـ .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [استخراج النص من الصورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/english/net/ocr-optimization/)
-- [كيفية استخراج النص من الصورة باستخدام Aspose.OCR لـ .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [كيفية استخدام AspOCR: فلاتر معالجة الصورة للتعرف الضوئي على الأحرف (OCR) لـ .NET](/ocr/ar/net/ocr-optimization/preprocessing-filters-for-image/)
+- [استخراج النص من الصورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/ar/net/ocr-optimization/)
+- [كيفية استخراج النص من الصورة باستخدام Aspose.OCR لـ .NET](/ocr/ar/net/text-recognition/get-recognition-result/)

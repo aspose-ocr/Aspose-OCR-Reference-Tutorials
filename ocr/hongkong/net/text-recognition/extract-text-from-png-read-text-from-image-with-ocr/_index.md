@@ -227,7 +227,7 @@ namespace ReceiptOcrDemo
 
 儲存後執行 `dotnet run`，即可在 Console 中看到收據內容。
 
-![extract text from png example](receipt.png "extract text from png example")
+
 
 *上圖示範一張可供程式處理的收據 PNG 範例。*
 

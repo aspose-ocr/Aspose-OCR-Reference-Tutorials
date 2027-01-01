@@ -46,7 +46,7 @@ Bu **python ocr tutorial** size her adımı gösteriyor—OCR için bir görünt
 
 > **Pro tip:** Zaten bir virtualenv kullanıyorsanız, şimdi etkinleştirin. Bağımlılıkları düzenli tutar ve sürüm çakışmalarını önler.
 
-![Python OCR öğretici ekran görüntüsü, tanınan metni gösteriyor](path/to/ocr_example.png "Python OCR öğretici – çıkarılan düz metin gösterimi")
+
 
 ## Step 1 – Install the Aspose OCR Cloud SDK
 

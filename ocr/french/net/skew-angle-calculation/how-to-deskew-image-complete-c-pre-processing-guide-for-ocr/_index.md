@@ -132,7 +132,7 @@ Thank you for your business!
 
 Si la sortie apparaît brouillée, revérifiez l’image d’origine — un flou excessif ou une obscurité extrême peuvent nécessiter un pré‑traitement supplémentaire (par ex. un `SharpenFilter`).
 
-![exemple de désengorgement d'image](images/deskewed_example.png "comment désengorger une image – avant et après traitement")
+
 
 *L’image ci‑dessus montre le scan original incliné à gauche et la version corrigée, débruitée et à fort contraste à droite.*
 

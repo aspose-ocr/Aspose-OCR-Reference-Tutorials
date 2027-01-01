@@ -38,7 +38,7 @@ Se você já apontou a câmera do celular para um recibo, um sinal ou um formul�
 
 Nenhuma ferramenta externa sofisticada é necessária — apenas a biblioteca Aspose.OCR e um pouco de conhecimento em C#.
 
-![Exemplo de como desinclinar imagem](/images/deskew-demo.png "Como desinclinar imagem – original vs corrigida")
+
 
 ---
 

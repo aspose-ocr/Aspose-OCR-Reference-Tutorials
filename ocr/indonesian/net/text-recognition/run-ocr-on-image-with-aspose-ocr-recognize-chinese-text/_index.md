@@ -207,4 +207,4 @@ Sekarang Anda dapat dengan percaya diri **recognize Chinese text** dalam PNG ata
 
 Ada pertanyaan tentang menyesuaikan pengaturan OCR atau menangani skrip lain? Tinggalkan komentar, dan selamat coding! 
 
-![Contoh Jalankan OCR pada Gambar](image.png "Contoh Jalankan OCR pada Gambar")
+

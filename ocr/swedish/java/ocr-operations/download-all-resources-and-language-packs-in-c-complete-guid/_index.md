@@ -264,6 +264,6 @@ Programmet demonstrerar **download all resources**, **how to bulk
 
 De följande handledningarna täcker närliggande ämnen som bygger vidare på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Download OCR Language Model in C# with Aspose – Full Guide](/ocr/english/net/ocr-configuration/download-ocr-language-model-in-c-with-aspose-full-guide/)
-- [How to Check OCR Language Support in C# – Complete Guide](/ocr/english/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Download OCR Language Model in C# with Aspose – Full Guide](/ocr/sv/net/ocr-configuration/download-ocr-language-model-in-c-with-aspose-full-guide/)
+- [How to Check OCR Language Support in C# – Complete Guide](/ocr/sv/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/sv/net/ocr-configuration/ocr-operation-with-language-selection/)

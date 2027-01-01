@@ -54,7 +54,7 @@ Al final de esta guía podrás:
 
 Si ya cuentas con eso, vamos a sumergirnos.
 
-![ejemplo de cómo corregir la inclinación de la imagen](deskew_before_after.png){alt="cómo corregir la inclinación de la imagen – antes y después de la corrección"}
+
 
 ## Paso 1: Configurar el motor OCR – Cómo corregir la inclinación de una imagen usando Python
 
@@ -217,6 +217,6 @@ No dudes en dejar un comentario si encuentras algún obstáculo, o compartir tus
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo usar AspOCR: filtros de preprocesamiento de imagen OCR para .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Extraer texto de imagen en C# con selección de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Cómo hacer OCR a una imagen – Realizar OCR en imagen en reconocimiento de imágenes OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Cómo usar AspOCR: filtros de preprocesamiento de imagen OCR para .NET](/ocr/es/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Extraer texto de imagen en C# con selección de idioma usando Aspose.OCR](/ocr/es/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Cómo hacer OCR a una imagen – Realizar OCR en imagen en reconocimiento de imágenes OCR](/ocr/es/net/image-and-drawing-recognition/perform-ocr-on-image/)

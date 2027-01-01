@@ -284,10 +284,10 @@ A: 當然可以。將管線建立封裝成方法，對每個檔案路徑呼叫�
 
 ---
 
-![Deskewed image example](deskewed_example.png){alt="使用 Aspose OCR 校正影像傾斜的示例"}
+
 
 ## 相關教學
 
-- [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/zh-hant/net/ocr-optimization/preprocessing-filters-for-image/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/zh-hant/net/ocr-settings/set-threshold-value/)
+- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/zh-hant/net/image-and-drawing-recognition/perform-ocr-on-image/)

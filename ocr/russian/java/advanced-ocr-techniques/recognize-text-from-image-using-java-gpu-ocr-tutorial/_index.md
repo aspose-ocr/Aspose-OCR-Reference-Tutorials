@@ -258,6 +258,6 @@ A: Aspose OCR сообщает более 95 % точности на чист�
 
 ## Что стоит изучить дальше?
 
-- [Извлечение текста из изображений – основы OCR с Aspose.OCR для Java](/ocr/english/java/ocr-basics/)
-- [Извлечение текста из изображения Java с режимом Detect Areas в Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Как выполнять OCR текста изображения с выбором языка с помощью Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Извлечение текста из изображений – основы OCR с Aspose.OCR для Java](/ocr/ru/java/ocr-basics/)
+- [Извлечение текста из изображения Java с режимом Detect Areas в Aspose.OCR](/ocr/ru/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Как выполнять OCR текста изображения с выбором языка с помощью Aspose.OCR](/ocr/ru/java/ocr-operations/perform-ocr-language-selection/)

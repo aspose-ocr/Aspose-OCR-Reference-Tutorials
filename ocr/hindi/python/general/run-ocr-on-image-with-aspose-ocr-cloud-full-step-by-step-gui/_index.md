@@ -145,7 +145,7 @@ This is a handwritten note. It contains mistakes, line breaks, and special chara
 
 ## 🎨 विज़ुअल ओवरव्यू (Run OCR on image Workflow)
 
-![छवि पर OCR चलाने का वर्कफ़्लो](run_ocr_on_image_workflow.png "डायग्राम दिखाता है छवि पर OCR पाइपलाइन मॉडल डाउनलोड से लेकर साफ़ आउटपुट तक")
+
 
 ऊपर का डायग्राम पूरी पाइपलाइन का सारांश देता है: **Hugging Face मॉडल डाउनलोड → LLM कॉन्फ़िगर → AI इनिशियलाइज़ → OCR इंजन → AI पोस्ट‑प्रोसेसर → clean OCR text**।
 

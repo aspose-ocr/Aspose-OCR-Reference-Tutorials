@@ -253,6 +253,6 @@ Vragen of een cool gebruiksgeval? Laat een reactie achter, en happy coding!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑features onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Tekst extraheren uit afbeelding met Aspose OCR – Stapsgewijze handleiding](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)  
-- [Hoe drempelwaarde instellen in OCR‑afbeeldingsherkenning](/ocr/english/net/ocr-settings/set-threshold-value/)  
-- [Afbeelding naar tekst – OCR uitvoeren op afbeelding vanuit URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Tekst extraheren uit afbeelding met Aspose OCR – Stapsgewijze handleiding](/ocr/nl/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)  
+- [Hoe drempelwaarde instellen in OCR‑afbeeldingsherkenning](/ocr/nl/net/ocr-settings/set-threshold-value/)  
+- [Afbeelding naar tekst – OCR uitvoeren op afbeelding vanuit URL](/ocr/nl/net/ocr-optimization/perform-ocr-on-image-from-url/)

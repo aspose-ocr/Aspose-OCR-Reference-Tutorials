@@ -38,7 +38,7 @@ Az Aspose.OCR könyvtárat fogjuk használni, mert alapból per‑symbol confide
 
 Ennyi. Ha megvannak ezek a részek, már indulhatsz.
 
-![OCR végrehajtásának példája](ocr-example.png "OCR végrehajtása C#-ban")
+
 
 *Kép alt szöveg: OCR végrehajtásának illusztrációja, amely egy C# konzolos alkalmazást mutat a PNG feldolgozásakor.*
 

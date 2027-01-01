@@ -67,7 +67,7 @@ Avant de commencer, assurez‑vous d’avoir :
 
 C’est tout. Si vous avez ces éléments, nous pouvons commencer à coder immédiatement.
 
-![illustration de l’utilisation d’aspose OCR pour traiter des fichiers PNG](ocr-example.png "Illustration de comment utiliser aspose OCR pour traiter des fichiers PNG")
+
 
 ## Étape 1 : Créer le projet et installer Aspose.OCR
 
@@ -281,6 +281,6 @@ Des questions ou un problème ? Laissez un commentaire ci‑dessous, et bon co
 
 ## Tutoriels associés
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/fr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extract Text from Images Using OCR Operation on Folders](/ocr/fr/net/ocr-configuration/ocr-operation-with-folder/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/fr/net/ocr-optimization/)

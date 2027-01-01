@@ -39,7 +39,7 @@ Cómo establecer la licencia en Aspose OCR es un obstáculo común para los desa
 
 No se requieren bibliotecas de terceros adicionales; todo vive dentro del paquete Aspose.
 
-![Ilustración de cómo establecer la licencia](image.png "Cómo establecer la licencia")
+
 
 ## Paso 1: Instalar el paquete NuGet Aspose.OCR
 

@@ -160,7 +160,7 @@ Console.WriteLine($"Text saved to {Path.GetFullPath(outputPath)}");
 
 ด้านล่างเป็นภาพหน้าจอจำลองของผลลัพธ์คอนโซล ข้อความ alt ถูกใส่คำหลักหลักเพื่อประโยชน์ SEO
 
-![Run OCR on image example output](example.png "Run OCR on image – console result showing recognized Hindi text")
+
 
 ---
 

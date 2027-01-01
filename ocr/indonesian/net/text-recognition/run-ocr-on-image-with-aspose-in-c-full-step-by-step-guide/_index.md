@@ -163,7 +163,7 @@ Sekarang Anda tidak hanya **run OCR on image** tetapi juga telah membuat pipelin
 
 Di bawah ini adalah screenshot placeholder dari output konsol.
 
-![Contoh output menjalankan OCR pada gambar](example.png "Jalankan OCR pada gambar – hasil konsol menampilkan teks Hindi yang dikenali")
+
 
 ---
 

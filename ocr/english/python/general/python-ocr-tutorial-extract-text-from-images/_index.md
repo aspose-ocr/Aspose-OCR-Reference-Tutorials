@@ -44,7 +44,7 @@ This **python ocr tutorial** walks you through every step—loading an image for
 
 > **Pro tip:** If you’re already using a virtualenv, activate it now. It keeps your dependencies tidy and avoids version clashes.
 
-![Python OCR tutorial screenshot showing recognized text](path/to/ocr_example.png "Python OCR tutorial – extracted plain text display")
+
 
 ## Step 1 – Install the Aspose OCR Cloud SDK
 

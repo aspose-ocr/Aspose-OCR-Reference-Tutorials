@@ -261,7 +261,7 @@ def batch_extract(folder: str):
 
 ## Vizuální shrnutí
 
-![příklad předzpracování obrázku pro OCR](/images/ocr_preprocess_example.png "Diagram ukazující pipeline předzpracování obrázku pro OCR: deskew → binarize → denoise → OCR engine")
+
 
 *Diagram ilustruje každou fázi workflow **preprocess image for OCR**, od surového skenu po finální výstup textu.*
 
@@ -279,6 +279,6 @@ Jste připraveni na další výzvu? Vyzkoušejte výměnu jazykového modelu na 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Calculate Skew Angle for OCR Image Preprocessing](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/cs/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Calculate Skew Angle for OCR Image Preprocessing](/ocr/cs/net/skew-angle-calculation/calculate-skew-angle/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/cs/net/ocr-settings/set-threshold-value/)

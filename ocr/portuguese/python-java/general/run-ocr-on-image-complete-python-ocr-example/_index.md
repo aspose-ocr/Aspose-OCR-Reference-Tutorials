@@ -40,7 +40,7 @@ Antes de mergulharmos, certifique‑se de que tem:
 
 É só isso. Sem dependências pesadas, sem serviços externos, apenas Python puro.
 
-![run OCR on image example showing a scanned invoice](/images/run-ocr-on-image.png)
+
 
 *Texto alternativo: exemplo de execução de OCR em imagem mostrando uma fatura escaneada sendo processada*
 

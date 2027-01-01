@@ -173,7 +173,7 @@ Nếu hình ảnh hoàn toàn trống, `ocrResult.Text` sẽ là một chuỗi r
 
 ## Tổng quan trực quan
 
-![Sơ đồ luồng trích xuất văn bản từ hình ảnh](ocr_flow.png "Sơ đồ luồng trích xuất văn bản từ hình ảnh")
+
 
 Sơ đồ trên mô tả quy trình: **tạo OCR engine → áp dụng bộ lọc median → tải hình ảnh cho OCR → chạy nhận dạng OCR → lấy văn bản**. Đây là một tài liệu tham khảo nhanh bạn có thể ghim trên bàn làm việc.
 

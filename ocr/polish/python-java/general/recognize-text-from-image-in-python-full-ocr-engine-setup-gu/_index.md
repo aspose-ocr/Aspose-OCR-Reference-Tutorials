@@ -255,5 +255,5 @@ Szczęśliwego kodowania i nie wahaj się zadawać pytań w komentarzach — nic
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Wyodrębnianie tekstu z obrazu – Rozpoznawanie linii z Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-- [Jak wyodrębnić tekst z obrazu poprzez przygotowanie prostokątów w OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Wyodrębnianie tekstu z obrazu – Rozpoznawanie linii z Aspose.OCR](/ocr/pl/net/image-and-drawing-recognition/recognize-line/)
+- [Jak wyodrębnić tekst z obrazu poprzez przygotowanie prostokątów w OCR](/ocr/pl/net/ocr-optimization/prepare-rectangles/)

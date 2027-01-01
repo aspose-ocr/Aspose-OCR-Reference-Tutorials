@@ -252,11 +252,11 @@ Od tego momentu możesz:
 
 Możliwości są tak szerokie, jak dokumenty, które musisz zdigitalizować. Masz trudny obraz, który nie chce współpracować? Dodaj komentarz, a wspólnie rozwiążemy problem. Szczęśliwego kodowania!
 
-![przykład rozpoznawania tekstu z obrazu](/images/ocr_example.png "rozpoznawanie tekstu z obrazu – wynik Aspose OCR")
+
 
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [rozpoznawanie tekstu obrazu przy użyciu Aspose OCR dla wielu języków](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Jak ustawić wartość progową w rozpoznawaniu obrazu OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [rozpoznawanie tekstu obrazu przy użyciu Aspose OCR dla wielu języków](/ocr/pl/net/ocr-settings/working-with-different-languages/)
+- [Jak ustawić wartość progową w rozpoznawaniu obrazu OCR](/ocr/pl/net/ocr-settings/set-threshold-value/)

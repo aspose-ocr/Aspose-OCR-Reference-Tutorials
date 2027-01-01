@@ -41,7 +41,7 @@ Dans ce guide, nous parcourrons l’ensemble du processus — charger une image 
 - Un éditeur de texte ou un IDE (Visual Studio, VS Code, Rider — choisissez votre préféré).
 - Pas de matériel spécial, aucun service externe, et aucun fichier de configuration secret. Juste quelques références NuGet et vous êtes prêt.
 
-![Créer un PDF interrogeable exemple](/images/create-searchable-pdf.png "Créer un PDF interrogeable à partir d’un TIFF numérisé avec Aspose OCR")
+
 
 ## Étape 1 – Charger l’image numérisée (Mot‑clé principal en action)
 

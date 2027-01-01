@@ -213,6 +213,6 @@ Mi a következő lépés? Próbáld ki a motor alapértelmezett módjának cser�
 
 ---
 
-![how to extract pdf example](images/ocr_flowchart.png){alt="how to extract pdf workflow diagram"}
+
 
 ---

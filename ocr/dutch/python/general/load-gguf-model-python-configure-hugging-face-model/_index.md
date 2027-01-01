@@ -209,6 +209,6 @@ Als je iets vergelijkbaars ziet, gefeliciteerd—je hebt met succes **load gguf 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe licentie instellen en Aspose.OCR‑licentie verifiëren in Java](/ocr/english/java/ocr-basics/set-license/)
-- [Hoe afbeeldingstekst OCR’en met taal met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Hoe afbeeldingstekst extraheren uit stream met Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Hoe licentie instellen en Aspose.OCR‑licentie verifiëren in Java](/ocr/nl/java/ocr-basics/set-license/)
+- [Hoe afbeeldingstekst OCR’en met taal met Aspose.OCR](/ocr/nl/java/ocr-operations/perform-ocr-language-selection/)
+- [Hoe afbeeldingstekst extraheren uit stream met Aspose OCR](/ocr/nl/net/image-and-drawing-recognition/recognize-image-from-stream/)

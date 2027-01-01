@@ -299,6 +299,6 @@ Gelişmiş ayarları, toplu işleme senaryolarını veya UI entegrasyonlarını 
 
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanarak yakın konularda daha derinlemesine bilgi sağlar. Her kaynak, tam çalışan kod örnekleri ve adım adım açıklamalar içerir, böylece ek API özelliklerini kavrayabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [recognize text image with Aspose OCR for multiple languages](/ocr/tr/net/ocr-settings/working-with-different-languages/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/tr/net/text-recognition/get-recognition-result/)

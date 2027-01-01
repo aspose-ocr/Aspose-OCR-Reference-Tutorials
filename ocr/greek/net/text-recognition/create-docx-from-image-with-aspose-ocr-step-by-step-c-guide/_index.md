@@ -186,7 +186,7 @@ DOCX file created.
 
 Παρακάτω υπάρχει ένα απλό διάγραμμα της ροής δεδομένων. Το κείμενο alt περιέχει σκόπιμα τη βασική λέξη-κλειδί για προσβασιμότητα και SEO.
 
-![Διάγραμμα που δείχνει είσοδο εικόνας → Aspose OCR engine → έξοδο DOCX (create docx from image)](ocr-flow.png "OCR flow – create docx from image")
+
 
 ## Συμπέρασμα  
 

@@ -109,7 +109,7 @@ YOUR_DIRECTORY/doc3.tif: Shipping Manifest – Batch 07 – Items:
 
 O trecho acima imprime uma pré‑visualização curta, o que é útil quando você tem dezenas de arquivos e só quer confirmar que o OCR está realmente capturando texto.
 
-![visualização de como fazer OCR em lote](/images/batch-ocr-preview.png "Ilustração de como visualizar resultados de OCR em lote no console")
+
 
 > **Caso limite:** Se `result.Text` estiver vazio, o callback ainda será disparado. Você pode querer registrar um aviso ou mover o arquivo para uma pasta “necessita‑revisão”. Isso garante que você não perca dados silenciosamente durante a **extração de texto em lote**.
 

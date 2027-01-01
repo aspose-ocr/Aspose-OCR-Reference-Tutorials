@@ -137,7 +137,7 @@ Model is ready at: C:\ocr_models\openai_gpt2
 
 以下は、設定から使用可能なモデルまでのフローを示すシンプルな図です。
 
-![download ocr model flow diagram showing configuration, automatic download, and local path](/images/download-ocr-model-flow.png)
+
 
 ---
 

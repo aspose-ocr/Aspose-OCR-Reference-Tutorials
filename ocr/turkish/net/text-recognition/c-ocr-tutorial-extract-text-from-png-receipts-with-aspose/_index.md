@@ -70,7 +70,7 @@ We'll start by installing the required NuGet package, walk through each line of 
 
 If you’ve got those, let’s dive in.
 
-![c# OCR öğretici ekran görüntüsü](ocr-demo.png "c# OCR öğretici sonucu JSON çıktısını gösteriyor")
+
 
 ## c# OCR Öğretici – Aspose OCR Motorunu Kurma
 
@@ -207,6 +207,6 @@ Happy coding, and may your receipts always be readable!
 
 ## İlgili Öğreticiler
 
-- [Aspose.OCR kullanarak dil seçimiyle C# Görüntü Metni Çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Görüntüden Metin Çıkarma – .NET için Aspose.OCR ile OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
-- [OCR Nasıl Kullanılır - Metin Alanı Algılamadan Görüntü Tanıma](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
+- [Aspose.OCR kullanarak dil seçimiyle C# Görüntü Metni Çıkarma](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Görüntüden Metin Çıkarma – .NET için Aspose.OCR ile OCR Optimizasyonu](/ocr/tr/net/ocr-optimization/)
+- [OCR Nasıl Kullanılır - Metin Alanı Algılamadan Görüntü Tanıma](/ocr/tr/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)

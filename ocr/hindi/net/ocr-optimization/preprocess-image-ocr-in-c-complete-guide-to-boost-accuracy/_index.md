@@ -177,4 +177,4 @@ Aspose.OCR विभिन्न फ़िल्टरों के साथ �
 
 कोडिंग का आनंद लें, और आपका OCR हमेशा क्रिस्टल की तरह स्पष्ट रहे!
 
-![preprocess image OCR example](/images/ocr-preprocess-example.png "Illustration of preprocessing steps for OCR")
+

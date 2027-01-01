@@ -191,6 +191,6 @@ ai.free_resources()
 
 以下教程涵盖与本指南紧密相关的主题，基于本教程展示的技术。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [使用 Aspose.OCR 按语言 OCR 图像文本](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [使用 Aspose.OCR 从图像提取文本 – 限定字符](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
-- [使用 Aspose.OCR for Java 从 URL 提取图像文本](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [使用 Aspose.OCR 按语言 OCR 图像文本](/ocr/zh/java/ocr-operations/perform-ocr-language-selection/)
+- [使用 Aspose.OCR 从图像提取文本 – 限定字符](/ocr/zh/java/advanced-ocr-techniques/specify-allowed-characters/)
+- [使用 Aspose.OCR for Java 从 URL 提取图像文本](/ocr/zh/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

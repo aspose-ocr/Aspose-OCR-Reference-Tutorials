@@ -39,7 +39,7 @@ Inizieremo con il problema, passeremo subito a una soluzione completa e conclude
 
 Non sono necessarie librerie esterne oltre all'OCR SDK che già possiedi, e il codice funziona su .NET 6+ senza ulteriori configurazioni. Pronto? Mettiamoci al lavoro.
 
-![Diagramma del flusso OCR per l'elaborazione batch di un TIFF multi‑pagina](/images/ocr-pipeline.png "diagramma tutorial c# OCR")
+
 
 *Testo alternativo immagine: diagramma tutorial c# OCR che mostra l'elaborazione batch OCR di un file TIFF.*
 

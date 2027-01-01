@@ -70,7 +70,7 @@ Dans ce tutoriel, nous parcourrons l’ensemble du pipeline : chargement de l�
 
 Si vous avez tout cela, plongeons‑y—sans fioritures, juste une solution fonctionnelle que vous pouvez copier‑coller.
 
-![exemple de flux OCR](ocr_flow.png)
+
 
 ## Comment effectuer l'OCR sur les reçus – Vue d'ensemble
 
@@ -239,5 +239,5 @@ Bon codage, et que vos reçus soient toujours lisibles !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/fr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/fr/net/ocr-optimization/preprocessing-filters-for-image/)

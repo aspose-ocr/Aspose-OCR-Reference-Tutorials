@@ -79,7 +79,7 @@ A végére egy önálló Java osztályod lesz, amely **OCR szöveget olvas** JPE
 
 Ha bármelyik is ismeretlennek tűnik, állj meg itt, és szerezz be a hiányzó elemet. A útmutató további része feltételezi, hogy már rendelkezésedre állnak.
 
-![Diagram, amely bemutatja, hogyan olvassunk OCR szöveget több képből párhuzamosan.](read-ocr-text-diagram.png)
+
 
 *Kép alternatív szöveg: Diagram, amely bemutatja, hogyan olvassunk OCR szöveget több képből párhuzamosan.*
 
@@ -306,6 +306,6 @@ Ha bármilyen akadályba ütközöl, hagyj megjegyzést alább, vagy nézd meg a
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Képek szövegének kinyerése – OCR alapok Aspose.OCR for Java‑val](/ocr/english/java/ocr-basics/)
-- [Szöveg kinyerése képből Java‑ban Aspose.OCR Detect Areas móddal](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Hogyan OCR‑eljünk képszöveget nyelv kiválasztásával az Aspose.OCR‑rel](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Képek szövegének kinyerése – OCR alapok Aspose.OCR for Java‑val](/ocr/hu/java/ocr-basics/)
+- [Szöveg kinyerése képből Java‑ban Aspose.OCR Detect Areas móddal](/ocr/hu/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Hogyan OCR‑eljünk képszöveget nyelv kiválasztásával az Aspose.OCR‑rel](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)

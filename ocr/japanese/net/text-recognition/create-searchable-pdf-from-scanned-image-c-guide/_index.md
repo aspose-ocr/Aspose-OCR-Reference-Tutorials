@@ -39,7 +39,7 @@ Before we dive in, make sure you have:
 
 以上です—追加のライブラリや面倒な設定は不要です。準備はいいですか？さあ始めましょう。
 
-![Create searchable PDF example](create-searchable-pdf.png "create searchable pdf example")
+
 
 ## ステップ 1 – OCR エンジンの初期化 (検索可能なPDFの作成)
 

@@ -46,7 +46,7 @@ We’ll cover everything you might wonder about: why you should load the Arabic 
 
 No other third‑party tools are required; Aspose handles everything from image decoding to language‑model management.
 
-![recognize image text example](/images/recognize-image-text-arabic-receipt.png "Diagram showing recognize image text from an Arabic receipt")
+
 
 ## Step 1: Set Up the Project and Install Aspose OCR
 

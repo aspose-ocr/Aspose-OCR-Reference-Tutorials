@@ -176,7 +176,7 @@ print(result.text)   # assuming the result object has a `text` attribute
 
 ## Οπτική Επισκόπηση (Προαιρετικό)
 
-![Διάγραμμα που δείχνει τη ροή διαμόρφωσης μοντέλου Aspose OCR](image.png)
+
 
 *Το διάγραμμα απεικονίζει τη ροή από την εισαγωγή → τη διαμόρφωση → την αρχικοποίηση της μηχανής → την εκτέλεση OCR, επισημαίνοντας το βήμα της αυτόματης λήψης.*
 
@@ -224,6 +224,6 @@ print(result.text)   # assuming the result object has a `text` attribute
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετα χαρακτηριστικά API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Αποσυμπίεση Κειμένου από Εικόνα με Aspose OCR – Βήμα‑βήμα Οδηγός](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Πώς να Αποσυμπιέσετε Κείμενο από Εικόνα Χρησιμοποιώντας Aspose.OCR για .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Αποσυμπίεση κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Αποσυμπίεση Κειμένου από Εικόνα με Aspose OCR – Βήμα‑βήμα Οδηγός](/ocr/el/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Πώς να Αποσυμπιέσετε Κείμενο από Εικόνα Χρησιμοποιώντας Aspose.OCR για .NET](/ocr/el/net/text-recognition/get-recognition-result/)
+- [Αποσυμπίεση κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/el/net/ocr-configuration/ocr-operation-with-language-selection/)

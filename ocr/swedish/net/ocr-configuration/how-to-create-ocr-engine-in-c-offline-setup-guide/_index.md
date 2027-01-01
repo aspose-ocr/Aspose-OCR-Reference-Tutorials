@@ -47,7 +47,7 @@ Innan vi dyker ner, se till att du har:
 
 Det är allt—inga NuGet‑paket som kontaktar internet vid körning.
 
-![Diagram som visar offline OCR‑flöde – hur man skapar OCR‑engine utan nätverksanrop](offline-ocr-diagram.png)
+
 
 *Bildtext: hur man skapar OCR‑engine offline diagram*
 

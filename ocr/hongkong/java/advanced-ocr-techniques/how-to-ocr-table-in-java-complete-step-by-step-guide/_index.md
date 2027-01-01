@@ -228,12 +228,12 @@ Ready for the next challenge? Try exporting the OCR result to CSV, feeding it in
 
 Happy coding, and feel free to drop your questions or success stories in the comments below! 
 
-![如何 OCR 表格範例](ocr-table-diagram.png "如何 OCR 表格範例")
+
 
 ## What Should You Learn Next?
 
 以下教學與本篇內容緊密相關，能進一步深化你的技巧。每篇資源皆附完整程式碼範例與逐步說明，協助你掌握更多 API 功能並探索其他實作方式。
 
-- [如何在 Aspose.OCR 中為 OCR 文字辨識準備頁面矩形](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-- [使用 Aspose.OCR 的偵測區域模式從影像中擷取文字（Java）](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [使用 Aspose OCR 進行完整 Java OCR 教學 – 文字影像辨識](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [如何在 Aspose.OCR 中為 OCR 文字辨識準備頁面矩形](/ocr/zh-hant/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [使用 Aspose.OCR 的偵測區域模式從影像中擷取文字（Java）](/ocr/zh-hant/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [使用 Aspose OCR 進行完整 Java OCR 教學 – 文字影像辨識](/ocr/zh-hant/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

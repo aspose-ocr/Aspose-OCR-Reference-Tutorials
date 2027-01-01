@@ -207,11 +207,11 @@ Przeszliśmy przez kompletny, gotowy do produkcji przykład, jak **perform OCR o
 
 Uruchom skrypt, dostosuj progi i zobacz, jak Twoje dokumenty stają się przeszukiwalne w kilka minut. Masz pytania lub trudny formularz, który nie chce współpracować? zostaw komentarz poniżej, a wspólnie rozwiążemy problem. Szczęśliwego kodowania! 
 
-![Przykład OCR na obrazie](example.png "OCR na obrazie")
+
 
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak używać AspOCR: Filtry przetwarzania wstępnego obrazu OCR dla .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Wyodrębnij tekst z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Jak używać AspOCR: Filtry przetwarzania wstępnego obrazu OCR dla .NET](/ocr/pl/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Wyodrębnij tekst z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/pl/net/ocr-configuration/ocr-operation-with-language-selection/)

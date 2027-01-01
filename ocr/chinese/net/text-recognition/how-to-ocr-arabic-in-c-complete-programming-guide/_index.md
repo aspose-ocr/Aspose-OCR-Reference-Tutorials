@@ -37,7 +37,7 @@ url: /zh/net/text-recognition/how-to-ocr-arabic-in-c-complete-programming-guide/
 
 就这些。无需额外的 OCR 引擎、无需本地 DLL，只需一个 NuGet 引用。
 
-![如何 OCR 阿拉伯语示例](/images/ocr-arabic.png "如何 OCR 阿拉伯语截图")
+
 
 ## 第一步 – 安装 Aspose.OCR NuGet 包
 

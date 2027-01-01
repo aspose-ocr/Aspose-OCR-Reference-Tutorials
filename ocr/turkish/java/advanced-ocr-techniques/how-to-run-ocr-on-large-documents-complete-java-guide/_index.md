@@ -148,7 +148,7 @@ Page 2: Additional text recognized on the second page.
 
 Konsol çıktısı, **how to run OCR** büyük bir taranmış belgede uçtan uca çalıştığını gösterir.  
 
-![Taranmış bir TIFF görüntüsü üzerinde OCR nasıl çalıştırılır](/images/ocr-java-example.png "Taranmış bir TIFF görüntüsü üzerinde OCR nasıl çalıştırılır gösterimi")  
+  
 [Taranmış bir TIFF görüntüsü üzerinde OCR nasıl çalıştırılır](/images/ocr-java-example.png "Taranmış bir TIFF görüntüsü üzerinde OCR nasıl çalıştırılır gösterimi")  
 
 *Görsel alt metni temel anahtar kelimeyi içerir, bu da arama motorları ve AI asistanlarının görsel bağlamı anlamasına yardımcı olur.*  

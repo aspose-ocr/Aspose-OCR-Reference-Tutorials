@@ -203,4 +203,4 @@ Tyto rozšíření staví na stejné základně `Aspose OCR AI`, kterou jste pr�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [OCR post‑processing – Získání možností znaků](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
+- [OCR post‑processing – Získání možností znaků](/ocr/cs/net/text-recognition/get-choices-for-recognized-characters/)

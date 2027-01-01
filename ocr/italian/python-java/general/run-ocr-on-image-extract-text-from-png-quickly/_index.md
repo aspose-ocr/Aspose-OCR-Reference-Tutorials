@@ -144,7 +144,7 @@ L'**output previsto** è un file `.hocr` codificato in UTF‑8 che appare più o
 
 Se decommenti la sezione PDF, otterrai anche `article_searchable.pdf`, che potrai aprire con qualsiasi visualizzatore PDF e usare la casella di ricerca **Ctrl + F** per trovare le parole istantaneamente.
 
-![Esempio di output OCR su immagine](example.png "Esegui OCR su immagine – risultati hOCR e PDF")
+
 
 ## Come Estrarre Testo da PNG Usando OcrEngine
 

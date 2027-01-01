@@ -38,7 +38,7 @@ url: /ar/net/text-recognition/how-to-use-ocr-convert-image-to-html-in-c/
 
 ---
 
-![Diagram illustrating how to use OCR to convert image to HTML](/images/ocr-process.png){alt="مخطط يوضح كيفية استخدام OCR لتحويل الصورة إلى HTML"}
+
 
 ## الخطوة 1: إعداد المشروع وإضافة مكتبة OCR
 

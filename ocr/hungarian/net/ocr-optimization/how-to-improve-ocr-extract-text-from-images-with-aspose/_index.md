@@ -192,4 +192,4 @@ Ha elakadsz, nyugodtan írj egy megjegyzést, vagy oszd meg saját trükkjeidet 
 
 ---  
 
-![how to improve OCR example](/images/aspose-ocr-example.png "how to improve OCR – before and after filter application")
+

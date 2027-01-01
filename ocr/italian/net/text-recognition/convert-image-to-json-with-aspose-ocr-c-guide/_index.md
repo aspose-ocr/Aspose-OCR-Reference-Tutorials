@@ -236,7 +236,7 @@ Ora hai un file persistente che puoi inviare ad altri servizi.
 
 ## Riepilogo Visivo
 
-![esempio di conversione immagine in json](convert-image-to-json.png "esempio di conversione immagine in json")
+
 
 *Lo screenshot mostra l'output della console del payload JSON dopo aver eseguito la demo.*
 

@@ -270,6 +270,6 @@ Si encuentras algún problema, deja un comentario abajo—¡feliz codificación!
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo OCR texto de imagen con idioma usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Cómo extraer texto de una imagen desde URL usando Aspose.OCR para Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [Cómo realizar extracción de texto de imagen desde Stream usando Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Cómo OCR texto de imagen con idioma usando Aspose.OCR](/ocr/es/java/ocr-operations/perform-ocr-language-selection/)
+- [Cómo extraer texto de una imagen desde URL usando Aspose.OCR para Java](/ocr/es/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Cómo realizar extracción de texto de imagen desde Stream usando Aspose OCR](/ocr/es/net/image-and-drawing-recognition/recognize-image-from-stream/)

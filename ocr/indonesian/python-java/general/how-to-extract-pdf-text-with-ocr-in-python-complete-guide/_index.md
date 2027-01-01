@@ -223,12 +223,12 @@ Langkah selanjutnya? Coba ganti bahasa ke Spanyol (`ocr.Language.Spanish`) atau 
 
 Ada pertanyaan atau menemukan PDF yang aneh? Tinggalkan komentar, dan selamat coding!  
 
-![Cara mengekstrak PDF menggunakan OCR di Python](image.png "Cara mengekstrak PDF menggunakan OCR di Python")
+
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah-demi-Langkah](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Mengenali Teks PDF – Operasi OCR dengan Aspose.OCR untuk Java](/ocr/english/java/ocr-operations/)
-- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah-demi-Langkah](/ocr/id/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Mengenali Teks PDF – Operasi OCR dengan Aspose.OCR untuk Java](/ocr/id/java/ocr-operations/)
+- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/id/net/ocr-configuration/ocr-operation-with-language-selection/)

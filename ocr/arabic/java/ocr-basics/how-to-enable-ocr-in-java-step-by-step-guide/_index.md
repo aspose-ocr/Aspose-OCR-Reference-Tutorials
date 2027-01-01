@@ -71,7 +71,7 @@ url: /ar/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/
 
 هذا كل شيء. لا أطر عمل ثقيلة، ولا خدمات خارجية، فقط Java عادي وAspose.
 
-![مثال على تمكين OCR](/images/ocr-example.png "توضيح يوضح كيفية تمكين OCR في Java")  
+  
 [مثال على تمكين OCR](/images/ocr-example.png "توضيح يوضح كيفية تمكين OCR في Java")
 
 ## فئة AsposeOCR

@@ -238,4 +238,4 @@ Det är det kompletta receptet för att omvandla vilken stödd bild—inklusive 
 
 Känn dig fri att experimentera med olika bildformat, justera förbehandlingsinställningarna eller kedja denna kod med andra Aspose‑bibliotek. Om du stöter på problem, lämna en kommentar nedan—lycka till med kodandet!  
 
-![extrahera text från bild exempel](/images/ocr-example.png)
+

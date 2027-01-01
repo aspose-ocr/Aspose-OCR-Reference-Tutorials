@@ -245,6 +245,6 @@ ocrEngine.Settings.Language = OcrLanguage.French;
 
 以下教程涵盖了与本指南紧密相关的主题，帮助你在自己的项目中进一步掌握 API 功能并探索替代实现方案，每篇都提供完整可运行的代码示例和逐步解释。
 
-- [如何使用 Aspose.OCR for .NET 提取图像文本](/ocr/english/net/text-recognition/get-recognition-result/)
-- [使用 Aspose.OCR for .NET 进行 OCR 优化提取图像文本](/ocr/english/net/ocr-optimization/)
-- [使用 Aspose.OCR 在 C# 中提取图像文本并选择语言](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [如何使用 Aspose.OCR for .NET 提取图像文本](/ocr/zh/net/text-recognition/get-recognition-result/)
+- [使用 Aspose.OCR for .NET 进行 OCR 优化提取图像文本](/ocr/zh/net/ocr-optimization/)
+- [使用 Aspose.OCR 在 C# 中提取图像文本并选择语言](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)

@@ -235,4 +235,4 @@ Bu, DJVU dahil herhangi bir desteklenen görüntüyü C# ile aranabilir metne d�
 
 Farklı görüntü formatlarıyla denemeler yapmaktan, ön işleme ayarlarını ince ayarlamaktan veya bu kodu diğer Aspose kütüphaneleriyle zincirlemeden çekinmeyin. Bir sorunla karşılaşırsanız, aşağıya yorum bırakın—iyi kodlamalar!  
 
-![extract text from image example](/images/ocr-example.png)
+

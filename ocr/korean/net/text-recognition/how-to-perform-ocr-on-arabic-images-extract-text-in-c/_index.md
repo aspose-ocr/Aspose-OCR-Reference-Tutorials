@@ -38,7 +38,7 @@ url: /ko/net/text-recognition/how-to-perform-ocr-on-arabic-images-extract-text-i
 
 그게 전부입니다. 무거운 SDK도, 클라우드 키도 필요 없으며, C# 몇 줄만 있으면 됩니다.
 
-![how to perform OCR on Arabic sign](/images/arabic_sign.jpg)
+
 
 *이미지 대체 텍스트: 아랍어 표지판에 OCR 수행 방법*
 

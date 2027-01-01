@@ -224,7 +224,7 @@ Se a imagem estiver ausente, o script relata o problema de forma elegante em vez
 
 ## Visão Geral Visual
 
-![Diagrama de carregamento de OCR de imagem mostrando criação do motor, tratamento de erros e extração de texto](load_image_ocr_diagram.png "Fluxo de trabalho de OCR de imagem")
+
 
 *Texto alternativo: diagrama de OCR de imagem ilustrando as etapas para criar motor OCR, carregar imagem, tratar erros e extrair texto.*
 

@@ -42,7 +42,7 @@ Avant de commencer, assurez‑vous d’avoir :
 
 C’est tout — pas de bibliothèques supplémentaires, pas de configuration compliquée. Prêt ? C’est parti.
 
-![Exemple de PDF consultable](create-searchable-pdf.png "exemple de pdf consultable")
+
 
 ## Étape 1 – Initialiser le moteur OCR (Créer un PDF consultable)
 

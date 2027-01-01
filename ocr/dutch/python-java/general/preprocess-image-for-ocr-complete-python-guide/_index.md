@@ -261,7 +261,7 @@ def batch_extract(folder: str):
 
 ## Visuele Samenvatting
 
-![preprocess image for OCR example](/images/ocr_preprocess_example.png "Diagram showing the preprocess image for OCR pipeline: deskew → binarize → denoise → OCR engine")
+
 
 *Het diagram illustreert elke fase van de **preprocess image for OCR** workflow, van ruwe scan tot uiteindelijke tekstoutput.*
 
@@ -279,6 +279,6 @@ Happy coding, and may your OCR results be ever crystal‑clear!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Tekst extraheren uit afbeelding met Aspose OCR – Stapsgewijze gids](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Skew‑hoek berekenen voor OCR‑beeldvoorverwerking](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
-- [Hoe drempelwaarde in te stellen bij OCR‑beeldherkenning](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Tekst extraheren uit afbeelding met Aspose OCR – Stapsgewijze gids](/ocr/nl/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Skew‑hoek berekenen voor OCR‑beeldvoorverwerking](/ocr/nl/net/skew-angle-calculation/calculate-skew-angle/)
+- [Hoe drempelwaarde in te stellen bij OCR‑beeldherkenning](/ocr/nl/net/ocr-settings/set-threshold-value/)

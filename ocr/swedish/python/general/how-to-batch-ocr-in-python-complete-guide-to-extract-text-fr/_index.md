@@ -195,5 +195,5 @@ A: Absolut. Konvertera varje PDF‑sida till en bild först (t.ex. med `pdf2imag
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [Extract Text from Images Using OCR Operation on Folders](/ocr/sv/net/ocr-configuration/ocr-operation-with-folder/)
+- [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/sv/net/ocr-configuration/ocr-operation-with-archive/)

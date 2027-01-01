@@ -33,7 +33,7 @@ V tomto tutoriálu projdeme samostatným příkladem, který vám ukáže **jak 
 > * NuGet balíček Aspose.OCR (`Install-Package Aspose.OCR`)  
 > * Vzorek obrázku – například fotografie účtenky pojmenovaná `photo_receipt.jpg`  
 
-![how to perform OCR example](image.png){alt="jak provést OCR"}
+
 
 ## Jak provést OCR pomocí Aspose.OCR v C#
 

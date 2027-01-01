@@ -230,5 +230,5 @@ Happy coding, and enjoy the boost in invoice‑processing reliability!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to recognize text from image python with Aspose OCR](/ocr/english/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/)
-- [Free AI Resources: How to Extract Text from an Image with an OCR Engine in](/ocr/english/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/)
+- [How to recognize text from image python with Aspose OCR](/ocr/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/)
+- [Free AI Resources: How to Extract Text from an Image with an OCR Engine in](/ocr/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/)

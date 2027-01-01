@@ -37,7 +37,7 @@ url: /ar/net/text-recognition/extract-text-from-png-complete-c-batch-ocr-tutoria
 
 هذا كل شيء. إذا كان لديك هذه المتطلبات، فأنت جاهز للبدء.
 
-![extract text from png example](image.png "لقطة شاشة توضيحية لاستخراج النص من PNG")
+
 
 *نص بديل للصورة: “استخراج النص من PNG باستخدام C# OCR دفعي”*
 

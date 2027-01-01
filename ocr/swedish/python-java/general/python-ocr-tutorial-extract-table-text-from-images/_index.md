@@ -43,7 +43,7 @@ I den här guiden går vi igenom ett verkligt scenario: läsa en tabell från en
 
 Om du har detta, låt oss dyka in—utan onödig prat, bara handlingsbar kod.
 
-![python ocr tutorial example of table region](table_region_example.png){alt="python ocr tutorial exempel som visar tabellområde"}
+
 
 ## Steg 1: Installera och importera Aspose OCR
 

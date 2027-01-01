@@ -192,4 +192,4 @@ Hinterlassen Sie gern einen Kommentar, wenn Sie auf ein Problem stoßen, oder te
 
 ---  
 
-![Beispiel zur Verbesserung von OCR](/images/aspose-ocr-example.png "Verbesserung von OCR – Vorher und nach Anwendung des Filters")
+

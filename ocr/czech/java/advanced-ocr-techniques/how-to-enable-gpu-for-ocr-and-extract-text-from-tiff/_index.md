@@ -76,7 +76,7 @@ Načtěte svůj obrázek, zapněte GPU a zavolejte `recognize`—to je vše, co 
 
 Nemáte Maven? Stačí vložit JAR do classpath.
 
-![Jak povolit GPU tutoriál](gpu-ocr.png)
+
 
 [Jak povolit GPU tutoriál](gpu-ocr.png)
 

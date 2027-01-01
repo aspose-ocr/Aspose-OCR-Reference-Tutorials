@@ -255,4 +255,4 @@ Sonraki adımlar? Düzeltmiş metin üzerinde düzenli ifadeler kullanarak **ext
 
 Kodlamaktan keyif alın, ve OCR sonuçlarınız her zaman kristal‑temiz olsun! 
 
-![fatura görüntüsünde OCR nasıl çalıştırılır](ocr_invoice_example.png "faturada OCR nasıl çalıştırılır")
+

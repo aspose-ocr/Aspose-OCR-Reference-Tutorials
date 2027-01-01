@@ -192,4 +192,4 @@ Redo för nästa steg? Prova att integrera detta skript i ett Flask‑API så at
 
 Lycklig kodning, och må din extraherade text alltid vara ren!  
 
-![Arbetsflödesdiagram som visar hur man extraherar text från bild med Aspose OCR](workflow.png){: .center-image alt="Arbetsflöde för att extrahera text från bild med Aspose OCR"}
+

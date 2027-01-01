@@ -130,7 +130,7 @@ L’exécution du programme devrait produire quelque chose comme :
 
 C’est la phrase Hindi « Hello World » extraite de l’image — la preuve que vous avez bien **téléchargé OCR**, configuré le moteur et **reconnu du texte à partir d’une image**.
 
-![Diagramme de téléchargement des ressources OCR](images/ocr-download-diagram.png "Diagramme de téléchargement des ressources OCR")
+
 
 *Texte alternatif de l’image : Diagramme de téléchargement des ressources OCR pour le traitement hors ligne.*
 

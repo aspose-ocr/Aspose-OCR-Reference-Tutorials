@@ -164,7 +164,7 @@ ocrEngine.setLanguage(OcrLanguage.FRENCH); // or OcrLanguage.GERMAN, etc.
 
 以下是一張簡易圖示，說明 **image to text java** 處理流程。  
 
-![image to text java 工作流程圖 – 載入圖片、前處理（去斜、二值化）、OCR、輸出文字](image-to-text-java-workflow.png)
+
 
 ## Testing Your Setup
 

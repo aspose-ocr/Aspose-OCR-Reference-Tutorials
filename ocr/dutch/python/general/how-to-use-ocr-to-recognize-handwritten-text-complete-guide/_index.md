@@ -134,7 +134,7 @@ else:
 
 Hieronder staat een placeholder‑afbeelding die de workflow illustreert — van een gefotografeerde notitie tot schone tekst. De alt‑tekst bevat het belangrijkste zoekwoord, waardoor de afbeelding SEO‑vriendelijk is.
 
-![hoe OCR te gebruiken op een handgeschreven notitie afbeelding](/images/handwritten_ocr_flow.png "hoe OCR te gebruiken op een handgeschreven notitie afbeelding")
+
 
 ## Volledig, uitvoerbaar script
 

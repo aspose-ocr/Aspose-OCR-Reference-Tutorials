@@ -43,7 +43,7 @@ Ebben az oktatóanyagról végigvezetünk minden szükséges lépésen: az OCR c
 
 Nincs külső szolgáltatás, nincs felhő kulcs – csak helyi kód, amely másodpercek alatt fut.
 
-![hogyan végezzünk OCR-t példa](/images/ocr-example.png "hogyan végezzünk OCR-t egy TIFF dokumentumon")
+
 
 *Kép alt szöveg: hogyan végezzünk OCR-t egy TIFF dokumentumon – a kinyert szöveg előnézete.*
 

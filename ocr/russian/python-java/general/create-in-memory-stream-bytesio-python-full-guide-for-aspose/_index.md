@@ -226,5 +226,5 @@ WordsLicense().setLicenseFromStream(license_stream)
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как выполнить извлечение текста из изображения из потока с использованием Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Извлечение текста из изображения C# с выбором языка с использованием Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Как выполнить извлечение текста из изображения из потока с использованием Aspose OCR](/ocr/ru/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Извлечение текста из изображения C# с выбором языка с использованием Aspose.OCR](/ocr/ru/net/ocr-configuration/ocr-operation-with-language-selection/)

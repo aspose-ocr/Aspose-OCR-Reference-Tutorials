@@ -93,7 +93,7 @@ W tym przewodniku przeprowadzimy Cię przez kompletny przykład od początku do 
 
 Poniżej znajduje się sedno samouczka — szczegółowy podział kodu, którego będziesz potrzebować. Każda sekcja wyjaśnia **co** robimy *i* **dlaczego**, abyś mógł później dostosować potok bez zgadywania.
 
-![preprocess image for OCR example](ocr-preprocess.png){alt="przetwarzanie obrazu pod OCR"}
+
 
 ### Krok 1 – Inicjalizacja silnika OCR i wczytanie obrazu źródłowego
 
@@ -238,5 +238,5 @@ Wypróbuj go, dostosuj siłę filtrów i obserwuj, jak rosną wskaźniki rozpozn
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak używać AspOCR: Filtry OCR przetwarzania obrazu dla .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Wyodrębnij tekst z obrazu – Optymalizacja OCR z Aspose.OCR dla .NET](/ocr/english/net/ocr-optimization/)
+- [Jak używać AspOCR: Filtry OCR przetwarzania obrazu dla .NET](/ocr/pl/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Wyodrębnij tekst z obrazu – Optymalizacja OCR z Aspose.OCR dla .NET](/ocr/pl/net/ocr-optimization/)

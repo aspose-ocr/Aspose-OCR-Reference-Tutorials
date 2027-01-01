@@ -230,5 +230,5 @@ Keyifli kodlamalar ve fatura‑işleme güvenilirliğinizdeki artışı deneyiml
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose OCR ile Python’da görüntüden metin tanıma nasıl yapılır](/ocr/english/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/)
-- [Ücretsiz AI Kaynakları: OCR Motoru ile Görüntüden Metin Çıkarma](/ocr/english/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/)
+- [Aspose OCR ile Python’da görüntüden metin tanıma nasıl yapılır](/ocr/tr/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/)
+- [Ücretsiz AI Kaynakları: OCR Motoru ile Görüntüden Metin Çıkarma](/ocr/tr/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/)

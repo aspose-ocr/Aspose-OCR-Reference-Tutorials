@@ -39,7 +39,7 @@ Chúng ta sẽ bắt đầu với vấn đề, ngay lập tức đi vào giải 
 
 Không cần thư viện bên ngoài nào ngoài SDK OCR mà bạn đã sở hữu, và mã chạy trên .NET 6+ ngay từ đầu. Sẵn sàng chưa? Hãy bắt tay vào thực hành.
 
-![Sơ đồ hướng dẫn c# OCR cho việc xử lý batch OCR của tệp TIFF](/images/ocr-pipeline.png "c# OCR tutorial diagram")
+
 
 *Văn bản thay thế hình ảnh: Sơ đồ hướng dẫn c# OCR cho việc xử lý batch OCR của tệp TIFF.*
 

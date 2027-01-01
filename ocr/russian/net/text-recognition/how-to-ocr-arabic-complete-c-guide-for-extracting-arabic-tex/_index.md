@@ -207,7 +207,7 @@ namespace ArabicOcrSample
 
 ---
 
-![Screenshot showing how to OCR Arabic output in console](/images/ocr-arabic-output.png "пример вывода OCR арабского в консоли")
+
 *Текст alt: пример вывода OCR арабского в консоли*
 
 Не стесняйтесь оставить комментарий, если столкнётесь с проблемами или обнаружите хитрый приём предобработки. Счастливого кодинга!

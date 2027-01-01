@@ -207,11 +207,11 @@ Python kullanarak **perform OCR on image** nasıl yapılır konusundaki tam, ür
 
 Scripti deneyin, eşikleri ayarlayın ve belgelerinizin dakikalar içinde aranabilir hâle geldiğini izleyin. Sorularınız veya işbirliği etmeyen zor bir formunuz mu var? Aşağıya yorum bırakın, birlikte sorun giderelim. Mutlu kodlamalar!
 
-![Perform OCR on image example](example.png "Perform OCR on image")
+
 
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [AspOCR Nasıl Kullanılır: .NET için Görüntü OCR Filtrelerini Ön İşleme](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Aspose.OCR Kullanarak Dil Seçimiyle Görüntü Metni Çıkarma (C#)](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [AspOCR Nasıl Kullanılır: .NET için Görüntü OCR Filtrelerini Ön İşleme](/ocr/tr/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Aspose.OCR Kullanarak Dil Seçimiyle Görüntü Metni Çıkarma (C#)](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)

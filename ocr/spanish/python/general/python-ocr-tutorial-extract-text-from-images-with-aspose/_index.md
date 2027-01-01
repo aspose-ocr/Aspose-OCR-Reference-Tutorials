@@ -176,7 +176,7 @@ if __name__ == "__main__":
 
 Ejecutar este script imprime los caracteres extraídos en la consola y los escribe en `result.txt`. Ese es el **python ocr tutorial** completo que puedes integrar en cualquier proyecto.
 
-![Resultado del tutorial de OCR en Python que muestra el texto extraído](/images/python-ocr-result.png "Captura de pantalla del tutorial de OCR en Python")
+
 
 *La imagen anterior visualiza la salida de la consola después de que el script procesa un PNG de ejemplo.*
 

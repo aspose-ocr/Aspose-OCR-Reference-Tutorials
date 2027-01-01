@@ -161,7 +161,7 @@ Pokud výstup vypadá poškozeně, zkontrolujte, že je obrázek čistý a že b
 
 Níže je jednoduchý diagram, který znázorňuje tok od souboru obrázku k extrahovanému textu.  
 
-![Diagram průběhu použití OCR – převod obrázku na text](/images/ocr-flow.png)
+
 
 *Alt text:* *Diagram ukazující průběh OCR, převod obrázku na text v C#.*
 

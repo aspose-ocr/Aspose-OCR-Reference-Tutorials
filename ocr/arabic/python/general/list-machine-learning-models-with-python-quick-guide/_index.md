@@ -165,7 +165,7 @@ import ai_engine_module as ai_engine; print("Models:", ai_engine.list_local())
 
 ## توضيح صورة
 
-![list machine learning models diagram showing import → query → output flow](image.png "Diagram of the model‑listing process")
+
 
 *النص البديل*: “مخطط سرد نماذج التعلم الآلي يوضح خطوات الاستيراد، الاستعلام، والإخراج”
 

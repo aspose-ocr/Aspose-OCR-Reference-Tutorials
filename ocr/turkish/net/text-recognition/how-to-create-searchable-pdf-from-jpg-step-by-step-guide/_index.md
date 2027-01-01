@@ -50,7 +50,7 @@ Hepsi bu. Eğer bunlara sahipseniz, başlayalım.
 
 Aşağıda her adımı ayrıntılı olarak inceleyecek, *neden* önemli olduğunu açıklayacak ve ihtiyacınız olan tam kodu göstereceğiz.
 
-![Diagram illustrating the flow: JPG → OCR engine → searchable PDF](/images/create-searchable-pdf-flow.png "Diagram showing how to create searchable PDF from a JPG using OCR")
+
 
 *Alt metin: JPG'den OCR kullanarak aranabilir PDF oluşturma akışını gösteren diyagram.*
 

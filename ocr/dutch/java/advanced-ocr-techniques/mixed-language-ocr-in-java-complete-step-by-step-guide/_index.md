@@ -255,6 +255,6 @@ Voel je vrij om een reactie achter te laten als iets niet werkte zoals verwacht,
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Tekst uit afbeeldingen halen – OCR-basis met Aspose.OCR voor Java](/ocr/english/java/ocr-basics/)
-- [Hoe afbeeldingstekst OCR’en met taal met behulp van Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [tekstafbeelding herkennen met Aspose OCR – volledige Java OCR‑tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Tekst uit afbeeldingen halen – OCR-basis met Aspose.OCR voor Java](/ocr/nl/java/ocr-basics/)
+- [Hoe afbeeldingstekst OCR’en met taal met behulp van Aspose.OCR](/ocr/nl/java/ocr-operations/perform-ocr-language-selection/)
+- [tekstafbeelding herkennen met Aspose OCR – volledige Java OCR‑tutorial](/ocr/nl/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

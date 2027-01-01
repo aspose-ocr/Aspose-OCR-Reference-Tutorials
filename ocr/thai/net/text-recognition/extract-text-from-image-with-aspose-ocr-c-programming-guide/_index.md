@@ -185,4 +185,4 @@ namespace ExtractCyrillicDemo
 
 ลองใช้กับสกรีนช็อตของคุณเอง, เปลี่ยน language pack เป็น Arabic หรือ Chinese, แล้วดูว่ารูปแบบเดียวกันทำงานได้ทั่วโลกอย่างไร. ขอให้เขียนโค้ดอย่างสนุกและผลลัพธ์ OCR ของคุณใสเหมือนคริสตัล!
 
-![Extract text from image example](extract-text-from-image.png "Extract text from image example")
+

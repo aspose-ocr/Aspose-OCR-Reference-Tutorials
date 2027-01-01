@@ -144,7 +144,7 @@ La **sortie attendue** est un fichier `.hocr` encodé en UTF‑8 qui ressemble �
 
 Si vous décommentez la section PDF, vous obtiendrez également `article_searchable.pdf`, que vous pouvez ouvrir avec n'importe quel lecteur PDF et utiliser la boîte de recherche **Ctrl + F** pour localiser les mots instantanément.
 
-![Exemple de sortie d'OCR sur image](example.png "OCR sur image – résultats hOCR et PDF")
+
 
 ## Comment extraire du texte d'un PNG avec OcrEngine
 

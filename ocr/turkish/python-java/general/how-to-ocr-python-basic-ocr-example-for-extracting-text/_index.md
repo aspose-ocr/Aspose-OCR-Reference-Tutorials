@@ -183,4 +183,4 @@ Denemeler yapmaktan çekinmeyin—OCR arka ucunu değiştirin, ön işleme adım
 
 Kenar durumları, dil paketleri ya da performans ayarları hakkında sorularınız mı var? Aşağıya yorum bırakın, iyi kodlamalar!
 
-![python ile ocr örneği](/images/ocr-python-example.png "python ile ocr betik çıktısının ekran görüntüsü")
+

@@ -72,7 +72,7 @@ No prior experience with Aspose is required—just a basic Java installation and
 
 ---
 
-![여러 이미지 파일을 배치 OCR하는 과정을 보여주는 다이어그램](/images/batch-ocr-diagram.png "배치 OCR 방법")
+
 
 *Image alt text: how to batch ocr diagram showing multiple image files processed together.*
 

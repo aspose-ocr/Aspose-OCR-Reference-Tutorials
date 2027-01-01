@@ -115,7 +115,7 @@ System.out.println("GPU‑accelerated result:\n" + extractedText);
 
 If everything is wired correctly you’ll see the transcribed text appear instantly. On a modest RTX 2060, a 3000 × 2000 px image processes in under a second.
 
-![recognize text from image using GPU Aspose OCR](/images/gpu-ocr-demo.png "GPU‑accelerated OCR demo")
+
 
 *Image alt text:* **recognize text from image** – screenshot of console output after GPU OCR.
 

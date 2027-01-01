@@ -39,7 +39,7 @@ In diesem Tutorial führen wir Sie durch eine sofort lauffähige Konsolen‑App,
 
 Das war’s. Wenn Sie das bereits haben, können Sie loslegen.
 
-![extract text from png example](image.png "extract text from png demo screenshot")
+
 
 *Bild‑Alt‑Text: „Text aus PNG mit C# Batch‑OCR extrahieren“*
 

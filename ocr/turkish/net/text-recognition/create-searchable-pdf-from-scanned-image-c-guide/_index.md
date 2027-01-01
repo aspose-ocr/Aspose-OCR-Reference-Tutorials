@@ -39,7 +39,7 @@ Bu öğreticide, **bir belgeyi OCR ile nasıl işleyebileceğinizi** ve taranmı
 
 Hepsi bu—ekstra kütüphane yok, karmaşık yapılandırma yok. Hazır mısınız? Hadi başlayalım.
 
-![Create searchable PDF example](create-searchable-pdf.png "create searchable pdf example")
+
 
 ## Adım 1 – OCR Motorunu Başlatma (Aranabilir PDF Oluşturma)
 

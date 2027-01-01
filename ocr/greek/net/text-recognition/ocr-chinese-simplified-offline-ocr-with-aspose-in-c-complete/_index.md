@@ -76,7 +76,7 @@ url: /el/net/text-recognition/ocr-chinese-simplified-offline-ocr-with-aspose-in-
 
 > **Prerequisites** – Χρειάζεστε .NET 6+ (ή .NET Framework 4.7.2+), Visual Studio 2022 (ή οποιοδήποτε IDE προτιμάτε), και μια έγκυρη άδεια Aspose.OCR NuGet. Δεν απαιτείται σύνδεση στο διαδίκτυο μετά τη λήψη των language packs μία φορά.
 
-![ocr chinese simplified example](ocr-chinese-simplified.png "ocr chinese simplified offline demo")
+
 
 ## Step 1: Install Aspose.OCR and Download Language Packs
 
@@ -273,6 +273,6 @@ Got more questions about OCR, language packs, or performance tuning? Drop a comm
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Πώς να κάνετε OCR κειμένου εικόνας με γλώσσα χρησιμοποιώντας Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [αναγνώριση κειμένου εικόνας με Aspose OCR για πολλές γλώσσες](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [αναγνώριση κειμένου εικόνας με Aspose OCR – Πλήρης Java OCR Οδηγός](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Πώς να κάνετε OCR κειμένου εικόνας με γλώσσα χρησιμοποιώντας Aspose.OCR](/ocr/el/java/ocr-operations/perform-ocr-language-selection/)
+- [αναγνώριση κειμένου εικόνας με Aspose OCR για πολλές γλώσσες](/ocr/el/net/ocr-settings/working-with-different-languages/)
+- [αναγνώριση κειμένου εικόνας με Aspose OCR – Πλήρης Java OCR Οδηγός](/ocr/el/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

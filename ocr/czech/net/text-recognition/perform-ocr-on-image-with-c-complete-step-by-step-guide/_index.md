@@ -227,6 +227,6 @@ Máte otázky ohledně zpracování více‑stránkových TIFF, nebo chcete věd
 
 ## Související tutoriály
 
-- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Jak extrahovat text z obrázku přípravou obdélníků v OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Extrahovat text z obrázku – rozpoznat řádek pomocí Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
+- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/cs/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Jak extrahovat text z obrázku přípravou obdélníků v OCR](/ocr/cs/net/ocr-optimization/prepare-rectangles/)
+- [Extrahovat text z obrázku – rozpoznat řádek pomocí Aspose.OCR](/ocr/cs/net/image-and-drawing-recognition/recognize-line/)

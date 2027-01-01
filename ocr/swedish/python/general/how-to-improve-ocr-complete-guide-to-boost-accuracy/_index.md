@@ -64,7 +64,7 @@ I den här handledningen går vi igenom ett praktiskt arbetsflöde som **extrahe
 
 **Förutsättningar** – du behöver Python 3.8+, ett OCR‑bibliotek såsom `pytesseract`, och ett stavningskontroll‑paket som `pyspellchecker`. Om du har det, låt oss börja.
 
-![OCR‑arbetsflödesdiagram som visar råtext, stavningskontroll och slutligt resultat](/images/ocr-workflow.png){.center width=600px alt="Diagram som visar OCR‑arbetsflöde med post‑processering för felkorrigering"}
+
 
 ## Steg 1: Kör OCR på bild och extrahera text
 
@@ -306,5 +306,5 @@ Vi har gått igenom ett komplett, end‑to‑end‑recept för **hur man förbä
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/sv/net/ocr-optimization/)
 - [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)

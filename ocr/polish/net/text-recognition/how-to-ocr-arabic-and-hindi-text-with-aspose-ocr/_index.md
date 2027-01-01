@@ -34,7 +34,7 @@ W tym samouczku przeprowadzimy Cię przez kompletny, gotowy do uruchomienia przy
 
 ---
 
-![jak wykonać OCR arabskiego przykład](/images/arabic-ocr-sample.png "jak wykonać OCR arabskiego – przykładowy znak arabski")
+
 
 *Image alt text:* **jak wykonać OCR arabskiego – przykładowy znak arabski**  
 

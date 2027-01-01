@@ -87,7 +87,7 @@ No se requieren bibliotecas externas—solo Java 8+ puro y un pequeño toque de 
 
 Si cumples con esos requisitos, estás listo para comenzar.
 
-![Diagrama de uso de todos los núcleos de CPU](cpu-cores.png){alt="Usar todos los núcleos de CPU en Java"}
+
 
 ## Paso 1: Acceder a la configuración del motor
 
@@ -255,6 +255,6 @@ Ejecuta el ejemplo, ajusta los números y observa cómo tu aplicación pasa de u
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo usar OCR - Técnicas avanzadas con Aspose.OCR para Java](/ocr/english/java/advanced-ocr-techniques/)
-- [Cómo establecer el recuento de hilos para mejorar la precisión de OCR en .NET](/ocr/english/net/ocr-settings/set-threads-count/)
-- [Reconocer texto en imagen con Aspose OCR – Tutorial completo de OCR en Java](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Cómo usar OCR - Técnicas avanzadas con Aspose.OCR para Java](/ocr/es/java/advanced-ocr-techniques/)
+- [Cómo establecer el recuento de hilos para mejorar la precisión de OCR en .NET](/ocr/es/net/ocr-settings/set-threads-count/)
+- [Reconocer texto en imagen con Aspose OCR – Tutorial completo de OCR en Java](/ocr/es/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

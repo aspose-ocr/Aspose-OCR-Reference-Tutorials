@@ -39,7 +39,7 @@ En esta guía te mostraremos cómo **convert handwritten image** archivos, **ext
 
 Eso es todo. Sin servicios externos, sin claves API, solo un motor local que puede **perform OCR on image** datos.
 
-![captura de pantalla de perform OCR on image mostrando editor de código con script OCR](example.png)
+
 
 *Alt text: captura de pantalla de perform OCR on image mostrando editor de código con script OCR.*
 

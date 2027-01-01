@@ -234,7 +234,7 @@ foreach (string file in Directory.GetFiles(folderPath, "*.jpg"))
 
 Αν θέλετε ένα οπτικό στοιχείο στο άρθρο, μπορείτε να ενσωματώσετε ένα screenshot της εξόδου της κονσόλας:
 
-![c# OCR tutorial console output showing extracted text](/images/ocr-console.png)
+
 
 *Το κείμενο alt περιλαμβάνει τη βασική λέξη‑κλειδί για SEO.*
 

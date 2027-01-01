@@ -165,7 +165,7 @@ except ocr.OcrError as e:
 
 下图展示了演示中使用的示例发票截图。请注意轻微的倾斜——这正是 `auto_skew` 所修正的。
 
-![how to perform OCR on an invoice](/images/ocr-example.png)
+
 
 *Alt text:* 展示自动倾斜校正的发票图像。
 

@@ -40,7 +40,7 @@ Bemutatjuk, hogyan **load image for OCR**, hogyan **create OCR engine**, és mi�
 
 Ha már megvannak ezek, nagyszerű – készen állsz. Ha nem, töltsd le a Pythont a python.org oldalról, és futtasd a pip parancsot; ez csak egy percet vesz igénybe.
 
-![perform OCR on image example](/images/ocr-example.png)
+
 
 *Alt szöveg: perform OCR on image – mintakimenet, amely a kinyert szöveget mutatja.*
 

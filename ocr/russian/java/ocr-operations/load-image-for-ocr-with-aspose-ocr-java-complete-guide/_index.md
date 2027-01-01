@@ -47,7 +47,7 @@ url: /ru/java/ocr-operations/load-image-for-ocr-with-aspose-ocr-java-complete-gu
 
 Предыдущий опыт работы с Aspose не требуется, нужен лишь IDE, совместимый с Java, и небольшое изображение. Приступим.
 
-![Diagram showing the flow of loading an image for OCR, applying spell correction, and retrieving text](load-image-ocr.png "load image for OCR diagram")
+
 
 ## Шаг 1 – Загрузка изображения для OCR
 
@@ -163,6 +163,6 @@ for (String path : imagePaths) {
 
 ## Что изучать дальше?
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/ru/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/ru/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/ru/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

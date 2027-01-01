@@ -278,5 +278,5 @@ Got questions about edge cases or want to share your own tweaks? Drop a comment 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [이미지에서 텍스트 추출 – Aspose.OCR for .NET을 활용한 OCR 최적화](/ocr/english/net/ocr-optimization/)
-- [Aspose.OCR를 사용한 언어 선택으로 이미지 텍스트 추출 (C#)](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [이미지에서 텍스트 추출 – Aspose.OCR for .NET을 활용한 OCR 최적화](/ocr/ko/net/ocr-optimization/)
+- [Aspose.OCR를 사용한 언어 선택으로 이미지 텍스트 추출 (C#)](/ocr/ko/net/ocr-configuration/ocr-operation-with-language-selection/)

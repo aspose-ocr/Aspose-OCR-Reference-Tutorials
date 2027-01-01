@@ -302,6 +302,6 @@ Ejecuta el código, sustituye tus propias imágenes multilingües y experimenta 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo hacer OCR de texto de imagen con idioma usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extraer texto de imágenes – conceptos básicos de OCR con Aspose.OCR para Java](/ocr/english/java/ocr-basics/)
-- [Cómo usar OCR - técnicas avanzadas con Aspose.OCR para Java](/ocr/english/java/advanced-ocr-techniques/)
+- [Cómo hacer OCR de texto de imagen con idioma usando Aspose.OCR](/ocr/es/java/ocr-operations/perform-ocr-language-selection/)
+- [Extraer texto de imágenes – conceptos básicos de OCR con Aspose.OCR para Java](/ocr/es/java/ocr-basics/)
+- [Cómo usar OCR - técnicas avanzadas con Aspose.OCR para Java](/ocr/es/java/advanced-ocr-techniques/)

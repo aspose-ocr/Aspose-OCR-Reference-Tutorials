@@ -200,6 +200,6 @@ Omówiliśmy kompletną odpowiedź na **jak poprawić OCR** w Javie, włączają
 
 Masz więcej pytań o triki OCR lub potrzebujesz pomocy przy integracji tego rozwiązania w większej aplikacji? Zostaw komentarz poniżej i powodzenia w kodowaniu!  
 
-![Jak poprawić przetwarzanie wstępne OCR](/images/ocr-preprocess-example.png "jak poprawić OCR")
+
 
 ---

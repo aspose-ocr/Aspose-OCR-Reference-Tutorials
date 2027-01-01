@@ -204,7 +204,7 @@ Mỗi mục này dựa trên các khái niệm cốt lõi đã đề cập, vì 
 
 Dưới đây là sơ đồ đơn giản về luồng dữ liệu. Văn bản thay thế (alt text) được dịch để đáp ứng nhu cầu truy cập và SEO.
 
-![Sơ đồ cho thấy đầu vào hình ảnh → engine Aspose OCR → đầu ra DOCX (tạo docx từ hình ảnh)](ocr-flow.png "Luồng OCR – tạo docx từ hình ảnh")
+
 
 ---
 

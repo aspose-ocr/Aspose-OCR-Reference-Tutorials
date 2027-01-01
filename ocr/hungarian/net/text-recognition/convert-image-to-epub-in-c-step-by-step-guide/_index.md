@@ -40,7 +40,7 @@ Végigvezetünk minden lépésen – a kép betöltésétől a **ocr image to te
 
 Pro tipp: Mindkét Aspose könyvtár licencet igényel a termelési használathoz, de 30 napos ingyenes próbaidőszakot kínálnak, ami tökéletes a tanuláshoz.
 
-![convert image to epub workflow diagram](image.png "convert image to epub workflow diagram")
+
 
 ## 1. lépés – Kép konvertálása ePub‑ba: JPG betöltése és OCR‑elése
 

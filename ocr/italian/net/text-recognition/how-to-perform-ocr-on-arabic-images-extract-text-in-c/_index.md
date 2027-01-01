@@ -40,7 +40,7 @@ In questo tutorial vedrai una soluzione completa e funzionante che **estrae test
 
 Questo è tutto. Nessun SDK ingombrante, nessuna chiave cloud, solo poche righe di C#.
 
-![come eseguire OCR su segnale arabo](/images/arabic_sign.jpg)
+
 
 *Testo alternativo immagine: come eseguire OCR su segnale arabo*
 

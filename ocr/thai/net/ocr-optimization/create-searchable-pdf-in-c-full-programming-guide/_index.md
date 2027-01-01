@@ -47,7 +47,7 @@ url: /th/net/ocr-optimization/create-searchable-pdf-in-c-full-programming-guide/
 
 ถ้าคุณมีทั้งหมดนี้แล้ว ไปต่อกันเลย
 
-![สร้าง PDF ที่ค้นหาได้ด้วย Aspose OCR](image.png "สร้าง PDF ที่ค้นหาได้ด้วย Aspose OCR")
+
 
 ## สร้าง PDF ที่ค้นหาได้ – ภาพรวม
 

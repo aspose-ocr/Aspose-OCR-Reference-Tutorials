@@ -196,6 +196,6 @@ Recognised text:
 
 以下教學與本指南所示技術密切相關，並可作為進一步學習的資源。每篇文章皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [使用 Aspose.OCR 以語言選擇提取圖像文字 (C#)](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [使用 Aspose OCR 辨識多語言圖像文字](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [OCR 前處理管線 – 如何在 C# 中從圖像辨識文字](/ocr/english/net/ocr-optimization/ocr-preprocessing-pipeline-how-to-recognize-text-from-image/)
+- [使用 Aspose.OCR 以語言選擇提取圖像文字 (C#)](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [使用 Aspose OCR 辨識多語言圖像文字](/ocr/zh-hant/net/ocr-settings/working-with-different-languages/)
+- [OCR 前處理管線 – 如何在 C# 中從圖像辨識文字](/ocr/zh-hant/net/ocr-optimization/ocr-preprocessing-pipeline-how-to-recognize-text-from-image/)

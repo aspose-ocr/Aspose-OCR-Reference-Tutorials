@@ -230,4 +230,4 @@ Veel plezier met coderen, en moge je OCR‑pijplijnen altijd snel zijn!
 
 ---
 
-![Diagram dat de stroom van een c# ocr tutorial toont die een TIFF laadt, de afbeelding verwerkt met GPU, OCR uitvoert en tekst output](csharp-ocr-tutorial-diagram.png "c# ocr tutorial diagram – process image using GPU om tekst uit tiff te extraheren")
+

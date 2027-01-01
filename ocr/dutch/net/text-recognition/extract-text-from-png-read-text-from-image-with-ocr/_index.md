@@ -226,7 +226,7 @@ namespace ReceiptOcrDemo
 }
 ```
 
-![voorbeeld van tekst extraheren uit png](receipt.png "voorbeeld van tekst extraheren uit png")
+
 
 *De afbeelding hierboven toont een voorbeeld van een bon‑PNG die de code kan verwerken.*
 

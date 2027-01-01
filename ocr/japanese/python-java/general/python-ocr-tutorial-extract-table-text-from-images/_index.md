@@ -42,7 +42,7 @@ url: /ja/python-java/general/python-ocr-tutorial-extract-table-text-from-images/
 
 これらが揃っていれば、さっそく始めましょう—余計な説明は省き、実践的なコードだけです。
 
-![python ocr tutorial example of table region](table_region_example.png){alt="テーブル領域を示す python ocr tutorial の例"}
+
 
 ## ステップ 1: Aspose OCR のインストールとインポート
 

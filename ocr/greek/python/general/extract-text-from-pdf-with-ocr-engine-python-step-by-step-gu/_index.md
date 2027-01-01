@@ -41,7 +41,7 @@ url: /el/python/general/extract-text-from-pdf-with-ocr-engine-python-step-by-ste
 
 ---
 
-![Διάγραμμα που δείχνει τη μηχανή OCR να επεξεργάζεται ένα PDF και να παράγει δομημένο κείμενο.](images/ocr_flow.png "διάγραμμα εξαγωγής κειμένου από pdf")
+
 
 *Image alt text: διάγραμμα εξαγωγής κειμένου από pdf που απεικονίζει τα βήματα επεξεργασίας OCR.*
 

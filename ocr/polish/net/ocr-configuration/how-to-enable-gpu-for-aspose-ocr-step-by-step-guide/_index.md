@@ -119,7 +119,7 @@ var ocrEngine = new OcrEngine
 
 ### Przegląd wizualny  
 
-![Diagram przedstawiający, jak silnik OCR przekazuje pracę do GPU, gdy ustawione jest „włączenie GPU”](/images/enable-gpu-diagram.png){: .center .responsive alt="włączenie GPU"}
+
 
 [Diagram przedstawiający, jak silnik OCR przekazuje pracę do GPU, gdy włączone jest „włączenie GPU”](/images/enable-gpu-diagram.png)
 

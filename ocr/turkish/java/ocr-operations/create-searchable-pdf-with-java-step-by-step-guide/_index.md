@@ -55,7 +55,7 @@ implementation 'com.aspose:aspose-ocr:23.9'
 
 Şimdi ön koşullar tamamlandığına göre, koda dalalım.
 
-![Aranabilir PDF oluşturma illüstrasyonu, taranmış bir belgenin aranabilir metne dönüşümünü gösteriyor](/images/create-searchable-pdf.png)
+
 
 *Görsel alt metni: aranabilir pdf illüstrasyonu*
 

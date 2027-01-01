@@ -39,7 +39,7 @@ url: /ja/python/general/run-ocr-on-image-with-aspose-ai-complete-python-tutorial
 
 このガイドでは、**画像で OCR を実行** するだけでなく、Aspose の OCR エンジンを使用して **画像からプレーンテキストを抽出** する方法を示すハンズオン例を順に解説し、結果を小さな AI ポストプロセッサで仕上げます。最後までに、すぐに実行できるスクリプト、各パーツの明確な理解、そして一般的な落とし穴を回避するためのいくつかのヒントを得られます。
 
-![Run OCR on Image example](/images/run-ocr-on-image.png){: .align-center alt="元のテキストと AI 強化テキストを表示する画像 OCR のコンソール出力"}
+
 
 ## 必要なもの
 
@@ -241,5 +241,5 @@ Aspose OCR を使用して画像ファイルの **OCR を実行** に成功し�
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.OCR を使用した言語選択付き画像テキスト抽出（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [画像からテキスト抽出 – Aspose.OCR for .NET による OCR 最適化](/ocr/english/net/ocr-optimization/)
+- [Aspose.OCR を使用した言語選択付き画像テキスト抽出（C#）](/ocr/ja/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [画像からテキスト抽出 – Aspose.OCR for .NET による OCR 最適化](/ocr/ja/net/ocr-optimization/)

@@ -232,4 +232,4 @@ Viel Spaß beim Coden und mögen Ihre OCR‑Ergebnisse kristallklar sein!
 
 --- 
 
-![Beispiel für Bildausrichtung](/images/deskew-example.png "Beispiel für Bildausrichtung")
+

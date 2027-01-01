@@ -110,7 +110,7 @@ YOUR_DIRECTORY/doc3.tif: Shipping Manifest – Batch 07 – Items:
 
 Het fragment hierboven print een korte preview, wat handig is wanneer je tientallen bestanden hebt en alleen wilt verifiëren dat de OCR daadwerkelijk tekst oppikt.
 
-![voorbeeld van batch OCR](/images/batch-ocr-preview.png "Illustratie van batch OCR-resultaten in console")
+
 
 > **Randgeval:** Als `result.Text` leeg is, wordt de callback toch uitgevoerd. Je wilt misschien een waarschuwing loggen of het bestand verplaatsen naar een “needs‑review” map. Dit zorgt ervoor dat je geen data stilletjes verliest tijdens **batch‑tekst‑extractie**.
 

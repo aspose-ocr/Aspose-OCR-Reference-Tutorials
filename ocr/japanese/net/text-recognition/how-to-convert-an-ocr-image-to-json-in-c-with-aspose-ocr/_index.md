@@ -268,6 +268,6 @@ A: `ocrEngine.Language = OcrLanguage.Arabic` を設定します。JSON には正
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [C#で画像からテキストを認識する – OCRとJSONの完全ガイド](/ocr/english/net/text-recognition/recognize-text-from-image-in-c-complete-guide-to-ocr-and-jso/)
-- [Aspose OCRを使用したC#で画像をテキストに変換 – ステップバイステップガイド](/ocr/english/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
-- [Aspose.OCR for .NETを使用して画像からテキストを抽出する方法](/ocr/english/net/text-recognition/get-recognition-result/)
+- [C#で画像からテキストを認識する – OCRとJSONの完全ガイド](/ocr/ja/net/text-recognition/recognize-text-from-image-in-c-complete-guide-to-ocr-and-jso/)
+- [Aspose OCRを使用したC#で画像をテキストに変換 – ステップバイステップガイド](/ocr/ja/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
+- [Aspose.OCR for .NETを使用して画像からテキストを抽出する方法](/ocr/ja/net/text-recognition/get-recognition-result/)

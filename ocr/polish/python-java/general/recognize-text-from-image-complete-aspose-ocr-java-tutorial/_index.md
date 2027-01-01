@@ -40,7 +40,7 @@ Bez dodatkowych bibliotek natywnych, bez kluczy chmurowych — po prostu czysty 
 
 ---
 
-![rozpoznawanie tekstu z obrazu przy użyciu Aspose OCR](image.png)
+
 
 *Tekst alternatywny: rozpoznawanie tekstu z obrazu przy użyciu Aspose OCR*
 

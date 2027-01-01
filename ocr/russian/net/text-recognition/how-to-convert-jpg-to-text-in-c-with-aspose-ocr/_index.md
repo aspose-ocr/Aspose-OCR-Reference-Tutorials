@@ -210,6 +210,6 @@ Console.WriteLine("Text saved to output.txt");
 
 Следующие руководства охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в собственных проектах.
 
-- [Как выполнить OCR в C# – извлечение текста из изображения с помощью Aspose OCR](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-with-aspose/)
-- [Конвертировать изображение в текст в C# с Aspose OCR – пошаговое руководство](/ocr/english/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
-- [Извлечение текста из изображения на C# с выбором языка с использованием Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Как выполнить OCR в C# – извлечение текста из изображения с помощью Aspose OCR](/ocr/ru/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-with-aspose/)
+- [Конвертировать изображение в текст в C# с Aspose OCR – пошаговое руководство](/ocr/ru/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
+- [Извлечение текста из изображения на C# с выбором языка с использованием Aspose.OCR](/ocr/ru/net/ocr-configuration/ocr-operation-with-language-selection/)

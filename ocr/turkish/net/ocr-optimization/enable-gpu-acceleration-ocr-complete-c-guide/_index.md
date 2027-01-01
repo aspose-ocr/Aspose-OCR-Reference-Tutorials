@@ -242,6 +242,6 @@ C# içinde **GPU hızlandırmalı OCR'yi etkinleştirmenin**, **OCR dilini ayarl
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.OCR kullanarak dil seçimiyle C# görüntü metni çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose OCR ile çoklu dillerde görüntü metni tanıma](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Aspose.OCR for .NET ile Görüntüden Metin Çıkarma](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Aspose.OCR kullanarak dil seçimiyle C# görüntü metni çıkarma](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose OCR ile çoklu dillerde görüntü metni tanıma](/ocr/tr/net/ocr-settings/working-with-different-languages/)
+- [Aspose.OCR for .NET ile Görüntüden Metin Çıkarma](/ocr/tr/net/text-recognition/get-recognition-result/)

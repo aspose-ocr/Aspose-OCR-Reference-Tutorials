@@ -290,6 +290,6 @@ El patrón escala bien—simplemente inserta el mismo endpoint en un microservic
 
 ## Tutoriales relacionados
 
-- [Extraer texto de una imagen usando Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
-- [Extraer texto de una imagen – Optimización OCR con Aspose.OCR para .NET](/ocr/english/net/ocr-optimization/)
-- [Extraer texto de imagen en C# con selección de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extraer texto de una imagen usando Aspose.OCR .NET](/ocr/es/net/image-and-drawing-recognition/)
+- [Extraer texto de una imagen – Optimización OCR con Aspose.OCR para .NET](/ocr/es/net/ocr-optimization/)
+- [Extraer texto de imagen en C# con selección de idioma usando Aspose.OCR](/ocr/es/net/ocr-configuration/ocr-operation-with-language-selection/)

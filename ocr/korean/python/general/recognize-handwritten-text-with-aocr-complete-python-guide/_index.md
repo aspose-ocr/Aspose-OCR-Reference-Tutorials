@@ -262,6 +262,6 @@ A: `recognize()`는 순수 텍스트만 반환하지만, `recognize_with_boxes()
 
 ## 다음에 배울 내용
 
-- [이미지에서 텍스트 추출 – Aspose OCR 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [OCR에서 사각형 영역을 준비해 텍스트 추출하기](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Java에서 Aspose.OCR Detect Areas Mode로 이미지 텍스트 추출](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [이미지에서 텍스트 추출 – Aspose OCR 단계별 가이드](/ocr/ko/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [OCR에서 사각형 영역을 준비해 텍스트 추출하기](/ocr/ko/net/ocr-optimization/prepare-rectangles/)
+- [Java에서 Aspose.OCR Detect Areas Mode로 이미지 텍스트 추출](/ocr/ko/java/ocr-operations/perform-ocr-detect-areas-mode/)

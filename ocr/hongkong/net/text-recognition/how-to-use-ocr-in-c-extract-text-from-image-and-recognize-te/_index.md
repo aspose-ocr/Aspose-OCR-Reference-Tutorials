@@ -45,7 +45,7 @@ url: /zh-hant/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-a
 
 ---
 
-![顯示 OCR 在照片上運作流程的圖示](path/to/ocr-diagram.png "Diagram showing OCR process on a photo")
+
 
 ## 如何使用 OCR：設定引擎
 

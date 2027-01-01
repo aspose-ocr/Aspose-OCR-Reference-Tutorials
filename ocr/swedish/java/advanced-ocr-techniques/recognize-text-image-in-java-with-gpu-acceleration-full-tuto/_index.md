@@ -249,6 +249,6 @@ Om du gillade den här guiden, kolla in våra relaterade handledningar om **java
 
 ## Relaterade handledningar
 
-- [Extrahera textbilder – OCR‑grunder med Aspose.OCR för Java](/ocr/english/java/ocr-basics/)
-- [Extrahera text från bild Java med Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Hur man OCR‑bilder med språk med Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Extrahera textbilder – OCR‑grunder med Aspose.OCR för Java](/ocr/sv/java/ocr-basics/)
+- [Extrahera text från bild Java med Aspose.OCR Detect Areas Mode](/ocr/sv/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Hur man OCR‑bilder med språk med Aspose.OCR](/ocr/sv/java/ocr-operations/perform-ocr-language-selection/)

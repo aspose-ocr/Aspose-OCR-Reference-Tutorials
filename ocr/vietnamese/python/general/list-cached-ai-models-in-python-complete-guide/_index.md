@@ -299,6 +299,6 @@ Chúc lập trình vui vẻ, và chúc bộ nhớ đệm của bạn luôn gọn
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách xử lý hàng loạt ảnh OCR với List trong Aspose.OCR cho .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Cách trích xuất văn bản từ các tệp ZIP bằng Aspose.OCR cho .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [Cách xử lý hàng loạt ảnh OCR với List trong Aspose.OCR cho .NET](/ocr/vi/net/ocr-configuration/ocr-operation-with-list/)
+- [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/vi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Cách trích xuất văn bản từ các tệp ZIP bằng Aspose.OCR cho .NET](/ocr/vi/net/ocr-configuration/ocr-operation-with-archive/)

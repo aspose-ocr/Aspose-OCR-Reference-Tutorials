@@ -288,6 +288,6 @@ app.Run();
 
 ## 相關教學
 
-- [使用 Aspose.OCR .NET 提取圖像文字](/ocr/english/net/image-and-drawing-recognition/)
-- [提取圖像文字 – 使用 Aspose.OCR for .NET 進行 OCR 最佳化](/ocr/english/net/ocr-optimization/)
-- [使用 Aspose.OCR 以 C# 提取圖像文字並選擇語言](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [使用 Aspose.OCR .NET 提取圖像文字](/ocr/zh-hant/net/image-and-drawing-recognition/)
+- [提取圖像文字 – 使用 Aspose.OCR for .NET 進行 OCR 最佳化](/ocr/zh-hant/net/ocr-optimization/)
+- [使用 Aspose.OCR 以 C# 提取圖像文字並選擇語言](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)

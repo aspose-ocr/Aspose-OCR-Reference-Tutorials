@@ -155,7 +155,7 @@ Total: $1,299.00
 ```
 
 > **Image Example**  
-> ![recognize text from png output](images/ocr_result.png)  
+>   
 > *Alt text:* *recognize text from png – δείγμα αποτελέσματος OCR που εμφανίζεται στην κονσόλα.*
 
 Αυτή η λήψη οθόνης δείχνει μια καθαρή εξαγωγή όπου το προσαρμοσμένο λεξικό μας διατήρησε αμετάβλητο τον κωδικό προϊόντος.
@@ -218,5 +218,5 @@ engine.language = ocr.Language.German
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας projects.
 
-- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/el/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Convert Image to Text – Perform OCR on Image from URL](/ocr/el/net/ocr-optimization/perform-ocr-on-image-from-url/)

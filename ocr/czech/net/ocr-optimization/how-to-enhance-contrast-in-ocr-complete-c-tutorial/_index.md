@@ -218,7 +218,7 @@ Každá instance `OcrEngine` je nezávislá, takže můžete spustit více engin
 
 ## Vizualizovaný souhrn
 
-![jak zvýšit kontrast v OCR předzpracování](/images/ocr-contrast-pipeline.png "Ilustrace pipeline pro zpracování obrazu, která zvyšuje kontrast, odstraňuje šum a připravuje obrázek pro OCR")
+
 
 *Diagram ukazuje tok od surového vstupu → deskew → denoise → zvýšení kontrastu → binarizace → OCR.*
 

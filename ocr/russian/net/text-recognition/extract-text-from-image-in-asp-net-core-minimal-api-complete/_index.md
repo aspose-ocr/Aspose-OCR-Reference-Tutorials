@@ -288,6 +288,6 @@ app.Run();
 
 ## Похожие руководства
 
-- [Извлечение текста из изображения с использованием Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
-- [Извлечение текста из изображения — оптимизация OCR с Aspose.OCR для .NET](/ocr/english/net/ocr-optimization/)
-- [Извлечение текста из изображения C# с выбором языка с помощью Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Извлечение текста из изображения с использованием Aspose.OCR .NET](/ocr/ru/net/image-and-drawing-recognition/)
+- [Извлечение текста из изображения — оптимизация OCR с Aspose.OCR для .NET](/ocr/ru/net/ocr-optimization/)
+- [Извлечение текста из изображения C# с выбором языка с помощью Aspose.OCR](/ocr/ru/net/ocr-configuration/ocr-operation-with-language-selection/)

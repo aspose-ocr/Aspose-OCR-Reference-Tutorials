@@ -229,6 +229,6 @@ public class GpuEnabledOcrExample {
 
 निम्नलिखित ट्यूटोरियल्स इस गाइड में प्रदर्शित तकनीकों पर आधारित करीबी संबंधित विषयों को कवर करते हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का पता लगाने में मदद करेंगे।
 
-- [Java में Aspose OCR का उपयोग करके छवि से टेक्स्ट पढ़ने का तरीका – पूर्ण गाइड](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
-- [Aspose OCR के साथ टेक्स्ट इमेज पहचानें – पूर्ण Java OCR ट्यूटोरियल](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [image to text java: Aspose.OCR के साथ छवि को टेक्स्ट में बदलें](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Java में Aspose OCR का उपयोग करके छवि से टेक्स्ट पढ़ने का तरीका – पूर्ण गाइड](/ocr/hi/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
+- [Aspose OCR के साथ टेक्स्ट इमेज पहचानें – पूर्ण Java OCR ट्यूटोरियल](/ocr/hi/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [image to text java: Aspose.OCR के साथ छवि को टेक्स्ट में बदलें](/ocr/hi/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

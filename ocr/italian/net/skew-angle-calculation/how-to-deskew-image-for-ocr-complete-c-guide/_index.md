@@ -241,4 +241,4 @@ Pronto per la prossima sfida? Prova ad aggiungere un **passo di rilevamento dell
 
 Buona programmazione, e che le tue immagini siano sempre perfettamente dritte! 
 
-![Illustration of a corrected document after deskewing](deskewed_example.png "how to deskew image")
+

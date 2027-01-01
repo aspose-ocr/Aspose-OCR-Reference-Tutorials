@@ -244,6 +244,6 @@ Ha hasznosnak találtad ezt az útmutatót, fontold meg, hogy csillagozod az Asp
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan használjuk az Aspose OCR-t JSON eredményhez képfelismerésben](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Hogyan nyerjünk ki szöveget képből az Aspose.OCR .NET-hez használva](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Kép konvertálása szöveggé – OCR végrehajtása képen URL-ből](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Hogyan használjuk az Aspose OCR-t JSON eredményhez képfelismerésben](/ocr/hu/net/text-recognition/get-result-as-json/)
+- [Hogyan nyerjünk ki szöveget képből az Aspose.OCR .NET-hez használva](/ocr/hu/net/text-recognition/get-recognition-result/)
+- [Kép konvertálása szöveggé – OCR végrehajtása képen URL-ből](/ocr/hu/net/ocr-optimization/perform-ocr-on-image-from-url/)

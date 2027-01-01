@@ -122,7 +122,7 @@ Hello World
 
 If the image is blurry, you’ll notice the raw text contains odd characters, while the spell‑checked line usually reads more naturally.
 
-![Diagram showing the flow to recognize text from image using Aspose OCR](/images/ocr-flow.png "recognize text from image workflow")
+
 
 *Notice the alt text includes the primary keyword, helping both search crawlers and screen readers.*
 

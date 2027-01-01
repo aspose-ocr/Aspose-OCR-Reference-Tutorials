@@ -39,7 +39,7 @@ Neste tutorial vamos mostrar exatamente **como fazer OCR em um documento** e tra
 
 É isso—sem bibliotecas extras, sem configurações complicadas. Pronto? Vamos lá.
 
-![Criar exemplo de PDF pesquisável](create-searchable-pdf.png "criar exemplo de PDF pesquisável")
+
 
 ## Etapa 1 – Inicializar o mecanismo OCR (Criar PDF pesquisável)
 

@@ -113,7 +113,7 @@ OCR completed. Extracted text:
 
 Đó là kết quả **hình ảnh biên lai sang văn bản** mà bạn mong muốn.
 
-![hình ảnh biên lai sang văn bản ví dụ](receipt-ocr-example.png "Ví dụ về một hình ảnh biên lai được chuyển sang văn bản")
+
 
 *Văn bản thay thế hình ảnh: chuyển đổi hình ảnh biên lai sang văn bản hiển thị các ký tự Cyrillic được trích xuất bởi Aspose OCR.*
 

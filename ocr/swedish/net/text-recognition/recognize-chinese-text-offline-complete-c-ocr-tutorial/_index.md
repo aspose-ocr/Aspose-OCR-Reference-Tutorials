@@ -194,6 +194,6 @@ Om du är intresserad av att extrahera text från andra bildformat gäller samma
 
 ---
 
-![exempel på att känna igen kinesisk text](/images/recognize-chinese-text.png "Skärmbild som visar utdata för recognize chinese text i konsolen")
+
 
 ---

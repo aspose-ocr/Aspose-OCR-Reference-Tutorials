@@ -113,7 +113,7 @@ OCR completed. Extracted text:
 
 That’s the **receipt image to text** result you were after.
 
-![receipt image to text example](receipt-ocr-example.png "Example of a receipt image being converted to text")
+
 
 *Image alt text: receipt image to text conversion showing Cyrillic characters extracted by Aspose OCR.*
 

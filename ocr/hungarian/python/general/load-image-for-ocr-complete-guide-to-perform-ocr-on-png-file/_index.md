@@ -60,7 +60,7 @@ Ebben a bemutatóban végigvezetünk mindenen, amire szükséged van a **perform
 
 Nem szükséges előzetes tapasztalat a `aocr`-ral; csak egy működő Python 3 telepítés és egy kép, amit be szeretnél olvasni. Kezdjünk is bele.
 
-![load image for OCR example](assets/load-image-ocr.png "Kép betöltése OCR-hez Pythonban")
+
 
 ## Előfeltételek
 
@@ -239,6 +239,6 @@ Boldog kódolást, és legyen az OCR pipeline-od mindig hibamentes!
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy további API funkciókat saját projektjeidben is elsajátíthasd és alternatív megvalósítási megközelítéseket felfedezhess.
 
-- [Képből szöveg kinyerése Aspose OCR‑rel – Lépésről‑lépésre útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Hogyan OCR‑elj képet – OCR végrehajtása képen az OCR Image Recognition‑ben](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [Képből szöveg kinyerése – OCR optimalizálás Aspose.OCR‑rel .NET‑hez](/ocr/english/net/ocr-optimization/)
+- [Képből szöveg kinyerése Aspose OCR‑rel – Lépésről‑lépésre útmutató](/ocr/hu/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Hogyan OCR‑elj képet – OCR végrehajtása képen az OCR Image Recognition‑ben](/ocr/hu/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Képből szöveg kinyerése – OCR optimalizálás Aspose.OCR‑rel .NET‑hez](/ocr/hu/net/ocr-optimization/)

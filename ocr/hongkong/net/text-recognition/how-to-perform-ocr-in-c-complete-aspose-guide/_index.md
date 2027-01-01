@@ -31,7 +31,7 @@ url: /zh-hant/net/text-recognition/how-to-perform-ocr-in-c-complete-aspose-guide
 > * Aspose.OCR NuGet 套件（`Install-Package Aspose.OCR`）  
 > * 範例圖片 – 例如名為 `photo_receipt.jpg` 的收據照片  
 
-![how to perform OCR example](image.png){alt="如何執行 OCR 範例"}
+
 
 ## 使用 Aspose.OCR 在 C# 中執行 OCR 的方法
 

@@ -99,7 +99,7 @@ ocrEngine.Filters.Add(new ContrastBoostFilter { Level = 1.5 });
 Αν ενσωματώσετε μια εικόνα, βεβαιωθείτε ότι το alt κείμενο περιέχει τη βασική λέξη-κλειδί:
 
 ```markdown
-![c# ocr tutorial preprocessing example](/images/ocr-preprocess.png)
+
 ```
 
 ## Βήμα 4: Αναγνώριση κειμένου από εικόνα – η στιγμή της αλήθειας

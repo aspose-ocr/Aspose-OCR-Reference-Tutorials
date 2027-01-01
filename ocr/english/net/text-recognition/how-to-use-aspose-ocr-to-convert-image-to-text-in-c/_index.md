@@ -233,4 +233,4 @@ Ready for the next challenge? Try chaining this OCR output to a search index or 
 
 Happy coding, and may your images always be crystal clear! 
 
-![How to use Aspose OCR example](/images/aspose-ocr-demo.png "how to use aspose OCR screenshot showing console output")
+

@@ -199,6 +199,6 @@ Härifrån kan du utforska avancerade ämnen som **image to text conversion** f�
 
 Har du ett annat användningsfall eller stött på ett problem? Lämna en kommentar, dela din erfarenhet, och låt oss fortsätta samtalet. Lycka till med kodandet!  
 
-![Exempel på extrahering av text från bild med python](/images/extract-text-from-image-python.png "Skärmbild som visar OCR‑utdata – extract text from image python")
+
 
 ---

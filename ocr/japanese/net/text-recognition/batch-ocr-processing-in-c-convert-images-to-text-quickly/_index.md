@@ -283,6 +283,6 @@ OCR の対象を PDF に拡張したり、マルチページ TIFF を扱う方�
 
 以下のチュートリアルは、本ガイドで示した手法に密接に関連するトピックを扱っており、実践的なコード例とステップバイステップの解説が含まれています。
 
-- [フォルダー上で OCR 操作を使用して画像からテキストを抽出する](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Aspose.OCR for .NET でリストを使って画像をバッチ OCR する方法](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Aspose.OCR for .NET を使用して ZIP アーカイブからテキストを抽出する方法](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [フォルダー上で OCR 操作を使用して画像からテキストを抽出する](/ocr/ja/net/ocr-configuration/ocr-operation-with-folder/)
+- [Aspose.OCR for .NET でリストを使って画像をバッチ OCR する方法](/ocr/ja/net/ocr-configuration/ocr-operation-with-list/)
+- [Aspose.OCR for .NET を使用して ZIP アーカイブからテキストを抽出する方法](/ocr/ja/net/ocr-configuration/ocr-operation-with-archive/)

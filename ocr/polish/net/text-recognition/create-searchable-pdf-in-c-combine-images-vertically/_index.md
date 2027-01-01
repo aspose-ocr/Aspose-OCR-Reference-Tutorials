@@ -122,7 +122,7 @@ Większość zeskanowanych dokumentów to wielostronicowe PDF‑y, więc musimy 
 
 Powstały plik (`combined_searchable.pdf`) zawiera wybieralny, przeszukiwalny tekst pod każdym obrazem strony — dokładnie to, czego potrzebujesz, aby **utworzyć przeszukiwalny PDF** ze skanowanych źródeł.
 
-![Przykład tworzenia przeszukiwalnego PDF](/images/create-searchable-pdf.png "przykład tworzenia przeszukiwalnego pdf")
+
 
 *Tekst alternatywny obrazu: przykład tworzenia przeszukiwalnego pdf pokazujący połączony PDF z przeszukiwalnym tekstem.*
 

@@ -175,7 +175,7 @@ Console.ReadLine();
 
 ## Visual Summary
 
-![画像をテキストに変換する例](/images/convert-images-to-text.png "画像をテキストに変換するワークフロー図")
+
 
 *上図はエンドツーエンドの流れを可視化しています：受信画像 → バッチ OCR → プレーンテキストファイル。*
 

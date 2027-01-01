@@ -150,7 +150,7 @@ Ahora tienes una receta sólida, de extremo a extremo, para **detect language im
 
 ---
 
-![detect language image example](detect-language-image.png "detect language image example")
+
 [detect language image example](detect-language-image.png "detect language image example")
 
 **Última actualización:** 2026-12-29  

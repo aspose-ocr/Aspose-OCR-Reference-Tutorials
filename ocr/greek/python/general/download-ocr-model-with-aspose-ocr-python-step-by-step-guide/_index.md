@@ -141,7 +141,7 @@ Model is ready at: C:\ocr_models\openai_gpt2
 
 Παρακάτω υπάρχει ένα απλό διάγραμμα που δείχνει τη ροή από τη ρύθμιση μέχρι ένα έτοιμο προς χρήση μοντέλο.  
 
-![download ocr model flow diagram showing configuration, automatic download, and local path](/images/download-ocr-model-flow.png)
+
 
 *Το κείμενο alt περιλαμβάνει τη βασική λέξη-κλειδί για SEO.*
 

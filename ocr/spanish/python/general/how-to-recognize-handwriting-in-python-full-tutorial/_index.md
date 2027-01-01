@@ -39,7 +39,7 @@ Cubrirémos todo, desde la instalación de la biblioteca hasta ajustar los umbra
 
 Si ya tienes estos elementos listos, vamos a sumergirnos.
 
-![Ejemplo de cómo reconocer escritura a mano](/images/handwritten-sample.jpg "Ejemplo de cómo reconocer escritura a mano")
+
 
 *(Texto alternativo: “ejemplo de cómo reconocer escritura a mano mostrando una nota manuscrita escaneada”)*
 

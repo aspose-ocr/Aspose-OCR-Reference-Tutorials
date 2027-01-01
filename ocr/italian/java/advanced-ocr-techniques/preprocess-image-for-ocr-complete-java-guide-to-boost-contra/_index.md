@@ -205,7 +205,7 @@ Se hai bisogno di ispezionare ciò che il motore OCR vede dopo il preprocessing,
         ImageIO.write(processed, "png", new File("processed.png"));
 ```
 
-![esempio di preprocessamento immagine per OCR](/images/ocr-preprocess-example.png "preprocessamento immagine per OCR – prima e dopo il potenziamento del contrasto")
+
 [esempio di preprocessamento immagine per OCR](/images/ocr-preprocess-example.png "preprocessamento immagine per OCR – prima e dopo il potenziamento del contrasto")
 
 *L'immagine sopra illustra come aumentare il contrasto e denoise trasformi una scansione sfocata in un'immagine pulita, pronta per l'OCR.*

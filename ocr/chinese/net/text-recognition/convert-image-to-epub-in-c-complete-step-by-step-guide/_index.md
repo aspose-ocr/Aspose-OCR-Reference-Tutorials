@@ -299,6 +299,6 @@ namespace ImageToEpubDemo
 
 ## 接下来你应该学习什么？
 
-- [使用 Aspose.OCR 的语言选择提取图像文本（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [使用 Aspose.OCR .NET 从图像提取文本](/ocr/english/net/image-and-drawing-recognition/)
-- [从图像提取文本 – 使用 Aspose.OCR for .NET 的 OCR 优化](/ocr/english/net/ocr-optimization/)
+- [使用 Aspose.OCR 的语言选择提取图像文本（C#）](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [使用 Aspose.OCR .NET 从图像提取文本](/ocr/zh/net/image-and-drawing-recognition/)
+- [从图像提取文本 – 使用 Aspose.OCR for .NET 的 OCR 优化](/ocr/zh/net/ocr-optimization/)

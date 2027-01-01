@@ -244,4 +244,4 @@ Pronto para o próximo passo? Experimente trocar para outro idioma, experimente 
 
 Tem perguntas ou encontrou um caso limite curioso? Deixe um comentário abaixo; ficarei feliz em ajudar a ajustar o fluxo de trabalho. Boa codificação, e que seu OCR esteja sempre cristal‑claro! 
 
-![Diagrama mostrando o pipeline de pré‑processamento OCR – extrair texto de imagem após redução de ruído, limiar adaptativo e correção de inclinação](extract-text-from-image-ocr-pipeline.png)
+

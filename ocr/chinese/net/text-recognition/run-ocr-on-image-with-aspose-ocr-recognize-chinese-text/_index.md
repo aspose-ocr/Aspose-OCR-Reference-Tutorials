@@ -205,4 +205,4 @@ class Program
 
 对 OCR 设置的微调或其他文字脚本有疑问吗？欢迎留言，祝编码愉快！ 
 
-![运行 OCR 示例](image.png "运行 OCR 示例")
+

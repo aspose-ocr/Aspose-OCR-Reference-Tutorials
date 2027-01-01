@@ -41,7 +41,7 @@ url: /ar/net/text-recognition/how-to-perform-ocr-on-arabic-images-extract-text-i
 
 هذا كل شيء. لا حزم SDK ثقيلة، ولا مفاتيح سحابية، فقط بضع أسطر من C#.
 
-![كيفية تنفيذ OCR على لافتة عربية](/images/arabic_sign.jpg)
+
 
 *نص بديل للصورة: كيفية تنفيذ OCR على لافتة عربية*
 

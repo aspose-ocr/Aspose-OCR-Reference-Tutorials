@@ -57,7 +57,7 @@ url: /zh-hant/java/advanced-ocr-techniques/extract-text-from-encrypted-pdf-in-ja
 
 如果你已經備妥上述項目，太好了——讓我們開始吧。
 
-![extract text from encrypted pdf Java example](image.png)  
+  
 *替代文字：展示程式碼片段與輸出結果的加密 PDF 文字提取 Java 範例*
 
 ## 步驟 1：套用 Aspose OCR 授權  
@@ -220,6 +220,6 @@ Net Profit: $1,111,111
 
 ## 接下來該學什麼？
 
-- [辨識 PDF 文字 – Aspose.OCR for Java 的 OCR 操作](/ocr/english/java/ocr-operations/)
-- [提取文字圖像 – Aspose.OCR for Java 的 OCR 基礎](/ocr/english/java/ocr-basics/)
-- [如何使用 Aspose.OCR for Java 從 URL 提取圖像文字](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [辨識 PDF 文字 – Aspose.OCR for Java 的 OCR 操作](/ocr/zh-hant/java/ocr-operations/)
+- [提取文字圖像 – Aspose.OCR for Java 的 OCR 基礎](/ocr/zh-hant/java/ocr-basics/)
+- [如何使用 Aspose.OCR for Java 從 URL 提取圖像文字](/ocr/zh-hant/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

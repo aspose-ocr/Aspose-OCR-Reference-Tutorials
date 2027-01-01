@@ -203,7 +203,7 @@ Prova det med olika språk, testa batch‑bearbetning eller integrera det i en w
 
 ---
 
-![extrahera text från bild java exempel](/images/ocr-sample.png "extrahera text från bild java")  
+  
 [extrahera text från bild java exempel](/images/ocr-sample.png "extrahera text från bild java")
 
 *Lycklig kodning! Om du stöter på några problem, lämna gärna en kommentar nedan.*

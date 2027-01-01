@@ -248,6 +248,6 @@ Verified: directory exists.
 
 以下教程涵盖与本指南技术紧密相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何在 Java 中设置 Aspose OCR 许可证并验证](/ocr/english/java/ocr-basics/set-license/)
-- [如何使用 Aspose.OCR for Java 对 PDF 文档进行 OCR](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [如何使用 Aspose.OCR for Java 从 URL 提取图像中的文本](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [如何在 Java 中设置 Aspose OCR 许可证并验证](/ocr/zh/java/ocr-basics/set-license/)
+- [如何使用 Aspose.OCR for Java 对 PDF 文档进行 OCR](/ocr/zh/java/ocr-operations/recognize-pdf/)
+- [如何使用 Aspose.OCR for Java 从 URL 提取图像中的文本](/ocr/zh/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

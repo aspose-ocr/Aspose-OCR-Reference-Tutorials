@@ -254,4 +254,4 @@ Feel free to tweak the `PdfExportOptions` (compression, PDF version, etc.) or ch
 
 Got questions about scaling this to thousands of files or integrating it into an ASP.NET API? Drop a comment below or ping me on GitHub—happy coding!  
 
-![Create searchable PDF example](/images/searchable-pdf.png "Create searchable PDF example")
+

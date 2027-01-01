@@ -76,7 +76,7 @@ engine = ocr.OcrEngine()
 
 > **Astuce :** L'initialisation du moteur est peu coûteuse, mais si vous prévoyez de traiter des dizaines de PDF en lot, réutilisez le même objet `engine` pour économiser de la mémoire.
 
-![Diagramme du pipeline OCR illustrant comment faire de l'OCR PDF](/images/ocr-pdf-workflow.png "Flux de travail OCR PDF")
+
 
 ## Étape 2 – Choisir la bonne langue (Exécuter l'OCR sur le PDF)
 
@@ -201,6 +201,6 @@ Des questions sur **load PDF for OCR** ou un problème lors de **run OCR on PDF*
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment faire de l'OCR PDF en .NET avec Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Reconnaître le texte PDF – Opérations OCR avec Aspose.OCR pour Java](/ocr/english/java/ocr-operations/)
-- [Convertir des images en PDF C# – Enregistrer le résultat OCR multi‑pages](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
+- [Comment faire de l'OCR PDF en .NET avec Aspose.OCR](/ocr/fr/net/text-recognition/recognize-pdf/)
+- [Reconnaître le texte PDF – Opérations OCR avec Aspose.OCR pour Java](/ocr/fr/java/ocr-operations/)
+- [Convertir des images en PDF C# – Enregistrer le résultat OCR multi‑pages](/ocr/fr/net/ocr-optimization/save-multipage-result-as-document/)

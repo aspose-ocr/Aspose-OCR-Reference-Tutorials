@@ -66,7 +66,7 @@ V tomto tutoriálu projdeme praktickým příkladem, který přesně ukazuje **j
 
 > **Požadavky** – Java 8 nebo novější, základní prostředí Maven/Gradle a obrázek (JPEG, PNG, BMP), který chcete skenovat. Předchozí zkušenost s OCR není vyžadována.
 
-![příklad rozpoznání textu z obrázku](/images/ocr-example.png "Příklad rozpoznání textu z obrázku pomocí Aspose OCR")
+
 
 ## Rozpoznání textu z obrázku – Kompletní Java příklad
 
@@ -238,6 +238,6 @@ Máte otázky nebo zajímavý případ použití? Zanechte komentář níže a �
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak OCR text z obrázku s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extrahovat text z obrázku v Javě s Aspose.OCR režimem detekce oblastí](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Převést obrázek na text v Javě pomocí Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Jak OCR text z obrázku s jazykem pomocí Aspose.OCR](/ocr/cs/java/ocr-operations/perform-ocr-language-selection/)
+- [Extrahovat text z obrázku v Javě s Aspose.OCR režimem detekce oblastí](/ocr/cs/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Převést obrázek na text v Javě pomocí Aspose.OCR BufferedImage](/ocr/cs/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

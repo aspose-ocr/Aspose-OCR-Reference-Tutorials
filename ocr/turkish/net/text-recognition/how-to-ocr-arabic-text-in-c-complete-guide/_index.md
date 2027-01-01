@@ -69,7 +69,7 @@ Bu öğreticide, **Arapça metni tanıyan**, **görüntüden metin çıkaran** v
 
 Ek OCR motorları veya harici araçlar gerekmez; Aspose.OCR, kodu ilk çalıştırdığınızda Arapça dil verisini otomatik olarak indirir.
 
-![Arapça OCR örneği](/images/how-to-ocr-arabic.png "Arapça OCR örneği")
+
 
 *Görsel alt metni: Arapça OCR örneği, tanınan Arapça metnin konsol çıktısını gösteriyor.*
 
@@ -245,6 +245,6 @@ PNG dosyalarından metin tanıma, diğer sağ‑dan‑sol dillerle çalışma ve
 
 ## İlgili Öğreticiler
 
-- [Aspose.OCR kullanarak dil seçimiyle görüntü metni çıkarma C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose OCR ile birden çok dilde görüntü metni tanıma](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [OCR'da Dikdörtgen Hazırlayarak Görüntüden Metin Çıkarma](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Aspose.OCR kullanarak dil seçimiyle görüntü metni çıkarma C#](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose OCR ile birden çok dilde görüntü metni tanıma](/ocr/tr/net/ocr-settings/working-with-different-languages/)
+- [OCR'da Dikdörtgen Hazırlayarak Görüntüden Metin Çıkarma](/ocr/tr/net/ocr-optimization/prepare-rectangles/)

@@ -228,6 +228,6 @@ Prova det, justera inställningarna och låt OCR‑motorn göra det tunga arbete
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Extrahera textbilder – OCR‑grunder med Aspose.OCR för Java](/ocr/english/java/ocr-basics/)
-- [Hur man känner igen tiff med Aspose.OCR för Java](/ocr/english/java/ocr-operations/recognize-tiff/)
-- [Hur man använder OCR – Avancerade tekniker med Aspose.OCR för Java](/ocr/english/java/advanced-ocr-techniques/)
+- [Extrahera textbilder – OCR‑grunder med Aspose.OCR för Java](/ocr/sv/java/ocr-basics/)
+- [Hur man känner igen tiff med Aspose.OCR för Java](/ocr/sv/java/ocr-operations/recognize-tiff/)
+- [Hur man använder OCR – Avancerade tekniker med Aspose.OCR för Java](/ocr/sv/java/advanced-ocr-techniques/)

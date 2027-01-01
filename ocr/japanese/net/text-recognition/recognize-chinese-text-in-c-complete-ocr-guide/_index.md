@@ -37,7 +37,7 @@ url: /ja/net/text-recognition/recognize-chinese-text-in-c-complete-ocr-guide/
 
 > **プロのコツ:** 新しいマシンを使用している場合は、パッケージ追加後に `dotnet restore` を実行して、すべての依存関係が正しくダウンロードされるようにしてください。
 
-![recognize Chinese text example](/images/ocr-chinese.png "JPG から中国語テキストを認識する例")
+
 
 *画像の代替テキスト: “Aspose.OCR を使用して JPEG から中国語テキストを認識する”*
 

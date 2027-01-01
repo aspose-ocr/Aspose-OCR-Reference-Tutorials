@@ -151,7 +151,7 @@ The **expected output** is a UTF‑8‑encoded `.hocr` file that looks something
 
 If you uncomment the PDF section, you’ll also end up with `article_searchable.pdf`, which you can open in any PDF viewer and use the **Ctrl + F** search box to locate words instantly.
 
-![이미지에서 OCR 실행 예시 출력](example.png "이미지에서 OCR 실행 – hOCR 및 PDF 결과")
+
 
 ## How to Extract Text from PNG Using OcrEngine
 

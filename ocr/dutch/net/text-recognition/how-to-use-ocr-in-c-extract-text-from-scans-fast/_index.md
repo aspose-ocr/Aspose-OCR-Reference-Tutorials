@@ -52,7 +52,7 @@ Op een hoog niveau doet het programma drie dingen:
 
 Dat is alles. De code is bewust klein, maar laat best practices zien zoals expliciete taalkeuze, juiste resource‑disposal en foutafhandeling voor de meest voorkomende randgevallen.
 
-![Voorbeeld van OCR gebruiken in C#](/images/how-to-use-ocr-csharp.png "Illustratie van hoe OCR in C# te gebruiken om tekst uit scans te extraheren")
+
 
 ## Stap 1: Initialiseer de OCR‑engine (Hoe OCR te gebruiken)
 

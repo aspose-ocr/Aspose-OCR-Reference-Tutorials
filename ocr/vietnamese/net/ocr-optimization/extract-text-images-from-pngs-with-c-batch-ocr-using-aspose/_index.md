@@ -199,7 +199,7 @@ Lưu lại dưới tên `BatchExample.cs`, chạy `dotnet run`, và xem console 
 
 ## Tóm tắt Trực quan
 
-![extract text images example](images/ocr-batch.png){alt="ví dụ trích xuất hình ảnh văn bản"}
+
 
 Sơ đồ cho thấy luồng: **tệp PNG → bộ sưu tập ImageStream → OcrEngine (max parallelism) → kết quả OCR → Console / lưu trữ downstream**.
 

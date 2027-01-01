@@ -239,4 +239,4 @@ dotnet run
 
 Feel free to experiment with different image formats, tweak preprocessing settings, or chain this code with other Aspose libraries. If you hit a snag, drop a comment below—happy coding!  
 
-![extract text from image example](/images/ocr-example.png)
+

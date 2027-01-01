@@ -227,6 +227,6 @@ public class SimpleOcr {
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Предобработка изображений OCR в Java с Aspose OCR – повышение точности и извлечение текста](/ocr/english/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-- [Как использовать OCR в Java – быстрое распознавание текста на изображении](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-recognize-text-from-image-quickly/)
-- [Распознавание текста на изображении с Aspose OCR – полный Java‑гайд](/ocr/english/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/)
+- [Предобработка изображений OCR в Java с Aspose OCR – повышение точности и извлечение текста](/ocr/ru/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
+- [Как использовать OCR в Java – быстрое распознавание текста на изображении](/ocr/ru/java/ocr-operations/how-to-use-ocr-in-java-recognize-text-from-image-quickly/)
+- [Распознавание текста на изображении с Aspose OCR – полный Java‑гайд](/ocr/ru/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/)

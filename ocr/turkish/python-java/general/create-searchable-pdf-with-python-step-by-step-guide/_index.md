@@ -223,10 +223,10 @@ Sonraki adımlar? Bu betiği bir dosya izleyiciyle zincirleyerek, bir klasöre d
 
 **how to run OCR** hakkında başka dillerde veya çerçevelerde sorularınız mı var? Aşağıya bir yorum bırakın, iyi kodlamalar! 
 
-![Taranmış görüntü → OCR motoru → aranabilir PDF (create searchable pdf) akışını gösteren diyagram](searchable-pdf-flow.png "Aranabilir pdf akış diyagramı")
+
 
 ## Sonraki Öğrenmeniz Gerekenler
 
-- [Aspose.OCR ile .NET'te PDF'yi OCR'lamak](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Görüntüleri PDF'ye Dönüştür C# – Çok Sayfalı OCR Sonucunu Kaydet](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [Aspose.OCR Kullanarak Dil ile Görüntü Metnini OCR'lamak](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose.OCR ile .NET'te PDF'yi OCR'lamak](/ocr/tr/net/text-recognition/recognize-pdf/)
+- [Görüntüleri PDF'ye Dönüştür C# – Çok Sayfalı OCR Sonucunu Kaydet](/ocr/tr/net/ocr-optimization/save-multipage-result-as-document/)
+- [Aspose.OCR Kullanarak Dil ile Görüntü Metnini OCR'lamak](/ocr/tr/java/ocr-operations/perform-ocr-language-selection/)

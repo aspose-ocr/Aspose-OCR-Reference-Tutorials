@@ -46,7 +46,7 @@ Copriamo tutto quello che potresti chiederti: perché è necessario caricare esp
 
 Non sono richiesti altri strumenti di terze parti; Aspose gestisce tutto, dalla decodifica dell'immagine alla gestione del modello linguistico.
 
-![esempio di riconoscimento del testo immagine](/images/recognize-image-text-arabic-receipt.png "Diagramma che mostra il riconoscimento del testo immagine da una ricevuta araba")
+
 
 ## Passo 1: Configurare il progetto e installare Aspose OCR
 

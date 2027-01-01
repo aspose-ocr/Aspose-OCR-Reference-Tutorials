@@ -188,7 +188,7 @@ foreach (var path in images)
 
 جميع هذه الإضافات لا تزال تعتمد على النمط الأساسي نفسه: تحميل ترخيص، إنشاء محرك، إمداد صورة، وقراءة النص.
 
-![لقطة شاشة لوحدة التحكم تُظهر النص المُعترف به من صورة](/images/ocr-result.png "recognize text from image result screenshot")
+
 
 ## الخاتمة  
 

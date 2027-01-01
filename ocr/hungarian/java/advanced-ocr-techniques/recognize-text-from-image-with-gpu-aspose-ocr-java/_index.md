@@ -116,7 +116,7 @@ System.out.println("GPU‑accelerated result:\n" + extractedText);
 
 Ha minden helyesen van beállítva, a leírt szöveg azonnal megjelenik. Egy közepes RTX 2060 esetén egy 3000 × 2000 px-es kép kevesebb, mint egy másodperc alatt feldolgozásra kerül.
 
-![recognize text from image using GPU Aspose OCR](/images/gpu-ocr-demo.png "GPU‑accelerated OCR demo")
+
 
 *Kép alt szöveg:* **szöveg felismerése képről** – a konzol kimenetének képernyőképe GPU OCR után.
 

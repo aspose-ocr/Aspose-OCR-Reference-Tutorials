@@ -47,7 +47,7 @@ Dans ce tutoriel, nous parcourrons l’ensemble du processus, de la configuratio
 
 Si vous avez tout cela, plongeons‑nous dedans.
 
-![Créer un PDF consultable avec Aspose OCR](image.png "Créer un PDF consultable avec Aspose OCR")
+
 
 ## Créer un PDF consultable – Vue d'ensemble
 

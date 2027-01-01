@@ -285,6 +285,6 @@ Falls Sie eine Ausnahme wie `ModelNotFoundException` erhalten, überprüfen Sie,
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Spell‑Check‑Prozessor mit Aspose OCR AI erstellen – Vollständige Anleitung](/ocr/english/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/)
-- [Wie man OCR mit Aspose ausführt – Vollständige Anleitung zum Hinzufügen eines Postprozessors](/ocr/english/python/general/how-to-run-ocr-with-aspose-complete-guide-to-adding-a-postpr/)
-- [Wie man OCR mit Aspose AI ausführt – Schritt‑für‑Schritt‑Anleitung](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
+- [Spell‑Check‑Prozessor mit Aspose OCR AI erstellen – Vollständige Anleitung](/ocr/de/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/)
+- [Wie man OCR mit Aspose ausführt – Vollständige Anleitung zum Hinzufügen eines Postprozessors](/ocr/de/python/general/how-to-run-ocr-with-aspose-complete-guide-to-adding-a-postpr/)
+- [Wie man OCR mit Aspose AI ausführt – Schritt‑für‑Schritt‑Anleitung](/ocr/de/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)

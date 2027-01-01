@@ -205,6 +205,6 @@ Bonjour le monde!
 
 以下教學與本指南所示技術緊密相連，提供完整的可執行程式碼範例與逐步說明，協助你掌握更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [如何使用 Aspose.OCR 進行語言辨識的圖像文字 OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [使用 Aspose OCR 辨識圖像文字 – 完整 Java OCR 教程](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [使用 Aspose.OCR 偵測區域模式從 Java 圖像抽取文字](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [如何使用 Aspose.OCR 進行語言辨識的圖像文字 OCR](/ocr/zh-hant/java/ocr-operations/perform-ocr-language-selection/)
+- [使用 Aspose OCR 辨識圖像文字 – 完整 Java OCR 教程](/ocr/zh-hant/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [使用 Aspose.OCR 偵測區域模式從 Java 圖像抽取文字](/ocr/zh-hant/java/ocr-operations/perform-ocr-detect-areas-mode/)

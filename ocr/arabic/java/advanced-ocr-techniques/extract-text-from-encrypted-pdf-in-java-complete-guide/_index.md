@@ -58,7 +58,7 @@ url: /ar/java/advanced-ocr-techniques/extract-text-from-encrypted-pdf-in-java-co
 
 إذا كان لديك كل هذه العناصر، رائع—لنبدأ.
 
-![مثال استخراج النص من PDF مشفر باستخدام جافا](image.png)  
+  
 *نص بديل: مثال استخراج النص من PDF مشفر باستخدام جافا يظهر مقتطف كود والنتيجة*
 
 ## الخطوة 1: تطبيق ترخيص Aspose OCR  
@@ -223,6 +223,6 @@ Net Profit: $1,111,111
 
 ## ماذا يجب أن تتعلمه بعد ذلك؟
 
-- [التعرف على نص PDF – عمليات OCR مع Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-- [استخراج نص الصور – أساسيات OCR مع Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [كيفية استخراج النص من صورة عبر URL باستخدام Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [التعرف على نص PDF – عمليات OCR مع Aspose.OCR for Java](/ocr/ar/java/ocr-operations/)
+- [استخراج نص الصور – أساسيات OCR مع Aspose.OCR for Java](/ocr/ar/java/ocr-basics/)
+- [كيفية استخراج النص من صورة عبر URL باستخدام Aspose.OCR for Java](/ocr/ar/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

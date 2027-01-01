@@ -291,6 +291,6 @@ Haben Sie Fragen zu einem speziellen Szenario – vielleicht OCR auf handschrift
 
 ## Was sollten Sie als Nächstes lernen?
 
-- [Text aus Bild Java mit Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Wie man Bildtext mit Sprache mittels Aspose.OCR OCR‑durchführt](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Bild in Text konvertieren in Java mit Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Text aus Bild Java mit Aspose.OCR Detect Areas Mode](/ocr/de/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Wie man Bildtext mit Sprache mittels Aspose.OCR OCR‑durchführt](/ocr/de/java/ocr-operations/perform-ocr-language-selection/)
+- [Bild in Text konvertieren in Java mit Aspose.OCR BufferedImage](/ocr/de/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

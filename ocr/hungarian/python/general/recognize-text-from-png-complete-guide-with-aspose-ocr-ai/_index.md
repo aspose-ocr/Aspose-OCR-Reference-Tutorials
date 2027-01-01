@@ -72,7 +72,7 @@ Ebben az útmutatóban egy azonnal futtatható példán keresztül vezetünk vé
 - A **set GPU layers** opció használata a grafikus kártya kiaknázásához  
 - Az erőforrások biztonságos tisztítása a feldolgozás után  
 
-![Diagram of recognize text from png workflow](workflow.png){alt="recognize text from png workflow diagram"}
+
 
 ## Előfeltételek
 
@@ -302,6 +302,6 @@ Most egy teljes, termelés‑kész munkafolyamatot vezetettünk be a **recognize
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/hu/net/ocr-configuration/ocr-operation-with-list/)
+- [Extract Text from Images Using OCR Operation on Folders](/ocr/hu/net/ocr-configuration/ocr-operation-with-folder/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)

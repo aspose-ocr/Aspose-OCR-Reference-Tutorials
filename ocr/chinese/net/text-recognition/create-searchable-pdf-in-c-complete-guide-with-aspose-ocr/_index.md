@@ -251,6 +251,6 @@ Searchable PDF saved.
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在自己的项目中探索替代实现方式。每个资源都包含完整可运行的代码示例和逐步解释。
 
-- [提取图像文本 C#（使用语言选择）使用 Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [将图像转换为 PDF C# – 保存多页 OCR 结果](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [如何在 .NET 中使用 Aspose.OCR OCR PDF](/ocr/english/net/text-recognition/recognize-pdf/)
+- [提取图像文本 C#（使用语言选择）使用 Aspose.OCR](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [将图像转换为 PDF C# – 保存多页 OCR 结果](/ocr/zh/net/ocr-optimization/save-multipage-result-as-document/)
+- [如何在 .NET 中使用 Aspose.OCR OCR PDF](/ocr/zh/net/text-recognition/recognize-pdf/)

@@ -209,4 +209,4 @@ Thank you for your business!
 
 祝程式開發順利，願你的 OCR 永遠精準！ 
 
-![從 png 提取文字範例](/images/extract-text-from-png.png "從 png 提取文字 – Aspose OCR 示範")
+

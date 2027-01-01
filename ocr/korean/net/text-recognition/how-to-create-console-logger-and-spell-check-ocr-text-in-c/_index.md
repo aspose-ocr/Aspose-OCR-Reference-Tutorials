@@ -176,6 +176,6 @@ The quick brown fox jumps over the lazy dog.
 
 다음 튜토리얼에서는 이 가이드에서 다룬 기술을 확장하는 관련 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [Aspose.OCR for .NET를 사용하여 이미지에서 텍스트 추출하는 방법](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Aspose.OCR을 이용한 언어 선택 이미지 텍스트 추출 C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose OCR 배치 처리로 검색 가능한 PDF 만들기 – C# 가이드](/ocr/english/net/ocr-optimization/create-searchable-pdf-with-batch-ocr-c-guide/)
+- [Aspose.OCR for .NET를 사용하여 이미지에서 텍스트 추출하는 방법](/ocr/ko/net/text-recognition/get-recognition-result/)
+- [Aspose.OCR을 이용한 언어 선택 이미지 텍스트 추출 C#](/ocr/ko/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose OCR 배치 처리로 검색 가능한 PDF 만들기 – C# 가이드](/ocr/ko/net/ocr-optimization/create-searchable-pdf-with-batch-ocr-c-guide/)

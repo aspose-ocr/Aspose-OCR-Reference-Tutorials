@@ -53,7 +53,7 @@ Nếu bạn thiếu bất kỳ mục nào, hãy tải về ngay—không có lý
 
 Đó là tất cả. Mã nguồn được giữ tối giản, nhưng vẫn minh họa các thực tiễn tốt như lựa chọn ngôn ngữ rõ ràng, giải phóng tài nguyên đúng cách, và xử lý lỗi cho các trường hợp thường gặp.
 
-![Ví dụ cách sử dụng OCR trong C#](/images/how-to-use-ocr-csharp.png "Minh hoạ cách sử dụng OCR trong C# để trích xuất văn bản từ ảnh quét")
+
 
 ## Bước 1: Khởi Tạo OCR Engine (Cách Sử Dụng OCR)
 

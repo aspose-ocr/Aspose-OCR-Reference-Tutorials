@@ -188,4 +188,4 @@ Ahora puedes **convertir imagen a PDF**, **reconocer texto de una imagen**, y **
 
 ¿Tienes preguntas sobre casos límite, licencias o afinación del rendimiento? Deja un comentario abajo, ¡y feliz codificación! 
 
-![Diagrama que ilustra la canalización OCR – crear PDF buscable](/images/ocr-pipeline.png "Diagrama de crear PDF buscable")
+

@@ -223,6 +223,6 @@ Có câu hỏi hoặc hình ảnh khó xử lý? Hãy để lại bình luận b
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách trích xuất văn bản từ tiff với Aspose.OCR cho Java](/ocr/english/java/ocr-operations/recognize-tiff/)
-- [Chuyển Đổi Hình Ảnh Thành Văn Bản trong Java sử dụng Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [Cách OCR Văn Bản Hình Ảnh với Ngôn Ngữ Sử Dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Cách trích xuất văn bản từ tiff với Aspose.OCR cho Java](/ocr/vi/java/ocr-operations/recognize-tiff/)
+- [Chuyển Đổi Hình Ảnh Thành Văn Bản trong Java sử dụng Aspose.OCR BufferedImage](/ocr/vi/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Cách OCR Văn Bản Hình Ảnh với Ngôn Ngữ Sử Dụng Aspose.OCR](/ocr/vi/java/ocr-operations/perform-ocr-language-selection/)

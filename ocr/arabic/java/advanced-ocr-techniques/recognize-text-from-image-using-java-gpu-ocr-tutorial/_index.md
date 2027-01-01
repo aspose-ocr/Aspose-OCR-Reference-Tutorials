@@ -261,6 +261,6 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit...
 
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
-- [استخراج النص من الصور – أساسيات OCR مع Aspose.OCR لـ Java](/ocr/english/java/ocr-basics/)
-- [استخراج النص من صورة Java باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [كيفية OCR نص الصورة مع اللغة باستخدام Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [استخراج النص من الصور – أساسيات OCR مع Aspose.OCR لـ Java](/ocr/ar/java/ocr-basics/)
+- [استخراج النص من صورة Java باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [كيفية OCR نص الصورة مع اللغة باستخدام Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-language-selection/)

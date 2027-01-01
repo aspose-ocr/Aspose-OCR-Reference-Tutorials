@@ -233,7 +233,7 @@ If you’re curious about **how to OCR image** files in bulk, consider looping o
 
 ---
 
-![Diagram of Structured OCR Pipeline – showing load image OCR, preprocessing, OCR engine, AI post‑processing, and output](/images/structured_ocr_pipeline.png "structured text ocr pipeline")
+
 
 *Image alt text: structured text OCR pipeline illustration*  
 
@@ -249,5 +249,5 @@ If you hit a snag, drop a comment below or check Aspose’s official docs for th
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/net/text-recognition/get-result-as-json/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)

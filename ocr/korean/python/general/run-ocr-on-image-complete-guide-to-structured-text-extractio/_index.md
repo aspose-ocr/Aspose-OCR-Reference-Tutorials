@@ -150,7 +150,7 @@ img.save("annotated_output.png")
 img.show()
 ```
 
-![이미지에서 OCR 실행 예시 – 바운딩 박스 표시](/images/ocr-bounding-boxes.png "이미지에서 OCR 실행 – 바운딩 박스 오버레이")
+
 
 ---
 

@@ -200,7 +200,7 @@ Wenn Sie neugierig auf **ocr on selected area** für komplexere Dokumente sind �
 
 ### Visuelle Übersicht  
 
-![Diagramm, das zwei ROI-Polygone auf einem Beispielbild zeigt](roi_diagram.png){alt="Beispiel für das Erstellen von ROI-Polygonen, das zwei ausgewählte Bereiche zeigt"}
+
 
 ---  
 

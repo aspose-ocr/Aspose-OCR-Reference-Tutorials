@@ -198,6 +198,6 @@ if __name__ == "__main__":
 
 以下のチュートリアルは、本ガイドで示した手法を応用した密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説付きの完全なコード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [画像内のスペルチェックで OCR 精度を向上させる](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
-- [OCR ポストプロセッシング – 文字候補を取得する](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [AspOCR の使用方法: .NET 用画像 OCR フィルタの前処理](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [画像内のスペルチェックで OCR 精度を向上させる](/ocr/ja/net/ocr-optimization/result-correction-with-spell-checking/)
+- [OCR ポストプロセッシング – 文字候補を取得する](/ocr/ja/net/text-recognition/get-choices-for-recognized-characters/)
+- [AspOCR の使用方法: .NET 用画像 OCR フィルタの前処理](/ocr/ja/net/ocr-optimization/preprocessing-filters-for-image/)

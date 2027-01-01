@@ -234,4 +234,4 @@ Happy coding, and may your OCR results always be crystal‑clear!
 
 ---
 
-![多言語テキスト認識フローを示す図 – 画像の読み込み、言語設定、OCR 実行、テキスト取得](/images/multilingual-ocr-flow.png "多言語テキスト認識フロー図")
+

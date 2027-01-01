@@ -68,7 +68,7 @@ public class AsposeOcrDemo {
 
 > **ポイント:** `setImage` 呼び出しは **画像 OCR の読み込み** の核心です。有効な画像が無ければエンジンは何も認識できず、空文字列または例外が返ります。  
 
-![aspose ocr java example loading image](image.png){alt="Aspose OCR Java の画像読み込み例"}
+
 
 ---
 
@@ -176,6 +176,6 @@ The OCR engine has successfully recognized and corrected the content.
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには完全な動作コードとステップバイステップの解説が含まれており、API の追加機能習得や代替実装アプローチの探求に役立ちます。
 
-- [Java で Aspose.OCR ライセンスを設定し、ライセンスを検証する方法](/ocr/english/java/ocr-basics/set-license/)
-- [Aspose.OCR を使用して言語指定で画像テキストを OCR する方法](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Aspose OCR Java Example – 画像内の行を認識する](/ocr/english/java/advanced-ocr-techniques/recognize-lines/)
+- [Java で Aspose.OCR ライセンスを設定し、ライセンスを検証する方法](/ocr/ja/java/ocr-basics/set-license/)
+- [Aspose.OCR を使用して言語指定で画像テキストを OCR する方法](/ocr/ja/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR Java Example – 画像内の行を認識する](/ocr/ja/java/advanced-ocr-techniques/recognize-lines/)

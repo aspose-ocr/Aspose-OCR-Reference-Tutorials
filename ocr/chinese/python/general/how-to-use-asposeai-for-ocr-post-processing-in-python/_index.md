@@ -201,6 +201,6 @@ if __name__ == "__main__":
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并探索在项目中的其他实现方式。每个资源都包含完整的可运行代码示例和逐步解释。
 
-- [how to run OCR with Aspose AI – Step‑by‑Step Guide](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
-- [How to Correct OCR Results with Aspose OCR and Hugging Face – Step‑by‑Step](/ocr/english/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
-- [How to Free OCR Resources in Python – Step‑by‑Step Guide](/ocr/english/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/)
+- [how to run OCR with Aspose AI – Step‑by‑Step Guide](/ocr/zh/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
+- [How to Correct OCR Results with Aspose OCR and Hugging Face – Step‑by‑Step](/ocr/zh/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
+- [How to Free OCR Resources in Python – Step‑by‑Step Guide](/ocr/zh/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/)

@@ -141,7 +141,7 @@ Model is ready at: C:\ocr_models\openai_gpt2
 
 नीचे एक सरल डायग्राम है जो कॉन्फ़िगरेशन से लेकर तैयार‑टू‑यूज़ मॉडल तक का फ्लो दिखाता है।
 
-![download ocr model flow diagram showing configuration, automatic download, and local path](/images/download-ocr-model-flow.png)
+
 
 ---
 

@@ -209,7 +209,7 @@ Sẵn sàng cho cấp độ tiếp theo? Hãy thử đưa một loạt ảnh qua
 
 Nếu bạn gặp khó khăn hoặc có ý tưởng cải tiến, hãy để lại bình luận—chúc lập trình vui vẻ!  
 
-![cách bật gpu trong engine OCR](/images/ocr-gpu-setup.png "Sơ đồ cho thấy quy trình OCR bật GPU – cách bật gpu")
+
 
 ---
 
@@ -217,6 +217,6 @@ Nếu bạn gặp khó khăn hoặc có ý tưởng cải tiến, hãy để l�
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách OCR Hình ảnh – Thực hiện OCR trên Hình ảnh trong Nhận dạng Hình ảnh OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [Cách sử dụng Aspose để nhận dạng hình ảnh từ luồng trong Nhận dạng Hình ảnh OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Cách đặt giá trị ngưỡng trong Nhận dạng Hình ảnh OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Cách OCR Hình ảnh – Thực hiện OCR trên Hình ảnh trong Nhận dạng Hình ảnh OCR](/ocr/vi/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Cách sử dụng Aspose để nhận dạng hình ảnh từ luồng trong Nhận dạng Hình ảnh OCR](/ocr/vi/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Cách đặt giá trị ngưỡng trong Nhận dạng Hình ảnh OCR](/ocr/vi/net/ocr-settings/set-threshold-value/)

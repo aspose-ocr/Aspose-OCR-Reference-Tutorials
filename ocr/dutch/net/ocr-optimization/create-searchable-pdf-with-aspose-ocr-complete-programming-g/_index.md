@@ -46,7 +46,7 @@ In deze gids lopen we een volledig end‑to‑end voorbeeld door dat niet alleen
 
 Er zijn geen externe afhankelijkheden nodig buiten Aspose OCR, en de code werkt op .NET 6+ (of .NET Framework 4.6+). Laten we beginnen.
 
-![Voorbeeld van doorzoekbare PDF gegenereerd door Aspose OCR – create searchable PDF voorbeeld](images/searchable-pdf-sample.png "create searchable PDF voorbeeld")
+
 
 ## Stap 1: Create Searchable PDF – GPU inschakelen & resources‑pad instellen  
 
@@ -189,6 +189,6 @@ Heb je vragen of loop je tegen een probleem aan? Laat een reactie achter, en hap
 
 ## Gerelateerde tutorials
 
-- [Hoe PDF OCR'en in .NET met Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Hoe een tabel uit een afbeelding extraheren met Aspose.OCR voor .NET](/ocr/english/net/text-recognition/recognize-table/)
-- [Hoe afbeeldingstekst OCR'en met taal met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Hoe PDF OCR'en in .NET met Aspose.OCR](/ocr/nl/net/text-recognition/recognize-pdf/)
+- [Hoe een tabel uit een afbeelding extraheren met Aspose.OCR voor .NET](/ocr/nl/net/text-recognition/recognize-table/)
+- [Hoe afbeeldingstekst OCR'en met taal met Aspose.OCR](/ocr/nl/java/ocr-operations/perform-ocr-language-selection/)

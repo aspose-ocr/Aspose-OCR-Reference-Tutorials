@@ -82,7 +82,7 @@ Date: 2024-07-15
 
 Všimněte si *nul* před písmeny? To je klasický OCR artefakt, který později vyčistíme.
 
-![basic ocr python workflow](/images/ocr-workflow.png "basic ocr python workflow diagram")
+
 
 ---
 

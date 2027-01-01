@@ -236,7 +236,7 @@ Bây giờ bạn có một tệp lưu trữ có thể chuyển tới các dịch
 
 ## Tóm Tắt Trực Quan
 
-![convert image to json example](convert-image-to-json.png "convert image to json example")
+
 
 *Ảnh chụp màn hình hiển thị đầu ra JSON của console sau khi chạy bản demo.*
 

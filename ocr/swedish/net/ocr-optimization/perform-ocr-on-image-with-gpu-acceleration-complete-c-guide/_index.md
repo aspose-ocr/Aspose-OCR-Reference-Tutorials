@@ -119,7 +119,7 @@ Recognized 12457 characters in 312 ms
 
 Observera hur bearbetningstiden mäts i låga hundratal millisekunder för en multi‑megabyte TIFF—precis den hastighetsökning du förväntar dig när du **use GPU OCR**.
 
-![exempel på OCR på bild](/images/perform-ocr-on-image.png "Skärmbild som visar konsolutdata efter att ha utfört OCR på bild")
+
 
 *Skärmbilden ovan illustrerar konsolutdata efter att ha utfört OCR på bild med GPU‑acceleration.*
 

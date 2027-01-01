@@ -165,7 +165,7 @@ Cách tiếp cận hybrid này đảm bảo ứng dụng của bạn không bao 
 
 ## Image Illustration
 
-![Sơ đồ mô tả cách ứng dụng Java liên hệ với máy chủ cấp phép để lấy tệp .lic và sau đó chạy OCR mà không có watermark – quy trình remove evaluation watermark](/images/remove-evaluation-watermark-diagram.png)
+
 
 *Alt text:* *sơ đồ remove evaluation watermark minh họa việc lấy giấy phép dựa trên máy chủ cho Aspose OCR Java.*
 

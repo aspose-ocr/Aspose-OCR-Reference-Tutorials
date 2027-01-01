@@ -249,6 +249,6 @@ Masz pytania dotyczące dostosowywania ustawień rozpoznawania lub integracji wy
 
 ## Powiązane tutoriale
 
-- [Jak wyodrębnić tabelę z obrazu przy użyciu Aspose.OCR dla .NET](/ocr/english/net/text-recognition/recognize-table/)
-- [Jak używać Aspose OCR do uzyskania wyniku JSON w rozpoznawaniu obrazu](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Wyodrębnij tekst z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Jak wyodrębnić tabelę z obrazu przy użyciu Aspose.OCR dla .NET](/ocr/pl/net/text-recognition/recognize-table/)
+- [Jak używać Aspose OCR do uzyskania wyniku JSON w rozpoznawaniu obrazu](/ocr/pl/net/text-recognition/get-result-as-json/)
+- [Wyodrębnij tekst z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/pl/net/ocr-configuration/ocr-operation-with-language-selection/)

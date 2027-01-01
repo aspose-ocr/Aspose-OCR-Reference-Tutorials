@@ -40,7 +40,7 @@ url: /zh/net/text-recognition/how-to-create-epub-from-images-in-c-step-by-step-g
 
 ---
 
-![How to create ePub from scanned image](/images/how-to-create-epub.png "How to create ePub from a scanned image using Aspose OCR")
+
 
 ## 第一步 – 创建项目并安装 Aspose.OCR
 

@@ -263,6 +263,6 @@ Har du fler frågor eller vill dela dina resultat? Lämna en kommentar nedan, oc
 
 ## Vad bör du lära dig härnäst?
 
-- [Extrahera text från bild med Aspose OCR – Steg‑för‑steg‑guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Hur man extraherar text från bild genom att förbereda rektanglar i OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Extrahera text från bild Java med Aspose.OCR Detect Areas‑läge](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Extrahera text från bild med Aspose OCR – Steg‑för‑steg‑guide](/ocr/sv/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Hur man extraherar text från bild genom att förbereda rektanglar i OCR](/ocr/sv/net/ocr-optimization/prepare-rectangles/)
+- [Extrahera text från bild Java med Aspose.OCR Detect Areas‑läge](/ocr/sv/java/ocr-operations/perform-ocr-detect-areas-mode/)

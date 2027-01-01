@@ -294,6 +294,6 @@ for (int pageNum = 1; pageNum <= pdf.Pages.Count; pageNum++)
 
 ## 相關教學
 
-- [使用 Aspose.OCR 進行語言選擇的 C# 影像文字提取](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [從影像提取文字 – 使用 Aspose.OCR 識別行](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-- [從影像提取文字 – 使用 Aspose.OCR 於 .NET 的 OCR 最佳化](/ocr/english/net/ocr-optimization/)
+- [使用 Aspose.OCR 進行語言選擇的 C# 影像文字提取](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [從影像提取文字 – 使用 Aspose.OCR 識別行](/ocr/zh-hant/net/image-and-drawing-recognition/recognize-line/)
+- [從影像提取文字 – 使用 Aspose.OCR 於 .NET 的 OCR 最佳化](/ocr/zh-hant/net/ocr-optimization/)

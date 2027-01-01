@@ -47,7 +47,7 @@ Before we dive in, make sure you have:
 
 Bu kadar—çalışma zamanında internete bağlanan NuGet paketleri yok.
 
-![Diagram showing offline OCR flow – how to create OCR engine without network calls](offline-ocr-diagram.png)
+
 
 *Görsel alt metni: çevrim dışı OCR motoru nasıl oluşturulur diyagramı*
 

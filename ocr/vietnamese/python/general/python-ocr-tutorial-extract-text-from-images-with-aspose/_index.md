@@ -175,7 +175,7 @@ if __name__ == "__main__":
 
 Chạy script này sẽ in các ký tự đã trích xuất ra console và ghi chúng vào `result.txt`. Đó là **python ocr tutorial** hoàn chỉnh mà bạn có thể đưa vào bất kỳ dự án nào.
 
-![Kết quả hướng dẫn Python OCR hiển thị văn bản đã trích xuất](/images/python-ocr-result.png "Ảnh chụp màn hình hướng dẫn Python OCR")
+
 
 *Hình ảnh trên hiển thị đầu ra console sau khi script xử lý một PNG mẫu.*
 

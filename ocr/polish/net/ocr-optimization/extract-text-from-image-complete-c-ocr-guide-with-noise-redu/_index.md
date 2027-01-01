@@ -245,4 +245,4 @@ Gotowy na kolejny krok? Spróbuj zamienić język, eksperymentuj z własnymi fil
 
 Masz pytania lub zauważyłeś dziwny przypadek brzegowy? Dodaj komentarz poniżej; chętnie pomogę dopracować przepływ pracy. Szczęśliwego kodowania i niech Twój OCR zawsze będzie krystalicznie czysty! 
 
-![Diagram przedstawiający pipeline wstępnego przetwarzania OCR – wyodrębnianie tekstu z obrazu po redukcji szumów, adaptacyjnym progowaniu i prostowaniu](extract-text-from-image-ocr-pipeline.png)
+

@@ -61,7 +61,7 @@ Ayrıca **batch image to text conversion** en iyi uygulamalarına da değineceğ
 
 Hepsi bu. Harici hizmet yok, API anahtarı yok, sadece saf C# ve Aspose.
 
-![İşlenen bir TIFF dosyasının ve ortaya çıkan metin dosyasının ekran görüntüsü](/images/ocr-result.png "TIFF'in metne dönüştürüldüğünü gösteren OCR sonucu")
+
 
 *(Alt metin: Ekranda dönüştürülmüş TIFF'ten metin çıktısını gösteren ekran görüntüsü)*
 
@@ -188,6 +188,6 @@ Bir deneyin, paralelliği ayarlayın ve yeni oluşturulan metin dosyalarını ih
 
 ## İlgili Öğreticiler
 
-- [Klasörlerde OCR İşlemi Kullanarak Görüntülerden Metin Çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Görüntüden Metin Çıkarma – Aspose.OCR for .NET ile OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
-- [Aspose.OCR Kullanarak Dil Seçimiyle Görüntü Metni Çıkarma C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Klasörlerde OCR İşlemi Kullanarak Görüntülerden Metin Çıkarma](/ocr/tr/net/ocr-configuration/ocr-operation-with-folder/)
+- [Görüntüden Metin Çıkarma – Aspose.OCR for .NET ile OCR Optimizasyonu](/ocr/tr/net/ocr-optimization/)
+- [Aspose.OCR Kullanarak Dil Seçimiyle Görüntü Metni Çıkarma C#](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)

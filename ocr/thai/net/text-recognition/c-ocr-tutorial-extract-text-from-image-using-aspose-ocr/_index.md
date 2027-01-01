@@ -232,7 +232,7 @@ foreach (string file in Directory.GetFiles(folderPath, "*.jpg"))
 
 หากต้องการเพิ่มภาพประกอบในบทความ คุณสามารถฝังสกรีนช็อตของผลลัพธ์คอนโซลได้:
 
-![คอนโซลแสดงผลการสกัดข้อความจาก c# OCR tutorial](/images/ocr-console.png)
+
 
 ## Common Questions & Edge Cases
 

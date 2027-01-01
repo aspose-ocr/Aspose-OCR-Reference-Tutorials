@@ -244,7 +244,7 @@ Bereit für den nächsten Schritt? Versuchen Sie, die OCR‑Ausgabe in eine Natu
 
 ---
 
-![Diagramm, das zeigt, wie man GPU im Aspose OCR Java‑Code aktiviert – wie man GPU aktiviert](gpu-ocr-diagram.png)
+
 
 [Diagramm, das zeigt, wie man GPU im Aspose OCR Java‑Code aktiviert – wie man GPU aktiviert](gpu-ocr-diagram.png)
 

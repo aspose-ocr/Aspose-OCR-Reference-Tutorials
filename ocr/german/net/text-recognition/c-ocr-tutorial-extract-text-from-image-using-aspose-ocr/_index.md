@@ -229,7 +229,7 @@ foreach (string file in Directory.GetFiles(folderPath, "*.jpg"))
 
 Wenn Sie im Artikel einen visuellen Hinweis einbinden möchten, können Sie einen Screenshot der Konsolenausgabe einbetten:
 
-![c# OCR tutorial console output showing extracted text](/images/ocr-console.png)
+
 
 *Alt‑Text enthält das Haupt‑Keyword zur SEO‑Optimierung.*
 

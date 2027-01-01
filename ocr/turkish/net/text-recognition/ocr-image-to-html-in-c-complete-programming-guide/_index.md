@@ -278,6 +278,6 @@ Kodlamaktan keyif alın ve OCR dönüşümleriniz her zaman doğru olsun! 🚀
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Aspose.OCR for .NET Kullanarak Görüntüden Metin Nasıl Çıkarılır](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Aspose.OCR Kullanarak Dil Seçimiyle Görüntü Metnini C#’ta Çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [OCR’da Dikdörtgenler Hazırlayarak Görüntüden Metin Nasıl Çıkarılır](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Aspose.OCR for .NET Kullanarak Görüntüden Metin Nasıl Çıkarılır](/ocr/tr/net/text-recognition/get-recognition-result/)
+- [Aspose.OCR Kullanarak Dil Seçimiyle Görüntü Metnini C#’ta Çıkarma](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [OCR’da Dikdörtgenler Hazırlayarak Görüntüden Metin Nasıl Çıkarılır](/ocr/tr/net/ocr-optimization/prepare-rectangles/)

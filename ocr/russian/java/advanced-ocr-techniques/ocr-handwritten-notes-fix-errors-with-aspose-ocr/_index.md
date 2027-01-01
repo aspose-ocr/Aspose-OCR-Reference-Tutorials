@@ -252,7 +252,7 @@ public class SpellCheckDemo {
 
 Не стесняйтесь изменять пример, добавлять свои словари и делиться опытом в комментариях. Приятного кодинга!
 
-![Screenshot showing corrected OCR output for handwritten notes](/images/ocr_handwritten_notes_result.png "ocr handwritten notes output")
+
 
 ---
 

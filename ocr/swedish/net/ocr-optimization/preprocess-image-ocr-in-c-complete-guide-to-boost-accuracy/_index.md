@@ -179,4 +179,4 @@ Ge den ett försök med dina egna brusiga skanningar – justera filterparametra
 
 Happy coding, and may your OCR always be crystal clear! 
 
-![preprocess image OCR example](/images/ocr-preprocess-example.png "Illustration av förbehandlingssteg för OCR")
+

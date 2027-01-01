@@ -258,4 +258,4 @@ Diese Erweiterungen ermöglichen es Ihnen, End‑zu‑End‑Dokumenten‑Verarbe
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man OCR auf Rechnungen ausführt – Text aus Bild mit Python extrahieren](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
+- [Wie man OCR auf Rechnungen ausführt – Text aus Bild mit Python extrahieren](/ocr/de/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)

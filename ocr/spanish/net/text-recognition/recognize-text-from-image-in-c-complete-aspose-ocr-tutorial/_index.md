@@ -217,6 +217,6 @@ Ahora tienes un **ejemplo completo y ejecutable** que muestra cómo **reconocer 
 
 ---
 
-![recognize text from image](/images/ocr-sample.png "recognize text from image example")
+
 
 ---

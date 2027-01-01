@@ -265,5 +265,5 @@ if __name__ == "__main__":
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加のAPI機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [画像認識でJSON結果を取得するためのAspose OCRの使用方法](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Aspose OCRを使用したストリームからの画像テキスト抽出の実行方法](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [画像認識でJSON結果を取得するためのAspose OCRの使用方法](/ocr/ja/net/text-recognition/get-result-as-json/)
+- [Aspose OCRを使用したストリームからの画像テキスト抽出の実行方法](/ocr/ja/net/image-and-drawing-recognition/recognize-image-from-stream/)

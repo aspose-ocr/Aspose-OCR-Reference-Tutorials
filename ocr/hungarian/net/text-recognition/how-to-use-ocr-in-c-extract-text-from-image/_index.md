@@ -144,7 +144,7 @@ dotnet run
 
 Ha koreai karaktereket látsz, amelyek hasonlítanak a képen lévőkre, gratulálok – elsajátítottad a **hogyan használjuk az OCR‑t** az Aspose.OCR‑val!
 
-![OCR használati példadiagram](image.png)
+
 
 *Kép alternatív szöveg: OCR használati példadiagram, amely bemutatja a folyamatot a kép betöltésétől a felismert szöveg kiírásáig.*
 

@@ -33,7 +33,7 @@ In this tutorial we’ll walk through a complete, runnable C# example that shows
 
 ---
 
-![how to ocr arabic example](/images/arabic-ocr-sample.png "how to ocr arabic – sample Arabic sign")
+
 
 *Image alt text:* **how to ocr arabic – sample Arabic sign**  
 

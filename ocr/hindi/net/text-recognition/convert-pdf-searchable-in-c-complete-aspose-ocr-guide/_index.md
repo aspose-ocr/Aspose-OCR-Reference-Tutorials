@@ -49,7 +49,7 @@ url: /hi/net/text-recognition/convert-pdf-searchable-in-c-complete-aspose-ocr-gu
 
 यदि इनमें से कोई भी चीज़ गायब है, अभी प्राप्त कर लें—अन्यथा कोड कंपाइल नहीं होगा।
 
-![convert pdf searchable example](convert-pdf-searchable.png){: .center alt="convert pdf searchable example"}
+
 
 ## Step 1: Initialize the OCR Engine (the heart of **convert pdf searchable**)
 

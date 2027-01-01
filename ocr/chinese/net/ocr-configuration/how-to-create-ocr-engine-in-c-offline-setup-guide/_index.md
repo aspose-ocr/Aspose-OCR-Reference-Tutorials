@@ -45,7 +45,7 @@ url: /zh/net/ocr-configuration/how-to-create-ocr-engine-in-c-offline-setup-guide
 
 就这些——运行时不需要任何会访问互联网的 NuGet 包。
 
-![离线 OCR 流程图 – 如何在不进行网络调用的情况下创建 OCR 引擎](offline-ocr-diagram.png)
+
 
 *图片说明：离线创建 OCR 引擎示意图*
 

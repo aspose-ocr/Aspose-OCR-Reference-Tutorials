@@ -176,4 +176,4 @@ Aspose.OCR 內建多種濾鏡：`GammaCorrectionFilter`、`ColorInversionFilter`
 
 祝開發順利，願你的 OCR 永遠清晰如鏡！
 
-![前置處理影像 OCR 範例](/images/ocr-preprocess-example.png "OCR 前置處理步驟示意圖")
+

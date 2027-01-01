@@ -48,7 +48,7 @@ dotnet add package Aspose.OCR
 
 ---
 
-![Ejemplo de cómo enderezar imagen](/images/deskew-example.png "cómo enderezar imagen")
+
 
 *Texto alternativo: cómo enderezar imagen – antes y después del procesamiento*
 

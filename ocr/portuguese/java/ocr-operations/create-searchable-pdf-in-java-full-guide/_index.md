@@ -212,7 +212,7 @@ Agora que você sabe **como compactar imagens pdf** e **converter png para pdf c
 
 Tudo isso está a apenas uma chamada de método de distância, graças à API fluente da Aspose.
 
-![exemplo de criação de pdf pesquisável](image.png "exemplo de criação de pdf pesquisável")
+
 
 *A ilustração mostra um PNG sendo transformado em um PDF pesquisável e compactado com uma única linha de código Java.*
 
@@ -228,6 +228,6 @@ Feliz codificação, e que seus PDFs sejam sempre pesquisáveis e deliciosamente
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Reconhecer Texto PDF – Operações OCR com Aspose.OCR para Java](/ocr/english/java/ocr-operations/)
-- [Reconhecimento OCR de Documentos PDF no Aspose.OCR para Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [Como fazer OCR de PDF em .NET com Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [Reconhecer Texto PDF – Operações OCR com Aspose.OCR para Java](/ocr/pt/java/ocr-operations/)
+- [Reconhecimento OCR de Documentos PDF no Aspose.OCR para Java](/ocr/pt/java/ocr-operations/recognize-pdf/)
+- [Como fazer OCR de PDF em .NET com Aspose.OCR](/ocr/pt/net/text-recognition/recognize-pdf/)

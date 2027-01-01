@@ -173,4 +173,4 @@ Volgende stappen? Probeer de JSON te voeden aan een zoekindex, combineer het met
 
 Vragen over randgevallen of prestatie‑optimalisatie? Laat een reactie achter—happy coding! 
 
-![demo tekstherkenning van afbeelding](/images/ocr-demo.png "Diagram dat laat zien hoe Aspose OCR tekst uit een afbeelding herkent")
+

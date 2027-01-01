@@ -239,4 +239,4 @@ Teste com algumas fotos diferentes, brinque com o raio do filtro e veja a precis
 
 Feliz codificação, e que seu OCR sempre leia limpo! 
 
-![preprocess image OCR example](/images/preprocess-image-ocr.png "preprocess image OCR – before and after processing")
+

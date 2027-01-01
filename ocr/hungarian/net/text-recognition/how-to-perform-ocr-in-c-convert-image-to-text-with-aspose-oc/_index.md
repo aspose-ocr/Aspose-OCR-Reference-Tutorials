@@ -227,10 +227,10 @@ Mi a következő lépés? Próbáld ki a motor PDF‑ekkel (először minden old
 
 Ha elakadsz vagy találsz egy okos trükköt, nyugodtan hagyj kommentet – jó kódolást!
 
-![Hogyan végezzünk OCR példát](/images/ocr-example.png "Hogyan végezzünk OCR C#‑ban – vizuális áttekintés")
+
 
 ## Kapcsolódó tutorialok
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Convert Image to Text – Perform OCR on Image from URL](/ocr/hu/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/hu/net/image-and-drawing-recognition/perform-ocr-on-image/)

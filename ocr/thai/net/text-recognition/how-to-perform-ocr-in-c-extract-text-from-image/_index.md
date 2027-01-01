@@ -226,4 +226,4 @@ class Program
 
 มีคำถามหรือรูปภาพที่ยากต่อการประมวลผล? แสดงความคิดเห็นด้านล่าง แล้วเรามาแก้ไขปัญหาร่วมกัน ขอให้เขียนโค้ดสนุก!  
 
-![how to perform OCR example](images/ocr-example.png "how to perform OCR example")
+

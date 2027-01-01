@@ -242,7 +242,7 @@ Voer het uit met `dotnet run`. Als alles correct is ingesteld, zie je de Thaise 
 
 ## Visueel overzicht
 
-![Diagram illustrating the recognize text from image pipeline: load image → configure OCR engine → run recognition → get extracted text](/images/ocr-pipeline.png)
+
 
 *Alt‑tekst:* *illustratie van de tekst‑van‑afbeelding‑herkennings‑pipeline*
 
@@ -265,6 +265,6 @@ Voel je vrij om een commentaar achter te laten—of je nu vastloopt met een taal
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Afbeeldingstekst extraheren C# met taalkeuze met Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Hoe afbeeldingstekst extraheren uit stream met Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Tekst uit afbeelding extraheren – OCR-optimalisatie met Aspose.OCR voor .NET](/ocr/english/net/ocr-optimization/)
+- [Afbeeldingstekst extraheren C# met taalkeuze met Aspose.OCR](/ocr/nl/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Hoe afbeeldingstekst extraheren uit stream met Aspose OCR](/ocr/nl/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Tekst uit afbeelding extraheren – OCR-optimalisatie met Aspose.OCR voor .NET](/ocr/nl/net/ocr-optimization/)

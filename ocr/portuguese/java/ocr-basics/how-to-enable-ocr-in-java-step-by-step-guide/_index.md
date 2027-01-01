@@ -72,7 +72,7 @@ Neste tutorial vamos percorrer uma solução prática que não só mostra **como
 
 É isso. Sem frameworks pesados, sem serviços externos, apenas Java puro e Aspose.
 
-![exemplo de como habilitar OCR](/images/ocr-example.png "Ilustração mostrando como habilitar OCR em Java")  
+  
 [exemplo de como habilitar OCR](/images/ocr-example.png "Ilustração mostrando como habilitar OCR em Java")
 
 ## Classe AsposeOCR

@@ -194,6 +194,6 @@ public class PreprocessDemo {
 
 还有关于 OCR 技巧的疑问或需要将其集成到更大应用中？在下方留言吧，祝编码愉快！
 
-![How to improve OCR preprocessing](/images/ocr-preprocess-example.png "how to improve ocr")
+
 
 ---

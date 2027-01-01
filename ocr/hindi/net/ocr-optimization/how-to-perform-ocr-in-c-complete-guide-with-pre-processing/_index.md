@@ -28,7 +28,7 @@ url: /hi/net/ocr-optimization/how-to-perform-ocr-in-c-complete-guide-with-pre-pr
 
 अच्छी खबर? कुछ स्मार्ट प्री‑प्रोसेसिंग स्टेप्स जोड़कर—**preprocess image for OCR**, **remove noise from image**, **auto deskew image**, और **boost image contrast**—आप एक गड़बड़ को सेकंडों में पढ़ने योग्य टेक्स्ट में बदल सकते हैं। नीचे आपको एक तैयार‑चलाने योग्य C# उदाहरण मिलेगा जो बिल्कुल यही करता है, साथ ही प्रत्येक फ़िल्टर के पीछे की तर्कशक्ति।
 
-![OCR करने का उदाहरण](ocr-example.png "OCR करने का उदाहरण")
+
 
 ## आप क्या सीखेंगे
 

@@ -260,6 +260,6 @@ def main(image_path: str, output_tsv: str = "extracted_table.tsv"):
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Aspose OCR を使用した画像からのテキスト抽出 – ステップバイステップガイド](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [.NET 用 Aspose.OCR を使用した画像から表を抽出する方法](/ocr/english/net/text-recognition/recognize-table/)
-- [OCR で矩形を準備して画像からテキストを抽出する方法](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Aspose OCR を使用した画像からのテキスト抽出 – ステップバイステップガイド](/ocr/ja/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [.NET 用 Aspose.OCR を使用した画像から表を抽出する方法](/ocr/ja/net/text-recognition/recognize-table/)
+- [OCR で矩形を準備して画像からテキストを抽出する方法](/ocr/ja/net/ocr-optimization/prepare-rectangles/)

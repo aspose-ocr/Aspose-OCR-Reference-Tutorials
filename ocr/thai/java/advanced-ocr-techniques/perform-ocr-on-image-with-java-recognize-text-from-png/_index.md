@@ -218,7 +218,7 @@ mvn compile exec:java -Dexec.mainClass=SpellCorrectExample
 
 ## สรุปภาพรวม
 
-![Perform OCR on image example](/images/ocr-example.png){alt="ทำ OCR บนรูปภาพ – ก่อนและหลังการแก้ไขการสะกด"}
+
 
 ภาพหน้าจอแสดง PNG ที่มีเสียงรบกวนด้านซ้ายและผลลัพธ์ที่สะอาดพร้อมการแก้ไขการสะกดด้านขวา
 

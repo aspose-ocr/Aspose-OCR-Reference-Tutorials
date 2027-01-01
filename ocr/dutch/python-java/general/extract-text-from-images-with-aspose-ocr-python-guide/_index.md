@@ -43,7 +43,7 @@ Aan het einde heb je een herbruikbaar script dat **tekst uit afbeeldingen** op a
 
 ---
 
-![Voorbeeld van tekst extraheren uit afbeeldingen](/images/ocr-extract-text.png "tekst uit afbeeldingen extraheren")
+
 
 *Afbeeldings‑alt‑tekst: “tekst uit afbeeldingen extraheren met Aspose OCR in Python”*
 

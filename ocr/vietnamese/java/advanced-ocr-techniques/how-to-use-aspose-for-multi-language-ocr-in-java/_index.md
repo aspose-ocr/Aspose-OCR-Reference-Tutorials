@@ -279,7 +279,7 @@ Hãy thoải mái thử nghiệm, phá vỡ và sau đó sửa lại—đó là 
 
 ---
 
-![cách sử dụng aspose OCR screenshot](/images/aspose-ocr-demo.png){alt="cách sử dụng aspose OCR ví dụ hiển thị mã Java"}
+
 
 [cách sử dụng aspose OCR screenshot](/images/aspose-ocr-demo.png)
 

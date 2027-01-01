@@ -174,4 +174,4 @@ Bir sonraki meydan okumaya hazır mısınız? OCR çıktısını aranabilir bir 
 
 ---
 
-![Aspose OCR örneği nasıl kullanılır](/images/aspose-ocr-handwriting.png "Aspose OCR ile el yazısı notları okuma")
+

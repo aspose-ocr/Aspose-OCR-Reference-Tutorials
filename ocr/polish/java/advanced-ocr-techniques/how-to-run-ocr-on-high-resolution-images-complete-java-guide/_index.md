@@ -40,7 +40,7 @@ W tym samouczku przeprowadzimy Cię przez ładowanie obrazu wysokiej rozdzielczo
 
 **Wymagania wstępne:** Java 11+ (lub dowolny nowoczesny JDK), biblioteka OCR udostępniająca `OcrEngine` (np. Tesseract‑Java lub komercyjny SDK) oraz plik TIFF, który chcesz zeskanować. Nie są potrzebne żadne inne zewnętrzne narzędzia.
 
-![jak uruchomić OCR na obrazie TIFF wysokiej rozdzielczości](ocr-highres.png)
+
 
 *Tekst alternatywny obrazu: jak uruchomić OCR na obrazie TIFF wysokiej rozdzielczości*
 

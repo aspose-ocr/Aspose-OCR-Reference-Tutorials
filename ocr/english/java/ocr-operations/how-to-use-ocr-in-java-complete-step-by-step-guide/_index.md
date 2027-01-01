@@ -192,4 +192,4 @@ Ready for the next step? Try swapping out the ROI rectangle to focus on differen
 
 Got more questions about OCR, image preprocessing, or Java integration? Drop a comment, and happy coding! 
 
-![How to use OCR example](/images/ocr-demo.png "how to use OCR – Java example showing preprocessing and result")
+

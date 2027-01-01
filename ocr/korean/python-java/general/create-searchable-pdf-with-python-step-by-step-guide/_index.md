@@ -221,10 +221,10 @@ pdf_save_options.compression = "None"
 
 다른 언어나 프레임워크에서 **how to run OCR**에 대한 질문이 있나요? 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요! 
 
-![스캔 이미지 → OCR 엔진 → 검색 가능한 PDF 흐름 (create searchable pdf)](searchable-pdf-flow.png "검색 가능한 pdf 흐름도")
+
 
 ## 다음에 배울 내용은?
 
-- [Aspose.OCR을 사용한 .NET에서 PDF OCR 처리 방법](/ocr/english/net/text-recognition/recognize-pdf/)
-- [C#으로 이미지들을 PDF로 변환 – 다중 페이지 OCR 결과 저장](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [Aspose.OCR을 사용해 언어별 이미지 텍스트 OCR 처리 방법](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose.OCR을 사용한 .NET에서 PDF OCR 처리 방법](/ocr/ko/net/text-recognition/recognize-pdf/)
+- [C#으로 이미지들을 PDF로 변환 – 다중 페이지 OCR 결과 저장](/ocr/ko/net/ocr-optimization/save-multipage-result-as-document/)
+- [Aspose.OCR을 사용해 언어별 이미지 텍스트 OCR 처리 방법](/ocr/ko/java/ocr-operations/perform-ocr-language-selection/)

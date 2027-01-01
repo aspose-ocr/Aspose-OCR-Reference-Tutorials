@@ -168,7 +168,7 @@ ocrEngine.setLanguage(OcrLanguage.FRENCH); // or OcrLanguage.GERMAN, etc.
 
 नीचे एक सरल आरेख है जो **image to text java** प्रोसेसिंग के फ्लो को दर्शाता है।  
 
-![image to text java वर्कफ़्लो का आरेख – छवि लोड करें, प्री‑प्रोसेस (डेस्क्यू, बाइनराइज़ेशन), OCR, आउटपुट टेक्स्ट](image-to-text-java-workflow.png)
+
 
 *(Alt टेक्स्ट में मुख्य कीवर्ड शामिल है, जिससे SEO आवश्यकता पूरी होती है।)*
 

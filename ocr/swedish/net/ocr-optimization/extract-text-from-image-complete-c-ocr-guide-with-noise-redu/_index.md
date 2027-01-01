@@ -244,4 +244,4 @@ Redo för nästa steg? Prova att byta språk, experimentera med egna filter elle
 
 Har du frågor eller har du stött på ett udda kantfall? Lämna en kommentar nedan; jag hjälper gärna till att finjustera arbetsflödet. Lycka till med kodandet, och må din OCR alltid vara kristallklar! 
 
-![Diagram showing the OCR preprocessing pipeline – extract text from image after noise reduction, adaptive threshold, and deskew](extract-text-from-image-ocr-pipeline.png)
+

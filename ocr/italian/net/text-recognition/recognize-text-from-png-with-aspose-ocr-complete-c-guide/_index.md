@@ -278,6 +278,6 @@ Abbiamo coperto l'intero ciclo di vita di **riconoscere testo da png** usando As
 
 ## Tutorial correlati
 
-- [Estrai testo immagine C# con selezione della lingua usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Estrai testo da immagine – Riconosci linea con Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-- [Estrai testo da immagine – Ottimizzazione OCR con Aspose.OCR per .NET](/ocr/english/net/ocr-optimization/)
+- [Estrai testo immagine C# con selezione della lingua usando Aspose.OCR](/ocr/it/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Estrai testo da immagine – Riconosci linea con Aspose.OCR](/ocr/it/net/image-and-drawing-recognition/recognize-line/)
+- [Estrai testo da immagine – Ottimizzazione OCR con Aspose.OCR per .NET](/ocr/it/net/ocr-optimization/)

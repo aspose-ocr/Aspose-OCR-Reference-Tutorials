@@ -142,7 +142,7 @@ Ha a végeredményben idegen szimbólumok jelennek meg, ellenőrizd, hogy a megf
 
 Ha egy gyors diagramot szeretnél a folyamatról, nézd meg az alábbi képet. Az alt‑szöveg tartalmazza a fő kulcsszavunkat, ezzel is teljesítve az SEO‑követelményeket.
 
-![Improve OCR accuracy flow diagram](/images/ocr-accuracy-flow.png "Diagram showing steps to improve OCR accuracy")
+
 
 ## Haladó tippek a **OCR pontosság további javításához**
 

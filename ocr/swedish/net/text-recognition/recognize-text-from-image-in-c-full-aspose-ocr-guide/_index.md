@@ -172,4 +172,4 @@ Nästa steg? Prova att mata in JSON‑filen i ett sökindex, kombinera den med s
 
 Har du frågor om kantfall eller prestandaoptimering? Lämna en kommentar nedan – lycka till med kodandet! 
 
-![igenkänna text från bild demo](/images/ocr-demo.png "Diagram som visar hur Aspose OCR igenkänner text från bild")
+

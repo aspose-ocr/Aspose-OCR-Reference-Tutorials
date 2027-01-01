@@ -248,6 +248,6 @@ Deneyin, hatalar yapın ve ardından yukarıdaki temizlik ipuçlarını uygulay�
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakın konuları kapsayan kaynaklardır. Her biri, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
-- [Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [How to Set License and Verify Aspose.OCR License in Java](/ocr/tr/java/ocr-basics/set-license/)
+- [Set Threads Count to Improve OCR Accuracy in .NET](/ocr/tr/net/ocr-settings/set-threads-count/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/tr/net/ocr-settings/set-threshold-value/)

@@ -209,7 +209,7 @@ All files processed. Searchable PDFs are ready.
 
 إذا كنت تفضّل مخططًا سريعًا، تخيّل هذا التدفق:
 
-![Create searchable pdf workflow – shows input folder → preprocessing → OCR → searchable PDF output](/images/ocr-workflow.png)
+
 
 *نص بديل للصورة:* **مخطط سير عمل إنشاء PDF قابل للبحث** – يوضح معالجة OCR الدفعي، التحويل، وخطوات تصحيح الميل.
 

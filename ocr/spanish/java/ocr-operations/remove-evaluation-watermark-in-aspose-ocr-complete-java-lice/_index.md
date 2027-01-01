@@ -167,7 +167,7 @@ Este enfoque híbrido garantiza que tu aplicación nunca falle por falta de lice
 
 ## Ilustración
 
-![Diagram showing how the Java app contacts the licensing server to fetch the .lic file and then runs OCR without a watermark – remove evaluation watermark flow](/images/remove-evaluation-watermark-diagram.png)
+
 
 *Texto alternativo:* *diagrama que muestra la recuperación de licencia basada en servidor para Aspose OCR Java y la eliminación de la marca de agua.*
 

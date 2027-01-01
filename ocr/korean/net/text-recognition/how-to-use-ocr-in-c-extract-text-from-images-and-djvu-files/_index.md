@@ -83,7 +83,7 @@ In the beginning God created the heavens and the earth.
 
 이것으로 끝—첫 번째 성공적인 **extract text from DJVU** 작업입니다.
 
-![OCR 사용 예시](/images/ocr-demo.png "C# 콘솔 앱에서 OCR 사용 방법을 보여주는 스크린샷")
+
 
 *Alt text: “how to use OCR” 콘솔 출력 스크린샷.*
 

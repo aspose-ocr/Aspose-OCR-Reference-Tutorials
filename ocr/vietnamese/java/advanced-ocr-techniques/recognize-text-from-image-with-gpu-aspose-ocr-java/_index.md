@@ -116,7 +116,7 @@ System.out.println("GPU‑accelerated result:\n" + extractedText);
 
 Nếu mọi thứ được cấu hình đúng, bạn sẽ thấy văn bản đã được chuyển đổi xuất hiện ngay lập tức. Trên một RTX 2060 trung bình, hình ảnh 3000 × 2000 px được xử lý dưới một giây.
 
-![nhận dạng văn bản từ hình ảnh bằng GPU Aspose OCR](/images/gpu-ocr-demo.png "Demo OCR tăng tốc GPU")
+
 
 *Văn bản thay thế hình ảnh:* **nhận dạng văn bản từ hình ảnh** – ảnh chụp màn hình đầu ra console sau khi OCR bằng GPU.
 

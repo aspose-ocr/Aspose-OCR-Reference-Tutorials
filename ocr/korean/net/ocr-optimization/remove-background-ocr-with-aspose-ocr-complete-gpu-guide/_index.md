@@ -37,7 +37,7 @@ GPU 장치를 선택하는 방법부터 **preprocess image ocr** 파이프라인
 
 > **Prerequisites** – .NET 6+ (또는 .NET Core 3.1+), Visual Studio 2022 (또는 기타 IDE), CUDA를 지원하는 NVIDIA GPU, 그리고 Aspose.OCR for .NET 라이선스. 라이선스가 없으시면 Aspose에서 무료 임시 키를 요청할 수 있습니다.
 
-![remove background ocr example](remove-background-ocr.png "remove background ocr"){: .align-center alt="remove background ocr 예시"}
+
 
 ## Step 1: Remove Background OCR – Initialize the GPU Engine
 

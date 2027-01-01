@@ -71,7 +71,7 @@ Het goede nieuws? Met Aspose.OCR kun je *afbeeldingen naar tekst converteren* in
 
 Als je die punten hebt afgevinkt, laten we erin duiken.
 
-![Diagram illustrating batch OCR processing flow](batch-ocr-workflow.png "Batch OCR processing flow")
+
 
 ## Stap 1: Installeer Aspose.OCR via NuGet
 
@@ -264,6 +264,6 @@ Elk van deze onderwerpen bouwt voort op dezelfde kernconcepten die we behandeld 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Tekst extraheren uit afbeeldingen met OCR‑bewerking op mappen](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Hoe batch‑OCR‑afbeeldingen met een lijst te verwerken in Aspose.OCR voor .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Hoe tekst uit ZIP‑archieven te extraheren met Aspose.OCR voor .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [Tekst extraheren uit afbeeldingen met OCR‑bewerking op mappen](/ocr/nl/net/ocr-configuration/ocr-operation-with-folder/)
+- [Hoe batch‑OCR‑afbeeldingen met een lijst te verwerken in Aspose.OCR voor .NET](/ocr/nl/net/ocr-configuration/ocr-operation-with-list/)
+- [Hoe tekst uit ZIP‑archieven te extraheren met Aspose.OCR voor .NET](/ocr/nl/net/ocr-configuration/ocr-operation-with-archive/)

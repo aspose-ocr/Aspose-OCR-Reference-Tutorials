@@ -224,7 +224,7 @@ Console.WriteLine(plainText);
 
 Bu kod parçacığı, **extract text image c#**'yi düzen detayları olmadan gösterir—hızlı aramalar veya günlükleme için kullanışlı.
 
-![OCR iş akışı diyagramı – OCR nasıl yapılır, görüntüyü JSON'a dönüştürme ve metin görüntüsü çıkarma](/images/ocr-workflow.png "OCR iş akışı nasıl yapılır")
+
 
 *Görsel alt metni: "OCR iş akışı diyagramı, görüntüyü JSON'a dönüştürme ve metin görüntüsü çıkarma"*  
 *(Görsel bir yer tutucudur; yayınlarken gerçek bir diyagramla değiştirin.)*

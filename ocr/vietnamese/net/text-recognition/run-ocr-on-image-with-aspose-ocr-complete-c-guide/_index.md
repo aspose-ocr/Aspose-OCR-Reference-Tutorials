@@ -107,7 +107,7 @@ Total: $1,234.56
 
 Nội dung chính xác sẽ phụ thuộc vào hình ảnh bạn đưa vào, nhưng bạn sẽ thấy một khối văn bản được định dạng đẹp thay vì các ký tự rối.
 
-![Sơ đồ mô tả pipeline OCR – chạy OCR trên hình ảnh, tiền xử lý, tải, nhận dạng](/images/ocr-pipeline.png "run OCR on image pipeline diagram")
+
 
 ### Tại sao mỗi bước lại quan trọng
 

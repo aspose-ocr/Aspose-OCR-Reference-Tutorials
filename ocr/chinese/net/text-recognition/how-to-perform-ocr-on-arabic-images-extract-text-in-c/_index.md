@@ -36,7 +36,7 @@ url: /zh/net/text-recognition/how-to-perform-ocr-on-arabic-images-extract-text-i
 
 就这些。无需笨重的 SDK、无需云密钥，只要几行 C#。
 
-![how to perform OCR on Arabic sign](/images/arabic_sign.jpg)
+
 
 *图片替代文字：如何对阿拉伯语标志进行 OCR*
 

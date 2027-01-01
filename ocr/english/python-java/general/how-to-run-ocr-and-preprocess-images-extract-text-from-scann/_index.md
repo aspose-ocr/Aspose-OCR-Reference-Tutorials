@@ -44,7 +44,7 @@ By the end you’ll have a self‑contained script that you can run on any image
 
 If you’re using a real OCR library like `pytesseract`, you can swap `OcrEngine` for the appropriate class—everything else stays the same.
 
-![](how-to-run-ocr-example.png "how to run OCR example showing a scanned form and extracted text")
+
 
 *Alt text: how to run OCR on a scanned document and view the extracted text.*
 

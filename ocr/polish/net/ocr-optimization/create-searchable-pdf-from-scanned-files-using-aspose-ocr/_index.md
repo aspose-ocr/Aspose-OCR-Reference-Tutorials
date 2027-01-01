@@ -220,4 +220,4 @@ Co dalej? Spróbuj eksperymentować z:
 
 Śmiało zostaw komentarz, jeśli napotkasz problem lub odkryjesz sprytną modyfikację. Szczęśliwego kodowania i ciesz się natychmiast przeszukiwalnymi PDF‑ami!
 
-![Create searchable PDF flowchart showing OCR engine → language config → PDF save options → searchable PDF output](create-searchable-pdf-flow.png)
+

@@ -70,7 +70,7 @@ url: /hi/java/advanced-ocr-techniques/gpu-accelerated-ocr-tutorial-java-guide-to
 
 **Prerequisites** – एक नया JDK (8+), डिपेंडेंसी मैनेजमेंट के लिए Maven या Gradle, और उपयुक्त ड्राइवर स्थापित वाला GPU‑सक्षम मशीन। अन्य कोई लाइब्रेरी आवश्यक नहीं है; Aspose.OCR सभी आवश्यक चीज़ें बंडल करता है।
 
-![Diagram of gpu accelerated ocr tutorial workflow](image.png "gpu accelerated ocr tutorial workflow")
+
 
 ---
 
@@ -244,6 +244,6 @@ java -cp ".:path/to/aspose-ocr.jar" GpuOcrDemo
 
 निम्नलिखित ट्यूटोरियल्स उन संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण-दर-चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच का अन्वेषण करने में मदद करेंगे।
 
-- [Aspose OCR के साथ टेक्स्ट इमेज पहचान – पूर्ण जावा OCR ट्यूटोरियल](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Aspose.OCR BufferedImage का उपयोग करके जावा में इमेज को टेक्स्ट में बदलें](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट OCR कैसे करें](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR के साथ टेक्स्ट इमेज पहचान – पूर्ण जावा OCR ट्यूटोरियल](/ocr/hi/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Aspose.OCR BufferedImage का उपयोग करके जावा में इमेज को टेक्स्ट में बदलें](/ocr/hi/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट OCR कैसे करें](/ocr/hi/java/ocr-operations/perform-ocr-language-selection/)

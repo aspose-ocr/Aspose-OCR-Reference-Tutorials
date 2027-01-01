@@ -213,4 +213,4 @@ Pronto per il passo successivo? Prova a sostituire il PNG con una ricevuta scans
 
 Buona programmazione, e che il tuo OCR sia sempre preciso! 
 
-![Esempio di estrazione testo da png](/images/extract-text-from-png.png "estrazione testo da png – demo Aspose OCR")
+

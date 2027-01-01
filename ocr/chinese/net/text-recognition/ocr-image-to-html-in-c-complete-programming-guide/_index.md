@@ -276,6 +276,6 @@ OcrToHtmlDemo/
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在此基础上进一步学习。每个资源都包含完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何使用 Aspose.OCR for .NET 提取图像文本](/ocr/english/net/text-recognition/get-recognition-result/)
-- [使用 Aspose.OCR 在 C# 中提取图像文本并选择语言](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [通过在 OCR 中准备矩形来提取图像文本](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [如何使用 Aspose.OCR for .NET 提取图像文本](/ocr/zh/net/text-recognition/get-recognition-result/)
+- [使用 Aspose.OCR 在 C# 中提取图像文本并选择语言](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [通过在 OCR 中准备矩形来提取图像文本](/ocr/zh/net/ocr-optimization/prepare-rectangles/)

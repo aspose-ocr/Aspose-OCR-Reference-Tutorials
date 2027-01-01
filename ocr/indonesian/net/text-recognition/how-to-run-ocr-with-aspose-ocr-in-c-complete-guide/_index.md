@@ -38,7 +38,7 @@ Bayangkan Anda sedang membangun aplikasi pelacakan pengeluaran dan perlu mengamb
 
 Tidak ada konfigurasi tambahan yang diperlukan; pustaka ini sudah menyertakan semua model OCR yang diperlukan.
 
-![Gambar struk untuk pemrosesan OCR – cara menjalankan OCR](receipt.png)
+
 
 > *Teks alternatif: Gambar struk untuk pemrosesan OCR – cara menjalankan OCR*
 

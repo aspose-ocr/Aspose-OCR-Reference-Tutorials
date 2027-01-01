@@ -199,7 +199,7 @@ Als je nieuwsgierig bent naar **ocr on selected area** voor complexere documente
 
 ### Visueel overzicht  
 
-![Diagram die twee ROI-polygonen op een voorbeeldafbeelding toont](roi_diagram.png){alt="voorbeeld van ROI-polygon maken dat twee geselecteerde gebieden toont"}
+
 
 ---  
 

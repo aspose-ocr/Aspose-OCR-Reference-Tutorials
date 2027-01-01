@@ -189,7 +189,7 @@ Remarquez comment la version améliorée par l’IA a corrigé les confusions de
 
 Voici un diagramme simple qui décrit le flux.
 
-![Diagramme montrant les étapes pour exécuter OCR sur PDF et améliorer la précision OCR avec un post‑processeur IA](run-ocr-on-pdf-diagram.png)
+
 
 ---
 
@@ -251,6 +251,6 @@ Si vous avez suivi le guide, vous disposez maintenant d’une base solide pour c
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités d’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment faire de l'OCR PDF en .NET avec Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [Comment faire de l'OCR PDF en .NET avec Aspose.OCR](/ocr/fr/net/text-recognition/recognize-pdf/)
 - [Comment effectuer l'OCR PDF en .NET avec Aspose.OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)
 - [Comment faire de l'OCR PDF en .NET avec Aspose.OCR](/ocr/korean/net/text-recognition/recognize-pdf/)

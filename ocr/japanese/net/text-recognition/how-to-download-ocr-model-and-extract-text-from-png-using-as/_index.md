@@ -225,6 +225,6 @@ dotnet run
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自の実装アプローチを探求したりするのに役立ちます。
 
-- [C# で画像からテキストを抽出 – Aspose を使用したオフライン OCR（ステップバイステップガイド）](/ocr/english/net/text-recognition/extract-text-from-image-in-c-offline-ocr-with-aspose-step-by/)
-- [Aspose.OCR を使用した言語選択付き C# 画像テキスト抽出](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [.NET 用 Aspose.OCR で画像からテキストを抽出する方法](/ocr/english/net/text-recognition/get-recognition-result/)
+- [C# で画像からテキストを抽出 – Aspose を使用したオフライン OCR（ステップバイステップガイド）](/ocr/ja/net/text-recognition/extract-text-from-image-in-c-offline-ocr-with-aspose-step-by/)
+- [Aspose.OCR を使用した言語選択付き C# 画像テキスト抽出](/ocr/ja/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [.NET 用 Aspose.OCR で画像からテキストを抽出する方法](/ocr/ja/net/text-recognition/get-recognition-result/)

@@ -204,7 +204,7 @@ Provalo con le tue immagini, regola il DPI e sperimenta con l'elaborazione batch
 
 ---
 
-![Screenshot che mostra l'output OCR arabo nella console](/images/ocr-arabic-output.png "esempio di how to OCR Arabic")
+
 
 *Testo alternativo immagine: esempio di output console OCR arabo*
 

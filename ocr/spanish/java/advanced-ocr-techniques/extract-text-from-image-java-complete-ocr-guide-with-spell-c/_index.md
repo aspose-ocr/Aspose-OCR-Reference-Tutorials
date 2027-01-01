@@ -105,7 +105,7 @@ Antes de comenzar, asegúrate de tener:
 
 Eso es todo. Sin frameworks extra, sin dependencias nativas pesadas.
 
-![Ejemplo de extracción de texto de una imagen Java](extract-text-from-image-java.png "ejemplo de extracción de texto de una imagen java")
+
 
 Ver la imagen de ejemplo: [Ejemplo de extracción de texto de una imagen Java](extract-text-from-image-java.png "ejemplo de extracción de texto de una imagen java")
 

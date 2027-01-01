@@ -225,4 +225,4 @@ Qual o próximo passo? Experimente integrar essa verificação em um pipeline OC
 
 Se encontrou algum obstáculo, deixe um comentário abaixo. Boa codificação, e que seus processos OCR permaneçam totalmente licenciados! 
 
-![check license flag screenshot](/images/check-license-flag.png "check license flag in Aspose OCR console output")
+

@@ -252,7 +252,7 @@ Sie haben jetzt eine vollständige End‑zu‑End‑Lösung für **Notizen in Te
 
 Fühlen Sie sich frei, das Beispiel anzupassen, eigene Wörterbücher hinzuzufügen und Ihre Erfahrungen in den Kommentaren zu teilen. Viel Spaß beim Programmieren!
 
-![Screenshot, der korrigierte OCR‑Ausgabe für handgeschriebene Notizen zeigt](/images/ocr_handwritten_notes_result.png "ocr handgeschriebene notizen ausgabe")
+
 
 ---
 

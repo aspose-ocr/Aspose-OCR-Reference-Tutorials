@@ -78,7 +78,7 @@ In questo tutorial percorreremo un esempio pratico che mostra **come preprocessa
 
 Di seguito scomponiamo ogni passaggio, spieghiamo **perché** è importante e mostriamo il codice esatto di cui hai bisogno.
 
-![come preprocessare le immagini per OCR esempio](image.png "come preprocessare le immagini per OCR esempio")
+
 
 ## Step 1: Creare un’Istanza del Motore OCR
 
@@ -220,6 +220,6 @@ Buona programmazione, e che il tuo OCR sia sempre preciso!
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Estrarre testo da immagine C# con selezione della lingua usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Come Impostare il Valore di Soglia nel Riconoscimento Immagine OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [Come Eseguire OCR su Immagine – Eseguire OCR su Immagine nel Riconoscimento Immagine OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Estrarre testo da immagine C# con selezione della lingua usando Aspose.OCR](/ocr/it/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Come Impostare il Valore di Soglia nel Riconoscimento Immagine OCR](/ocr/it/net/ocr-settings/set-threshold-value/)
+- [Come Eseguire OCR su Immagine – Eseguire OCR su Immagine nel Riconoscimento Immagine OCR](/ocr/it/net/image-and-drawing-recognition/perform-ocr-on-image/)

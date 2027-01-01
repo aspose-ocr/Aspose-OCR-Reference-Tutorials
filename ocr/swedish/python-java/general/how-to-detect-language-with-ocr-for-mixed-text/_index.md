@@ -104,7 +104,7 @@ Om bilden innehåller franska avsnitt kommer du att se `FRENCH` som det upptäck
 
 ## Bildexempel (Alt‑text för SEO)
 
-![hur man upptäcker språk i blandad språk OCR bild](mixed_lang_invoice.png)
+
 
 *Skärmbilden ovan visar en exempel‑faktura som innehåller både engelska och franska texter, vilket illustrerar hur OCR‑motorn kan **upptäcka språk** och extrahera innehållet i ett steg.*
 

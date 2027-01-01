@@ -38,7 +38,7 @@ No extra native libraries, no cloud keys—just pure Java.
 
 ---
 
-![จดจำข้อความจากรูปภาพโดยใช้ Aspose OCR](image.png)
+
 
 *ข้อความแทน: recognize text from image using Aspose OCR*
 

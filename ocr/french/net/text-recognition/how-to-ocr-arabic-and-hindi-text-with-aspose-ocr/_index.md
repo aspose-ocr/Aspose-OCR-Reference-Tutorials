@@ -34,7 +34,7 @@ Dans ce tutoriel, nous parcourrons un exemple complet et exécutable en C# qui v
 
 ---
 
-![exemple d'ocr arabe](/images/arabic-ocr-sample.png "ocr arabe – exemple de signe arabe")
+
 
 *Texte alternatif de l'image :* **ocr arabe – exemple de signe arabe**  
 

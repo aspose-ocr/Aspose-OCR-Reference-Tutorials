@@ -186,7 +186,7 @@ Có. `RecognitionResult` chứa `getConfidence()` trả về một float từ 0 
 
 ## Tổng quan trực quan
 
-![Run OCR on image example diagram](ocr_flow.png "Run OCR on image example diagram")
+
 
 Sơ đồ trên minh họa luồng: **run OCR on image → cấu hình ngôn ngữ → auto detect language OCR (tùy chọn) → trích xuất văn bản từ PNG**.
 

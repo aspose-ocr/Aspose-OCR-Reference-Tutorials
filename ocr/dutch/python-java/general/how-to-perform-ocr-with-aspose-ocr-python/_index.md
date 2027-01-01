@@ -261,5 +261,5 @@ Het uitvoeren hiervan geeft je dezelfde beknopte output als eerder,
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Aspose OCR te gebruiken voor JSON‑resultaat bij beeldherkenning](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Hoe afbeeldingstekst‑extractie uit stream uit te voeren met Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Hoe Aspose OCR te gebruiken voor JSON‑resultaat bij beeldherkenning](/ocr/nl/net/text-recognition/get-result-as-json/)
+- [Hoe afbeeldingstekst‑extractie uit stream uit te voeren met Aspose OCR](/ocr/nl/net/image-and-drawing-recognition/recognize-image-from-stream/)

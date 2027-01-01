@@ -77,7 +77,7 @@ In diesem Tutorial führen wir Sie durch ein vollständig funktionierendes C#‑
 
 > **Voraussetzungen** – Sie benötigen .NET 6+ (oder .NET Framework 4.7.2+), Visual Studio 2022 (oder eine IDE Ihrer Wahl) und eine gültige Aspose.OCR‑NuGet‑Lizenz. Nach dem einmaligen Herunterladen der Sprachpakete ist keine Internetverbindung mehr nötig.
 
-![ocr chinese simplified example](ocr-chinese-simplified.png "ocr chinese simplified Offline‑Demo")
+
 
 ## Schritt 1: Aspose.OCR installieren und Sprachpakete herunterladen
 
@@ -274,6 +274,6 @@ Weitere Fragen zu OCR, Sprachpaketen oder Performance‑Optimierung? Hinterlasse
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren Projekten erkunden können.
 
-- [Wie man Bildtext mit Sprache mithilfe von Aspose.OCR OCR‑t](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Text aus Bild mit Aspose OCR für mehrere Sprachen erkennen](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Text aus Bild mit Aspose OCR – Vollständiges Java OCR‑Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Wie man Bildtext mit Sprache mithilfe von Aspose.OCR OCR‑t](/ocr/de/java/ocr-operations/perform-ocr-language-selection/)
+- [Text aus Bild mit Aspose OCR für mehrere Sprachen erkennen](/ocr/de/net/ocr-settings/working-with-different-languages/)
+- [Text aus Bild mit Aspose OCR – Vollständiges Java OCR‑Tutorial](/ocr/de/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

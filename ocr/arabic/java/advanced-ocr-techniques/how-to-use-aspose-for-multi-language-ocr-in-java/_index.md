@@ -268,7 +268,7 @@ public class MultiLangOcrDemo {
 
 ---
 
-![how to use aspose OCR screenshot](/images/aspose-ocr-demo.png){alt="مثال على كيفية استخدام Aspose OCR يظهر كود جافا"}
+
 
 [لقطة شاشة لاستخدام Aspose OCR](/images/aspose-ocr-demo.png)
 

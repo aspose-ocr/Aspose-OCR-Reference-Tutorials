@@ -227,4 +227,4 @@ Provalo – cambia il percorso dell'immagine, imposta la lingua su Urdu, o colle
 
 Sentiti libero di lasciare un commento se incontri problemi, o di condividere come hai adattato questo modello ai tuoi progetti. Buon coding!  
 
-![esempio di come eseguire OCR](images/ocr_flow.png "esempio di come eseguire OCR")
+

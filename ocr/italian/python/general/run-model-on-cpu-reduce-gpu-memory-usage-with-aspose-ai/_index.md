@@ -59,7 +59,7 @@ Copriremo tutto, dalla prima riga di codice alla convalida che il modello stia e
 
 Se ti manca qualcuno di questi, procedi prima all'installazione dell'SDK; il resto del tutorial presuppone che l'importazione funzioni.
 
-![Diagram illustrating how to run model on cpu instead of gpu](run-model-on-cpu-diagram.png)
+
 
 ## Passo 1: Collegare il Post‑Processor di Controllo Ortografico (Nessuna Impostazione Personalizzata Necessaria)
 
@@ -200,6 +200,6 @@ Hai domande su un'architettura di modello specifica o hai bisogno di aiuto per r
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Aspose OCR Tutorial – Riconoscimento Ottico dei Caratteri](/ocr/english/)
-- [Estrai Testo da Immagine con Aspose OCR – Guida Passo‑Passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Come Eseguire OCR su Testo di Immagine con Lingua Usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR Tutorial – Riconoscimento Ottico dei Caratteri](/ocr/it/)
+- [Estrai Testo da Immagine con Aspose OCR – Guida Passo‑Passo](/ocr/it/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Come Eseguire OCR su Testo di Immagine con Lingua Usando Aspose.OCR](/ocr/it/java/ocr-operations/perform-ocr-language-selection/)

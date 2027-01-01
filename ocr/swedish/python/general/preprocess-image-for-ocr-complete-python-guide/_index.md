@@ -180,7 +180,7 @@ Ett utdrag av JSON‑filen kan se ut så här:
 
 Nedan är en före‑och‑efter‑snapshot av förbehandlingspipeline:n. Lägg märke till hur kontrasten ökar och bruset försvinner.
 
-![Förbehandla bild för OCR – original vs rengjord](/images/ocr_preprocess_example.png){: .align-center alt="exempel på förbehandling av bild för OCR"}
+
 
 *Om du är nyfiken:* Byt ut `ocrutil.preprocess` mot din egen OpenCV‑rutin så följer du fortfarande samma **preprocess image for OCR**‑filosofi—tröskel, filtrera, sedan mata in.
 
@@ -212,6 +212,6 @@ Lycka till med kodandet, och må dina OCR‑resultat alltid vara skarpa!
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Extrahera text från bild med Aspose OCR – steg‑för‑steg‑guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Extrahera text från bild – OCR‑optimering med Aspose.OCR för .NET](/ocr/english/net/ocr-optimization/)
-- [Hur man ställer in tröskelvärde i OCR‑bildigenkänning](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Extrahera text från bild med Aspose OCR – steg‑för‑steg‑guide](/ocr/sv/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Extrahera text från bild – OCR‑optimering med Aspose.OCR för .NET](/ocr/sv/net/ocr-optimization/)
+- [Hur man ställer in tröskelvärde i OCR‑bildigenkänning](/ocr/sv/net/ocr-settings/set-threshold-value/)

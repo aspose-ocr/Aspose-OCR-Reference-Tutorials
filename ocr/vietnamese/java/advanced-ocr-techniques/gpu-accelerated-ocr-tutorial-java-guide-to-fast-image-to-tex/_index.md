@@ -71,7 +71,7 @@ Trong hướng dẫn này, chúng ta sẽ đi thẳng vào vấn đề: bạn s�
 
 **Yêu cầu trước** – JDK mới (8+), Maven hoặc Gradle để quản lý phụ thuộc, và một máy có GPU cùng driver phù hợp đã được cài đặt. Không cần thư viện nào khác; Aspose.OCR đã bao gồm mọi thứ bạn cần.
 
-![Sơ đồ quy trình hướng dẫn OCR tăng tốc GPU](image.png "gpu accelerated ocr tutorial workflow")
+
 
 ---
 
@@ -249,6 +249,6 @@ Nếu gặp khó khăn, hãy để lại bình luận bên dưới hoặc tham k
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, giúp bạn mở rộng các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã nguồn hoàn chỉnh cùng giải thích chi tiết từng bước, giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/vi/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/vi/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/vi/java/ocr-operations/perform-ocr-language-selection/)

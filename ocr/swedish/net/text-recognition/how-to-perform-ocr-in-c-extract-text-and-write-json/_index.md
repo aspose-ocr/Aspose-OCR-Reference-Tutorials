@@ -37,7 +37,7 @@ Vi använder Aspose.OCR‑biblioteket eftersom det levererar per‑symbol‑för
 
 Det är allt. Om du har dessa delar är du redo att köra.
 
-![Exempel på hur man utför OCR](ocr-example.png "Hur man utför OCR i C#")
+
 
 *Bildtext: illustration som visar hur man utför OCR med en C#‑konsolapp som bearbetar en PNG.*
 

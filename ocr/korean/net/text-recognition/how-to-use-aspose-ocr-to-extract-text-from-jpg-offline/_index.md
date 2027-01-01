@@ -230,6 +230,6 @@ else
 
 ## 다음에 배울 내용은?
 
-- [스트림에서 이미지 인식하기 위해 Aspose 사용 방법](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [이미지 인식에서 JSON 결과를 얻기 위해 Aspose OCR 사용 방법](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Aspose.OCR을 사용한 언어 선택으로 이미지 텍스트 추출 C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [스트림에서 이미지 인식하기 위해 Aspose 사용 방법](/ocr/ko/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [이미지 인식에서 JSON 결과를 얻기 위해 Aspose OCR 사용 방법](/ocr/ko/net/text-recognition/get-result-as-json/)
+- [Aspose.OCR을 사용한 언어 선택으로 이미지 텍스트 추출 C#](/ocr/ko/net/ocr-configuration/ocr-operation-with-language-selection/)

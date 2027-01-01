@@ -128,7 +128,7 @@ Aspose OCR एक हल्के कोर के साथ आता है;
 
 यही पूरी पाइपलाइन है—**इमेज से टेक्स्ट निकालें**, **इमेज को टेक्स्ट में बदलें**, **रसीद इमेज पढ़ें**, **रूसी टेक्स्ट को पहचानें**, और **फ़ाइल से टेक्स्ट पहचानें**—सब एक साफ़ कंसोल ऐप में बंडल किया गया है।
 
-![extract text from image example](/images/ocr-receipt-example.png "Example of extracting text from image using Aspose OCR")
+
 
 ---
 

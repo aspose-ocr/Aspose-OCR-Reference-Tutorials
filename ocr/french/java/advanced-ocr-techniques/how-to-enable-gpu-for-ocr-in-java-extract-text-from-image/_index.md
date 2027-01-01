@@ -260,7 +260,7 @@ Prêt pour l'étape suivante ? Essayez d'alimenter la sortie OCR dans un pipel
 
 ---
 
-![Diagramme montrant comment activer le GPU dans le code Aspose OCR Java – comment activer le GPU](gpu-ocr-diagram.png)
+
 
 [Diagramme montrant comment activer le GPU dans le code Aspose OCR Java – comment activer le GPU](gpu-ocr-diagram.png)
 

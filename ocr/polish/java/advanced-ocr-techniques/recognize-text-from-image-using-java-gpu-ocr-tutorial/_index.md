@@ -263,6 +263,6 @@ A: Aspose OCR zgłasza ponad 95 % dokładności przy czystych skanach 300 DP
 
 ## Co powinieneś nauczyć się dalej?
 
-- [Wyodrębnianie tekstu z obrazów – podstawy OCR z Aspose.OCR dla Java](/ocr/english/java/ocr-basics/)
-- [Wyodrębnianie tekstu z obrazu Java z trybem wykrywania obszarów Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Jak wykonać OCR tekstu obrazu z językiem przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Wyodrębnianie tekstu z obrazów – podstawy OCR z Aspose.OCR dla Java](/ocr/pl/java/ocr-basics/)
+- [Wyodrębnianie tekstu z obrazu Java z trybem wykrywania obszarów Aspose.OCR](/ocr/pl/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Jak wykonać OCR tekstu obrazu z językiem przy użyciu Aspose.OCR](/ocr/pl/java/ocr-operations/perform-ocr-language-selection/)

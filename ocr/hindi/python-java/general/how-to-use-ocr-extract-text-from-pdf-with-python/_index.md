@@ -217,6 +217,6 @@ python ocr_pdf.py YOUR_DIRECTORY/contract.pdf -o YOUR_DIRECTORY/contract_searcha
 
 हैप्पी कोडिंग, और आपके PDFs हमेशा सर्चेबल रहें! 
 
-![how to use OCR example](/images/ocr_workflow.png "how to use OCR")
+
 
 ---

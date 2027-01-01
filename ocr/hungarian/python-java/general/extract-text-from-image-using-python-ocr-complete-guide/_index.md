@@ -202,6 +202,6 @@ Ha bármilyen furcsaságot tapasztalsz, nézd át újra a „Gyakori buktatók�
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében a saját projektjeidben.
 
-- [Kép konvertálása szöveggé – OCR végrehajtása URL‑ről származó képen](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Kép szövegének kinyerése – OCR optimalizálás Aspose.OCR‑rel .NET‑hez](/ocr/english/net/ocr-optimization/)
-- [szöveg felismerése képen több nyelven az Aspose OCR‑rel](/ocr/english/net/ocr-settings/working-with-different-languages/)
+- [Kép konvertálása szöveggé – OCR végrehajtása URL‑ről származó képen](/ocr/hu/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Kép szövegének kinyerése – OCR optimalizálás Aspose.OCR‑rel .NET‑hez](/ocr/hu/net/ocr-optimization/)
+- [szöveg felismerése képen több nyelven az Aspose OCR‑rel](/ocr/hu/net/ocr-settings/working-with-different-languages/)

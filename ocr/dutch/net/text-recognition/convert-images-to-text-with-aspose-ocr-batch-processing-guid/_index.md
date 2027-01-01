@@ -196,6 +196,6 @@ Heb je vragen over schaalbaarheid, licenties of het verwerken van PDF’s? Laat 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe afbeeldingen batch‑OCR’en met een lijst in Aspose.OCR voor .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Tekst extraheren uit afbeeldingen met OCR‑bewerking op mappen](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Afbeeldingstekst extraheren C# met taalkeuze met Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Hoe afbeeldingen batch‑OCR’en met een lijst in Aspose.OCR voor .NET](/ocr/nl/net/ocr-configuration/ocr-operation-with-list/)
+- [Tekst extraheren uit afbeeldingen met OCR‑bewerking op mappen](/ocr/nl/net/ocr-configuration/ocr-operation-with-folder/)
+- [Afbeeldingstekst extraheren C# met taalkeuze met Aspose.OCR](/ocr/nl/net/ocr-configuration/ocr-operation-with-language-selection/)

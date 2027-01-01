@@ -139,7 +139,7 @@ Pokud výsledek obsahuje cizí symboly, zkontrolujte, že jste povolili správn�
 
 Pokud dáváte přednost rychlému diagramu toku, podívejte se na obrázek níže.
 
-![Diagram toku pro zlepšení přesnosti OCR](/images/ocr-accuracy-flow.png "Diagram ukazující kroky ke zlepšení přesnosti OCR")
+
 
 ## Pokročilé tipy pro další **zlepšení přesnosti OCR**
 

@@ -226,12 +226,12 @@ class Program
 
 ---
 
-![recognize handwritten text example](/images/recognize-handwritten-text.png "Screenshot showing OCR engine recognizing handwritten text")
+
 
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全動作コード例が含まれており、API の追加機能習得や代替実装アプローチの探索に役立ちます。
 
-- [画像からテキストを抽出 – Aspose.OCR で行を認識](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-- [Aspose.OCR を使った言語選択付き画像テキスト抽出](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [OCR で矩形領域を準備して画像テキストを抽出する方法](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [画像からテキストを抽出 – Aspose.OCR で行を認識](/ocr/ja/net/image-and-drawing-recognition/recognize-line/)
+- [Aspose.OCR を使った言語選択付き画像テキスト抽出](/ocr/ja/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [OCR で矩形領域を準備して画像テキストを抽出する方法](/ocr/ja/net/ocr-optimization/prepare-rectangles/)

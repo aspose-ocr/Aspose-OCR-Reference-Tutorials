@@ -71,7 +71,7 @@ In this guide we’ll cut straight to the chase: you’ll learn how to **recogni
 
 **Προαπαιτούμενα** – ένα πρόσφατο JDK (8+), Maven ή Gradle για διαχείριση εξαρτήσεων, και ένα μηχάνημα με δυνατότητα GPU με εγκατεστημένους τους κατάλληλους οδηγούς. Δεν απαιτούνται άλλες βιβλιοθήκες· το Aspose.OCR περιλαμβάνει όλα όσα χρειάζεστε.
 
-![Diagram of gpu accelerated ocr tutorial workflow](image.png "gpu accelerated ocr tutorial workflow")
+
 
 ---
 
@@ -235,6 +235,6 @@ If you hit a snag, drop a comment below or check the Aspose.OCR Java documentati
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [αναγνώριση κειμένου εικόνας με Aspose OCR – Πλήρης Οδηγός Java OCR](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Μετατροπή Εικόνας σε Κείμενο σε Java χρησιμοποιώντας Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [Πώς να κάνετε OCR Κειμένου Εικόνας με Γλώσσα Χρησιμοποιώντας Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [αναγνώριση κειμένου εικόνας με Aspose OCR – Πλήρης Οδηγός Java OCR](/ocr/el/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Μετατροπή Εικόνας σε Κείμενο σε Java χρησιμοποιώντας Aspose.OCR BufferedImage](/ocr/el/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Πώς να κάνετε OCR Κειμένου Εικόνας με Γλώσσα Χρησιμοποιώντας Aspose.OCR](/ocr/el/java/ocr-operations/perform-ocr-language-selection/)

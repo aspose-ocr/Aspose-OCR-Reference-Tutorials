@@ -37,7 +37,7 @@ In questo tutorial passeremo in rassegna un esempio autonomo che ti mostra **com
 
 Se ti suona familiare, ottimo – immergiamoci.
 
-![esempio di come eseguire OCR](image.png){alt="come eseguire OCR"}
+
 
 ## Come eseguire OCR con Aspose.OCR in C#
 

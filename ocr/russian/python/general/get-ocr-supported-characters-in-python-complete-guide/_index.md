@@ -275,6 +275,6 @@ A: aocr включает перечисление `ARABIC`. Список сим�
 
 ## Что изучать дальше?
 
-- [Указать разрешённые символы OCR – используя Aspose.OCR для .NET](/ocr/english/net/ocr-settings/specify-allowed-characters/)
-- [Как выполнять OCR текста изображения с указанием языка, используя Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Постобработка OCR – Получить варианты символов](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
+- [Указать разрешённые символы OCR – используя Aspose.OCR для .NET](/ocr/ru/net/ocr-settings/specify-allowed-characters/)
+- [Как выполнять OCR текста изображения с указанием языка, используя Aspose.OCR](/ocr/ru/java/ocr-operations/perform-ocr-language-selection/)
+- [Постобработка OCR – Получить варианты символов](/ocr/ru/net/text-recognition/get-choices-for-recognized-characters/)

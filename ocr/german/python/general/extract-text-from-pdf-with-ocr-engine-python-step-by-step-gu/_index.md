@@ -40,7 +40,7 @@ Am Ende dieses Tutorials besitzen Sie ein Skript, das zuverlässig **Text aus PD
 
 ---
 
-![Diagram showing the OCR engine processing a PDF and outputting structured text.](images/ocr_flow.png "extract text from pdf diagram")
+
 
 *Bildbeschreibung: Diagramm zur Extraktion von Text aus PDF, das die OCR‑Verarbeitungsschritte veranschaulicht.*
 

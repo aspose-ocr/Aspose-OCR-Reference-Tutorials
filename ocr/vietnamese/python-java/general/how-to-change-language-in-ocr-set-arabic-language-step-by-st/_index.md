@@ -272,6 +272,6 @@ Bước tiếp theo? Hãy thử thêm hỗ trợ cho nhiều ngôn ngữ hơn, t
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách OCR Văn bản Hình ảnh với Ngôn ngữ Sử dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ sử dụng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Cách Trích xuất OCR – Cấu hình OCR](/ocr/english/net/ocr-configuration/)
+- [Cách OCR Văn bản Hình ảnh với Ngôn ngữ Sử dụng Aspose.OCR](/ocr/vi/java/ocr-operations/perform-ocr-language-selection/)
+- [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ sử dụng Aspose.OCR](/ocr/vi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Cách Trích xuất OCR – Cấu hình OCR](/ocr/vi/net/ocr-configuration/)

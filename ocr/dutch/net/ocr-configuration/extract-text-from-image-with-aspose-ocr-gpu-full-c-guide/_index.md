@@ -43,7 +43,7 @@ We lopen stap voor stap door een compleet, kant‑klaar C#‑voorbeeld, leggen u
 
 ---
 
-![Diagram dat de stroom van het extraheren van tekst uit een afbeelding met de Aspose OCR GPU‑engine toont](extract-text-from-image-aspose-ocr-gpu.png "tekst uit afbeelding extraheren met Aspose OCR GPU")
+
 
 ## Stap 1: De Aspose OCR‑engine initialiseren voor GPU‑verwerking
 

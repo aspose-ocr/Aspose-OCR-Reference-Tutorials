@@ -279,7 +279,7 @@ Känn dig fri att experimentera, bryta saker och sedan fixa dem—så blir du en
 
 ---
 
-![hur man använder aspose OCR skärmbild](/images/aspose-ocr-demo.png){alt="hur man använder aspose OCR exempel som visar Java‑kod"}
+
 
 [hur man använder aspose OCR skärmbild](/images/aspose-ocr-demo.png)
 

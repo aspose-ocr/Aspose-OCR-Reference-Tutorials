@@ -271,6 +271,6 @@ Hãy thử, điều chỉnh các cài đặt, và để engine OCR thực hiện
 
 Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn thành thạo các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách OCR Văn Bản Hình Ảnh với Ngôn Ngữ Sử Dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Cách trích xuất văn bản từ hình ảnh qua URL sử dụng Aspose.OCR cho Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [nhận dạng văn bản hình ảnh với Aspose OCR – Tutorial OCR Java Đầy Đủ](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Cách OCR Văn Bản Hình Ảnh với Ngôn Ngữ Sử Dụng Aspose.OCR](/ocr/vi/java/ocr-operations/perform-ocr-language-selection/)
+- [Cách trích xuất văn bản từ hình ảnh qua URL sử dụng Aspose.OCR cho Java](/ocr/vi/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [nhận dạng văn bản hình ảnh với Aspose OCR – Tutorial OCR Java Đầy Đủ](/ocr/vi/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

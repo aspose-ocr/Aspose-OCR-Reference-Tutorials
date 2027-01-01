@@ -192,4 +192,4 @@ Siap untuk langkah selanjutnya? Coba ganti persegi ROI untuk memfokuskan pada ba
 
 Ada pertanyaan lebih lanjut tentang OCR, preprocessing gambar, atau integrasi Java? Tinggalkan komentar, dan selamat coding! 
 
-![How to use OCR example](/images/ocr-demo.png "how to use OCR – Java example showing preprocessing and result")
+

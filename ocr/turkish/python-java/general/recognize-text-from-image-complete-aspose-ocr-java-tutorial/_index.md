@@ -40,7 +40,7 @@ Ek native kütüphane yok, bulut anahtarı yok—sadece saf Java.
 
 ---
 
-![recognize text from image using Aspose OCR](image.png)
+
 
 *Alt metin: Aspose OCR kullanarak görselden metin tanıma*
 

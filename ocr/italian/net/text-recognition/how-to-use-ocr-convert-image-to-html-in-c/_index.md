@@ -40,7 +40,7 @@ Se sei curioso di **estrarre testo da immagine** per altri formati in seguito, l
 
 ---
 
-![Diagramma che illustra come usare l'OCR per convertire un'immagine in HTML](/images/ocr-process.png){alt="Diagramma che illustra come usare l'OCR per convertire un'immagine in HTML"}
+
 
 ## Passo 1: Configurare il progetto e aggiungere la libreria OCR
 

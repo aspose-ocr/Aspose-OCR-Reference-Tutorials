@@ -76,7 +76,7 @@ Non è necessaria alcuna esperienza pregressa con l'OCR; basta un'installazione 
 
 ---
 
-![Diagramma che mostra il flusso di estrazione del testo da immagine usando Python OCR](extract-text-from-image-python-ocr.png){alt="Diagramma che mostra il flusso di estrazione del testo da immagine usando Python OCR"}
+
 
 ## Estrai Testo da Immagine – OCR Python Passo‑per‑Passo
 
@@ -250,6 +250,6 @@ Hai domande o hai incontrato un problema? Lascia un commento qui sotto, e buon c
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑per‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Estrai Testo da Immagine con Aspose OCR – Guida Passo‑per‑Passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Estrai Testo da Immagine – Ottimizzazione OCR con Aspose.OCR per .NET](/ocr/english/net/ocr-optimization/)
-- [Come estrarre una tabella da immagine usando Aspose.OCR per .NET](/ocr/english/net/text-recognition/recognize-table/)
+- [Estrai Testo da Immagine con Aspose OCR – Guida Passo‑per‑Passo](/ocr/it/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Estrai Testo da Immagine – Ottimizzazione OCR con Aspose.OCR per .NET](/ocr/it/net/ocr-optimization/)
+- [Come estrarre una tabella da immagine usando Aspose.OCR per .NET](/ocr/it/net/text-recognition/recognize-table/)

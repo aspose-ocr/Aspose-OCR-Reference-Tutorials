@@ -144,7 +144,7 @@ Se a saída parecer confusa, verifique novamente se seu dicionário personalizad
 
 ## Visão Geral Visual
 
-![diagrama de como executar OCR](ocr-workflow.png){alt="diagrama de como executar OCR"}
+
 
 O diagrama acima ilustra o fluxo desde o carregamento de uma imagem até a obtenção de texto limpo, destacando onde você pode inserir dicionários personalizados e conjuntos de caracteres.
 

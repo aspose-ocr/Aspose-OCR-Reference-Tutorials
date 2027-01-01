@@ -219,7 +219,7 @@ Je zou de **gecorrigeerde tekst** moeten zien afgedrukt, wat bevestigt dat je su
 
 ## Visuele samenvatting
 
-![Perform OCR on image example](/images/ocr-example.png){alt="OCR op afbeelding uitvoeren – vóór en na spellingscorrectie"}
+
 
 De screenshot toont een ruisige PNG aan de linkerkant en de schone, spell‑correctie‑output aan de rechterkant.
 

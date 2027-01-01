@@ -278,6 +278,6 @@ C# 환경에서 **Aspose OCR 버전**을 가져오는 방법—**Aspose OCR 라�
 
 다음 튜토리얼들은 이 가이드에서 배운 기술을 확장하는 내용으로, 완전한 코드 예제와 단계별 설명을 제공하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [Aspose.OCR for .NET에서 OCR 결과 가져오기](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Aspose.OCR을 사용한 언어 선택 이미지 텍스트 추출 C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose.OCR for .NET에서 List를 이용한 이미지 배치 OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
+- [Aspose.OCR for .NET에서 OCR 결과 가져오기](/ocr/ko/net/text-recognition/get-recognition-result/)
+- [Aspose.OCR을 사용한 언어 선택 이미지 텍스트 추출 C#](/ocr/ko/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose.OCR for .NET에서 List를 이용한 이미지 배치 OCR](/ocr/ko/net/ocr-configuration/ocr-operation-with-list/)

@@ -199,7 +199,7 @@ Salva questo file come `BatchExample.cs`, esegui `dotnet run` e osserva la conso
 
 ## Riepilogo visivo
 
-![extract text images example](images/ocr-batch.png){alt="extract text images example"}
+
 
 Il diagramma mostra il flusso: **File PNG → Collezione ImageStream → OcrEngine (max parallelism) → Risultati OCR → Console / archiviazione a valle**.
 

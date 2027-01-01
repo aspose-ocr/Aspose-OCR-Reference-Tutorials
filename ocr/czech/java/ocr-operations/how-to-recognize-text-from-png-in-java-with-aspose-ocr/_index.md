@@ -186,6 +186,6 @@ Tyto rozšíření staví na stejných základních konceptech, které jsou v to
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Příklad Java OCR – Načíst obrázek a rozpoznat text s Aspose](/ocr/english/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/)
-- [Dávkové OCR obrázků v Javě – Rychle extrahovat text z PNG souborů](/ocr/english/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-- [Extrahovat text z obrázku v Javě pomocí Aspose OCR – průvodce](/ocr/english/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)
+- [Příklad Java OCR – Načíst obrázek a rozpoznat text s Aspose](/ocr/cs/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/)
+- [Dávkové OCR obrázků v Javě – Rychle extrahovat text z PNG souborů](/ocr/cs/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
+- [Extrahovat text z obrázku v Javě pomocí Aspose OCR – průvodce](/ocr/cs/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)

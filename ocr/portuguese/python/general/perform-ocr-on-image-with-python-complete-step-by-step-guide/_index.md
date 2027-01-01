@@ -203,7 +203,7 @@ Se a imagem estiver nítida e a fonte corresponder ao modelo OCR, você obterá 
 | Wrong orientation | Image rotated 90° | Set `ocr_engine.auto_rotate = True` |
 | Slow performance | Large image ( >5 MP ) | Resize with `aocr.Image.resize(width=1024)` before recognition |
 
-![exemplo de perform OCR on image](ocr_example.png "exemplo de perform OCR on image")
+
 
 *Texto alternativo: “exemplo de perform OCR on image mostrando código Python extraindo texto cirílico de um escaneamento de passaporte.”*
 
@@ -226,6 +226,6 @@ Feliz codificação, e que suas imagens estejam sempre legíveis!
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Extrair Texto de Imagem com Aspose OCR – Guia Passo a Passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Converter Imagem em Texto – Perform OCR on Image a partir de URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Extrair texto de imagem C# com seleção de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extrair Texto de Imagem com Aspose OCR – Guia Passo a Passo](/ocr/pt/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Converter Imagem em Texto – Perform OCR on Image a partir de URL](/ocr/pt/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Extrair texto de imagem C# com seleção de idioma usando Aspose.OCR](/ocr/pt/net/ocr-configuration/ocr-operation-with-language-selection/)

@@ -242,4 +242,4 @@ Als je deze gids nuttig vond, geef hem een ster, deel hem met een collega, of du
 
 ---  
 
-![how to recognize hindi example](images/hindi_ocr_demo.png)
+

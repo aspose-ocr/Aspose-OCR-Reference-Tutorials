@@ -37,7 +37,7 @@ V tomto průvodci vám ukážeme, jak **recognize text from jpg** soubory, přev
 
 A to je vše. Žádné těžké závislosti, žádné externí služby a rozhodně žádné tajemné konfigurační soubory.
 
-![c# OCR tutorial diagram](ocr-diagram.png "c# OCR tutorial diagram")
+
 
 ## Krok 1: Instalace OCR balíčku
 

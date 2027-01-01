@@ -147,7 +147,7 @@ public class ThaiOcrDemo {
 }
 ```
 
-![run OCR on image example](image.png "run OCR on image example – Java code extracting Thai text from PNG")
+
 
 ## Adım 5: Yaygın Varyasyonlar ve Kenar Durumları
 

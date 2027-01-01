@@ -106,7 +106,7 @@ Total: $1,234.56
 
 O conteúdo exato dependerá da imagem que você usar, mas você deverá ver um bloco de texto bem formatado em vez de caracteres incompreensíveis.
 
-![Diagrama mostrando o pipeline de OCR – executar OCR em imagem, pré‑processar, carregar, reconhecer](/images/ocr-pipeline.png "diagrama do pipeline de executar OCR em imagem")
+
 
 ### Por Que Cada Etapa É Importante
 

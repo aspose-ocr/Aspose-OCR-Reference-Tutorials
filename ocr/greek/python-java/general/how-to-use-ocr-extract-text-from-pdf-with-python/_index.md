@@ -220,6 +220,6 @@ python ocr_pdf.py YOUR_DIRECTORY/contract.pdf -o YOUR_DIRECTORY/contract_searcha
 
 Καλή προγραμματιστική δουλειά, και ας είναι πάντα τα PDFs σας αναζητήσιμα! 
 
-![παράδειγμα χρήσης OCR](/images/ocr_workflow.png "χρήση OCR")
+
 
 ---

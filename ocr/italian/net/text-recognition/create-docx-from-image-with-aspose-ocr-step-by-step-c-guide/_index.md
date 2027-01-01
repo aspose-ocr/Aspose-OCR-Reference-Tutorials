@@ -204,7 +204,7 @@ Ognuno di questi si basa sugli stessi concetti fondamentali trattati, così non 
 
 Di seguito è riportato un semplice diagramma del flusso di dati.
 
-![Diagram showing image input → Aspose OCR engine → DOCX output (create docx from image)](ocr-flow.png "OCR flow – create docx from image")  
+  
 
 ---  
 

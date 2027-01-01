@@ -28,7 +28,7 @@ url: /ja/net/text-recognition/how-to-ocr-arabic-and-hindi-text-with-aspose-ocr/
 
 > **Pro tip:** Aspose OCR をまだ使用したことがない場合は、まず NuGet パッケージ `Aspose.OCR` をインストールしてください。Visual Studio でワンクリックでインストールでき、CPU ベースの認識に必要なすべてのネイティブバイナリが自動的に取得されます。
 
-![アラビア語 OCR の例](/images/arabic-ocr-sample.png "アラビア語 OCR – サンプル アラビア語サイン")
+
 
 *画像の代替テキスト:* **how to ocr arabic – sample Arabic sign**  
 

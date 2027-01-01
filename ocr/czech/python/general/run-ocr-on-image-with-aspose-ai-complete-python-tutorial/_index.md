@@ -40,7 +40,7 @@ Už jste se někdy zamýšleli, jak **spustit OCR na obrázku** soubory bez boje
 
 V tomto průvodci projdeme praktickým příkladem, který nejen **spustí OCR na obrázku**, ale také vám ukáže, jak **extrahovat prostý text z obrázku** pomocí OCR enginu od Aspose, a poté výsledek vylepšíme malým AI post‑procesorem. Na konci budete mít připravený skript, jasné pochopení každé části a několik tipů, jak se vyhnout běžným úskalím.
 
-![Run OCR on Image example](/images/run-ocr-on-image.png){: .align-center alt="Výstup konzole Run OCR na obrázku ukazující originální a AI‑vylepšený text"}
+
 
 ## Co budete potřebovat
 
@@ -240,5 +240,5 @@ Uložte tento soubor jako `run_ocr_on_image.py`, nahraďte zástupnou cestu skut
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Extrahovat text z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
+- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/cs/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extrahovat text z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/cs/net/ocr-optimization/)

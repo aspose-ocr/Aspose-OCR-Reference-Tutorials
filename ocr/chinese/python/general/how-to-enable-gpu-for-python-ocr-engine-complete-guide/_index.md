@@ -205,7 +205,7 @@ engine.load_image(downscaled_path)
 
 ## 可视化概览
 
-![How to enable GPU OCR screenshot](how_to_enable_gpu_ocr.png "how to enable gpu for python ocr engine")
+
 
 *该图示展示了从图像加载 → GPU‑enabled OCR → 文本输出的流程。*
 
@@ -234,6 +234,6 @@ engine.load_image(downscaled_path)
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在项目中进一步扩展 API 功能并探索替代实现方式，每篇都提供完整可运行的代码示例和逐步解释。
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/zh/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/zh/java/ocr-basics/)
+- [Convert Image to Text – Perform OCR on Image from URL](/ocr/zh/net/ocr-optimization/perform-ocr-on-image-from-url/)

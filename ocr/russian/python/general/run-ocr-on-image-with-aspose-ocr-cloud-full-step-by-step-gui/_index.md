@@ -159,7 +159,7 @@ This is a handwritten note. It contains mistakes, line breaks, and special chara
 
 ## 🎨 Визуальный обзор (рабочий процесс «Run OCR on image»)
 
-![Запуск OCR на изображении workflow](run_ocr_on_image_workflow.png "Диаграмма, показывающая конвейер запуска OCR на изображении от загрузки модели до очищенного вывода")
+
 
 Диаграмма выше суммирует весь конвейер: **загрузка модели с Hugging Face → настройка LLM → инициализация AI → OCR‑движок → AI‑постпроцессор → очистка OCR‑текста**.
 

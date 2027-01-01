@@ -233,7 +233,7 @@ Tout cela n’est qu’un appel de méthode grâce à l’API fluide d’Aspose.
 
 ---
 
-![exemple de création de pdf recherchable](image.png "exemple de création de pdf recherchable")
+
 
 *L’illustration montre un PNG transformé en PDF recherché et compressé avec une seule ligne de code Java.*
 
@@ -251,6 +251,6 @@ Bon codage, et que vos PDF restent toujours recherchables et agréablement lége
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Reconnaître le texte PDF – Opérations OCR avec Aspose.OCR pour Java](/ocr/english/java/ocr-operations/)
-- [OCR de documents PDF avec Aspose.OCR pour Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [Comment faire de l’OCR sur un PDF en .NET avec Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [Reconnaître le texte PDF – Opérations OCR avec Aspose.OCR pour Java](/ocr/fr/java/ocr-operations/)
+- [OCR de documents PDF avec Aspose.OCR pour Java](/ocr/fr/java/ocr-operations/recognize-pdf/)
+- [Comment faire de l’OCR sur un PDF en .NET avec Aspose.OCR](/ocr/fr/net/text-recognition/recognize-pdf/)

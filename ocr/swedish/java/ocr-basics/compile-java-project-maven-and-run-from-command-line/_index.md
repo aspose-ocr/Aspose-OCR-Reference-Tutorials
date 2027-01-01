@@ -199,6 +199,6 @@ Experimentera med dessa variationer för att anpassa arbetsflödet till dina egn
 
 Följande tutorials täcker närbesläktade ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [How to Use OCR in Java – Complete Step‑by‑Step Guide](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-complete-step-by-step-guide/)
-- [Run OCR on Image with Java – Complete Aspose OCR Guide](/ocr/english/java/ocr-operations/run-ocr-on-image-with-java-complete-aspose-ocr-guide/)
-- [How to Perform OCR with Aspose OCR in Java – Step‑by‑Step Guide](/ocr/english/java/ocr-operations/how-to-perform-ocr-with-aspose-ocr-in-java-step-by-step-guid/)
+- [How to Use OCR in Java – Complete Step‑by‑Step Guide](/ocr/sv/java/ocr-operations/how-to-use-ocr-in-java-complete-step-by-step-guide/)
+- [Run OCR on Image with Java – Complete Aspose OCR Guide](/ocr/sv/java/ocr-operations/run-ocr-on-image-with-java-complete-aspose-ocr-guide/)
+- [How to Perform OCR with Aspose OCR in Java – Step‑by‑Step Guide](/ocr/sv/java/ocr-operations/how-to-perform-ocr-with-aspose-ocr-in-java-step-by-step-guid/)

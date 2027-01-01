@@ -69,7 +69,7 @@ url: /el/net/text-recognition/how-to-ocr-arabic-text-in-c-complete-guide/
 
 Δεν απαιτούνται πρόσθετες μηχανές OCR ή εξωτερικά εργαλεία· το Aspose.OCR κατεβάζει αυτόματα τα δεδομένα γλώσσας Αραβικών την πρώτη φορά που τρέχετε τον κώδικα.
 
-![Παράδειγμα OCR Αραβικού](/images/how-to-ocr-arabic.png "παράδειγμα OCR Αραβικού")
+
 
 *Κείμενο εναλλακτικής εικόνας: παράδειγμα OCR Αραβικού που δείχνει την έξοδο της κονσόλας με το αναγνωρισμένο αραβικό κείμενο.*
 
@@ -245,6 +245,6 @@ engine.Configuration.Language = Language.Arabic | Language.English;
 
 ## Σχετικά Tutorials
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/el/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [recognize text image with Aspose OCR for multiple languages](/ocr/el/net/ocr-settings/working-with-different-languages/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/el/net/ocr-optimization/prepare-rectangles/)

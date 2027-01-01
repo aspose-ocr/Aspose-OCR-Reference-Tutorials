@@ -109,7 +109,7 @@ class Program
 
 > **Output yang diharapkan:** Untuk setiap `image01.png` Anda akan menemukan `image01.txt` yang berisi karakter yang dikenali. Konsol akan menampilkan setiap file saat ditulis.
 
-![Diagram cara batch OCR](how-to-batch-ocr-diagram.png "Diagram yang menggambarkan cara batch OCR gambar PNG menggunakan C#")
+
 
 ---
 

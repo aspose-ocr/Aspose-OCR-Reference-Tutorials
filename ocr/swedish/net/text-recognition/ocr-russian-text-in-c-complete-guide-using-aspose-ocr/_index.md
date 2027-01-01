@@ -287,10 +287,10 @@ Kom ihåg, nyckeln till pålitlig OCR är bra källmaterial: tydliga typsnitt, t
 
 Har du frågor eller en knepig bild som inte samarbetar? Lämna en kommentar nedan, och lycka till med kodandet!  
 
-![ocr russian text example](ocr-russian-example.png){alt="exempel på OCR rysk text"}
+
 
 ## Relaterade handledningar
 
-- [Extrahera bildtext i C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Känn igen text i bild med Aspose OCR för flera språk](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Extrahera text från bild med Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
+- [Extrahera bildtext i C# med språkval med Aspose.OCR](/ocr/sv/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Känn igen text i bild med Aspose OCR för flera språk](/ocr/sv/net/ocr-settings/working-with-different-languages/)
+- [Extrahera text från bild med Aspose.OCR .NET](/ocr/sv/net/image-and-drawing-recognition/)

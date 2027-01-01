@@ -58,7 +58,7 @@ url: /zh/net/text-recognition/extract-text-from-form-with-aspose-ocr-step-by-ste
 
 这就完成了。后续教程默认这三步已经完成。
 
-![从表单提取文本示例](form-region.png "从表单提取文本示例")
+
 
 *Image alt text: 从表单提取文本示例，展示了扫描文档上高亮的区域。*
 

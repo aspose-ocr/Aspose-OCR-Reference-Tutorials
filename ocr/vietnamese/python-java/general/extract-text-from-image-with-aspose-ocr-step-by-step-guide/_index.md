@@ -192,4 +192,4 @@ Bạn đã sẵn sàng cho bước tiếp theo? Hãy thử tích hợp script n�
 
 Chúc lập trình vui vẻ, và hy vọng văn bản bạn trích xuất luôn sạch sẽ!  
 
-![Sơ đồ quy trình cho việc trích xuất văn bản từ hình ảnh bằng Aspose OCR](workflow.png){: .center-image alt="Quy trình trích xuất văn bản từ hình ảnh bằng Aspose OCR"}
+

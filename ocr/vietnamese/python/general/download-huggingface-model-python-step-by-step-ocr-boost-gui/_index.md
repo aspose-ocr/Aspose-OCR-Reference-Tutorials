@@ -42,7 +42,7 @@ Trong hướng dẫn này, chúng tôi sẽ đi qua một ví dụ thực tế c
 
 Bây giờ, hãy bắt đầu triển khai thực tế.
 
-![luồng công việc tải mô hình huggingface python](image.png "sơ đồ tải mô hình huggingface python")
+
 
 ## Bước 1: Thiết lập Engine OCR và Chọn Ngôn ngữ  
 *(Đây là nơi chúng ta bắt đầu **extract text from image python**.)*

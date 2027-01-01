@@ -42,7 +42,7 @@ Pernah bertanya-tanya bagaimana cara **run OCR on image** file tanpa berurusan d
 
 Pada panduan ini kami akan membahas contoh langsung yang tidak hanya **run OCR on image** tetapi juga menunjukkan cara **extract plain text from image** menggunakan mesin OCR Aspose, kemudian memoles hasilnya dengan post‑processor AI kecil. Pada akhir Anda akan memiliki skrip siap‑jalankan, pemahaman jelas tentang setiap bagian, dan beberapa tips untuk menghindari jebakan umum.
 
-![Contoh Run OCR pada Gambar](/images/run-ocr-on-image.png){: .align-center alt="Output konsol Run OCR pada gambar yang menunjukkan teks asli dan teks yang ditingkatkan AI"}
+
 
 ## Apa yang Anda Butuhkan
 
@@ -242,5 +242,5 @@ Kami telah berhasil **run OCR on image** file menggunakan Aspose OCR, menunjukka
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/english/net/ocr-optimization/)
+- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/id/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/id/net/ocr-optimization/)

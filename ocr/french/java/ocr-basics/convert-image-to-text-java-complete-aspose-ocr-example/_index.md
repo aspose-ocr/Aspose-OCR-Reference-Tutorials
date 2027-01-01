@@ -211,10 +211,10 @@ N’hésitez pas à expérimenter : essayez différentes langues, alimentez le
 
 Des questions ou une image récalcitrante ? Laissez un commentaire ci‑dessous, et bon codage ! 
 
-![exemple de sortie de conversion d'image en texte java](image.png "conversion d'image en texte java")
+
 
 ## Que devriez‑vous apprendre ensuite ?
 
-- [reconnaître le texte d'image avec Aspose OCR – Tutoriel complet Java OCR](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Convertir une image en texte en Java avec Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [Comment extraire du texte d'une image depuis une URL avec Aspose.OCR pour Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [reconnaître le texte d'image avec Aspose OCR – Tutoriel complet Java OCR](/ocr/fr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Convertir une image en texte en Java avec Aspose.OCR BufferedImage](/ocr/fr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Comment extraire du texte d'une image depuis une URL avec Aspose.OCR pour Java](/ocr/fr/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

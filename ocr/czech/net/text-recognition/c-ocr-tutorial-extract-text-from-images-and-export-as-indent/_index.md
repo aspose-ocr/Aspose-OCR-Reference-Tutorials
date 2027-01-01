@@ -237,4 +237,4 @@ Další kroky? Vyzkoušejte výměnu Aspose.OCR za jiný engine (např. Tesserac
 
 ---  
 
-![c# ocr tutorial diagram](image.png "Diagram illustrating OCR flow")
+

@@ -111,7 +111,7 @@ YOUR_DIRECTORY/doc3.tif: Shipping Manifest – Batch 07 – Items:
 
 Đoạn mã trên in ra một bản xem trước ngắn, rất hữu ích khi bạn có hàng chục tệp và chỉ muốn xác nhận OCR đã thực sự nhận diện được văn bản.
 
-![cách thực hiện OCR hàng loạt xem trước](/images/batch-ocr-preview.png "Minh hoạ cách hiển thị kết quả OCR hàng loạt trong console")
+
 
 > **Trường hợp đặc biệt:** Nếu `result.Text` rỗng, callback vẫn sẽ được gọi. Bạn có thể muốn ghi log cảnh báo hoặc di chuyển tệp vào thư mục “cần‑xem lại”. Điều này đảm bảo bạn không mất dữ liệu một cách im lặng trong quá trình **trích xuất văn bản hàng loạt**.
 

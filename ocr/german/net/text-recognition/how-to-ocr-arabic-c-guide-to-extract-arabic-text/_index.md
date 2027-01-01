@@ -193,4 +193,4 @@ Bereit für die nächste Herausforderung? Versuchen Sie, dies mit **Text aus PNG
 
 Wenn Sie auf ein Problem stoßen oder eine clevere Optimierung teilen möchten, hinterlassen Sie unten einen Kommentar. Viel Spaß beim Coden!  
 
-![Beispiel für OCR von Arabisch](arabic-ocr-example.png){alt="Beispiel für OCR von Arabisch"}
+

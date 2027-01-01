@@ -39,7 +39,7 @@ V tomto tutoriálu projdeme připravenou konzolovou aplikaci, která přesně to
 
 To je vše. Pokud už máte výše uvedené, můžete začít.
 
-![extract text from png example](image.png "extract text from png demo screenshot")
+
 
 *Alt text obrázku: “extrahovat text z png pomocí C# dávkového OCR”*
 

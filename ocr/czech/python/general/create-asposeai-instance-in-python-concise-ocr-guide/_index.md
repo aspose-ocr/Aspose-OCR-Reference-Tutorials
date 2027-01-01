@@ -62,7 +62,7 @@ Pokud potřebujete **vytvořit instanci AsposeAI** v Pythonu, tento tutoriál v�
 
 Knihovna Aspose AI OCR pro Python usnadňuje integraci OCR, ale mnoho vývojářů se ptá, jak **správně inicializovat AsposeAI** a zachytit diagnostické zprávy. V následujících sekcích získáte kompletní, spustitelný příklad, vysvětlení, proč je každý řádek důležitý, a tipy pro běžné úskalí.
 
-![Příklad kódu v Pythonu, který vytváří instanci AsposeAI s volitelným logováním](image.png "Python kód, který vytváří instanci AsposeAI s volitelným logováním")
+
 
 ## Co budete potřebovat
 
@@ -198,4 +198,4 @@ Pokud soubor chybí nebo je obrázek nepodporovaný, logger vypíše varování 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak provést OCR textu z obrázku s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Jak provést OCR textu z obrázku s jazykem pomocí Aspose.OCR](/ocr/cs/java/ocr-operations/perform-ocr-language-selection/)

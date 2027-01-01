@@ -130,7 +130,7 @@ else:
 
 下面是一张占位图，展示了工作流——从拍摄的笔记到干净文本。
 
-![how to use OCR on a handwritten note image](/images/handwritten_ocr_flow.png "how to use OCR on a handwritten note image")
+
 
 ## 完整可运行脚本
 

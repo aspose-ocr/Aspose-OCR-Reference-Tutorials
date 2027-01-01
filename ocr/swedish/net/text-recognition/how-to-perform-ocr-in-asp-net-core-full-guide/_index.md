@@ -154,7 +154,7 @@ Om bilden inte innehåller några igenkännbara tecken blir strängen tom—inge
 
 Nedan är en platshållar‑skärmdump som visar JSON‑svaret du får efter en lyckad OCR‑begäran.
 
-![How to perform OCR result – skärmdump av JSON‑svar som visar extraherad text](/images/ocr-result.png)
+
 
 *Alt text:* **how to perform OCR result screenshot showing extracted text from image**
 
@@ -231,6 +231,6 @@ Lycka till med kodandet, och må din text alltid vara läsbar!
 
 ## Relaterade handledningar
 
-- [Hur man OCR‑bild – Utför OCR på bild i OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [Hur man använder Aspose för att känna igen bild från ström i OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Hur man sätter tröskelvärde i OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Hur man OCR‑bild – Utför OCR på bild i OCR Image Recognition](/ocr/sv/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Hur man använder Aspose för att känna igen bild från ström i OCR Image Recognition](/ocr/sv/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Hur man sätter tröskelvärde i OCR Image Recognition](/ocr/sv/net/ocr-settings/set-threshold-value/)

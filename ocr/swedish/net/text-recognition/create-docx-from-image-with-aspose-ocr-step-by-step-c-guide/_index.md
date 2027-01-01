@@ -204,7 +204,7 @@ Var och en av dessa bygger på samma kärnkoncept som vi gått igenom, så du be
 
 Nedan är ett enkelt diagram som visar dataflödet. Alt‑texten innehåller medvetet huvudnyckelordet för tillgänglighet och SEO.
 
-![Diagram showing image input → Aspose OCR engine → DOCX output (create docx from image)](ocr-flow.png "OCR flow – create docx from image")
+
 
 ---
 

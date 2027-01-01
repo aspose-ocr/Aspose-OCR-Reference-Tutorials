@@ -46,7 +46,7 @@ pip install aspose-ocr-python-net
 
 هذا كل شيء. لنبدأ.
 
-![مثال على كيفية تحسين OCR](/images/ocr-improvement.png "لقطة شاشة توضح تحسين OCR بين النص الخام والنص المصحح")
+
 
 ## الخطوة 1 – إنشاء محرك OCR (أساسيات تحسين OCR)
 

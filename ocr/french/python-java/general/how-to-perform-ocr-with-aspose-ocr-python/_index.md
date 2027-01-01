@@ -267,5 +267,5 @@ L'exécution de ceci vous donne la même sortie concise qu'auparavant,
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment utiliser Aspose OCR pour obtenir un résultat JSON en reconnaissance d'image](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Comment extraire du texte d'image depuis un flux en utilisant Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Comment utiliser Aspose OCR pour obtenir un résultat JSON en reconnaissance d'image](/ocr/fr/net/text-recognition/get-result-as-json/)
+- [Comment extraire du texte d'image depuis un flux en utilisant Aspose OCR](/ocr/fr/net/image-and-drawing-recognition/recognize-image-from-stream/)

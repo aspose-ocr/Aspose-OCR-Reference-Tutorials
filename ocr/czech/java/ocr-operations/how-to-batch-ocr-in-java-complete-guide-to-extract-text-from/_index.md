@@ -70,7 +70,7 @@ Načtěte seznam cest k obrázkům, vytvořte `OcrBatchProcessor`, nastavte para
 
 Žádná předchozí zkušenost s Aspose není nutná — stačí základní instalace Javy a IDE dle vašeho výběru. Na konci získáte pevný základ pro rozpoznávání textu z PNG, JPG a TIFF souborů ve velkém množství.
 
-![Diagram illustrating how to batch OCR multiple image files](/images/batch-ocr-diagram.png "how to batch ocr")
+
 
 *Image alt text: diagram ilustrující, jak hromadně OCR více souborů obrázků.*
 

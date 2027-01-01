@@ -90,7 +90,7 @@ Aspose OCR stödjer **70+ languages** och kan automatiskt växla mellan dem n�
 
 > **Pro tip:** Om du inte har en testbild, skapa en PNG som innehåller en kort engelsk fras bredvid dess ryska översättning. OCR‑motorn bryr sig bara om pixeldata, inte bildens källa.
 
-![Automatisk språkdetektering på en blandad‑språk PNG](/images/mixed-eng-rus.png "exempel på automatisk språkdetektering")
+
 
 ## Hur lägger man till java ocr maven-beroendet?
 Maven‑beroendet är ett kort XML‑snutt som talar om för Maven vilket bibliotek som ska hämtas.  

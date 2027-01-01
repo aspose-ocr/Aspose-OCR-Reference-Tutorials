@@ -219,4 +219,4 @@ Hello World
 
 Happy coding, and may your images always be perfectly straight! 
 
-![デスケー後の修正された文書のイラスト](deskewed_example.png "画像のデスケー方法")
+

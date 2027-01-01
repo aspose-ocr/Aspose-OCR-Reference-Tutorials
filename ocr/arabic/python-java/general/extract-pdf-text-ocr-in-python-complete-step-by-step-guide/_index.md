@@ -46,7 +46,7 @@ url: /ar/python-java/general/extract-pdf-text-ocr-in-python-complete-step-by-ste
 
 ---
 
-![مخطط تدفق استخراج نص PDF باستخدام OCR](extract-pdf-text-ocr.png "مخطط عملية استخراج نص PDF باستخدام OCR")
+
 
 *نص بديل: مخطط يوضح سير عمل استخراج نص PDF باستخدام OCR في بايثون.*
 
@@ -208,5 +208,5 @@ python extract_pdf_text_ocr.py
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [استخراج نص الصور – أساسيات OCR مع Aspose.OCR للجاڤا](/ocr/english/java/ocr-basics/)
-- [كيفية إجراء OCR لنص الصورة باستخدام اللغة مع Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [استخراج نص الصور – أساسيات OCR مع Aspose.OCR للجاڤا](/ocr/ar/java/ocr-basics/)
+- [كيفية إجراء OCR لنص الصورة باستخدام اللغة مع Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-language-selection/)

@@ -214,6 +214,6 @@ Có câu hỏi hoặc muốn chia sẻ mẹo tối ưu hiệu năng của mình?
 
 ## Các hướng dẫn liên quan
 
-- [nhận dạng văn bản hình ảnh với Aspose OCR – Hướng dẫn OCR Java đầy đủ](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Trích xuất Văn bản từ Hình ảnh – Cơ bản OCR với Aspose.OCR cho Java](/ocr/english/java/ocr-basics/)
-- [Chuyển Đổi Hình ảnh sang Văn bản trong Java bằng Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [nhận dạng văn bản hình ảnh với Aspose OCR – Hướng dẫn OCR Java đầy đủ](/ocr/vi/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Trích xuất Văn bản từ Hình ảnh – Cơ bản OCR với Aspose.OCR cho Java](/ocr/vi/java/ocr-basics/)
+- [Chuyển Đổi Hình ảnh sang Văn bản trong Java bằng Aspose.OCR BufferedImage](/ocr/vi/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

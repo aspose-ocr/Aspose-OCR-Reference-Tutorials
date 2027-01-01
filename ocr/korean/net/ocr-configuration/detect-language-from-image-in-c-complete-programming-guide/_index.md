@@ -296,6 +296,6 @@ A: 깨끗하고 고해상도 이미지의 경우 지원되는 언어에 대해 �
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose.OCR을 사용한 언어 선택 기능이 포함된 C# 이미지 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [다중 언어용 Aspose OCR을 사용한 이미지 텍스트 인식](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [.NET용 Aspose.OCR을 사용하여 이미지에서 텍스트 추출하는 방법](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Aspose.OCR을 사용한 언어 선택 기능이 포함된 C# 이미지 텍스트 추출](/ocr/ko/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [다중 언어용 Aspose OCR을 사용한 이미지 텍스트 인식](/ocr/ko/net/ocr-settings/working-with-different-languages/)
+- [.NET용 Aspose.OCR을 사용하여 이미지에서 텍스트 추출하는 방법](/ocr/ko/net/text-recognition/get-recognition-result/)

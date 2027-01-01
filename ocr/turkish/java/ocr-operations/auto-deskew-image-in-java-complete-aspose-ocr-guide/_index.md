@@ -193,10 +193,10 @@ Kendi fotoğraflarınızla deneyin, güven eşiğini ayarlayın ve konsolda desk
 
 Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın veya en son API değişiklikleri için Aspose'un resmi Java belgelerine göz atın. Kodlamaktan keyif alın ve taramalarınız her zaman düz kalsın! 
 
-![OCR çıkarımı öncesinde eğik bir görüntünün otomatik deskew işlemini gösteren diyagram – auto deskew image süreci](auto-deskew-diagram.png "auto deskew image iş akışı")
+
 
 ## Sonra Ne Öğrenmelisiniz?
 
-- [Aspose.OCR kullanarak Java'da çarpıtma açısını nasıl hesaplarım](/ocr/english/java/ocr-basics/calculate-skew-angle/)
-- [Aspose OCR ile metin görüntüsü tanıma – Tam Java OCR Öğreticisi](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Aspose.OCR Detect Areas Mode ile Java'da Görüntüden Metin Çıkarma](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Aspose.OCR kullanarak Java'da çarpıtma açısını nasıl hesaplarım](/ocr/tr/java/ocr-basics/calculate-skew-angle/)
+- [Aspose OCR ile metin görüntüsü tanıma – Tam Java OCR Öğreticisi](/ocr/tr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Aspose.OCR Detect Areas Mode ile Java'da Görüntüden Metin Çıkarma](/ocr/tr/java/ocr-operations/perform-ocr-detect-areas-mode/)

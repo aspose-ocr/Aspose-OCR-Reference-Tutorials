@@ -47,7 +47,7 @@ pip install aspose-ocr-python-net
 
 Tutto qui. Immergiamoci.
 
-![esempio di come migliorare l'ocr](/images/ocr-improvement.png "screenshot di come migliorare l'ocr che mostra testo grezzo vs corretto")
+
 
 ## Passo 1 – Creare il motore OCR (Fondamenti per migliorare l'OCR)
 

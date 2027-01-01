@@ -40,7 +40,7 @@ Neste tutorial você verá uma solução completa e executável que **extrai tex
 
 É só isso. Sem SDKs pesados, sem chaves de nuvem, apenas algumas linhas de C#.
 
-![como realizar OCR em placa árabe](/images/arabic_sign.jpg)
+
 
 *Texto alternativo da imagem: como realizar OCR em placa árabe*
 

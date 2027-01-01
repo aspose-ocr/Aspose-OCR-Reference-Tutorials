@@ -230,7 +230,7 @@ System.IO.File.WriteAllText("receipt.json", ocrResult.Json);
 
 ## 視覺摘要
 
-![將影像轉換為 JSON 範例](convert-image-to-json.png "將影像轉換為 JSON 範例")
+
 
 *此螢幕截圖顯示執行示範後，主控台輸出的 JSON Payload。*
 

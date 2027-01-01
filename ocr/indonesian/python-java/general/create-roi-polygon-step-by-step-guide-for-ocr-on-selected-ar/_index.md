@@ -199,7 +199,7 @@ Jika Anda penasaran tentang **ocr pada area terpilih** untuk dokumen yang lebih 
 
 ### Gambaran Visual  
 
-![Diagram showing two ROI polygons on a sample image](roi_diagram.png){alt="create roi polygon example showing two selected areas"}
+
 
 Diagram memperlihatkan bagaimana dua persegi panjang (biru dan hijau) dipetakan ke gambar di bawah, menyoroti tepat apa yang akan dibaca oleh mesin OCR.
 

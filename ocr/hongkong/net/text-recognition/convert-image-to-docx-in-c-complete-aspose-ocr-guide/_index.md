@@ -27,7 +27,7 @@ url: /zh-hant/net/text-recognition/convert-image-to-docx-in-c-complete-aspose-oc
 
 > **Pro tip:** Aspose OCR 支援 .NET 6、.NET Framework 4.8 以及 .NET Core，因此您可以將此程式碼直接套用到幾乎任何 C# 專案中。
 
-![convert image to docx example](image.png "convert image to docx example")
+
 
 ## 您將達成的目標
 

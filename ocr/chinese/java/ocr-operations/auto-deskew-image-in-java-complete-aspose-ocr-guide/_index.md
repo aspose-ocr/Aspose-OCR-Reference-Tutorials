@@ -205,12 +205,12 @@ Give it a spin with your own photos, tweak the confidence threshold, and watch t
 
 If you hit any snags, drop a comment below or check Aspose’s official Java docs for the latest API tweaks. Happy coding, and may your scans always stay level! 
 
-![展示在 OCR 提取前对倾斜图像进行自动去倾斜的示意图 – 自动去倾斜图像流程](auto-deskew-diagram.png "自动去倾斜图像工作流")
+
 
 ## 接下来该学习什么？
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [如何使用 Aspose.OCR 计算 Java 中的倾斜角度](/ocr/english/java/ocr-basics/calculate-skew-angle/)
-- [使用 Aspose OCR 识别图像文本 – 完整 Java OCR 教程](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [使用 Aspose.OCR 检测区域模式从 Java 图像中提取文本](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [如何使用 Aspose.OCR 计算 Java 中的倾斜角度](/ocr/zh/java/ocr-basics/calculate-skew-angle/)
+- [使用 Aspose OCR 识别图像文本 – 完整 Java OCR 教程](/ocr/zh/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [使用 Aspose.OCR 检测区域模式从 Java 图像中提取文本](/ocr/zh/java/ocr-operations/perform-ocr-detect-areas-mode/)

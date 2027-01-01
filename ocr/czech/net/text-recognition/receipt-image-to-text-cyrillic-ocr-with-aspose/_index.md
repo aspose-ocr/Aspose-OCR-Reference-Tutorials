@@ -113,7 +113,7 @@ OCR completed. Extracted text:
 
 To je výsledek **obrázek účtenky na text**, který jste hledali.
 
-![receipt image to text example](receipt-ocr-example.png "Example of a receipt image being converted to text")
+
 
 *Alt text obrázku: převod obrázku účtenky na text ukazující cyrilické znaky extrahované pomocí Aspose OCR.*
 

@@ -53,7 +53,7 @@ url: /ar/python/general/perform-ocr-on-image-with-aspose-ai-complete-guide/
 
 في هذا الدرس سنستعرض كامل سير العمل: تحميل صورة، تشغيل OCR، الحصول على النتائج الخام والمُهيكلة، تطبيق معالج ما بعد التدقيق الإملائي المدمج، وأخيرًا تنظيف الموارد. في النهاية ستحصل على مثال بايثون جاهز للتنفيذ يمكنك إدراجه في مشروعك الخاص.
 
-![مثال على إجراء OCR على الصورة](image.png "مخطط يوضح خط أنابيب OCR – إجراء OCR على الصورة")
+
 
 ## ما ستتعلمه
 
@@ -232,5 +232,5 @@ ai.free_resources()
 
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
-- [كيفية استخدام Aspose OCR للحصول على نتيجة JSON في التعرف على الصور](/ocr/english/net/text-recognition/get-result-as-json/)
-- [التعرف على نص الصورة باستخدام Aspose OCR لعدة لغات](/ocr/english/net/ocr-settings/working-with-different-languages/)
+- [كيفية استخدام Aspose OCR للحصول على نتيجة JSON في التعرف على الصور](/ocr/ar/net/text-recognition/get-result-as-json/)
+- [التعرف على نص الصورة باستخدام Aspose OCR لعدة لغات](/ocr/ar/net/ocr-settings/working-with-different-languages/)

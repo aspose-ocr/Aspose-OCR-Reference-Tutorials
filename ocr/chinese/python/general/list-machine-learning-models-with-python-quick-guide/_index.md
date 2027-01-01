@@ -163,7 +163,7 @@ import ai_engine_module as ai_engine; print("Models:", ai_engine.list_local())
 
 ## 图片示例
 
-![列出机器学习模型的示意图，展示 导入 → 查询 → 输出 流程](image.png "模型列出过程示意图")
+
 
 *Alt text*： “列出机器学习模型的示意图，展示导入、查询和输出步骤”
 

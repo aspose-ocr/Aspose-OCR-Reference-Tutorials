@@ -118,7 +118,7 @@ class AllInOneDemo
 
 生成的文件（`combined_searchable.pdf`）在每页图像下方包含可选择、可搜索的文字——这正是从扫描源 **创建可搜索 PDF** 所需的效果。
 
-![创建可搜索 PDF 示例](/images/create-searchable-pdf.png "创建可搜索 PDF 示例")
+
 
 *图片替代文字：创建可搜索 PDF 示例，展示合并后的 PDF 及其可搜索文字层。*
 

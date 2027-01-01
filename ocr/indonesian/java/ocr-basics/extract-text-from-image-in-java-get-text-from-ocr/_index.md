@@ -76,7 +76,7 @@ Pada akhir panduan ini Anda akan memiliki program mandiri yang membaca file JPEG
 
 ---
 
-![Diagram showing the flow of extracting text from image using Java OCR engine](/images/extract-text-from-image-java.png)
+
 
 *Alt text: Diagram alur proses mengekstrak teks dari gambar dalam Java.*
 
@@ -287,6 +287,6 @@ Kami telah membahas semua yang Anda perlukan untuk **mengekstrak teks dari gamba
 
 ## Tutorial Terkait
 
-- [Mengenali gambar teks dengan Aspose OCR – Tutorial OCR Java Lengkap](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Konversi Gambar ke Teks di Java menggunakan Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Mengenali gambar teks dengan Aspose OCR – Tutorial OCR Java Lengkap](/ocr/id/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/id/java/ocr-operations/perform-ocr-language-selection/)
+- [Konversi Gambar ke Teks di Java menggunakan Aspose.OCR BufferedImage](/ocr/id/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

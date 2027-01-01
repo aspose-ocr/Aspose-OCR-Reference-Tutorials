@@ -96,7 +96,7 @@ Nếu hình ảnh chứa các phần tiếng Pháp, bạn sẽ thấy `FRENCH` l
 
 ## Ví dụ hình ảnh (Alt Text cho SEO)
 
-![cách phát hiện ngôn ngữ trong OCR ngôn ngữ hỗn hợp](mixed_lang_invoice.png)
+
 
 *Ảnh chụp màn hình trên cho thấy một hoá đơn mẫu chứa cả văn bản tiếng Anh và tiếng Pháp, minh họa cách engine OCR có thể **phát hiện ngôn ngữ** và trích xuất nội dung trong một lần xử lý.*
 

@@ -35,7 +35,7 @@ url: /ja/net/text-recognition/c-ocr-tutorial-extract-text-from-jpg-images/
 
 以上です。重い依存関係も外部サービスも不要、設定ファイルの謎もありません。
 
-![c# OCR tutorial diagram](ocr-diagram.png "c# OCR tutorial diagram")
+
 
 ## ステップ 1: OCR パッケージのインストール
 

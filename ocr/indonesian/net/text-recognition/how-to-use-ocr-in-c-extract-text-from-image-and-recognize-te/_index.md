@@ -49,7 +49,7 @@ Itulah mengapa panduan ini menunjukkan cara langkah‑demi‑langkah untuk **men
 
 ---
 
-![Diagram proses OCR pada foto](path/to/ocr-diagram.png "Diagram proses OCR pada foto")
+
 
 ## Cara Menggunakan OCR: Menyiapkan Mesin
 

@@ -94,7 +94,7 @@ Je leert hoe je:
 * Gracieus reageert wanneer een taalmodule ontbreekt.
 * De controle uitbreidt naar elke gewenste taal, waardoor je effectief de **bepalen OCR‑taal**‑capaciteit tijdens runtime kunt **bepalen**.
 
-![Diagram van hoe OCR-taalondersteuning te controleren](image.png "Diagram dat laat zien hoe OCR-taalondersteuning te controleren in een C# console‑app")
+
 [Diagram van hoe OCR-taalondersteuning te controleren](image.png "Diagram dat laat zien hoe OCR-taalondersteuning te controleren in een C# console‑app")
 
 ## Snelle antwoorden

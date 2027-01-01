@@ -50,7 +50,7 @@ V tomto tutoriálu projdeme praktickým, kompletním příkladem, který **před
 
 Pokud je máte, pojďme na to.
 
-![how to deskew image example](deskew_before_after.png){alt="jak deskewovat obrázek – před a po korekci"}
+
 
 ## Krok 1: Nastavte OCR engine – Jak deskewovat obrázek pomocí Pythonu
 
@@ -211,6 +211,6 @@ Neváhejte zanechat komentář, pokud narazíte na problém, nebo sdílet své �
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak použít AspOCR: Předzpracování OCR filtrů pro obrázek v .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Jak OCR obrázek – Provést OCR na obrázku v OCR rozpoznávání obrázků](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Jak použít AspOCR: Předzpracování OCR filtrů pro obrázek v .NET](/ocr/cs/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/cs/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Jak OCR obrázek – Provést OCR na obrázku v OCR rozpoznávání obrázků](/ocr/cs/net/image-and-drawing-recognition/perform-ocr-on-image/)

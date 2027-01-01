@@ -331,6 +331,6 @@ class Program
 
 ## अब आपको आगे क्या सीखना चाहिए?
 
-- [Aspose.OCR for .NET का उपयोग करके इमेज से टेबल कैसे निकालें](/ocr/english/net/text-recognition/recognize-table/)
-- [इमेज से टेक्स्ट निकालें – Aspose.OCR for .NET के साथ OCR ऑप्टिमाइज़ेशन](/ocr/english/net/ocr-optimization/)
-- [OCR में रेक्टैंगल तैयार करके इमेज से टेक्स्ट कैसे निकालें](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Aspose.OCR for .NET का उपयोग करके इमेज से टेबल कैसे निकालें](/ocr/hi/net/text-recognition/recognize-table/)
+- [इमेज से टेक्स्ट निकालें – Aspose.OCR for .NET के साथ OCR ऑप्टिमाइज़ेशन](/ocr/hi/net/ocr-optimization/)
+- [OCR में रेक्टैंगल तैयार करके इमेज से टेक्स्ट कैसे निकालें](/ocr/hi/net/ocr-optimization/prepare-rectangles/)

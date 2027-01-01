@@ -261,7 +261,7 @@ def batch_extract(folder: str):
 
 ## Οπτική Σύνοψη
 
-![παράδειγμα προεπεξεργασίας εικόνας για OCR](/images/ocr_preprocess_example.png "Διάγραμμα που δείχνει τη διαδικασία προεπεξεργασίας εικόνας για OCR: deskew → binarize → denoise → OCR engine")
+
 
 *Το διάγραμμα απεικονίζει κάθε στάδιο της ροής **preprocess image for OCR**, από την ακατέργαστη σάρωση μέχρι την τελική εξαγωγή κειμένου.*
 
@@ -279,6 +279,6 @@ def batch_extract(folder: str):
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετα χαρακτηριστικά API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας projects.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Calculate Skew Angle for OCR Image Preprocessing](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/el/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Calculate Skew Angle for OCR Image Preprocessing](/ocr/el/net/skew-angle-calculation/calculate-skew-angle/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/el/net/ocr-settings/set-threshold-value/)

@@ -232,6 +232,6 @@ Masz pytania dotyczące optymalizacji wydajności, licencjonowania lub integracj
 
 ## Powiązane samouczki
 
-- [Rozpoznawanie tekstu PDF – Operacje OCR z Aspose.OCR dla Java](/ocr/english/java/ocr-operations/)
-- [Rozpoznawanie dokumentów PDF w Aspose.OCR dla Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [Jak wykonać OCR PDF w .NET z Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [Rozpoznawanie tekstu PDF – Operacje OCR z Aspose.OCR dla Java](/ocr/pl/java/ocr-operations/)
+- [Rozpoznawanie dokumentów PDF w Aspose.OCR dla Java](/ocr/pl/java/ocr-operations/recognize-pdf/)
+- [Jak wykonać OCR PDF w .NET z Aspose.OCR](/ocr/pl/net/text-recognition/recognize-pdf/)

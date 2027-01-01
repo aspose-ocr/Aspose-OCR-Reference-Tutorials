@@ -179,4 +179,4 @@ Kolejne kroki? Spróbuj przetworzyć wsadowo zestaw PDF‑ów, eksperymentuj z r
 
 Masz pytania dotyczące **Aspose OCR async** lub potrzebujesz pomocy w dostosowaniu kodu do swojego konkretnego przypadku? zostaw komentarz poniżej i powodzenia w kodowaniu! 
 
-![Screenshot of console output showing async OCR completed and text length](/images/async-ocr-output.png "async OCR console result")
+

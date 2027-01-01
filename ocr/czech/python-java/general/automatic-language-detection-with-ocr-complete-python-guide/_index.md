@@ -229,6 +229,6 @@ Nebojte se experimentovat s různými formáty obrázků (`.jpg`, `.tif`) a sled
 
 ## Co byste se měli naučit dál?
 
-- [Jak provést OCR textu na obrázku s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Rozpoznat text z obrázku pomocí Aspose OCR pro více jazyků](/ocr/english/net/ocr-settings/working-with-different-languages/)
+- [Jak provést OCR textu na obrázku s jazykem pomocí Aspose.OCR](/ocr/cs/java/ocr-operations/perform-ocr-language-selection/)
+- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/cs/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Rozpoznat text z obrázku pomocí Aspose OCR pro více jazyků](/ocr/cs/net/ocr-settings/working-with-different-languages/)

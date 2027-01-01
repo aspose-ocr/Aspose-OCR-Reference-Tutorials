@@ -217,6 +217,6 @@ Pronto per la prossima sfida? Prova a elaborare un batch di immagini in parallel
 
 ---
 
-![riconoscere testo da immagine](/images/ocr-sample.png "esempio di riconoscimento testo da immagine")
+
 
 ---

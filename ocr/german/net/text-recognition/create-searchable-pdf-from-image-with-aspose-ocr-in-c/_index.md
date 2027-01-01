@@ -166,7 +166,7 @@ namespace SearchablePdfDemo
 
 Speichern, bauen und ausführen (`dotnet run`). Wenn alles korrekt eingerichtet ist, sehen Sie die ✅‑Nachricht und ein brandneues durchsuchbares PDF in `YOUR_DIRECTORY`.
 
-![Beispiel für durchsuchbares PDF](/images/searchable-pdf.png "Durchsuchbares PDF aus Bild mit Aspose OCR erstellen")
+
 
 ## Häufig gestellte Fragen
 

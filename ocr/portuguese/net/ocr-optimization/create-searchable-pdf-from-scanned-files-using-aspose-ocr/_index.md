@@ -226,4 +226,4 @@ O que vem a seguir? Experimente:
 
 Sinta‑se à vontade para deixar um comentário se encontrar algum obstáculo ou descobrir um ajuste inteligente. Boa codificação e aproveite esses PDFs instantaneamente pesquisáveis! 
 
-![Fluxograma de criação de PDF pesquisável mostrando motor OCR → configuração de idioma → opções de salvamento de PDF → saída de PDF pesquisável](create-searchable-pdf-flow.png)
+

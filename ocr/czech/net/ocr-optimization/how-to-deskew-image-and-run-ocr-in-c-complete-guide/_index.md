@@ -43,7 +43,7 @@ Vše funguje s nejnovějším balíčkem Aspose.OCR .NET NuGet (v23.11 v dob
 
 ---
 
-![Příklad vyrovnání obrázku](/images/deskew-example.png "jak vyrovnat obrázek")
+
 
 *Obrázek výše ukazuje naskenovaný dokument před a po vyrovnání.*
 

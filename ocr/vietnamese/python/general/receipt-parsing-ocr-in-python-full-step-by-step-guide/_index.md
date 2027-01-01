@@ -198,5 +198,5 @@ Chúc lập trình vui vẻ!
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách OCR Hình ảnh – Thực hiện OCR trên Hình ảnh trong Nhận dạng Hình ảnh OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [Cách Sử dụng AspOCR: Tiền xử lý Bộ lọc OCR cho Hình ảnh cho .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Cách OCR Hình ảnh – Thực hiện OCR trên Hình ảnh trong Nhận dạng Hình ảnh OCR](/ocr/vi/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Cách Sử dụng AspOCR: Tiền xử lý Bộ lọc OCR cho Hình ảnh cho .NET](/ocr/vi/net/ocr-optimization/preprocessing-filters-for-image/)

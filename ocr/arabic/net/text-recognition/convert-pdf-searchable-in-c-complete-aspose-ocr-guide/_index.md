@@ -49,7 +49,7 @@ url: /ar/net/text-recognition/convert-pdf-searchable-in-c-complete-aspose-ocr-gu
 
 إذا كان أي من هذه مفقودًا، احصل عليه الآن—وإلا فإن الشيفرة لن تُترجم.
 
-![convert pdf searchable example](convert-pdf-searchable.png){: .center alt="convert pdf searchable example"}
+
 
 ## الخطوة 1: تهيئة محرك OCR (قلب **convert pdf searchable**)
 

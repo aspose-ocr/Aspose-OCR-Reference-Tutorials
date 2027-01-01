@@ -60,7 +60,7 @@ If you need to **create AsposeAI instance** in Python, this tutorial walks you t
 
 The Aspose AI OCR Python library makes OCR integration straightforward, but many developers wonder how to **initialize AsposeAI** correctly and capture diagnostic messages. In the sections below you’ll get a complete, runnable example, explanations of why each line matters, and tips for common pitfalls.
 
-![Create AsposeAI instance in Python code example](image.png "Python code that creates an AsposeAI instance with optional logging")
+
 
 ## What you’ll need
 
@@ -198,4 +198,4 @@ If the file is missing or the image is unsupported, the logger will emit a warni
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)

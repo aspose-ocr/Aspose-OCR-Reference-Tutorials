@@ -59,7 +59,7 @@ In diesem Tutorial führen wir Sie durch eine praktische End‑to‑End‑Lösun
 
 Das ist alles. Keine zusätzlichen nativen Bibliotheken, keine Docker‑Container – nur reiner verwalteter Code.
 
-![Diagramm, das zeigt, wie man ein Bild entneigt, entrauscht, den Kontrast erhöht und dann OCR anwendet](/images/ocr-pipeline.png "Workflow zum Entneigen von Bildern – Vorverarbeitungsschritte vor OCR")
+
 
 *Bild‑Alt‑Text: „Workflow zum Entneigen von Bildern, der die Vorverarbeitungsschritte für OCR illustriert.“*
 
@@ -218,6 +218,6 @@ All das wurde in weniger als 30 Zeilen C# und ohne externe native Abhängigkeite
 
 ## Verwandte Tutorials
 
-- [Bild für OCR vorverarbeiten mit Aspose.OCR-Filtern für .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Wie man Text aus Bild extrahiert, indem man Rechtecke in OCR vorbereitet](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Wie man Schwellenwert in OCR-Bilderkennung setzt](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Bild für OCR vorverarbeiten mit Aspose.OCR-Filtern für .NET](/ocr/de/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Wie man Text aus Bild extrahiert, indem man Rechtecke in OCR vorbereitet](/ocr/de/net/ocr-optimization/prepare-rectangles/)
+- [Wie man Schwellenwert in OCR-Bilderkennung setzt](/ocr/de/net/ocr-settings/set-threshold-value/)

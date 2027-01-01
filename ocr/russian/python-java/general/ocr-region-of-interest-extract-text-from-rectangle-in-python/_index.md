@@ -221,6 +221,6 @@ Amount: 1,245.67
 
 ## Что вам стоит изучить дальше?
 
-- [Как извлечь текст из изображения, подготавливая прямоугольники в OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Извлечение текста из изображения Java с Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Извлечение текста из изображения – оптимизация OCR с Aspose.OCR для .NET](/ocr/english/net/ocr-optimization/)
+- [Как извлечь текст из изображения, подготавливая прямоугольники в OCR](/ocr/ru/net/ocr-optimization/prepare-rectangles/)
+- [Извлечение текста из изображения Java с Aspose.OCR Detect Areas Mode](/ocr/ru/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Извлечение текста из изображения – оптимизация OCR с Aspose.OCR для .NET](/ocr/ru/net/ocr-optimization/)

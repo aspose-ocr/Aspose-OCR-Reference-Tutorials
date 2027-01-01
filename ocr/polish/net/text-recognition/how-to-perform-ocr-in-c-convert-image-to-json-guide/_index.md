@@ -225,7 +225,7 @@ Ten fragment kodu demonstruje **extract text image c#** bez szczegółów układ
 
 ---
 
-![Diagram showing OCR workflow – how to perform OCR, convert image to JSON, and extract text image c#](/images/ocr-workflow.png "przebieg OCR")
+
 
 *Image alt text: "Diagram przedstawiający przepływ OCR – jak wykonać OCR, konwertować obraz do JSON i wyodrębnić tekst obrazu c#"*  
 

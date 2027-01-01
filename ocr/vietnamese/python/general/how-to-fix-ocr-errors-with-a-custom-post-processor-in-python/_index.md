@@ -280,6 +280,6 @@ print("After first line  :", cleaned_struct["
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo bộ xử lý hậu OCR tùy chỉnh trong Python với Aspose AI](/ocr/english/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/)
-- [Làm sạch văn bản OCR với bộ xử lý hậu OCR tùy chỉnh – Hướng dẫn Python đầy đủ](/ocr/english/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/)
-- [Cách cải thiện độ chính xác OCR với bộ xử lý hậu Aspose AI](/ocr/english/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/)
+- [Tạo bộ xử lý hậu OCR tùy chỉnh trong Python với Aspose AI](/ocr/vi/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/)
+- [Làm sạch văn bản OCR với bộ xử lý hậu OCR tùy chỉnh – Hướng dẫn Python đầy đủ](/ocr/vi/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/)
+- [Cách cải thiện độ chính xác OCR với bộ xử lý hậu Aspose AI](/ocr/vi/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/)

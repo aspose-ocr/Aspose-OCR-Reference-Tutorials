@@ -179,7 +179,7 @@ Jetzt verarbeitet Ihre Anwendung **Bilder per OCR** in Echtzeit und wandelt jede
 
 ## Visuelle Zusammenfassung
 
-![Beispiel für Bilder in Text umwandeln](/images/convert-images-to-text.png "Workflow-Diagramm für Bilder in Text umwandeln")
+
 
 *Das obige Diagramm visualisiert den End‑zu‑End‑Ablauf: eingehende Bilder → Batch‑OCR → Klartextdateien.*
 

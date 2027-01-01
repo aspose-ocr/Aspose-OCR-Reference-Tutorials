@@ -207,7 +207,7 @@ Aspose OCR은 PDF를 직접 받아들입니다; 각 페이지를 래스터화�
 
 빠른 흐름도를 원한다면 다음과 같은 순서를 떠올리세요:
 
-![Create searchable pdf workflow – shows input folder → preprocessing → OCR → searchable PDF output](/images/ocr-workflow.png)
+
 
 *Image alt text:* **Create searchable pdf workflow diagram** – illustrates batch OCR processing, conversion, and deskew steps.
 

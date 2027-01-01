@@ -216,4 +216,4 @@ A: 在加载 PDF 后调用 `ocrEngine.ExtractText();`。它返回一个纯文本
 
 如果遇到问题或发现巧妙的改进，欢迎留言。祝编码愉快，尽情享受即时可搜索的 PDF 吧！
 
-![Create searchable PDF flowchart showing OCR engine → language config → PDF save options → searchable PDF output](create-searchable-pdf-flow.png)
+

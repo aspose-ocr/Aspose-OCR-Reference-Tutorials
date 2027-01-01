@@ -53,7 +53,7 @@ La cuestión es que Aspose OCR para Java puede aprovechar cada núcleo lógico
 
 Si ya tienes esos requisitos, vamos a sumergirnos.
 
-![Extract text from tiff using Aspose OCR Java – parallel processing diagram](image.png "Diagram illustrating how parallel OCR processing extracts text from tiff files")
+
 
 ## Paso 1: Configura tu proyecto – el ejemplo más rápido de Aspose OCR Java
 
@@ -161,6 +161,6 @@ La demo de un solo archivo es excelente para aprender, pero la producción a men
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Extraer imágenes de texto – Conceptos básicos de OCR con Aspose.OCR para Java](/ocr/english/java/ocr-basics/)
-- [Extraer texto de imagen Java con Aspose.OCR Modo Detectar Áreas](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Cómo extraer texto de una imagen desde URL usando Aspose.OCR para Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Extraer imágenes de texto – Conceptos básicos de OCR con Aspose.OCR para Java](/ocr/es/java/ocr-basics/)
+- [Extraer texto de imagen Java con Aspose.OCR Modo Detectar Áreas](/ocr/es/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Cómo extraer texto de una imagen desde URL usando Aspose.OCR para Java](/ocr/es/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

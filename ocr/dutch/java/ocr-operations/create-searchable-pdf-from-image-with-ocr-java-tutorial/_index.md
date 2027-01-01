@@ -186,4 +186,4 @@ Nu kun je **convert image to PDF**, **recognize text from image**, en **generate
 
 Heb je vragen over randgevallen, licenties of prestatie‑afstemming? Laat een reactie achter hieronder, en happy coding! 
 
-![Diagram die OCR-pijplijn illustreert – create searchable pdf](/images/ocr-pipeline.png "Diagram van zoekbare PDF")
+

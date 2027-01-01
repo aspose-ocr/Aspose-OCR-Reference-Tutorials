@@ -35,7 +35,7 @@ url: /zh/net/text-recognition/extract-text-from-png-complete-c-batch-ocr-tutoria
 
 就这些。如果你已经准备好上述环境，即可开始。
 
-![从 PNG 中提取文本示例](image.png "从 PNG 中提取文本演示截图")
+
 
 *图片说明：“使用 C# 批量 OCR 提取 PNG 文本”*
 

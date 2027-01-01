@@ -236,4 +236,4 @@ Remember, the key to smooth **auto detect language OCR** is to let the engine de
 
 Got a scenario that isn’t covered here? Drop a comment, and let’s troubleshoot together. Happy coding!  
 
-![przykład jak wykonać OCR](/images/ocr-demo.png "Zrzut ekranu pokazujący, jak wykonać OCR przy użyciu Aspose OCR w Javie")
+

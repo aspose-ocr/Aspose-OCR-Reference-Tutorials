@@ -188,6 +188,6 @@ Hello World
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [مثال OCR لجافا – تحميل صورة والتعرف على النص باستخدام Aspose](/ocr/english/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/)
-- [OCR دفعي للصور في جافا – استخراج النص من ملفات PNG بسرعة](/ocr/english/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-- [استخراج النص من صورة جافا باستخدام Aspose OCR – دليل](/ocr/english/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)
+- [مثال OCR لجافا – تحميل صورة والتعرف على النص باستخدام Aspose](/ocr/ar/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/)
+- [OCR دفعي للصور في جافا – استخراج النص من ملفات PNG بسرعة](/ocr/ar/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
+- [استخراج النص من صورة جافا باستخدام Aspose OCR – دليل](/ocr/ar/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)

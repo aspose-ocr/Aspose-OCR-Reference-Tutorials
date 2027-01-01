@@ -250,6 +250,6 @@ A continuación, podrías explorar:
 
 Los tutoriales siguientes cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo Configurar la Licencia y Verificar la Licencia de Aspose.OCR en Java](/ocr/english/java/ocr-basics/set-license/)
-- [Establecer el Número de Hilos para Mejorar la Precisión de OCR en .NET](/ocr/english/net/ocr-settings/set-threads-count/)
-- [Cómo Configurar el Valor de Umbral en el Reconocimiento de Imágenes OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Cómo Configurar la Licencia y Verificar la Licencia de Aspose.OCR en Java](/ocr/es/java/ocr-basics/set-license/)
+- [Establecer el Número de Hilos para Mejorar la Precisión de OCR en .NET](/ocr/es/net/ocr-settings/set-threads-count/)
+- [Cómo Configurar el Valor de Umbral en el Reconocimiento de Imágenes OCR](/ocr/es/net/ocr-settings/set-threshold-value/)

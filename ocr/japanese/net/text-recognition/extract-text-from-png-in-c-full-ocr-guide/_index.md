@@ -240,4 +240,4 @@ C# を使って **PNG からテキストを抽出**するために必要な手�
 
 エッジケースやパフォーマンスチューニング、ライセンスに関する質問があればコメントや Aspose コミュニティへどうぞ。Happy coding!
 
-![Extract text from PNG example](extract-text-png.png "Aspose OCR を使用した PNG からテキスト抽出")
+

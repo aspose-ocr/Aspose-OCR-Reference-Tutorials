@@ -224,4 +224,4 @@ namespace ArabicOcrDemo
 
 यदि आपको कोई समस्या आती है तो टिप्पणी छोड़ें, या बताएं कि आपने इस पैटर्न को अपने प्रोजेक्ट में कैसे अनुकूलित किया। Happy coding!  
 
-![how to perform OCR example](images/ocr_flow.png "how to perform OCR example")
+

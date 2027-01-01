@@ -189,7 +189,7 @@ ocrEngine.Settings.Language = lang;
 
 ## 圖片說明
 
-![辨識俄文文字範例](/images/recognize-russian-text.png "顯示俄文文字 OCR 輸出的螢幕截圖")
+
 
 *上圖示範在混合語言 PDF 上執行 **辨識俄文文字** 後的 Console 輸出情形。*
 

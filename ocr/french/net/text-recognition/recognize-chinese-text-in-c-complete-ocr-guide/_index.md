@@ -43,7 +43,7 @@ Dans ce guide, nous parcourrons l’ensemble du processus : de l’installatio
 
 ---
 
-![reconnaître le texte chinois exemple](/images/ocr-chinese.png "Exemple de reconnaissance de texte chinois à partir d’un JPG")
+
 
 *Texte alternatif de l’image : « reconnaître le texte chinois à partir d’un JPEG avec Aspose.OCR »*
 

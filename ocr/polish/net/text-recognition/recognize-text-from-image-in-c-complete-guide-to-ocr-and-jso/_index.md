@@ -286,4 +286,4 @@ Co dalej? Spróbuj podać JSON do front‑endu, który rysuje prostokąty, lub p
 
 Masz więcej pytań o OCR, Aspose lub obsługę JSON? Zostaw komentarz poniżej i powodzenia w kodowaniu! 
 
-![Przykład obrazu paragonu dla rozpoznawania tekstu z obrazu](receipt.jpg "Przykład obrazu paragonu dla rozpoznawania tekstu z obrazu")
+

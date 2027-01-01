@@ -229,4 +229,4 @@ Te hemos mostrado cómo **configurar el dispositivo GPU** en Aspose OCR, **car
 
 ¡No dudes en dejar un comentario si encuentras algún problema, y feliz codificación!
 
-![Diagrama que muestra cómo configurar el dispositivo GPU para el procesamiento de OCR](set-gpu-device.png "set GPU device")
+

@@ -76,7 +76,7 @@ url: /ar/java/advanced-ocr-techniques/create-ocr-engine-java-recognize-text-from
 
 > **نصيحة احترافية:** ضع ملف TIFF في نفس الدليل مع شفرتك المصدرية أو أشر إليه بمسار مطلق؛ سيتولى المحرك التجزئة داخليًا، لذا لا تحتاج إلى تقسيم الصورة بنفسك.
 
-![Create OCR Engine Java workflow](ocr-workflow.png){alt="مخطط سير عمل إنشاء محرك OCR في Java"}  
+  
 [مخطط سير عمل إنشاء محرك OCR في Java](ocr-workflow.png)
 
 ## كيفية استخراج النص من TIFF في Java؟

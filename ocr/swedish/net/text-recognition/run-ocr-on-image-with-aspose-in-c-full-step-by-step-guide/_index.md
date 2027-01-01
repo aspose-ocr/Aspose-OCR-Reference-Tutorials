@@ -149,7 +149,7 @@ Nu har du inte bara **run OCR on image**, utan också skapat en återanvändbar 
 
 Nedan är en platshållar‑skärmdump av konsolutdata. Alt‑texten innehåller avsiktligt huvudnyckelordet för SEO‑ändamål.
 
-![Kör OCR på bild exempelutdata](example.png "Kör OCR på bild – konsolresultat som visar igenkänd hindi‑text")
+
 
 ## Sammanfattning & nästa steg
 

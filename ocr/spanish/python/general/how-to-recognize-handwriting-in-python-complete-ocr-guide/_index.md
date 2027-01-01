@@ -189,7 +189,7 @@ if __name__ == "__main__":
 
 ## Resumen visual
 
-![how to recognize handwriting example output](/images/handwriting_ocr_output.png)
+
 
 *Texto alternativo:* ejemplo de cómo reconocer escritura a mano que muestra el texto extraído de una imagen con escritura manuscrita mixta.
 
@@ -207,6 +207,6 @@ Ahora sabes **cómo reconocer escritura a mano** en Python usando una biblioteca
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Extraer texto de imagen con Aspose OCR – Guía paso a paso](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Cómo extraer texto de imagen desde un flujo usando Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Extraer texto de imagen – Optimización OCR con Aspose.OCR para .NET](/ocr/english/net/ocr-optimization/)
+- [Extraer texto de imagen con Aspose OCR – Guía paso a paso](/ocr/es/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Cómo extraer texto de imagen desde un flujo usando Aspose OCR](/ocr/es/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Extraer texto de imagen – Optimización OCR con Aspose.OCR para .NET](/ocr/es/net/ocr-optimization/)

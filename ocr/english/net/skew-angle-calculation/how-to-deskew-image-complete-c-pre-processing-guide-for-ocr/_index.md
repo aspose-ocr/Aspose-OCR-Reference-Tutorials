@@ -130,7 +130,7 @@ Thank you for your business!
 
 If the output looks garbled, double‑check the original image—excessive blur or extreme darkness might need additional preprocessing (e.g., a SharpenFilter).
 
-![how to deskew image example](images/deskewed_example.png "how to deskew image – before and after processing")
+
 
 *The image above shows the original skewed scan on the left and the corrected, denoised, high‑contrast version on the right.*
 

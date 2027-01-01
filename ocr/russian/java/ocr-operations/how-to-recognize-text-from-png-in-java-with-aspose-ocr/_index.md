@@ -188,6 +188,6 @@ Hello World
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Java OCR Example – Load Image and Recognize Text with Aspose](/ocr/english/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/)
-- [Batch Image OCR in Java – Extract Text from PNG Files Fast](/ocr/english/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-- [Extract text from image java using Aspose OCR – guide](/ocr/english/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)
+- [Java OCR Example – Load Image and Recognize Text with Aspose](/ocr/ru/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/)
+- [Batch Image OCR in Java – Extract Text from PNG Files Fast](/ocr/ru/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
+- [Extract text from image java using Aspose OCR – guide](/ocr/ru/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)

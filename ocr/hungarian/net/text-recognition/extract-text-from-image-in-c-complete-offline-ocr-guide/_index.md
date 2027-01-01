@@ -122,7 +122,7 @@ This is an English line.
 
 Ha torzított karaktereket látsz, ellenőrizd, hogy a cirkíri nyelvi csomag helyesen van-e elhelyezve a resources mappában, és hogy a kép nem túl homályos.
 
-![példa a kép szövegének kinyerésére](extract_text_image.png "kép szövegének kinyerése")
+
 
 *Kép alternatív szövege: kép szövegének kinyerése – OCR eredmény, amely angol és cirkíri sorokat mutat.*
 

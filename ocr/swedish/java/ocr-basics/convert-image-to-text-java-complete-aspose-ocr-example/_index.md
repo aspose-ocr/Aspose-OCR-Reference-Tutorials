@@ -210,10 +210,10 @@ Känn dig trygg att experimentera: prova olika språk, mata in PDF‑filer via `
 
 Har du frågor eller stöter på en knepig bild? Lämna en kommentar nedan, och lycka till med kodandet! 
 
-![exempel på utdata för convert image to text java](image.png "convert image to text java")
+
 
 ## Vad bör du lära dig härnäst?
 
-- [igenkänn text i bild med Aspose OCR – Fullständig Java OCR‑handledning](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Konvertera bild till text i Java med Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [Hur man extraherar text från bild via URL med Aspose.OCR för Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [igenkänn text i bild med Aspose OCR – Fullständig Java OCR‑handledning](/ocr/sv/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Konvertera bild till text i Java med Aspose.OCR BufferedImage](/ocr/sv/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Hur man extraherar text från bild via URL med Aspose.OCR för Java](/ocr/sv/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

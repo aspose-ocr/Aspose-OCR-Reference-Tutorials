@@ -248,6 +248,6 @@ Nyní víte, jak **get absolute path java** pro OCR zdroje pomocí třídy `Reso
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak nastavit licenci Aspose OCR a ověřit ji v Javě](/ocr/english/java/ocr-basics/set-license/)
-- [Jak provést OCR PDF dokumentů pomocí Aspose.OCR pro Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [Jak extrahovat text z obrázku z URL pomocí Aspose.OCR pro Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Jak nastavit licenci Aspose OCR a ověřit ji v Javě](/ocr/cs/java/ocr-basics/set-license/)
+- [Jak provést OCR PDF dokumentů pomocí Aspose.OCR pro Java](/ocr/cs/java/ocr-operations/recognize-pdf/)
+- [Jak extrahovat text z obrázku z URL pomocí Aspose.OCR pro Java](/ocr/cs/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

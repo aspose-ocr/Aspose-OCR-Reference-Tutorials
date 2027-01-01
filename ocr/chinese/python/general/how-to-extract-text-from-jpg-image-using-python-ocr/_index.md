@@ -210,4 +210,4 @@ python extract_text_from_jpg.py YOUR_DIRECTORY/sample.jpg
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都提供完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何在发票上运行 OCR – 使用 Python 提取图像文本](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
+- [如何在发票上运行 OCR – 使用 Python 提取图像文本](/ocr/zh/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)

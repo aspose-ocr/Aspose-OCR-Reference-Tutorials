@@ -224,4 +224,4 @@ What’s next? Try experimenting with:
 
 Feel free to drop a comment if you hit a snag or discover a clever tweak. Happy coding, and enjoy those instantly searchable PDFs! 
 
-![Create searchable PDF flowchart showing OCR engine → language config → PDF save options → searchable PDF output](create-searchable-pdf-flow.png)
+

@@ -123,7 +123,7 @@ Thank you for your business!
 
 如果輸出仍是亂碼，請再次確認圖像路徑是否正確，以及前處理選項是否已啟用。通常是細微的旋轉或過重的雜訊造成問題。
 
-![extract text from scan example](/images/ocr-example.png)
+
 
 *Alt text: 使用 Aspose OCR 在 C# 中提取掃描文字的螢幕截圖*
 

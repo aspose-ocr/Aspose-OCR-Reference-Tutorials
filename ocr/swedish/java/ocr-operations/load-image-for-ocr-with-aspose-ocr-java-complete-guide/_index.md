@@ -47,7 +47,7 @@ I den här handledningen går vi igenom varje rad du behöver för att få en bi
 
 Ingen förhandsexpertis med Aspose krävs, bara en Java‑kompatibel IDE och en liten bildfil. Låt oss börja.
 
-![Diagram som visar flödet för att ladda en bild för OCR, tillämpa stavningskorrigering och hämta text](load-image-ocr.png "diagram för ladda bild för OCR")
+
 
 ## Steg 1 – Ladda bild för OCR
 
@@ -163,6 +163,6 @@ Lycka till med kodandet, och må dina OCR‑resultat alltid vara kristallklara!
 
 ## Vad bör du lära dig härnäst?
 
-- [Hur man OCR‑ar bildtext med språk med Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extrahera text från bild Java med Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Konvertera bild till text i Java med Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Hur man OCR‑ar bildtext med språk med Aspose.OCR](/ocr/sv/java/ocr-operations/perform-ocr-language-selection/)
+- [Extrahera text från bild Java med Aspose.OCR Detect Areas Mode](/ocr/sv/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Konvertera bild till text i Java med Aspose.OCR BufferedImage](/ocr/sv/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

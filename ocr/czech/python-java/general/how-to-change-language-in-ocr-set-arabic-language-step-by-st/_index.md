@@ -270,6 +270,6 @@ Další kroky? Zkuste přidat podporu pro více jazyků, experimentujte s vícej
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Jak provést OCR textu z obrázku s výběrem jazyka pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Jak provést OCR – konfigurace OCR](/ocr/english/net/ocr-configuration/)
+- [Jak provést OCR textu z obrázku s výběrem jazyka pomocí Aspose.OCR](/ocr/cs/java/ocr-operations/perform-ocr-language-selection/)
+- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/cs/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Jak provést OCR – konfigurace OCR](/ocr/cs/net/ocr-configuration/)

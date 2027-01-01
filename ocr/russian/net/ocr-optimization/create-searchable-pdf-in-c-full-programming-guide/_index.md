@@ -49,7 +49,7 @@ url: /ru/net/ocr-optimization/create-searchable-pdf-in-c-full-programming-guide/
 
 Если у вас есть всё это, давайте начнём.
 
-![Создать поисковый PDF с Aspose OCR](image.png "Создать поисковый PDF с Aspose OCR")
+
 
 ## Создание поискового PDF — Обзор
 

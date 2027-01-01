@@ -265,6 +265,6 @@ Lycka till med kodandet, och njut av kraften i OCR‑språknedladdningar i farte
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man utför OCR i C# – Känn igen kyrillisk text med Aspose](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
-- [Hur man laddar ner OCR‑resurser och känner igen text från bild i C#](/ocr/english/net/text-recognition/how-to-download-ocr-resources-and-recognize-text-from-image/)
-- [Hur man laddar ner Aspose.OCR‑modell och extraherar text från PNG i C#](/ocr/english/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)
+- [Hur man utför OCR i C# – Känn igen kyrillisk text med Aspose](/ocr/sv/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
+- [Hur man laddar ner OCR‑resurser och känner igen text från bild i C#](/ocr/sv/net/text-recognition/how-to-download-ocr-resources-and-recognize-text-from-image/)
+- [Hur man laddar ner Aspose.OCR‑modell och extraherar text från PNG i C#](/ocr/sv/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)

@@ -228,6 +228,6 @@ Hai domande sulla gestione di TIFF multi‑pagina, o vuoi sapere come integrare 
 
 ## Tutorial Correlati
 
-- [Estrai testo da immagine C# con selezione della lingua usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Come Estrarre Testo da Immagine Preparando Rettangoli in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Estrai Testo da Immagine – Riconosci Linea con Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
+- [Estrai testo da immagine C# con selezione della lingua usando Aspose.OCR](/ocr/it/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Come Estrarre Testo da Immagine Preparando Rettangoli in OCR](/ocr/it/net/ocr-optimization/prepare-rectangles/)
+- [Estrai Testo da Immagine – Riconosci Linea con Aspose.OCR](/ocr/it/net/image-and-drawing-recognition/recognize-line/)

@@ -60,7 +60,7 @@ Dans ce tutoriel, vous verrez exactement **comment effectuer l'OCR** en utilisan
 
 ---
 
-![Diagramme illustrant comment effectuer l'OCR avec Aspose.OCR en C#](ocr-flow.png "comment effectuer l'OCR")
+
 
 ## Ce que vous apprendrez
 
@@ -238,6 +238,6 @@ Bon codage, et que votre extraction de texte soit toujours précise !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment utiliser Aspose OCR pour obtenir un résultat JSON en reconnaissance d'image](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Extraire le texte d'une image C# avec sélection de langue en utilisant Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Comment extraire du texte d'une image en utilisant Aspose.OCR pour .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Comment utiliser Aspose OCR pour obtenir un résultat JSON en reconnaissance d'image](/ocr/fr/net/text-recognition/get-result-as-json/)
+- [Extraire le texte d'une image C# avec sélection de langue en utilisant Aspose.OCR](/ocr/fr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Comment extraire du texte d'une image en utilisant Aspose.OCR pour .NET](/ocr/fr/net/text-recognition/get-recognition-result/)

@@ -219,6 +219,6 @@ Et ensuite ? Essayez d'alimenter le texte extrait dans un pipeline de traiteme
 
 Bon codage, et que vos PDFs soient toujours recherchables ! 
 
-![exemple d'utilisation de l'OCR](/images/ocr_workflow.png "comment utiliser l'OCR")
+
 
 ---

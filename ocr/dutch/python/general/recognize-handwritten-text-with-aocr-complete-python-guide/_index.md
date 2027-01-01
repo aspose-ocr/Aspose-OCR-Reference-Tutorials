@@ -261,6 +261,6 @@ Heb je meer vragen of wil je je resultaten delen? Laat een reactie achter hieron
 
 ## Wat kun je hierna leren?
 
-- [Tekst extraheren uit afbeelding met Aspose OCR – Stapsgewijze gids](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Hoe tekst extraheren uit afbeelding door rechthoeken voor te bereiden in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Tekst extraheren uit afbeelding Java met Aspose.OCR Detect Areas-modus](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Tekst extraheren uit afbeelding met Aspose OCR – Stapsgewijze gids](/ocr/nl/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Hoe tekst extraheren uit afbeelding door rechthoeken voor te bereiden in OCR](/ocr/nl/net/ocr-optimization/prepare-rectangles/)
+- [Tekst extraheren uit afbeelding Java met Aspose.OCR Detect Areas-modus](/ocr/nl/java/ocr-operations/perform-ocr-detect-areas-mode/)

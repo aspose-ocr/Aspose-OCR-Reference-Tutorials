@@ -233,4 +233,4 @@ Redo för nästa utmaning? Försök kedja detta OCR‑resultat till ett sökinde
 
 Lycka till med kodningen, och må dina bilder alltid vara kristallklara! 
 
-![Exempel på hur man använder Aspose OCR](/images/aspose-ocr-demo.png "skärmdump som visar hur man använder Aspose OCR och visar konsolutdata")
+

@@ -194,6 +194,6 @@ with open("extracted.txt", "w", encoding="utf-8") as f:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Wyodrębnianie tekstu z obrazu przy użyciu Aspose OCR – przewodnik krok po kroku](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Konwertuj obraz na tekst – wykonaj OCR na obrazie z URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Wyodrębnianie tekstu z obrazu – optymalizacja OCR z Aspose OCR dla .NET](/ocr/english/net/ocr-optimization/)
+- [Wyodrębnianie tekstu z obrazu przy użyciu Aspose OCR – przewodnik krok po kroku](/ocr/pl/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Konwertuj obraz na tekst – wykonaj OCR na obrazie z URL](/ocr/pl/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Wyodrębnianie tekstu z obrazu – optymalizacja OCR z Aspose OCR dla .NET](/ocr/pl/net/ocr-optimization/)

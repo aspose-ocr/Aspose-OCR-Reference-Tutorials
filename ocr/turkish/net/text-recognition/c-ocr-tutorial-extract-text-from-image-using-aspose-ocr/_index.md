@@ -230,7 +230,7 @@ Bu kod parçacığı, belge yönetim sistemlerinde sıkça karşılaşılan *ext
 
 Makaleye görsel bir ipucu eklemek isterseniz, konsol çıktısının bir ekran görüntüsünü gömebilirsiniz:
 
-![c# OCR eğitimi konsol çıktısı, çıkarılan metni gösteriyor](/images/ocr-console.png)
+
 
 *Alt metin, SEO'yu karşılamak için ana anahtar kelimeyi içerir.*
 

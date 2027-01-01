@@ -179,4 +179,4 @@ Teste com seus próprios scans ruidosos — ajuste os parâmetros dos filtros, t
 
 Feliz codificação, e que seu OCR seja sempre cristalino! 
 
-![preprocess image OCR example](/images/ocr-preprocess-example.png "Illustration of preprocessing steps for OCR")
+

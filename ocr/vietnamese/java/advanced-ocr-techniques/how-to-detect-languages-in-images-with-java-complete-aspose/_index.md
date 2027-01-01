@@ -283,6 +283,6 @@ A: Chuyển trang PDF sang hình ảnh trước (ví dụ: dùng Aspose PDF ho�
 
 Bây giờ bạn đã biết **cách phát hiện ngôn ngữ** và **cách trích xuất văn bản từ hình ảnh Java**, hãy khám phá thêm:
 
-- [Cách OCR Văn bản Hình ảnh với Ngôn ngữ Sử dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Trích xuất Văn bản từ Hình ảnh – Cơ bản OCR với Aspose.OCR cho Java](/ocr/english/java/ocr-basics/)
-- [Cách Sử dụng OCR - Kỹ thuật nâng cao với Aspose.OCR cho Java](/ocr/english/java/advanced-ocr-techniques/)
+- [Cách OCR Văn bản Hình ảnh với Ngôn ngữ Sử dụng Aspose.OCR](/ocr/vi/java/ocr-operations/perform-ocr-language-selection/)
+- [Trích xuất Văn bản từ Hình ảnh – Cơ bản OCR với Aspose.OCR cho Java](/ocr/vi/java/ocr-basics/)
+- [Cách Sử dụng OCR - Kỹ thuật nâng cao với Aspose.OCR cho Java](/ocr/vi/java/advanced-ocr-techniques/)

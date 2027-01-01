@@ -234,6 +234,6 @@ Birkaç örnek ekran görüntüsüyle (örneğin bir satış makbuzu veya labora
 
 Bir sonraki zorluğa hazır mısınız? Bu iş akışını otomatik bir e‑posta ek işleyicisiyle zincirleyin ya da tabloları doğrudan PDF'lerden çekmek için Aspose PDF ile deney yapın. Sınır yok.
 
-![Create Excel from Image example](image.png "Create Excel from image - Aspose OCR output")
+
 
 *Görsel açıklaması: Oluşturulan Excel dosyası, PNG'de yakalanan orijinal tabloyu yansıtır.*

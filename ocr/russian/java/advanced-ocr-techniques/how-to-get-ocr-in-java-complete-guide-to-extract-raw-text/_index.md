@@ -62,7 +62,7 @@ url: /ru/java/advanced-ocr-techniques/how-to-get-ocr-in-java-complete-guide-to-e
 
 Требования минимальны: установлен Java 8+, IDE, совместимая с Maven (IntelliJ, Eclipse или VS Code), и пример изображения с рукописными символами. Если чего‑то не хватает, просто скачайте JDK с сайта Oracle и изображение со своего телефона — без проблем.
 
-![Diagram illustrating the OCR workflow, showing how to get OCR raw text from an image](/images/ocr-workflow.png){: .center alt="как получить OCR необработанный текст"}
+
 
 ---
 
@@ -275,6 +275,6 @@ mvn compile exec:java -Dexec.mainClass=SpellCorrectDemo
 
 ## Связанные руководства
 
-- [Как выполнить OCR текста изображения с указанием языка с помощью Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Извлечение текста из изображения Java с Aspose.OCR в режиме обнаружения областей](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [распознавание текста изображения с Aspose OCR – Полное руководство по Java OCR](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Как выполнить OCR текста изображения с указанием языка с помощью Aspose.OCR](/ocr/ru/java/ocr-operations/perform-ocr-language-selection/)
+- [Извлечение текста из изображения Java с Aspose.OCR в режиме обнаружения областей](/ocr/ru/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [распознавание текста изображения с Aspose OCR – Полное руководство по Java OCR](/ocr/ru/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

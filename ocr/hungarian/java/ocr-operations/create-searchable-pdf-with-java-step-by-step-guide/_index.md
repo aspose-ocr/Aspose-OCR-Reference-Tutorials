@@ -55,7 +55,7 @@ implementation 'com.aspose:aspose-ocr:23.9'
 
 Most, hogy a feltételek rendben vannak, merüljünk el a kódban.
 
-![Create searchable PDF illustration showing a scanned document turning into searchable text](/images/create-searchable-pdf.png)
+
 
 *Image alt text: kereshető PDF létrehozásának illusztrációja*
 

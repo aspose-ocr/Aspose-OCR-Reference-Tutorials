@@ -113,7 +113,7 @@ System.out.println("GPU‑accelerated result:\n" + extractedText);
 
 すべてが正しく配線されていれば、文字列が瞬時に表示されます。RTX 2060（約 6 GB）で 3000 × 2000 px の画像は 1 秒未満で処理できます。
 
-![recognize text from image using GPU Aspose OCR](/images/gpu-ocr-demo.png "GPU‑accelerated OCR demo")
+
 
 *画像代替テキスト:* **画像からテキストを認識** – GPU OCR 実行後のコンソール出力スクリーンショット。
 

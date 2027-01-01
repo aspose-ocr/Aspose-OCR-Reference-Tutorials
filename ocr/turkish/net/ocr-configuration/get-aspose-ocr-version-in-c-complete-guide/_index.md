@@ -278,6 +278,6 @@ Keyifli kodlamalar, OCR boru hatlarınız keskin kalsın!
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.OCR for .NET ile OCR Sonuçlarını Nasıl Alırsınız](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Aspose.OCR Kullanarak Dil Seçimiyle C#’ta Görüntü Metni Çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose.OCR for .NET’te Liste Kullanarak Toplu OCR Görüntü İşleme](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
+- [Aspose.OCR for .NET ile OCR Sonuçlarını Nasıl Alırsınız](/ocr/tr/net/text-recognition/get-recognition-result/)
+- [Aspose.OCR Kullanarak Dil Seçimiyle C#’ta Görüntü Metni Çıkarma](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose.OCR for .NET’te Liste Kullanarak Toplu OCR Görüntü İşleme](/ocr/tr/net/ocr-configuration/ocr-operation-with-list/)

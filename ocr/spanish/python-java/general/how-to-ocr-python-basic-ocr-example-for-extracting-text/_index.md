@@ -183,4 +183,4 @@ Siéntete libre de experimentar—cambia el backend OCR, ajusta el preprocesamie
 
 ¿Tienes preguntas sobre casos límite, paquetes de idioma o afinación de rendimiento? Deja un comentario abajo, ¡y feliz codificación! 
 
-![how to ocr python example](/images/ocr-python-example.png "Screenshot of how to ocr python script output")
+

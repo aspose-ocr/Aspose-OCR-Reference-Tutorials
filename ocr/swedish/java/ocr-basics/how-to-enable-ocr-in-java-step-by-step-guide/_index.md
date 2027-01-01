@@ -72,7 +72,7 @@ I den här handledningen går vi igenom en praktisk lösning som inte bara visar
 
 Det är allt. Inga tunga ramverk, inga externa tjänster, bara ren Java och Aspose.
 
-![exempel på hur man aktiverar OCR](/images/ocr-example.png "Illustration som visar hur man aktiverar OCR i Java")  
+  
 [exempel på hur man aktiverar OCR](/images/ocr-example.png "Illustration som visar hur man aktiverar OCR i Java")
 
 ## AsposeOCR‑klass

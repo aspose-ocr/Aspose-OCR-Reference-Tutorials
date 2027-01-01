@@ -39,7 +39,7 @@ Copriremo tutto, dall'installazione della libreria alla regolazione delle soglie
 
 Se hai già questi elementi pronti, immergiamoci.
 
-![Esempio di riconoscimento della scrittura a mano](/images/handwritten-sample.jpg "Esempio di riconoscimento della scrittura a mano")
+
 
 *(Testo alternativo: “esempio di riconoscimento della scrittura a mano che mostra una nota scansionata a mano”)*
 

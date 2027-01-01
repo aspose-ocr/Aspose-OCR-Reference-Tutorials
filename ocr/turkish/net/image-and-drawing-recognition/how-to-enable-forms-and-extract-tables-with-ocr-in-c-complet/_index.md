@@ -203,7 +203,7 @@ Artık **how to enable forms c#**, **how to extract tables c#** ve C# kullanarak
 
 Sonra, örnek görüntüyü çok sayfalı bir fatura PDF'iyle değiştirin, `ocrEngine.Config.AutoRotate` ile deney yapın veya çıkarılan verileri bir veritabanına yönlendirin. Bu genişletmeler, **detect tables OCR** ve **use OCR C#** konularında üretim senaryolarında ustalığınızı derinleştirecektir.
 
-![OCR C# ile formları etkinleştirme](image.png)
+
 [OCR C# ile formları etkinleştirme](image.png)
 
 ---

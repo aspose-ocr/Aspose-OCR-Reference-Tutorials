@@ -183,4 +183,4 @@ Your scanned document’s text appears here, line by line.
 
 Есть вопросы о граничных случаях, языковых пакетах или настройке производительности? Оставляйте комментарий ниже, и happy coding!
 
-![how to ocr python example](/images/ocr-python-example.png "Screenshot of how to ocr python script output")
+

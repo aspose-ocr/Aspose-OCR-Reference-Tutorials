@@ -194,12 +194,12 @@ Wypróbuj to na własnych formularzach, dopasuj współrzędne i wkrótce będzi
 
 ---
 
-![Java OCR ROI example – recognize text in ROI](/images/ocr-roi-example.png){alt="rozpoznawanie tekstu w ROI przy użyciu Aspose OCR Java"}
+
 
 ---
 
 ## Co powinieneś się nauczyć dalej?
 
-- [Jak rozpoznać prostokąty strony dla rozpoznawania tekstu OCR w Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-- [Wyodrębnić tekst z obrazu Java przy użyciu trybu Detect Areas w Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Konwertować obraz na tekst – rozpoznawać tekst z obrazu i pobierać prostokąty obszarów tekstowych](/ocr/english/java/ocr-basics/get-rectangles-with-text-areas/)
+- [Jak rozpoznać prostokąty strony dla rozpoznawania tekstu OCR w Aspose.OCR](/ocr/pl/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [Wyodrębnić tekst z obrazu Java przy użyciu trybu Detect Areas w Aspose.OCR](/ocr/pl/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Konwertować obraz na tekst – rozpoznawać tekst z obrazu i pobierać prostokąty obszarów tekstowych](/ocr/pl/java/ocr-basics/get-rectangles-with-text-areas/)

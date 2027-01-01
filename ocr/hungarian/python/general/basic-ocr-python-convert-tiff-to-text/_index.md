@@ -84,7 +84,7 @@ Date: 2024-07-15
 
 Észrevetted a *nullákat* a betűk előtt? Ez egy klasszikus OCR‑artefakt, amit később tisztítunk.
 
-![basic ocr python workflow](/images/ocr-workflow.png "basic ocr python munkafolyamat diagramja")
+
 
 ---
 

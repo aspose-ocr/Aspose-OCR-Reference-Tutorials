@@ -158,7 +158,7 @@ Tips ini menjaga pipeline OCR Anda tetap kuat, bahkan ketika input tidak sempurn
 
 ## Referensi Visual
 
-![cara mengatur bahasa dalam contoh Aspose OCR](image.png "Tangkapan layar yang menunjukkan cara mengatur bahasa dalam contoh Aspose OCR Python")
+
 
 *Alt text:* **cara mengatur bahasa** tangkapan layar yang menggambarkan penetapan properti bahasa di IDE Python.
 

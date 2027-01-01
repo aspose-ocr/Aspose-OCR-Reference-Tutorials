@@ -225,7 +225,7 @@ Tento úryvek demonstruje **extract text image c#** bez detailů rozložení –
 
 ---
 
-![Diagram ukazující workflow OCR – jak provést OCR, převést obrázek na JSON a extrahovat text z obrázku c#](/images/ocr-workflow.png "jak provést OCR workflow")
+
 
 *Alt text obrázku: "jak provést OCR workflow diagram ilustrující převod obrázku na JSON a extrahování textu z obrázku c#"*  
 *(Obrázek je jen zástupný; při publikaci jej nahraďte skutečným diagramem.)*

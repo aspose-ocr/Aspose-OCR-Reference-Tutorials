@@ -67,7 +67,7 @@ C#で**アラビア語をOCRする方法**を、適切なライブラリを探�
 
 追加の OCR エンジンや外部ツールは不要です。Aspose.OCR はコードを初めて実行したときに、アラビア語の言語データを自動的にダウンロードします。
 
-![How to OCR Arabic example](/images/how-to-ocr-arabic.png "how to OCR Arabic example")
+
 
 *画像の代替テキスト: 認識されたアラビア語テキストのコンソール出力を示す how to OCR Arabic example.*
 
@@ -241,6 +241,6 @@ PNG ファイルからのテキスト認識、他の右から左への言語の�
 
 ## 関連チュートリアル
 
-- [Aspose.OCR を使用した言語選択付き C# で画像テキストを抽出](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [複数言語対応の Aspose OCR で画像テキストを認識](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [OCR で矩形を準備して画像からテキストを抽出する方法](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Aspose.OCR を使用した言語選択付き C# で画像テキストを抽出](/ocr/ja/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [複数言語対応の Aspose OCR で画像テキストを認識](/ocr/ja/net/ocr-settings/working-with-different-languages/)
+- [OCR で矩形を準備して画像からテキストを抽出する方法](/ocr/ja/net/ocr-optimization/prepare-rectangles/)

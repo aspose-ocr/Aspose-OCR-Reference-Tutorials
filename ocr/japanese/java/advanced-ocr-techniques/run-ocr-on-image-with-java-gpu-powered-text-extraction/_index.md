@@ -198,4 +198,4 @@ Java で画像ファイルに対して **run OCR on image**（画像の OCR を�
 
 楽しいコーディングを、そしてレシートが常に読みやすいことを願っています！  
 
-![画像で OCR を実行する例](/images/run-ocr-on-image.png "画像で OCR を実行 – Java の例")
+

@@ -211,7 +211,7 @@ Aspose OCR 只能处理图像流，因此需要先将每页 PDF 光栅化（例�
 
 ## 可视化概览
 
-![如何为 Java OCR 引擎启用 GPU](/images/gpu-ocr.png "展示 GPU 加速 OCR 流程的示意图")
+
 
 *该图示意了从图片加载 → GPU‑enabled OCR → 文本提取的整个流程。*
 

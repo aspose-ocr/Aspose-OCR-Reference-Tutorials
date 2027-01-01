@@ -192,4 +192,4 @@ public class OcrDemo {
 
 OCR, इमेज प्री‑प्रोसेसिंग, या Java इंटीग्रेशन के बारे में और सवाल हैं? कमेंट करें, और हैप्पी कोडिंग!
 
-![How to use OCR example](/images/ocr-demo.png "how to use OCR – Java example showing preprocessing and result")
+

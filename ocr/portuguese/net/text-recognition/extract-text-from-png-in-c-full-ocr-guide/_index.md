@@ -242,4 +242,4 @@ Se você está pronto para o próximo passo, experimente alimentar o mesmo pipel
 
 Tem dúvidas sobre casos extremos, otimização de desempenho ou licenciamento? Deixe um comentário ou entre em contato com a comunidade Aspose—bom código!
 
-![Exemplo de extração de texto de PNG](extract-text-png.png "Extrair texto de PNG usando Aspose OCR")
+

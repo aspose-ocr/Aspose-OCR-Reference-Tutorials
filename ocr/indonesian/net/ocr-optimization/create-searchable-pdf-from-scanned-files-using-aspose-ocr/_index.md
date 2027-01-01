@@ -226,4 +226,4 @@ Apa selanjutnya? Cobalah bereksperimen dengan:
 
 Jangan ragu meninggalkan komentar jika Anda menemukan kendala atau menemukan trik cerdas. Selamat coding, dan nikmati PDF yang langsung dapat dicari!
 
-![Diagram alur membuat PDF yang dapat dicari menunjukkan OCR engine → konfigurasi bahasa → opsi penyimpanan PDF → output PDF yang dapat dicari](create-searchable-pdf-flow.png)
+

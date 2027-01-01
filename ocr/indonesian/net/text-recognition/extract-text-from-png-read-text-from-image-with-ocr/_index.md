@@ -229,7 +229,7 @@ namespace ReceiptOcrDemo
 
 Simpan, jalankan `dotnet run`, dan Anda akan melihat isi kwitansi tercetak di konsol.
 
-![contoh ekstrak teks dari png](receipt.png "contoh ekstrak teks dari png")
+
 
 *Gambar di atas menunjukkan contoh PNG kwitansi yang dapat diproses oleh kode.*
 

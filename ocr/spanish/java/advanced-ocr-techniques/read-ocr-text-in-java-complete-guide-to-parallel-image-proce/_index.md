@@ -79,7 +79,7 @@ Al final tendrás una clase Java autónoma que puede **leer texto OCR** de JPEG,
 
 Si alguno de estos conceptos te resulta desconocido, detente aquí y consigue lo que falta. El resto de la guía asume que ya los tienes listos.
 
-![Diagrama de lectura de texto OCR que muestra el flujo por lotes desde imágenes hasta texto extraído](read-ocr-text-diagram.png)
+
 
 *Texto alternativo de la imagen: Diagrama que ilustra cómo leer texto OCR de múltiples imágenes en paralelo.*
 
@@ -306,6 +306,6 @@ Si encuentras algún obstáculo, deja un comentario abajo o consulta la document
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Extraer texto de imágenes – Conceptos básicos de OCR con Aspose.OCR para Java](/ocr/english/java/ocr-basics/)
-- [Extraer texto de una imagen Java con Aspose.OCR modo Detectar áreas](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Cómo hacer OCR de texto en imágenes con idioma usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Extraer texto de imágenes – Conceptos básicos de OCR con Aspose.OCR para Java](/ocr/es/java/ocr-basics/)
+- [Extraer texto de una imagen Java con Aspose.OCR modo Detectar áreas](/ocr/es/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Cómo hacer OCR de texto en imágenes con idioma usando Aspose.OCR](/ocr/es/java/ocr-operations/perform-ocr-language-selection/)

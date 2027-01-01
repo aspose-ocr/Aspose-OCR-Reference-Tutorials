@@ -243,4 +243,4 @@ Jika Anda merasa panduan ini membantu, beri bintang, bagikan kepada rekan, atau 
 
 ---  
 
-![contoh cara mengenali hindi](images/hindi_ocr_demo.png)
+

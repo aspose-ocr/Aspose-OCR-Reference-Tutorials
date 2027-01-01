@@ -45,7 +45,7 @@ Bài **python ocr tutorial** này sẽ hướng dẫn bạn qua từng bước �
 
 > **Pro tip:** Nếu bạn đã sử dụng virtualenv, hãy kích hoạt nó ngay bây giờ. Nó giúp các phụ thuộc của bạn gọn gàng và tránh xung đột phiên bản.
 
-![Ảnh chụp màn hình Python OCR tutorial hiển thị văn bản đã nhận dạng](path/to/ocr_example.png "Python OCR tutorial – hiển thị văn bản thuần đã trích xuất")
+
 
 ## Bước 1 – Cài đặt Aspose OCR Cloud SDK
 

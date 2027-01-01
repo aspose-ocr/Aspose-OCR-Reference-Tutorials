@@ -243,4 +243,4 @@ Vervolgens kun je **hoe tekst uit PDF's te extraheren** verkennen, de OCR‑stap
 
 Heb je meer vragen? Laat een reactie achter, probeer de code op je eigen documenten, en happy coding! 
 
-![c# OCR tutorial screenshot showing console output](/images/csharp-ocr-tutorial.png "c# OCR tutorial – console output example")
+

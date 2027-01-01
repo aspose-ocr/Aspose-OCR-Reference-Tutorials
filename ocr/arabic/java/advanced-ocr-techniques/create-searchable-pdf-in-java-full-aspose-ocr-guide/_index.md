@@ -257,6 +257,6 @@ public class FullFeatureDemo {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة برمجية كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [التعرف على نص PDF – عمليات OCR باستخدام Aspose.OCR لـ Java](/ocr/english/java/ocr-operations/)
-- [التعرف على مستندات PDF باستخدام OCR في Aspose.OCR لـ Java](/ocr/english/java/ocr-operations/recognize-pdf/)
+- [التعرف على نص PDF – عمليات OCR باستخدام Aspose.OCR لـ Java](/ocr/ar/java/ocr-operations/)
+- [التعرف على مستندات PDF باستخدام OCR في Aspose.OCR لـ Java](/ocr/ar/java/ocr-operations/recognize-pdf/)
 - [Reconocimiento OCR de documentos PDF en Aspose.OCR para Java](/ocr/spanish/java/ocr-operations/recognize-pdf/)

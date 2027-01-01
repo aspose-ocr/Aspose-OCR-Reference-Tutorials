@@ -156,7 +156,7 @@ SKU: SKU-001
 
 ## 可视化参考
 
-![how to set language in Aspose OCR example](image.png "Screenshot showing how to set language in Aspose OCR Python example")
+
 
 *Alt text:* **how to set language** 截图，展示在 Python IDE 中对 language 属性的赋值过程。
 

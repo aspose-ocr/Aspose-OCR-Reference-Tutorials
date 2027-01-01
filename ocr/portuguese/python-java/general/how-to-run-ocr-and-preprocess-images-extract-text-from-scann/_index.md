@@ -44,7 +44,7 @@ Ao final, você terá um script autônomo que pode ser executado em qualquer arq
 
 Se você estiver usando uma biblioteca OCR real como `pytesseract`, pode substituir `OcrEngine` pela classe apropriada — tudo o mais permanece igual.
 
-![](how-to-run-ocr-example.png "exemplo de como executar OCR mostrando um formulário escaneado e o texto extraído")
+
 
 *Texto alternativo: como executar OCR em um documento escaneado e visualizar o texto extraído.*
 

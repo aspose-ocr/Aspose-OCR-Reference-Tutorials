@@ -314,7 +314,7 @@ public class SpellCorrectExample {
 
 ---
 
-![how to OCR image example](/images/ocr-handwritten-example.png "how to OCR image of handwritten notes")
+
 
 **آخر تحديث:** 2026-09-28  
 **تم الاختبار مع:** Aspose OCR for Java 24.11  

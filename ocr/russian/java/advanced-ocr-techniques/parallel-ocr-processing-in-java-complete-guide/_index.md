@@ -214,6 +214,6 @@ Page 2: Another line appears here.
 
 ## Связанные руководства
 
-- [распознавание текста на изображении с Aspose OCR – Полный Java OCR учебник](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Извлечение текста из изображений – Основы OCR с Aspose.OCR для Java](/ocr/english/java/ocr-basics/)
-- [Преобразование изображения в текст в Java с использованием Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [распознавание текста на изображении с Aspose OCR – Полный Java OCR учебник](/ocr/ru/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Извлечение текста из изображений – Основы OCR с Aspose.OCR для Java](/ocr/ru/java/ocr-basics/)
+- [Преобразование изображения в текст в Java с использованием Aspose.OCR BufferedImage](/ocr/ru/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

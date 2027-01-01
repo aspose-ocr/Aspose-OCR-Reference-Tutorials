@@ -264,6 +264,6 @@ Chúc lập trình vui vẻ, và tận hưởng sức mạnh của việc tải 
 
 Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, hoạt động với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Perform OCR in C# – Recognize Cyrillic Text with Aspose](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
-- [How to Download OCR Resources and Recognize Text from Image in C#](/ocr/english/net/text-recognition/how-to-download-ocr-resources-and-recognize-text-from-image/)
-- [How to Download Aspose.OCR Model and Extract Text from PNG in C#](/ocr/english/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)
+- [How to Perform OCR in C# – Recognize Cyrillic Text with Aspose](/ocr/vi/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
+- [How to Download OCR Resources and Recognize Text from Image in C#](/ocr/vi/net/text-recognition/how-to-download-ocr-resources-and-recognize-text-from-image/)
+- [How to Download Aspose.OCR Model and Extract Text from PNG in C#](/ocr/vi/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)

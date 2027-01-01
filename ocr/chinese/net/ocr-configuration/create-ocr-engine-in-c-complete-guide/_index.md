@@ -250,6 +250,6 @@ if (engine == null)
 
 ## 相关教程
 
-- [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
-- [How to Get OCR Results with Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [How to Extract OCR – OCR Configuration](/ocr/zh/net/ocr-configuration/)
+- [How to Get OCR Results with Aspose.OCR for .NET](/ocr/zh/net/text-recognition/get-recognition-result/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/zh/net/text-recognition/recognize-pdf/)

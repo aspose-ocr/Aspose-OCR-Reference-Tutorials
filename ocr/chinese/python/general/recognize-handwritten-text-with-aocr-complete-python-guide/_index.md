@@ -260,6 +260,6 @@ A: `recognize()` 只返回纯文本，但库还提供 `recognize_with_boxes()`�
 
 ## 接下来该学习什么？
 
-- [使用 Aspose OCR 从图像提取文本 – 步骤指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [通过在 OCR 中准备矩形来提取图像文本](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [使用 Aspose.OCR 检测区域模式的 Java 图像文本提取](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [使用 Aspose OCR 从图像提取文本 – 步骤指南](/ocr/zh/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [通过在 OCR 中准备矩形来提取图像文本](/ocr/zh/net/ocr-optimization/prepare-rectangles/)
+- [使用 Aspose.OCR 检测区域模式的 Java 图像文本提取](/ocr/zh/java/ocr-operations/perform-ocr-detect-areas-mode/)

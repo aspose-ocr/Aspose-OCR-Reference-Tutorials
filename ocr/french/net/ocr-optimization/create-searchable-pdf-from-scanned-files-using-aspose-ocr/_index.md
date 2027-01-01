@@ -226,4 +226,4 @@ Et après ? Essayez d’expérimenter avec :
 
 N’hésitez pas à laisser un commentaire si vous rencontrez un problème ou découvrez une astuce ingénieuse. Bon codage, et profitez de ces PDF instantanément consultables ! 
 
-![Create searchable PDF flowchart showing OCR engine → language config → PDF save options → searchable PDF output](create-searchable-pdf-flow.png)
+

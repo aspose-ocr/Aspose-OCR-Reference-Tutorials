@@ -47,7 +47,7 @@ url: /th/net/text-recognition/convert-pdf-searchable-in-c-complete-aspose-ocr-gu
 
 หากขาดสิ่งใดสิ่งหนึ่ง, ให้ดาวน์โหลดตอนนี้—ไม่เช่นนั้นโค้ดจะไม่คอมไพล์.
 
-![convert pdf searchable example](convert-pdf-searchable.png){: .center alt="convert pdf searchable example"}
+
 
 ## ขั้นตอนที่ 1: เริ่มต้นเครื่องมือ OCR (หัวใจของ **convert pdf searchable**)
 

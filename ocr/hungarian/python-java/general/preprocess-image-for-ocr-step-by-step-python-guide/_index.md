@@ -95,7 +95,7 @@ Ebben az útmutatóban végigvezetünk egy teljes, vég‑től‑végig példán
 
 Az alábbiakban a tutorial központi része – egy lépésről‑lépésre bontás a szükséges kódról. Minden szakasz elmagyarázza, **mit** csinálunk *és* **miért**, így később tippelés nélkül módosíthatod a folyamatot.
 
-![OCR előfeldolgozási példa](ocr-preprocess.png){alt="OCR előfeldolgozás"}
+
 
 ### 1. lépés – Az OCR motor inicializálása és a forráskép betöltése
 
@@ -239,5 +239,5 @@ Próbáld ki, finomhangold a szűrő erősségeit, és figyeld, ahogy a felismer
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/hu/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/hu/net/ocr-optimization/)

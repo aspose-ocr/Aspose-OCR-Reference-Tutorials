@@ -255,6 +255,6 @@ Heb je vragen over prestatie‑aanpassingen of licenties? Laat een reactie achte
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Afbeeldingstekst extraheren C# met taalselectie met Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Afbeeldingen naar PDF converteren C# – Meervoudig OCR‑resultaat opslaan](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [Hoe PDF OCR’en in .NET met Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [Afbeeldingstekst extraheren C# met taalselectie met Aspose.OCR](/ocr/nl/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Afbeeldingen naar PDF converteren C# – Meervoudig OCR‑resultaat opslaan](/ocr/nl/net/ocr-optimization/save-multipage-result-as-document/)
+- [Hoe PDF OCR’en in .NET met Aspose.OCR](/ocr/nl/net/text-recognition/recognize-pdf/)

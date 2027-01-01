@@ -128,7 +128,7 @@ Om `receipt_ru.jpg` innehåller en rad som `Сумма: 123,45 ₽`, kommer du a
 
 Det är hela kedjan – **extrahera text från bild**, **konvertera bild till text**, **läsa kvittobild**, **känna igen rysk text** och **känna igen text från fil** – allt samlat i en kompakt konsolapp.
 
-![extrahera text från bild exempel](/images/ocr-receipt-example.png "Exempel på att extrahera text från bild med Aspose OCR")
+
 
 ---
 

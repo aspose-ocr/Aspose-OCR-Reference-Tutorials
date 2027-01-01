@@ -37,7 +37,7 @@ url: /zh-hant/net/ocr-optimization/how-to-deskew-image-and-run-ocr-in-c-complete
 
 ---
 
-![校正影像傾斜範例](/images/deskew-example.png "如何校正影像傾斜")
+
 
 *上圖顯示了掃描文件在校正前後的樣子。*
 

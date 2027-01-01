@@ -176,4 +176,4 @@ Aspose.OCR には `GammaCorrectionFilter`、`ColorInversionFilter`、`CropFilter
 
 Happy coding, and may your OCR always be crystal clear! 
 
-![画像 OCR 前処理例](/images/ocr-preprocess-example.png "OCR の前処理手順のイラスト")
+

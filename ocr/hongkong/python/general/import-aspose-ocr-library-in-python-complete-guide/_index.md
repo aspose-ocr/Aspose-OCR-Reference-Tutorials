@@ -220,6 +220,6 @@ print("📝 OCR Result:", result.text)
 
 以下教學與本指南緊密相關，能延伸本章所示技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
-- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/zh-hant/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/zh-hant/net/text-recognition/get-result-as-json/)
+- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/zh-hant/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

@@ -98,7 +98,7 @@ Aprenderás a:
 
 No se requiere documentación externa—simplemente copia‑pega código y un puñado de buenas prácticas.
 
-![Diagrama de cómo verificar la compatibilidad de idioma OCR](image.png "Diagrama que muestra cómo verificar la compatibilidad de idioma OCR en una aplicación de consola C#")
+
 [Diagrama de cómo verificar la compatibilidad de idioma OCR](image.png "Diagrama que muestra cómo verificar la compatibilidad de idioma OCR en una aplicación de consola C#")
 
 ## Respuestas rápidas

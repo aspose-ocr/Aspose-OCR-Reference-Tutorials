@@ -41,7 +41,7 @@ Tudo isso funciona com o pacote NuGet mais recente do Aspose.OCR .NET (v23.11 
 
 ---
 
-![Exemplo de como desinclinar imagem](/images/deskew-example.png "como desinclinar imagem")
+
 
 *A imagem acima mostra um documento escaneado antes e depois da desinclinação.*
 

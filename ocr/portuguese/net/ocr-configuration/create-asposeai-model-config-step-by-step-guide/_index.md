@@ -291,6 +291,6 @@ Teste, ajuste os caminhos e veja como a refinação de OCR pode se tornar simple
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Como Extrair OCR – Configuração de OCR](/ocr/english/net/ocr-configuration/)
-- [Como Definir Valor de Limiar no Reconhecimento de Imagem OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [Como Usar AspOCR: Pré‑processar Filtros de Imagem OCR para .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Como Extrair OCR – Configuração de OCR](/ocr/pt/net/ocr-configuration/)
+- [Como Definir Valor de Limiar no Reconhecimento de Imagem OCR](/ocr/pt/net/ocr-settings/set-threshold-value/)
+- [Como Usar AspOCR: Pré‑processar Filtros de Imagem OCR para .NET](/ocr/pt/net/ocr-optimization/preprocessing-filters-for-image/)

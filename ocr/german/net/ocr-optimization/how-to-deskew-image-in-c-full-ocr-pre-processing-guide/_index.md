@@ -47,7 +47,7 @@ dotnet add package Aspose.OCR
 
 ---
 
-![Beispiel für Bildentzerrung](/images/deskew-example.png "wie man Bild entzerrt")
+
 
 *Alt‑Text: Wie man Bild entzerrt – Vorher und nach der Verarbeitung*
 

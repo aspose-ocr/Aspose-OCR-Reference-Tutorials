@@ -61,7 +61,7 @@ ocr_engine.recognize_handwritten = True
 
 > **Pro tipp:** Ha több nyelven dolgozol, hozz létre külön motor példányt nyelvenként, vagy dinamikusan állítsd át a `ocr_engine.language`‑t minden hívás előtt. Ez elkerüli a nem használt karakterkészletek betöltésének többletterhelését.
 
-![OCR motor konfigurációjának képernyőképe, amely megmutatja, hogyan állítsuk be a nyelvet](/images/ocr-set-language.png "Hogyan állítsuk be a nyelvet az OCR motoron")
+
 
 *Kép alternatív szövege: „Hogyan állítsuk be a nyelvet az OCR motor konfigurációs képernyőjén.”*
 

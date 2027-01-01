@@ -221,7 +221,7 @@ Cada una de estas extensiones se basa en el mismo patrón central que acabamos d
 
 A continuación se muestra un diagrama de flujo sencillo que resume el pipeline OCR offline.  
 
-![Diagrama de flujo de extracción de texto de imagen que muestra descargar → configurar → cargar imagen → reconocer → salida](/images/ocr-flow.png)
+
 
 *Texto alternativo de la imagen:* *Ilustración del pipeline de OCR offline para extraer texto de una imagen.*
 

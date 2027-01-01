@@ -210,7 +210,7 @@ Console.ReadKey();
 
 Αν αντιμετωπίσετε δυσκολίες ή έχετε ιδέες για βελτιώσεις, αφήστε ένα σχόλιο—καλή προγραμματιστική!
 
-![how to enable gpu in OCR engine](/images/ocr-gpu-setup.png "Diagram showing GPU‑enabled OCR pipeline – how to enable gpu")
+
 
 ---
 
@@ -218,6 +218,6 @@ Console.ReadKey();
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετα χαρακτηριστικά API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να κάνετε OCR εικόνας – Εκτέλεση OCR σε εικόνα στην Αναγνώριση Εικόνας OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [Πώς να χρησιμοποιήσετε το Aspose για αναγνώριση εικόνας από ροή στην Αναγνώριση Εικόνας OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Πώς να ορίσετε τιμή κατωφλίου στην Αναγνώριση Εικόνας OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Πώς να κάνετε OCR εικόνας – Εκτέλεση OCR σε εικόνα στην Αναγνώριση Εικόνας OCR](/ocr/el/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Πώς να χρησιμοποιήσετε το Aspose για αναγνώριση εικόνας από ροή στην Αναγνώριση Εικόνας OCR](/ocr/el/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Πώς να ορίσετε τιμή κατωφλίου στην Αναγνώριση Εικόνας OCR](/ocr/el/net/ocr-settings/set-threshold-value/)

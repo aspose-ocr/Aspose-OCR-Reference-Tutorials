@@ -203,7 +203,7 @@ Provalo con lingue diverse, sperimenta l'elaborazione batch o integralo in un se
 
 ---
 
-![estrarre testo da immagine java esempio](/images/ocr-sample.png "estrarre testo da immagine java")  
+  
 [estrarre testo da immagine java esempio](/images/ocr-sample.png "estrarre testo da immagine java")
 
 *Buon coding! Se hai incontrato problemi, sentiti libero di lasciare un commento qui sotto.*

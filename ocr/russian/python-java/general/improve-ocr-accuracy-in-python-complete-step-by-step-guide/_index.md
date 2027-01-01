@@ -62,7 +62,7 @@ url: /ru/python-java/general/improve-ocr-accuracy-in-python-complete-step-by-ste
 
 ---
 
-![Диаграмма, показывающая шаги по улучшению точности OCR в Python](image.png "Рабочий процесс улучшения точности OCR")
+
 
 *Alt text: диаграмма рабочего процесса улучшения точности OCR, иллюстрирующая шаги предобработки и распознавания.*
 
@@ -244,5 +244,5 @@ if __name__ == "__main__":
 
 ## Что стоит изучить дальше?
 
-- [Извлечение текста из изображения – Оптимизация OCR с Aspose.OCR для .NET](/ocr/english/net/ocr-optimization/)
-- [Как извлечь текст из изображения, подготовив прямоугольники в OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Извлечение текста из изображения – Оптимизация OCR с Aspose.OCR для .NET](/ocr/ru/net/ocr-optimization/)
+- [Как извлечь текст из изображения, подготовив прямоугольники в OCR](/ocr/ru/net/ocr-optimization/prepare-rectangles/)

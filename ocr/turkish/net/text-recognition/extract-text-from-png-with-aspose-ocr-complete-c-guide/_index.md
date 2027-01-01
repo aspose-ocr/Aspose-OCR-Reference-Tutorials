@@ -72,7 +72,7 @@ Harici araçlar, manuel dil dosyası indirmeleri yok—sadece .NET projenize ekl
 
 ---
 
-![Diagram of OCR workflow – extract text from png](/images/ocr-workflow.png "Diagram illustrating how a PNG image is processed and converted to text using Aspose OCR")
+
 
 *Image alt text: “Aspose OCR kullanarak C# içinde PNG'den metin çıkarma sürecini gösteren diyagram.”*
 
@@ -238,6 +238,6 @@ Diğer alfabelerle çalışma, performans ayarlamaları ya da bir UI ile entegra
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.OCR kullanarak dil seçimiyle C#'ta görüntü metni çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [OCR'da Dikdörtgenler Hazırlayarak Görüntüden Metin Çıkarma](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Görüntüyü Metne Dönüştür – URL'den Görüntüye OCR Uygulama](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Aspose.OCR kullanarak dil seçimiyle C#'ta görüntü metni çıkarma](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [OCR'da Dikdörtgenler Hazırlayarak Görüntüden Metin Çıkarma](/ocr/tr/net/ocr-optimization/prepare-rectangles/)
+- [Görüntüyü Metne Dönüştür – URL'den Görüntüye OCR Uygulama](/ocr/tr/net/ocr-optimization/perform-ocr-on-image-from-url/)

@@ -195,4 +195,4 @@ Selamat coding, dan nikmati tenaga ekstra yang dibawa akselerasi GPU ke beban ke
 
 ---
 
-![ilustrasi cara mengaktifkan gpu](gpu-ocr-diagram.png "ilustrasi cara mengaktifkan gpu")
+

@@ -255,5 +255,5 @@ Acme Corp.
 
 以下教程涵盖与本指南紧密相关的主题，帮助你在项目中进一步掌握 API 功能并探索替代实现方式，每篇都提供完整可运行的代码示例和逐步解释。
 
-- [使用 Aspose.OCR for .NET 优化图像 OCR](/ocr/english/net/ocr-optimization/)
-- [如何使用 AspOCR：.NET 的图像 OCR 预处理过滤器](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [使用 Aspose.OCR for .NET 优化图像 OCR](/ocr/zh/net/ocr-optimization/)
+- [如何使用 AspOCR：.NET 的图像 OCR 预处理过滤器](/ocr/zh/net/ocr-optimization/preprocessing-filters-for-image/)

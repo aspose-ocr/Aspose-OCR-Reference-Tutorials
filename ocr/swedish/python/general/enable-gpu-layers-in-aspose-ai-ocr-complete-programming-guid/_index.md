@@ -236,5 +236,5 @@ Har du frågor eller stöter på problem? Lämna en kommentar nedan eller kontak
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Förbättra OCR‑noggrannhet med stavningskontroll i bilder](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
-- [Förbättra OCR‑noggrannhet – Detektera områden‑läge i OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
+- [Förbättra OCR‑noggrannhet med stavningskontroll i bilder](/ocr/sv/net/ocr-optimization/result-correction-with-spell-checking/)
+- [Förbättra OCR‑noggrannhet – Detektera områden‑läge i OCR](/ocr/sv/net/text-recognition/ocr-detect-areas-mode/)

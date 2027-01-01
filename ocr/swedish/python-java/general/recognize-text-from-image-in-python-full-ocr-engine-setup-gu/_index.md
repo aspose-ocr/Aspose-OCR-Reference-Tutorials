@@ -245,5 +245,5 @@ Lycka till med kodandet, och tveka inte att ställa frågor i kommentarerna—in
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Extrahera text från bild – Känn igen rad med Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-- [Hur man extraherar text från bild genom att förbereda rektanglar i OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Extrahera text från bild – Känn igen rad med Aspose.OCR](/ocr/sv/net/image-and-drawing-recognition/recognize-line/)
+- [Hur man extraherar text från bild genom att förbereda rektanglar i OCR](/ocr/sv/net/ocr-optimization/prepare-rectangles/)

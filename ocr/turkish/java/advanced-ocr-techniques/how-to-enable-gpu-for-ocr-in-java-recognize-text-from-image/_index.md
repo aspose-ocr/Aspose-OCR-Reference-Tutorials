@@ -93,7 +93,7 @@ GPU destekli bir makineye, Aspose OCR for Java kütüphanesine ve Java 17 (vey
 
 > **Pro ipucu:** Hem entegre hem de ayrık grafiklere sahip dizüstü bilgisayarlarda, sürücü kontrol paneli üzerinden JVM'in ayrık GPU'yu kullanmasını zorlayın; aksi takdirde kütüphane sessizce CPU'ya geri döner.
 
-![GPU'yu etkinleştirme örneği](image.png "GPU'yu etkinleştirme örneği")
+
 [GPU'yu etkinleştirme örneği](image.png "GPU'yu etkinleştirme örneği")
 
 *Alt metin: GPU'yu etkinleştirme örneği, Java kod parçacığını gösteriyor.*

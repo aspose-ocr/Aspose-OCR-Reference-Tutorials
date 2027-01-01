@@ -105,7 +105,7 @@ Aspose इस चरण को बेहद आसान बनाता है:
 ```
 
 प्रोग्राम चलाएँ, फिर `french_invoice_searchable.pdf` खोलें। इनवॉइस में मौजूद किसी शब्द (जैसे “Total”) को खोजने की कोशिश करें। यदि हाइलाइट सही जगह पर दिखे, तो आपने सफलतापूर्वक **create searchable pdf** कर लिया है।  
-![सर्चेबल PDF बनाने का उदाहरण](example.png)<!-- alt text includes primary keyword -->
+<!-- alt text includes primary keyword -->
 
 ### अपेक्षित आउटपुट
 

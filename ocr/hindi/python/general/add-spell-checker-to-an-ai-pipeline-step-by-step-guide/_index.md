@@ -203,6 +203,6 @@ if __name__ == "__main__":
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर करने में मदद करेंगे।
 
-- [इमेज में स्पेल चेकिंग के साथ OCR सटीकता सुधारें](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
-- [OCR पोस्ट प्रोसेसिंग – कैरेक्टर विकल्प प्राप्त करें](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [AspOCR का उपयोग कैसे करें: .NET के लिए इमेज OCR फ़िल्टर प्रीप्रोसेस करें](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [इमेज में स्पेल चेकिंग के साथ OCR सटीकता सुधारें](/ocr/hi/net/ocr-optimization/result-correction-with-spell-checking/)
+- [OCR पोस्ट प्रोसेसिंग – कैरेक्टर विकल्प प्राप्त करें](/ocr/hi/net/text-recognition/get-choices-for-recognized-characters/)
+- [AspOCR का उपयोग कैसे करें: .NET के लिए इमेज OCR फ़िल्टर प्रीप्रोसेस करें](/ocr/hi/net/ocr-optimization/preprocessing-filters-for-image/)

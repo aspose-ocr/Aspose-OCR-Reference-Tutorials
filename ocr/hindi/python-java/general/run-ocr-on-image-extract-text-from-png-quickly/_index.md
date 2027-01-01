@@ -145,7 +145,7 @@ if __name__ == "__main__":
 
 यदि आप PDF सेक्शन को अनकमेंट करेंगे, तो आपको `article_searchable.pdf` भी मिलेगा, जिसे आप किसी भी PDF व्यूअर में खोल सकते हैं और **Ctrl + F** सर्च बॉक्स से तुरंत शब्द खोज सकते हैं।
 
-![Run OCR on image example output](example.png "Run OCR on image – hOCR and PDF results")
+
 
 ## How to Extract Text from PNG Using OcrEngine
 

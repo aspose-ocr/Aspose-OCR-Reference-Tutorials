@@ -73,7 +73,7 @@ url: /th/python/general/recognize-text-from-png-complete-guide-with-aspose-ocr-a
 
 ไม่มีบริการภายนอก ไม่มีเวทมนตร์ที่ซ่อนอยู่—เพียงโค้ด Python ธรรมดาที่คุณสามารถวางลงในไฟล์ `.py` แล้วรันได้
 
-![Diagram of recognize text from png workflow](workflow.png){alt="แผนภาพการทำงานของการจดจำข้อความจาก png"}
+
 
 ## ข้อกำหนดเบื้องต้น
 
@@ -303,6 +303,6 @@ python recognize_text_from_png_batch.py
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดที่ทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจกต์ของคุณ
 
-- [วิธี Batch OCR Images ด้วย List ใน Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [ดึงข้อความจากรูปภาพโดยใช้ OCR Operation บนโฟลเดอร์](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [วิธี OCR ข้อความรูปภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [วิธี Batch OCR Images ด้วย List ใน Aspose.OCR สำหรับ .NET](/ocr/th/net/ocr-configuration/ocr-operation-with-list/)
+- [ดึงข้อความจากรูปภาพโดยใช้ OCR Operation บนโฟลเดอร์](/ocr/th/net/ocr-configuration/ocr-operation-with-folder/)
+- [วิธี OCR ข้อความรูปภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/th/java/ocr-operations/perform-ocr-language-selection/)

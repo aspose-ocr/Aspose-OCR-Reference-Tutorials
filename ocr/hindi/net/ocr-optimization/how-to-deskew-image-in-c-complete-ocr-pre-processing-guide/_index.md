@@ -59,7 +59,7 @@ url: /hi/net/ocr-optimization/how-to-deskew-image-in-c-complete-ocr-pre-processi
 
 बस इतना ही। कोई अतिरिक्त नेटिव लाइब्रेरी नहीं, कोई Docker कंटेनर नहीं—सिर्फ शुद्ध मैनेज्ड कोड।
 
-![इमेज को डेस्क्यू करने, डेनॉइज़ करने, कॉन्ट्रास्ट बढ़ाने, फिर OCR दिखाने वाला आरेख](/images/ocr-pipeline.png "इमेज को डेस्क्यू करने की वर्कफ़्लो – OCR से पहले की प्री‑प्रोसेसिंग स्टेप्स")
+
 
 *इमेज वैकल्पिक टेक्स्ट: “इमेज को डेस्क्यू करने की वर्कफ़्लो, OCR के लिए प्री‑प्रोसेसिंग स्टेप्स को दर्शाता है।”*
 
@@ -222,6 +222,6 @@ Console.WriteLine($"Clean confidence: {cleanConfidence:P2}");
 
 ## संबंधित ट्यूटोरियल
 
-- [Aspose.OCR फ़िल्टर के साथ .NET के लिए इमेज OCR को प्री‑प्रोसेस करें](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [OCR में रेक्टेंगल तैयार करके इमेज से टेक्स्ट निकालने का तरीका](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [OCR इमेज रिकग्निशन में थ्रेशहोल्ड वैल्यू सेट करने का तरीका](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Aspose.OCR फ़िल्टर के साथ .NET के लिए इमेज OCR को प्री‑प्रोसेस करें](/ocr/hi/net/ocr-optimization/preprocessing-filters-for-image/)
+- [OCR में रेक्टेंगल तैयार करके इमेज से टेक्स्ट निकालने का तरीका](/ocr/hi/net/ocr-optimization/prepare-rectangles/)
+- [OCR इमेज रिकग्निशन में थ्रेशहोल्ड वैल्यू सेट करने का तरीका](/ocr/hi/net/ocr-settings/set-threshold-value/)

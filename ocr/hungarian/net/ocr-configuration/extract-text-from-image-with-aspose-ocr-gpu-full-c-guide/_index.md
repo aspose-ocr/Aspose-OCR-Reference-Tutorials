@@ -43,7 +43,7 @@ Végigvezetünk egy teljes, azonnal futtatható C# példán, elmagyarázzuk, mi�
 
 ---
 
-![Diagram a kép szövegének kinyerésének folyamata Aspose OCR GPU motorral](extract-text-from-image-aspose-ocr-gpu.png "kép szövegének kinyerése Aspose OCR GPU-val")
+
 
 ## 1. lépés: Aspose OCR motor inicializálása GPU feldolgozáshoz
 

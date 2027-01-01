@@ -38,7 +38,7 @@ If you’re curious about **extract text from image** for other formats later, t
 
 ---
 
-![Diagram illustrating how to use OCR to convert image to HTML](/images/ocr-process.png){alt="Diagram illustrating how to use OCR to convert image to HTML"}
+
 
 ## Step 1: Set Up the Project and Add the OCR Library
 

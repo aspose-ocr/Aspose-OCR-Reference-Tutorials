@@ -216,6 +216,6 @@ class Program
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在自己的项目中进一步掌握 API 功能并探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步说明。
 
-- [使用 Aspose.OCR 在 C# 中提取图像文本并选择语言](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [在文件夹上执行 OCR 操作以提取图像文本](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [使用 Aspose.OCR 对 .NET 进行 OCR 优化](/ocr/english/net/ocr-optimization/)
+- [使用 Aspose.OCR 在 C# 中提取图像文本并选择语言](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [在文件夹上执行 OCR 操作以提取图像文本](/ocr/zh/net/ocr-configuration/ocr-operation-with-folder/)
+- [使用 Aspose.OCR 对 .NET 进行 OCR 优化](/ocr/zh/net/ocr-optimization/)

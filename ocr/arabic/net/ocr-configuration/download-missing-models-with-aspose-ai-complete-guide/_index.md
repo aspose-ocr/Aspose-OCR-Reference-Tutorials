@@ -256,6 +256,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [معالجة ما بعد OCR – الحصول على خيارات الأحرف](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [كيفية إجراء OCR لنص الصورة مع اللغة باستخدام Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [كيفية حساب OCR باستخدام Aspose.OCR لـ .NET](/ocr/english/net/)
+- [معالجة ما بعد OCR – الحصول على خيارات الأحرف](/ocr/ar/net/text-recognition/get-choices-for-recognized-characters/)
+- [كيفية إجراء OCR لنص الصورة مع اللغة باستخدام Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-language-selection/)
+- [كيفية حساب OCR باستخدام Aspose.OCR لـ .NET](/ocr/ar/net/)

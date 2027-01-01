@@ -268,4 +268,4 @@ A: 该库提供带水印的免费评估模式。生产环境下需要购买许�
 
 尝试一下，调整置信度阈值，感受文档处理工作流的轻松流畅。还有其他问题或想分享的使用案例吗？欢迎在下方留言——祝你 OCR 顺利！
 
-![run OCR on PNG example](run-ocr-on-png.png "run OCR on PNG – visual example of OCR result")
+

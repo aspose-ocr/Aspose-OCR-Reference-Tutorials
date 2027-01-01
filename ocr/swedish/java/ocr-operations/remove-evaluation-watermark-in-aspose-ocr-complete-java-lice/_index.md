@@ -156,7 +156,7 @@ Detta hybridtillvägagångssätt säkerställer att din applikation aldrig krasc
 
 ## Bildillustration
 
-![Diagram som visar hur Java‑appen kontaktar licensservern för att hämta .lic‑filen och sedan kör OCR utan vattenstämpel – remove evaluation watermark‑flöde](/images/remove-evaluation-watermark-diagram.png)
+
 
 *Alt text:* *remove evaluation watermark diagram illustrating server‑based license retrieval for Aspose OCR Java.*
 

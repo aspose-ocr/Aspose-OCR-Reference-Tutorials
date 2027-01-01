@@ -282,4 +282,4 @@ Nächste Schritte? Versuchen Sie, das JSON in ein Front‑End zu speisen, das di
 
 Haben Sie weitere Fragen zu OCR, Aspose oder JSON‑Verarbeitung? Hinterlassen Sie unten einen Kommentar, und viel Spaß beim Coden! 
 
-![Belegbildbeispiel für recognize text from image](receipt.jpg "Belegbildbeispiel")
+

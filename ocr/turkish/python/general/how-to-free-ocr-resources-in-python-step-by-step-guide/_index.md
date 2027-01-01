@@ -311,4 +311,4 @@ Bir sonraki meydan okumaya hazır mısınız? Varsayılan Aspose modelini özel 
 
 Got questions or a clever tip of your own? Drop a comment, share your experience, and let’s keep the OCR community humming. Happy coding! 
 
-![Diagram showing how to free ocr resources after processing](image.png)
+

@@ -194,6 +194,6 @@ if __name__ == "__main__":
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并探索替代实现方式：
 
-- [使用 Aspose OCR 从图像中提取文本 – 步骤指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [在 Aspose.OCR 中为 OCR 文本识别准备页面矩形](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-- [如何使用 OCR - 在不检测文本区域的情况下识别图像](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
+- [使用 Aspose OCR 从图像中提取文本 – 步骤指南](/ocr/zh/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [在 Aspose.OCR 中为 OCR 文本识别准备页面矩形](/ocr/zh/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [如何使用 OCR - 在不检测文本区域的情况下识别图像](/ocr/zh/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)

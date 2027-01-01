@@ -198,6 +198,6 @@ Nyní máte **kompletní, spustitelný příklad**, který ukazuje, jak **rozpoz
 
 Jste připraveni na další výzvu? Zkuste zpracovat dávku obrázků paralelně, experimentujte s jazykovými balíčky nebo kombinujte OCR výstup s natural‑language processing pro automatické kategorizování faktur. Možnosti jsou neomezené — šťastné kódování!
 
-![rozpoznat text z obrázku](/images/ocr-sample.png "příklad rozpoznání textu z obrázku")
+
 
 ---

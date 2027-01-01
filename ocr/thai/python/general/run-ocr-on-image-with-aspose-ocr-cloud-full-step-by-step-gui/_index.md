@@ -157,7 +157,7 @@ This is a handwritten note. It contains mistakes, line breaks, and special chara
 
 ## 🎨 Visual Overview (Run OCR on image Workflow)
 
-![Run OCR on image workflow](run_ocr_on_image_workflow.png "Diagram showing the run OCR on image pipeline from model download to cleaned output")
+
 
 แผนภาพด้านบนสรุป pipeline ทั้งหมด: **download Hugging Face model → configure LLM → initialise AI → OCR engine → AI post‑processor → clean OCR text**.
 

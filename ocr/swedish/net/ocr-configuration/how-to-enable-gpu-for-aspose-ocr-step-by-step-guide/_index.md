@@ -118,7 +118,7 @@ var ocrEngine = new OcrEngine
 
 ### Visuell översikt  
 
-![Diagram som visar hur OCR‑motorn avlastar arbete till GPU:n när “hur du aktiverar gpu” är inställt](/images/enable-gpu-diagram.png){: .center .responsive alt="hur du aktiverar gpu"}
+
 
 [Diagram som visar hur OCR‑motorn avlastar arbete till GPU:n när “hur du aktiverar gpu” är inställt](/images/enable-gpu-diagram.png)
 

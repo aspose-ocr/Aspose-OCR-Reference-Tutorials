@@ -254,4 +254,4 @@ Sinta‑se à vontade para ajustar o `PdfExportOptions` (compressão, versão do
 
 Tem dúvidas sobre escalar isso para milhares de arquivos ou integrá‑lo a uma API ASP.NET? Deixe um comentário abaixo ou me chame no GitHub — feliz codificação!  
 
-![Exemplo de PDF pesquisável](/images/searchable-pdf.png "Exemplo de PDF pesquisável")
+

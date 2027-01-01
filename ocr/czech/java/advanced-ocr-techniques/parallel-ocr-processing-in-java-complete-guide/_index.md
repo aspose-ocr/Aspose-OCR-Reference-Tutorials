@@ -210,6 +210,6 @@ Máte otázky nebo chcete sdílet své vlastní tipy na výkon? Zanechte koment�
 
 ## Související tutoriály
 
-- [rozpoznat textový obrázek s Aspose OCR – Kompletní Java OCR tutoriál](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Extrahovat textové obrázky – Základy OCR s Aspose.OCR pro Java](/ocr/english/java/ocr-basics/)
-- [Převést obrázek na text v Javě pomocí Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [rozpoznat textový obrázek s Aspose OCR – Kompletní Java OCR tutoriál](/ocr/cs/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Extrahovat textové obrázky – Základy OCR s Aspose.OCR pro Java](/ocr/cs/java/ocr-basics/)
+- [Převést obrázek na text v Javě pomocí Aspose.OCR BufferedImage](/ocr/cs/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

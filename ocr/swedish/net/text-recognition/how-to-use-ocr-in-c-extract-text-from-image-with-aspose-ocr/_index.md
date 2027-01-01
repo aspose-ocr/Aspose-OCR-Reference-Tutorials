@@ -40,7 +40,7 @@ Vi kommer att täcka allt från att installera NuGet-paketet till att finjustera
 
 Det är allt. Om du har markerat dessa rutor är du redo att dyka in.
 
-![Diagram som visar OCR-arbetsflöde – hur man använder OCR för att extrahera text från en bild](/images/ocr-workflow.png)
+
 
 ## Steg 1: Installera Aspose.OCR och lägg till namnrymder
 

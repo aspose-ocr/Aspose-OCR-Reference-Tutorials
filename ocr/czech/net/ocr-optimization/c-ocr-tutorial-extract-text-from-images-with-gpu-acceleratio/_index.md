@@ -230,4 +230,4 @@ Vyzkoušejte jej s vlastními dokumenty, experimentujte s předzpracováním a s
 
 ---
 
-![Diagram zobrazující tok c# ocr tutorial, který načítá TIFF, zpracovává obrázek pomocí GPU, spouští OCR a výstupuje text](csharp-ocr-tutorial-diagram.png "c# ocr tutorial diagram – zpracovat obrázek pomocí GPU pro extrakci textu z TIFF")
+

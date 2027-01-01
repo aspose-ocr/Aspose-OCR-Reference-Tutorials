@@ -140,7 +140,7 @@ Bây giờ bạn đã **download ocr model** thành công, đã đặt thư mụ
 
 Dưới đây là một sơ đồ đơn giản thể hiện luồng từ cấu hình tới mô hình sẵn sàng sử dụng.  
 
-![lưu đồ tải mô hình ocr hiển thị cấu hình, tải tự động và đường dẫn cục bộ](/images/download-ocr-model-flow.png)
+
 
 ---
 

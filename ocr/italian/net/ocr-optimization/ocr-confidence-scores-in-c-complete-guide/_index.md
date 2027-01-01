@@ -252,6 +252,6 @@ Buon coding, e che i tuoi punteggi di confidenza rimangano sempre alti!
 
 ## Cosa dovresti imparare dopo?
 
-- [Estrai testo immagine C# con selezione lingua usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Come ottenere le scelte di carattere OCR per i caratteri riconosciuti in Image Recognition](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [Come usare Aspose OCR per risultato JSON in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
+- [Estrai testo immagine C# con selezione lingua usando Aspose.OCR](/ocr/it/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Come ottenere le scelte di carattere OCR per i caratteri riconosciuti in Image Recognition](/ocr/it/net/text-recognition/get-choices-for-recognized-characters/)
+- [Come usare Aspose OCR per risultato JSON in Image Recognition](/ocr/it/net/text-recognition/get-result-as-json/)

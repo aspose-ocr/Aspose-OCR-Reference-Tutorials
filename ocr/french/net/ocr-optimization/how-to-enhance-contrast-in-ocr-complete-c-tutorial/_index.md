@@ -220,7 +220,7 @@ Chaque instance de `OcrEngine` est indépendante, vous pouvez donc lancer plusie
 
 ## Résumé visuel
 
-![how to enhance contrast in OCR preprocessing](/images/ocr-contrast-pipeline.png "Illustration of the image‑processing pipeline that enhances contrast, removes noise, and prepares the image for OCR")
+
 
 *Le diagramme montre le flux depuis l'entrée brute → redressement → débruitage → renforcement du contraste → binarisation → OCR.*
 

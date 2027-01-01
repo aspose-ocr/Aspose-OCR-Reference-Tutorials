@@ -183,7 +183,7 @@ print(f"Structured OCR result saved to {output_path}")
 
 Ниже показан «до‑и‑после» снимок конвейера предобработки. Обратите внимание, как контраст усилился, а шум исчез.
 
-![Предобработка изображения для OCR – оригинал vs обработанный](/images/ocr_preprocess_example.png){: .align-center alt="пример preprocess image for OCR"}
+
 
 *Если вам интересно:* Замените `ocrutil.preprocess` своей процедурой на OpenCV, и вы всё равно будете следовать той же философии **preprocess image for OCR** — порог, фильтр, затем передача в движок.
 
@@ -215,6 +215,6 @@ print(f"Structured OCR result saved to {output_path}")
 
 Следующие руководства охватывают тесно связанные темы, развивая техники, продемонстрированные в этом гайде. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/ru/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/ru/net/ocr-optimization/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/ru/net/ocr-settings/set-threshold-value/)

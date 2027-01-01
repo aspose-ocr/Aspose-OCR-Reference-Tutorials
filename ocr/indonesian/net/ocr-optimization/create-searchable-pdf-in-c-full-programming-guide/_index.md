@@ -47,7 +47,7 @@ Dalam tutorial ini kami akan membahas seluruh proses, mulai dari mengonfigurasi 
 
 Jika Anda sudah memiliki semuanya, mari kita mulai.
 
-![Buat PDF yang dapat dicari dengan Aspose OCR](image.png "Buat PDF yang dapat dicari dengan Aspose OCR")
+
 
 ## Buat PDF yang Dapat Dicari – Ikhtisar
 

@@ -207,7 +207,7 @@ Searchable PDF created.
 - دمج **اكتشاف اللغة** لـ OCR متعدد اللغات (`new OcrConfig().setLanguage("fr")`).
 - تصدير نص OCR المخفي كملف `.txt` منفصل لأغراض الأرشفة.
 
-![create searchable pdf example](image.png "create searchable pdf example")
+
 
 *توضح الصورة تحويل PNG إلى PDF قابل للبحث ومضغط باستخدام سطر واحد من كود Java.*
 
@@ -223,6 +223,6 @@ Searchable PDF created.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [التعرف على نص PDF – عمليات OCR باستخدام Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-- [التعرف على مستندات PDF باستخدام OCR في Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [كيفية تنفيذ OCR على PDF في .NET باستخدام Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [التعرف على نص PDF – عمليات OCR باستخدام Aspose.OCR for Java](/ocr/ar/java/ocr-operations/)
+- [التعرف على مستندات PDF باستخدام OCR في Aspose.OCR for Java](/ocr/ar/java/ocr-operations/recognize-pdf/)
+- [كيفية تنفيذ OCR على PDF في .NET باستخدام Aspose.OCR](/ocr/ar/net/text-recognition/recognize-pdf/)

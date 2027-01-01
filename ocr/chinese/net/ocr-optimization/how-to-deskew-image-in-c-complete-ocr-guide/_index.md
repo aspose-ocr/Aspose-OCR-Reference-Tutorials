@@ -228,4 +228,4 @@ Aspose.OCR 可以将 PDF 页面读取为图像，但您需要先使用 Aspose.PD
 
 --- 
 
-![校正图像示例](/images/deskew-example.png "校正图像")
+

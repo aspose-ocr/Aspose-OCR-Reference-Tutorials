@@ -250,4 +250,4 @@ if __name__ == "__main__":
 
 有问题或想分享自己的技巧？留下评论，分享你的经验，让 OCR 社区一起进步。祝编码愉快！
 
-![Diagram showing how to free ocr resources after processing](image.png)
+

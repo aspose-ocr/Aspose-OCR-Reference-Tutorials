@@ -190,6 +190,6 @@ python ocr_pdf.py
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να κάνετε OCR PDF σε .NET με το Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Αναγνώριση Κειμένου PDF – Λειτουργίες OCR με το Aspose.OCR για Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [Μετατροπή Εικόνων σε PDF C# – Αποθήκευση Πολυσελίδας OCR Αποτελέσματος](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
+- [Πώς να κάνετε OCR PDF σε .NET με το Aspose.OCR](/ocr/el/net/text-recognition/recognize-pdf/)
+- [Αναγνώριση Κειμένου PDF – Λειτουργίες OCR με το Aspose.OCR για Java](/ocr/el/java/ocr-operations/recognize-pdf/)
+- [Μετατροπή Εικόνων σε PDF C# – Αποθήκευση Πολυσελίδας OCR Αποτελέσματος](/ocr/el/net/ocr-optimization/save-multipage-result-as-document/)

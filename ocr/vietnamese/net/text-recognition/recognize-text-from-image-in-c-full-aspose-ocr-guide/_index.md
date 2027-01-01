@@ -173,4 +173,4 @@ Bước tiếp theo? Hãy thử đưa JSON vào một chỉ mục tìm kiếm, k
 
 Có câu hỏi về các trường hợp đặc biệt hoặc tối ưu hiệu năng? Để lại bình luận bên dưới—chúc bạn lập trình vui! 
 
-![nhận dạng văn bản từ hình ảnh demo](/images/ocr-demo.png "Sơ đồ mô tả cách Aspose OCR nhận dạng văn bản từ hình ảnh")
+

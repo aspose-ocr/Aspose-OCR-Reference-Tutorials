@@ -201,6 +201,6 @@ Chúc lập trình vui vẻ!
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [cách chạy OCR với Aspose AI – Hướng dẫn từng bước](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
-- [Cách sửa kết quả OCR với Aspose OCR và Hugging Face – Hướng dẫn từng bước](/ocr/english/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
-- [Cách giải phóng tài nguyên OCR trong Python – Hướng dẫn từng bước](/ocr/english/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/)
+- [cách chạy OCR với Aspose AI – Hướng dẫn từng bước](/ocr/vi/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
+- [Cách sửa kết quả OCR với Aspose OCR và Hugging Face – Hướng dẫn từng bước](/ocr/vi/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
+- [Cách giải phóng tài nguyên OCR trong Python – Hướng dẫn từng bước](/ocr/vi/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/)

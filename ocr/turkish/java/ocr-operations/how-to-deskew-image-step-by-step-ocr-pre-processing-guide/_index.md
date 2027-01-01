@@ -120,7 +120,7 @@ Total: $1,234.56
 
 Aşağıda döndürülmüş, gürültülü bir makbuzun küçük bir ön izlemesi yer alıyor. Eğikliği fark edin—kodumuz sizin için bunu düzeltecek.
 
-![görüntüyü eğikliği düzeltme örneği](deskew-demo.png "görüntüyü eğikliği düzeltme")
+
 
 *Alt metin: görüntüyü eğikliği düzeltme – işleme öncesi ve sonrası.*
 

@@ -264,6 +264,6 @@ python handwritten_ocr.py
 
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
-- [استخراج النص من الصورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [كيفية استخراج النص من الصورة عبر إعداد المستطيلات في OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [استخراج النص من صورة Java باستخدام Aspose.OCR وضعية اكتشاف المناطق](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [استخراج النص من الصورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/ar/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [كيفية استخراج النص من الصورة عبر إعداد المستطيلات في OCR](/ocr/ar/net/ocr-optimization/prepare-rectangles/)
+- [استخراج النص من صورة Java باستخدام Aspose.OCR وضعية اكتشاف المناطق](/ocr/ar/java/ocr-operations/perform-ocr-detect-areas-mode/)

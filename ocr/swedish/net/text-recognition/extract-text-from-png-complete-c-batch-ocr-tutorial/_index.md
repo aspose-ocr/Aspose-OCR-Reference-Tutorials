@@ -39,7 +39,7 @@ I den här handledningen går vi igenom en färdig‑att‑köra konsolapp som g
 
 Det är allt. Om du redan har detta är du redo att köra.
 
-![extract text from png example](image.png "extract text from png demo screenshot")
+
 
 *Bildtext: “extrahera text från png med C# batch OCR”*
 

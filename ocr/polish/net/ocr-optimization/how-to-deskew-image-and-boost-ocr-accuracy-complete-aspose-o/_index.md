@@ -288,10 +288,10 @@ Wypróbuj, eksperymentuj z dodatkowymi filtrami i obserwuj, jak wyniki OCR przec
 
 ---
 
-![Deskewed image example](deskewed_example.png){alt="jak prostować obraz przy użyciu Aspose OCR"}
+
 
 ## Powiązane samouczki
 
-- [Przetwarzanie obrazu OCR przy użyciu filtrów Aspose.OCR dla .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Jak ustawić wartość progową w rozpoznawaniu obrazu OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [Jak wykonać OCR obrazu – Przeprowadź OCR na obrazie w rozpoznawaniu obrazu OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Przetwarzanie obrazu OCR przy użyciu filtrów Aspose.OCR dla .NET](/ocr/pl/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Jak ustawić wartość progową w rozpoznawaniu obrazu OCR](/ocr/pl/net/ocr-settings/set-threshold-value/)
+- [Jak wykonać OCR obrazu – Przeprowadź OCR na obrazie w rozpoznawaniu obrazu OCR](/ocr/pl/net/image-and-drawing-recognition/perform-ocr-on-image/)

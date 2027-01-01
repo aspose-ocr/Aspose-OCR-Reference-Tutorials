@@ -183,4 +183,4 @@ namespace ExtractCyrillicDemo
 
 尝试在自己的截图上运行，换用阿拉伯语或中文语言包，感受同一套流程在全球范围的适用性。祝编码愉快，愿你的 OCR 结果始终清晰如晶！ 
 
-![Extract text from image example](extract-text-from-image.png "Extract text from image example")
+

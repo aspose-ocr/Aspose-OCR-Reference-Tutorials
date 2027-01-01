@@ -240,7 +240,7 @@ Pokud výstup vypadá poškozeně, dvakrát zkontrolujte, že zdrojový obrázek
 
 ## Příklad obrázku (vizuální pomůcka)
 
-![příklad, jak vyrovnat obrázek](/images/deskew-example.png)
+
 
 *Obrázek ukazuje před/po 12° natočeném, šumivém skenu, který byl vyrovnán a vyčištěn.*
 

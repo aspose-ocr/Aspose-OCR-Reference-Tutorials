@@ -79,7 +79,7 @@ Aspose.OCR obsługuje **ponad 50 formatów obrazów**, może przetwarzać **wiel
 
 > **Wskazówka:** Umieść plik TIFF w tym samym katalogu co kod źródłowy lub odwołaj się do niego za pomocą ścieżki bezwzględnej; silnik obsłuży podział na kafelki wewnętrznie, więc nie musisz samodzielnie dzielić obrazu.
 
-![Create OCR Engine Java workflow](ocr-workflow.png){alt="Diagram przepływu tworzenia silnika OCR w Javie"}  
+  
 [Diagram przepływu tworzenia silnika OCR w Javie](ocr-workflow.png)
 
 ## Jak wyodrębnić tekst z TIFF w Javie?

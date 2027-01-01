@@ -36,7 +36,7 @@ url: /zh-hant/net/text-recognition/how-to-perform-ocr-in-c-extract-text-and-writ
 
 就這樣。如果你已備妥上述項目，就可以開始了。
 
-![如何執行 OCR 示例](ocr-example.png "如何在 C# 中執行 OCR")
+
 
 *圖片說明：展示 C# 主控台應用程式處理 PNG 的 OCR 示意圖。*
 

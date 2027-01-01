@@ -291,6 +291,6 @@ ai_processor.set_dictionary(custom_dict)
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโครงการของคุณ.
 
-- [ดึงข้อความจากภาพ – การปรับแต่ง OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-optimization/)
-- [ปรับปรุงความแม่นยำของ OCR ด้วยการตรวจสอบการสะกดในภาพ](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
-- [ปรับปรุงความแม่นยำของ OCR – โหมดตรวจจับพื้นที่ใน OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
+- [ดึงข้อความจากภาพ – การปรับแต่ง OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/th/net/ocr-optimization/)
+- [ปรับปรุงความแม่นยำของ OCR ด้วยการตรวจสอบการสะกดในภาพ](/ocr/th/net/ocr-optimization/result-correction-with-spell-checking/)
+- [ปรับปรุงความแม่นยำของ OCR – โหมดตรวจจับพื้นที่ใน OCR](/ocr/th/net/text-recognition/ocr-detect-areas-mode/)

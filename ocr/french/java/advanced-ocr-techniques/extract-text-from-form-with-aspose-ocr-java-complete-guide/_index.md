@@ -242,6 +242,6 @@ What’s next? Try expanding the ROI to capture multiple fields, experiment with
 
 ## Related Tutorials
 
-- [Extraire du texte d'images – Bases de l'OCR avec Aspose.OCR pour Java](/ocr/english/java/ocr-basics/)
-- [Extraire du texte d'une image Java avec le mode Détection de zones d'Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Comment OCR le texte d'une image avec la langue en utilisant Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Extraire du texte d'images – Bases de l'OCR avec Aspose.OCR pour Java](/ocr/fr/java/ocr-basics/)
+- [Extraire du texte d'une image Java avec le mode Détection de zones d'Aspose.OCR](/ocr/fr/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Comment OCR le texte d'une image avec la langue en utilisant Aspose.OCR](/ocr/fr/java/ocr-operations/perform-ocr-language-selection/)

@@ -201,4 +201,4 @@ Langkah selanjutnya? Coba matikan flag GPU untuk melihat perbedaan performa, ber
 
 Selamat coding, semoga kwitansi Anda selalu dapat dibaca!  
 
-![run OCR on image example](/images/run-ocr-on-image.png "run OCR on image – Java example")
+

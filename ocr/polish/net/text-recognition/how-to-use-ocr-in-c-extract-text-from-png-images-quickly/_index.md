@@ -225,4 +225,4 @@ Wypróbuj to na własnych dokumentach, eksperymentuj z różnymi językami i mo�
 - **Czyszczenie po OCR** przy użyciu wyrażeń regularnych w celu normalizacji dat, kwot lub identyfikatorów.  
 - **Integracja z Azure Cognitive Services** jeśli potrzebujesz OCR w chmurze z dodatkowymi funkcjami.  
 
-Śmiało zostaw komentarz, jeśli napotkasz problemy, lub podziel się, jak rozbudowałeś ten podstawowy przepływ. Szczęśliwego kodowania!   (Image: ![OCR result screenshot showing extracted text](/images/ocr-result.png){.align-center alt="jak używać OCR przykład wyjścia"} )
+Śmiało zostaw komentarz, jeśli napotkasz problemy, lub podziel się, jak rozbudowałeś ten podstawowy przepływ. Szczęśliwego kodowania!   (Image:  )

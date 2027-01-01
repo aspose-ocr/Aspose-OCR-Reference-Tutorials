@@ -48,7 +48,7 @@ Trong hướng dẫn này, chúng ta sẽ đi qua một **python ocr example** m
 
 ---
 
-![Sơ đồ quy trình Extract PDF Text OCR](extract-pdf-text-ocr.png "Sơ đồ quy trình extract pdf text OCR")
+
 
 *Alt text: Sơ đồ minh họa quy trình extract pdf text OCR trong Python.*
 
@@ -210,5 +210,5 @@ Nếu gặp vấn đề, hãy kiểm tra lại PDF thực sự chứa hình ản
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Trích xuất Văn bản Hình ảnh – Cơ bản OCR với Aspose.OCR cho Java](/ocr/english/java/ocr-basics/)
-- [Cách OCR Văn bản Hình ảnh với Ngôn ngữ Sử dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Trích xuất Văn bản Hình ảnh – Cơ bản OCR với Aspose.OCR cho Java](/ocr/vi/java/ocr-basics/)
+- [Cách OCR Văn bản Hình ảnh với Ngôn ngữ Sử dụng Aspose.OCR](/ocr/vi/java/ocr-operations/perform-ocr-language-selection/)

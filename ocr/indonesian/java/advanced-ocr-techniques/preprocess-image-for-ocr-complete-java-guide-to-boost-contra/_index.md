@@ -205,7 +205,7 @@ Jika Anda perlu memeriksa apa yang dilihat engine OCR setelah pra‑pemrosesan, 
         ImageIO.write(processed, "png", new File("processed.png"));
 ```
 
-![preprocess image for OCR example](/images/ocr-preprocess-example.png "preprocess image for OCR – before and after contrast boost")
+
 [preprocess image for OCR example](/images/ocr-preprocess-example.png "preprocess image for OCR – before and after contrast boost")
 
 *Gambar di atas menggambarkan bagaimana peningkatan kontras dan denoising mengubah pemindaian yang buram menjadi gambar bersih yang siap OCR.*

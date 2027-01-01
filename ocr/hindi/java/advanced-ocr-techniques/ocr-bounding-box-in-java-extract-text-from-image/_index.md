@@ -61,7 +61,7 @@ Text: "Hello World"  Confidence: 0.97  Box: (x=12, y=45, width=210, height=30)
 
 अब चलिए शुरू करते हैं।
 
-![OCR bounding box example](ocr-bounding-box.png "OCR bounding box example")
+
 
 ## OCR बाउंडिंग बॉक्स: इंजन सेटअप करना
 
@@ -185,6 +185,6 @@ public class OcrBoundingBoxDemo {
 
 निम्नलिखित ट्यूटोरियल्स निकटता से संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करेंगे।
 
-- [जावा में Aspose.OCR डिटेक्ट एरिया मोड के साथ इमेज से टेक्स्ट निकालें](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [इमेज से टेक्स्ट निकालें – जावा के लिए Aspose.OCR के साथ OCR मूल बातें](/ocr/english/java/ocr-basics/)
-- [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट को OCR कैसे करें](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [जावा में Aspose.OCR डिटेक्ट एरिया मोड के साथ इमेज से टेक्स्ट निकालें](/ocr/hi/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [इमेज से टेक्स्ट निकालें – जावा के लिए Aspose.OCR के साथ OCR मूल बातें](/ocr/hi/java/ocr-basics/)
+- [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट को OCR कैसे करें](/ocr/hi/java/ocr-operations/perform-ocr-language-selection/)

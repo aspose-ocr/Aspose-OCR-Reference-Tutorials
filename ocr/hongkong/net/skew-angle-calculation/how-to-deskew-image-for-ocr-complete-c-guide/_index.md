@@ -218,4 +218,4 @@ Hello World
 
 祝程式開發順利，願你的影像永遠保持完美水平！
 
-![校正後文件的示意圖](deskewed_example.png "如何校正影像")
+

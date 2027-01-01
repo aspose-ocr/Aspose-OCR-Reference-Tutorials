@@ -40,7 +40,7 @@ Si alguna vez apuntaste la cámara del móvil a un recibo, un cartel o un formul
 
 No se requieren herramientas externas sofisticadas, solo la biblioteca Aspose.OCR y un poco de conocimiento de C#.
 
-![Ejemplo de cómo enderezar una imagen](/images/deskew-demo.png "Cómo enderezar una imagen – original vs corregida")
+
 
 ---
 

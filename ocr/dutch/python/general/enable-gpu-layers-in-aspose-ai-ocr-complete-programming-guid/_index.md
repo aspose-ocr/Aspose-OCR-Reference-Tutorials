@@ -236,5 +236,5 @@ Vragen of tegen een probleem aangelopen? Laat een reactie achter of bezoek de As
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken uit deze gids. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om extra API‑functies onder de knie te krijgen en alternatieve implementaties in je eigen projecten te verkennen.
 
-- [Improve OCR Accuracy with Spell Checking in Images](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
-- [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
+- [Improve OCR Accuracy with Spell Checking in Images](/ocr/nl/net/ocr-optimization/result-correction-with-spell-checking/)
+- [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/nl/net/text-recognition/ocr-detect-areas-mode/)

@@ -213,4 +213,4 @@ Prêt pour l'étape suivante ? Essayez de faire passer un lot de fichiers par le
 
 Bon codage, et que vos résultats OCR soient toujours précis ! 🚀
 
-![Diagramme d'un pipeline de prétraitement OCR montrant les étapes : charger l'image → redressement intelligent → réduction du bruit → OCR → texte de sortie](ocr-preprocessing-pipeline.png "diagramme du pipeline de prétraitement OCR")
+

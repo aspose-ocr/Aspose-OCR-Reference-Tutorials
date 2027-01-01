@@ -39,7 +39,7 @@ Imaginez que vous développez une application de suivi des dépenses et que vous
 
 Aucune configuration supplémentaire n'est requise ; la bibliothèque inclut tous les modèles OCR nécessaires.
 
-![Image de reçu pour le traitement OCR – comment exécuter OCR](receipt.png)
+
 
 > *Texte alternatif : Image de reçu pour le traitement OCR – comment exécuter OCR*
 

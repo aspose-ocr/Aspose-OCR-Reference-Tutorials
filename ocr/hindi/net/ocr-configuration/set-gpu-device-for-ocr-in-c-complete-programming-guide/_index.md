@@ -231,4 +231,4 @@ class GpuDemo
 
 यदि आपको कोई समस्या आती है तो टिप्पणी छोड़ें, और हैप्पी कोडिंग!
 
-![Diagram showing how to set GPU device for OCR processing](set-gpu-device.png "set GPU device")
+

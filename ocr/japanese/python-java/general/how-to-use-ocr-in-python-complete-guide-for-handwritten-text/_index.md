@@ -249,6 +249,6 @@ OCRは魔法ではなく、クリーンな入力と適切な後処理で性能�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースは完全な動作コード例とステップバイステップの解説を含んでおり、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [AspOCR の使い方：.NET 向け画像 OCR フィルタの前処理](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [OCR で画像からテキストを抽出するための矩形準備](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Aspose.OCR を使用した言語選択付き C# 画像テキスト抽出](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [AspOCR の使い方：.NET 向け画像 OCR フィルタの前処理](/ocr/ja/net/ocr-optimization/preprocessing-filters-for-image/)
+- [OCR で画像からテキストを抽出するための矩形準備](/ocr/ja/net/ocr-optimization/prepare-rectangles/)
+- [Aspose.OCR を使用した言語選択付き C# 画像テキスト抽出](/ocr/ja/net/ocr-configuration/ocr-operation-with-language-selection/)

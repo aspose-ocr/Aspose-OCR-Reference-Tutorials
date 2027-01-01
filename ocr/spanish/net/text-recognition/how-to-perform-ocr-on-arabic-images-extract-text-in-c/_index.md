@@ -40,7 +40,7 @@ En este tutorial verás una solución completa y ejecutable que **extrae texto �
 
 Eso es todo. Sin SDK pesados, sin claves de nube, solo unas pocas líneas de C#.
 
-![how to perform OCR on Arabic sign](/images/arabic_sign.jpg)
+
 
 *Texto alternativo de la imagen: cómo realizar OCR en señal árabe*
 

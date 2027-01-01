@@ -198,7 +198,7 @@ Wir haben ein **java ocr tutorial** durchlaufen, das zeigt, wie man mit Aspose O
 
 Probieren Sie es mit verschiedenen Sprachen aus, versuchen Sie die Stapelverarbeitung oder binden Sie es in einen Webservice ein – was auch immer Sie wählen, Sie haben nun eine solide Grundlage für jedes OCR‑bezogene Java‑Projekt.
 
-![Beispiel für Text aus Bild Java](/images/ocr-sample.png "Beispiel für Text aus Bild Java")  
+  
 [Beispiel für Text aus Bild Java](/images/ocr-sample.png "Beispiel für Text aus Bild Java")
 
 *Viel Spaß beim Coden! Wenn Sie auf Probleme stoßen, hinterlassen Sie gerne einen Kommentar unten.*

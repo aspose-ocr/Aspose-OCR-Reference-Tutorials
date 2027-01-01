@@ -168,7 +168,7 @@ Penyesuaian ini membuat **java ocr example** cukup fleksibel untuk proyek multi�
 
 Berikut diagram sederhana yang menunjukkan alur dari **image to text java** processing.  
 
-![Diagram alur image to text java – memuat gambar, pra‑pemrosesan (deskew, binarisasi), OCR, output teks](image-to-text-java-workflow.png)
+
 
 ## Menguji Pengaturan Anda
 

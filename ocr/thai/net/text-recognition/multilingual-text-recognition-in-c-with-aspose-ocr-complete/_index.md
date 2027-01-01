@@ -238,4 +238,4 @@ Happy coding, and may your OCR results always be crystal‑clear!
 
 ---
 
-![แผนภาพแสดงกระบวนการจดจำข้อความหลายภาษา – โหลดภาพ, ตั้งค่าภาษา, รัน OCR, รับข้อความ](/images/multilingual-ocr-flow.png "แผนภาพกระบวนการจดจำข้อความหลายภาษา")
+

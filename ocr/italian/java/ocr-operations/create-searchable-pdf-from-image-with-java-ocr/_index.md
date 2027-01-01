@@ -106,7 +106,7 @@ Dietro le quinte, la libreria crea un livello di testo invisibile allineato all�
 ```
 
 Esegui il programma, poi apri `french_invoice_searchable.pdf`. Prova a cercare una parola che sai comparire nella fattura (ad esempio “Total”). Se l’evidenziazione cade nel punto giusto, hai **create searchable pdf** con successo.  
-![Esempio di PDF ricercabile](example.png)<!-- alt text includes primary keyword -->
+<!-- alt text includes primary keyword -->
 
 ### Expected output
 

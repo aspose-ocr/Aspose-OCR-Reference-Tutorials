@@ -213,7 +213,7 @@ To je celý program — žádné externí služby, žádné skryté konfiguračn
 
 ## Vizuální přehled
 
-![jak povolit gpu pro OCR](gpu-ocr-diagram.png "Diagram ukazující tok od načtení obrázku po GPU‑akcelerovaný OCR")
+
 
 [jak povolit gpu pro OCR](gpu-ocr-diagram.png "Diagram ukazující tok od načtení obrázku po GPU‑akcelerovaný OCR")
 

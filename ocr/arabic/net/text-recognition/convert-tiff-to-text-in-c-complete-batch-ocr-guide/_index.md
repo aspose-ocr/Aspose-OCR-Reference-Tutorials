@@ -61,7 +61,7 @@ url: /ar/net/text-recognition/convert-tiff-to-text-in-c-complete-batch-ocr-guide
 
 هذا كل شيء. لا خدمات خارجية، لا مفاتيح API، فقط C# صافية وAspose.
 
-![لقطة شاشة لملف TIFF يتم معالجته والملف النصي الناتج](/images/ocr-result.png "نتيجة OCR تُظهر تحويل TIFF إلى نص")
+
 
 *(نص بديل: لقطة شاشة تُظهر تحويل TIFF إلى نص على الشاشة)*
 
@@ -188,6 +188,6 @@ class Program
 
 ## دروس ذات صلة
 
-- [استخراج النص من الصور باستخدام عملية OCR على المجلدات](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [استخراج النص من الصورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/english/net/ocr-optimization/)
-- [استخراج نص الصورة في C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [استخراج النص من الصور باستخدام عملية OCR على المجلدات](/ocr/ar/net/ocr-configuration/ocr-operation-with-folder/)
+- [استخراج النص من الصورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/ar/net/ocr-optimization/)
+- [استخراج نص الصورة في C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/ar/net/ocr-configuration/ocr-operation-with-language-selection/)

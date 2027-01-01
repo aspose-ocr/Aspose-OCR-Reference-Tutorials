@@ -37,7 +37,7 @@ In this tutorial we’ll walk through a complete, end‑to‑end solution.  By t
 
 That’s it.  If you’ve got those, we can jump straight into the code.
 
-![how to ocr image example](/images/ocr-demo.png){alt="how to ocr image example"}
+
 
 ## Step 1: Initialize the OCR Engine – how to ocr image correctly  
 

@@ -76,7 +76,7 @@ In deze tutorial lopen we de exacte stappen door om **afbeelding naar PDF te con
 
 ---
 
-![Voorbeeld van een zoekbare PDF die een factuurafbeelding toont die is omgezet naar een PDF met verborgen tekstlaag](/images/create-searchable-pdf.png)
+
 
 ## Stap 1: OCR‑engine initialiseren – **how to ocr image**
 
@@ -232,6 +232,6 @@ Klaar voor de volgende uitdaging? Probeer watermerken toe te voegen, meerdere do
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe PDF OCR’en in .NET met Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Afbeeldingen naar PDF converteren C# – Meerdere OCR‑resultaten opslaan](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [Hoe afbeelding OCR’en – OCR uitvoeren op afbeelding in OCR‑afbeeldingsherkenning](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Hoe PDF OCR’en in .NET met Aspose.OCR](/ocr/nl/net/text-recognition/recognize-pdf/)
+- [Afbeeldingen naar PDF converteren C# – Meerdere OCR‑resultaten opslaan](/ocr/nl/net/ocr-optimization/save-multipage-result-as-document/)
+- [Hoe afbeelding OCR’en – OCR uitvoeren op afbeelding in OCR‑afbeeldingsherkenning](/ocr/nl/net/image-and-drawing-recognition/perform-ocr-on-image/)

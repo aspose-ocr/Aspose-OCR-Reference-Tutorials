@@ -270,5 +270,5 @@ INFO:root:AI engine ready for inference.
 
 以下教學涵蓋與本指南技術密切相關的主題。每個資源皆提供完整可運作的程式碼範例與逐步說明，協助您掌握額外的 API 功能，並在自己的專案中探索替代實作方式。
 
-- [列出快取模型 – 如何檢視快取資料夾並顯示快取目錄](/ocr/english/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
-- [如何在 Python 中刪除檔案 – 清除模型快取教學](/ocr/english/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)
+- [列出快取模型 – 如何檢視快取資料夾並顯示快取目錄](/ocr/zh-hant/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
+- [如何在 Python 中刪除檔案 – 清除模型快取教學](/ocr/zh-hant/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)

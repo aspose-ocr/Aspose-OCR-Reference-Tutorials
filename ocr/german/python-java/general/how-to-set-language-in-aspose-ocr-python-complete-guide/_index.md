@@ -156,7 +156,7 @@ Wenn Sie die genauen Codes sehen, die Sie dem Wörterbuch hinzugefügt haben, ha
 
 ## Visuelle Referenz
 
-![how to set language in Aspose OCR Beispiel](image.png "Screenshot, der zeigt, wie man die Sprache in Aspose OCR Python Beispiel festlegt")
+
 
 *Alt-Text:* **how to set language** Screenshot, die die Zuweisung der Spracheigenschaft in einer Python‑IDE veranschaulicht.
 

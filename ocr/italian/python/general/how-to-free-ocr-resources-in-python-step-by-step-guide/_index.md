@@ -252,4 +252,4 @@ Pronto per la prossima sfida? Prova a sostituire il modello Aspose predefinito c
 
 Hai domande o un suggerimento intelligente? Lascia un commento, condividi la tua esperienza, e manteniamo viva la community OCR. Buon coding! 
 
-![Diagramma che mostra come liberare le risorse OCR dopo l'elaborazione](image.png)
+

@@ -98,7 +98,7 @@ url: /el/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-g
 
 Δεν απαιτείται εξωτερική τεκμηρίωση — απλώς αντιγράψτε‑και‑επικολλήστε κώδικα και μια σειρά από βέλτιστες πρακτικές.
 
-![How to check OCR language support diagram](image.png "Diagram showing how to check OCR language support in a C# console app")
+
 [How to check OCR language support diagram](image.png "Diagram showing how to check OCR language support in a C# console app")
 
 ## Γρήγορες απαντήσεις

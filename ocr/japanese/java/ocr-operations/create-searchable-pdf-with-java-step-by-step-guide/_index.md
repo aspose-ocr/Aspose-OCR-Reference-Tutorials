@@ -52,7 +52,7 @@ implementation 'com.aspose:aspose-ocr:23.9'
 
 前提条件が整ったので、いよいよコードに入りましょう。
 
-![スキャンした文書が検索可能なテキストに変換される様子を示すイラスト](/images/create-searchable-pdf.png)
+
 
 *Image alt text: create searchable pdf illustration*
 

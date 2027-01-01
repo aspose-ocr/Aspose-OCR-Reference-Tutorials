@@ -240,7 +240,7 @@ If the output looks garbled, double‑check that the source image isn’t rotate
 
 ## Image Example (Visual Aid)
 
-![how to deskew image example](/images/deskew-example.png)
+
 
 *The picture shows a before/after of a 12° rotated, noisy scan that has been deskewed and cleaned.*
 

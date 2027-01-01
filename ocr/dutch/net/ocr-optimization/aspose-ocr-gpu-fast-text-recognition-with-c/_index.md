@@ -198,7 +198,7 @@ Sla dit op als `Program.cs`, herstel de NuGet‑pakketten (`dotnet add package A
 
 ## Visueel Overzicht
 
-![Aspose OCR GPU voorbeeld dat console-uitvoer met tekenaantal toont](aspose-ocr-gpu-example.png "aspose ocr gpu")
+
 
 *Afbeeldings‑alt‑tekst bevat het primaire zoekwoord voor SEO.*
 

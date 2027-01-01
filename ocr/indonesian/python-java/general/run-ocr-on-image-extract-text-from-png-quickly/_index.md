@@ -145,7 +145,7 @@ Output **yang diharapkan** adalah file `.hocr` ber-encoding UTF‑8 yang terliha
 
 Jika Anda meng-uncomment bagian PDF, Anda juga akan mendapatkan `article_searchable.pdf`, yang dapat Anda buka di penampil PDF apa pun dan gunakan kotak pencarian **Ctrl + F** untuk menemukan kata secara instan.
 
-![Contoh output menjalankan OCR pada gambar](example.png "Jalankan OCR pada gambar – hasil hOCR dan PDF")
+
 
 ## Cara Mengekstrak Teks dari PNG Menggunakan OcrEngine
 

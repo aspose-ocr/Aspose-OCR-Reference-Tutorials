@@ -207,6 +207,6 @@ scattering, gives the sky its characteristic blue hue during daylight.
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดที่ทำงานได้เต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑โดย‑ขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้ในโครงการของคุณเอง
 
-- [วิธีตั้งค่าไลเซนส์และตรวจสอบไลเซนส์ Aspose.OCR ใน Java](/ocr/english/java/ocr-basics/set-license/)
-- [วิธีทำ OCR ข้อความในรูปภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [วิธีดึงข้อความจากรูปภาพจากสตรีมโดยใช้ Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [วิธีตั้งค่าไลเซนส์และตรวจสอบไลเซนส์ Aspose.OCR ใน Java](/ocr/th/java/ocr-basics/set-license/)
+- [วิธีทำ OCR ข้อความในรูปภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/th/java/ocr-operations/perform-ocr-language-selection/)
+- [วิธีดึงข้อความจากรูปภาพจากสตรีมโดยใช้ Aspose OCR](/ocr/th/net/image-and-drawing-recognition/recognize-image-from-stream/)

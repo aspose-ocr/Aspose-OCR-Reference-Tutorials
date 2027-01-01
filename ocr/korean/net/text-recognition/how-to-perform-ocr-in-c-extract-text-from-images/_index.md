@@ -234,6 +234,6 @@ catch (Exception ex)
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 한 밀접한 주제를 다룹니다. 각 자료에는 단계별 설명과 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [C#에서 OCR 사용 방법 – 이미지 파일에서 텍스트 추출](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-files/)
-- [Aspose OCR으로 C#에서 이미지 → 텍스트 변환 – 단계별 가이드](/ocr/english/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
-- [C#에서 OCR 수행 – 텍스트 추출 및 JSON 쓰기](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-and-write-json/)
+- [C#에서 OCR 사용 방법 – 이미지 파일에서 텍스트 추출](/ocr/ko/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-files/)
+- [Aspose OCR으로 C#에서 이미지 → 텍스트 변환 – 단계별 가이드](/ocr/ko/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
+- [C#에서 OCR 수행 – 텍스트 추출 및 JSON 쓰기](/ocr/ko/net/text-recognition/how-to-perform-ocr-in-c-extract-text-and-write-json/)

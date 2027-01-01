@@ -55,7 +55,7 @@ implementation 'com.aspose:aspose-ocr:23.9'
 
 Τώρα που τα προαπαιτούμενα είναι τακτοποιημένα, ας βουτήξουμε στον κώδικα.
 
-![Δημιουργία αναζητήσιμου PDF – εικονογράφηση που δείχνει ένα σκαναρισμένο έγγραφο που μετατρέπεται σε αναζητήσιμο κείμενο](/images/create-searchable-pdf.png)
+
 
 *Image alt text: create searchable pdf illustration*
 

@@ -309,6 +309,6 @@ Tem alguma variação que você está curioso — como lidar com notas manuscrit
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como fazer OCR de PDF em .NET com Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Como Extrair OCR – Configuração de OCR](/ocr/english/net/ocr-configuration/)
-- [Como Realizar OCR em Imagens de Arquivo com Aspose.OCR para .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [Como fazer OCR de PDF em .NET com Aspose.OCR](/ocr/pt/net/text-recognition/recognize-pdf/)
+- [Como Extrair OCR – Configuração de OCR](/ocr/pt/net/ocr-configuration/)
+- [Como Realizar OCR em Imagens de Arquivo com Aspose.OCR para .NET](/ocr/pt/net/ocr-configuration/ocr-operation-with-archive/)

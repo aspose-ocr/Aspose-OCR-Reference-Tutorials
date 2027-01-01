@@ -192,12 +192,12 @@ Anda sekarang memiliki contoh lengkap yang siap disalin‑tempel yang menunjukka
 
 Cobalah dengan formulir Anda sendiri, sesuaikan koordinatnya, dan segera Anda akan mengotomatisasi entri data dari dokumen yang dipindai seperti seorang profesional. Ada pertanyaan atau formulir sulit yang tidak mau bekerja? Tinggalkan komentar di bawah—selamat coding!
 
-![Contoh Java OCR ROI – mengenali teks dalam ROI](/images/ocr-roi-example.png){alt="mengenali teks dalam ROI menggunakan Aspose OCR Java"}
+
 
 ---
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-- [Cara Mengenali Persegi Panjang Halaman untuk Pengenalan Teks OCR di Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-- [Ekstrak Teks dari Gambar Java dengan Mode Deteksi Area Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Konversi Gambar ke Teks – Mengenali Teks dari Gambar dan Mengambil Persegi Panjang Area Teks](/ocr/english/java/ocr-basics/get-rectangles-with-text-areas/)
+- [Cara Mengenali Persegi Panjang Halaman untuk Pengenalan Teks OCR di Aspose.OCR](/ocr/id/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [Ekstrak Teks dari Gambar Java dengan Mode Deteksi Area Aspose.OCR](/ocr/id/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Konversi Gambar ke Teks – Mengenali Teks dari Gambar dan Mengambil Persegi Panjang Area Teks](/ocr/id/java/ocr-basics/get-rectangles-with-text-areas/)

@@ -238,4 +238,4 @@ Ne feledd, a zökkenőmentes **auto detect language OCR** kulcsa, hogy a motor m
 
 Van olyan szituáció, ami itt nincs lefedve? Írj egy megjegyzést, és együtt megoldjuk. Boldog kódolást!  
 
-![how to perform OCR example](/images/ocr-demo.png "Screenshot showing how to perform OCR with Aspose OCR in Java")
+

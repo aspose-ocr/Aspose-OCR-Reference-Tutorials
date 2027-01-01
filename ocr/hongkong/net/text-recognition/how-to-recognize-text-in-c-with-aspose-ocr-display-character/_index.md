@@ -147,7 +147,7 @@ Evaluation limit remaining: 9873
 
 你的數字會因影像內容與目前配額而不同，但結構保持不變。
 
-![how to recognize text example](ocr-screenshot.png "how to recognize text example")
+
 
 ## 常見問題與邊緣情況
 

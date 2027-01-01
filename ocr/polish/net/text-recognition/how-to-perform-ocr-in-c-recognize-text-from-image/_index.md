@@ -212,7 +212,7 @@ Jeśli uruchamiasz w kontenerze Docker z ograniczoną pamięcią RAM, ustaw `ocr
 
 ## Wizualny przegląd
 
-![przykład jak wykonać OCR w C#](ocr-example.png "przykład jak wykonać OCR w C#")
+
 
 *Zrzut ekranu pokazuje pełne wyjście konsoli po uruchomieniu przykładowego kodu.*
 

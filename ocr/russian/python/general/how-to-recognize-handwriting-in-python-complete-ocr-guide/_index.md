@@ -189,7 +189,7 @@ if __name__ == "__main__":
 
 ## Визуальное резюме
 
-![пример вывода распознавания рукописного текста](/images/handwriting_ocr_output.png)
+
 
 *Alt text:* пример, показывающий извлечённый текст из изображения со смешанным рукописным текстом.
 
@@ -207,6 +207,6 @@ if __name__ == "__main__":
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом гайде. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Извлечение текста из изображения с Aspose OCR – пошаговое руководство](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Как выполнять извлечение текста из изображения из потока с помощью Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Извлечение текста из изображения – оптимизация OCR с Aspose.OCR для .NET](/ocr/english/net/ocr-optimization/)
+- [Извлечение текста из изображения с Aspose OCR – пошаговое руководство](/ocr/ru/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Как выполнять извлечение текста из изображения из потока с помощью Aspose OCR](/ocr/ru/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Извлечение текста из изображения – оптимизация OCR с Aspose.OCR для .NET](/ocr/ru/net/ocr-optimization/)

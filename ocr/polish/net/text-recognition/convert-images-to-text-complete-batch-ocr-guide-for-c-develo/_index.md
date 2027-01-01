@@ -180,7 +180,7 @@ Teraz Twoja aplikacja **przetwarza obrazy OCR** w czasie rzeczywistym, zamieniaj
 
 ## Podsumowanie wizualne
 
-![przykład konwertowania obrazów na tekst](/images/convert-images-to-text.png "diagram przepływu konwertowania obrazów na tekst")
+
 
 *Powyższy diagram wizualizuje przepływ od początku do końca: obrazy przychodzące → wsadowe OCR → pliki tekstowe.*
 

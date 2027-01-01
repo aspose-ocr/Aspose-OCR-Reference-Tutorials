@@ -196,6 +196,6 @@ Có câu hỏi về mở rộng, giấy phép, hoặc xử lý PDF? Để lại 
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Batch OCR Hình Ảnh với Danh Sách trong Aspose.OCR cho .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Trích Xuất Văn Bản từ Hình Ảnh bằng OCR trên Thư Mục](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Trích Xuất Văn Bản Hình Ảnh C# với Lựa Chọn Ngôn Ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Cách Batch OCR Hình Ảnh với Danh Sách trong Aspose.OCR cho .NET](/ocr/vi/net/ocr-configuration/ocr-operation-with-list/)
+- [Trích Xuất Văn Bản từ Hình Ảnh bằng OCR trên Thư Mục](/ocr/vi/net/ocr-configuration/ocr-operation-with-folder/)
+- [Trích Xuất Văn Bản Hình Ảnh C# với Lựa Chọn Ngôn Ngữ bằng Aspose.OCR](/ocr/vi/net/ocr-configuration/ocr-operation-with-language-selection/)

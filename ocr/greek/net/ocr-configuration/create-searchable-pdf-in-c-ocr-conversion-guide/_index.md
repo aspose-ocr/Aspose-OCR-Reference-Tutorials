@@ -47,7 +47,7 @@ url: /el/net/ocr-configuration/create-searchable-pdf-in-c-ocr-conversion-guide/
 
 ---
 
-![Create searchable pdf example](image.png "Screenshot showing a searchable PDF created with Aspose OCR")
+
 
 ## Βήμα 1 – Εγκατάσταση Aspose OCR for .NET  
 

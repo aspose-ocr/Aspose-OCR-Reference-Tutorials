@@ -44,7 +44,7 @@ url: /th/net/text-recognition/create-searchable-pdf-in-c-step-by-step-guide/
 
 ---
 
-![Create searchable PDF example](/images/create-searchable-pdf.png "Create searchable PDF from a scanned TIFF using Aspose OCR")
+
 
 ---
 

@@ -302,6 +302,6 @@ namespace ImageToEpubDemo
 
 ## 次に学ぶべきこと
 
-- [Aspose.OCR を使用した言語選択付き C# 画像テキスト抽出](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose.OCR .NET を使用した画像からのテキスト抽出](/ocr/english/net/image-and-drawing-recognition/)
-- [Aspose.OCR for .NET における画像テキスト抽出の最適化](/ocr/english/net/ocr-optimization/)
+- [Aspose.OCR を使用した言語選択付き C# 画像テキスト抽出](/ocr/ja/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose.OCR .NET を使用した画像からのテキスト抽出](/ocr/ja/net/image-and-drawing-recognition/)
+- [Aspose.OCR for .NET における画像テキスト抽出の最適化](/ocr/ja/net/ocr-optimization/)

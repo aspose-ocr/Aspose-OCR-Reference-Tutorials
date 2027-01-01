@@ -238,4 +238,4 @@ Mi a következő? Próbáld megcserélni a nyelvi maszkot, hogy további csomago
 
 Boldog kódolást, és legyen az OCR eredményed mindig kristálytiszta! 
 
-![Diagram a többnyelvű szövegfelismerés folyamatáról – kép betöltése, nyelvek beállítása, OCR futtatása, szöveg lekérése](/images/multilingual-ocr-flow.png "Többnyelvű szövegfelismerés folyamatábrája")
+

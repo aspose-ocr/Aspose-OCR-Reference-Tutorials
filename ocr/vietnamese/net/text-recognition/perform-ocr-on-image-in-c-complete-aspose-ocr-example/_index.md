@@ -50,7 +50,7 @@ Bạn đã bao giờ cần **thực hiện OCR trên các tệp ảnh** từ m�
 
 Trong hướng dẫn này, chúng ta sẽ đi qua một **aspose ocr example** từ đầu đến cuối: tải ảnh, trích xuất ký tự, định dạng kết quả thành JSON được in đẹp, và cuối cùng **save json file c#** vào đĩa. Khi hoàn thành, bạn sẽ có một chương trình tự chứa có thể đưa vào bất kỳ dự án .NET nào.
 
-![Thực hiện OCR trên ảnh ví dụ](perform-ocr-on-image.png "Ảnh chụp màn hình hiển thị kết quả OCR – perform ocr on image")
+
 
 ## Những gì bạn sẽ đạt được
 
@@ -271,6 +271,6 @@ Hãy thử nghiệm, điều chỉnh cài đặt ngôn ngữ, và quan sát đ�
 
 Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ thuật đã trình bày trong bài này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích chi tiết từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/vi/net/text-recognition/get-result-as-json/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/vi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/vi/net/image-and-drawing-recognition/recognize-image-from-stream/)

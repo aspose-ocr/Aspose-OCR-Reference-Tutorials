@@ -222,6 +222,6 @@ engine.dispose()
 
 ## आगे आप क्या सीखें?
 
-- [Aspose.OCR का उपयोग करके भाषा चयन के साथ इमेज टेक्स्ट निकालें (C#)](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [इमेज से टेक्स्ट निकालें – .NET के लिए Aspose.OCR के साथ OCR अनुकूलन](/ocr/english/net/ocr-optimization/)
-- [इमेज को टेक्स्ट में बदलें – URL से इमेज पर OCR करें](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Aspose.OCR का उपयोग करके भाषा चयन के साथ इमेज टेक्स्ट निकालें (C#)](/ocr/hi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [इमेज से टेक्स्ट निकालें – .NET के लिए Aspose.OCR के साथ OCR अनुकूलन](/ocr/hi/net/ocr-optimization/)
+- [इमेज को टेक्स्ट में बदलें – URL से इमेज पर OCR करें](/ocr/hi/net/ocr-optimization/perform-ocr-on-image-from-url/)

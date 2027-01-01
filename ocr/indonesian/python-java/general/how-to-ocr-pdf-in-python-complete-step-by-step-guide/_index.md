@@ -185,7 +185,7 @@ Jika Anda memproses buku multi‑halaman, konsol akan menampilkan teks bersih se
 
 Berikut adalah visual cepat dari alur kerja. Teks alt sengaja dibuat SEO‑friendly.
 
-![diagram alur kerja cara OCR PDF yang menunjukkan inisialisasi engine, pengaturan bahasa, opsi rendering, pengenalan, dan ekstraksi teks](/images/ocr-workflow.png)
+
 
 *Diagram ini tidak diperlukan agar kode berjalan, tetapi membantu pembelajar visual melihat di mana setiap langkah berada.*
 
@@ -207,6 +207,6 @@ Selamat coding, dan semoga dokumen yang dipindai akhirnya menjadi dapat dicari!
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/id/java/ocr-operations/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/id/java/ocr-operations/perform-ocr-language-selection/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/id/net/text-recognition/recognize-pdf/)

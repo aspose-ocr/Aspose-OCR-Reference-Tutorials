@@ -345,5 +345,5 @@ This is a test
 
 아래 튜토리얼들은 이번 가이드에서 다룬 기술을 확장하거나 연관된 주제를 심도 있게 다룹니다. 각각 완전한 코드 예제와 단계별 설명을 제공하니 프로젝트에 바로 적용해 보세요.
 
-- [Aspose.OCR를 사용한 언어 선택이 가능한 C# 이미지 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose.OCR를 사용한 언어 선택이 가능한 C# 이미지 텍스트 추출](/ocr/ko/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose.OCR를 이용한 이미지 텍스트 추출 – 스웨덴어 OCR 설정](/ocr/swedish/net/ocr-settings/)

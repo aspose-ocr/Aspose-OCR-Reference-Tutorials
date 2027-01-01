@@ -240,4 +240,4 @@ Gotowy na kolejne wyzwanie? Spróbuj dodać krok **detekcji języka** lub poeksp
 
 Miłego kodowania i niech Twoje obrazy zawsze będą idealnie proste! 
 
-![Ilustracja poprawionego dokumentu po prostowaniu](deskewed_example.png "jak prostować obraz")
+

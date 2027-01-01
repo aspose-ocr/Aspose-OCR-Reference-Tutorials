@@ -62,7 +62,7 @@ We gebruiken Aspose.OCR voor Java, maar de concepten zijn toepasbaar op elke OCR
 
 De vereisten zijn minimaal: Java 8+ geïnstalleerd, een Maven‑compatibele IDE (IntelliJ, Eclipse of VS Code), en een voorbeeldafbeelding met handgeschreven tekens. Als je een van deze mist, haal dan gewoon de JDK van Oracle en de afbeelding van je telefoon—geen probleem.
 
-![Diagram die de OCR-werkstroom illustreert, met hoe je OCR ruwe tekst uit een afbeelding haalt](/images/ocr-workflow.png){: .center alt="OCR ruwe tekst workflow"}
+
 
 ---
 
@@ -275,6 +275,6 @@ Probeer ze uit, en voel je vrij om je vragen in de reacties te plaatsen. Veel pl
 
 ## Gerelateerde tutorials
 
-- [Hoe afbeeldingstekst OCR‑en met taal met behulp van Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Tekst extraheren uit afbeelding Java met Aspose.OCR Detect Areas-modus](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [tekst afbeelding herkennen met Aspose OCR – volledige Java OCR‑tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Hoe afbeeldingstekst OCR‑en met taal met behulp van Aspose.OCR](/ocr/nl/java/ocr-operations/perform-ocr-language-selection/)
+- [Tekst extraheren uit afbeelding Java met Aspose.OCR Detect Areas-modus](/ocr/nl/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [tekst afbeelding herkennen met Aspose OCR – volledige Java OCR‑tutorial](/ocr/nl/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

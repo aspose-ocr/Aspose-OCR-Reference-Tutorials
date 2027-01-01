@@ -188,4 +188,4 @@ Jetzt kannst du **ein Bild in PDF konvertieren**, **Text aus Bild erkennen** und
 
 Hast du Fragen zu Randfällen, Lizenzierung oder Performance‑Optimierung? Hinterlasse einen Kommentar unten, und happy coding! 
 
-![Diagram illustrating OCR pipeline – create searchable pdf](/images/ocr-pipeline.png "Create searchable PDF diagram")
+

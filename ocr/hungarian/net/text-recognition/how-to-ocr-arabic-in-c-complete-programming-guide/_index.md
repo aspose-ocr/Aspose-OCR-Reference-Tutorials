@@ -40,7 +40,7 @@ Ebben az útmutatóban végigvezetünk az arab szöveg kinyerésén, a kép szö
 
 Ennyi. Nincs extra OCR motor, nincs natív DLL, csak egyetlen NuGet hivatkozás.
 
-![how to ocr arabic example](/images/ocr-arabic.png "how to ocr arabic screenshot")
+
 
 ## 1. lépés – Az Aspose.OCR NuGet csomag telepítése
 

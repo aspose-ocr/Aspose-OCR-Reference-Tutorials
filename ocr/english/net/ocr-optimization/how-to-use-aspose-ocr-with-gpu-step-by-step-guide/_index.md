@@ -29,7 +29,7 @@ Ever needed to process a stack of scanned invoices in a flash, but the CPU kept 
 
 Think of it as a coffee‑break walkthrough—no fluff, just the bits you can copy‑paste into Visual Studio and watch the magic happen. By the end you’ll have a self‑contained C# console app that runs on any modern Windows machine with an NVIDIA or AMD GPU.
 
-![how to use aspose OCR with GPU](/images/aspose-gpu-example.png)
+
 
 ## What You’ll Need
 

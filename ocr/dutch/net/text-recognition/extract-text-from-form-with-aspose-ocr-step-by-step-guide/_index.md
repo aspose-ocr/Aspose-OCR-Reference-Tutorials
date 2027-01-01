@@ -62,7 +62,7 @@ Voordat we in de code duiken, laten we ervoor zorgen dat de omgeving klaar is. D
 
 Dat is alles. De rest van de tutorial gaat ervan uit dat die drie stappen zijn uitgevoerd.
 
-![tekst extraheren uit formulier voorbeeld](form-region.png "tekst extraheren uit formulier voorbeeld")
+
 
 *Afbeeldings‑alt‑tekst: voorbeeld van tekst extraheren uit formulier met een gemarkeerd gebied op een gescand document.*
 

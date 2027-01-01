@@ -236,6 +236,6 @@ Anda sekarang tahu **how to perform OCR** di C# dengan Aspose.OCR, mulai dari me
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Menggunakan OCR di C# – Mengekstrak Teks dari File Gambar](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-files/)
-- [Mengonversi Gambar ke Teks di C# dengan Aspose OCR – Panduan Langkah‑per‑Langkah](/ocr/english/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
-- [Cara Melakukan OCR di C# – Mengekstrak Teks dan Menulis JSON](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-and-write-json/)
+- [Cara Menggunakan OCR di C# – Mengekstrak Teks dari File Gambar](/ocr/id/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-files/)
+- [Mengonversi Gambar ke Teks di C# dengan Aspose OCR – Panduan Langkah‑per‑Langkah](/ocr/id/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
+- [Cara Melakukan OCR di C# – Mengekstrak Teks dan Menulis JSON](/ocr/id/net/text-recognition/how-to-perform-ocr-in-c-extract-text-and-write-json/)

@@ -323,6 +323,6 @@ Acabamos de **executar OCR em imagem** usando Python, inspecionar a confiança g
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como Definir Valor de Limiar em Reconhecimento de Imagem OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [Como Usar Aspose OCR para Resultado JSON em Reconhecimento de Imagem](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Extrair Texto de Imagem – Otimização OCR com Aspose.OCR para .NET](/ocr/english/net/ocr-optimization/)
+- [Como Definir Valor de Limiar em Reconhecimento de Imagem OCR](/ocr/pt/net/ocr-settings/set-threshold-value/)
+- [Como Usar Aspose OCR para Resultado JSON em Reconhecimento de Imagem](/ocr/pt/net/text-recognition/get-result-as-json/)
+- [Extrair Texto de Imagem – Otimização OCR com Aspose.OCR para .NET](/ocr/pt/net/ocr-optimization/)

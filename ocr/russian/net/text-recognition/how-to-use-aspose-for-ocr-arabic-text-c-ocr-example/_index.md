@@ -208,7 +208,7 @@ Aspose OCR может работать с битмапом, извлечённы
 
 ## Визуальная подсказка
 
-![how to use aspose OCR example](/images/aspose-ocr-arabic.png "how to use aspose OCR example – C# code screenshot")
+
 
 Скриншот выше показывает вывод консоли после запуска полного примера. alt‑текст содержит основной ключевой запрос, удовлетворяя требования SEO.
 

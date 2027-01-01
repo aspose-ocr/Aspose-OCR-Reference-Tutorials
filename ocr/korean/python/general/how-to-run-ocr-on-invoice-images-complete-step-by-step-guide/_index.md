@@ -256,4 +256,4 @@ model_cfg = AsposeAIModelConfig(
 
 코딩 즐겁게, OCR 결과가 언제나 선명하길 바랍니다! 
 
-![청구서 이미지에서 OCR 수행 방법](ocr_invoice_example.png "청구서에서 OCR 수행 방법")
+

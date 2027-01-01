@@ -158,4 +158,4 @@ Next steps? Try adding a simple UI with WinForms or WPF, integrate the output wi
 
 Happy coding, and may your OCR batches be error‑free!  
 
-![Diagram of batch OCR images process](batch-ocr-images-diagram.png "Batch OCR images workflow")
+

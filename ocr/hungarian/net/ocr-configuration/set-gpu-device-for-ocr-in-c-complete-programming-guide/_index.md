@@ -231,4 +231,4 @@ Készen állsz a következő lépésre? Próbáld ki a következőket:
 
 Nyugodtan hagyj megjegyzést, ha elakadsz, és jó kódolást!
 
-![Diagram showing how to set GPU device for OCR processing](set-gpu-device.png "set GPU device")
+

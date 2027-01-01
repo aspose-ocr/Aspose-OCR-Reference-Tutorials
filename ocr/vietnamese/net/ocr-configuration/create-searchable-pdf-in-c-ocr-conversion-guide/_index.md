@@ -47,7 +47,7 @@ Nếu bạn đang tự hỏi *tại sao phải lo lắng về một PDF có th�
 
 ---
 
-![Create searchable pdf example](image.png "Screenshot showing a searchable PDF created with Aspose OCR")
+
 
 ## Bước 1 – Cài đặt Aspose OCR cho .NET  
 

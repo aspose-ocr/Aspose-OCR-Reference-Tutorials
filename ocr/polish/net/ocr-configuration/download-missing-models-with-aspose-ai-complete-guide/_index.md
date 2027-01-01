@@ -255,6 +255,6 @@ Eksperymentuj z różnymi źródłami wejściowymi — PDF‑ami, plikami Word l
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Przetwarzanie OCR – Pobieranie wyborów znaków](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [Jak wykonać OCR tekstu obrazu z językiem przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Jak obliczyć OCR przy użyciu Aspose.OCR dla .NET](/ocr/english/net/)
+- [Przetwarzanie OCR – Pobieranie wyborów znaków](/ocr/pl/net/text-recognition/get-choices-for-recognized-characters/)
+- [Jak wykonać OCR tekstu obrazu z językiem przy użyciu Aspose.OCR](/ocr/pl/java/ocr-operations/perform-ocr-language-selection/)
+- [Jak obliczyć OCR przy użyciu Aspose.OCR dla .NET](/ocr/pl/net/)

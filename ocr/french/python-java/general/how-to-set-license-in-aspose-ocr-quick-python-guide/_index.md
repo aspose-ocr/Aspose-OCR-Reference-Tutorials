@@ -161,7 +161,7 @@ Astuce : encapsulez l’appel `set_license` dans son propre bloc `try/except` 
 
 ## Résumé visuel
 
-![comment définir la licence dans Aspose OCR example](/images/aspose-ocr-license.png "comment définir la licence dans Aspose OCR example")
+
 
 *La capture d’écran montre le script affichant « License OK » après une activation réussie.*
 

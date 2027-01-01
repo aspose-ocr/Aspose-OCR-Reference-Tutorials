@@ -199,6 +199,6 @@ Probieren Sie es mit Ihren eigenen Notizen aus, passen Sie die Vorverarbeitungss
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [How to Recognize Page Rectangles for OCR Text Recognition in Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-- [How to Use OCR - Recognize Image without Text Area Detection](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/de/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [How to Recognize Page Rectangles for OCR Text Recognition in Aspose.OCR](/ocr/de/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [How to Use OCR - Recognize Image without Text Area Detection](/ocr/de/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)

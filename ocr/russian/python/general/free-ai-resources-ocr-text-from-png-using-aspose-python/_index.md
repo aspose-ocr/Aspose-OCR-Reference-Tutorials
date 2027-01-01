@@ -40,7 +40,7 @@ url: /ru/python/general/free-ai-resources-ocr-text-from-png-using-aspose-python/
 
 ---
 
-![Иллюстрация бесплатных AI‑ресурсов, показывающая ноутбук, обрабатывающий PNG‑изображение](/images/free-ai-resources.png "Бесплатные AI‑ресурсы")
+
 
 ## Бесплатные AI‑ресурсы: использование Aspose OCR Python
 

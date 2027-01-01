@@ -40,7 +40,7 @@ Nincs extra natív könyvtár, nincs felhő kulcs—csak tiszta Java.
 
 ---
 
-![szöveg felismerése képről Aspose OCR használatával](image.png)
+
 
 *Alt szöveg: szöveg felismerése képről Aspose OCR használatával*
 

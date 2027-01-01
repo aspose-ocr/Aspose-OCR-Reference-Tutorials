@@ -40,7 +40,7 @@ In questo tutorial vedremo come estrarre testo arabo, convertire un'immagine in 
 
 Tutto qui. Nessun motore OCR aggiuntivo, nessuna DLL nativa, solo un riferimento NuGet.
 
-![how to ocr arabic example](/images/ocr-arabic.png "how to ocr arabic screenshot")
+
 
 ## Passo 1 – Installa il pacchetto NuGet Aspose.OCR
 

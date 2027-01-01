@@ -61,7 +61,7 @@ V tomto tutoriálu projdeme reálným příkladem, který vám ukáže, jak **sp
 
 Předchozí zkušenost s Aspose není nutná; stačí základní znalost C# a Visual Studio (nebo vaše oblíbené IDE). Pojďme na to.
 
-![Příklad předzpracování obrázku pro OCR](preprocess-ocr.png "Předzpracování obrázku pro OCR")
+
 
 ## Krok 1: Nastavení Aspose.OCR enginu – Předzpracování obrázku pro OCR
 
@@ -217,6 +217,6 @@ Neváhejte experimentovat s hodnotami filtrů, zkoušet různé formáty obrázk
 
 ## Související tutoriály
 
-- [Předzpracování OCR obrázku s filtry Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Extrahování textu z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
-- [Extrahování textu z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Předzpracování OCR obrázku s filtry Aspose.OCR pro .NET](/ocr/cs/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Extrahování textu z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/cs/net/ocr-optimization/)
+- [Extrahování textu z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/cs/net/ocr-configuration/ocr-operation-with-language-selection/)

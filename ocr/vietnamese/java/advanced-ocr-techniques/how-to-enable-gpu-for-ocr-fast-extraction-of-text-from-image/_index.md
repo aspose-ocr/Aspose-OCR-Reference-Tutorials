@@ -213,7 +213,7 @@ GPU used: true
 
 ## Tổng quan trực quan
 
-![cách bật gpu cho OCR](gpu-ocr-diagram.png "Sơ đồ mô tả luồng từ việc tải ảnh đến OCR tăng tốc bằng GPU")
+
 
 [cách bật gpu cho OCR](gpu-ocr-diagram.png "Sơ đồ mô tả luồng từ việc tải ảnh đến OCR tăng tốc bằng GPU")
 

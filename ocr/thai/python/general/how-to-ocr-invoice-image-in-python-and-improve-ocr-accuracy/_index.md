@@ -228,5 +228,5 @@ Total Amount: $1,250.00
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโครงการของคุณ
 
-- [วิธีจดจำข้อความจากรูปภาพด้วย Python และ Aspose OCR](/ocr/english/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/)
-- [Free AI Resources: วิธีสกัดข้อความจากรูปภาพด้วย OCR Engine ใน](/ocr/english/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/)
+- [วิธีจดจำข้อความจากรูปภาพด้วย Python และ Aspose OCR](/ocr/th/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/)
+- [Free AI Resources: วิธีสกัดข้อความจากรูปภาพด้วย OCR Engine ใน](/ocr/th/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/)

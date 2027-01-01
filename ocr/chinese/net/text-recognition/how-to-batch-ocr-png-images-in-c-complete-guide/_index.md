@@ -105,7 +105,7 @@ class Program
 
 > **预期输出：** 对于每个 `image01.png`，你会在同目录下找到一个包含识别字符的 `image01.txt`。控制台会在写入每个文件时列出文件名。
 
-![批量 OCR 示意图](how-to-batch-ocr-diagram.png "使用 C# 批量 OCR PNG 图像的示意图")
+
 
 ---
 

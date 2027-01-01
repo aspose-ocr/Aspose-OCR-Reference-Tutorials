@@ -191,5 +191,5 @@ A: แน่นอน. แปลงแต่ละหน้าของ PDF เ�
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณเอง.
 
-- [ดึงข้อความจากรูปภาพโดยใช้การทำ OCR บนโฟลเดอร์](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [วิธีดึงข้อความจากไฟล์ ZIP โดยใช้ Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [ดึงข้อความจากรูปภาพโดยใช้การทำ OCR บนโฟลเดอร์](/ocr/th/net/ocr-configuration/ocr-operation-with-folder/)
+- [วิธีดึงข้อความจากไฟล์ ZIP โดยใช้ Aspose.OCR สำหรับ .NET](/ocr/th/net/ocr-configuration/ocr-operation-with-archive/)

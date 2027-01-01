@@ -120,7 +120,7 @@ This is an English line.
 
 Si ves caracteres distorsionados, verifica que el paquete de idioma cirílico esté correctamente colocado en la carpeta de recursos y que la imagen no esté demasiado borrosa.
 
-![ejemplo de extracción de texto de imagen](extract_text_image.png "extracción de texto de imagen")
+
 
 *Texto alternativo de la imagen: extracción de texto de imagen – Resultado OCR que muestra líneas en inglés y cirílico.*
 

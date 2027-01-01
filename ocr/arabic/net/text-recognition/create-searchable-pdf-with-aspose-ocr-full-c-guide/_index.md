@@ -203,6 +203,6 @@ Searchable PDF generated without evaluation watermark.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية التعرف الضوئي على النص في PDF باستخدام Aspose.OCR في .NET](/ocr/english/net/text-recognition/recognize-pdf/)
-- [تحويل الصور إلى PDF C# – حفظ نتيجة OCR متعددة الصفحات](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [التعرف الضوئي على النص في مستندات PDF باستخدام Aspose.OCR للـ Java](/ocr/english/java/ocr-operations/recognize-pdf/)
+- [كيفية التعرف الضوئي على النص في PDF باستخدام Aspose.OCR في .NET](/ocr/ar/net/text-recognition/recognize-pdf/)
+- [تحويل الصور إلى PDF C# – حفظ نتيجة OCR متعددة الصفحات](/ocr/ar/net/ocr-optimization/save-multipage-result-as-document/)
+- [التعرف الضوئي على النص في مستندات PDF باستخدام Aspose.OCR للـ Java](/ocr/ar/java/ocr-operations/recognize-pdf/)

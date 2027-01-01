@@ -246,6 +246,6 @@ Kodunuzu kendi SDK’nıza göre uyarlamaktan, logging, hata‑işleme veya çok
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri içerir ve ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımları keşfetmenize yardımcı olur.
 
-- [Python ile makine öğrenmesi modellerini listeleme – Hızlı Kılavuz](/ocr/english/python/general/list-machine-learning-models-with-python-quick-guide/)
+- [Python ile makine öğrenmesi modellerini listeleme – Hızlı Kılavuz](/ocr/tr/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Gépi tanulási modellek listázása Pythonban – Gyors útmutató](/ocr/hungarian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Lista de modelos de aprendizaje automático con Python – Guía rápida](/ocr/spanish/python/general/list-machine-learning-models-with-python-quick-guide/)

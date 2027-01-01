@@ -226,4 +226,4 @@ Experimente—troque o caminho da imagem, altere o idioma para urdu ou conecte a
 
 Sinta‑se à vontade para deixar um comentário se encontrar algum problema, ou compartilhar como você adaptou este padrão para seus próprios projetos. Feliz codificação!  
 
-![exemplo de como realizar OCR](images/ocr_flow.png "exemplo de como realizar OCR")
+

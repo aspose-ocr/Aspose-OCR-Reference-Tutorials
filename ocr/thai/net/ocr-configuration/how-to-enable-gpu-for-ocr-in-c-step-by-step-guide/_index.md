@@ -194,4 +194,4 @@ ocrEngine.Image = ImageHelper.Resize(
 
 ---
 
-![ภาพอธิบายการเปิดใช้งาน GPU](gpu-ocr-diagram.png "ภาพอธิบายการเปิดใช้งาน GPU")
+

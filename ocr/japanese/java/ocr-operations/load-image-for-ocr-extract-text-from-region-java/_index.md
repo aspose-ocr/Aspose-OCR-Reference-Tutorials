@@ -202,7 +202,7 @@ public class RoiOcr {
 
 Save the Java file, run `mvn compile exec:java -Dexec.mainClass=RoiOcr`, and you should see the extracted value printed to the console.
 
-![OCR用画像の読み込みと領域定義を示す図](/images/ocr-region-diagram.png "OCR用画像の読み込み例")
+
 
 *The illustration above visualizes the rectangle (120, 340, 560, 80) over a sample form.*
 
@@ -223,6 +223,6 @@ Save the Java file, run `mvn compile exec:java -Dexec.mainClass=RoiOcr`, and you
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [画像からテキスト抽出 – Aspose.OCR for Java の OCR 基礎](/ocr/english/java/ocr-basics/)
-- [画像 Java で領域検出モードを使用した OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [言語選択で画像テキストを OCR する方法](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [画像からテキスト抽出 – Aspose.OCR for Java の OCR 基礎](/ocr/ja/java/ocr-basics/)
+- [画像 Java で領域検出モードを使用した OCR](/ocr/ja/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [言語選択で画像テキストを OCR する方法](/ocr/ja/java/ocr-operations/perform-ocr-language-selection/)

@@ -245,6 +245,6 @@ using (OcrEngine engine = new OcrEngine())
 
 ## आगे आप क्या सीख सकते हैं?
 
-- [Aspose.OCR का उपयोग करके भाषा चयन के साथ इमेज टेक्स्ट निकालें C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [कई भाषाओं के लिए Aspose OCR के साथ टेक्स्ट इमेज को पहचानें](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [इमेज से टेक्स्ट निकालें – .NET के लिए Aspose.OCR के साथ OCR ऑप्टिमाइज़ेशन](/ocr/english/net/ocr-optimization/)
+- [Aspose.OCR का उपयोग करके भाषा चयन के साथ इमेज टेक्स्ट निकालें C#](/ocr/hi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [कई भाषाओं के लिए Aspose OCR के साथ टेक्स्ट इमेज को पहचानें](/ocr/hi/net/ocr-settings/working-with-different-languages/)
+- [इमेज से टेक्स्ट निकालें – .NET के लिए Aspose.OCR के साथ OCR ऑप्टिमाइज़ेशन](/ocr/hi/net/ocr-optimization/)

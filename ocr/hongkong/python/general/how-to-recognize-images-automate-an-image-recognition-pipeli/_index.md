@@ -35,7 +35,7 @@ url: /zh-hant/python/general/how-to-recognize-images-automate-an-image-recogniti
 
 > **前置條件：** Python 3.8+、對函式與迴圈有基本了解，以及想要處理的少量影像檔案（或路徑）。核心範例不需要外部函式庫，但我們會說明可以在哪裡接入真實的 AI SDK。
 
-![批次處理流程中如何辨識影像的示意圖](pipeline.png "如何辨識影像示意圖")
+
 
 ## 步驟 1：批次處理你的影像 – 如何有效批次影像
 

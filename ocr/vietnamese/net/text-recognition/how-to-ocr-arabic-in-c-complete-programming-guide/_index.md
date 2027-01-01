@@ -40,7 +40,7 @@ Trong hướng dẫn này, chúng ta sẽ đi qua quá trình trích xuất văn
 
 Chỉ vậy thôi. Không cần các engine OCR bổ sung, không có DLL gốc, chỉ một tham chiếu NuGet duy nhất.
 
-![how to ocr arabic example](/images/ocr-arabic.png "how to ocr arabic screenshot")
+
 
 ## Bước 1 – Cài đặt gói NuGet Aspose.OCR
 

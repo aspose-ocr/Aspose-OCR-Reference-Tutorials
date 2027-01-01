@@ -230,4 +230,4 @@ Chúc lập trình vui vẻ, và chúc các pipeline OCR của bạn luôn nhanh
 
 ---
 
-![Diagram showing the flow of a c# ocr tutorial that loads a TIFF, processes the image using GPU, runs OCR, and outputs text](csharp-ocr-tutorial-diagram.png "hướng dẫn c# ocr – process image using GPU để extract text from tiff")
+

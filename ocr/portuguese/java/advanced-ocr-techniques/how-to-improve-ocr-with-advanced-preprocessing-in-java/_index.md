@@ -201,6 +201,6 @@ Cobremos a resposta completa para **como melhorar OCR** em Java habilitando desk
 
 Tem mais perguntas sobre truques de OCR ou precisa de ajuda para integrar isso a uma aplicação maior? Deixe um comentário abaixo e feliz codificação!  
 
-![How to improve OCR preprocessing](/images/ocr-preprocess-example.png "how to improve ocr")
+
 
 ---

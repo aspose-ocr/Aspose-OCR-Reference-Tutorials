@@ -121,7 +121,7 @@ var ocrEngine = new OcrEngine
 
 ### Visual overview  
 
-![Diagram showing how the OCR engine offloads work to the GPU when “how to enable gpu” is set](/images/enable-gpu-diagram.png){: .center .responsive alt="how to enable gpu"}
+
 
 [Diagram showing how the OCR engine offloads work to the GPU when “how to enable gpu” is set](/images/enable-gpu-diagram.png)
 

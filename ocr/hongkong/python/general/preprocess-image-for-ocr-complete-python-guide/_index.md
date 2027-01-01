@@ -180,7 +180,7 @@ JSON 的片段可能長這樣：
 
 以下是預處理流程的前後快照。請注意對比度的提升與噪點的消失。
 
-![預處理影像以供 OCR – 原始 vs 清理後](/images/ocr_preprocess_example.png){: .align-center alt="預處理影像 OCR 範例"}
+
 
 *如果你感到好奇:* 將 `ocrutil.preprocess` 換成自己的 OpenCV 程式，也仍然遵循相同的 **preprocess image for OCR** 原則——先閾值化、再過濾，最後送入。
 
@@ -212,6 +212,6 @@ JSON 的片段可能長這樣：
 
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [使用 Aspose OCR 從影像擷取文字 – 步驟指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [從影像擷取文字 – 使用 Aspose.OCR for .NET 進行 OCR 最佳化](/ocr/english/net/ocr-optimization/)
-- [如何設定 OCR 影像辨識的閾值](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [使用 Aspose OCR 從影像擷取文字 – 步驟指南](/ocr/zh-hant/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [從影像擷取文字 – 使用 Aspose.OCR for .NET 進行 OCR 最佳化](/ocr/zh-hant/net/ocr-optimization/)
+- [如何設定 OCR 影像辨識的閾值](/ocr/zh-hant/net/ocr-settings/set-threshold-value/)

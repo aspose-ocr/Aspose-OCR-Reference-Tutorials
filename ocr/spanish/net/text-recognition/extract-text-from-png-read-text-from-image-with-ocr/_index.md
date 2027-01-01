@@ -228,7 +228,7 @@ namespace ReceiptOcrDemo
 
 Guarda, ejecuta `dotnet run` y verás el contenido del recibo impreso en la consola.
 
-![extraer texto de png ejemplo](receipt.png "extraer texto de png ejemplo")
+
 
 *La imagen anterior muestra un ejemplo de recibo PNG que el código puede procesar.*
 

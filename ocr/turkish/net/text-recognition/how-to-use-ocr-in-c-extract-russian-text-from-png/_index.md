@@ -204,7 +204,7 @@ Dosyayı kaydedin, `dotnet run` komutunu çalıştırın ve konsolun PNG'nizde g
 
 ## Görsel Özet
 
-![C#'ta OCR kullanımı konsol çıktısı Rusça metin çıkarıyor](ocr_console_output.png "C#'ta OCR kullanımı – örnek çıktı")
+
 
 *Yukarıdaki görsel, program tamamlandığında konsol penceresini gösterir ve **PNG'den metin okuma** ile **görüntüyü metne dönüştürme** işlemlerini başarıyla gerçekleştirdiğimizi kanıtlar.*
 

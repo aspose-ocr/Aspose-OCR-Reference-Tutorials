@@ -37,7 +37,7 @@ url: /ja/net/text-recognition/how-to-ocr-arabic-in-c-complete-programming-guide/
 
 以上です。余計な OCR エンジンやネイティブ DLL は不要で、NuGet 参照は 1 つだけです。
 
-![how to ocr arabic example](/images/ocr-arabic.png "how to ocr arabic screenshot")
+
 
 ## 手順 1 – Aspose.OCR NuGet パッケージのインストール
 

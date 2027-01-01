@@ -36,7 +36,7 @@ url: /zh-hant/net/text-recognition/how-to-use-ocr-in-c-extract-hindi-text-from-i
 
 就這樣——不需要額外的 AI 服務，也不需要雲端金鑰，只要一個在本機執行、負責繁重工作的函式庫。
 
-![使用 Aspose.OCR 在 C# 中偵測收據上的印地語文字](/images/hindi_ocr_example.png "OCR 引擎偵測收據圖像中的印地語文字")
+
 
 *Image alt text: 使用 Aspose.OCR 在 C# 中偵測收據上的印地語文字.*
 

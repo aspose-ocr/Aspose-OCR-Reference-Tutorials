@@ -188,7 +188,7 @@ Artık `batch_ocr()` yerine `safe_async_ocr`'ı çağırabilir, tek bir hatalı 
 
 ## Görsel Genel Bakış
 
-![Async OCR tutorial diagram](async-ocr-diagram.png){alt="Async OCR tutorial akış diyagramı, async_ocr yardımcı, olay döngüsü ve Aspose OCR motorunu gösteriyor"}
+
 
 Yukarıdaki diyagram akışı görselleştirir: olay döngüsü → `async_ocr` → `OcrEngine` → arka plan iş parçacığı → sonuç döngüye geri döner.
 
@@ -226,5 +226,5 @@ Kodlamaktan keyif alın, ve metin çıkarımınız her daim hızlı olsun!
 
 ## Sonra Ne Öğrenmelisiniz?
 
-- [Aspose OCR Eğitimi – Optik Karakter Tanıma](/ocr/english/)
-- [Aspose.OCR Kullanarak Dil ile Görüntü Metni OCR Nasıl Yapılır](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR Eğitimi – Optik Karakter Tanıma](/ocr/tr/)
+- [Aspose.OCR Kullanarak Dil ile Görüntü Metni OCR Nasıl Yapılır](/ocr/tr/java/ocr-operations/perform-ocr-language-selection/)

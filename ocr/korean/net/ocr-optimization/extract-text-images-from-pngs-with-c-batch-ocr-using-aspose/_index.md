@@ -197,7 +197,7 @@ class BatchExample
 
 ## Visual Summary
 
-![extract text images example](images/ocr-batch.png){alt="텍스트 이미지 추출 예시"}
+
 
 다이어그램은 흐름을 보여줍니다: **PNG 파일 → ImageStream 컬렉션 → OcrEngine (max parallelism) → OCR 결과 → 콘솔 / 다운스트림 저장소**.
 

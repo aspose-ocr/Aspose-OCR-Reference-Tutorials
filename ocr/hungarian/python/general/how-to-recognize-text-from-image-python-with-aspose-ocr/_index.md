@@ -257,4 +257,4 @@ Ezek a kiegészítések lehetővé teszik, hogy teljes dokumentum‑feldolgozó 
 
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan futtass OCR-t számlákon – Szöveg kinyerése képből Pythonban](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
+- [Hogyan futtass OCR-t számlákon – Szöveg kinyerése képből Pythonban](/ocr/hu/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)

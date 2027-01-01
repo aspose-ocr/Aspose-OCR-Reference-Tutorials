@@ -39,7 +39,7 @@ url: /ja/python-java/general/extract-text-from-images-with-aspose-ocr-python-gui
 
 ---
 
-![画像からテキストを抽出する例](/images/ocr-extract-text.png "画像からテキストを抽出")
+
 
 *画像の代替テキスト: “Aspose OCR を使用した Python での画像からテキスト抽出”*
 

@@ -48,7 +48,7 @@ Det är därför den här guiden visar dig ett steg‑för‑steg‑sätt att **
 
 ---
 
-![Diagram som visar OCR-processen på ett foto](path/to/ocr-diagram.png "Diagram som visar OCR-processen på ett foto")
+
 
 ## Så använder du OCR: Ställ in motorn
 

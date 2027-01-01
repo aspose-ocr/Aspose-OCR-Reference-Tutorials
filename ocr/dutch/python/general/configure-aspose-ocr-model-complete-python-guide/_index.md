@@ -176,7 +176,7 @@ Als alles correct is aangesloten, krijg je een string met herkende tekens in de 
 
 ## Visueel overzicht (optioneel)
 
-![Diagram die de workflow voor het configureren van het Aspose OCR‑model toont](image.png)
+
 
 *Het diagram illustreert de stroom van import → configuratie → engine‑initialisatie → OCR‑executie, met de nadruk op de auto‑download‑stap.*
 
@@ -224,6 +224,6 @@ Elk van deze onderwerpen bouwt voort op de basis die we net hebben gelegd, en ze
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Tekst extraheren uit afbeelding met Aspose OCR – Stapsgewijze gids](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Hoe tekst uit afbeelding te extraheren met Aspose.OCR voor .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Afbeeldingstekst extraheren in C# met taalkeuze met behulp van Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Tekst extraheren uit afbeelding met Aspose OCR – Stapsgewijze gids](/ocr/nl/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Hoe tekst uit afbeelding te extraheren met Aspose.OCR voor .NET](/ocr/nl/net/text-recognition/get-recognition-result/)
+- [Afbeeldingstekst extraheren in C# met taalkeuze met behulp van Aspose.OCR](/ocr/nl/net/ocr-configuration/ocr-operation-with-language-selection/)

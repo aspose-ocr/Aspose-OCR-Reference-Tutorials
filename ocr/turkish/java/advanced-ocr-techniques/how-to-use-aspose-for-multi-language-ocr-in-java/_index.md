@@ -279,7 +279,7 @@ Denemekten, hatalar yapmaktan ve ardından düzeltmekten çekinmeyin—bu, Aspos
 
 ---
 
-![aspose OCR kullanımını gösteren ekran görüntüsü](/images/aspose-ocr-demo.png){alt="aspose OCR örneği Java kodunu gösteriyor"}
+
 
 [aspose OCR kullanımını gösteren ekran görüntüsü](/images/aspose-ocr-demo.png)
 

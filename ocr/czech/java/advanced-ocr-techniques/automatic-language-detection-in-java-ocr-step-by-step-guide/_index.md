@@ -90,7 +90,7 @@ Aspose OCR podporuje **70+ jazyků** a může automaticky přepínat mezi nimi
 
 > **Pro tip:** Pokud nemáte testovací obrázek, vytvořte PNG, který obsahuje krátkou anglickou frázi vedle jejího ruského překladu. OCR engine se stará jen o pixelová data, ne o zdroj obrázku.
 
-![Automatické rozpoznávání jazyka na obrázku PNG s více jazyky](/images/mixed-eng-rus.png "příklad automatického rozpoznávání jazyka")
+
 
 ## Jak přidat java ocr maven závislost?
 Mavenová závislost je krátký XML úryvek, který říká Mavenovi, kterou knihovnu stáhnout.  

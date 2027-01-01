@@ -279,6 +279,6 @@ Miłego kodowania i niech Twoje PDF‑y zawsze pozostają przeszukiwalne!
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Jak wykonać OCR PDF w .NET z Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Konwertowanie obrazów na PDF C# – zapisywanie wielostronicowego wyniku OCR](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
+- [Jak wykonać OCR PDF w .NET z Aspose.OCR](/ocr/pl/net/text-recognition/recognize-pdf/)
+- [Konwertowanie obrazów na PDF C# – zapisywanie wielostronicowego wyniku OCR](/ocr/pl/net/ocr-optimization/save-multipage-result-as-document/)
 - [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/spanish/net/text-recognition/recognize-pdf/)

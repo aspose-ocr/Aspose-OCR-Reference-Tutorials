@@ -206,7 +206,7 @@ Programı `dotnet run` ile çalıştırın ve Arapça metnin konsola yazdırıld
 
 Aşağıda, konsol çıktısını gösteren bir yer tutucu ekran görüntüsü bulunuyor. **Alt metin**, SEO uyumluluğu için ana anahtar kelimeyi içerir.
 
-![görüntüyü metne dönüştürme örneği – Arapça OCR sonucunu gösteren konsol](convert-image-to-text-example.png)
+
 
 ---
 

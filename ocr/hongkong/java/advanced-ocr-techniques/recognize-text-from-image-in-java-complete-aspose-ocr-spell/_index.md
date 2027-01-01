@@ -264,6 +264,6 @@ Total: $12.99
 
 以下教學與本指南所示技術緊密相關，能進一步擴展你的應用。每個資源皆提供完整可執行的程式碼範例與逐步說明，助你掌握更多 API 功能，並在專案中探索其他實作方式。
 
-- [使用 Aspose OCR 識別圖像文字 – 完整 Java OCR 教程](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [如何使用 Aspose.OCR 依語言 OCR 圖像文字](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [如何使用 Aspose.OCR for Java 從 URL 提取圖像文字](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [使用 Aspose OCR 識別圖像文字 – 完整 Java OCR 教程](/ocr/zh-hant/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [如何使用 Aspose.OCR 依語言 OCR 圖像文字](/ocr/zh-hant/java/ocr-operations/perform-ocr-language-selection/)
+- [如何使用 Aspose.OCR for Java 從 URL 提取圖像文字](/ocr/zh-hant/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

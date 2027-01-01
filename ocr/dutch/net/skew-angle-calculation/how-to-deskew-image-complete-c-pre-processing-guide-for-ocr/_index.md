@@ -132,7 +132,7 @@ Thank you for your business!
 
 Als de output onduidelijk is, controleer dan de oorspronkelijke afbeelding—excessieve onscherpte of extreme duisternis kan extra pre‑processing vereisen (bijv. een `SharpenFilter`).
 
-![voorbeeld van hoe afbeelding rechtzetten](images/deskewed_example.png "hoe afbeelding rechtzetten – voor en na verwerking")
+
 
 *De afbeelding hierboven toont de originele scheve scan links en de gecorrigeerde, ruis‑vrije, hoog‑contrast versie rechts.*
 

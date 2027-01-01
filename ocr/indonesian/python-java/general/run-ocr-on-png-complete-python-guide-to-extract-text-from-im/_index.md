@@ -273,4 +273,4 @@ Selanjutnya, Anda dapat menjelajahi:
 
 Cobalah, sesuaikan ambang kepercayaan, dan saksikan alur kerja pemrosesan dokumen Anda menjadi lebih mudah. Ada pertanyaan lain atau kasus penggunaan menarik untuk dibagikan? Tinggalkan komentar di bawah—selamat mencoba OCR!
 
-![contoh run OCR pada PNG](run-ocr-on-png.png "run OCR on PNG – contoh visual hasil OCR")
+

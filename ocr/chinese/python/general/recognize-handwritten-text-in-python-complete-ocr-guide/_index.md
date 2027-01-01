@@ -233,6 +233,6 @@ Handwritten text:
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在项目中进一步掌握 API 功能并探索替代实现方式。 每个资源均提供完整可运行的代码示例和逐步解释。
 
-- [使用 Aspose OCR 从图像中提取文本 – 步骤指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [将图像转换为文本 – 从 URL 执行 OCR](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [通过在 OCR 中准备矩形来提取图像文本](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [使用 Aspose OCR 从图像中提取文本 – 步骤指南](/ocr/zh/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [将图像转换为文本 – 从 URL 执行 OCR](/ocr/zh/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [通过在 OCR 中准备矩形来提取图像文本](/ocr/zh/net/ocr-optimization/prepare-rectangles/)

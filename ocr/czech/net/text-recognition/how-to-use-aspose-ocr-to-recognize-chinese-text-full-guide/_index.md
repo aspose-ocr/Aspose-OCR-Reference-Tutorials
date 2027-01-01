@@ -40,7 +40,7 @@ Na konci tohoto průvodce budete mít spustitelnou C# konzolovou aplikaci, kter�
 
 To je vše—nic dalšího. Pojďme začít.
 
-![Jak používat Aspose OCR příklad](/images/how-to-use-aspose-ocr.png "jak používat aspose OCR příklad")
+
 
 ## Krok 1: Nainstalujte NuGet balíček Aspose.OCR
 

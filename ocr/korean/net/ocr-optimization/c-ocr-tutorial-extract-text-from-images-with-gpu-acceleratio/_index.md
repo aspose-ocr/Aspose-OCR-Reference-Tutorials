@@ -216,4 +216,4 @@ dotnet run
 
 ---
 
-![c# ocr tutorial이 TIFF를 로드하고, GPU를 사용해 이미지를 처리하고, OCR을 수행한 뒤 텍스트를 출력하는 흐름을 보여주는 다이어그램](csharp-ocr-tutorial-diagram.png "c# ocr tutorial 다이어그램 – GPU를 사용해 TIFF에서 텍스트를 추출하기 위해 이미지를 처리")
+

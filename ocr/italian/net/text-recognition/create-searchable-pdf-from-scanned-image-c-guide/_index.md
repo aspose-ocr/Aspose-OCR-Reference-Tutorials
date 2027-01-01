@@ -39,7 +39,7 @@ In questo tutorial ti mostreremo esattamente **come fare OCR su un documento** e
 
 Tutto qui—nessuna libreria aggiuntiva, nessuna configurazione complicata. Pronto? Iniziamo.
 
-![Create searchable PDF example](create-searchable-pdf.png "create searchable pdf example")
+
 
 ## Passo 1 – Inizializza il Motore OCR (Crea PDF Ricercabile)
 

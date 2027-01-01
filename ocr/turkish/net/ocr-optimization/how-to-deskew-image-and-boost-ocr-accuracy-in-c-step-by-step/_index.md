@@ -37,7 +37,7 @@ Telefon kamerasını bir makbuz, bir tabela ya da taranmış bir form üzerine y
 
 Harici üçüncü‑taraf araçlara gerek yok—sadece Aspose.OCR kütüphanesi ve biraz C# bilgisi yeterli.
 
-![How to deskew image example](/images/deskew-demo.png "How to deskew image – original vs corrected")
+
 
 ---
 

@@ -203,4 +203,4 @@ Et après ? Essayez de désactiver le drapeau GPU pour observer la différence
 
 Bon codage, et que vos reçus soient toujours lisibles !  
 
-![exemple d’exécution d’OCR sur image](/images/run-ocr-on-image.png "exemple d’exécution d’OCR sur image – exemple Java")
+

@@ -218,7 +218,7 @@ Du bör se den **corrected text** skriven, vilket bekräftar att du framgångsri
 
 ## Visuell sammanfattning
 
-![Exempel på OCR på bild](/images/ocr-example.png){alt="utför OCR på bild – före och efter stavningskorrigering"}
+
 
 ---
 

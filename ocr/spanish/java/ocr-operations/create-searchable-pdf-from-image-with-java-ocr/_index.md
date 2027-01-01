@@ -106,7 +106,7 @@ Internamente, la biblioteca crea una capa de texto invisible que se alinea con l
 ```
 
 Ejecuta el programa, luego abre `french_invoice_searchable.pdf`. Intenta buscar una palabra que sepas que aparece en la factura (p.ej., “Total”). Si el resaltado se ubica en el lugar correcto, has creado exitosamente **un PDF buscable**.  
-![Ejemplo de PDF buscable](example.png)<!-- el texto alternativo incluye la palabra clave principal -->
+<!-- el texto alternativo incluye la palabra clave principal -->
 
 ### Salida esperada
 

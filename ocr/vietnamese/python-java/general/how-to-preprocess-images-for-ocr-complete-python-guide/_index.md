@@ -78,7 +78,7 @@ Trong hướng dẫn này, chúng ta sẽ đi qua một ví dụ thực tế cho
 
 Dưới đây chúng ta sẽ phân tích từng bước, giải thích **tại sao** chúng quan trọng, và hiển thị đoạn code chính xác mà bạn cần.
 
-![how to preprocess images for OCR example](image.png "how to preprocess images for OCR example")
+
 
 ## Bước 1: Tạo Một Thể Hiện OCR Engine
 
@@ -220,6 +220,6 @@ Chúc lập trình vui vẻ, và chúc OCR của bạn luôn chính xác!
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ cùng giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Cách Đặt Giá Trị Ngưỡng Trong Nhận Diện Ảnh OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [Cách OCR Ảnh – Thực Hiện OCR Trên Ảnh Trong Nhận Diện Ảnh OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/vi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Cách Đặt Giá Trị Ngưỡng Trong Nhận Diện Ảnh OCR](/ocr/vi/net/ocr-settings/set-threshold-value/)
+- [Cách OCR Ảnh – Thực Hiện OCR Trên Ảnh Trong Nhận Diện Ảnh OCR](/ocr/vi/net/image-and-drawing-recognition/perform-ocr-on-image/)

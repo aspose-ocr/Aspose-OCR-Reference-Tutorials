@@ -37,7 +37,7 @@ url: /ja/net/text-recognition/how-to-perform-ocr-on-arabic-images-extract-text-i
 
 以上です。重い SDK やクラウドキーは不要、C# の数行だけです。
 
-![how to perform OCR on Arabic sign](/images/arabic_sign.jpg)
+
 
 *画像代替テキスト: アラビア語標識で OCR を実行する方法*
 

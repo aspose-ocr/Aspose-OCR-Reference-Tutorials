@@ -211,7 +211,7 @@ Artık **pdf görüntülerini nasıl sıkıştıracağınızı** ve **png'yi OCR
 
 Bunların hepsi sadece bir metod çağrısı uzakta, Aspose'un akıcı API'si sayesinde.
 
-![aranabilir pdf oluşturma örneği](image.png "aranabilir pdf oluşturma örneği")
+
 
 *İllüstrasyon, bir PNG'nin tek bir Java kod satırıyla aranabilir, sıkıştırılmış bir PDF'ye dönüştürülmesini gösterir.*
 
@@ -227,6 +227,6 @@ Kodlamaktan keyif alın, ve PDF'leriniz her zaman aranabilir ve keyifli derecede
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [PDF Metnini Tanıma – Aspose.OCR for Java ile OCR İşlemleri](/ocr/english/java/ocr-operations/)
-- [Aspose.OCR for Java'da PDF Belgelerini OCR ile Tanıma](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [Aspose.OCR ile .NET'te PDF'yi OCR'lamak](/ocr/english/net/text-recognition/recognize-pdf/)
+- [PDF Metnini Tanıma – Aspose.OCR for Java ile OCR İşlemleri](/ocr/tr/java/ocr-operations/)
+- [Aspose.OCR for Java'da PDF Belgelerini OCR ile Tanıma](/ocr/tr/java/ocr-operations/recognize-pdf/)
+- [Aspose.OCR ile .NET'te PDF'yi OCR'lamak](/ocr/tr/net/text-recognition/recognize-pdf/)

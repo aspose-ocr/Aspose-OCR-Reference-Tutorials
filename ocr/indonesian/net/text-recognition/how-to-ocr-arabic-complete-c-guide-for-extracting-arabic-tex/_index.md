@@ -206,7 +206,7 @@ Cobalah dengan gambar Anda sendiri, ubah DPI, dan eksperimen dengan pemrosesan b
 
 ---
 
-![Screenshot showing how to OCR Arabic output in console](/images/ocr-arabic-output.png "how to OCR Arabic example")
+
 
 *Image alt text: how to OCR Arabic console output example*
 

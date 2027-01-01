@@ -152,7 +152,7 @@ Wenn das Bild keine erkennbaren Zeichen enthält, ist die Zeichenkette leer – 
 
 Unten ist ein Platzhalter‑Screenshot, der die JSON‑Antwort zeigt, die Sie nach einer erfolgreichen OCR‑Anfrage erhalten.
 
-![How to perform OCR result – screenshot of JSON response showing extracted text](/images/ocr-result.png)
+
 
 *Alt‑Text:* **how to perform OCR Ergebnis‑Screenshot, der den aus dem Bild extrahierten Text zeigt**
 
@@ -229,6 +229,6 @@ Viel Spaß beim Coden, und möge Ihr Text stets lesbar sein!
 
 ## Verwandte Tutorials
 
-- [Wie man ein Bild OCR‑t – OCR auf Bild in OCR‑Bild­erkennung durchführen](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [Wie man Aspose verwendet, um ein Bild aus einem Stream in OCR‑Bild­erkennung zu erkennen](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Wie man den Schwellenwert in OCR‑Bild­erkennung einstellt](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Wie man ein Bild OCR‑t – OCR auf Bild in OCR‑Bild­erkennung durchführen](/ocr/de/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Wie man Aspose verwendet, um ein Bild aus einem Stream in OCR‑Bild­erkennung zu erkennen](/ocr/de/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Wie man den Schwellenwert in OCR‑Bild­erkennung einstellt](/ocr/de/net/ocr-settings/set-threshold-value/)

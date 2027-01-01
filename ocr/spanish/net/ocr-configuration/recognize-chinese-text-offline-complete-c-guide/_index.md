@@ -203,4 +203,4 @@ Toma este esqueleto, reemplaza con tus propias fuentes de imágenes y tendrás u
 
 ---  
 
-![Screenshot of console output showing recognized Chinese text](/images/recognize-chinese-text-console.png "recognize chinese text console output")
+

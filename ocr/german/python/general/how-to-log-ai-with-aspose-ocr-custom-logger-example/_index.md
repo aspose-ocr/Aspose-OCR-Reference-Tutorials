@@ -226,4 +226,4 @@ Wenn Sie weiter gehen möchten, ersetzen Sie den `print`‑basierten Logger durc
 
 Viel Spaß beim Coden, und mögen Ihre Logs stets so klar sein wie Ihre OCR‑Ergebnisse!
 
-![Screenshot zum Protokollieren von KI](image.png "Beispiel zum Protokollieren von KI")
+

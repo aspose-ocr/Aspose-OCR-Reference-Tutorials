@@ -40,7 +40,7 @@ pip install aocr
 
 就這樣。沒有笨重的框架，亦無外部服務，僅僅是純粹的 Python。
 
-![高信心 OCR 結果 – how to extract ocr from a receipt](/images/ocr-high-confidence.png)
+
 
 *圖片說明：使用 Python OCR how to extract ocr from a receipt*
 

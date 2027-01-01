@@ -44,7 +44,7 @@ När du är klar har du ett självständigt skript som du kan köra på vilken b
 
 Om du använder ett riktigt OCR‑bibliotek som `pytesseract` kan du byta ut `OcrEngine` mot den lämpliga klassen—allt annat förblir detsamma.
 
-![](how-to-run-ocr-example.png "exempel på hur man kör OCR som visar ett inskannat formulär och extraherad text")
+
 
 *Alt text: hur man kör OCR på ett inskannat dokument och visar den extraherade texten.*
 

@@ -38,7 +38,7 @@ url: /th/net/text-recognition/how-to-ocr-japanese-with-aspose-ocr-in-c-full-guid
 
 หากสิ่งเหล่านี้ฟังดูแปลกใหม่, ไม่ต้องกังวล—การติดตั้งแพ็กเกจ NuGet ทำได้ง่ายเพียงคลิกขวาที่โปรเจกต์ของคุณ → **Manage NuGet Packages** → ค้นหา **Aspose.OCR** แล้วกด **Install**.  
 
-![ตัวอย่างการทำ OCR ภาษาญี่ปุ่น](/images/ocr-japanese-demo.png "การสาธิตการทำ OCR ภาษาญี่ปุ่น")
+
 
 ## ขั้นตอนที่ 1: สร้าง OCR Engine – แกนหลักของ **how to ocr japanese**
 

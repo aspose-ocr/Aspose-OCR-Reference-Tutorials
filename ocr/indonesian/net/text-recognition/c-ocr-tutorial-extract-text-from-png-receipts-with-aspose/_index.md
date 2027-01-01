@@ -69,7 +69,7 @@ Kami akan memulai dengan menginstal paket NuGet yang diperlukan, menelusuri seti
 
 Jika Anda sudah memiliki itu, mari kita mulai.
 
-![tangkapan layar tutorial c# OCR](ocr-demo.png "hasil tutorial c# OCR menampilkan output JSON")
+
 
 ## Tutorial c# OCR – Menyiapkan Mesin Aspose OCR
 
@@ -204,6 +204,6 @@ Selamat coding, dan semoga resi Anda selalu dapat dibaca!
 
 ## Tutorial Terkait
 
-- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/english/net/ocr-optimization/)
-- [Cara Menggunakan OCR - Mengenali Gambar tanpa Deteksi Area Teks](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
+- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/id/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/id/net/ocr-optimization/)
+- [Cara Menggunakan OCR - Mengenali Gambar tanpa Deteksi Area Teks](/ocr/id/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)

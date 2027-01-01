@@ -80,7 +80,7 @@ Date: 2024-07-15
 
 注意字母前面的 *zeroes* 嗎？這是典型的 OCR 產物，我們稍後會清除它。
 
-![basic ocr python workflow](/images/ocr-workflow.png "basic ocr python workflow diagram")
+
 
 ---
 

@@ -168,7 +168,7 @@ Pokud stále dostáváte podivné znaky, zkontrolujte pořadí filtrů – někd
 
 Níže je schéma, jak obrázek prochází jednotlivými filtry. Může vám pomoci vysvětlit proces kolegům nebo jej vložit do dokumentace.
 
-![preprocess image for OCR pipeline diagram](pipeline.png "Diagram ukazující fáze AutoDeskew → DenoiseMedian → ContrastStretch pro preprocess image for OCR")
+
 
 *Alt text:* *diagram preprocess image for OCR zobrazující tři aplikované filtry před rozpoznáním.*
 
@@ -228,6 +228,6 @@ Uložte jako `PreprocessDemo.java`, přidejte Aspose OCR JAR do classpath (nebo 
 
 ## Co byste se měli naučit dál?
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [How to calculate skew angle java using Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/cs/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/cs/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [How to calculate skew angle java using Aspose.OCR](/ocr/cs/java/ocr-basics/calculate-skew-angle/)

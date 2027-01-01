@@ -48,7 +48,7 @@ Bu öğreticide, **Aspose OCR Java örneği** üzerinden **OCR için görüntü 
 
 ---
 
-![Görüntüden metin tanıma adımlarını gösteren OCR işlem hattı diyagramı](ocr-pipeline.png)
+
 
 *Alt metin: Aspose OCR kullanarak görüntüden metin tanıma adımlarını gösteren diyagram.*
 

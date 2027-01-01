@@ -314,7 +314,7 @@ Hai domande su un caso limite particolare, o vuoi condividere come hai integrato
 
 ---
 
-![esempio di OCR immagine](/images/ocr-handwritten-example.png "come eseguire OCR di un'immagine di note scritte a mano")
+
 
 **Ultimo aggiornamento:** 2026-09-28  
 **Testato con:** Aspose OCR for Java 24.11  

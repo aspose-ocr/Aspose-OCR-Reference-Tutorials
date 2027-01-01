@@ -201,7 +201,7 @@ Percorremos um **java ocr tutorial** que mostra como **extrair texto de imagem**
 
 Teste-o com diferentes idiomas, experimente o processamento em lote ou conecte‑o a um serviço web — seja qual for a escolha, você agora tem uma base sólida para qualquer projeto Java relacionado a OCR.
 
-![extract text from image java example](/images/ocr-sample.png "extract text from image java")  
+  
 [extract text from image java example](/images/ocr-sample.png "extract text from image java")
 
 *Feliz codificação! Se você encontrou algum problema, sinta‑se à vontade para deixar um comentário abaixo.*

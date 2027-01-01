@@ -142,7 +142,7 @@ Son olarak, PDF'yi diske yazın. Uygulamanızın yazma iznine sahip bir yol seç
 
 `result.pdf` dosyasını herhangi bir PDF görüntüleyicide açtığınızda, orijinal görüntüyü görecek ve tanınan Kiril metnini seçebileceksiniz. Kaynak görüntüde yer alan bir kelimeyi hızlıca aradığınızda, PDF içinde ilgili konum vurgulanmalıdır.
 
-![OCR conversion result](/images/ocr-conversion.png){alt="Aspose OCR kullanarak C#'ta görüntüden PDF'ye OCR dönüşümünü gösteren ekran görüntüsü"}
+
 
 ## Tam çalıştırılabilir örnek
 
@@ -228,6 +228,6 @@ Programı çalıştırın (`dotnet run`) ve `result.pdf` dosyasının `C:\OCR` i
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.OCR kullanarak dil seçimiyle C#'ta görüntü metni çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [C#'ta OCR Nasıl Yapılır – Aspose OCR Kullanarak Görüntüden Metin Çıkarma](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
-- [Aspose.OCR for .NET Kullanarak Görüntüden Metin Çıkarma](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Aspose.OCR kullanarak dil seçimiyle C#'ta görüntü metni çıkarma](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [C#'ta OCR Nasıl Yapılır – Aspose OCR Kullanarak Görüntüden Metin Çıkarma](/ocr/tr/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
+- [Aspose.OCR for .NET Kullanarak Görüntüden Metin Çıkarma](/ocr/tr/net/text-recognition/get-recognition-result/)

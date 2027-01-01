@@ -85,7 +85,7 @@ print(ocr_result.text[:200])  # Show first 200 characters for sanity check
 
 Properti `ocr_result.text` berisi string mentah yang diekstrak dari gambar. Pada tahap ini Anda mungkin akan melihat tanda baca yang terselip, keanehan pemisahan baris, atau bahkan beberapa kata yang salah eja—tepat masalah yang ingin kami selesaikan.
 
-![convert image to text workflow](image.png){alt="diagram alur mengubah gambar menjadi teks"}
+
 
 ---
 

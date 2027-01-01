@@ -282,6 +282,6 @@ Biên dịch và chạy –
 
 Các tutorial sau đây liên quan chặt chẽ và mở rộng các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ với các giải thích từng bước, giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Trích xuất văn bản từ ảnh Java với Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Cách OCR Văn bản ảnh với Ngôn ngữ sử dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [image to text java: Chuyển ảnh sang văn bản với Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Trích xuất văn bản từ ảnh Java với Aspose.OCR Detect Areas Mode](/ocr/vi/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Cách OCR Văn bản ảnh với Ngôn ngữ sử dụng Aspose.OCR](/ocr/vi/java/ocr-operations/perform-ocr-language-selection/)
+- [image to text java: Chuyển ảnh sang văn bản với Aspose.OCR](/ocr/vi/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

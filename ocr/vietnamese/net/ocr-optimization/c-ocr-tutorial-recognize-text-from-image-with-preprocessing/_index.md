@@ -95,7 +95,7 @@ ocrEngine.Filters.Add(new ContrastBoostFilter { Level = 1.5 });
 Nếu bạn nhúng một hình ảnh, hãy chắc chắn rằng văn bản alt chứa từ khóa chính:
 
 ```markdown
-![c# ocr tutorial preprocessing example](/images/ocr-preprocess.png)
+
 ```
 
 ## Step 4: Recognize Text from Image – the moment of truth

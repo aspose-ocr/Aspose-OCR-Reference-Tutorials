@@ -106,7 +106,7 @@ Recognized Cyrillic text:
 
 To je kompletní pipeline **převést obrázek na text** pomocí Aspose OCR.
 
-![Screenshot of console output showing recognized Cyrillic text](/images/ocr-output.png "how to read cyrillic result")
+
 
 ## Jak spustit OCR na souborech obrázků ve skutečných projektech
 

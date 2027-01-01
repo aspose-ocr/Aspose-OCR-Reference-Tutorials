@@ -92,7 +92,7 @@ Szüksége van egy GPU‑val felszerelt gépre, az Aspose OCR for Java könyvtá
 
 > **Pro tipp:** Laptopokon, ahol integrált és dedikált grafika is van, kényszerítse a JVM-et, hogy a dedikált GPU-t használja a driver vezérlőpulton keresztül; egyébként a könyvtár csendben visszatér a CPU-ra.
 
-![hogyan engedélyezzük a GPU példát](image.png "hogyan engedélyezzük a GPU példát")
+
 [hogyan engedélyezzük a GPU példát](image.png "hogyan engedélyezzük a GPU példát")
 
 *Alt szöveg: hogyan engedélyezzük a GPU példát, Java kódrészletet mutat.*

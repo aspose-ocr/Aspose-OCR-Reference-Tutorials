@@ -218,4 +218,4 @@ A: はい。Aspose ライブラリを含む JAR をパッケージ化し、AWS L
 
 コーディングを楽しんでください。そして、テキスト抽出が迅速かつ正確でありますように！ 
 
-![Diagram showing parallel OCR workers handling multiple PNG files](/images/batch-ocr-diagram.png){: .center alt="複数の PNG ファイルを処理する並列 OCR ワーカーを示す図"}
+

@@ -75,7 +75,7 @@ Dalam tutorial ini kami akan memandu Anda melalui langkah‑langkah tepat untuk 
 
 ---
 
-![Contoh PDF yang dapat dicari menunjukkan gambar faktur yang diubah menjadi PDF dengan lapisan teks tersembunyi](/images/create-searchable-pdf.png)
+
 
 ## Langkah 1: Inisialisasi Mesin OCR – **how to ocr image**
 
@@ -231,6 +231,6 @@ Siap untuk tantangan berikutnya? Cobalah menambahkan watermark, menggabungkan be
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara OCR PDF di .NET dengan Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Konversi Gambar ke PDF C# – Simpan Hasil OCR Multi‑halaman](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [Cara OCR Gambar – Lakukan OCR pada Gambar dalam OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Cara OCR PDF di .NET dengan Aspose.OCR](/ocr/id/net/text-recognition/recognize-pdf/)
+- [Konversi Gambar ke PDF C# – Simpan Hasil OCR Multi‑halaman](/ocr/id/net/ocr-optimization/save-multipage-result-as-document/)
+- [Cara OCR Gambar – Lakukan OCR pada Gambar dalam OCR Image Recognition](/ocr/id/net/image-and-drawing-recognition/perform-ocr-on-image/)

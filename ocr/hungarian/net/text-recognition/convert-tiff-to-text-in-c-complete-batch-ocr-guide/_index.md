@@ -63,7 +63,7 @@ Valaha szükséged volt **TIFF szöveggé konvertálásra**, de nem tudtad, hol 
 
 Ennyi. Nincsenek külső szolgáltatások, API kulcsok, csak tiszta C# és Aspose.
 
-![Képernyőkép egy feldolgozott TIFF fájlról és a keletkezett szövegfájlról](/images/ocr-result.png "OCR eredmény, amely a TIFF szöveggé konvertált kimenetet mutatja")
+
 
 *(Alt szöveg: Képernyőkép, amely a konvertált TIFF szöveggé kimenetet mutatja a képernyőn)*
 
@@ -190,6 +190,6 @@ Próbáld ki, finomítsd a párhuzamosságot, és kezd el a frissen létrehozott
 
 ## Kapcsolódó útmutatók
 
-- [Szöveg kinyerése képekből OCR művelettel mappákon](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Szöveg kinyerése képből – OCR optimalizálás Aspose.OCR for .NET használatával](/ocr/english/net/ocr-optimization/)
-- [Képszöveg kinyerése C#‑ban nyelvválasztással az Aspose.OCR segítségével](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Szöveg kinyerése képekből OCR művelettel mappákon](/ocr/hu/net/ocr-configuration/ocr-operation-with-folder/)
+- [Szöveg kinyerése képből – OCR optimalizálás Aspose.OCR for .NET használatával](/ocr/hu/net/ocr-optimization/)
+- [Képszöveg kinyerése C#‑ban nyelvválasztással az Aspose.OCR segítségével](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)

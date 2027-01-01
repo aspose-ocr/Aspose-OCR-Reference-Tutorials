@@ -41,7 +41,7 @@ Também vamos incluir os tópicos secundários que você pode estar procurando: 
 
 > **Pré-requisito:** .NET 6+ (ou .NET Framework 4.7.2) e uma GPU compatível. Se você não tiver uma GPU, o código reverterá graciosamente para o modo CPU.
 
-![Como usar OCR com aceleração GPU em C#](ocr-gpu.png "exemplo de como usar OCR mostrando uso de GPU")
+
 
 *Texto alternativo da imagem: ilustração de como usar OCR com aceleração GPU*
 

@@ -304,6 +304,6 @@ Chúc lập trình vui vẻ, và chúc các chuyển đổi ePub của bạn nha
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-- [Trích xuất văn bản hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Trích xuất Văn bản từ Hình ảnh bằng Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
-- [Trích xuất Văn bản từ Hình ảnh – Tối ưu hóa OCR với Aspose.OCR cho .NET](/ocr/english/net/ocr-optimization/)
+- [Trích xuất văn bản hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/vi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Trích xuất Văn bản từ Hình ảnh bằng Aspose.OCR .NET](/ocr/vi/net/image-and-drawing-recognition/)
+- [Trích xuất Văn bản từ Hình ảnh – Tối ưu hóa OCR với Aspose.OCR cho .NET](/ocr/vi/net/ocr-optimization/)

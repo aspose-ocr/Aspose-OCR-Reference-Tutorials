@@ -38,7 +38,7 @@ V tomto tutoriálu projdeme celý proces: od načtení JPEG, konfigurace OCR eng
 
 Pokud vás zajímá **extrahovat text z obrázku** pro jiné formáty později, stejný vzor platí — stačí vyměnit cestu k souboru a možná upravit výstupní formát.
 
-![Diagram illustrating how to use OCR to convert image to HTML](/images/ocr-process.png){alt="Diagram ukazující, jak použít OCR k převodu obrázku na HTML"}
+
 
 ## Krok 1: Nastavení projektu a přidání OCR knihovny
 

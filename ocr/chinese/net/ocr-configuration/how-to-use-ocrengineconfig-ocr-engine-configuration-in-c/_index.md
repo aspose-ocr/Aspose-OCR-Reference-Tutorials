@@ -215,6 +215,6 @@ var configs = new Dictionary<Language, OcrEngineConfig>
 
 以下教程与本指南紧密相关，基于本教程展示的技术进一步扩展。每个资源都包含完整可运行的代码示例以及逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何提取 OCR – OCR 配置](/ocr/english/net/ocr-configuration/)
-- [使用 Aspose.OCR 进行语言选择的图像文字提取（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [如何在 OCR 图像识别中设置阈值](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [如何提取 OCR – OCR 配置](/ocr/zh/net/ocr-configuration/)
+- [使用 Aspose.OCR 进行语言选择的图像文字提取（C#）](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [如何在 OCR 图像识别中设置阈值](/ocr/zh/net/ocr-settings/set-threshold-value/)

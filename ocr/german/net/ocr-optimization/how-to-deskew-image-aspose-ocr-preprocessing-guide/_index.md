@@ -213,4 +213,4 @@ Bereit für die nächste Herausforderung? Versuchen Sie, ein mehrseitiges PDF du
 
 Fragen oder ein seltsamer Sonderfall? Hinterlassen Sie einen Kommentar, und wir lösen das gemeinsam. Viel Spaß beim Coden!  
 
-![how to deskew image example](deskew-example.png "how to deskew image example")
+

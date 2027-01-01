@@ -54,7 +54,7 @@ implementation 'com.aspose:aspose-ocr:23.9'
 
 Agora que os pré‑requisitos foram resolvidos, vamos mergulhar no código.
 
-![Ilustração de criação de PDF pesquisável mostrando um documento escaneado se transformando em texto pesquisável](/images/create-searchable-pdf.png)
+
 
 *Texto alternativo da imagem: ilustração de criação de PDF pesquisável*
 

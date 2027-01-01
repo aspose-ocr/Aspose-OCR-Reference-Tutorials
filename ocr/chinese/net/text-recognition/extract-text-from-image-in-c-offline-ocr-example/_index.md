@@ -37,7 +37,7 @@ url: /zh/net/text-recognition/extract-text-from-image-in-c-offline-ocr-example/
 
 ---
 
-![Extract text from image using Aspose OCR on a passport photo](/images/ocr-passport.jpg "extract text from image")
+
 
 ## 步骤 1：设置项目以从图像提取文本
 

@@ -241,4 +241,4 @@ A: Reuse the same `OcrEngine` instance; it caches language data and reduces over
 
 ---  
 
-![how to recognize hindi example](images/hindi_ocr_demo.png)
+

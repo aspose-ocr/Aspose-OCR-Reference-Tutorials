@@ -178,7 +178,7 @@ Thay thế các lời gọi `Console.WriteLine` bằng `File.AppendAllText("outp
 
 ## Minh hoạ hình ảnh
 
-![ví dụ recognize russian text](/images/recognize-russian-text.png "Ảnh chụp màn hình hiển thị kết quả OCR cho văn bản tiếng Nga")
+
 
 *Hình ảnh trên minh họa đầu ra console khi **recognize russian text** được thực hiện trên một PDF đa ngôn ngữ.*
 

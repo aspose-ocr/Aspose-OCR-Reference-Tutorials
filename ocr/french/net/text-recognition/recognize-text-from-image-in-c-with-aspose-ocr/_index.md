@@ -190,7 +190,7 @@ foreach (var path in images)
 
 Toutes ces extensions reposent sur le même schéma de base : charger une licence, créer un moteur, fournir une image, et lire le texte.
 
-![Capture d'écran de la console affichant le texte reconnu à partir de l'image](/images/ocr-result.png "capture d'écran du résultat de reconnaissance de texte à partir d'image")
+
 
 ## Conclusion  
 

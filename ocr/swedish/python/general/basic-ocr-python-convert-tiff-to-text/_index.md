@@ -83,7 +83,7 @@ Date: 2024-07-15
 
 Lägg märke till *nollorna* före bokstäverna? Det är ett klassiskt OCR‑artefakt som vi kommer att rensa upp senare.
 
-![basic ocr python workflow](/images/ocr-workflow.png "basic ocr python workflow diagram")
+
 
 ---
 

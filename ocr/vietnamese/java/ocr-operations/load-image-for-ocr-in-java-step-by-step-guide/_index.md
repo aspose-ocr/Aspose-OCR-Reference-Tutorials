@@ -187,7 +187,7 @@ Nếu engine OCR không tìm thấy bất kỳ văn bản nào, `ocrResult.getTe
 
 Tất cả các mở rộng này dựa trên mẫu cốt lõi chúng ta vừa trình bày: **tải ảnh cho OCR**, cấu hình **cách thiết lập OCR**, định nghĩa vùng, chạy engine, và xử lý kết quả.
 
-![Screenshot showing ROI highlighted on a form – load image for OCR example](roi-screenshot.png "load image for OCR example")
+
 
 *Văn bản thay thế ảnh: tải ảnh cho OCR – vùng quan tâm được đánh dấu trên mẫu mẫu.*
 

@@ -29,7 +29,7 @@ Kiedykolwiek potrzebowałeś przetworzyć stos zeskanowanych faktur w mgnieniu o
 
 Pomyśl o tym jak o krótkim przewodniku przy kawie — bez zbędnych wstępów, tylko fragmenty, które możesz skopiować i wkleić do Visual Studio i zobaczyć magię w działaniu. Po zakończeniu będziesz mieć samodzielną aplikację konsolową C#, która działa na dowolnym nowoczesnym komputerze z systemem Windows z GPU NVIDIA lub AMD.
 
-![jak używać aspose OCR z GPU](/images/aspose-gpu-example.png)
+
 
 ## Czego będziesz potrzebować
 

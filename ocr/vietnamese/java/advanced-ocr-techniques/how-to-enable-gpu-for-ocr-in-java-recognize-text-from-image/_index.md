@@ -92,7 +92,7 @@ Bạn cần một máy có GPU, thư viện Aspose OCR cho Java, và môi trư�
 
 > **Mẹo chuyên nghiệp:** Trên laptop có cả đồ họa tích hợp và rời, buộc JVM sử dụng GPU rời thông qua bảng điều khiển driver; nếu không, thư viện sẽ âm thầm chuyển về CPU.
 
-![cách bật gpu ví dụ](image.png "cách bật gpu ví dụ")
+
 [cách bật gpu ví dụ](image.png "cách bật gpu ví dụ")
 
 *Văn bản thay thế: cách bật gpu ví dụ hiển thị đoạn mã Java.*

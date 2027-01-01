@@ -176,7 +176,7 @@ print(result.text)   # assuming the result object has a `text` attribute
 
 ## 시각적 개요 (선택)
 
-![Aspose OCR 모델 구성 워크플로우를 보여주는 다이어그램](image.png)
+
 
 *다이어그램은 import → configuration → engine initialization → OCR execution 흐름을 보여주며, 자동 다운로드 단계가 강조되어 있습니다.*
 
@@ -224,6 +224,6 @@ print(result.text)   # assuming the result object has a `text` attribute
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 확장하고, 여러분의 프로젝트에 다양한 API 기능을 적용할 수 있도록 돕습니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함하고 있어, 추가적인 구현 방식을 손쉽게 익힐 수 있습니다.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/ko/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/ko/net/text-recognition/get-recognition-result/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/ko/net/ocr-configuration/ocr-operation-with-language-selection/)

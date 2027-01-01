@@ -266,6 +266,6 @@ If this guide helped you get unstuck, drop a comment, share your results, or pin
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [如何使用 AspOCR：针对 .NET 的图像 OCR 预处理过滤器](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [从图像提取文字 – 使用 Aspose.OCR for .NET 的 OCR 优化](/ocr/english/net/ocr-optimization/)
-- [如何使用 Aspose.OCR for .NET 提取图像文字](/ocr/english/net/text-recognition/get-recognition-result/)
+- [如何使用 AspOCR：针对 .NET 的图像 OCR 预处理过滤器](/ocr/zh/net/ocr-optimization/preprocessing-filters-for-image/)
+- [从图像提取文字 – 使用 Aspose.OCR for .NET 的 OCR 优化](/ocr/zh/net/ocr-optimization/)
+- [如何使用 Aspose.OCR for .NET 提取图像文字](/ocr/zh/net/text-recognition/get-recognition-result/)

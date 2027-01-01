@@ -94,7 +94,7 @@ Gömme, ayrı bir lisans dosyası gönderme ihtiyacını ortadan kaldırır, kay
 
 > **Pro tip:** *Object Browser*'ı açın veya hızlı bir konsol uygulamasında `Assembly.GetExecutingAssembly().GetManifestResourceNames()` çalıştırarak tüm gömülü kaynakları listeleyin. Bu, daha sonra **manifest resource stream** alırken yazım hatalarını önlemenize yardımcı olur.  
 > 
-> ![C#'da Aspose lisansını ayarlama örneği](path/to/image.png "C#'da Aspose lisansını ayarlama örneği")
+> 
 
 ## Gömülü lisansı çalışma zamanında nasıl yüklenir
 Lisansı etkinleştirmek için gömülü kaynak akışını okuyun ve doğrudan Aspose'in `License` sınıfına geçirin. Bu, dosyanın diske yazılmasını önler ve tüm .NET çalışma zamanlarında çalışır.

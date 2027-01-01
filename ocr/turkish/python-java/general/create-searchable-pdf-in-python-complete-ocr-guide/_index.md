@@ -278,6 +278,6 @@ Python OCR kütüphanesi kullanarak **create searchable PDF** dosyaları oluştu
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [PDF Metni Tanıma – Aspose.OCR for Java ile OCR İşlemleri](/ocr/english/java/ocr-operations/)
-- [.NET'te Aspose.OCR ile PDF'yi OCR Yapma](/ocr/english/net/text-recognition/recognize-pdf/)
-- [C# ile Görüntüleri PDF'ye Dönüştürme – Çok Sayfalı OCR Sonucunu Kaydet](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
+- [PDF Metni Tanıma – Aspose.OCR for Java ile OCR İşlemleri](/ocr/tr/java/ocr-operations/)
+- [.NET'te Aspose.OCR ile PDF'yi OCR Yapma](/ocr/tr/net/text-recognition/recognize-pdf/)
+- [C# ile Görüntüleri PDF'ye Dönüştürme – Çok Sayfalı OCR Sonucunu Kaydet](/ocr/tr/net/ocr-optimization/save-multipage-result-as-document/)

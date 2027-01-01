@@ -236,4 +236,4 @@ Aspose.OCR 的 `Apply` 会作用于整张位图，但你可以先裁剪图像（
 
 祝编码愉快，愿你的 OCR 永远干净可读！
 
-![预处理图像 OCR 示例](/images/preprocess-image-ocr.png "预处理图像 OCR – 前后对比")
+

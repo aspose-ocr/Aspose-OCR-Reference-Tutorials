@@ -36,7 +36,7 @@ url: /th/net/text-recognition/how-to-use-ocr-convert-image-to-html-in-c/
 
 ถ้าคุณสนใจ **ดึงข้อความจากรูปภาพ** สำหรับรูปแบบอื่นในภายหลัง, รูปแบบเดียวกันก็ใช้ได้—แค่เปลี่ยนเส้นทางไฟล์และอาจปรับรูปแบบผลลัพธ์เล็กน้อย
 
-![Diagram illustrating how to use OCR to convert image to HTML](/images/ocr-process.png){alt="แผนภาพแสดงวิธีใช้ OCR เพื่อแปลงรูปภาพเป็น HTML"}
+
 
 ## ขั้นตอนที่ 1: ตั้งค่าโปรเจกต์และเพิ่มไลบรารี OCR
 

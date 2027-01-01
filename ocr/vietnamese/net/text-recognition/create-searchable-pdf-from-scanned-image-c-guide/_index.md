@@ -41,7 +41,7 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 
 Chỉ vậy—không cần thư viện bổ sung, không cấu hình phức tạp. Sẵn sàng? Bắt đầu thôi.
 
-![Ví dụ tạo PDF có thể tìm kiếm](create-searchable-pdf.png "ví dụ tạo pdf có thể tìm kiếm")
+
 
 ## Bước 1 – Khởi tạo Engine OCR (Tạo PDF có thể tìm kiếm)
 

@@ -210,7 +210,7 @@ Most már rendelkezik egy teljes, vég‑től‑végig folyamatú munkafolyammal
 
 Próbálja ki a lépéseket, kísérletezzen a konfigurációs beállításokkal, és hamarosan látni fogja, mennyi időt takarít meg a nulláról épített OCR csővezetékhez képest. Boldog kódolást!
 
-![Diagram showing OCR workflow to extract text from image](/images/ocr-workflow.png "recognize text from image workflow")
+
 
 ---
 

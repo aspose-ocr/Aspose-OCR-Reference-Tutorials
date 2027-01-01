@@ -40,7 +40,7 @@ url: /el/net/text-recognition/c-ocr-tutorial-batch-ocr-processing-for-scanned-ti
 
 Δεν απαιτούνται εξωτερικές βιβλιοθήκες πέρα από το OCR SDK που ήδη διαθέτετε, και ο κώδικας τρέχει σε .NET 6+ αμέσως. Έτοιμοι; Ας μπει το χέρι μας στη δουλειά.
 
-![Diagram of OCR pipeline for batch processing of a multi‑page TIFF](/images/ocr-pipeline.png "c# OCR tutorial diagram")
+
 
 *Image alt text: c# OCR tutorial diagram showing batch OCR processing of a TIFF file.*
 

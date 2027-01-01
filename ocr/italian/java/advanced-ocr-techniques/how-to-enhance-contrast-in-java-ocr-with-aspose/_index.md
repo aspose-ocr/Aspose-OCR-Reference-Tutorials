@@ -227,6 +227,6 @@ Hai domande o un caso d'uso interessante? Lascia un commento qui sotto, e buona 
 
 I tutorial seguenti trattano argomenti strettamente correlati che approfondiscono le tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci alternativi nei tuoi progetti.
 
-- [riconoscere testo immagine con Aspose OCR – Tutorial completo Java OCR](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Come calcolare l'angolo di inclinazione in Java usando Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
-- [Estrarre testo da immagine Java con Aspose.OCR modalità Detect Areas](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [riconoscere testo immagine con Aspose OCR – Tutorial completo Java OCR](/ocr/it/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Come calcolare l'angolo di inclinazione in Java usando Aspose.OCR](/ocr/it/java/ocr-basics/calculate-skew-angle/)
+- [Estrarre testo da immagine Java con Aspose.OCR modalità Detect Areas](/ocr/it/java/ocr-operations/perform-ocr-detect-areas-mode/)

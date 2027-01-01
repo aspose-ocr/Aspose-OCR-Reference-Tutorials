@@ -232,4 +232,4 @@ foreach (var file in Directory.GetFiles("images", "*.jpg"))
 
 --- 
 
-![παράδειγμα deskew εικόνας](/images/deskew-example.png "πώς να διορθώσετε την κλίση μιας εικόνας")
+

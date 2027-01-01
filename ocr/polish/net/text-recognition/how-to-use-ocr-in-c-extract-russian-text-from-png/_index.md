@@ -205,7 +205,7 @@ Zapisz plik, uruchom `dotnet run` i obserwuj, jak konsola wypisuje rosyjskie zda
 
 ## Podsumowanie wizualne
 
-![jak używać OCR w C# – wynik konsoli z wyodrębnionym rosyjskim tekstem](ocr_console_output.png "jak używać OCR w C# – przykładowy wynik")
+
 
 *Powyższy obraz ilustruje okno konsoli po zakończeniu programu, potwierdzając, że udało nam się **odczytać tekst z PNG** i **przekształcić obraz w tekst**.*
 

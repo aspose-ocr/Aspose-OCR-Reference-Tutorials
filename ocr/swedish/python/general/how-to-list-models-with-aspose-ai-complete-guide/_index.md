@@ -274,6 +274,6 @@ Vi har gått igenom allt du behöver för att **lista modeller** med Aspose AI, 
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man batchar OCR‑bilder med lista i Aspose.OCR för .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Hur man ställer in Aspose OCR‑licens och verifierar den i Java](/ocr/english/java/ocr-basics/set-license/)
-- [Hur man extraherar text från bild med Aspose.OCR för .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Hur man batchar OCR‑bilder med lista i Aspose.OCR för .NET](/ocr/sv/net/ocr-configuration/ocr-operation-with-list/)
+- [Hur man ställer in Aspose OCR‑licens och verifierar den i Java](/ocr/sv/java/ocr-basics/set-license/)
+- [Hur man extraherar text från bild med Aspose.OCR för .NET](/ocr/sv/net/text-recognition/get-recognition-result/)

@@ -39,7 +39,7 @@ Voici le problème : Aspose OCR for Java rend toute la chaîne presque indol
 
 Aucune expérience préalable avec Aspose n'est requise, juste un environnement de développement Java basique (JDK 11+ et n'importe quel IDE de votre choix). Commençons.
 
-![exemple d'exécution d'ocr](/images/ocr-demo.png){alt="exemple d'exécution d'ocr sur un formulaire numérisé"}
+
 
 ## Étape 1 : Initialiser le moteur OCR – **comment exécuter l'ocr**
 

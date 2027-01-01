@@ -40,7 +40,7 @@ By the end of this tutorial you’ll have a script that reliably **extracts text
 
 ---
 
-![Diagram showing the OCR engine processing a PDF and outputting structured text.](images/ocr_flow.png "extract text from pdf diagram")
+
 
 *Image alt text: extract text from pdf diagram illustrating OCR processing steps.*
 

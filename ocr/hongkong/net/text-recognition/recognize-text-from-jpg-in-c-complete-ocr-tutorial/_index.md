@@ -43,7 +43,7 @@ dotnet add package Aspose.OCR
 
 基礎建設完成後，讓我們進入程式碼。
 
-![從 JPG 識別文字範例](/images/recognize-text-from-jpg.png "顯示 C# 主控台在辨識 JPG 檔案後的輸出畫面")
+
 
 ## 步驟 1 – 啟用試用模式（或套用授權）
 

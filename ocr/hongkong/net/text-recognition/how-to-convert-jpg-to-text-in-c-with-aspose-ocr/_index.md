@@ -206,6 +206,6 @@ Console.WriteLine("Text saved to output.txt");
 
 以下教學與本指南緊密相關，能進一步深化你對 API 功能的掌握，並探索在專案中實作的其他方式。每篇資源皆提供完整可執行的程式碼範例與逐步說明。
 
-- [如何在 C# 中執行 OCR – 使用 Aspose OCR 從影像提取文字](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-with-aspose/)
-- [使用 Aspose OCR 將影像轉換為文字 – 步驟說明](/ocr/english/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
-- [使用 Aspose.OCR 依語言選擇擷取影像文字的 C# 範例](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [如何在 C# 中執行 OCR – 使用 Aspose OCR 從影像提取文字](/ocr/zh-hant/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-with-aspose/)
+- [使用 Aspose OCR 將影像轉換為文字 – 步驟說明](/ocr/zh-hant/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
+- [使用 Aspose.OCR 依語言選擇擷取影像文字的 C# 範例](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)

@@ -48,7 +48,7 @@ url: /zh-hant/net/text-recognition/perform-ocr-on-image-in-c-complete-aspose-ocr
 
 在本教學中，我們將一步步示範完整的 **aspose ocr example**，從載入圖像、擷取文字、將結果格式化為美化的 JSON，最後 **save json file c#** 至磁碟。完成後，你將擁有一個可直接放入任何 .NET 專案的自包含程式。
 
-![執行圖像 OCR 範例](perform-ocr-on-image.png "顯示 OCR 結果的螢幕截圖 – perform ocr on image")
+
 
 ## 您將達成的目標
 
@@ -268,6 +268,6 @@ JSON saved to C:\Projects\OcrDemo\result.json
 
 以下教學與本篇內容緊密相關，能進一步深化你的技巧。每篇都提供完整可執行的程式碼範例與逐步說明，助你掌握更多 API 功能，並探索在實務專案中的其他實作方式。
 
-- [如何在圖像辨識中使用 Aspose OCR 取得 JSON 結果](/ocr/english/net/text-recognition/get-result-as-json/)
-- [使用 Aspose.OCR 以語言選擇方式在 C# 中擷取圖像文字](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [如何使用 Aspose OCR 從串流執行圖像文字擷取](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [如何在圖像辨識中使用 Aspose OCR 取得 JSON 結果](/ocr/zh-hant/net/text-recognition/get-result-as-json/)
+- [使用 Aspose.OCR 以語言選擇方式在 C# 中擷取圖像文字](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [如何使用 Aspose OCR 從串流執行圖像文字擷取](/ocr/zh-hant/net/image-and-drawing-recognition/recognize-image-from-stream/)

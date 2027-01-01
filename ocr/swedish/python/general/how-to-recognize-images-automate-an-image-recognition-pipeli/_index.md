@@ -37,7 +37,7 @@ I den här handledningen går vi igenom ett komplett, körbart exempel som visar
 
 > **Förutsättningar:** Python 3.8+, grundläggande kunskap om funktioner och loopar, samt ett fåtal bildfiler (eller sökvägar) du vill bearbeta. Inga externa bibliotek krävs för kärnexemplet, men vi nämner var du kan ansluta riktiga AI‑SDK:er.
 
-![Diagram över hur man känner igen bilder i en batch‑bearbetningspipeline](pipeline.png "Diagram över hur man känner igen bilder")
+
 
 ## Steg 1: Batcha dina bilder – Hur man batchar bilder effektivt
 

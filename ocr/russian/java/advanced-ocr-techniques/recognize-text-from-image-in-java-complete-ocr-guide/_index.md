@@ -218,6 +218,6 @@ try (Stream<Path> files = Files.list(dir)) {
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогая вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как выполнять OCR текста изображения с языком, используя Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Извлечение текста из изображения Java с Aspose.OCR в режиме обнаружения областей](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [изображение в текст java: преобразование изображения в текст с Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Как выполнять OCR текста изображения с языком, используя Aspose.OCR](/ocr/ru/java/ocr-operations/perform-ocr-language-selection/)
+- [Извлечение текста из изображения Java с Aspose.OCR в режиме обнаружения областей](/ocr/ru/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [изображение в текст java: преобразование изображения в текст с Aspose.OCR](/ocr/ru/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

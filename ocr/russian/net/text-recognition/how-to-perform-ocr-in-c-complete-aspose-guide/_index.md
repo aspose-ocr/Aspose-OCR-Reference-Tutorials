@@ -37,7 +37,7 @@ url: /ru/net/text-recognition/how-to-perform-ocr-in-c-complete-aspose-guide/
 
 Если это вам знакомо, отлично — давайте погрузимся.
 
-![how to perform OCR example](image.png){alt="как выполнять OCR"}
+
 
 ## Как выполнять OCR с Aspose.OCR в C#
 

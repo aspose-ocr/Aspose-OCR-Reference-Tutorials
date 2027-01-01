@@ -303,6 +303,6 @@ Jste připraveni na další krok? Vyzkoušejte **Aspose OCR C#** pro generován�
 
 ## Co byste se měli naučit dál?
 
-- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Extrahovat text z obrázku pomocí Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
-- [Optimalizace OCR pro extrakci textu z obrázku s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
+- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/cs/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extrahovat text z obrázku pomocí Aspose.OCR .NET](/ocr/cs/net/image-and-drawing-recognition/)
+- [Optimalizace OCR pro extrakci textu z obrázku s Aspose.OCR pro .NET](/ocr/cs/net/ocr-optimization/)

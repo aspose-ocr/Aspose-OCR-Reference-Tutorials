@@ -199,6 +199,6 @@ Searchable PDF generated without evaluation watermark.
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを取り上げています。各リソースには、完全に動作するコード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.OCR を使用した .NET での PDF OCR 方法](/ocr/english/net/text-recognition/recognize-pdf/)
-- [画像を PDF に変換 C# – 複数ページ OCR 結果を保存](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [Aspose.OCR for Java で PDF 文書を OCR 認識](/ocr/english/java/ocr-operations/recognize-pdf/)
+- [Aspose.OCR を使用した .NET での PDF OCR 方法](/ocr/ja/net/text-recognition/recognize-pdf/)
+- [画像を PDF に変換 C# – 複数ページ OCR 結果を保存](/ocr/ja/net/ocr-optimization/save-multipage-result-as-document/)
+- [Aspose.OCR for Java で PDF 文書を OCR 認識](/ocr/ja/java/ocr-operations/recognize-pdf/)

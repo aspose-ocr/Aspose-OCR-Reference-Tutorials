@@ -212,12 +212,12 @@ print(full_text)
 
 有问题或遇到奇怪的 PDF？留下评论，祝编码愉快！  
 
-![使用 OCR 在 Python 中提取 PDF](image.png "使用 OCR 在 Python 中提取 PDF")
+
 
 ## 接下来该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题。每个资源都提供完整可运行的代码示例，并配有逐步解释，帮助你掌握更多 API 功能并在自己的项目中探索替代实现方案。
 
-- [使用 Aspose OCR 从图像提取文本 – 步骤指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [识别 PDF 文本 – Aspose.OCR for Java 的 OCR 操作](/ocr/english/java/ocr-operations/)
-- [使用 Aspose.OCR 进行语言选择的 C# 图像文字提取](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [使用 Aspose OCR 从图像提取文本 – 步骤指南](/ocr/zh/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [识别 PDF 文本 – Aspose.OCR for Java 的 OCR 操作](/ocr/zh/java/ocr-operations/)
+- [使用 Aspose.OCR 进行语言选择的 C# 图像文字提取](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)

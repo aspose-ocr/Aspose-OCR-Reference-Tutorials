@@ -129,7 +129,7 @@ print(result.text)
 
 ## Riepilogo visivo
 
-![Run model on GPU diagram](run-model-on-gpu.png "Diagram showing model download, GPU layer allocation, and inference flow")
+
 
 *Testo alternativo:* *diagramma che illustra il download di un repository Hugging Face, l’impostazione dei layer GPU e l’esecuzione del modello Qwen2.5 tramite Aspose OCR.*
 

@@ -41,7 +41,7 @@ Hiç **run OCR on image** dosyalarını düşük seviyeli API'lerle uğraşmadan
 
 Bu rehberde, sadece **run OCR on image** yapmakla kalmayıp aynı zamanda Aspose’un OCR motorunu kullanarak **extract plain text from image** nasıl elde edeceğinizi ve sonucu küçük bir AI post‑processor ile nasıl parlatacağınızı adım adım göstereceğiz. Sonunda çalıştırmaya hazır bir betiğiniz, her parçanın net bir anlayışı ve yaygın tuzaklardan kaçınmak için birkaç ipucu olacak.
 
-![Run OCR on Image example](/images/run-ocr-on-image.png){: .align-center alt="Run OCR on image konsol çıktısı, orijinal ve AI‑geliştirilmiş metni gösteriyor"}
+
 
 ## What You’ll Need
 
@@ -243,5 +243,5 @@ Aspose OCR kullanarak **run OCR on image** dosyalarını başarıyla çalıştı
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın ilişkili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/tr/net/ocr-optimization/)

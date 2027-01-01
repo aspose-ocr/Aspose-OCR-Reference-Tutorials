@@ -144,7 +144,7 @@ VAT: 25%
 
 ## Görsel Genel Bakış
 
-![how to run OCR diagram](ocr-workflow.png){alt="OCR nasıl çalıştırılır diyagramı"}
+
 
 Yukarıdaki diyagram, bir görüntüyü yüklemekten temiz metin elde etmeye kadar olan akışı gösterir ve özel sözlükler ile karakter kümelerini nerede ekleyebileceğinizi vurgular.
 

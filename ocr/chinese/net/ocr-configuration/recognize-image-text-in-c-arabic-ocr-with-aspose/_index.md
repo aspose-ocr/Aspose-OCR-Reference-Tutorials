@@ -42,7 +42,7 @@ url: /zh/net/ocr-configuration/recognize-image-text-in-c-arabic-ocr-with-aspose/
 
 无需其他第三方工具；Aspose 负责从图像解码到语言模型管理的全部工作。
 
-![识别图像文字示例](/images/recognize-image-text-arabic-receipt.png "展示从阿拉伯收据中识别图像文字的示意图")
+
 
 ## 步骤 1：设置项目并安装 Aspose OCR
 

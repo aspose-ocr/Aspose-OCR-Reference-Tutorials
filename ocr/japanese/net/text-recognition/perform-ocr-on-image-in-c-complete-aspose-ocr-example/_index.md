@@ -48,7 +48,7 @@ C# コンソール アプリから **画像の OCR を実行** したいけど�
 
 このチュートリアルでは、画像を読み込み文字を抽出し、結果を整形した JSON に変換し、最後に **save json file c#** でディスクに保存するエンドツーエンドの **aspose ocr example** を順を追って解説します。最後まで読めば、任意の .NET プロジェクトに組み込める自己完結型プログラムが手に入ります。
 
-![Perform OCR on image example](perform-ocr-on-image.png "Screenshot showing OCR result – perform ocr on image")
+
 
 ## 学べること
 
@@ -267,6 +267,6 @@ JSON saved to C:\Projects\OcrDemo\result.json
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能習得や代替実装の検討に役立ちます。
 
-- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/ja/net/text-recognition/get-result-as-json/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/ja/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/ja/net/image-and-drawing-recognition/recognize-image-from-stream/)

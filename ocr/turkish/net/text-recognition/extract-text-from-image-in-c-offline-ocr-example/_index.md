@@ -41,7 +41,7 @@ Aspose ile ilgili önceden bir deneyim gerekmez; sadece .NET 6 (veya daha yeni
 
 ---
 
-![Aspose OCR kullanarak bir pasaport fotoğrafından görüntüden metin çıkarma](/images/ocr-passport.jpg "görüntüden metin çıkar")
+
 
 ## Adım 1: Görüntüden Metin Çıkarma Projesini Kurma
 

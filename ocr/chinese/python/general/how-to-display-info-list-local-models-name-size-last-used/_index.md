@@ -105,7 +105,7 @@ whisper‑large‑audio – 1580 MB – last used 2025-09-30 22:41:02
 
 如果你更喜欢直观的视觉提示，下面的示意图展示了从客户端初始化到最终显示的完整流程。
 
-![Diagram showing how to display info from AsposeAI client](/images/how-to-display-info.png "how to display info diagram")
+
 
 *替代文字*：**如何显示信息** – AsposeAI 客户端初始化、模型列出以及信息显示的示意图。
 

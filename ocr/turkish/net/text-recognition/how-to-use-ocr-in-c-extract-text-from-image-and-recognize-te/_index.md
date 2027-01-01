@@ -48,7 +48,7 @@ Bu yüzden bu rehber, bir C# OCR motoru kullanarak **görüntüden metin çıkar
 
 ---
 
-![Diagram showing OCR process on a photo](path/to/ocr-diagram.png "Diagram showing OCR process on a photo")
+
 
 ## OCR Nasıl Kullanılır: Motoru Kurma
 

@@ -225,6 +225,6 @@ Mi a következő? Próbáld meg kibővíteni az ROI-t, hogy több mezőt is lefe
 
 ## Kapcsolódó útmutatók
 
-- [Képek szövegének kinyerése – OCR alapok Aspose.OCR for Java-val](/ocr/english/java/ocr-basics/)
-- [Szöveg kinyerése képről Java-val az Aspose.OCR Detect Areas Mode használatával](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Hogyan OCR-ozzunk képszöveget nyelv kiválasztásával az Aspose.OCR segítségével](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Képek szövegének kinyerése – OCR alapok Aspose.OCR for Java-val](/ocr/hu/java/ocr-basics/)
+- [Szöveg kinyerése képről Java-val az Aspose.OCR Detect Areas Mode használatával](/ocr/hu/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Hogyan OCR-ozzunk képszöveget nyelv kiválasztásával az Aspose.OCR segítségével](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)

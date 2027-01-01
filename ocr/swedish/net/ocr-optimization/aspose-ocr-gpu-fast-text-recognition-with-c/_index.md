@@ -198,7 +198,7 @@ Spara detta som `Program.cs`, återställ NuGet‑paketen (`dotnet add package A
 
 ## Visuell sammanfattning
 
-![Aspose OCR GPU example showing console output with character count](aspose-ocr-gpu-example.png "aspose ocr gpu")
+
 
 *Bildens alt‑text innehåller huvudnyckelordet för SEO.*
 

@@ -237,5 +237,5 @@ Sorularınız mı var ya da bir sorunla mı karşılaştınız? Aşağıya yorum
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Görüntülerde Yazım Denetimi ile OCR Doğruluğunu Artır](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
-- [OCR Doğruluğunu Artır – Alanları Algıla Modu](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
+- [Görüntülerde Yazım Denetimi ile OCR Doğruluğunu Artır](/ocr/tr/net/ocr-optimization/result-correction-with-spell-checking/)
+- [OCR Doğruluğunu Artır – Alanları Algıla Modu](/ocr/tr/net/text-recognition/ocr-detect-areas-mode/)

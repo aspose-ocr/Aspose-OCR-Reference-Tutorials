@@ -36,7 +36,7 @@ I den här handledningen går vi igenom hela processen: från att ladda en JPEG,
 > • En exempelbild som `menu.jpg` placerad i en mapp du kontrollerar.  
 > • En textredigerare eller IDE (Visual Studio Code fungerar bra).
 
-![Diagram som visar hur man använder OCR för att konvertera bild till HTML](/images/ocr-process.png){alt="Diagram som visar hur man använder OCR för att konvertera bild till HTML"}
+
 
 ## Steg 1: Ställ in projektet och lägg till OCR‑biblioteket
 

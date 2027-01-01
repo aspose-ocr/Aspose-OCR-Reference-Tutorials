@@ -213,7 +213,7 @@ Se esegui all’interno di un container Docker con RAM limitata, imposta `ocrEng
 
 ## Panoramica visiva
 
-![how to perform OCR example in C#](ocr-example.png "how to perform OCR example in C#")
+
 
 *Lo screenshot mostra l’intero output della console dopo l’esecuzione del codice di esempio.*
 

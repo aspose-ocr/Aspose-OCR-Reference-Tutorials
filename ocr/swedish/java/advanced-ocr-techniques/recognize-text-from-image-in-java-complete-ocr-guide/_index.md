@@ -217,6 +217,6 @@ När allt sätts ihop, här är en fristående klass som du kan kopiera‑klistr
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man OCR‑ar bildtext med språk med Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extrahera text från bild i Java med Aspose.OCR Detektera områden‑läge](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [bild till text java: Konvertera bild till text med Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Hur man OCR‑ar bildtext med språk med Aspose.OCR](/ocr/sv/java/ocr-operations/perform-ocr-language-selection/)
+- [Extrahera text från bild i Java med Aspose.OCR Detektera områden‑läge](/ocr/sv/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [bild till text java: Konvertera bild till text med Aspose.OCR](/ocr/sv/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

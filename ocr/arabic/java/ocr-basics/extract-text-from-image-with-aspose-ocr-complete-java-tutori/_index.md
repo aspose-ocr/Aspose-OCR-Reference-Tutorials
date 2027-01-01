@@ -289,6 +289,6 @@ ocrEngine.setLanguage(detected);
 
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
-- [استخراج النص من الصورة Java باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [كيفية استخراج نص الصورة باستخدام اللغة عبر Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [تحويل الصورة إلى نص في Java باستخدام Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [استخراج النص من الصورة Java باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [كيفية استخراج نص الصورة باستخدام اللغة عبر Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-language-selection/)
+- [تحويل الصورة إلى نص في Java باستخدام Aspose.OCR BufferedImage](/ocr/ar/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

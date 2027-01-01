@@ -127,7 +127,7 @@ Finalmente, imprima o texto extraído no console — ou grave‑o em um arquivo,
 
 O programa completo já pode ser executado. Compile e execute, e você deverá ver texto limpo e legível mesmo que a imagem original estivesse inclinada e ruidosa.
 
-![exemplo de como desinclinar imagem](/images/deskew-demo.png "Demo de como desinclinar imagem usando Aspose OCR")
+
 
 *A captura de tela acima mostra um antes‑e‑depois da imagem corrigida, ilustrando o impacto do pipeline de pré‑processamento.*
 

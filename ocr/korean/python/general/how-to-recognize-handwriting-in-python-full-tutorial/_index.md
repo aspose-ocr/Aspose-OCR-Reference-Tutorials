@@ -38,7 +38,7 @@ url: /ko/python/general/how-to-recognize-handwriting-in-python-full-tutorial/
 
 위 항목들을 모두 준비했다면, 바로 시작해봅시다.
 
-![How to recognize handwriting example](/images/handwritten-sample.jpg "How to recognize handwriting example")
+
 
 *(Alt text: “how to recognize handwriting example showing a scanned handwritten note”)*
 

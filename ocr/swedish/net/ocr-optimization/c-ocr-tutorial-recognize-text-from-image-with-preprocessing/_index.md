@@ -97,7 +97,7 @@ ocrEngine.Filters.Add(new ContrastBoostFilter { Level = 1.5 });
 Om du bäddar in en bild, se till att alt‑texten innehåller huvudnyckelordet:
 
 ```markdown
-![c# ocr tutorial preprocessing example](/images/ocr-preprocess.png)
+
 ```
 
 ## Steg 4: Känna igen text från bild – sanningsögonblicket

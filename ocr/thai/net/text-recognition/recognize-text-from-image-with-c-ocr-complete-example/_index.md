@@ -256,7 +256,7 @@ class Program
 
 ## Visual Overview
 
-![แผนภาพแสดงขั้นตอน recognize text from image: โหลดภาพ → ตั้งค่า OCR engine → รันการจดจำ → ดึงข้อความที่สกัดออก](/images/ocr-pipeline.png)
+
 
 *ข้อความอธิบายภาพ:* *แผนภาพขั้นตอน recognize text from image*
 
@@ -283,6 +283,6 @@ class Program
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑โดย‑ขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบต่าง ๆ ในโปรเจกต์ของคุณ
 
-- [สกัดข้อความจากภาพ C# ด้วยการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [วิธีทำการสกัดข้อความจากภาพจาก Stream ด้วย Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [สกัดข้อความจากภาพ – การปรับแต่ง OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-optimization/)
+- [สกัดข้อความจากภาพ C# ด้วยการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/th/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [วิธีทำการสกัดข้อความจากภาพจาก Stream ด้วย Aspose OCR](/ocr/th/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [สกัดข้อความจากภาพ – การปรับแต่ง OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/th/net/ocr-optimization/)

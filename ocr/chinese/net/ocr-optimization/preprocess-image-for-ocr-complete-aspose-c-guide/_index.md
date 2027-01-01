@@ -59,7 +59,7 @@ url: /zh/net/ocr-optimization/preprocess-image-for-ocr-complete-aspose-c-guide/
 
 不需要任何 Aspose 经验，只要具备基本的 C# 背景和 Visual Studio（或你喜欢的 IDE）即可。让我们开始吧。
 
-![预处理图像用于 OCR 示例](preprocess-ocr.png "预处理图像用于 OCR")
+
 
 ## 步骤 1：设置 Aspose.OCR 引擎 – 预处理图像用于 OCR
 
@@ -215,6 +215,6 @@ class Program
 
 ## 相关教程
 
-- [使用 Aspose.OCR 滤镜对 .NET 进行图像预处理](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [使用 Aspose.OCR 进行图像文本提取 – OCR 优化](/ocr/english/net/ocr-optimization/)
-- [使用 Aspose.OCR 进行语言选择的图像文本提取（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [使用 Aspose.OCR 滤镜对 .NET 进行图像预处理](/ocr/zh/net/ocr-optimization/preprocessing-filters-for-image/)
+- [使用 Aspose.OCR 进行图像文本提取 – OCR 优化](/ocr/zh/net/ocr-optimization/)
+- [使用 Aspose.OCR 进行语言选择的图像文本提取（C#）](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)

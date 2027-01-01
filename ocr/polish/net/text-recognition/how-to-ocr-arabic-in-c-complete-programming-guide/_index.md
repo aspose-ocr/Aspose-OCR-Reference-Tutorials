@@ -40,7 +40,7 @@ W tym samouczku przejdziemy przez wyodrębnianie arabskiego tekstu, konwersję o
 
 To wszystko. Bez dodatkowych silników OCR, bez natywnych DLL‑ów, tylko jedno odwołanie do NuGet.
 
-![przykład ocr arabskiego](/images/ocr-arabic.png "zrzut ekranu ocr arabskiego")
+
 
 ## Krok 1 – Zainstaluj pakiet NuGet Aspose.OCR
 

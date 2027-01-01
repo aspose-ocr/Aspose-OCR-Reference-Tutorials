@@ -233,6 +233,6 @@ Van kérdésed a **hogyan használjuk az OCR‑t** más kontextusban, vagy segí
 
 ## Kapcsolódó oktatóanyagok
 
-- [PDF szöveg felismerése – OCR műveletek Aspose.OCR for Java-val](/ocr/english/java/ocr-operations/)
-- [OCR PDF dokumentumok felismerése Aspose.OCR for Java-ban](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [Hogyan OCR-elj PDF-et .NET-ben az Aspose.OCR-rel](/ocr/english/net/text-recognition/recognize-pdf/)
+- [PDF szöveg felismerése – OCR műveletek Aspose.OCR for Java-val](/ocr/hu/java/ocr-operations/)
+- [OCR PDF dokumentumok felismerése Aspose.OCR for Java-ban](/ocr/hu/java/ocr-operations/recognize-pdf/)
+- [Hogyan OCR-elj PDF-et .NET-ben az Aspose.OCR-rel](/ocr/hu/net/text-recognition/recognize-pdf/)

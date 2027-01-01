@@ -115,7 +115,7 @@ Aspose มีแพ็คภาษาให้ดาวน์โหลดตา�
 
 นั่นคือช่วง **convert image to text** ที่คุณรอคอย
 
-![c# OCR tutorial – ตัวอย่างผลลัพธ์ของข้อความที่ถูกจดจำ](/images/ocr-sample-output.png)
+
 
 *ข้อความแทนภาพ: c# OCR tutorial แสดงข้อความที่สกัดจากภาพ JPEG.*
 

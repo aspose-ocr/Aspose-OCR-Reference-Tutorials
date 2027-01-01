@@ -291,6 +291,6 @@ Herhangi bir sorunla karşılaşırsanız—örneğin görüntü yüklenmezse ve
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, adım‑adım açıklamalarla tam çalışan kod örnekleri içerir; böylece ek API özelliklerini ustalaşabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Resimden Metin Çıkarma – Aspose.OCR for .NET ile OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
-- [Resimlerde Yazım Denetimi ile OCR Doğruluğunu Artırma](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
-- [OCR Doğruluğunu Artır – OCR’da Alan Algılama Modu](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
+- [Resimden Metin Çıkarma – Aspose.OCR for .NET ile OCR Optimizasyonu](/ocr/tr/net/ocr-optimization/)
+- [Resimlerde Yazım Denetimi ile OCR Doğruluğunu Artırma](/ocr/tr/net/ocr-optimization/result-correction-with-spell-checking/)
+- [OCR Doğruluğunu Artır – OCR’da Alan Algılama Modu](/ocr/tr/net/text-recognition/ocr-detect-areas-mode/)

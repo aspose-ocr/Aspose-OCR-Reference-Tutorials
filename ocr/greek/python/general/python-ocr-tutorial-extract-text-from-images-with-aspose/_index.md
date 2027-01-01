@@ -176,7 +176,7 @@ if __name__ == "__main__":
 
 Η εκτέλεση αυτού του script εκτυπώνει τους εξαγόμενους χαρακτήρες στην κονσόλα και τους γράφει στο `result.txt`. Αυτό είναι το πλήρες **python ocr tutorial** που μπορείτε να ενσωματώσετε σε οποιοδήποτε έργο.
 
-![Python OCR tutorial result showing extracted text](/images/python-ocr-result.png "Python OCR tutorial screenshot")
+
 
 *Η παραπάνω εικόνα απεικονίζει την έξοδο της κονσόλας μετά την επεξεργασία ενός δείγματος PNG από το script.*
 

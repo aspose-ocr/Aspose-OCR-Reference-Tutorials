@@ -252,4 +252,4 @@ Hemos cubierto **how to free ocr** recursos, demostrado **how to list ai** model
 
 ¿Tienes preguntas o un consejo ingenioso? Deja un comentario, comparte tu experiencia y mantengamos la comunidad OCR en movimiento. ¡Feliz codificación! 
 
-![Diagrama que muestra cómo liberar recursos OCR después del procesamiento](image.png)
+

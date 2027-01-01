@@ -287,6 +287,6 @@ Heb je een variant die je wilt delen—misschien OCR van PDF's of het verwerken 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Tekst extraheren uit afbeeldingen met OCR‑bewerking op mappen](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Hoe afbeeldingen batch‑OCR’en met een lijst in Aspose.OCR voor .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Hoe tekst extraheren uit ZIP‑archieven met Aspose.OCR voor .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [Tekst extraheren uit afbeeldingen met OCR‑bewerking op mappen](/ocr/nl/net/ocr-configuration/ocr-operation-with-folder/)
+- [Hoe afbeeldingen batch‑OCR’en met een lijst in Aspose.OCR voor .NET](/ocr/nl/net/ocr-configuration/ocr-operation-with-list/)
+- [Hoe tekst extraheren uit ZIP‑archieven met Aspose.OCR voor .NET](/ocr/nl/net/ocr-configuration/ocr-operation-with-archive/)

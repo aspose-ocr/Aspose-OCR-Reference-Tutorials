@@ -42,7 +42,7 @@ Kami juga akan membahas “bagaimana” dan “mengapa” di balik setiap langka
 
 Pada akhir panduan ini Anda akan dapat **run OCR on PNG** dengan kecepatan GPU dan mengendalikan jejak memori pekerjaan OCR Anda dengan percaya diri.
 
-![Diagram yang menunjukkan menjalankan OCR pada PNG dengan percepatan GPU](run-ocr-on-png-diagram.png "contoh menjalankan OCR pada PNG")
+
 
 ## Prasyarat
 

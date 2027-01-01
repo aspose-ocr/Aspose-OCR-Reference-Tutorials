@@ -139,7 +139,7 @@ Jika hasilnya mengandung simbol yang tidak diinginkan, periksa kembali bahwa And
 
 Jika Anda lebih suka diagram cepat alur, lihat gambar di bawah ini.
 
-![Diagram alur meningkatkan akurasi OCR](/images/ocr-accuracy-flow.png "Diagram yang menunjukkan langkah-langkah untuk meningkatkan akurasi OCR")
+
 
 ## Tips Lanjutan untuk Lebih **Meningkatkan Akurasi OCR**
 

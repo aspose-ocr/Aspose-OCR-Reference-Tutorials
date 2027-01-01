@@ -253,4 +253,4 @@ Sind Sie bereit für die nächste Herausforderung? Versuchen Sie, das Standard�
 
 Haben Sie Fragen oder einen eigenen cleveren Tipp? Hinterlassen Sie einen Kommentar, teilen Sie Ihre Erfahrung, und lassen Sie uns die OCR‑Community am Laufen halten. Viel Spaß beim Coden!
 
-![Diagram showing how to free ocr resources after processing](image.png)
+

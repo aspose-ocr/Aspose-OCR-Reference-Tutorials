@@ -36,7 +36,7 @@ V tomto tutoriálu projdeme kompletním řešením od začátku do konce. Na kon
 - Ukázkový obrázek, který je nakřivený a šumivý (např. `skewed_noisy.jpg`)
 - Jakékoliv IDE, které chcete – Visual Studio, Rider nebo VS Code bude stačit
 
-![příklad OCR obrázku](/images/ocr-demo.png){alt="příklad OCR obrázku"}
+
 
 ## Krok 1: Inicializace OCR enginu – jak správně provést OCR obrázku  
 

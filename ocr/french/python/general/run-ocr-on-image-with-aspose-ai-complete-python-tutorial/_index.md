@@ -42,7 +42,7 @@ Vous vous êtes déjà demandé comment **exécuter l'OCR sur une image** sans v
 
 Dans ce guide, nous parcourrons un exemple pratique qui non seulement **exécute l'OCR sur une image**, mais montre également comment **extraire du texte brut d'une image** à l'aide du moteur OCR d'Aspose, puis peaufiner le résultat avec un petit post‑processeur IA. À la fin, vous disposerez d’un script prêt à l’emploi, d’une compréhension claire de chaque composant et de quelques astuces pour éviter les pièges courants.
 
-![Run OCR on Image example](/images/run-ocr-on-image.png){: .align-center alt="Sortie console de l'exécution de l'OCR sur une image montrant le texte original et le texte amélioré par l'IA"}
+
 
 ## Ce dont vous avez besoin
 
@@ -244,5 +244,5 @@ Nous avons réussi à **exécuter l'OCR sur une image** à l’aide d’Aspose O
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Extraire du texte d’une image en C# avec sélection de langue en utilisant Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Optimisation de l'extraction de texte d'image – OCR avec Aspose.OCR pour .NET](/ocr/english/net/ocr-optimization/)
+- [Extraire du texte d’une image en C# avec sélection de langue en utilisant Aspose.OCR](/ocr/fr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Optimisation de l'extraction de texte d'image – OCR avec Aspose.OCR pour .NET](/ocr/fr/net/ocr-optimization/)

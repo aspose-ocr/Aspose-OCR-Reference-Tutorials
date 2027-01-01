@@ -109,7 +109,7 @@ This is an offline test.
 
 如果輸出為空，請再次確認 `ResourcesPath` 是否正確，且語言模組（例如 `English`）是否已放置於離線資源資料夾中。
 
-![使用 Aspose OCR 識別圖像文字](/images/offline_ocr_demo.png "識別圖像文字")
+
 
 *上圖顯示從 png 抽取文字後的 Console 輸出畫面。*
 

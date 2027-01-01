@@ -39,7 +39,7 @@ url: /el/net/ocr-configuration/how-to-set-license-in-aspose-ocr-complete-c-guide
 
 Δεν απαιτούνται επιπλέον βιβλιοθήκες τρίτων· όλα περιλαμβάνονται στο πακέτο Aspose.
 
-![Εικονογράφηση για το πώς να ορίσετε άδεια](image.png "Πώς να ορίσετε άδεια")
+
 
 ## Βήμα 1: Εγκατάσταση του Πακέτου NuGet Aspose.OCR
 

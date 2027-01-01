@@ -40,7 +40,7 @@ url: /ru/net/text-recognition/c-ocr-tutorial-batch-ocr-processing-for-scanned-ti
 
 Никакие внешние библиотеки не требуются, кроме OCR‑SDK, которым вы уже владеете, а код работает на .NET 6+ «из коробки». Готовы? Приступим.
 
-![Диаграмма конвейера OCR для пакетной обработки многостраничного TIFF](/images/ocr-pipeline.png "c# OCR tutorial diagram")
+
 
 *Текст альтернативного изображения: c# OCR tutorial diagram, показывающая пакетную обработку OCR файла TIFF.*
 

@@ -42,7 +42,7 @@ url: /hi/net/text-recognition/how-to-create-epub-from-images-in-c-step-by-step-g
 
 ---
 
-![स्कैन की गई इमेज से ePub कैसे बनाएं](/images/how-to-create-epub.png "Aspose OCR का उपयोग करके स्कैन की गई इमेज से ePub कैसे बनाएं")
+
 
 ## Step 1 – Set Up the Project and Install Aspose.OCR
 

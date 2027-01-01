@@ -198,7 +198,7 @@ class Program
 
 ## 시각적 요약
 
-![Aspose OCR GPU example showing console output with character count](aspose-ocr-gpu-example.png "aspose ocr gpu")
+
 
 *이미지 alt 텍스트는 SEO를 위해 주요 키워드를 포함합니다.*
 

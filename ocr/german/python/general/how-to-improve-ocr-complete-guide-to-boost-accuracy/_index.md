@@ -65,7 +65,7 @@ In diesem Tutorial führen wir Sie durch einen praktischen Workflow, der **Text 
 
 **Voraussetzungen** – Sie benötigen Python 3.8+, eine OCR‑Bibliothek wie `pytesseract` und ein Rechtschreib‑Check‑Paket wie `pyspellchecker`. Wenn Sie diese haben, legen wir los.
 
-![OCR workflow diagram showing raw text, spell‑checker, and final output](/images/ocr-workflow.png){.center width=600px alt="Diagramm, das den OCR‑Workflow mit Post‑Processing zur Fehlerkorrektur zeigt"}
+
 
 ## Schritt 1: OCR‑Bild ausführen und Text extrahieren
 
@@ -307,5 +307,5 @@ Wir haben ein komplettes End‑to‑End‑Rezept für **wie man OCR verbessert**
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Text aus Bild extrahieren – OCR‑Optimierung mit Aspose.OCR für .NET](/ocr/english/net/ocr-optimization/)
+- [Text aus Bild extrahieren – OCR‑Optimierung mit Aspose.OCR für .NET](/ocr/de/net/ocr-optimization/)
 - [OCR‑Genauigkeit verbessern – Erkennungs‑Bereich‑Modus in OCR](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)

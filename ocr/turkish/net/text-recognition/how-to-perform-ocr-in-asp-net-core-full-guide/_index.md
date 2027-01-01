@@ -154,7 +154,7 @@ Görüntü tanınabilir karakter içermiyorsa, dize boş olur—hiçbir şey ç�
 
 Aşağıda, başarılı bir OCR isteği sonrasında alacağınız JSON yanıtını gösteren bir yer tutucu ekran görüntüsü bulunmaktadır.
 
-![OCR sonucunu gösteren, görüntüden çıkarılan metni gösteren ekran görüntüsü](/images/ocr-result.png)
+
 
 *Alt metin:* **OCR sonucunu gösteren, görüntüden çıkarılan metni gösteren ekran görüntüsü**
 
@@ -231,6 +231,6 @@ Deney yapmaktan çekinmeyin—OCR motorunu değiştirin, farklı görüntü ön�
 
 ## İlgili Öğreticiler
 
-- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [How to Use Aspose to Recognize Image from Stream in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/tr/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [How to Use Aspose to Recognize Image from Stream in OCR Image Recognition](/ocr/tr/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/tr/net/ocr-settings/set-threshold-value/)

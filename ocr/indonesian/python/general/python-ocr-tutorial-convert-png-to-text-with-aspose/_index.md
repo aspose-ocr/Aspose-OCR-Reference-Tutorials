@@ -255,4 +255,4 @@ Selamat coding, dan nikmati mengubah gambar menjadi teks yang dapat dicari dan d
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Tutorial OCR Python: Ekstrak Teks Tabel dari Gambar](/ocr/english/python-java/general/python-ocr-tutorial-extract-table-text-from-images/)
+- [Tutorial OCR Python: Ekstrak Teks Tabel dari Gambar](/ocr/id/python-java/general/python-ocr-tutorial-extract-table-text-from-images/)

@@ -265,6 +265,6 @@ Program demonstruje **download all resources**, **how to bulk**
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Pobierz model językowy OCR w C# z Aspose – Pełny przewodnik](/ocr/english/net/ocr-configuration/download-ocr-language-model-in-c-with-aspose-full-guide/)
-- [Jak sprawdzić wsparcie językowe OCR w C# – Kompletny przewodnik](/ocr/english/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/)
-- [Wyodrębnianie tekstu z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Pobierz model językowy OCR w C# z Aspose – Pełny przewodnik](/ocr/pl/net/ocr-configuration/download-ocr-language-model-in-c-with-aspose-full-guide/)
+- [Jak sprawdzić wsparcie językowe OCR w C# – Kompletny przewodnik](/ocr/pl/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/)
+- [Wyodrębnianie tekstu z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/pl/net/ocr-configuration/ocr-operation-with-language-selection/)

@@ -277,6 +277,6 @@ Viel Spaß beim Coden, und mögen Ihre Zeichensätze immer vollständig sein!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Zulässige Zeichen für OCR festlegen – Verwendung von Aspose.OCR für .NET](/ocr/english/net/ocr-settings/specify-allowed-characters/)
-- [Wie man Bildtext mit Sprache per OCR erkennt – Verwendung von Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [OCR‑Nachbearbeitung – Zeichenoptionen erhalten](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
+- [Zulässige Zeichen für OCR festlegen – Verwendung von Aspose.OCR für .NET](/ocr/de/net/ocr-settings/specify-allowed-characters/)
+- [Wie man Bildtext mit Sprache per OCR erkennt – Verwendung von Aspose.OCR](/ocr/de/java/ocr-operations/perform-ocr-language-selection/)
+- [OCR‑Nachbearbeitung – Zeichenoptionen erhalten](/ocr/de/net/text-recognition/get-choices-for-recognized-characters/)

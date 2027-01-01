@@ -240,5 +240,5 @@ Wypróbuj go na własnych zrzutach ekranu, baw się przetwarzaniem obrazu i wkr�
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które budują na technikach przedstawionych w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak wykonać wyodrębnianie tekstu obrazu z strumienia przy użyciu Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Konwertuj obraz na tekst – Wykonaj OCR na obrazie z URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Jak wykonać wyodrębnianie tekstu obrazu z strumienia przy użyciu Aspose OCR](/ocr/pl/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Konwertuj obraz na tekst – Wykonaj OCR na obrazie z URL](/ocr/pl/net/ocr-optimization/perform-ocr-on-image-from-url/)

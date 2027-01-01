@@ -231,7 +231,7 @@ Cet extrait montre un scénario réel où vous *extract text from image* fichier
 
 Si vous souhaitez ajouter un indice visuel dans l'article, vous pouvez intégrer une capture d'écran de la sortie console :
 
-![c# OCR tutorial console output showing extracted text](/images/ocr-console.png)
+
 
 ## Questions fréquentes et cas particuliers
 

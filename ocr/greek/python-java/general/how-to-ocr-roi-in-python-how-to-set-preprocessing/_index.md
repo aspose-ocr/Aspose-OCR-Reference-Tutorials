@@ -44,7 +44,7 @@ url: /el/python-java/general/how-to-ocr-roi-in-python-how-to-set-preprocessing/
 
 ---
 
-![Διάγραμμα Πώς να κάνετε OCR ROI](ocr-roi.png "Παράδειγμα Πώς να κάνετε OCR ROI")
+
 
 *Κείμενο alt: διάγραμμα που δείχνει τα πλαίσια ROI σε εικόνα τιμολογίου*
 

@@ -44,7 +44,7 @@ Na konci budete mít samostatný skript, který můžete spustit na libovolném 
 
 Pokud používáte skutečnou OCR knihovnu jako `pytesseract`, můžete zaměnit `OcrEngine` za odpovídající třídu – vše ostatní zůstane stejné.
 
-![](how-to-run-ocr-example.png "příklad, jak spustit OCR, zobrazující naskenovaný formulář a extrahovaný text")
+
 
 *Alt text: jak spustit OCR na naskenovaném dokumentu a zobrazit extrahovaný text.*
 

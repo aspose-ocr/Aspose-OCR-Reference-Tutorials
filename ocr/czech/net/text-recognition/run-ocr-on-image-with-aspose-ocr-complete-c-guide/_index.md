@@ -106,7 +106,7 @@ Total: $1,234.56
 
 Přesný obsah bude záviset na obrázku, který vložíte, ale měli byste vidět pěkně naformátovaný blok textu místo nesmyslných znaků.
 
-![Diagram ukazující OCR pipeline – spustit OCR na obrázku, předzpracování, načtení, rozpoznání](/images/ocr-pipeline.png "run OCR on image pipeline diagram")
+
 
 ### Proč je každý krok důležitý
 

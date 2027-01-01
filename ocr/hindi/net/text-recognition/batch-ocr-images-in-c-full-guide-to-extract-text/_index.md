@@ -160,4 +160,4 @@ A: सटीकता इमेज की क्वालिटी, फ़ॉन
 
 कोडिंग का आनंद लें, और आपकी OCR बैचेज त्रुटि‑मुक्त रहें!  
 
-![Diagram of batch OCR images process](batch-ocr-images-diagram.png "Batch OCR images workflow")
+

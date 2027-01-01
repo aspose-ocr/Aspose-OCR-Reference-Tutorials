@@ -48,7 +48,7 @@ Bu öğreticide, hatalı yazılmış metnin bir resmini OCR motoruna nasıl akta
 
 Aspose ile daha önce çalışmış olmanız gerekmez; sadece Java‑uyumlu bir IDE ve küçük bir görüntü dosyası yeterli. Hadi başlayalım.
 
-![Diagram showing the flow of loading an image for OCR, applying spell correction, and retrieving text](load-image-ocr.png "load image for OCR diagram")
+
 
 ## Adım 1 – OCR için Görüntü Yükleme
 
@@ -164,6 +164,6 @@ Kodlamanın tadını çıkarın, OCR sonuçlarınız her zaman kristal berraklı
 
 ## Sonraki Öğrenmeniz Gerekenler
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/tr/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/tr/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/tr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

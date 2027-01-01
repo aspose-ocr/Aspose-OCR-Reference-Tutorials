@@ -38,7 +38,7 @@ Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn cách **recognize te
 
 Chỉ vậy thôi. Không có phụ thuộc nặng, không có dịch vụ bên ngoài, và chắc chắn không có các tệp cấu hình bí ẩn.
 
-![c# OCR tutorial diagram](ocr-diagram.png "c# OCR tutorial diagram")
+
 
 ## Bước 1: Cài Đặt Gói OCR
 

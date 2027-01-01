@@ -109,7 +109,7 @@ class Program
 
 > **Várható kimenet:** Minden `image01.png` fájl mellé megtalálod a `image01.txt` fájlt, amely a felismert karaktereket tartalmazza. A konzol minden fájlt felsorol, ahogy az írásra kerül.
 
-![How to batch OCR diagram](how-to-batch-ocr-diagram.png "Diagram illustrating how to batch OCR PNG images using C#")
+
 
 ---
 

@@ -209,7 +209,7 @@ ocrEngine.Configuration.Language = Language.Korean; // for Korean images
 
 ## Οπτική βοήθεια
 
-![πώς να χρησιμοποιήσετε το aspose OCR παράδειγμα](/images/aspose-ocr-arabic.png "πώς να χρησιμοποιήσετε το aspose OCR παράδειγμα – C# code screenshot")
+
 
 Το screenshot παραπάνω δείχνει την έξοδο της κονσόλας μετά την εκτέλεση του πλήρους παραδείγματος. Το κείμενο alt περιλαμβάνει τη βασική λέξη-κλειδί, ικανοποιώντας τις απαιτήσεις SEO.
 

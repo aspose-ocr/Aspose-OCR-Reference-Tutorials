@@ -282,4 +282,4 @@ namespace ReceiptOcrDemo
 
 对 OCR、Aspose 或 JSON 处理还有其他疑问？欢迎在下方留言，祝编码愉快！
 
-![识别图像文字的收据示例](receipt.jpg "收据图像示例")
+

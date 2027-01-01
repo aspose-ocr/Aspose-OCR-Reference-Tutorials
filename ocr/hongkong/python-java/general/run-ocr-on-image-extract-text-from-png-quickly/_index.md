@@ -143,7 +143,7 @@ if __name__ == "__main__":
 
 若取消註解 PDF 區段，還會產生 `article_searchable.pdf`，可在任何 PDF 閱讀器中使用 **Ctrl + F** 立即搜尋關鍵字。
 
-![在圖像上執行 OCR 範例輸出](example.png "在圖像上執行 OCR – hOCR 與 PDF 結果")
+
 
 ## 使用 OcrEngine 從 PNG 提取文字
 

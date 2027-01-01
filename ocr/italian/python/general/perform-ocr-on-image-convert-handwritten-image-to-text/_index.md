@@ -39,7 +39,7 @@ In questa guida ti mostreremo come **convert handwritten image** file, **extract
 
 È tutto. Nessun servizio esterno, nessuna chiave API, solo un motore locale che può **perform OCR on image** dati.
 
-![perform OCR on image screenshot](example.png)
+
 
 *Testo alternativo: perform OCR on image screenshot che mostra l'editor di codice con lo script OCR.*
 

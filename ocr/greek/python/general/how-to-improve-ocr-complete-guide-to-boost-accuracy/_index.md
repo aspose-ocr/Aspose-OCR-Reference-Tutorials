@@ -65,7 +65,7 @@ url: /el/python/general/how-to-improve-ocr-complete-guide-to-boost-accuracy/
 
 **Prerequisites** – χρειάζεστε Python 3.8+, μια βιβλιοθήκη OCR όπως `pytesseract`, και ένα πακέτο ελέγχου ορθογραφίας όπως `pyspellchecker`. Αν τα έχετε, ας ξεκινήσουμε.
 
-![OCR workflow diagram showing raw text, spell‑checker, and final output](/images/ocr-workflow.png){.center width=600px alt="Diagram showing OCR workflow with post‑processing for error correction"}
+
 
 ## Βήμα 1: Εκτελέστε OCR στην Εικόνα και Εξάγετε Κείμενο
 
@@ -307,5 +307,5 @@ if __name__ == "__main__":
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Εξαγωγή Κειμένου από Εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/english/net/ocr-optimization/)
+- [Εξαγωγή Κειμένου από Εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/el/net/ocr-optimization/)
 - [Βελτίωση Ακρίβειας OCR – Λειτουργία Ανίχνευσης Περιοχών στο OCR](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)

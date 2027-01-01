@@ -37,7 +37,7 @@ url: /th/net/text-recognition/how-to-perform-ocr-in-c-extract-text-and-write-jso
 
 เท่านี้เอง. หากคุณมีส่วนเหล่านี้ครบ คุณก็พร้อมเริ่ม.
 
-![ภาพประกอบการทำ OCR แสดงแอปคอนโซล C# ที่ประมวลผล PNG](ocr-example.png "วิธีทำ OCR ใน C#")
+
 
 *Image alt text: how to perform OCR illustration showing a C# console app processing a PNG.*
 

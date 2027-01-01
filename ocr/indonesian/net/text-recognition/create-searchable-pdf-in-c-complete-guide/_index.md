@@ -256,4 +256,4 @@ Silakan ubah `PdfExportOptions` (kompresi, versi PDF, dll.) atau rangkaian beber
 
 Ada pertanyaan tentang menskalakan ini ke ribuan file atau mengintegrasikannya ke API ASP.NET? Tinggalkan komentar di bawah atau hubungi saya di GitHub—selamat coding!  
 
-![Contoh PDF yang Dapat Dicari](/images/searchable-pdf.png "Contoh PDF yang Dapat Dicari")
+

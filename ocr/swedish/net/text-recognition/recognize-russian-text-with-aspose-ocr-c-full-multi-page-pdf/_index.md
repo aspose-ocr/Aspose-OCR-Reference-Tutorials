@@ -192,7 +192,7 @@ Byt ut `Console.WriteLine`‑anropen mot `File.AppendAllText("output.txt", …)`
 
 ## Bildillustration
 
-![igenkänna rysk text exempel](/images/recognize-russian-text.png "Skärmbild som visar OCR‑utdata för rysk text")
+
 
 *Bilden ovan demonstrerar konsolutskriften när **igenkänna rysk text** utförs på en PDF med blandade språk.*
 

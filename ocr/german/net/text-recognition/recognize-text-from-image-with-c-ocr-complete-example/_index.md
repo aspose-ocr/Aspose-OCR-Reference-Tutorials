@@ -242,7 +242,7 @@ Führen Sie es mit `dotnet run` aus. Wenn alles korrekt eingerichtet ist, sehen 
 
 ## Visuelle Übersicht
 
-![Diagramm, das die Text‑aus‑Bild‑Pipeline veranschaulicht: Bild laden → OCR‑Engine konfigurieren → Erkennung ausführen → extrahierten Text erhalten](/images/ocr-pipeline.png)
+
 
 *Alt-Text:* *Illustration der Text‑aus‑Bild‑Pipeline*
 
@@ -265,6 +265,6 @@ Hinterlassen Sie gern einen Kommentar – egal, ob Sie bei einem Sprachpaket fes
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Bildtext in C# mit Sprachauswahl mit Aspose.OCR extrahieren](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Wie man Bildtext aus einem Stream mit Aspose OCR extrahiert](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Text aus Bild extrahieren – OCR‑Optimierung mit Aspose.OCR für .NET](/ocr/english/net/ocr-optimization/)
+- [Bildtext in C# mit Sprachauswahl mit Aspose.OCR extrahieren](/ocr/de/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Wie man Bildtext aus einem Stream mit Aspose OCR extrahiert](/ocr/de/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Text aus Bild extrahieren – OCR‑Optimierung mit Aspose.OCR für .NET](/ocr/de/net/ocr-optimization/)

@@ -35,7 +35,7 @@ url: /zh/net/text-recognition/c-ocr-tutorial-extract-text-from-jpg-images/
 
 就这么简单。没有繁重的依赖，没有外部服务，当然也没有神秘的配置文件。
 
-![c# OCR tutorial diagram](ocr-diagram.png "c# OCR tutorial diagram")
+
 
 ## 步骤 1：安装 OCR 包
 

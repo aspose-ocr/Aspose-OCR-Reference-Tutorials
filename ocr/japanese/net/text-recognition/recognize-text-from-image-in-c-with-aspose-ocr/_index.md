@@ -186,7 +186,7 @@ foreach (var path in images)
 
 これらの拡張もすべて同じパターンです：ライセンスをロード → エンジンを作成 → 画像を供給 → テキストを取得。
 
-![Screenshot of console showing recognized text from image](/images/ocr-result.png "recognize text from image result screenshot")
+
 
 ## まとめ  
 

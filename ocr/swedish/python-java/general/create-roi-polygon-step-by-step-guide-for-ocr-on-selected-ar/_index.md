@@ -198,7 +198,7 @@ Om du är nyfiken på **ocr on selected area** för mer komplexa dokument—tän
 
 ### Visuell översikt  
 
-![Diagram som visar två ROI-polygoner på ett exempelbild](roi_diagram.png){alt="exempel på att skapa roi-polygon som visar två valda områden"}
+
 
 ---  
 

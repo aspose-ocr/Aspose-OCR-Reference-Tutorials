@@ -314,7 +314,7 @@ Có câu hỏi về trường hợp đặc biệt nào, hoặc muốn chia sẻ 
 
 ---
 
-![how to OCR image example](/images/ocr-handwritten-example.png "hình ảnh OCR ghi chú viết tay")
+
 
 **Cập nhật lần cuối:** 2026-09-28  
 **Kiểm tra với:** Aspose OCR cho Java 24.11  

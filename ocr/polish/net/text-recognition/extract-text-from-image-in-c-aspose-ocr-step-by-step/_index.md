@@ -239,4 +239,4 @@ To kompletny przepis na przekształcenie dowolnego obsługiwanego obrazu — w t
 
 Śmiało eksperymentuj z różnymi formatami obrazów, dostosowuj ustawienia przetwarzania wstępnego lub łącz ten kod z innymi bibliotekami Aspose. Jeśli napotkasz problem, zostaw komentarz poniżej — miłego kodowania!  
 
-![przykład wyodrębniania tekstu z obrazu](/images/ocr-example.png)
+

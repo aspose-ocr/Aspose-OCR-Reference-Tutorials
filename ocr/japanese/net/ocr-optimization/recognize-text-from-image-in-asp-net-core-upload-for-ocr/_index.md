@@ -203,6 +203,6 @@ curl -X POST https://localhost:5001/api/ocr/recognize \
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、API 機能の習得や代替実装アプローチの探索に役立ちます。
 
-- [Aspose OCR を使用したストリームからの画像テキスト抽出方法](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [画像からテキストを抽出 – .NET 用 Aspose.OCR の OCR 最適化](/ocr/english/net/ocr-optimization/)
-- [Aspose.OCR を使用した言語選択付き画像テキスト抽出（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose OCR を使用したストリームからの画像テキスト抽出方法](/ocr/ja/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [画像からテキストを抽出 – .NET 用 Aspose.OCR の OCR 最適化](/ocr/ja/net/ocr-optimization/)
+- [Aspose.OCR を使用した言語選択付き画像テキスト抽出（C#）](/ocr/ja/net/ocr-configuration/ocr-operation-with-language-selection/)

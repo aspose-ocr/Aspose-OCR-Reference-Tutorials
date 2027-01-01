@@ -232,10 +232,10 @@ Bereit für die nächste Herausforderung? Versuchen Sie, das OCR‑Ergebnis nach
 
 Viel Spaß beim Coden und fühlen Sie sich frei, Ihre Fragen oder Erfolgsgeschichten in den Kommentaren unten zu hinterlassen! 
 
-![how to ocr table example](ocr-table-diagram.png "how to ocr table example")
+
 
 ## Was sollten Sie als Nächstes lernen?
 
-- [Wie man Seitenrechtecke für OCR-Text-Erkennung in Aspose.OCR erkennt](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-- [Text aus Bild in Java mit Aspose.OCR Detect Areas Mode extrahieren](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Textbild mit Aspose OCR erkennen – Vollständiges Java OCR‑Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Wie man Seitenrechtecke für OCR-Text-Erkennung in Aspose.OCR erkennt](/ocr/de/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [Text aus Bild in Java mit Aspose.OCR Detect Areas Mode extrahieren](/ocr/de/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Textbild mit Aspose OCR erkennen – Vollständiges Java OCR‑Tutorial](/ocr/de/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

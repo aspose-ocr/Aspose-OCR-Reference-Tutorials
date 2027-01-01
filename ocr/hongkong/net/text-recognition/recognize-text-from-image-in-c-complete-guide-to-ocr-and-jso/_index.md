@@ -280,4 +280,4 @@ namespace ReceiptOcrDemo
 
 對 OCR、Aspose 或 JSON 處理還有其他問題嗎？在下方留下評論，我們祝你編程愉快！ 
 
-![從圖像辨識文字的收據範例圖](receipt.jpg "收據圖示範例")
+

@@ -50,7 +50,7 @@ Daarom laat deze gids je stap‑voor‑stap zien hoe je **tekst uit afbeelding k
 
 ---
 
-![Diagram showing OCR process on a photo](path/to/ocr-diagram.png "Diagram van OCR‑proces op een foto")
+
 
 ## Hoe OCR te gebruiken: De engine instellen
 

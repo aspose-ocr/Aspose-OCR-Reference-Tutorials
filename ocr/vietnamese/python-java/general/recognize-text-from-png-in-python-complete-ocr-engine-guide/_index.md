@@ -155,7 +155,7 @@ Total: $1,299.00
 ```
 
 > **Ví dụ Hình ảnh**  
-> ![recognize text from png output](images/ocr_result.png)  
+>   
 > *Alt text:* *recognize text from png – mẫu kết quả OCR hiển thị trong console.*
 
 Ảnh chụp màn hình này cho thấy việc trích xuất sạch sẽ, trong đó từ điển tùy chỉnh đã giữ nguyên mã sản phẩm.
@@ -218,5 +218,5 @@ Dưới đây là script đầy đủ, sẵn sàng chạy, kết nối mọi th�
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách thực hiện trích xuất Văn bản Hình ảnh từ Luồng bằng Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Chuyển đổi Hình ảnh thành Văn bản – Thực hiện OCR trên Hình ảnh từ URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Cách thực hiện trích xuất Văn bản Hình ảnh từ Luồng bằng Aspose OCR](/ocr/vi/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Chuyển đổi Hình ảnh thành Văn bản – Thực hiện OCR trên Hình ảnh từ URL](/ocr/vi/net/ocr-optimization/perform-ocr-on-image-from-url/)

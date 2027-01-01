@@ -314,7 +314,7 @@ Got questions about a particular edge case, or want to share how you integrated 
 
 ---
 
-![пример OCR изображения](/images/ocr-handwritten-example.png "OCR изображения рукописных заметок")
+
 
 **Последнее обновление:** 2026-09-28  
 **Тестировано с:** Aspose OCR for Java 24.11  

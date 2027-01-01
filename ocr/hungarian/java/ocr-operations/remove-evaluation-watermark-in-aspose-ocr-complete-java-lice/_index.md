@@ -165,7 +165,7 @@ Ez a hibrid megközelítés biztosítja, hogy az alkalmazásod soha ne omoljon �
 
 ## Képi illusztráció
 
-![Diagram showing how the Java app contacts the licensing server to fetch the .lic file and then runs OCR without a watermark – remove evaluation watermark flow](/images/remove-evaluation-watermark-diagram.png)
+
 
 *Alt szöveg:* *diagram, amely bemutatja a szerver‑alapú licenclekérést az Aspose OCR Java számára, és a vízjel‑mentes OCR folyamatot.*
 

@@ -333,6 +333,6 @@ We hebben je net laten zien hoe je
 
 ## Wat moet je hierna leren?
 
-- [Hoe een tabel uit een afbeelding te extraheren met Aspose.OCR voor .NET](/ocr/english/net/text-recognition/recognize-table/)
-- [Tekst uit afbeelding extraheren – OCR‑optimalisatie met Aspose.OCR voor .NET](/ocr/english/net/ocr-optimization/)
-- [Hoe tekst uit een afbeelding te extraheren door rechthoeken voor OCR voor te bereiden](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Hoe een tabel uit een afbeelding te extraheren met Aspose.OCR voor .NET](/ocr/nl/net/text-recognition/recognize-table/)
+- [Tekst uit afbeelding extraheren – OCR‑optimalisatie met Aspose.OCR voor .NET](/ocr/nl/net/ocr-optimization/)
+- [Hoe tekst uit een afbeelding te extraheren door rechthoeken voor OCR voor te bereiden](/ocr/nl/net/ocr-optimization/prepare-rectangles/)

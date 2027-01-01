@@ -251,12 +251,12 @@ Apa selanjutnya? Cobalah mengirimkan string yang diekstrak ke indeks pencarian, 
 
 Ada pertanyaan tentang menangani PDF terenkripsi atau mengintegrasikan dengan penyimpanan cloud? Tinggalkan komentar di bawah—selamat coding! 
 
-![Diagram yang menunjukkan alur kerja OCR PDF – cara OCR PDF, memuat PDF dari stream, mengenali halaman, dan mengekstrak teks](ocr-pdf-workflow.png "diagram alur kerja OCR PDF")
+
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara OCR PDF di .NET dengan Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Cara Mengekstrak Teks dari Gambar Menggunakan Aspose.OCR untuk .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Cara Mengekstrak Teks dari Arsip ZIP Menggunakan Aspose.OCR untuk .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [Cara OCR PDF di .NET dengan Aspose.OCR](/ocr/id/net/text-recognition/recognize-pdf/)
+- [Cara Mengekstrak Teks dari Gambar Menggunakan Aspose.OCR untuk .NET](/ocr/id/net/text-recognition/get-recognition-result/)
+- [Cara Mengekstrak Teks dari Arsip ZIP Menggunakan Aspose.OCR untuk .NET](/ocr/id/net/ocr-configuration/ocr-operation-with-archive/)

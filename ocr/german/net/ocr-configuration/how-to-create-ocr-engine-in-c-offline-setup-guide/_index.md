@@ -47,7 +47,7 @@ Bevor wir loslegen, stellen Sie sicher, dass Sie Folgendes haben:
 
 Das war's – keine NuGet‑Pakete, die zur Laufzeit das Internet kontaktieren.
 
-![Diagramm, das den Offline‑OCR‑Ablauf zeigt – wie man eine OCR‑Engine ohne Netzwerkaufrufe erstellt](offline-ocr-diagram.png)
+
 
 *Bild‑Alt‑Text: Diagramm zur Offline‑Erstellung einer OCR‑Engine*
 

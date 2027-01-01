@@ -252,6 +252,6 @@ Happy coding, and may your confidence scores always stay high!
 
 ## Bạn nên học gì tiếp theo?
 
-- [Trích xuất văn bản hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Cách lấy các lựa chọn ký tự OCR cho các ký tự đã nhận dạng trong nhận dạng hình ảnh](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [Cách sử dụng Aspose OCR để nhận kết quả JSON trong nhận dạng hình ảnh](/ocr/english/net/text-recognition/get-result-as-json/)
+- [Trích xuất văn bản hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/vi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Cách lấy các lựa chọn ký tự OCR cho các ký tự đã nhận dạng trong nhận dạng hình ảnh](/ocr/vi/net/text-recognition/get-choices-for-recognized-characters/)
+- [Cách sử dụng Aspose OCR để nhận kết quả JSON trong nhận dạng hình ảnh](/ocr/vi/net/text-recognition/get-result-as-json/)

@@ -193,7 +193,7 @@ Tentu saja. Atur `MaxDegreeOfParallelism` ke `1` atau `2`. Batch akan memakan wa
 
 Jika Anda suka diagram cepat, bayangkan alur ini:
 
-![Alur kerja membuat PDF yang dapat dicari – menunjukkan folder input → pra‑pemrosesan → OCR → output PDF yang dapat dicari](/images/ocr-workflow.png)
+
 
 *​Teks alt gambar:* **Diagram alur kerja membuat PDF yang dapat dicari** – menggambarkan pemrosesan batch OCR, konversi, dan langkah deskew.
 

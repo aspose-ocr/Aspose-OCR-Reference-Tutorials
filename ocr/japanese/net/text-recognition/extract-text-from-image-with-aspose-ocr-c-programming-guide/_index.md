@@ -181,4 +181,4 @@ namespace ExtractCyrillicDemo
 
 ぜひご自身のスクリーンショットで試してみて、言語パックをアラビア語や中国語に差し替えて、同じパターンが世界中でどのように機能するか確認してください。コーディングを楽しみ、OCR の結果が常にクリアでありますように！
 
-![Extract text from image example](extract-text-from-image.png "Extract text from image example")
+

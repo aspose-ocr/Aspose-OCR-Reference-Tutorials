@@ -45,7 +45,7 @@ Alle benodigde code is inbegrepen, plus een snelle verificatiestap zodat je de e
 
 Dat is alles — geen NuGet‑pakketten die tijdens runtime verbinding maken met het internet.
 
-![Diagram die offline OCR‑stroom toont – hoe OCR‑engine te maken zonder netwerkverzoeken](offline-ocr-diagram.png)
+
 
 *Afbeeldingsalt‑tekst: diagram voor offline OCR‑engine maken*
 

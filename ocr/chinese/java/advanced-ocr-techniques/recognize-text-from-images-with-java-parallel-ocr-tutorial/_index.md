@@ -77,7 +77,7 @@ url: /zh/java/advanced-ocr-techniques/recognize-text-from-images-with-java-paral
 
 如果您缺少上述任意项，请从 Oracle 或 AdoptOpenJDK 下载最新 JDK 并搭建一个简单的 Maven 项目——无需复杂操作。
 
-![recognize text from images diagram](image.png){alt="从图像识别文本示意图"}
+
 [从图像识别文本示意图](image.png)
 
 ## Aspose OCR 库定义

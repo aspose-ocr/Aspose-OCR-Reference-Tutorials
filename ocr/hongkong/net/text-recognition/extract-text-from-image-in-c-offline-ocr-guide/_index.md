@@ -144,7 +144,7 @@ class OfflineModeTutorial
 
 執行程式（在終端機輸入 `dotnet run` 或在 Visual Studio 按 F5），觀察 Console 輸出。若一切設定正確，你就已經 **從圖片提取文字**，且全程未離開本機。
 
-![Extract text from image using Aspose OCR offline mode](extract-text-image.png)
+
 
 *圖片替代文字：「使用 Aspose OCR 離線模式從圖片提取文字」*  
 

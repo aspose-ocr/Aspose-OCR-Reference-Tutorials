@@ -289,10 +289,10 @@ class Program
 
 Есть вопросы или проблемное изображение, которое не поддаётся? Оставьте комментарий ниже, и удачной разработки!  
 
-![пример OCR русского текста](ocr-russian-example.png){alt="пример OCR русского текста"}
+
 
 ## Связанные руководства
 
-- [Извлечение текста из изображения C# с выбором языка с использованием Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Распознавание текста на изображении с Aspose OCR для нескольких языков](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Извлечение текста из изображения с использованием Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
+- [Извлечение текста из изображения C# с выбором языка с использованием Aspose.OCR](/ocr/ru/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Распознавание текста на изображении с Aspose OCR для нескольких языков](/ocr/ru/net/ocr-settings/working-with-different-languages/)
+- [Извлечение текста из изображения с использованием Aspose.OCR .NET](/ocr/ru/net/image-and-drawing-recognition/)

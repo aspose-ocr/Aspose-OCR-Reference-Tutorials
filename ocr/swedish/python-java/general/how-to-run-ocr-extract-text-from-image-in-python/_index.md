@@ -144,7 +144,7 @@ Om utdata ser förvrängd ut, dubbelkolla att din anpassade ordbok och specialte
 
 ## Visuell översikt
 
-![how to run OCR diagram](ocr-workflow.png){alt="hur man kör OCR-diagram"}
+
 
 Diagrammet ovan illustrerar flödet från att ladda en bild till att få ren text, och markerar var du kan injicera anpassade ordböcker och teckensätt.
 

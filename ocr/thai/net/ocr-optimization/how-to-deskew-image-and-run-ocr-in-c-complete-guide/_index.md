@@ -39,7 +39,7 @@ url: /th/net/ocr-optimization/how-to-deskew-image-and-run-ocr-in-c-complete-guid
 
 ---
 
-![ตัวอย่างการแก้ไขการเอียงของภาพ](/images/deskew-example.png "วิธีแก้ไขการเอียงของภาพ")
+
 
 *ภาพด้านบนแสดงเอกสารที่สแกนก่อนและหลังการแก้ไขการเอียง.*
 

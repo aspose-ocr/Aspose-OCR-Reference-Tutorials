@@ -186,7 +186,7 @@ Ja. `RecognitionResult` bevat `getConfidence()` dat een float tussen 0 en 1 reto
 
 ## Visueel overzicht
 
-![Voorbeeld diagram OCR uitvoeren op afbeelding](ocr_flow.png "Voorbeeld diagram OCR uitvoeren op afbeelding")
+
 
 Het diagram hierboven illustreert de stroom: **OCR uitvoeren op afbeelding → taalconfiguratie → auto detect language OCR (optioneel) → tekst uit PNG extraheren**.
 

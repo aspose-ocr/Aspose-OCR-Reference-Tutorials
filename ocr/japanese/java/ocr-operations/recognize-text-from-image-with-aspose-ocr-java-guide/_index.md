@@ -173,6 +173,6 @@ Aspose OCR for Java を使って **画像からテキストを認識** する方
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれているので、API の追加機能を習得したり、別の実装アプローチを検討したりする際に役立ちます。
 
-- [JavaでAspose.OCR BufferedImageを使用して画像をテキストに変換](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [Aspose.OCR Detect Areas Modeで画像からテキストを抽出（Java）](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Aspose.OCRで言語を指定して画像テキストをOCRする方法](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [JavaでAspose.OCR BufferedImageを使用して画像をテキストに変換](/ocr/ja/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Aspose.OCR Detect Areas Modeで画像からテキストを抽出（Java）](/ocr/ja/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Aspose.OCRで言語を指定して画像テキストをOCRする方法](/ocr/ja/java/ocr-operations/perform-ocr-language-selection/)

@@ -48,7 +48,7 @@ No se requieren dependencias externas más allá de Aspose OCR, y el código f
 
 ---
 
-![Ejemplo de PDF buscable generado por Aspose OCR – crear PDF buscable](images/searchable-pdf-sample.png "crear PDF buscable ejemplo")
+
 
 ## Paso 1: Crear PDF buscable – Habilitar GPU y establecer la ruta de recursos  
 
@@ -195,6 +195,6 @@ Ahora dispones de una receta sólida y lista para producción para **crear PDF b
 
 ## Tutoriales relacionados
 
-- [Cómo hacer OCR de PDF en .NET con Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Cómo extraer tabla de una imagen usando Aspose.OCR para .NET](/ocr/english/net/text-recognition/recognize-table/)
-- [Cómo hacer OCR de texto en imágenes con selección de idioma usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Cómo hacer OCR de PDF en .NET con Aspose.OCR](/ocr/es/net/text-recognition/recognize-pdf/)
+- [Cómo extraer tabla de una imagen usando Aspose.OCR para .NET](/ocr/es/net/text-recognition/recognize-table/)
+- [Cómo hacer OCR de texto en imágenes con selección de idioma usando Aspose.OCR](/ocr/es/java/ocr-operations/perform-ocr-language-selection/)

@@ -40,7 +40,7 @@ In deze tutorial lopen we stap voor stap door een compleet, kant‑klaar voorbee
 
 Dat is alles—geen extra AI‑services, geen cloud‑sleutels, alleen een lokale bibliotheek die het zware werk doet.
 
-![Detecteer Hindi‑tekst van bon](/images/hindi_ocr_example.png "OCR‑engine die Hindi‑tekst detecteert in een bonafbeelding")
+
 
 *Afbeeldings‑alt‑tekst: Detecteer Hindi‑tekst van bon met Aspose.OCR in C#.*
 

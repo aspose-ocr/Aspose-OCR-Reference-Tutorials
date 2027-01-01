@@ -63,7 +63,7 @@ url: /ar/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-using-as
 
 > **المتطلبات المسبقة:** Java 17 أو أحدث، Maven، ورخصة Aspose.OCR لجافا (الإصدار التجريبي المجاني يعمل للتقييم).
 
-![How to enable GPU for OCR in Java](/images/ocr-gpu.png){alt="كيفية تمكين GPU للتعرف الضوئي على الأحرف في جافا"}
+
 
 ## ما ستحتاجه
 
@@ -289,6 +289,6 @@ mvn compile exec:java -Dexec.mainClass=com.example.HelloWorldOcr
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية قراءة النص من صورة في جافا باستخدام Aspose OCR – دليل كامل](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
-- [كيفية التعرف على نص الصورة باستخدام اللغة مع Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [معالجة صورة OCR مسبقًا في جافا باستخدام Aspose OCR – تحسين الدقة واستخراج النص](/ocr/english/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
+- [كيفية قراءة النص من صورة في جافا باستخدام Aspose OCR – دليل كامل](/ocr/ar/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
+- [كيفية التعرف على نص الصورة باستخدام اللغة مع Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-language-selection/)
+- [معالجة صورة OCR مسبقًا في جافا باستخدام Aspose OCR – تحسين الدقة واستخراج النص](/ocr/ar/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)

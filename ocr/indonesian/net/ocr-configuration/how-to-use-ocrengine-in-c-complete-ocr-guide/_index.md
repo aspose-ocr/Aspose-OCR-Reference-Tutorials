@@ -310,6 +310,6 @@ Punya variasi yang ingin Anda coba—seperti menangani catatan tulisan tangan at
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara OCR PDF di .NET dengan Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Cara Mengekstrak OCR – Konfigurasi OCR](/ocr/english/net/ocr-configuration/)
-- [Cara Melakukan OCR pada Gambar Arsip dengan Aspose.OCR untuk .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [Cara OCR PDF di .NET dengan Aspose.OCR](/ocr/id/net/text-recognition/recognize-pdf/)
+- [Cara Mengekstrak OCR – Konfigurasi OCR](/ocr/id/net/ocr-configuration/)
+- [Cara Melakukan OCR pada Gambar Arsip dengan Aspose.OCR untuk .NET](/ocr/id/net/ocr-configuration/ocr-operation-with-archive/)

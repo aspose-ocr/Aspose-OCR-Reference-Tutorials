@@ -221,7 +221,7 @@ The script is ready to drop into any pipeline, whether you’re processing recei
 
 Got questions? Feel free to comment below, and happy coding!
 
-![Paralel olarak birden çok PNG dosyasını işleyen python batch ocr tutorial iş akışı diyagramı](/images/python-batch-ocr-workflow.png){.center width=600 alt="python batch ocr tutorial iş akışı"}
+
 
 ---
 
@@ -229,6 +229,6 @@ Got questions? Feel free to comment below, and happy coding!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose OCR Eğitimi – Optik Karakter Tanıma](/ocr/english/)
-- [.NET için Aspose.OCR'da Liste ile Toplu OCR Görüntüleri Nasıl Yapılır](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Aspose.OCR kullanarak dil seçimiyle C# görüntü metni çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose OCR Eğitimi – Optik Karakter Tanıma](/ocr/tr/)
+- [.NET için Aspose.OCR'da Liste ile Toplu OCR Görüntüleri Nasıl Yapılır](/ocr/tr/net/ocr-configuration/ocr-operation-with-list/)
+- [Aspose.OCR kullanarak dil seçimiyle C# görüntü metni çıkarma](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)

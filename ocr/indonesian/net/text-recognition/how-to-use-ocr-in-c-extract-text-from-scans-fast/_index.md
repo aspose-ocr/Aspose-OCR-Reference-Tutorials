@@ -54,7 +54,7 @@ Secara garis besar program ini melakukan tiga hal:
 
 Itu saja. Kode dibuat sengaja sesingkat mungkin, namun tetap menampilkan praktik terbaik seperti pemilihan bahasa yang eksplisit, pembuangan sumber daya yang tepat, dan penanganan error untuk kasus‑kasus tepi yang paling umum.
 
-![Contoh cara menggunakan OCR di C#](/images/how-to-use-ocr-csharp.png "Ilustrasi cara menggunakan OCR di C# untuk mengekstrak teks dari hasil pemindaian")
+
 
 ## Langkah 1: Inisialisasi Mesin OCR (How to Use OCR)
 

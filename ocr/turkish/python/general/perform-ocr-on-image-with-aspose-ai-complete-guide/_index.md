@@ -62,7 +62,7 @@ Bu öğreticide tüm işlem hattını adım adım inceleyeceğiz: bir görüntü
 
 Aspose ile önceden bir deneyime sahip olmanız gerekmez—sadece çalışan bir Python 3 ortamı ve seçtiğiniz bir görüntü yeterlidir. Hadi başlayalım.
 
-![Görüntüde OCR yapma örneği](image.png "OCR işlem hattını gösteren diyagram – perform OCR on image")
+
 
 ## Adım 1 – OCR Motorunu Başlatma ve Görüntünüzü Yükleme
 
@@ -233,5 +233,5 @@ Denemekten çekinmeyin—görüntüyü değiştirin, sonrası işlemci ayarları
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose OCR'yi Görüntü Tanıma'da JSON Sonucu İçin Nasıl Kullanılır](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Aspose OCR ile Çoklu Dillerde Metin Görüntüsü Tanıma](/ocr/english/net/ocr-settings/working-with-different-languages/)
+- [Aspose OCR'yi Görüntü Tanıma'da JSON Sonucu İçin Nasıl Kullanılır](/ocr/tr/net/text-recognition/get-result-as-json/)
+- [Aspose OCR ile Çoklu Dillerde Metin Görüntüsü Tanıma](/ocr/tr/net/ocr-settings/working-with-different-languages/)

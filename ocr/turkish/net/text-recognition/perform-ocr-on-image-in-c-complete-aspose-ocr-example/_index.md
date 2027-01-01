@@ -50,7 +50,7 @@ Bir C# konsol uygulamasından **perform OCR on image** dosyalarıyla çalışman
 
 Bu öğreticide, bir resmi yükleyen, karakterleri çıkaran, sonucu güzel biçimlendirilmiş JSON olarak formatlayan ve sonunda **save json file c#** diske kaydeden uçtan uca bir **aspose ocr example** üzerinden geçeceğiz. Sonunda, herhangi bir .NET projesine ekleyebileceğiniz bağımsız bir programınız olacak.
 
-![Perform OCR on image example](perform-ocr-on-image.png "Screenshot showing OCR result – perform ocr on image")
+
 
 ## Neler Başaracaksınız
 
@@ -264,6 +264,6 @@ Deneyin, dil ayarlarını ince ayarlayın ve OCR doğruluğunun artışını izl
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Görüntü Tanıma'da JSON Sonucu için Aspose OCR Nasıl Kullanılır](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Aspose.OCR Kullanarak Dil Seçimiyle Görüntü Metni Çıkarma C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose OCR Kullanarak Akıştan Görüntü Metni Çıkarma Nasıl Yapılır](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Görüntü Tanıma'da JSON Sonucu için Aspose OCR Nasıl Kullanılır](/ocr/tr/net/text-recognition/get-result-as-json/)
+- [Aspose.OCR Kullanarak Dil Seçimiyle Görüntü Metni Çıkarma C#](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose OCR Kullanarak Akıştan Görüntü Metni Çıkarma Nasıl Yapılır](/ocr/tr/net/image-and-drawing-recognition/recognize-image-from-stream/)

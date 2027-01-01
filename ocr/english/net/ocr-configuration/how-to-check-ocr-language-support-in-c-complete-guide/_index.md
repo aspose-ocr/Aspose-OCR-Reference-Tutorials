@@ -99,7 +99,7 @@ You’ll learn how to:
 
 No external documentation is required—just copy‑paste code and a handful of best‑practice tips.
 
-![How to check OCR language support diagram](image.png "Diagram showing how to check OCR language support in a C# console app")
+
 [How to check OCR language support diagram](image.png "Diagram showing how to check OCR language support in a C# console app")
 
 ## Quick answers

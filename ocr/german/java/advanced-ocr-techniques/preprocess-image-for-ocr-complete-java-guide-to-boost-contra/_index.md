@@ -205,7 +205,7 @@ Wenn Sie prüfen müssen, was die OCR‑Engine nach der Vorverarbeitung sieht, k
         ImageIO.write(processed, "png", new File("processed.png"));
 ```
 
-![Beispiel für Vorverarbeitung von Bild für OCR](/images/ocr-preprocess-example.png "Vorverarbeitung von Bild für OCR – Vor und nach dem Kontrast‑Boost")
+
 [Beispiel für Vorverarbeitung von Bild für OCR](/images/ocr-preprocess-example.png "Vorverarbeitung von Bild für OCR – Vor und nach dem Kontrast‑Boost")
 
 *Das obige Bild zeigt, wie das Erhöhen des Kontrasts und das Denoising einen unscharfen Scan in ein sauberes, OCR‑bereites Bild verwandelt.*

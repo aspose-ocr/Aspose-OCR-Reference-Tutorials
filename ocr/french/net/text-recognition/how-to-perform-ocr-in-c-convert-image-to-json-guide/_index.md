@@ -223,7 +223,7 @@ string plainText = ocrResult.Text; // Simple string with line breaks
 Console.WriteLine(plainText);
 ```
 
-![Diagramme montrant le flux de travail OCR – how to perform OCR, convert image to JSON, and extract text image c#](/images/ocr-workflow.png "flux de travail de l'OCR")
+
 
 *Texte alternatif de l'image : "how to perform OCR workflow diagram illustrating convert image to JSON and extract text image c#"*  
 *(L'image est un espace réservé ; remplacez‑la par un diagramme réel lors de la publication.)*

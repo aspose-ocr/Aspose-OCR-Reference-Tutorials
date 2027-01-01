@@ -73,7 +73,7 @@ V tomto průvodci projdeme připravený příklad, který nejen **rozpozná text
 
 Žádné externí služby, žádná skrytá magie — jen čistý Python kód, který můžete vložit do souboru `.py` a spustit.
 
-![Diagram pracovního postupu rozpoznání textu z png](workflow.png){alt="diagram pracovního postupu rozpoznání textu z png"}
+
 
 ## Požadavky
 
@@ -303,6 +303,6 @@ Právě jsme prošli kompletním, připraveným pro produkci pracovním postupem
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak dávkově OCR obrázky s List v Aspose.OCR pro .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Extrahovat text z obrázků pomocí OCR operace ve složkách](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Jak OCR text z obrázku s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Jak dávkově OCR obrázky s List v Aspose.OCR pro .NET](/ocr/cs/net/ocr-configuration/ocr-operation-with-list/)
+- [Extrahovat text z obrázků pomocí OCR operace ve složkách](/ocr/cs/net/ocr-configuration/ocr-operation-with-folder/)
+- [Jak OCR text z obrázku s jazykem pomocí Aspose.OCR](/ocr/cs/java/ocr-operations/perform-ocr-language-selection/)

@@ -209,6 +209,6 @@ python automatic_language_detection_ocr.py
 
 ## 接下來該學什麼？
 
-- [如何使用 Aspose.OCR 進行語言 OCR 影像文字](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [使用 Aspose.OCR 於 C# 抽取影像文字並選擇語言](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [使用 Aspose OCR 辨識多語言影像文字](/ocr/english/net/ocr-settings/working-with-different-languages/)
+- [如何使用 Aspose.OCR 進行語言 OCR 影像文字](/ocr/zh-hant/java/ocr-operations/perform-ocr-language-selection/)
+- [使用 Aspose.OCR 於 C# 抽取影像文字並選擇語言](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [使用 Aspose OCR 辨識多語言影像文字](/ocr/zh-hant/net/ocr-settings/working-with-different-languages/)

@@ -274,6 +274,6 @@ Amount Due: $2,340.00
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加のAPI機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.OCR を使用した言語選択付き C# で画像テキストを抽出する](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [.NET 用 Aspose.OCR による画像テキスト抽出 – OCR 最適化](/ocr/english/net/ocr-optimization/)
-- [複数言語対応の Aspose OCR でテキスト画像を認識する](/ocr/english/net/ocr-settings/working-with-different-languages/)
+- [Aspose.OCR を使用した言語選択付き C# で画像テキストを抽出する](/ocr/ja/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [.NET 用 Aspose.OCR による画像テキスト抽出 – OCR 最適化](/ocr/ja/net/ocr-optimization/)
+- [複数言語対応の Aspose OCR でテキスト画像を認識する](/ocr/ja/net/ocr-settings/working-with-different-languages/)

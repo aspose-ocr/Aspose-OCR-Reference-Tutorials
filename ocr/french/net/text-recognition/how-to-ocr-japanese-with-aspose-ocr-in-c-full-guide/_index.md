@@ -40,7 +40,7 @@ Nous parcourrons l'installation d'Aspose OCR, la configuration du moteur pour la
 
 Si l'un de ces éléments vous est inconnu, ne vous inquiétez pas — installer un package NuGet est aussi simple que de faire un clic droit sur votre projet → **Manage NuGet Packages** → rechercher **Aspose.OCR** et cliquer sur **Install**.  
 
-![exemple d'ocr japonais](/images/ocr-japanese-demo.png "démo d'ocr japonais")
+
 
 ## Étape 1 : Créer le moteur OCR – le cœur de **comment faire de l'ocr japonais**
 

@@ -122,7 +122,7 @@ Hello World
 
 Si la imagen está borrosa, notarás que el texto crudo contiene caracteres extraños, mientras que la línea con corrección ortográfica suele leerse de forma más natural.
 
-![Diagrama que muestra el flujo para reconocer texto de una imagen usando Aspose OCR](/images/ocr-flow.png "flujo para reconocer texto de una imagen")
+
 
 *Observa que el texto alternativo incluye la palabra clave principal, ayudando tanto a los rastreadores de búsqueda como a los lectores de pantalla.*
 

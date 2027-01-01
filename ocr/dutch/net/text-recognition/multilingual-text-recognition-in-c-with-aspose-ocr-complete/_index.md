@@ -222,4 +222,4 @@ Wat is het volgende? Probeer het taalmasker te wijzigen om extra pakketten toe t
 
 Veel plezier met coderen, en moge je OCR‑resultaten altijd kristalhelder zijn!
 
-![Diagram dat de stroom van meertalige tekstherkenning toont – afbeelding laden, talen instellen, OCR uitvoeren, tekst verkrijgen](/images/multilingual-ocr-flow.png "Diagram van meertalige tekstherkenningsstroom")
+

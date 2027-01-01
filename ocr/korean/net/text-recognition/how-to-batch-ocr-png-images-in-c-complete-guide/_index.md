@@ -107,7 +107,7 @@ class Program
 
 > **예상 출력:** 각 `image01.png`에 대해 인식된 문자가 들어 있는 `image01.txt` 파일이 생성됩니다. 콘솔에는 파일이 기록될 때마다 해당 파일명이 표시됩니다.
 
-![일괄 OCR 다이어그램](how-to-batch-ocr-diagram.png "C#를 사용한 PNG 이미지 일괄 OCR 방법을 보여주는 다이어그램")
+
 
 ---
 

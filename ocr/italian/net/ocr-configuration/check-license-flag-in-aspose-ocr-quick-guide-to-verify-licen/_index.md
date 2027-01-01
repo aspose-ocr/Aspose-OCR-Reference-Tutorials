@@ -225,4 +225,4 @@ Qual è il prossimo passo? Prova a integrare questo controllo in una pipeline OC
 
 Se hai incontrato difficoltà, lascia un commento qui sotto. Buona programmazione, e che le tue esecuzioni OCR rimangano sempre licenziate! 
 
-![screenshot del controllo della licenza](/images/check-license-flag.png "screenshot del controllo della licenza in output console Aspose OCR")
+

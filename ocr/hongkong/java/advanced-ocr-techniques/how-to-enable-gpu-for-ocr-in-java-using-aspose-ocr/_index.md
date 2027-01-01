@@ -60,7 +60,7 @@ url: /zh-hant/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-usi
 
 ---
 
-![如何在 Java 中啟用 GPU 進行 OCR](/images/ocr-gpu.png){alt="如何在 Java 中啟用 GPU 進行 OCR"}
+
 
 ## 您需要的項目
 
@@ -306,6 +306,6 @@ mvn compile exec:java -Dexec.mainClass=com.example.HelloWorldOcr
 
 以下教學與本指南緊密相關，能進一步深化您對 API 功能的掌握，並探索在專案中使用的其他實作方式。
 
-- [How to Read Text from an Image in Java Using Aspose OCR – Complete Guide](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Preprocess Image OCR in Java with Aspose OCR – Boost Accuracy & Extract Text](/ocr/english/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
+- [How to Read Text from an Image in Java Using Aspose OCR – Complete Guide](/ocr/zh-hant/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/zh-hant/java/ocr-operations/perform-ocr-language-selection/)
+- [Preprocess Image OCR in Java with Aspose OCR – Boost Accuracy & Extract Text](/ocr/zh-hant/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)

@@ -159,7 +159,7 @@ class Program
 
 以下是一張簡易圖示，說明從圖片檔案到文字抽取的流程：
 
-![使用 OCR 流程圖 – 圖片轉文字轉換](/images/ocr-flow.png)
+
 
 *Alt text:* *使用 OCR 流程圖顯示在 C# 中將圖片轉換為文字的過程*。
 

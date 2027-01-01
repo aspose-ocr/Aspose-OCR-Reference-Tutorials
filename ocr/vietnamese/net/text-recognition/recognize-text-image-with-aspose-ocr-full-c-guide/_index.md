@@ -37,7 +37,7 @@ Bạn đã bao giờ cần **nhận dạng văn bản trong hình ảnh** nhưng
 
 Tin tốt? Với Aspose OCR, bạn có thể **nhận dạng văn bản trong hình ảnh** chỉ trong vài dòng code, sau đó ngay lập tức **chuyển đổi hình ảnh sang ePub**, lưu **hình ảnh thành tệp txt OCR**, và thậm chí **xuất Excel OCR** cho các phân tích tiếp theo. Hãy bắt đầu với một giải pháp hoạt động ngay.
 
-![ví dụ nhận dạng văn bản trong hình ảnh](ocr_flow.png "ví dụ nhận dạng văn bản trong hình ảnh")
+
 
 ## Những gì bạn cần
 
@@ -203,6 +203,6 @@ Hãy thử nghiệm: thay đổi định dạng ảnh, điều chỉnh cài đ�
 
 Các hướng dẫn dưới đây liên quan chặt chẽ và mở rộng các kỹ thuật đã trình bày trong bài này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API khác và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách trích xuất văn bản từ ảnh bằng Aspose.OCR cho .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Chuyển ảnh sang văn bản – Thực hiện OCR trên ảnh từ URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Cách trích xuất văn bản từ ảnh bằng Aspose.OCR cho .NET](/ocr/vi/net/text-recognition/get-recognition-result/)
+- [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/vi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Chuyển ảnh sang văn bản – Thực hiện OCR trên ảnh từ URL](/ocr/vi/net/ocr-optimization/perform-ocr-on-image-from-url/)

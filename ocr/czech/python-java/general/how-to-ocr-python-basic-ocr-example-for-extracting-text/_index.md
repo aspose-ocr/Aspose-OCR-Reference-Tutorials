@@ -182,4 +182,4 @@ Klidně experimentujte – zaměňte OCR backend, upravte předzpracování nebo
 
 Máte otázky ohledně okrajových případů, jazykových balíčků nebo ladění výkonu? Zanechte komentář níže a šťastné programování! 
 
-![how to ocr python example](/images/ocr-python-example.png "Screenshot of how to ocr python script output")
+

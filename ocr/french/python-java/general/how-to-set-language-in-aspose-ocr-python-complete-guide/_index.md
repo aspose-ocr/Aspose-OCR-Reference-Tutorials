@@ -156,7 +156,7 @@ Si vous voyez les codes exacts que vous avez ajoutés au dictionnaire, vous avez
 
 ## Référence visuelle
 
-![comment définir la langue dans l'exemple Aspose OCR](image.png "Capture d'écran montrant comment définir la langue dans l'exemple Aspose OCR Python")
+
 
 *Texte alternatif* : **comment définir la langue** capture d'écran illustrant l’affectation de la propriété language dans un IDE Python.
 

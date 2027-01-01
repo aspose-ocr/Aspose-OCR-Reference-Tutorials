@@ -64,7 +64,7 @@ url: /hi/python/general/how-to-improve-ocr-complete-guide-to-boost-accuracy/
 
 **Prerequisites** – आपको Python 3.8+, एक OCR लाइब्रेरी जैसे `pytesseract`, और एक स्पेल‑checking पैकेज जैसे `pyspellchecker` चाहिए। अगर आपके पास ये हैं, तो चलिए शुरू करते हैं।
 
-![OCR workflow diagram showing raw text, spell‑checker, and final output](/images/ocr-workflow.png){.center width=600px alt="OCR कार्यप्रवाह आरेख जिसमें कच्चा टेक्स्ट, स्पेल‑चेकर, और अंतिम आउटपुट दिखाया गया है"}
+
 
 ## चरण 1: OCR इमेज चलाएँ और टेक्स्ट निकालें
 
@@ -306,5 +306,5 @@ if __name__ == "__main__":
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं ताकि आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर कर सकें।
 
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/hi/net/ocr-optimization/)
 - [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)

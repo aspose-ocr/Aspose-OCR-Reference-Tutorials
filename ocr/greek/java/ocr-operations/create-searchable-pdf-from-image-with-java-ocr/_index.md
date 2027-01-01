@@ -106,7 +106,7 @@ public class PdfExportDemo {
 ```
 
 Εκτελέστε το πρόγραμμα, μετά ανοίξτε το `french_invoice_searchable.pdf`. Δοκιμάστε να αναζητήσετε μια λέξη που γνωρίζετε ότι εμφανίζεται στο τιμολόγιο (π.χ., “Total”). Αν η επισήμανση εμφανιστεί στη σωστή θέση, έχετε δημιουργήσει επιτυχώς **create searchable pdf**.  
-![Create searchable PDF example](example.png)<!-- alt text includes primary keyword -->
+<!-- alt text includes primary keyword -->
 
 ### Αναμενόμενη έξοδος
 

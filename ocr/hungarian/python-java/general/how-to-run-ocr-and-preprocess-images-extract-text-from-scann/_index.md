@@ -46,7 +46,7 @@ A végére egy önálló szkriptet kapsz, amelyet bármilyen képfájlon futtath
 
 Ha valós OCR könyvtárat, például `pytesseract`-ot használsz, kicserélheted az `OcrEngine`-t a megfelelő osztályra – minden más változatlan marad.
 
-![](how-to-run-ocr-example.png "hogyan futtassuk az OCR példát, amely egy beolvasott űrlapot és a kinyert szöveget mutatja")
+
 
 *Alt szöveg: hogyan futtassuk az OCR‑t egy beolvasott dokumentumon, és tekintsük meg a kinyert szöveget.*
 

@@ -213,4 +213,4 @@ Siap untuk tantangan berikutnya? Coba beri file PDF multi‑halaman ke pipeline 
 
 Punya pertanyaan atau kasus tepi yang aneh? Tinggalkan komentar, dan mari kita selesaikan bersama. Selamat coding!  
 
-![contoh cara mengoreksi kemiringan gambar](deskew-example.png "contoh cara mengoreksi kemiringan gambar")
+

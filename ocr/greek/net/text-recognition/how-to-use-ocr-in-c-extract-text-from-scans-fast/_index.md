@@ -54,7 +54,7 @@ url: /el/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-scans-fast/
 
 Αυτό είναι όλο. Ο κώδικας είναι σκόπιμα μικρός, αλλά δείχνει βέλτιστες πρακτικές όπως η ρητή επιλογή γλώσσας, η σωστή διαχείριση πόρων και η διαχείριση σφαλμάτων για τις πιο κοινές εξαιρέσεις.
 
-![How to use OCR in C# example](/images/how-to-use-ocr-csharp.png "Illustration of how to use OCR in C# to extract text from scans")
+
 
 ## Βήμα 1: Αρχικοποίηση του OCR Engine (Πώς να Χρησιμοποιήσετε OCR)
 

@@ -61,7 +61,7 @@ Als je een **AsposeAI‑instantie** in Python moet **maken**, leidt deze tutoria
 
 De Aspose AI OCR Python‑bibliotheek maakt OCR‑integratie eenvoudig, maar veel ontwikkelaars vragen zich af hoe je **AsposeAI** correct moet **initialiseren** en diagnostische berichten kunt vastleggen. In de onderstaande secties krijg je een volledig, uitvoerbaar voorbeeld, uitleg waarom elke regel belangrijk is, en tips voor veelvoorkomende valkuilen.
 
-![Voorbeeldcode voor het maken van een AsposeAI‑instantie in Python](image.png "Python‑code die een AsposeAI‑instantie maakt met optionele logging")
+
 
 ## Wat je nodig hebt
 
@@ -197,4 +197,4 @@ Als het bestand ontbreekt of de afbeelding niet wordt ondersteund, zal de logger
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe afbeeldingstekst OCR‑en met taal met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Hoe afbeeldingstekst OCR‑en met taal met Aspose.OCR](/ocr/nl/java/ocr-operations/perform-ocr-language-selection/)

@@ -263,12 +263,12 @@ if __name__ == "__main__":
 
 Έχετε ερωτήσεις σχετικά με ακραίες περιπτώσεις ή θέλετε να μοιραστείτε μια ενδιαφέρουσα χρήση; Αφήστε ένα σχόλιο παρακάτω. Καλή προγραμματιστική, και απολαύστε τη μετατροπή εικόνων σε αναζητήσιμο κείμενο!  
 
-![πώς να ανιχνεύσετε τη γλώσσα από εικόνα](ocr-demo.png "Στιγμιότυπο οθόνης που δείχνει πώς να ανιχνεύσετε τη γλώσσα από εικόνα χρησιμοποιώντας Python OCR")
+
 
 ## Τι πρέπει να μάθετε στη συνέχεια;
 
 Τα παρακάτω σεμινάρια καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Εξαγωγή κειμένου από εικόνα με Aspose OCR – Οδηγός βήμα‑βήμα](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Πώς να χρησιμοποιήσετε το AspOCR: Φίλτρα προεπεξεργασίας εικόνας OCR για .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Εξαγωγή κειμένου από εικόνα με Aspose OCR – Οδηγός βήμα‑βήμα](/ocr/el/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/el/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Πώς να χρησιμοποιήσετε το AspOCR: Φίλτρα προεπεξεργασίας εικόνας OCR για .NET](/ocr/el/net/ocr-optimization/preprocessing-filters-for-image/)

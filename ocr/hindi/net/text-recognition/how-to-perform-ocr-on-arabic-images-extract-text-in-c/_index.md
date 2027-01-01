@@ -40,7 +40,7 @@ url: /hi/net/text-recognition/how-to-perform-ocr-on-arabic-images-extract-text-i
 
 बस इतना ही। कोई भारी SDK नहीं, कोई क्लाउड की नहीं, सिर्फ कुछ लाइनों का C#।  
 
-![Arabic संकेत पर OCR कैसे करें](/images/arabic_sign.jpg)
+
 
 *छवि वैकल्पिक पाठ: Arabic संकेत पर OCR कैसे करें*
 

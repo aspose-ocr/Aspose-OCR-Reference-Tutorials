@@ -148,7 +148,7 @@ Viel Spaß beim Programmieren, und möge Ihre OCR‑Pipeline stets genau sein!
 
 ---
 
-![Beispiel für Spracherkennung im Bild](detect-language-image.png "Beispiel für Spracherkennung im Bild")
+
 [Beispiel für Spracherkennung im Bild](detect-language-image.png "Beispiel für Spracherkennung im Bild")
 
 **Zuletzt aktualisiert:** 2026-12-29  

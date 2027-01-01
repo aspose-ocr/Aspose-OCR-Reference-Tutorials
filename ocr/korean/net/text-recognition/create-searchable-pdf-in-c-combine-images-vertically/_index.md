@@ -120,7 +120,7 @@ class AllInOneDemo
 
 결과 파일(`combined_searchable.pdf`)은 각 페이지 이미지 아래에 선택 가능하고 검색 가능한 텍스트를 포함합니다—스캔된 소스로부터 **검색 가능한 PDF 만들기**에 정확히 필요한 형태입니다.
 
-![검색 가능한 PDF 예시](/images/create-searchable-pdf.png "검색 가능한 PDF 예시")
+
 
 *이미지 대체 텍스트: 검색 가능한 PDF 예시로, 검색 가능한 텍스트가 포함된 결합된 PDF를 보여줍니다.*
 

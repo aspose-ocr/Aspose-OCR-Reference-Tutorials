@@ -231,4 +231,4 @@ Exécutez le code, remplacez les images d'exemple par les vôtres et expériment
 
 Bon codage, et que vos aventures d'extraction de texte soient sans erreur ! 
 
-![how to perform OCR example](/images/ocr-demo.png "how to perform OCR example")
+

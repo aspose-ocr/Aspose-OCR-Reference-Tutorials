@@ -199,7 +199,7 @@ Daha karmaşık belgeler için **seçili alanda OCR** hakkında merakınız vars
 
 ### Görsel Genel Bakış  
 
-![Diagram showing two ROI polygons on a sample image](roi_diagram.png){alt="iki seçili alanı gösteren ROI poligon örneği"}
+
 
 Diagram, iki dikdörtgenin (mavi ve yeşil) temel görüntü üzerine nasıl yerleştirildiğini ve OCR motorunun tam olarak neyi okuyacağını gösterir.
 

@@ -225,6 +225,6 @@ public class OcrDemo {
 
 Следующие руководства охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Извлечение текста из изображений – Основы OCR с Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [Как распознать TIFF с Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-tiff/)
-- [Как выполнить OCR текста изображения с выбором языка с помощью Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Извлечение текста из изображений – Основы OCR с Aspose.OCR for Java](/ocr/ru/java/ocr-basics/)
+- [Как распознать TIFF с Aspose.OCR for Java](/ocr/ru/java/ocr-operations/recognize-tiff/)
+- [Как выполнить OCR текста изображения с выбором языка с помощью Aspose.OCR](/ocr/ru/java/ocr-operations/perform-ocr-language-selection/)

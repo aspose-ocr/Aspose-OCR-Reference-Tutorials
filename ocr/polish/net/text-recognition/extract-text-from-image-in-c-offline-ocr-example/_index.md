@@ -41,7 +41,7 @@ Nie wymagana jest wcześniejsza znajomość Aspose; wystarczy .NET 6 (lub nows
 
 ---
 
-![Wyodrębnij tekst z obrazu przy użyciu Aspose OCR na zdjęciu paszportowym](/images/ocr-passport.jpg "wyodrębnij tekst z obrazu")
+
 
 ## Krok 1: Skonfiguruj projekt do wyodrębniania tekstu z obrazu
 

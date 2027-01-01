@@ -40,7 +40,7 @@ url: /ja/net/ocr-optimization/run-ocr-on-png-with-gpu-complete-c-guide/
 
 このガイドを終える頃には、**PNG の OCR を GPU 速度で実行** でき、OCR ジョブのメモリフットプリントを自信を持ってコントロールできるようになります。
 
-![GPU 加速で PNG の OCR を実行する図](run-ocr-on-png-diagram.png "GPU 加速で PNG の OCR 実行例")
+
 
 ## 前提条件
 

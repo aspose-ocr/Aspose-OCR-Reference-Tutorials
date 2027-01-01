@@ -241,6 +241,6 @@ Pronto para avançar? Considere:
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Como ler texto de uma imagem em Java usando Aspose OCR – Guia completo](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
-- [imagem para texto java: Converter imagem em texto com Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [Como fazer OCR de texto em imagem com idioma usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Como ler texto de uma imagem em Java usando Aspose OCR – Guia completo](/ocr/pt/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
+- [imagem para texto java: Converter imagem em texto com Aspose.OCR](/ocr/pt/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Como fazer OCR de texto em imagem com idioma usando Aspose.OCR](/ocr/pt/java/ocr-operations/perform-ocr-language-selection/)

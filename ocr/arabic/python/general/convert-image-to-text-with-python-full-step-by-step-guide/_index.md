@@ -81,7 +81,7 @@ print(ocr_result.text[:200])  # Show first 200 characters for sanity check
 
 خاصية `ocr_result.text` تحتوي على السلسلة الخام المستخرجة من الصورة. في هذه المرحلة قد تلاحظ علامات ترقيم عشوائية، مشاكل في فواصل الأسطر، أو حتى بعض الكلمات المكتوبة خطأً—وهي المشكلة التي نهدف إلى حلها.
 
-![convert image to text workflow](image.png){alt="مخطط تحويل الصورة إلى نص"}
+
 
 ---
 

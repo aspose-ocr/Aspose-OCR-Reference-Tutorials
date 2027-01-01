@@ -38,7 +38,7 @@ Chúng tôi sẽ sử dụng thư viện Aspose.OCR vì nó cung cấp độ tin
 
 Đó là tất cả. Nếu bạn đã có những thành phần này, bạn đã sẵn sàng.
 
-![Ví dụ thực hiện OCR](ocr-example.png "Cách thực hiện OCR trong C#")
+
 
 *Văn bản thay thế hình ảnh: minh họa cách thực hiện OCR cho thấy một ứng dụng console C# xử lý một PNG.*
 

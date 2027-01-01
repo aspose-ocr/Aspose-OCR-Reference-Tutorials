@@ -38,7 +38,7 @@ Valaha szükséged volt **szövegkép felismerésére**, de nem tudtad, melyik k
 
 A jó hír? Az Aspose OCR-rel néhány sorban **szövegkép felismerést** végezhetsz, majd azonnal **képet konvertálhatsz ePub‑ba**, elmenthetsz egy **image to txt OCR** fájlt, sőt **exportálhatsz OCR Excel** táblázatokat az utólagos elemzéshez. Lépjünk egyenesen egy működő megoldásra.
 
-![szövegkép felismerés példája](ocr_flow.png "szövegkép felismerés példája")
+
 
 ## Amire szükséged lesz
 
@@ -204,6 +204,6 @@ Nyugodtan kísérletezz: próbálj ki különböző képformátumokat, finomíts
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan vonjunk ki szöveget képből Aspose.OCR for .NET használatával](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Kép konvertálása szöveggé – OCR végrehajtása URL‑ről származó képen](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Hogyan vonjunk ki szöveget képből Aspose.OCR for .NET használatával](/ocr/hu/net/text-recognition/get-recognition-result/)
+- [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Kép konvertálása szöveggé – OCR végrehajtása URL‑ről származó képen](/ocr/hu/net/ocr-optimization/perform-ocr-on-image-from-url/)

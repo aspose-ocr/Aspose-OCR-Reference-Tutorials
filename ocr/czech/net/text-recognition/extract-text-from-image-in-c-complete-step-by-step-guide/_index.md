@@ -128,7 +128,7 @@ Pokud `receipt_ru.jpg` obsahuje řádek jako `Сумма: 123,45 ₽`, uvidíte:
 
 To je celý proces – **extrahovat text z obrázku**, **převést obrázek na text**, **načíst obrázek účtenky**, **rozpoznat ruský text** a **rozpoznat text ze souboru** – vše zabalené v přehledné konzolové aplikaci.
 
-![extract text from image example](/images/ocr-receipt-example.png "Example of extracting text from image using Aspose OCR")
+
 
 ---
 

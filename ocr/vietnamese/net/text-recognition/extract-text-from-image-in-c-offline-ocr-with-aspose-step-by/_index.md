@@ -222,7 +222,7 @@ Mỗi mở rộng này dựa trên cùng một mẫu cốt lõi mà chúng ta v�
 
 Dưới đây là sơ đồ luồng đơn giản tóm tắt pipeline OCR offline.  
 
-![Extract text from image flow diagram showing download → configure → load image → recognize → output](/images/ocr-flow.png)
+
 
 *Văn bản thay thế ảnh:* *Sơ đồ pipeline OCR offline – trích xuất văn bản từ hình ảnh.*
 

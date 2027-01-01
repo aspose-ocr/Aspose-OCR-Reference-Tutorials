@@ -241,4 +241,4 @@ Jste připraveni na další výzvu? Zkuste změnit jazyk na angličtinu, předat
 
 Máte otázky nebo obtížný obrázek, který nespolupracuje? Zanechte komentář níže a pojďme to společně vyřešit. Šťastné kódování!  
 
-![jak provést OCR příklad](images/ocr-example.png "jak provést OCR příklad")
+

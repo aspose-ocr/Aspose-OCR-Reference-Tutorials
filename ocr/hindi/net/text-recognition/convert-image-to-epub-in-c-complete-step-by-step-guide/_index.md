@@ -301,6 +301,6 @@ namespace ImageToEpubDemo
 
 ## अगला आप क्या सीखें?
 
-- [Aspose.OCR का उपयोग करके भाषा चयन के साथ C# में इमेज टेक्स्ट निकालें](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose.OCR .NET का उपयोग करके इमेज से टेक्स्ट निकालें](/ocr/english/net/image-and-drawing-recognition/)
-- [Aspose.OCR for .NET के साथ इमेज से टेक्स्ट – OCR ऑप्टिमाइज़ेशन](/ocr/english/net/ocr-optimization/)
+- [Aspose.OCR का उपयोग करके भाषा चयन के साथ C# में इमेज टेक्स्ट निकालें](/ocr/hi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose.OCR .NET का उपयोग करके इमेज से टेक्स्ट निकालें](/ocr/hi/net/image-and-drawing-recognition/)
+- [Aspose.OCR for .NET के साथ इमेज से टेक्स्ट – OCR ऑप्टिमाइज़ेशन](/ocr/hi/net/ocr-optimization/)

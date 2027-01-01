@@ -38,7 +38,7 @@ Neste guia vamos mostrar como **converter imagem manuscrita**, **extrair texto d
 
 É só isso. Sem serviços externos, sem chaves de API, apenas um motor local que pode **realizar OCR em dados de imagem**.
 
-![perform OCR on image screenshot](example.png)
+
 
 *Texto alternativo: captura de tela de realizar OCR em imagem mostrando editor de código com script OCR.*
 

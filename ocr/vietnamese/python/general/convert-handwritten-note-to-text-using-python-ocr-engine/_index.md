@@ -208,7 +208,7 @@ for file, txt in batch_results.items():
 
 Nếu bạn muốn xem đầu ra OCR được phủ lên trên ảnh gốc, nhiều thư viện cung cấp tiện ích `draw_boxes`. Dưới đây là thẻ ảnh placeholder—hãy thay `handwritten_ocr_result.png` bằng ảnh chụp màn hình bạn tạo:
 
-![Kết quả OCR viết tay hiển thị các hộp bao quanh các từ đã nhận dạng – chuyển ghi chú bằng tay thành văn bản](/images/handwritten_ocr_result.png)
+
 
 ## Câu Hỏi Thường Gặp
 
@@ -251,6 +251,6 @@ Happy coding, and may your notes become instantly searchable!
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Trích Xuất Văn Bản Từ Hình Ảnh Với Aspose OCR – Hướng Dẫn Từng Bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Chuyển Đổi Hình Ảnh Thành Văn Bản – Thực Hiện OCR Trên Hình Ảnh Từ URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Cách OCR Văn Bản Hình Ảnh Với Ngôn Ngữ Sử Dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Trích Xuất Văn Bản Từ Hình Ảnh Với Aspose OCR – Hướng Dẫn Từng Bước](/ocr/vi/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Chuyển Đổi Hình Ảnh Thành Văn Bản – Thực Hiện OCR Trên Hình Ảnh Từ URL](/ocr/vi/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Cách OCR Văn Bản Hình Ảnh Với Ngôn Ngữ Sử Dụng Aspose.OCR](/ocr/vi/java/ocr-operations/perform-ocr-language-selection/)

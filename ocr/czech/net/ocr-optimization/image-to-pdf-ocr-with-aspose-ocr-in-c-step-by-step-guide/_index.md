@@ -142,7 +142,7 @@ Nakonec zapište PDF na disk. Vyberte cestu, ke které má vaše aplikace opráv
 
 Když otevřete `result.pdf` v libovolném PDF prohlížeči, uvidíte původní obrázek a budete moci vybrat rozpoznaný cyrilický text. Rychlé vyhledání slova, které se vyskytuje ve zdrojovém obrázku, by mělo zvýraznit odpovídající místo v PDF.
 
-![OCR conversion result](/images/ocr-conversion.png){alt="Snímek obrazovky ukazující konverzi OCR z obrázku do PDF pomocí Aspose OCR v C#"}
+
 
 ## Kompletní spustitelný příklad
 
@@ -228,6 +228,6 @@ Spusťte program (`dotnet run`) a ověřte, že se `result.pdf` objeví v `C:\OC
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětlením, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Jak provést OCR v C# – Extrahovat text z obrázku pomocí Aspose OCR](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
-- [Jak extrahovat text z obrázku pomocí Aspose.OCR pro .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/cs/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Jak provést OCR v C# – Extrahovat text z obrázku pomocí Aspose OCR](/ocr/cs/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
+- [Jak extrahovat text z obrázku pomocí Aspose.OCR pro .NET](/ocr/cs/net/text-recognition/get-recognition-result/)

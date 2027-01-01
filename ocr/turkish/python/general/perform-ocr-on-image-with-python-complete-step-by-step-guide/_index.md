@@ -201,7 +201,7 @@ Görüntü net ve yazı tipi OCR modeline uyuyorsa, neredeyse kusursuz bir trans
 | Yanlış yönlendirme | Görüntü 90° döndürülmüş | `ocr_engine.auto_rotate = True` ayarlayın |
 | Yavaş performans | Büyük görüntü ( >5 MP ) | Tanımadan önce `aocr.Image.resize(width=1024)` ile yeniden boyutlandırın |
 
-![görüntü üzerinde OCR örneği](ocr_example.png "görüntü üzerinde OCR örneği")
+
 
 *Alt metin: “görüntü üzerinde OCR örneği, bir pasaport taramasından Kiril metni çıkaran Python kodunu gösteriyor.”*
 
@@ -224,6 +224,6 @@ Kodlamaktan keyif alın, ve görüntüleriniz her zaman okunaklı olsun!
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose OCR ile Görüntüden Metin Çıkarma – Adım‑Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Görüntüyü Metne Dönüştür – URL'den Görüntü Üzerinde OCR Gerçekleştirme](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Aspose.OCR Kullanarak Dil Seçimiyle Görüntü Metni Çıkarma (C#)](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose OCR ile Görüntüden Metin Çıkarma – Adım‑Adım Kılavuz](/ocr/tr/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Görüntüyü Metne Dönüştür – URL'den Görüntü Üzerinde OCR Gerçekleştirme](/ocr/tr/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Aspose.OCR Kullanarak Dil Seçimiyle Görüntü Metni Çıkarma (C#)](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)

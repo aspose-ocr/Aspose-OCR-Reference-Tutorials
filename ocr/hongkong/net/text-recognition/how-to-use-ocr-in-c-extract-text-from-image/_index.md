@@ -140,7 +140,7 @@ dotnet run
 
 如果看到與圖像相似的韓文字元，恭喜你——已掌握 **how to use OCR** 與 Aspose.OCR！
 
-![如何使用 OCR 範例圖示](image.png)
+
 
 *圖片說明：如何使用 OCR 範例圖示，展示從載入圖像到印出辨識文字的流程。*
 

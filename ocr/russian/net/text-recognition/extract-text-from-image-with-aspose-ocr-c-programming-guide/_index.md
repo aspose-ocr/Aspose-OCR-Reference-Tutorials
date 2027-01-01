@@ -188,4 +188,4 @@ namespace ExtractCyrillicDemo
 
 Попробуйте её на своих скриншотах, замените языковой пакет на арабский или китайский и посмотрите, как тот же шаблон работает по всему миру. Счастливого кодинга, и пусть результаты OCR всегда будут кристально чистыми! 
 
-![Extract text from image example](extract-text-from-image.png "Extract text from image example")
+

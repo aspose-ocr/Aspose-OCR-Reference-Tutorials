@@ -121,7 +121,7 @@ Si la salida aún contiene caracteres distorsionados, verifica:
 
 A continuación tienes una pequeña vista previa de un recibo rotado y ruidoso. Observa la inclinación—nuestro código lo enderezará por ti.
 
-![ejemplo de cómo enderezar imagen](deskew-demo.png "cómo enderezar imagen")
+
 
 *Texto alternativo: cómo enderezar imagen – antes y después del procesamiento.*
 

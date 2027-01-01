@@ -209,6 +209,6 @@ Da qui potresti esplorare argomenti avanzati come **image to text conversion** p
 
 Hai un caso d'uso diverso o hai riscontrato un problema? Lascia un commento, condividi la tua esperienza e continuiamo la conversazione. Buon coding!  
 
-![Esempio di estrazione testo da immagine python](/images/extract-text-from-image-python.png "Screenshot che mostra l'output OCR – extract text from image python")
+
 
 ---

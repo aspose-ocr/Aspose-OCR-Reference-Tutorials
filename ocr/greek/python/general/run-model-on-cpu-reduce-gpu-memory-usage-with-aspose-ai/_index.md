@@ -58,7 +58,7 @@ url: /el/python/general/run-model-on-cpu-reduce-gpu-memory-usage-with-aspose-ai/
 
 Αν λείπει κάτι από τα παραπάνω, εγκαταστήστε πρώτα το SDK· το υπόλοιπο tutorial υποθέτει ότι η εισαγωγή λειτουργεί.
 
-![Διάγραμμα που δείχνει πώς να εκτελέσετε μοντέλο σε cpu αντί για gpu](run-model-on-cpu-diagram.png)
+
 
 ## Βήμα 1: Προσθήκη του Post‑Processor Ελέγχου Ορθογραφίας (Δεν Απαιτούνται Προσαρμοσμένες Ρυθμίσεις)
 
@@ -199,6 +199,6 @@ def switch_to_gpu(layers=12):
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR Tutorial – Optical Character Recognition](/ocr/el/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/el/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/el/java/ocr-operations/perform-ocr-language-selection/)

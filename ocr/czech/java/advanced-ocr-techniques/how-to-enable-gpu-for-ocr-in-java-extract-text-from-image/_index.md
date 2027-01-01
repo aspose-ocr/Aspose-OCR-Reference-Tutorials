@@ -255,7 +255,7 @@ Jste připraveni na další krok? Zkuste předat výstup OCR do pipeline pro zpr
 
 ---
 
-![Diagram ukazující, jak povolit GPU v Aspose OCR Java kódu – jak povolit gpu](gpu-ocr-diagram.png)
+
 
 [Diagram ukazující, jak povolit GPU v Aspose OCR Java kódu – jak povolit gpu](gpu-ocr-diagram.png)
 

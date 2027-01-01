@@ -119,7 +119,7 @@ var ocrEngine = new OcrEngine
 
 ### Visuelle Übersicht  
 
-![Diagramm, das zeigt, wie die OCR‑Engine Arbeit an die GPU auslagert, wenn „GPU aktivieren“ gesetzt ist](/images/enable-gpu-diagram.png){: .center .responsive alt="GPU aktivieren"}
+
 
 [Diagramm, das zeigt, wie die OCR‑Engine Arbeit an die GPU auslagert, wenn „GPU aktivieren“ gesetzt ist](/images/enable-gpu-diagram.png)
 

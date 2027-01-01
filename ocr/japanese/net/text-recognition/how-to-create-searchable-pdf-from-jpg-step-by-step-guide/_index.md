@@ -48,7 +48,7 @@ url: /ja/net/text-recognition/how-to-create-searchable-pdf-from-jpg-step-by-step
 
 以下では各ステップを詳しく解説し、*なぜ*重要なのかを説明し、必要な正確なコードを示します。
 
-![JPG → OCR エンジン → 検索可能な PDF のフローを示す図](/images/create-searchable-pdf-flow.png "OCR を使用して JPG から検索可能な PDF を作成する方法を示す図")
+
 
 *Alt text: OCR を使用して JPG から検索可能な PDF を作成する方法を示す図*
 

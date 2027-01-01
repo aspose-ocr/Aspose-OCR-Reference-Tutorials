@@ -194,4 +194,4 @@ Pronto per la prossima sfida? Prova a combinare questo con **estrarre testo da P
 
 Se incontri un problema o hai un'ottimizzazione intelligente da condividere, lascia un commento qui sotto. Buon coding!  
 
-![come fare OCR arabo esempio](arabic-ocr-example.png){alt="come fare OCR arabo esempio"}
+

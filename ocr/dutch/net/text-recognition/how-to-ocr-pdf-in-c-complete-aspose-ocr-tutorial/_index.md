@@ -242,4 +242,4 @@ Probeer het op je eigen PDF‑bestanden, pas de paginalijst aan, en zie hoe snel
 
 ---
 
-![hoe pdf ocren](/images/how-to-ocr-pdf.png "hoe PDF OCR – Aspose OCR‑voorbeeld")
+

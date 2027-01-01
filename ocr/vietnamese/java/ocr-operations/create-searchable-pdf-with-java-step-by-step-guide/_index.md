@@ -54,7 +54,7 @@ implementation 'com.aspose:aspose-ocr:23.9'
 
 Bây giờ các điều kiện tiên quyết đã được giải quyết, hãy đi sâu vào mã.
 
-![Minh họa tạo PDF có thể tìm kiếm](/images/create-searchable-pdf.png)
+
 
 *Văn bản thay thế hình ảnh: minh họa tạo PDF có thể tìm kiếm*
 

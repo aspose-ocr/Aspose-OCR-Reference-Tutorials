@@ -203,7 +203,7 @@ class ConvertImageToText
 
 ## สรุปภาพ
 
-![convert image to text example – console showing Arabic OCR result](convert-image-to-text-example.png)
+
 
 ---
 

@@ -28,7 +28,7 @@ Ever wondered **how to perform OCR** on a blurry, tilted scan without spending h
 
 The good news? By adding a few smart preprocessing steps—**preprocess image for OCR**, **remove noise from image**, **auto deskew image**, and **boost image contrast**—you can turn a mess into readable text in seconds. Below you’ll get a ready‑to‑run C# example that does exactly that, plus the reasoning behind each filter.
 
-![how to perform OCR example](ocr-example.png "how to perform OCR example")
+
 
 ## What You’ll Learn
 

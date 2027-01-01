@@ -211,6 +211,6 @@ OCR SDK 可能会分配 GPU 内存、文件句柄或线程池。显式调用 `fr
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能，并在自己的项目中探索替代实现方法。
 
-- [Create a custom OCR post‑processor in Python with Aspose AI](/ocr/english/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/)
-- [Clean OCR Text with a Custom OCR Post Processor – Full Python Guide](/ocr/english/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/)
-- [How to improve OCR accuracy with Aspose AI post‑processor](/ocr/english/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/)
+- [Create a custom OCR post‑processor in Python with Aspose AI](/ocr/zh/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/)
+- [Clean OCR Text with a Custom OCR Post Processor – Full Python Guide](/ocr/zh/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/)
+- [How to improve OCR accuracy with Aspose AI post‑processor](/ocr/zh/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/)

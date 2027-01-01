@@ -216,6 +216,6 @@ Próbáld ki néhány különböző számla elrendezéssel, finomítsd a konfigu
 
 ## Kapcsolódó oktatóanyagok
 
-- [Képszöveg kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Szöveg kinyerése képről – OCR optimalizálás Aspose.OCR-rel .NET-hez](/ocr/english/net/ocr-optimization/)
-- [Hogyan nyerjünk ki szöveget képről téglalapok előkészítésével az OCR-ben](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Képszöveg kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Szöveg kinyerése képről – OCR optimalizálás Aspose.OCR-rel .NET-hez](/ocr/hu/net/ocr-optimization/)
+- [Hogyan nyerjünk ki szöveget képről téglalapok előkészítésével az OCR-ben](/ocr/hu/net/ocr-optimization/prepare-rectangles/)

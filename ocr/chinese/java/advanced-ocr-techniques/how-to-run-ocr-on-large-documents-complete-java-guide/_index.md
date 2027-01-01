@@ -144,7 +144,7 @@ Page 2: Additional text recognized on the second page.
 
 控制台输出展示了该流水线能够端到端地对大型扫描文档进行 **如何运行 OCR**。  
 
-![在扫描的 TIFF 图像上运行 OCR](/images/ocr-java-example.png "在扫描的 TIFF 图像上运行 OCR 的示意图")  
+  
 [在扫描的 TIFF 图像上运行 OCR](/images/ocr-java-example.png "在扫描的 TIFF 图像上运行 OCR 的示意图")  
 
 *图像的 alt 文本包含主要关键词，有助于搜索引擎和 AI 助手理解视觉上下文。*  

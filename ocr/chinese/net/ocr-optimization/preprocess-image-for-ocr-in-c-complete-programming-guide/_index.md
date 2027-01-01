@@ -304,7 +304,7 @@ public static string PreprocessAndRecognize(string imagePath, double threshold =
 
 ## 可视化概览（图片）
 
-![Diagram showing the preprocess image for OCR pipeline: input → binary threshold → denoise → OCR engine → output text](preprocess-ocr-pipeline.png "preprocess image for OCR pipeline")
+
 
 *Alt text:* *preprocess image for OCR pipeline illustration*（OCR 预处理管道示意图）
 
@@ -329,6 +329,6 @@ public static string PreprocessAndRecognize(string imagePath, double threshold =
 
 以下教程与本指南紧密相关，帮助你在实际项目中进一步发挥 API 功能并探索替代实现方式，每篇都包含完整可运行的代码示例和逐步说明。
 
-- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/zh/net/ocr-optimization/preprocessing-filters-for-image/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/zh/net/ocr-settings/set-threshold-value/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/zh/net/text-recognition/get-recognition-result/)

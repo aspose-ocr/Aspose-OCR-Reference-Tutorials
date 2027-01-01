@@ -44,7 +44,7 @@ Itu saja—tanpa layanan tambahan, tanpa kunci API eksternal. Siap? Mari kita mu
 
 ## Mengonversi Gambar ke JSON dengan Aspose OCR
 
-![convert image to json example](image.png "convert image to json example")
+
 
 Berikut adalah **complete, self‑contained program** yang melakukan semuanya mulai dari pembuatan engine hingga penulisan file. Setiap blok diberi anotasi sehingga Anda dapat melihat *mengapa* kami melakukan apa yang kami lakukan.
 

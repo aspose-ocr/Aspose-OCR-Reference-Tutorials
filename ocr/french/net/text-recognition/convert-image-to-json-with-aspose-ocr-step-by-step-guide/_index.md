@@ -40,7 +40,7 @@ C’est tout—pas de services supplémentaires, pas de clés d'API externes. Pr
 
 ## Convertir une image en JSON avec Aspose OCR
 
-![exemple de conversion d'image en json](image.png "exemple de conversion d'image en json")
+
 
 Ci-dessous se trouve un **programme complet et autonome** qui fait tout, de la création du moteur à l'écriture du fichier. Chaque bloc est annoté afin que vous puissiez voir *pourquoi* nous faisons ce que nous faisons.
 

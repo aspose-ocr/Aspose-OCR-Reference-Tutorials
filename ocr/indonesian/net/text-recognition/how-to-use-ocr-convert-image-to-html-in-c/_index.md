@@ -40,7 +40,7 @@ Jika Anda penasaran tentang **mengekstrak teks dari gambar** untuk format lain n
 
 ---
 
-![Diagram illustrating how to use OCR to convert image to HTML](/images/ocr-process.png){alt="Diagram illustrating how to use OCR to convert image to HTML"}
+
 
 ## Langkah 1: Siapkan Proyek dan Tambahkan Perpustakaan OCR
 

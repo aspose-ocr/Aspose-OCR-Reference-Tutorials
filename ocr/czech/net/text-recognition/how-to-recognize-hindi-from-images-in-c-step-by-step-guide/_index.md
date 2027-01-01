@@ -242,4 +242,4 @@ Pokud vám tento návod přišel užitečný, dejte mu hvězdičku, sdílejte ho
 
 ---  
 
-![příklad rozpoznání hindštiny](images/hindi_ocr_demo.png)
+

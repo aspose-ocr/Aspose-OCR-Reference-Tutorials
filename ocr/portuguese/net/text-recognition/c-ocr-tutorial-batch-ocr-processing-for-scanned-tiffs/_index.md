@@ -39,7 +39,7 @@ Começaremos com o problema, mergulharemos direto em uma solução completa e te
 
 Nenhuma biblioteca externa é necessária além do SDK de OCR que você já possui, e o código roda em .NET 6+ pronto para uso. Pronto? Vamos colocar a mão na massa.
 
-![Diagrama do pipeline de OCR para processamento em lote de um TIFF de várias páginas](/images/ocr-pipeline.png "diagrama do tutorial de OCR em c#")
+
 
 *Texto alternativo da imagem: diagrama do tutorial de OCR em c# mostrando processamento em lote de OCR de um arquivo TIFF.*
 

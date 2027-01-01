@@ -182,7 +182,7 @@ print(f"Structured OCR result saved to {output_path}")
 
 Παρακάτω υπάρχει ένα στιγμιότυπο πριν‑και‑μετά της αλυσίδας προεπεξεργασίας. Παρατηρήστε πώς η αντίθεση αυξάνεται και ο θόρυβος εξαφανίζεται.
 
-![Προεπεξεργασία εικόνας για OCR – αρχική vs καθαρισμένη](/images/ocr_preprocess_example.png){: .align-center alt="παράδειγμα προεπεξεργασίας εικόνας για OCR"}
+
 
 *Αν είστε περίεργοι:* Αντικαταστήστε το `ocrutil.preprocess` με τη δική σας ρουτίνα OpenCV και θα συνεχίσετε να ακολουθείτε την ίδια φιλοσοφία **preprocess image for OCR**—threshold, filter, then feed.
 
@@ -214,6 +214,6 @@ print(f"Structured OCR result saved to {output_path}")
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Εξαγωγή Κειμένου από Εικόνα με Aspose OCR – Οδηγός Βήμα‑βήμα](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Εξαγωγή Κειμένου από Εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/english/net/ocr-optimization/)
-- [Πώς να Ορίσετε Τιμή Κατωφλίου στην Αναγνώριση Εικόνας OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Εξαγωγή Κειμένου από Εικόνα με Aspose OCR – Οδηγός Βήμα‑βήμα](/ocr/el/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Εξαγωγή Κειμένου από Εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/el/net/ocr-optimization/)
+- [Πώς να Ορίσετε Τιμή Κατωφλίου στην Αναγνώριση Εικόνας OCR](/ocr/el/net/ocr-settings/set-threshold-value/)

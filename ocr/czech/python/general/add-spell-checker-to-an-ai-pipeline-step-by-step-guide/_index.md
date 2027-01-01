@@ -201,6 +201,6 @@ Experimentujte s různými konfiguracemi a sdílejte své poznatky s komunitou. 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Zlepšení přesnosti OCR pomocí kontroly pravopisu na obrázcích](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
-- [OCR post‑processing – Získání možností znaků](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [Jak používat AspOCR: Předzpracování filtrů OCR pro obrázky v .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Zlepšení přesnosti OCR pomocí kontroly pravopisu na obrázcích](/ocr/cs/net/ocr-optimization/result-correction-with-spell-checking/)
+- [OCR post‑processing – Získání možností znaků](/ocr/cs/net/text-recognition/get-choices-for-recognized-characters/)
+- [Jak používat AspOCR: Předzpracování filtrů OCR pro obrázky v .NET](/ocr/cs/net/ocr-optimization/preprocessing-filters-for-image/)

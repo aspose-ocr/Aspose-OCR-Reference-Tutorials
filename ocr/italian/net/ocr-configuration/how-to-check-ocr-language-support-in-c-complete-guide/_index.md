@@ -98,7 +98,7 @@ Imparerai a:
 
 Nessuna documentazione esterna è necessaria—basta copiare‑incollare il codice e una manciata di consigli di best‑practice.
 
-![Diagramma di verifica del supporto della lingua OCR](image.png "Diagramma che mostra come verificare il supporto della lingua OCR in un'app console C#")
+
 [Diagramma di verifica del supporto della lingua OCR](image.png "Diagramma che mostra come verificare il supporto della lingua OCR in un'app console C#")
 
 ## Risposte rapide

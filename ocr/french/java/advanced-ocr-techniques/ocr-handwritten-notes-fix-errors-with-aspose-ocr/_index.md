@@ -252,7 +252,7 @@ Vous disposez maintenant d’une solution complète, de bout en bout, pour **con
 
 N’hésitez pas à ajuster l’exemple, ajouter vos propres dictionnaires et partager vos expériences dans les commentaires. Bon codage !
 
-![Capture d’écran montrant la sortie OCR corrigée pour des notes manuscrites](/images/ocr_handwritten_notes_result.png "sortie OCR des notes manuscrites")
+
 
 ---
 

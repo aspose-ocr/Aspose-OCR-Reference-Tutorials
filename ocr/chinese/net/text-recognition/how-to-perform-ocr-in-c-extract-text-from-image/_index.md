@@ -241,4 +241,4 @@ class Program
 
 有问题或遇到顽固的图像无法识别？在下方留言，让我们一起排查。祝编码愉快！  
 
-![how to perform OCR example](images/ocr-example.png "how to perform OCR example")
+

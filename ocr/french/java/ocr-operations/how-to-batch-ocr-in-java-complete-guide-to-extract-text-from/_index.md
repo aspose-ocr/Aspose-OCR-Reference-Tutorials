@@ -72,7 +72,7 @@ Aucune expérience préalable avec Aspose n'est requise — juste une installati
 
 ---
 
-![Diagramme illustrant comment faire du OCR par lots sur plusieurs fichiers image](/images/batch-ocr-diagram.png "comment faire du OCR par lots")
+
 
 *Texte alternatif de l'image : diagramme montrant comment faire du OCR par lots avec plusieurs fichiers image traités ensemble.*
 

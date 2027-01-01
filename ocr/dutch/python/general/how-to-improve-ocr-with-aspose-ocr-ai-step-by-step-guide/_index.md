@@ -47,7 +47,7 @@ pip install aspose-ocr-python-net
 
 Dat is alles. Laten we beginnen.
 
-![voorbeeld van hoe OCR te verbeteren](/images/ocr-improvement.png "screenshot van hoe OCR te verbeteren, toont ruwe vs gecorrigeerde tekst")
+
 
 ## Stap 1 – Maak de OCR Engine (Hoe OCR te Verbeteren Fundamenten)
 

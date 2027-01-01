@@ -245,4 +245,4 @@ Ensuite, vous pourriez explorer **comment extraire du texte** de PDF, intégrer 
 
 Des questions ? Laissez un commentaire, testez le code sur vos propres documents, et bon codage ! 
 
-![c# OCR tutorial screenshot showing console output](/images/csharp-ocr-tutorial.png "c# OCR tutorial – console output example")
+

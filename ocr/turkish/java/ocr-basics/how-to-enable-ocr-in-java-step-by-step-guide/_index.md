@@ -71,7 +71,7 @@ Bu öğreticide, sadece **how to enable OCR**'yi göstermekle kalmayan, aynı za
 
 Hepsi bu. Ağır çerçeveler yok, harici hizmetler yok, sadece saf Java ve Aspose.
 
-![OCR'yi nasıl etkinleştirir örnek](/images/ocr-example.png "Java'da OCR'yi nasıl etkinleştirileceğini gösteren illüstrasyon")  
+  
 [OCR'yi nasıl etkinleştirir örnek](/images/ocr-example.png "Java'da OCR'yi nasıl etkinleştirileceğini gösteren illüstrasyon")
 
 ## AsposeOCR sınıfı

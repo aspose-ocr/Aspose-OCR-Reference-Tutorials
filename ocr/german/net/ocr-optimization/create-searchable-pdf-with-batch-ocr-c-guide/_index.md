@@ -209,7 +209,7 @@ Absolut. Setzen Sie `MaxDegreeOfParallelism` auf `1` oder `2`. Der Batch dauert 
 
 Wenn Sie ein schnelles Diagramm mögen, stellen Sie sich diesen Ablauf vor:
 
-![Durchsuchbarer PDF‑Workflow – zeigt Eingabeordner → Vorverarbeitung → OCR → durchsuchbare PDF‑Ausgabe](/images/ocr-workflow.png)
+
 
 ---
 

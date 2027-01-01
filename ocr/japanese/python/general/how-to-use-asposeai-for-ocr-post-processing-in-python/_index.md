@@ -201,6 +201,6 @@ Happy coding!
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能習得や代替実装アプローチの探求に役立ちます。
 
-- [Aspose AI で OCR を実行する方法 – ステップバイステップ ガイド](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
-- [Aspose OCR と Hugging Face を使って OCR 結果を修正する方法 – ステップバイステップ](/ocr/english/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
-- [Python で OCR リソースを解放する方法 – ステップバイステップ ガイド](/ocr/english/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/)
+- [Aspose AI で OCR を実行する方法 – ステップバイステップ ガイド](/ocr/ja/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
+- [Aspose OCR と Hugging Face を使って OCR 結果を修正する方法 – ステップバイステップ](/ocr/ja/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
+- [Python で OCR リソースを解放する方法 – ステップバイステップ ガイド](/ocr/ja/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/)

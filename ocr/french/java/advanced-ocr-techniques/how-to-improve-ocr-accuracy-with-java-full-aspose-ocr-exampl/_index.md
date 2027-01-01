@@ -283,6 +283,6 @@ Des questions, ou une astuce ingénieuse à partager ? Laissez un commentaire 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui prolongent les techniques présentées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos projets.
 
-- [Comment définir la licence et vérifier la licence Aspose.OCR en Java](/ocr/english/java/ocr-basics/set-license/)
-- [Extraire du texte d'une image Java avec le mode Détection des zones Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Comment calculer l'angle d'inclinaison en Java avec Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
+- [Comment définir la licence et vérifier la licence Aspose.OCR en Java](/ocr/fr/java/ocr-basics/set-license/)
+- [Extraire du texte d'une image Java avec le mode Détection des zones Aspose.OCR](/ocr/fr/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Comment calculer l'angle d'inclinaison en Java avec Aspose.OCR](/ocr/fr/java/ocr-basics/calculate-skew-angle/)

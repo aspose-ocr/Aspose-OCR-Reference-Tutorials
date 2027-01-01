@@ -49,7 +49,7 @@ Bez zewnętrznych usług, bez ręcznego kopiowania‑wklejania — tylko czysty 
 
 Jeśli czegoś brakuje, zatrzymaj się teraz i zainstaluj to; dalsza część przewodnika zakłada, że wszystko już jest gotowe.
 
-![Przykład batch OCR](/images/how-to-batch-ocr.png "diagram batch OCR")
+
 
 ## Krok 1: Zainstaluj pakiet NuGet Aspose.OCR
 

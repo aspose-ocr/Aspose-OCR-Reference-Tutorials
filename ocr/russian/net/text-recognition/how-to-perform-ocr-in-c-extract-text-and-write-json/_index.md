@@ -38,7 +38,7 @@ url: /ru/net/text-recognition/how-to-perform-ocr-in-c-extract-text-and-write-jso
 
 Это всё. Если у вас есть эти компоненты, можно начинать.
 
-![How to perform OCR example](ocr-example.png "How to perform OCR in C#")
+
 
 *Текст альтернативного изображения: иллюстрация «как выполнить OCR», показывающая консольное приложение C# при обработке PNG.*
 

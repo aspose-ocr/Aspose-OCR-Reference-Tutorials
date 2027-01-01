@@ -36,7 +36,7 @@ url: /ko/net/text-recognition/recognize-text-image-with-aspose-ocr-full-c-guide/
 
 좋은 소식은? Aspose OCR을 사용하면 몇 줄의 코드만으로 **텍스트 이미지 인식**을 수행하고, 즉시 **이미지를 ePub으로 변환**, **이미지를 txt OCR 파일로 저장**, 그리고 **OCR Excel** 스프레드시트를 내보낼 수 있습니다. 바로 작동하는 솔루션을 살펴보겠습니다.
 
-![텍스트 이미지 인식 예시](ocr_flow.png "recognize text image example")
+
 
 ## 준비물
 
@@ -202,6 +202,6 @@ class ExportDemo
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 단계별 설명과 완전한 코드 예제를 포함하고 있어 추가 API 기능을 마스터하고 다양한 구현 방식을 탐구하는 데 도움이 됩니다.
 
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/ko/net/text-recognition/get-recognition-result/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/ko/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Convert Image to Text – Perform OCR on Image from URL](/ocr/ko/net/ocr-optimization/perform-ocr-on-image-from-url/)

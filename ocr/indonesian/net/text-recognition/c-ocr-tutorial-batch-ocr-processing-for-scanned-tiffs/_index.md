@@ -39,7 +39,7 @@ Kami akan memulai dengan masalah, langsung masuk ke solusi lengkap, dan mengakhi
 
 Tidak diperlukan pustaka eksternal selain OCR SDK yang sudah Anda miliki, dan kode berjalan di .NET 6+ secara langsung. Siap? Mari kita mulai.
 
-![Diagram alur kerja OCR untuk pemrosesan batch TIFF multi‑halaman](/images/ocr-pipeline.png "diagram tutorial c# OCR")
+
 
 *Teks alt gambar: diagram tutorial c# OCR yang menunjukkan pemrosesan batch OCR pada file TIFF.*
 

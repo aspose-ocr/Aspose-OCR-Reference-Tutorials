@@ -111,7 +111,7 @@ This is an offline test.
 
 출력이 비어 있다면 `ResourcesPath`를 다시 확인하고, 언어 모듈(예: `English`)이 존재하는지 확인하세요.
 
-![recognize text from image using Aspose OCR](/images/offline_ocr_demo.png "recognize text from image")
+
 
 *위 스크린샷은 PNG에서 텍스트를 추출한 후 콘솔에 출력된 결과를 보여줍니다.*
 

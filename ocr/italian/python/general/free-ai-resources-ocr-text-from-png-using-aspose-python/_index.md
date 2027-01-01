@@ -41,7 +41,7 @@ Nessun abbonamento a pagamento, nessuna tariffa nascosta—solo risorse AI gratu
 
 ---
 
-![Illustrazione di risorse AI gratuite che mostrano un laptop che elabora un'immagine PNG](/images/free-ai-resources.png "Risorse AI gratuite")
+
 
 ## Risorse AI gratuite: Utilizzare Aspose OCR Python
 

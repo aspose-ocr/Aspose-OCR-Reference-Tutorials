@@ -103,7 +103,7 @@ Total: $1,250.00
 
 ## 画像例（SEO 用代替テキスト）
 
-![how to detect language in mixed language OCR image](mixed_lang_invoice.png)
+
 
 *上のスクリーンショットは、英語とフランス語のテキストが混在したサンプル請求書を示しています。OCR エンジンが **detect language** を行い、1 回の処理でコンテンツを抽出できる様子が分かります。*
 

@@ -40,7 +40,7 @@ Ao final deste guia, você terá um aplicativo de console C# executável que pod
 
 É isso — nada mais. Vamos começar.
 
-![Exemplo de como usar Aspose OCR](/images/how-to-use-aspose-ocr.png "exemplo de como usar aspose OCR")
+
 
 ## Etapa 1: Instalar o pacote NuGet Aspose.OCR
 

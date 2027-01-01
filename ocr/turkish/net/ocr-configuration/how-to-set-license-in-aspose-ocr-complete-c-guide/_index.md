@@ -39,7 +39,7 @@ Hiç OCR işi çalıştırıp “Evaluation version” bannerı gördünüz mü?
 
 Ek bir üçüncü‑taraf kütüphanesine ihtiyaç yok; her şey Aspose paketinin içinde.
 
-![Lisans ayarlama illüstrasyonu](image.png "Lisans ayarlama")
+
 
 ## Adım 1: Aspose.OCR NuGet Paketini Yükleyin
 

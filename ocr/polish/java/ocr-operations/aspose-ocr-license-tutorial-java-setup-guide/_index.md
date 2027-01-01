@@ -201,6 +201,6 @@ Miłego kodowania i ciesz się pełną mocą Aspose OCR bez żadnych znaków wod
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każde z nich zawiera kompletne, działające przykłady kodu oraz krok‑po‑kroku wyjaśnienia, pomagające opanować dodatkowe funkcje API i eksplorować alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak ustawić licencję Aspose OCR i zweryfikować ją w Java](/ocr/english/java/ocr-basics/set-license/)
-- [Rozpoznawanie tekstu na obrazie przy użyciu Aspose OCR – Pełny poradnik OCR w Java](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Jak wyodrębnić tekst z pliku TIFF przy użyciu Aspose.OCR dla Java](/ocr/english/java/ocr-operations/recognize-tiff/)
+- [Jak ustawić licencję Aspose OCR i zweryfikować ją w Java](/ocr/pl/java/ocr-basics/set-license/)
+- [Rozpoznawanie tekstu na obrazie przy użyciu Aspose OCR – Pełny poradnik OCR w Java](/ocr/pl/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Jak wyodrębnić tekst z pliku TIFF przy użyciu Aspose.OCR dla Java](/ocr/pl/java/ocr-operations/recognize-tiff/)

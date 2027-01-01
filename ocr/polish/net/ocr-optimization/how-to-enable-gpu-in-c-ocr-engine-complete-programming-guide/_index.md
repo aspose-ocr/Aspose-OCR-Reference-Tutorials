@@ -210,7 +210,7 @@ Gotowy na kolejny poziom? Spróbuj przetworzyć batch obrazów w pętli `Paralle
 
 Jeśli napotkasz problemy lub masz pomysły na ulepszenia, zostaw komentarz — miłego kodowania!  
 
-![how to enable gpu in OCR engine](/images/ocr-gpu-setup.png "Diagram pokazujący pipeline OCR z włączonym GPU – jak włączyć GPU")
+
 
 ---
 
@@ -218,6 +218,6 @@ Jeśli napotkasz problemy lub masz pomysły na ulepszenia, zostaw komentarz — 
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu oraz krok‑po‑kroku wyjaśnienia, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [How to Use Aspose to Recognize Image from Stream in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/pl/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [How to Use Aspose to Recognize Image from Stream in OCR Image Recognition](/ocr/pl/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/pl/net/ocr-settings/set-threshold-value/)

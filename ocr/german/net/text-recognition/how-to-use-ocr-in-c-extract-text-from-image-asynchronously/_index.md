@@ -198,7 +198,7 @@ All diese Erweiterungen basieren weiterhin auf den Kernschritten, die wir behand
 
 ## Visuelle Zusammenfassung
 
-![Beispiel zur Verwendung von OCR](/images/ocr-example.png "Verwendung von OCR in C# mit Aspose OCR")
+
 
 *Das Diagramm oben veranschaulicht den Ablauf vom Laden eines Bildes bis zum Erhalt des erkannten Textes.*
 

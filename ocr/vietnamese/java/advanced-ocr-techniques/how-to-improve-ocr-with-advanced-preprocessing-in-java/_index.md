@@ -194,6 +194,6 @@ Chúng tôi đã trình bày câu trả lời đầy đủ cho **cách cải thi
 
 Có thêm câu hỏi nào về các mẹo OCR hoặc cần trợ giúp tích hợp vào ứng dụng lớn hơn? Hãy để lại bình luận bên dưới, chúc bạn lập trình vui vẻ!
 
-![Cách cải thiện tiền xử lý OCR](/images/ocr-preprocess-example.png "cách cải thiện ocr")
+
 
 ---

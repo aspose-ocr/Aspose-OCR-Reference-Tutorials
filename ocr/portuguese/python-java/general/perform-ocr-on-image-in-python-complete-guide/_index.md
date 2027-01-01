@@ -191,6 +191,6 @@ Tem perguntas ou uma imagem estranha que se recusa a cooperar? Deixe um comentá
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Converter Imagem para Texto – Executar OCR em Imagem a partir de URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Como Usar AspOCR: Pré‑processar Filtros de OCR de Imagem para .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Como Extrair Texto de Imagem Preparando Retângulos no OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Converter Imagem para Texto – Executar OCR em Imagem a partir de URL](/ocr/pt/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Como Usar AspOCR: Pré‑processar Filtros de OCR de Imagem para .NET](/ocr/pt/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Como Extrair Texto de Imagem Preparando Retângulos no OCR](/ocr/pt/net/ocr-optimization/prepare-rectangles/)

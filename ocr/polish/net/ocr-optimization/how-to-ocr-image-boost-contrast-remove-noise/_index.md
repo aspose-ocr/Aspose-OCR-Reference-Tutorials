@@ -38,7 +38,7 @@ W tym tutorialu przeprowadzimy Cię przez kompletną, end‑to‑end rozwiązan
 
 To wszystko. Jeśli masz te elementy, możemy od razu przejść do kodu.
 
-![przykład jak wykonać OCR obrazu](/images/ocr-demo.png){alt="przykład jak wykonać OCR obrazu"}
+
 
 ## Krok 1: Inicjalizacja silnika OCR – jak poprawnie wykonać OCR obrazu  
 

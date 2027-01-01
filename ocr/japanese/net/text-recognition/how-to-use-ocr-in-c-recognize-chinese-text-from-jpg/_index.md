@@ -280,10 +280,10 @@ JPG にフレーズ “欢迎光临” が含まれている場合、コンソ�
 
 ---
 
-![C# で OCR を使用して JPG 画像から中国語テキストを認識する方法を示すコンソール出力のスクリーンショット](ocr-chinese-demo.png "OCR コンソール出力の使用方法")
+
 
 ## 関連チュートリアル
 
-- [Aspose.OCR を使用した言語選択による画像テキスト抽出（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [複数言語対応の Aspose OCR で画像テキストを認識する](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [OCR で矩形を準備して画像からテキストを抽出する方法](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Aspose.OCR を使用した言語選択による画像テキスト抽出（C#）](/ocr/ja/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [複数言語対応の Aspose OCR で画像テキストを認識する](/ocr/ja/net/ocr-settings/working-with-different-languages/)
+- [OCR で矩形を準備して画像からテキストを抽出する方法](/ocr/ja/net/ocr-optimization/prepare-rectangles/)

@@ -251,4 +251,4 @@ From here, consider:
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Python OCR チュートリアル：画像から表テキストを抽出](/ocr/english/python-java/general/python-ocr-tutorial-extract-table-text-from-images/)
+- [Python OCR チュートリアル：画像から表テキストを抽出](/ocr/ja/python-java/general/python-ocr-tutorial-extract-table-text-from-images/)

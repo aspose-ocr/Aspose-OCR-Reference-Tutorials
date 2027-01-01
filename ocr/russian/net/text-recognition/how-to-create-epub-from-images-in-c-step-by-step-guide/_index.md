@@ -42,7 +42,7 @@ url: /ru/net/text-recognition/how-to-create-epub-from-images-in-c-step-by-step-g
 
 ---
 
-![Как создать ePub из отсканированного изображения](/images/how-to-create-epub.png "Как создать ePub из отсканированного изображения с помощью Aspose OCR")
+
 
 ## Шаг 1 – Создание проекта и установка Aspose.OCR
 

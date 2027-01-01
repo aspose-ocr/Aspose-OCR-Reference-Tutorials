@@ -181,7 +181,7 @@ Eğer çok sayfalı bir kitap işlediyseniz, konsol her sayfanın temizlenmiş m
 
 Aşağıda iş akışının hızlı bir görseli bulunmaktadır. Alt metin kasıtlı olarak SEO‑dostudur.
 
-![pdf ocr nasıl yapılır iş akışı diyagramı, motor başlatma, dil ayarı, render seçenekleri, tanıma ve metin çıkarma](/images/ocr-workflow.png)
+
 
 *Diyagram kodun çalışması için gerekli değildir, ancak görsel öğrenenlerin her adımın nerede olduğunu görmesine yardımcı olur.*
 
@@ -203,6 +203,6 @@ Kodlamaktan keyif alın, ve taranmış belgeleriniz nihayet aranabilir olsun!
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/tr/java/ocr-operations/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/tr/java/ocr-operations/perform-ocr-language-selection/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/tr/net/text-recognition/recognize-pdf/)

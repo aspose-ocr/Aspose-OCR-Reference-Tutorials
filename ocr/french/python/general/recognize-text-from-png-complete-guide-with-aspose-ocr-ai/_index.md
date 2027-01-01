@@ -75,7 +75,7 @@ Dans ce guide, nous parcourrons un exemple prêt à l’emploi qui non seulement
 
 Aucun service externe, aucune magie cachée — juste du code Python pur que vous pouvez placer dans un fichier `.py` et exécuter.
 
-![Diagram of recognize text from png workflow](workflow.png){alt="diagramme du flux de reconnaissance de texte à partir de png"}
+
 
 ## Prérequis
 
@@ -305,6 +305,6 @@ Nous venons de parcourir un workflow complet, prêt pour la production, afin de 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/fr/net/ocr-configuration/ocr-operation-with-list/)
+- [Extract Text from Images Using OCR Operation on Folders](/ocr/fr/net/ocr-configuration/ocr-operation-with-folder/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/fr/java/ocr-operations/perform-ocr-language-selection/)

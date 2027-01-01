@@ -233,7 +233,7 @@ This snippet demonstrates a real‑world scenario where you *extract text from i
 
 If you’d like a visual cue in the article, you can embed a screenshot of the console output:
 
-![c# OCR tutorial вывод консоли с извлечённым текстом](/images/ocr-console.png)
+
 
 ## Common Questions & Edge Cases
 

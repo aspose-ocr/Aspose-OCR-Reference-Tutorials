@@ -78,7 +78,7 @@ url: /hi/python-java/general/how-to-preprocess-images-for-ocr-complete-python-gu
 
 नीचे हम प्रत्येक चरण को तोड़कर समझाते हैं, **क्यों** यह महत्वपूर्ण है, और आपको बिल्कुल वही कोड दिखाते हैं जिसकी आपको जरूरत है।
 
-![OCR के लिए इमेज प्रीप्रोसेस कैसे करें उदाहरण](image.png "OCR के लिए इमेज प्रीप्रोसेस कैसे करें उदाहरण")
+
 
 ## Step 1: Create an OCR Engine Instance
 
@@ -220,6 +220,6 @@ Happy coding, and may your OCR be ever accurate!
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का अन्वेषण कर सकें।
 
-- [Aspose.OCR का उपयोग करके भाषा चयन के साथ C# में इमेज टेक्स्ट निकालें](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [OCR इमेज रिकग्निशन में थ्रेशोल्ड वैल्यू कैसे सेट करें](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [इमेज OCR – OCR इमेज रिकग्निशन में इमेज पर OCR कैसे करें](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Aspose.OCR का उपयोग करके भाषा चयन के साथ C# में इमेज टेक्स्ट निकालें](/ocr/hi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [OCR इमेज रिकग्निशन में थ्रेशोल्ड वैल्यू कैसे सेट करें](/ocr/hi/net/ocr-settings/set-threshold-value/)
+- [इमेज OCR – OCR इमेज रिकग्निशन में इमेज पर OCR कैसे करें](/ocr/hi/net/image-and-drawing-recognition/perform-ocr-on-image/)

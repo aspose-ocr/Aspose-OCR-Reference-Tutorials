@@ -39,7 +39,7 @@ Próbáltál már OCR feladatot futtatni, csak hogy egy „Értékelési verzió
 
 Nem szükségesek extra harmadik fél könyvtárak; minden az Aspose csomagban található.
 
-![How to set license illustration](image.png "How to set license")
+
 
 ## 1. lépés: Az Aspose.OCR NuGet csomag telepítése
 

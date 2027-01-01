@@ -289,6 +289,6 @@ Spróbuj, zmień ścieżki i zobacz, jak łatwe może być udoskonalanie OCR. Je
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak wyodrębnić OCR – Konfiguracja OCR](/ocr/english/net/ocr-configuration/)
-- [Jak ustawić wartość progu w rozpoznawaniu obrazu OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [Jak używać AspOCR: Filtry przetwarzania obrazu OCR dla .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Jak wyodrębnić OCR – Konfiguracja OCR](/ocr/pl/net/ocr-configuration/)
+- [Jak ustawić wartość progu w rozpoznawaniu obrazu OCR](/ocr/pl/net/ocr-settings/set-threshold-value/)
+- [Jak używać AspOCR: Filtry przetwarzania obrazu OCR dla .NET](/ocr/pl/net/ocr-optimization/preprocessing-filters-for-image/)

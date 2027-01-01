@@ -177,4 +177,4 @@ Vad blir nästa steg? Prova att bearbeta en batch av PDF‑filer, experimentera 
 
 Har du frågor om **Aspose OCR async** eller behöver hjälp med att anpassa koden för ditt specifika användningsfall? Lämna en kommentar nedan, och lycka till med kodandet! 
 
-![Screenshot of console output showing async OCR completed and text length](/images/async-ocr-output.png "async OCR console result")
+

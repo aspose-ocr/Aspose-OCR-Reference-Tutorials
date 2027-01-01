@@ -259,7 +259,7 @@ Ready for the next step? Try feeding the OCR output into a natural‑language‑
 
 ---
 
-![Aspose OCR Java kodunda GPU'yu nasıl etkinleştirileceğini gösteren diyagram – nasıl etkinleştir gpu](gpu-ocr-diagram.png)
+
 
 [Diagram showing how to enable GPU in Aspose OCR Java code – how to enable gpu](gpu-ocr-diagram.png)
 

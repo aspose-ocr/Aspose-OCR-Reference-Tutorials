@@ -158,7 +158,7 @@ License validation failed: License file not found at /path/to/Aspose.OCR.Java.li
 
 ## ビジュアルサマリー
 
-![Aspose OCR のライセンス設定例](/images/aspose-ocr-license.png "Aspose OCR のライセンス設定例")
+
 
 *スクリーンショットは、ライセンスが正常に有効化された後にスクリプトが “License OK” と出力している様子を示しています。*
 

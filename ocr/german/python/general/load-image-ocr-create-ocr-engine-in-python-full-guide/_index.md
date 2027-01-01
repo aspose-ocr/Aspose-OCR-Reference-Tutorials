@@ -225,7 +225,7 @@ Fehlt das Bild, meldet das Skript das Problem elegant, anstatt abzustürzen – 
 
 ## Visueller Überblick
 
-![Load image OCR diagram showing engine creation, error handling, and text extraction](load_image_ocr_diagram.png "Load image OCR workflow")
+
 
 *Alt‑Text: Diagramm zum Laden von Bild‑OCR, das die Schritte zur Erstellung einer OCR‑Engine, zum Laden des Bildes, zur Fehlerbehandlung und zur Textextraktion illustriert.*
 

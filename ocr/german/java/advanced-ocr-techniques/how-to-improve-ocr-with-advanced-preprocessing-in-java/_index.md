@@ -197,6 +197,6 @@ Wir haben die vollständige Antwort auf **wie man OCR verbessert** in Java behan
 
 Haben Sie weitere Fragen zu OCR‑Tricks oder benötigen Hilfe bei der Integration in eine größere Anwendung? Hinterlassen Sie unten einen Kommentar, und viel Spaß beim Programmieren!  
 
-![Wie man OCR-Vorverarbeitung verbessert](/images/ocr-preprocess-example.png "wie man ocr verbessert")
+
 
 ---

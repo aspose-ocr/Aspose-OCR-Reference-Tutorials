@@ -115,7 +115,7 @@ Aspose 随附的语言包会按需下载。只需告诉引擎你期望的语言�
 
 这就是你期待已久的 **convert image to text** 时刻。
 
-![c# OCR tutorial – sample output of recognized text](/images/ocr-sample-output.png)
+
 
 *Alt text: c# OCR 教程展示从 JPEG 图像中提取的文本。*
 

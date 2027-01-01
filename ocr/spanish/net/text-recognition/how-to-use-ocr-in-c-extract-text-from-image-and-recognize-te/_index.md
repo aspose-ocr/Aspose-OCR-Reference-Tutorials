@@ -48,7 +48,7 @@ Por eso esta guía te muestra, paso a paso, cómo **extraer texto de archivos de
 
 ---
 
-![Diagrama que muestra el proceso de OCR en una foto](path/to/ocr-diagram.png "Diagrama que muestra el proceso de OCR en una foto")
+
 
 ## Cómo usar OCR: Configurar el motor
 

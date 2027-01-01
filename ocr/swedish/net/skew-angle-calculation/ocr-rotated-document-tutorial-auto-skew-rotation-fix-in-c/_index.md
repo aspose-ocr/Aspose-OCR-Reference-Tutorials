@@ -257,6 +257,6 @@ Har du frågor om hantering av PDF‑filer, flersidiga TIFF‑filer eller integr
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [ocr-dokumentläge – Detektera områdesläge i OCR‑bildigenkänning](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
-- [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose OCR‑handledning – Optisk teckenigenkänning](/ocr/english/)
+- [ocr-dokumentläge – Detektera områdesläge i OCR‑bildigenkänning](/ocr/sv/net/text-recognition/ocr-detect-areas-mode/)
+- [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/sv/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose OCR‑handledning – Optisk teckenigenkänning](/ocr/sv/)

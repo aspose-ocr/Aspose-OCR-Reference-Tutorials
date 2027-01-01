@@ -304,7 +304,7 @@ Har du frågor om ett specifikt kantfall, eller vill du dela hur du integrerade 
 
 ---
 
-![exempel på hur man OCR:ar bild](/images/ocr-handwritten-example.png "hur man OCR:ar bild av handskrivna anteckningar")
+
 
 **Senast uppdaterad:** 2026-09-28  
 **Testat med:** Aspose OCR for Java 24.11  

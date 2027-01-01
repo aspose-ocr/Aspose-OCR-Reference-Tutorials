@@ -213,7 +213,7 @@ Dat is het volledige programma—geen externe services, geen verborgen configura
 
 ## Visueel overzicht
 
-![hoe GPU voor OCR in te schakelen](gpu-ocr-diagram.png "Diagram dat de stroom van afbeelding laden naar GPU‑versnelde OCR toont")
+
 
 [hoe GPU voor OCR in te schakelen](gpu-ocr-diagram.png "Diagram dat de stroom van afbeelding laden naar GPU‑versnelde OCR toont")
 

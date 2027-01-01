@@ -180,7 +180,7 @@ JSON の一部は次のようになります。
 
 以下は前後のパイプライン結果を比較したスナップショットです。コントラストが上がり、ノイズが消えていることが確認できます。
 
-![OCR 用画像前処理 – オリジナル vs クリーン](/images/ocr_preprocess_example.png){: .align-center alt="preprocess image for OCR example"}
+
 
 *興味がある方へ:* `ocrutil.preprocess` を自作の OpenCV 処理に置き換えても、同じ **preprocess image for OCR** の考え方（しきい値 → フィルタ → エンジン投入）で進められます。
 
@@ -212,6 +212,6 @@ Happy coding, and may your OCR results be ever crisp!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/ja/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/ja/net/ocr-optimization/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/ja/net/ocr-settings/set-threshold-value/)

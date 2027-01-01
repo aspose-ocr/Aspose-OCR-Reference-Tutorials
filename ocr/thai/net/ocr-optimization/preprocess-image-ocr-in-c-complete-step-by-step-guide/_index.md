@@ -238,4 +238,4 @@ Binarization แปลงภาพเป็นสีดำ‑ขาวล้ว�
 
 Happy coding, and may your OCR always read clean! 
 
-![preprocess image OCR example](/images/preprocess-image-ocr.png "preprocess image OCR – before and after processing")
+

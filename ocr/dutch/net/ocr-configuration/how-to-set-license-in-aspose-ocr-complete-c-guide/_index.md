@@ -39,7 +39,7 @@ Heb je ooit geprobeerd een OCR‑taak uit te voeren en alleen een “Evaluation 
 
 Er zijn geen extra third‑party bibliotheken nodig; alles zit in het Aspose‑pakket.
 
-![Illustratie van hoe een licentie in te stellen](image.png "Hoe een licentie in te stellen")
+
 
 ## Stap 1: Installeer het Aspose.OCR NuGet‑pakket
 

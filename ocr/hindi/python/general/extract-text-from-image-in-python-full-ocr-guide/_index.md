@@ -76,7 +76,7 @@ OCR का कोई पूर्व अनुभव आवश्यक नह�
 
 ---
 
-![Diagram showing the flow of extracting text from image using Python OCR](extract-text-from-image-python-ocr.png){alt="Python OCR का उपयोग करके इमेज से टेक्स्ट निकालने की प्रक्रिया का डायग्राम"}
+
 
 ## इमेज से टेक्स्ट निकालें – चरण‑दर‑चरण Python OCR
 
@@ -250,6 +250,6 @@ python receipt_ocr.py
 
 यह गाइड में दिखाए गए तकनीकों पर आधारित निकट‑संबंधित ट्यूटोरियल्स हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर करने में मदद करेंगे।
 
-- [Aspose OCR के साथ इमेज से टेक्स्ट निकालें – चरण‑दर‑चरण गाइड](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [इमेज से टेक्स्ट निकालें – Aspose.OCR for .NET के साथ OCR अनुकूलन](/ocr/english/net/ocr-optimization/)
-- [Aspose.OCR for .NET का उपयोग करके इमेज से टेबल निकालें](/ocr/english/net/text-recognition/recognize-table/)
+- [Aspose OCR के साथ इमेज से टेक्स्ट निकालें – चरण‑दर‑चरण गाइड](/ocr/hi/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [इमेज से टेक्स्ट निकालें – Aspose.OCR for .NET के साथ OCR अनुकूलन](/ocr/hi/net/ocr-optimization/)
+- [Aspose.OCR for .NET का उपयोग करके इमेज से टेबल निकालें](/ocr/hi/net/text-recognition/recognize-table/)

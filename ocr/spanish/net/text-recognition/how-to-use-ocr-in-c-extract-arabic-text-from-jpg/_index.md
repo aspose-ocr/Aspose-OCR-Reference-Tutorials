@@ -161,7 +161,7 @@ Si la salida se ve distorsionada, verifica que la imagen sea clara y que el idio
 
 A continuación hay un diagrama sencillo que muestra el flujo desde el archivo de imagen hasta el texto extraído.  
 
-![Diagrama de flujo de cómo usar OCR – conversión de imagen a texto](/images/ocr-flow.png)
+
 
 *Texto alternativo:* *Diagrama de flujo de cómo usar OCR que muestra la conversión de imagen a texto en C#.*
 

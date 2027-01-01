@@ -148,7 +148,7 @@ public class ThaiOcrDemo {
 }
 ```
 
-![ví dụ chạy OCR trên hình ảnh](image.png "ví dụ chạy OCR trên hình ảnh – mã Java trích xuất văn bản tiếng Thái từ PNG")
+
 
 ## Bước 5: Các Biến thể Thông thường & Trường hợp Đặc biệt
 

@@ -151,7 +151,7 @@ Evaluation limit remaining: 9873
 
 Angka Anda akan berbeda tergantung pada konten gambar dan kuota Anda saat ini, tetapi struktur tetap sama.
 
-![how to recognize text example](ocr-screenshot.png "how to recognize text example")
+
 
 ## Pertanyaan Kasus Tepi
 

@@ -282,6 +282,6 @@ A: 가능합니다. `main` 함수를 `Path(folder).glob("*.png")` 루프 안에 
 
 ## 다음에 배울 내용
 
-- [Aspose OCR을 사용한 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Aspose.OCR을 이용한 C# 이미지 텍스트 추출 및 언어 선택](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose.OCR for .NET을 활용한 이미지 텍스트 OCR 최적화](/ocr/english/net/ocr-optimization/)
+- [Aspose OCR을 사용한 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/ko/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Aspose.OCR을 이용한 C# 이미지 텍스트 추출 및 언어 선택](/ocr/ko/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose.OCR for .NET을 활용한 이미지 텍스트 OCR 최적화](/ocr/ko/net/ocr-optimization/)

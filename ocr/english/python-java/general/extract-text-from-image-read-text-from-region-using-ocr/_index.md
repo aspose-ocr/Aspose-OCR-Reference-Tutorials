@@ -50,7 +50,7 @@ If you already have these, great—let’s dive in. If not, grab the latest Pyth
 
 ---
 
-![Extract text from image example](extract-text-from-image.png "Extract text from image – region based OCR demo")
+
 
 *The picture above illustrates the region (red rectangle) we’ll target to **extract text from image**.*
 
@@ -249,5 +249,5 @@ Feel free to experiment
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/net/ocr-optimization/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/net/ocr-optimization/prepare-rectangles/)

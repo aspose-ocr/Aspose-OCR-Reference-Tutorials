@@ -250,7 +250,7 @@ Měli byste vidět vytištěný rozpoznaný řetězec a soubor `sample_extracted
 
 ## Vizuální přehled
 
-![Python OCR tutoriál – načtení obrázku pro OCR a extrahování textu z PNG](/images/python-ocr-flow.png)
+
 
 *Alt text:* *Diagram Python OCR tutoriálu ukazující tok od načtení obrázku pro OCR po extrahování textu PNG.*
 
@@ -270,5 +270,5 @@ Máte otázky nebo obtížný obrázek, který se vám nedaří rozluštit? Zane
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Extrahování textu z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
-- [Jak OCR text z obrázku s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Extrahování textu z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/cs/net/ocr-optimization/)
+- [Jak OCR text z obrázku s jazykem pomocí Aspose.OCR](/ocr/cs/java/ocr-operations/perform-ocr-language-selection/)

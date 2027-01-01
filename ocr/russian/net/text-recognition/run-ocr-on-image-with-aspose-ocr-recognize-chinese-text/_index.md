@@ -208,4 +208,4 @@ Now you can confidently **recognize Chinese text** in any PNG or JPEG you throw 
 
 Got questions about tweaking the OCR settings or handling other scripts? Drop a comment, and happy coding! 
 
-![Run OCR on image example](image.png "Run OCR on image example")
+

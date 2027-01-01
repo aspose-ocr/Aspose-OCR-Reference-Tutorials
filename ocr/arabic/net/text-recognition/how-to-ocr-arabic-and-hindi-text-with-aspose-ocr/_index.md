@@ -33,7 +33,7 @@ url: /ar/net/text-recognition/how-to-ocr-arabic-and-hindi-text-with-aspose-ocr/
 
 ---
 
-![how to ocr arabic example](/images/arabic-ocr-sample.png "كيفية التعرف الضوئي على النص العربي – مثال على لافتة عربية")
+
 
 *نص بديل للصورة:* **مثال على كيفية التعرف الضوئي على النص العربي**  
 

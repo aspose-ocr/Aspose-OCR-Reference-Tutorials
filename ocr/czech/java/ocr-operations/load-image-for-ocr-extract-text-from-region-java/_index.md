@@ -205,7 +205,7 @@ public class RoiOcr {
 
 Uložte soubor Java, spusťte `mvn compile exec:java -Dexec.mainClass=RoiOcr` a měli byste vidět extrahovanou hodnotu vytištěnou v konzoli.
 
-![Diagram showing how to load image for OCR and define a region](/images/ocr-region-diagram.png "load image for OCR example")
+
 
 *Ilustrace výše vizualizuje obdélník (120, 340, 560, 80) na ukázkovém formuláři.*
 
@@ -226,6 +226,6 @@ Uložte soubor Java, spusťte `mvn compile exec:java -Dexec.mainClass=RoiOcr` a 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Extrahovat text z obrázků – Základy OCR s Aspose.OCR pro Java](/ocr/english/java/ocr-basics/)
-- [Extrahovat text z obrázku v Javě s Aspose.OCR režim Detekce oblastí](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Jak OCR text z obrázku s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Extrahovat text z obrázků – Základy OCR s Aspose.OCR pro Java](/ocr/cs/java/ocr-basics/)
+- [Extrahovat text z obrázku v Javě s Aspose.OCR režim Detekce oblastí](/ocr/cs/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Jak OCR text z obrázku s jazykem pomocí Aspose.OCR](/ocr/cs/java/ocr-operations/perform-ocr-language-selection/)

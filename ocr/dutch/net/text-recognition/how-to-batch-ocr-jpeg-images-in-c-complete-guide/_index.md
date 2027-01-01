@@ -49,7 +49,7 @@ Geen externe services, geen handmatig kopiëren‑plakken—alleen pure C# en ee
 
 Als je een van deze mist, pauzeer dan nu en installeer ze; de rest van de gids gaat ervan uit dat ze al aanwezig zijn.
 
-![How to batch OCR example](/images/how-to-batch-ocr.png "how to batch ocr diagram")
+
 
 ## Stap 1: Installeer het Aspose.OCR NuGet‑pakket
 

@@ -225,7 +225,7 @@ Console.WriteLine(plainText);
 
 ---
 
-![Diagram showing OCR workflow – how to perform OCR, convert image to JSON, and extract text image c#](/images/ocr-workflow.png "how to perform OCR workflow")
+
 *نص بديل للصورة: "مخطط سير عمل OCR يوضح كيفية تنفيذ OCR، تحويل الصورة إلى JSON، واستخراج نص الصورة c#"*  
 
 *(الصورة مجرد عنصر نائب؛ استبدلها بمخطط فعلي عند النشر.)*

@@ -201,7 +201,7 @@ class SpellCheckDemo
 
 ## Визуальный обзор (Alt‑текст изображения)
 
-![Схема, показывающая поток выполнения OCR на изображении, извлечение текста из изображения и последующее обнаружение орфографических ошибок с предложениями исправлений](perform-ocr-on-image-flow.png)
+
 
 *Эта схема иллюстрирует сквозной конвейер: изображение → OCR‑движок → необработанный текст → проверка орфографии → предложения.*
 
@@ -227,6 +227,6 @@ class SpellCheckDemo
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в собственных проектах.
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Extract Text from Image Using Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/ru/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extract Text from Image Using Aspose.OCR .NET](/ocr/ru/net/image-and-drawing-recognition/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/ru/net/ocr-optimization/)

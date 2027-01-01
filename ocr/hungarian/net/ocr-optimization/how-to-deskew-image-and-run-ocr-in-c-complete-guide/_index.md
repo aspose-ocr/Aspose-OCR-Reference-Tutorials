@@ -41,7 +41,7 @@ Mindez a legújabb Aspose.OCR .NET NuGet csomaggal működik (v23.11 a írá
 
 ---
 
-![Példa a kép ferdeségének korrigálására](/images/deskew-example.png "hogyan korrigáljuk a képet")
+
 
 *A fenti kép egy beolvasott dokumentumot mutat a korrigálás előtti és utáni állapotban.*
 

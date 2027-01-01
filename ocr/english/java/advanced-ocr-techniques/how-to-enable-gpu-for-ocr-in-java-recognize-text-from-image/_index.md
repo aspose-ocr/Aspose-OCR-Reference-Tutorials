@@ -95,7 +95,7 @@ You need a GPU‑enabled machine, the Aspose OCR for Java library, and a Java 
 
 > **Pro tip:** On laptops with both integrated and discrete graphics, force the JVM to use the discrete GPU via the driver control panel; otherwise the library silently falls back to CPU.
 
-![how to enable gpu example](image.png "how to enable gpu example")
+
 [how to enable gpu example](image.png "how to enable gpu example")
 
 *Alt text: how to enable gpu example showing Java code snippet.*

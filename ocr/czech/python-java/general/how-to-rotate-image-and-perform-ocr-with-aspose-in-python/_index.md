@@ -71,7 +71,7 @@ rotated_image = source_image.rotate_flip(RotateFlipType.ROTATE_90_CLOCKWISE)
 > **Hraniční případ:** Pokud si nejste jisti, zda obrázek potřebuje otočení o 90°, 180° nebo 270°, můžete zkontrolovat `source_image.width` vs `source_image.height` nebo použít `exif` orientační tagy. Metoda Aspose `rotate_flip` také podporuje `ROTATE_180` a `ROTATE_270_CLOCKWISE`.
 > 
 > **Náhled obrázku (volitelné):**  
-> ![how to rotate image example](/assets/rotate-demo.png "How to rotate image – before and after rotation")
+> 
 
 ---
 

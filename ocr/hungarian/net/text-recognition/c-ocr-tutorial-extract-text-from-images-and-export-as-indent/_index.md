@@ -237,4 +237,4 @@ Boldog kódolást, és legyenek az OCR pipeline‑jaid mindig pontosak!
 
 ---  
 
-![c# ocr tutorial diagram](image.png "Diagram illustrating OCR flow")
+

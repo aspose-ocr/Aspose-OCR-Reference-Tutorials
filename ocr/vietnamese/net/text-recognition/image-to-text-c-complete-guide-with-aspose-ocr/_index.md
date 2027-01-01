@@ -261,6 +261,6 @@ Có câu hỏi về các trường hợp ngoại lệ, giấy phép, hoặc tố
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Cách Trích xuất Văn bản từ Ảnh Sử dụng Aspose.OCR cho .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Cách Trích xuất Văn bản từ Ảnh bằng cách Chuẩn bị Các Hình Chữ Nhật trong OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/vi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Cách Trích xuất Văn bản từ Ảnh Sử dụng Aspose.OCR cho .NET](/ocr/vi/net/text-recognition/get-recognition-result/)
+- [Cách Trích xuất Văn bản từ Ảnh bằng cách Chuẩn bị Các Hình Chữ Nhật trong OCR](/ocr/vi/net/ocr-optimization/prepare-rectangles/)

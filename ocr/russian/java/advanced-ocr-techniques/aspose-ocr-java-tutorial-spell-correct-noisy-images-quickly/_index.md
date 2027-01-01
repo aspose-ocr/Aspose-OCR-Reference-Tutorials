@@ -192,12 +192,12 @@ public class SpellCorrectDemo {
 
 Запустите код, поэкспериментируйте с разными изображениями и позвольте движку исправления орфографии удивить вас. Есть вопросы или проблемное изображение, которое отказывается сотрудничать? Оставьте комментарий ниже — happy coding!  
 
-![Скриншот вывода OCR в консоли – aspose ocr java tutorial](/images/ocr-console-output.png "aspose ocr java tutorial output")
+
 
 ## Что вам стоит изучить дальше?
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в собственных проектах.
 
-- [Как установить лицензию и проверить лицензию Aspose.OCR в Java](/ocr/english/java/ocr-basics/set-license/)
-- [Извлечение текста из изображений – основы OCR с Aspose.OCR для Java](/ocr/english/java/ocr-basics/)
-- [Извлечение текста из изображения Java с режимом Detect Areas в Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Как установить лицензию и проверить лицензию Aspose.OCR в Java](/ocr/ru/java/ocr-basics/set-license/)
+- [Извлечение текста из изображений – основы OCR с Aspose.OCR для Java](/ocr/ru/java/ocr-basics/)
+- [Извлечение текста из изображения Java с режимом Detect Areas в Aspose.OCR](/ocr/ru/java/ocr-operations/perform-ocr-detect-areas-mode/)

@@ -44,7 +44,7 @@ Oto sytuacja — większość programistów sięga po bibliotekę synchroniczną
 
 ---
 
-![przepływ wyodrębniania tekstu z obrazu](workflow.png){: .align-center alt="przepływ wyodrębniania tekstu z obrazu"}
+
 
 ## Wyodrębnianie tekstu z obrazu – Przegląd asynchronicznego OCR
 

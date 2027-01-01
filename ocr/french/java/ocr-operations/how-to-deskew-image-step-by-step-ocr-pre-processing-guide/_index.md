@@ -120,7 +120,7 @@ Si la sortie contient encore des caractères illisibles, revérifiez :
 
 Voici un petit aperçu d’un reçu tourné et bruyant. Remarquez l’inclinaison — notre code le redressera pour vous.
 
-![exemple de redressement d'image](deskew-demo.png "comment redresser l'image")
+
 
 *Texte alternatif : comment redresser l'image – avant et après le traitement.*
 

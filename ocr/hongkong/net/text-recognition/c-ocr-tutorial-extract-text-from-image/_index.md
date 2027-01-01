@@ -113,7 +113,7 @@ Aspose 內建語言套件，可依需求即時下載。只要告訴引擎你預�
 
 這就是你期待的 **convert image to text** 時刻。
 
-![c# OCR 教學 – 已辨識文字的範例輸出](/images/ocr-sample-output.png)
+
 
 ## 處理不同的圖像格式
 

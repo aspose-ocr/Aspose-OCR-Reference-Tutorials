@@ -39,7 +39,7 @@ Bu kılavuzun sonunda, Çince bir TIFF dosyasını okuyabilen, tanınan karakter
 
 Hepsi bu—başka bir şey yok. Hadi başlayalım.
 
-![How to Use Aspose OCR example](/images/how-to-use-aspose-ocr.png "how to use aspose OCR example")
+
 
 ## Adım 1: Aspose.OCR NuGet Paketini Yükleyin
 

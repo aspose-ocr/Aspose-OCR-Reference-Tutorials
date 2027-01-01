@@ -186,7 +186,7 @@ Ja. `RecognitionResult` enthält `getConfidence()`, das für jede erkannte Zeile
 
 ## Visuelle Übersicht
 
-![Beispiel-Diagramm OCR auf Bild ausführen](ocr_flow.png "Beispiel-Diagramm OCR auf Bild ausführen")
+
 
 Das obige Diagramm veranschaulicht den Ablauf: **run OCR on image → language configuration → auto detect language OCR (optional) → extract text from PNG**.
 

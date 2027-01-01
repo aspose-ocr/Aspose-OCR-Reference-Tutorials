@@ -252,4 +252,4 @@ Redo för nästa utmaning? Prova att byta ut standard‑Aspose‑modellen mot en
 
 Har du frågor eller ett smart tips att dela? Lägg en kommentar, dela dina erfarenheter, och låt oss hålla OCR‑gemenskapen igång. Lycka till med kodandet! 
 
-![Diagram som visar hur man frigör OCR‑resurser efter bearbetning](image.png)
+

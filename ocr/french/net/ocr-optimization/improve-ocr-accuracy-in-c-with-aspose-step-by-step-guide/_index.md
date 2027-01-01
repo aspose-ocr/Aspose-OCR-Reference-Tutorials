@@ -141,7 +141,7 @@ Si le résultat contient des symboles parasites, vérifiez que vous avez bien ac
 
 Si vous préférez un diagramme rapide du flux, consultez l’image ci‑dessous.
 
-![Improve OCR accuracy flow diagram](/images/ocr-accuracy-flow.png "Diagram showing steps to improve OCR accuracy")
+
 
 ## Astuces avancées pour **améliorer la précision OCR**
 

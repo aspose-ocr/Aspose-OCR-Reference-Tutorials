@@ -38,7 +38,7 @@ url: /ar/net/text-recognition/how-to-use-ocr-in-c-extract-hindi-text-from-images
 
 هذا كل شيء—لا خدمات AI إضافية، لا مفاتيح سحابية، فقط مكتبة محلية تقوم بالعمل الشاق.
 
-![اكتشاف النص الهندي من الإيصال](/images/hindi_ocr_example.png "محرك OCR يكتشف النص الهندي في صورة إيصال")
+
 
 *نص بديل للصورة: اكتشاف النص الهندي من الإيصال باستخدام Aspose.OCR في C#.*
 

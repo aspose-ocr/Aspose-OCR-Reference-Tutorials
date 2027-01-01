@@ -255,6 +255,6 @@ Console.WriteLine("📝 Text extracted to .txt file.");
 
 以下のチュートリアルは、本ガイドで示した手法に密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、追加の API 機能を習得したり、独自の実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.OCR を使用した .NET での PDF OCR 方法](/ocr/english/net/text-recognition/recognize-pdf/)
-- [画像を PDF に変換 C# – マルチページ OCR 結果を保存](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [PDF テキストの認識 – Aspose.OCR for Java を使用した OCR 操作](/ocr/english/java/ocr-operations/)
+- [Aspose.OCR を使用した .NET での PDF OCR 方法](/ocr/ja/net/text-recognition/recognize-pdf/)
+- [画像を PDF に変換 C# – マルチページ OCR 結果を保存](/ocr/ja/net/ocr-optimization/save-multipage-result-as-document/)
+- [PDF テキストの認識 – Aspose.OCR for Java を使用した OCR 操作](/ocr/ja/java/ocr-operations/)

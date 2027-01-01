@@ -44,7 +44,7 @@ pip install aocr
 
 Hepsi bu. Ağır çerçeveler yok, harici hizmetler yok, sadece saf Python.
 
-![Yüksek‑güvenilir OCR sonucu – how to extract ocr from a receipt](/images/ocr-high-confidence.png)
+
 
 *Görsel alt metni: how to extract ocr from a receipt using Python OCR*
 

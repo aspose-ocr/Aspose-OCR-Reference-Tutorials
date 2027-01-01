@@ -72,7 +72,7 @@ Aspose ile ilgili önceden bir deneyime ihtiyacınız yok; sadece temel bir Java
 
 Hızlı bir başlangıç istiyorsanız, sadece Aspose web sitesinden JAR’ı indirip sınıf yolunuza ekleyin.
 
-![Diagram showing OCR workflow that recognize text from image and extracts technical content](ocr-workflow.png){alt="görüntüden metin tanıma iş akışı diyagramı"}
+
 
 ## Adım 1: Aspose OCR Motorunu Başlatma
 
@@ -196,6 +196,6 @@ Herhangi bir sorunla karşılaşırsanız yorum bırakın ya da sözlüğünüz�
 
 ## İlgili Öğreticiler
 
-- [görüntüden metin tanıma – Tam Java OCR Öğreticisi](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Java’da Aspose.OCR ile Görüntüden Metin Çıkarma – Alanları Algıla Modu](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Aspose.OCR Kullanarak Dil Seçimiyle Görüntü Metni OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [görüntüden metin tanıma – Tam Java OCR Öğreticisi](/ocr/tr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Java’da Aspose.OCR ile Görüntüden Metin Çıkarma – Alanları Algıla Modu](/ocr/tr/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Aspose.OCR Kullanarak Dil Seçimiyle Görüntü Metni OCR](/ocr/tr/java/ocr-operations/perform-ocr-language-selection/)

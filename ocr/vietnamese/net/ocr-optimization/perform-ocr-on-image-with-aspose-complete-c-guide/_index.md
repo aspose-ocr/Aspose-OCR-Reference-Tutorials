@@ -272,6 +272,6 @@ Nếu hướng dẫn này đã giúp bạn vượt qua các rào cản OCR thư�
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, có giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình. 
 
-- [Trích xuất Văn bản từ Hình ảnh – Tối ưu hoá OCR với Aspose.OCR cho .NET](/ocr/english/net/ocr-optimization/)  
-- [Cách sử dụng AspOCR: Bộ lọc OCR tiền xử lý hình ảnh cho .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)  
-- [Trích xuất văn bản hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/) 
+- [Trích xuất Văn bản từ Hình ảnh – Tối ưu hoá OCR với Aspose.OCR cho .NET](/ocr/vi/net/ocr-optimization/)  
+- [Cách sử dụng AspOCR: Bộ lọc OCR tiền xử lý hình ảnh cho .NET](/ocr/vi/net/ocr-optimization/preprocessing-filters-for-image/)  
+- [Trích xuất văn bản hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/vi/net/ocr-configuration/ocr-operation-with-language-selection/) 

@@ -114,7 +114,7 @@ System.out.println("GPU‑accelerated result:\n" + extractedText);
 
 모든 설정이 올바르게 연결되었다면 텍스트가 즉시 표시됩니다. RTX 2060 기준으로 3000 × 2000 px 이미지가 1초 미만에 처리됩니다.
 
-![GPU Aspose OCR을 사용한 이미지에서 텍스트 인식](/images/gpu-ocr-demo.png "GPU 가속 OCR 데모")
+
 
 *Image alt text:* **recognize text from image** – GPU OCR 수행 후 콘솔 출력 스크린샷.
 

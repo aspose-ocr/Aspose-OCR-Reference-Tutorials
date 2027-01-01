@@ -232,7 +232,7 @@ foreach (string file in Directory.GetFiles(folderPath, "*.jpg"))
 
 문서에 시각적 힌트를 추가하고 싶다면 콘솔 출력 스크린샷을 삽입할 수 있습니다:
 
-![c# OCR tutorial console output showing extracted text](/images/ocr-console.png)
+
 
 ## Common Questions & Edge Cases
 

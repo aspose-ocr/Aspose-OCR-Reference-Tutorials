@@ -49,7 +49,7 @@ Quá trình có thể được rút gọn thành ba bước logic:
 
 Dưới đây chúng tôi sẽ phân tích từng bước, giải thích *tại sao* chúng quan trọng, và hiển thị đoạn mã chính xác bạn cần.
 
-![Sơ đồ minh họa luồng: JPG → OCR engine → searchable PDF](/images/create-searchable-pdf-flow.png "Sơ đồ cho thấy cách tạo PDF có thể tìm kiếm từ JPG bằng OCR")
+
 
 *Alt text: Sơ đồ cho thấy cách tạo PDF có thể tìm kiếm từ JPG bằng OCR.*
 

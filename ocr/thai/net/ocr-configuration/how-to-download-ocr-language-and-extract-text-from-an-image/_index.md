@@ -264,6 +264,6 @@ A: แต่ละอินสแตนซ์ของ `OcrEngine` ไม่ป�
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดที่ทำงานได้เต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโครงการของคุณ
 
-- [วิธีทำ OCR ใน C# – จำแนกข้อความ Cyrillic ด้วย Aspose](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
-- [วิธีดาวน์โหลดทรัพยากร OCR และจำแนกข้อความจากภาพใน C#](/ocr/english/net/text-recognition/how-to-download-ocr-resources-and-recognize-text-from-image/)
-- [วิธีดาวน์โหลดโมเดล Aspose.OCR และดึงข้อความจาก PNG ใน C#](/ocr/english/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)
+- [วิธีทำ OCR ใน C# – จำแนกข้อความ Cyrillic ด้วย Aspose](/ocr/th/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
+- [วิธีดาวน์โหลดทรัพยากร OCR และจำแนกข้อความจากภาพใน C#](/ocr/th/net/text-recognition/how-to-download-ocr-resources-and-recognize-text-from-image/)
+- [วิธีดาวน์โหลดโมเดล Aspose.OCR และดึงข้อความจาก PNG ใน C#](/ocr/th/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)

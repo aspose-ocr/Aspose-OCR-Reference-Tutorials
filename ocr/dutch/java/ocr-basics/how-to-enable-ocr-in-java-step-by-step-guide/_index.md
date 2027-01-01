@@ -72,7 +72,7 @@ In deze tutorial lopen we een praktische oplossing door die niet alleen laat zie
 
 Dat is alles. Geen zware frameworks, geen externe services, alleen plain Java en Aspose.
 
-![voorbeeld van OCR inschakelen](/images/ocr-example.png "Illustratie die laat zien hoe OCR in Java in te schakelen")  
+  
 [voorbeeld van OCR inschakelen](/images/ocr-example.png "Illustratie die laat zien hoe OCR in Java in te schakelen")
 
 ## AsposeOCR‑klasse

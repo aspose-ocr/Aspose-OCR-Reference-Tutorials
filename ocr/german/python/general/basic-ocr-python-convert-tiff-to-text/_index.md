@@ -83,7 +83,7 @@ Date: 2024-07-15
 
 Fallen Ihnen die *Nullen* vor den Buchstaben auf? Das ist ein klassisches OCR‑Artefakt, das wir später bereinigen werden.
 
-![basic ocr python Arbeitsablauf](/images/ocr-workflow.png "basic ocr python Arbeitsablaufdiagramm")
+
 
 ---
 

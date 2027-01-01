@@ -69,7 +69,7 @@ image_path = "YOUR_DIRECTORY/multilingual.png"  # replace with your actual path
 engine.load_image(image_path)
 ```
 
-> ![OCR példa](/images/ocr-example.png "OCR egy többnyelvű képen")
+> 
 
 **Miért fontos ez:**  
 A `load_image` hívás beolvassa a képpont adatokat a memóriába, előkészítve az OCR algoritmus számára. Ha a kép nagy, a motor automatikusan lecsökkentheti a felbontást; ezt később finomhangolhatod a `engine.set_max_resolution(3000)` paranccsal a nagy felbontású beolvasásokhoz.

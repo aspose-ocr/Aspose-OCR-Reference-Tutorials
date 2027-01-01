@@ -26,7 +26,7 @@ url: /ja/net/ocr-optimization/how-to-perform-ocr-in-c-complete-guide-with-pre-pr
 
 良いニュースは？いくつかの賢い前処理ステップ—**preprocess image for OCR**, **remove noise from image**, **auto deskew image**, **boost image contrast**—を追加するだけで、数秒で乱雑な画像を読み取り可能なテキストに変換できます。以下では、まさにそれを実行するC#の実行可能サンプルと、各フィルタの背後にある考え方を示します。
 
-![how to perform OCR example](ocr-example.png "how to perform OCR example")
+
 
 ## 学べること
 

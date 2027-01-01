@@ -230,7 +230,7 @@ Skrip ini siap dimasukkan ke dalam pipeline apa pun, apakah Anda memproses kwita
 
 Ada pertanyaan? Silakan beri komentar di bawah, dan selamat coding!
 
-![Diagram alur tutorial python batch ocr memproses banyak file PNG secara paralel](/images/python-batch-ocr-workflow.png){.center width=600 alt="alur kerja tutorial python batch ocr"}
+
 
 ---
 
@@ -238,6 +238,6 @@ Ada pertanyaan? Silakan beri komentar di bawah, dan selamat coding!
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Tutorial Aspose OCR – Pengenalan Karakter Optik](/ocr/english/)
-- [Cara Batch OCR Gambar dengan List di Aspose.OCR untuk .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Tutorial Aspose OCR – Pengenalan Karakter Optik](/ocr/id/)
+- [Cara Batch OCR Gambar dengan List di Aspose.OCR untuk .NET](/ocr/id/net/ocr-configuration/ocr-operation-with-list/)
+- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/id/net/ocr-configuration/ocr-operation-with-language-selection/)

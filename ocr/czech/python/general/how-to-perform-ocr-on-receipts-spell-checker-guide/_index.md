@@ -69,7 +69,7 @@ V tomto tutoriálu projdeme celým pipeline: načtení obrázku účtenky, spuš
 
 Pokud máte vše připravené, pojďme na to — žádné zbytečnosti, jen fungující řešení, které můžete zkopírovat a vložit.
 
-![příklad diagramu OCR procesu](ocr_flow.png)
+
 
 ## Jak provést OCR na účtenkách – Přehled
 
@@ -238,5 +238,5 @@ Pokud chcete **extrahovat text z účtenky** ve velkém měřítku, zvažte para
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/cs/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/cs/net/ocr-optimization/preprocessing-filters-for-image/)

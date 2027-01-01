@@ -203,6 +203,6 @@ Wat nu? Probeer de geëxtraheerde tekst in een natural‑language‑processing�
 
 Happy coding! Als je ergens vastloopt, laat dan gerust een reactie achter—laten we samen de problemen oplossen. 
 
-![Schermafbeelding van OCR-resultaat in console – herken tekst uit afbeelding](/images/ocr_console_result.png "voorbeeld van tekst uit afbeelding herkennen")
+
 
 ---

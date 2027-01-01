@@ -39,7 +39,7 @@ Jika Anda pernah mengarahkan kamera ponsel ke struk, tanda, atau formulir yang d
 
 Tidak memerlukan alat pihak ketiga yang rumit—hanya pustaka Aspose.OCR dan sedikit pengetahuan C#.
 
-![Contoh cara mengoreksi kemiringan gambar](/images/deskew-demo.png "Cara mengoreksi kemiringan gambar – asli vs diperbaiki")
+
 
 ---
 

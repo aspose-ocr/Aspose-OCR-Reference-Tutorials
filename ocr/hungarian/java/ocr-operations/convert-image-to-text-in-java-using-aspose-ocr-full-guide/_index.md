@@ -221,6 +221,6 @@ Van kérdésed vagy egy nehéz kép, ami nem működik? Hagyj megjegyzést aláb
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan nyerjünk ki szöveget TIFF-ből az Aspose.OCR Java-hoz](/ocr/english/java/ocr-operations/recognize-tiff/)
-- [Kép szöveggé konvertálása Java-ban az Aspose.OCR BufferedImage használatával](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [Hogyan OCR-eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Hogyan nyerjünk ki szöveget TIFF-ből az Aspose.OCR Java-hoz](/ocr/hu/java/ocr-operations/recognize-tiff/)
+- [Kép szöveggé konvertálása Java-ban az Aspose.OCR BufferedImage használatával](/ocr/hu/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Hogyan OCR-eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)

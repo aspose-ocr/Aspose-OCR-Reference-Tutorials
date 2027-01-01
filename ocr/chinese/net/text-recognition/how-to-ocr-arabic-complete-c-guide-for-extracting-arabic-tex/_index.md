@@ -200,7 +200,7 @@ namespace ArabicOcrSample
 
 ---
 
-![显示在控制台中 OCR 阿拉伯语输出的截图](/images/ocr-arabic-output.png "OCR 阿拉伯语示例")
+
 
 *图片替代文字：OCR 阿拉伯语控制台输出示例*
 

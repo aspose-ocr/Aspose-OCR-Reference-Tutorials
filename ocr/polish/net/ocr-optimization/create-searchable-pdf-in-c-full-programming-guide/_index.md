@@ -49,7 +49,7 @@ Po zakończeniu tego przewodnika będziesz w stanie:
 
 Jeśli masz te elementy, zanurzmy się w temat.
 
-![Utwórz przeszukiwalny PDF przy użyciu Aspose OCR](image.png "Create searchable PDF with Aspose OCR")
+
 
 ## Tworzenie przeszukiwalnego PDF – przegląd
 

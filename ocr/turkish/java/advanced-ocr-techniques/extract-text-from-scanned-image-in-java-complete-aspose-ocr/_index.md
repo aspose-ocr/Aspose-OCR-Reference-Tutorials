@@ -77,7 +77,7 @@ Tarama görüntüsünden **metin çıkarmak** gerektiğinde ama “nasıl?” so
 
 Sonunda **tarama görüntüsü dosyalarından metin çıkarabilir** ve üretim hattında *tiff dosyalarından metin tanıma* sırasında iş parçacığı sayısını ayarlamanın neden önemli olduğunu anlayacaksınız.
 
-![extract text from scanned image example](example.png "Screenshot showing extracted text from a scanned TIFF image")
+
 
 ## Önkoşullar
 
@@ -249,6 +249,6 @@ Bu fikirlerle denemeler yapın, ve taranmış evrak yığınını hızlıca aran
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.OCR for Java ile tiff nasıl tanınır](/ocr/english/java/ocr-operations/recognize-tiff/)
-- [Görüntülerden Metin Çıkarma – Aspose.OCR for Java ile OCR Temelleri](/ocr/english/java/ocr-basics/)
-- [Aspose.OCR Detect Areas Mode ile Java'da Görüntüden Metin Çıkarma](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Aspose.OCR for Java ile tiff nasıl tanınır](/ocr/tr/java/ocr-operations/recognize-tiff/)
+- [Görüntülerden Metin Çıkarma – Aspose.OCR for Java ile OCR Temelleri](/ocr/tr/java/ocr-basics/)
+- [Aspose.OCR Detect Areas Mode ile Java'da Görüntüden Metin Çıkarma](/ocr/tr/java/ocr-operations/perform-ocr-detect-areas-mode/)

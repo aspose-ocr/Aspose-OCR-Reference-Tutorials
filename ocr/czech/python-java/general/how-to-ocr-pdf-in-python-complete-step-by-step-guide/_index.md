@@ -184,7 +184,7 @@ Pokud jste zpracovali více‑stránkovou knihu, konzole zobrazí vyčištěný 
 
 Níže je rychlá vizualizace pracovního postupu. Alt text je úmyslně SEO‑přátelský.
 
-![diagram pracovního postupu OCR PDF ukazující inicializaci enginu, nastavení jazyka, možnosti renderování, rozpoznání a extrakci textu](/images/ocr-workflow.png)
+
 
 *Diagram není nutný pro spuštění kódu, ale pomáhá vizuálním typům pochopit, kde se který krok nachází.*
 
@@ -206,6 +206,6 @@ Nebojte se experimentovat, ladit nastavení DPI nebo přejít na jiný OCR backe
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční kódové příklady s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/cs/java/ocr-operations/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/cs/java/ocr-operations/perform-ocr-language-selection/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/cs/net/text-recognition/recognize-pdf/)

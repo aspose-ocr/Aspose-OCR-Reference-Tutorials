@@ -220,7 +220,7 @@ Setiap instance `OcrEngine` bersifat independen, sehingga Anda dapat menjalankan
 
 ## Ringkasan Visual
 
-![cara meningkatkan kontras dalam pra‑pemrosesan OCR](/images/ocr-contrast-pipeline.png "Ilustrasi pipeline pemrosesan gambar yang meningkatkan kontras, menghilangkan noise, dan menyiapkan gambar untuk OCR")
+
 
 *Diagram ini menunjukkan alur dari input mentah → deskew → denoise → peningkatan kontras → binarisasi → OCR.*
 

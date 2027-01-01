@@ -183,4 +183,4 @@ Todos estos se basan en el mismo patrón central que cubrimos: cargar, reconocer
 
 *¿Listo para convertir tus archivos escaneados en PDF buscables? Obtén el código, apúntalo a tus imágenes y deja que Aspose haga el trabajo pesado. ¡Feliz codificación!*
 
-![Ejemplo de PDF buscable](/images/create-searchable-pdf.png "Ilustración de un PDF buscable generado a partir de una imagen")
+

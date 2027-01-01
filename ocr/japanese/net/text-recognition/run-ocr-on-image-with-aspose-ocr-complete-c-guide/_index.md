@@ -103,7 +103,7 @@ Total: $1,234.56
 
 画像の内容に応じて出力は変わりますが、文字化けせずに整形されたテキストブロックが表示されるはずです。
 
-![Diagram showing the OCR pipeline – run OCR on image, preprocess, load, recognize](/images/ocr-pipeline.png "画像のOCRパイプライン図")
+
 
 ### 各ステップが重要な理由
 

@@ -217,6 +217,6 @@ print("📝 OCR Result:", result.text)
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية استخراج نص الصورة من الدفق باستخدام Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [كيفية استخدام Aspose OCR للحصول على نتيجة JSON في التعرف على الصور](/ocr/english/net/text-recognition/get-result-as-json/)
-- [كيفية استخراج النص من صورة عبر URL باستخدام Aspose.OCR للغة Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [كيفية استخراج نص الصورة من الدفق باستخدام Aspose OCR](/ocr/ar/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [كيفية استخدام Aspose OCR للحصول على نتيجة JSON في التعرف على الصور](/ocr/ar/net/text-recognition/get-result-as-json/)
+- [كيفية استخراج النص من صورة عبر URL باستخدام Aspose.OCR للغة Java](/ocr/ar/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

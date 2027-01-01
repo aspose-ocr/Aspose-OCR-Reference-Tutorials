@@ -62,7 +62,7 @@ Kami akan menggunakan Aspose.OCR untuk Java, tetapi konsepnya dapat diterapkan p
 
 Prasyaratnya minimal: Java 8+ terpasang, IDE yang kompatibel dengan Maven (IntelliJ, Eclipse, atau VS Code), dan contoh gambar yang berisi karakter tulisan tangan. Jika Anda belum memiliki salah satunya, cukup unduh JDK dari Oracle dan gambar dari ponsel Anda—tidak masalah.
 
-![Diagram yang menggambarkan alur kerja OCR, menunjukkan cara mendapatkan teks mentah OCR dari sebuah gambar](/images/ocr-workflow.png){: .center alt="cara mendapatkan teks mentah OCR workflow"}
+
 
 ---
 
@@ -275,6 +275,6 @@ Cobalah itu, dan jangan ragu meninggalkan pertanyaan di kolom komentar. Selamat 
 
 ## Tutorial Terkait
 
-- [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Ekstrak Teks dari Gambar Java dengan Aspose.OCR Mode Deteksi Area](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [mengenali gambar teks dengan Aspose OCR – Tutorial Java OCR Lengkap](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/id/java/ocr-operations/perform-ocr-language-selection/)
+- [Ekstrak Teks dari Gambar Java dengan Aspose.OCR Mode Deteksi Area](/ocr/id/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [mengenali gambar teks dengan Aspose OCR – Tutorial Java OCR Lengkap](/ocr/id/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

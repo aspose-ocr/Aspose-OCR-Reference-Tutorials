@@ -62,7 +62,7 @@ Az Aspose.OCR for Java-t fogjuk használni, de a koncepciók bármely OCR SDK-re
 
 Az előfeltételek minimálisak: Java 8+ telepítve, Maven‑kompatibilis IDE (IntelliJ, Eclipse vagy VS Code), valamint egy mintakép, amely kézzel írott karaktereket tartalmaz. Ha valamelyik hiányzik, csak töltse le a JDK-t az Oracle‑tól, és a képet a telefonjáról – semmi gond.
 
-![Diagram illustrating the OCR workflow, showing how to get OCR raw text from an image](/images/ocr-workflow.png){: .center alt="hogyan kapjon OCR nyers szöveget munkafolyamat"}
+
 
 ---
 
@@ -275,6 +275,6 @@ Próbálja ki ezeket, és nyugodtan tegye fel kérdéseit a megjegyzésekben. Bo
 
 ## Kapcsolódó útmutatók
 
-- [Hogyan OCR-eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Szöveg kinyerése képből Java-val az Aspose.OCR Detect Areas móddal](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [szöveg képfelismerés Aspose OCR-rel – Teljes Java OCR útmutató](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Hogyan OCR-eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)
+- [Szöveg kinyerése képből Java-val az Aspose.OCR Detect Areas móddal](/ocr/hu/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [szöveg képfelismerés Aspose OCR-rel – Teljes Java OCR útmutató](/ocr/hu/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

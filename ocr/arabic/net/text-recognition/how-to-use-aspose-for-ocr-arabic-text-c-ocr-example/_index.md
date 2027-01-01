@@ -205,7 +205,7 @@ ocrEngine.Configuration.Language = Language.Korean; // for Korean images
 
 ## دليل بصري
 
-![كيفية استخدام مثال Aspose OCR](/images/aspose-ocr-arabic.png "كيفية استخدام مثال Aspose OCR – لقطة شاشة كود C#")
+
 
 الصورة أعلاه تُظهر ناتج وحدة التحكم بعد تشغيل المثال الكامل. نص الـ alt يتضمن الكلمة المفتاحية الأساسية، لتلبية متطلبات SEO.
 

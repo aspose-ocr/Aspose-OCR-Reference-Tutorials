@@ -79,7 +79,7 @@ Aspose.OCR prend en charge **plus de 50 formats d'image**, peut traiter des **TI
 
 > **Astuce :** Placez le fichier TIFF dans le même répertoire que votre code source ou référencez-le avec un chemin absolu ; le moteur gérera le découpage en interne, vous n'avez donc pas besoin de diviser l'image vous‑même.
 
-![Create OCR Engine Java workflow](ocr-workflow.png){alt="Diagramme du flux de travail du moteur OCR Java"}  
+  
 [Flux de travail du moteur OCR Java](ocr-workflow.png)
 
 ## Comment extraire du texte d'un TIFF en Java ?

@@ -239,4 +239,4 @@ Testez-le avec différentes photos, jouez avec le rayon du filtre, et observez l
 
 Bon codage, et que votre OCR lise toujours clairement ! 
 
-![exemple de prétraitement OCR d'image](/images/preprocess-image-ocr.png "prétraitement OCR d'image – avant et après le traitement")
+

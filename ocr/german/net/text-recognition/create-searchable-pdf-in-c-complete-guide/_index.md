@@ -256,4 +256,4 @@ Passen Sie gerne die `PdfExportOptions` (Kompression, PDF‑Version usw.) an ode
 
 Haben Sie Fragen zur Skalierung auf tausende Dateien oder zur Integration in eine ASP.NET‑API? Hinterlassen Sie unten einen Kommentar oder melden Sie sich auf GitHub – happy coding!  
 
-![Create searchable PDF example](/images/searchable-pdf.png "Create searchable PDF example")
+

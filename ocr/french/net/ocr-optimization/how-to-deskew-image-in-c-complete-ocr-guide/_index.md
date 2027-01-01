@@ -232,4 +232,4 @@ Bonne programmation, et que vos résultats OCR soient d'une clarté cristalline�
 
 --- 
 
-![exemple de comment redresser une image](/images/deskew-example.png "comment redresser une image")
+

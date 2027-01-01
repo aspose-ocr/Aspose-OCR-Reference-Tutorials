@@ -223,6 +223,6 @@ Co dál? Zkuste předat extrahovaný text do pipeline pro zpracování přirozen
 
 Šťastné programování! Pokud narazíte na nějaké potíže, neváhejte zanechat komentář níže — překonáme je společně.
 
-![Screenshot of OCR result in console – recognize text from image](/images/ocr_console_result.png "recognize text from image example")
+
 
 ---

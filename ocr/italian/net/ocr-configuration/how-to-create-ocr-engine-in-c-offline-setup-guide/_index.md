@@ -47,7 +47,7 @@ Prima di iniziare, assicurati di avere:
 
 Questo è tutto—nessun pacchetto NuGet che contatti Internet a runtime.
 
-![Diagramma che mostra il flusso OCR offline – come creare un motore OCR senza chiamate di rete](offline-ocr-diagram.png)
+
 
 *Testo alternativo immagine: diagramma su come creare un motore OCR offline*
 

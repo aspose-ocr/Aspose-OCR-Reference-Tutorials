@@ -34,7 +34,7 @@ In deze tutorial lopen we een compleet, uitvoerbaar C#‑voorbeeld door dat laat
 
 ---
 
-![voorbeeld van hoe OCR Arabisch](/images/arabic-ocr-sample.png "hoe OCR Arabisch – voorbeeld Arabisch bord")
+
 
 *Afbeeldingsalt‑tekst:* **hoe OCR Arabisch – voorbeeld Arabisch bord**  
 

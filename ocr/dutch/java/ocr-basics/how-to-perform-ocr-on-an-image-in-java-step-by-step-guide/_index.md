@@ -215,6 +215,6 @@ Happy coding, and enjoy turning pictures into searchable text!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe OCR te gebruiken in Java – Tekst extraheren uit afbeelding met spellingscorrectie](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-image-with-spell-co/)
-- [Afbeelding naar tekst converteren in Java met Aspose OCR – Volledige gids](/ocr/english/java/ocr-operations/convert-image-to-text-in-java-using-aspose-ocr-full-guide/)
-- [Hoe GPU in te schakelen voor OCR in Java – Tekst extraheren uit afbeelding](/ocr/english/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
+- [Hoe OCR te gebruiken in Java – Tekst extraheren uit afbeelding met spellingscorrectie](/ocr/nl/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-image-with-spell-co/)
+- [Afbeelding naar tekst converteren in Java met Aspose OCR – Volledige gids](/ocr/nl/java/ocr-operations/convert-image-to-text-in-java-using-aspose-ocr-full-guide/)
+- [Hoe GPU in te schakelen voor OCR in Java – Tekst extraheren uit afbeelding](/ocr/nl/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)

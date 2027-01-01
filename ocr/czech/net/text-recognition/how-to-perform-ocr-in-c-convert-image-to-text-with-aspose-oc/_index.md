@@ -223,10 +223,10 @@ Co dál? Zkuste předat engine PDF (převodem každé stránky na obrázek), exp
 
 Neváhejte zanechat komentář, pokud narazíte na problém nebo objevíte chytrý trik — šťastné programování!
 
-![How to perform OCR example](/images/ocr-example.png "How to perform OCR in C# – visual overview")
+
 
 ## Related Tutorials
 
-- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Převést obrázek na text – provést OCR na obrázku z URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Jak provést OCR na obrázku – provést OCR na obrázku v OCR rozpoznávání obrázků](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/cs/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Převést obrázek na text – provést OCR na obrázku z URL](/ocr/cs/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Jak provést OCR na obrázku – provést OCR na obrázku v OCR rozpoznávání obrázků](/ocr/cs/net/image-and-drawing-recognition/perform-ocr-on-image/)

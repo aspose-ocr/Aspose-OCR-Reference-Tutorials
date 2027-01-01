@@ -154,7 +154,7 @@ try {
 
 ## 画像イラスト
 
-![Java アプリがライセンスサーバーに連絡して .lic ファイルを取得し、その後ウォーターマークなしで OCR を実行するフロー – remove evaluation watermark の流れ](/images/remove-evaluation-watermark-diagram.png)
+
 
 *Alt text:* *Aspose OCR Java 用のサーバーベースのライセンス取得を示す remove evaluation watermark 図。*
 

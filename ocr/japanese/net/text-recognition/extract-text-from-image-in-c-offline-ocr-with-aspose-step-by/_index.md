@@ -218,7 +218,7 @@ class Program
 
 以下はオフライン OCR パイプラインを要約したシンプルなフローダイアグラムです。  
 
-![Extract text from image flow diagram showing download → configure → load image → recognize → output](/images/ocr-flow.png)
+
 
 *画像代替テキスト:* *画像からテキストを抽出 – オフライン OCR パイプラインの図解。*
 

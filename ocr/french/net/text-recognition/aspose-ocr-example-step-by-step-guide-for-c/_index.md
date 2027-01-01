@@ -248,6 +248,6 @@ Des questions sur le réglage des paramètres de reconnaissance ou l'intégratio
 
 ## Tutoriels associés
 
-- [Comment extraire un tableau d'une image avec Aspose.OCR pour .NET](/ocr/english/net/text-recognition/recognize-table/)
-- [Comment utiliser Aspose OCR pour le résultat JSON en reconnaissance d'image](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Extraire le texte d'une image C# avec sélection de langue en utilisant Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Comment extraire un tableau d'une image avec Aspose.OCR pour .NET](/ocr/fr/net/text-recognition/recognize-table/)
+- [Comment utiliser Aspose OCR pour le résultat JSON en reconnaissance d'image](/ocr/fr/net/text-recognition/get-result-as-json/)
+- [Extraire le texte d'une image C# avec sélection de langue en utilisant Aspose.OCR](/ocr/fr/net/ocr-configuration/ocr-operation-with-language-selection/)

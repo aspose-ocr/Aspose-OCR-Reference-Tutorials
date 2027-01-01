@@ -36,7 +36,7 @@ url: /ja/net/text-recognition/recognize-text-image-with-aspose-ocr-full-c-guide/
 
 良いニュースです。Aspose OCR を使えば、数行のコードで **recognize text image** ができ、すぐに **convert image to ePub** したり、 **image to txt OCR** ファイルを保存したり、さらには **export OCR Excel** スプレッドシートを下流の分析用にエクスポートできます。さっそく動くソリューションに飛び込みましょう。
 
-![recognize text image example](ocr_flow.png "recognize text image example")
+
 
 ## 必要なもの
 
@@ -200,6 +200,6 @@ class ExportDemo
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能をマスターしたり、プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.OCR for .NET を使用した画像からテキストを抽出する方法](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Aspose.OCR を使用した言語選択付き画像テキスト抽出 C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [画像からテキストへ変換 – URL から画像に OCR を実行](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Aspose.OCR for .NET を使用した画像からテキストを抽出する方法](/ocr/ja/net/text-recognition/get-recognition-result/)
+- [Aspose.OCR を使用した言語選択付き画像テキスト抽出 C#](/ocr/ja/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [画像からテキストへ変換 – URL から画像に OCR を実行](/ocr/ja/net/ocr-optimization/perform-ocr-on-image-from-url/)

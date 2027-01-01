@@ -234,6 +234,6 @@ catch (Exception ex)
 
 以下教程涵盖与本指南密切相关的主题，构建在本教程展示的技术之上。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在自己的项目中探索替代实现方案。
 
-- [如何在 C# 中使用 OCR – 从图像文件中提取文本](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-files/)
-- [使用 Aspose OCR 将图像转换为文本（C#） – 步骤指南](/ocr/english/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
-- [如何在 C# 中执行 OCR – 提取文本并写入 JSON](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-and-write-json/)
+- [如何在 C# 中使用 OCR – 从图像文件中提取文本](/ocr/zh/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-files/)
+- [使用 Aspose OCR 将图像转换为文本（C#） – 步骤指南](/ocr/zh/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
+- [如何在 C# 中执行 OCR – 提取文本并写入 JSON](/ocr/zh/net/text-recognition/how-to-perform-ocr-in-c-extract-text-and-write-json/)

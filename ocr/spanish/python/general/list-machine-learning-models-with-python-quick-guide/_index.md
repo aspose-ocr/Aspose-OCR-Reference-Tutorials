@@ -165,7 +165,7 @@ No es tan legible como la versión de varios pasos, pero demuestra que **listar 
 
 ## Ilustración de imagen
 
-![diagrama de listar modelos de aprendizaje automático mostrando flujo de importación → consulta → salida](image.png "Diagrama del proceso de listado de modelos")
+
 
 *Texto alternativo*: “diagrama de listar modelos de aprendizaje automático que ilustra los pasos de importación, consulta y salida”
 

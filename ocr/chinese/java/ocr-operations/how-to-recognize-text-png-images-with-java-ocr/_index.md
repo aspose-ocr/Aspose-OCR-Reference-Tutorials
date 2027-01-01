@@ -126,7 +126,7 @@ Hello World
 
 该程序完全实现了原始四步代码片段的功能，但增加了错误处理、命令行灵活性以及清晰的注释，解释了 **convert image to text** 流程的每个阶段。
 
-![OCR 流水线识别文本 PNG](/images/ocr-pipeline.png "识别文本 PNG 文件的 OCR 流水线")
+
 
 *替代文字:* *Java OCR 流水线示意图，识别文本 PNG 文件。*
 
@@ -199,6 +199,6 @@ System.out.println(text);
 
 以下教程涵盖与本指南技术紧密相关的主题，构建在已演示的技巧之上。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [了解如何使用 Aspose OCR 在 Java 中识别 PNG 图像中的文本 – 高效提取文本](/ocr/english/java/ocr-operations/how-to-recognize-text-from-png-images-using-aspose-ocr-in-ja/)
-- [Java 批量图像 OCR – 快速从 PNG 文件提取文本](/ocr/english/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-- [从图像提取文本 – 在 Java 中将 PNG 转换为文本](/ocr/english/java/ocr-basics/extract-text-from-image-convert-png-to-text-in-java/)
+- [了解如何使用 Aspose OCR 在 Java 中识别 PNG 图像中的文本 – 高效提取文本](/ocr/zh/java/ocr-operations/how-to-recognize-text-from-png-images-using-aspose-ocr-in-ja/)
+- [Java 批量图像 OCR – 快速从 PNG 文件提取文本](/ocr/zh/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
+- [从图像提取文本 – 在 Java 中将 PNG 转换为文本](/ocr/zh/java/ocr-basics/extract-text-from-image-convert-png-to-text-in-java/)

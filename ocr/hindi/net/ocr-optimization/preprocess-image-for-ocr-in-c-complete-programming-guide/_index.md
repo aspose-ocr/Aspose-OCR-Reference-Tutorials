@@ -308,7 +308,7 @@ public static string PreprocessAndRecognize(string imagePath, double threshold =
 
 ## विज़ुअल ओवरव्यू (इमेज)
 
-![OCR पाइपलाइन के लिए इमेज प्रीप्रोसेसिंग दिखाता डायग्राम: इनपुट → बाइनरी थ्रेशोल्ड → डिनॉइज़ → OCR इंजन → आउटपुट टेक्स्ट](preprocess-ocr-pipeline.png "OCR पाइपलाइन के लिए इमेज प्रीप्रोसेसिंग")
+
 
 *Alt text:* *OCR पाइपलाइन इमेज प्रीप्रोसेसिंग चित्रण*
 
@@ -333,6 +333,6 @@ A: `OcrImage.FromFile` अधिकांश सामान्य फॉर्�
 
 निम्नलिखित ट्यूटोरियल्स उन संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोचेज़ का अन्वेषण करने में मदद करती हैं।
 
-- [AspOCR का उपयोग कैसे करें: .NET के लिए इमेज OCR फ़िल्टर प्रीप्रोसेस करें](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [OCR इमेज रिकग्निशन में थ्रेशोल्ड वैल्यू कैसे सेट करें](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [Aspose.OCR for .NET का उपयोग करके इमेज से टेक्स्ट कैसे निकालें](/ocr/english/net/text-recognition/get-recognition-result/)
+- [AspOCR का उपयोग कैसे करें: .NET के लिए इमेज OCR फ़िल्टर प्रीप्रोसेस करें](/ocr/hi/net/ocr-optimization/preprocessing-filters-for-image/)
+- [OCR इमेज रिकग्निशन में थ्रेशोल्ड वैल्यू कैसे सेट करें](/ocr/hi/net/ocr-settings/set-threshold-value/)
+- [Aspose.OCR for .NET का उपयोग करके इमेज से टेक्स्ट कैसे निकालें](/ocr/hi/net/text-recognition/get-recognition-result/)

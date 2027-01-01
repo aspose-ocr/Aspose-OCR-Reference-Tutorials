@@ -125,7 +125,7 @@ Thank you for your business!
 
 Si la salida se ve confusa, verifica que la ruta de la imagen sea correcta y que las opciones de preprocesamiento estén habilitadas. Con frecuencia una rotación sutil o mucho ruido es el culpable.
 
-![extract text from scan example](/images/ocr-example.png)
+
 
 *Texto alternativo: captura de pantalla que muestra la extracción de texto de un escaneo usando Aspose OCR en C#*
 

@@ -38,7 +38,7 @@ url: /zh/net/text-recognition/convert-image-to-epub-in-c-step-by-step-guide/
 
 小贴士：两个 Aspose 库在生产环境下都需要许可证，但它们提供 30 天免费试用，非常适合学习。
 
-![将图像转换为 epub 工作流图](image.png "convert image to epub workflow diagram")
+
 
 ## 第一步 – 将图像转换为 ePub：加载并对 JPG 进行 OCR
 

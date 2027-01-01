@@ -77,7 +77,7 @@ W tym samouczku przeprowadzimy Cię przez wszystko, co potrzebne do *konwersji o
 
 > **Wymagania wstępne:** .NET 6.0 lub nowszy, podstawowa znajomość C#, oraz obraz zawierający znaki hindi (np. `hindi-sample.png`). Nie wymagana wcześniejsza znajomość OCR.
 
-![przykładowy zrzut ekranu wyodrębniania tekstu hindi](image.png "Zrzut ekranu pokazujący wyodrębniony tekst hindi w konsoli")
+
 
 ## Zainstaluj Aspose OCR i skonfiguruj projekt
 
@@ -201,6 +201,6 @@ Masz pytania dotyczące przypadków brzegowych lub optymalizacji wydajności? zo
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Wyodrębnianie tekstu z obrazu C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [rozpoznawanie tekstu obrazu przy użyciu Aspose OCR dla wielu języków](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Wyodrębnianie tekstu z obrazu – optymalizacja OCR z Aspose.OCR dla .NET](/ocr/english/net/ocr-optimization/)
+- [Wyodrębnianie tekstu z obrazu C# z wyborem języka przy użyciu Aspose.OCR](/ocr/pl/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [rozpoznawanie tekstu obrazu przy użyciu Aspose OCR dla wielu języków](/ocr/pl/net/ocr-settings/working-with-different-languages/)
+- [Wyodrębnianie tekstu z obrazu – optymalizacja OCR z Aspose.OCR dla .NET](/ocr/pl/net/ocr-optimization/)

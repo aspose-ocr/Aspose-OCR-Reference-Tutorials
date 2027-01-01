@@ -48,7 +48,7 @@ En este tutorial recorreremos un **ejemplo práctico de Aspose OCR Java** que mu
 
 ---
 
-![Diagram showing OCR pipeline – recognize text from image](ocr-pipeline.png)
+
 
 *Texto alternativo: diagrama que ilustra los pasos para reconocer texto de una imagen usando Aspose OCR.*
 

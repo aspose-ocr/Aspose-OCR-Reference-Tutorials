@@ -39,7 +39,7 @@ Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn cách **convert hand
 
 Chỉ vậy thôi. Không có dịch vụ bên ngoài, không có khóa API, chỉ một engine cục bộ có thể **perform OCR on image** dữ liệu.
 
-![ảnh chụp màn hình perform OCR on image hiển thị trình soạn thảo mã với script OCR](example.png)
+
 
 *Alt text: ảnh chụp màn hình perform OCR on image hiển thị trình soạn thảo mã với script OCR.*
 

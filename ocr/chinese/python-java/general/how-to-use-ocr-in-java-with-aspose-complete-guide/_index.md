@@ -259,12 +259,12 @@ Hello World
 
 ---
 
-![在 Java 中使用 OCR 示例](/images/ocr-java-example.png "在 Java 中使用 OCR – Aspose 演示截图")
+
 
 ## 接下来你应该学习什么？
 
 以下教程与本指南所示技术紧密相关，帮助你进一步掌握 API 功能并探索在项目中的其他实现方式，每篇都附有完整可运行的代码示例和逐步说明。
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/zh/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/zh/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/zh/java/advanced-ocr-techniques/)

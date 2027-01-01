@@ -182,4 +182,4 @@ Wszystko to opiera się na tym samym podstawowym schemacie: wczytaj, rozpoznaj, 
 
 *Gotowy, aby zamienić swoje zeskanowane archiwa w przeszukiwalne PDFy? Pobierz kod, wskaż swoje obrazy i pozwól Aspose wykonać ciężką pracę. Szczęśliwego kodowania!*
 
-![Przykład tworzenia przeszukiwalnego PDF](/images/create-searchable-pdf.png "Ilustracja przeszukiwalnego PDF wygenerowanego z obrazu")
+

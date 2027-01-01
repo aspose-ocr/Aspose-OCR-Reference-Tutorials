@@ -243,4 +243,4 @@ Jeśli jesteś gotowy na kolejny krok, spróbuj podać do tego samego potoku pli
 
 Masz pytania o przypadki brzegowe, optymalizację wydajności lub licencjonowanie? Zostaw komentarz lub napisz do społeczności Aspose — powodzenia w kodowaniu!  
 
-![Extract text from PNG example](extract-text-png.png "Extract text from PNG using Aspose OCR")
+

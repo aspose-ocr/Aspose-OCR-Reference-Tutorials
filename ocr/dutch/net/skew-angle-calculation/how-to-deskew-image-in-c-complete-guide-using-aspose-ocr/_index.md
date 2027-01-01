@@ -39,7 +39,7 @@ In deze tutorial lopen we het volledige proces door: van het installeren van de 
 
 Er zijn geen andere externe tools nodig. De bibliotheek behandelt het rechtzetten, OCR en zelfs taalherkenning intern.
 
-![voorbeeld van afbeelding rechtzetten](/images/deskew-example.png "afbeelding rechtzetten met Aspose OCR")
+
 
 ## Stap 1: Het project opzetten en Aspose.OCR installeren
 

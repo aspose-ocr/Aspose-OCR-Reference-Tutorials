@@ -282,6 +282,6 @@ Vietnamese: Hoá đơn: 12345
 
 以下教學涵蓋與本指南緊密相關的主題，建立在此處示範的技巧之上。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在專案中探索替代實作方式。
 
-- [使用 Aspose.OCR 進行語言選擇的 C# 影像文字擷取](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [使用 Aspose OCR 處理多語言影像文字辨識](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [如何使用 Aspose.OCR for .NET 從影像擷取文字](/ocr/english/net/text-recognition/get-recognition-result/)
+- [使用 Aspose.OCR 進行語言選擇的 C# 影像文字擷取](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [使用 Aspose OCR 處理多語言影像文字辨識](/ocr/zh-hant/net/ocr-settings/working-with-different-languages/)
+- [如何使用 Aspose.OCR for .NET 從影像擷取文字](/ocr/zh-hant/net/text-recognition/get-recognition-result/)

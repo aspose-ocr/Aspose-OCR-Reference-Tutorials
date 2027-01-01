@@ -39,7 +39,7 @@ Ebben az útmutatóban pontosan megmutatjuk, **hogyan kell OCR-rel feldolgozni e
 
 Ennyi – nincs extra könyvtár, nincs bonyolult konfiguráció. Készen állsz? Kezdjünk bele.
 
-![Create searchable PDF example](create-searchable-pdf.png "create searchable pdf example")
+
 
 ## 1. lépés – Az OCR motor inicializálása (Kereshető PDF létrehozása)
 

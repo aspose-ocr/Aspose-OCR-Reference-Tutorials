@@ -41,7 +41,7 @@ url: /el/net/text-recognition/how-to-perform-ocr-on-arabic-images-extract-text-i
 
 Αυτό είναι όλο. Χωρίς βαριές SDKs, χωρίς κλειδιά cloud, μόνο μερικές γραμμές C#.
 
-![πώς να εκτελέσετε OCR σε αραβική πινακίδα](/images/arabic_sign.jpg)
+
 
 *Κείμενο alt εικόνας: πώς να εκτελέσετε OCR σε αραβική πινακίδα*
 

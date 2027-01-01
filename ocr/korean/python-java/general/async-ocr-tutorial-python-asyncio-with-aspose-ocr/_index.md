@@ -188,7 +188,7 @@ async def safe_async_ocr(image_path):
 
 ## 시각적 개요
 
-![비동기 OCR 튜토리얼 다이어그램](async-ocr-diagram.png){alt="async_ocr 헬퍼, 이벤트 루프 및 Aspose OCR 엔진을 보여주는 비동기 OCR 튜토리얼 흐름도"}
+
 
 위 다이어그램은 흐름을 시각화합니다: 이벤트 루프 → `async_ocr` → `OcrEngine` → 백그라운드 스레드 → 결과가 루프로 반환됩니다.
 
@@ -226,5 +226,5 @@ async def safe_async_ocr(image_path):
 
 ## 다음에 배워야 할 내용은?
 
-- [Aspose OCR 튜토리얼 – 광학 문자 인식](/ocr/english/)
-- [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR 튜토리얼 – 광학 문자 인식](/ocr/ko/)
+- [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/ko/java/ocr-operations/perform-ocr-language-selection/)

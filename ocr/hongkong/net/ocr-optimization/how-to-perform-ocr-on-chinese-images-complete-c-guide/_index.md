@@ -83,7 +83,7 @@ var ocrEngine = new OcrEngine
 
 > **專業提示：** 若處理低光環境的照片，可在二值化前加入 `ContrastFilter`。雖然範例不需要，但常能避免不少麻煩。
 
-![How to perform OCR pipeline diagram](ocr-pipeline.png "How to perform OCR pipeline diagram")  
+  
 
 > *替代文字：* OCR 流程圖示  
 

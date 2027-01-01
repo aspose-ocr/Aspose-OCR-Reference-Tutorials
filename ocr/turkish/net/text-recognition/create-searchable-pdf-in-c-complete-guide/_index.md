@@ -256,4 +256,4 @@ C#’ta tam bir **create searchable pdf** iş akışını adım adım inceledik.
 
 Binlerce dosyayı ölçeklendirme ya da bir ASP.NET API’sine entegrasyon konularında sorularınız varsa aşağıya yorum bırakın ya da GitHub’da bana ulaşın—mutlu kodlamalar!  
 
-![Aranabilir PDF örneği](/images/searchable-pdf.png "Aranabilir PDF örneği")
+

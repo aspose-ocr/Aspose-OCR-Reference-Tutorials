@@ -159,7 +159,7 @@ Dieser hybride Ansatz stellt sicher, dass Ihre Anwendung nie wegen einer fehlend
 
 ## Bildillustration
 
-![Diagramm, das zeigt, wie die Java‑App den Lizenz‑Server kontaktiert, um die .lic‑Datei abzurufen und dann OCR ohne Wasserzeichen ausführt – Ablauf zum Entfernen des Evaluierungswasserzeichens](/images/remove-evaluation-watermark-diagram.png)
+
 
 *Alt‑Text:* *Diagramm zum Entfernen des Evaluierungswasserzeichens, das die serverbasierte Lizenzbeschaffung für Aspose OCR Java veranschaulicht.*
 

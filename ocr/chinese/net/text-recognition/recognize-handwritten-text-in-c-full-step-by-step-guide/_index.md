@@ -224,12 +224,12 @@ class Program
 
 遇到仍然难以识别的图片？在下方留言，我们一起排查。祝编码愉快！
 
-![识别手写文本示例](/images/recognize-handwritten-text.png "显示 OCR 引擎识别手写文本的截图")
+
 
 ## 接下来您应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，每个资源都提供完整可运行的代码示例和逐步解释，帮助您掌握更多 API 功能并在自己的项目中探索替代实现方案。
 
-- [使用 Aspose.OCR 识别行 – 从图像中提取文本](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-- [使用 Aspose.OCR 的语言选择提取图像文本（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [通过在 OCR 中准备矩形来提取图像文本](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [使用 Aspose.OCR 识别行 – 从图像中提取文本](/ocr/zh/net/image-and-drawing-recognition/recognize-line/)
+- [使用 Aspose.OCR 的语言选择提取图像文本（C#）](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [通过在 OCR 中准备矩形来提取图像文本](/ocr/zh/net/ocr-optimization/prepare-rectangles/)

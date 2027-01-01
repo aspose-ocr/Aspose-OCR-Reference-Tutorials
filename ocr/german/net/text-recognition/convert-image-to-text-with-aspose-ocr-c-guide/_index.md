@@ -196,7 +196,7 @@ Führen Sie das Programm mit `dotnet run` aus und Sie sehen den arabischen Text 
 
 Unten finden Sie einen Platzhalter‑Screenshot, der die Konsolenausgabe illustriert. Der **alt‑Text** enthält das Haupt‑Keyword für SEO‑Konformität.
 
-![Beispiel Bild in Text umwandeln – Konsole zeigt arabisches OCR‑Ergebnis](convert-image-to-text-example.png)
+
 
 ## Fazit
 

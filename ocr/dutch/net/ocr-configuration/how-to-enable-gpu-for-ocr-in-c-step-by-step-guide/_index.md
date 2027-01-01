@@ -195,4 +195,4 @@ Happy coding, en geniet van de extra horsepower die GPU‑versnelling aan je OCR
 
 ---
 
-![hoe gpu in te schakelen illustratie](gpu-ocr-diagram.png "hoe gpu in te schakelen illustratie")
+

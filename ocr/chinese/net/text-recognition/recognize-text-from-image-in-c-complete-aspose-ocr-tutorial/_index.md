@@ -215,6 +215,6 @@ A: 在大多数基准测试中，Aspose OCR 的准确率与或超过 Tesseract�
 
 ---
 
-![recognize text from image](/images/ocr-sample.png "recognize text from image example")
+
 
 ---

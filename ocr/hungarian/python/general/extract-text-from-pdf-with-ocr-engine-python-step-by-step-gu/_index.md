@@ -41,7 +41,7 @@ A tutorial végére egy olyan szkriptet kapsz, amely megbízhatóan **kivonja a 
 
 ---
 
-![Diagram, amely bemutatja az OCR motor PDF feldolgozását és a strukturált szöveg kimenetét.](images/ocr_flow.png "PDF‑ből szöveg kinyerése diagram")
+
 
 *Kép alternatív szövege: PDF‑ből szöveg kinyerése diagram, amely az OCR feldolgozási lépéseket ábrázolja.*
 

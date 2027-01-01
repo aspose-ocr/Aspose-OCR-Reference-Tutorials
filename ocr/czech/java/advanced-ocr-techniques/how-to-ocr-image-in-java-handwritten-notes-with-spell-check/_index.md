@@ -298,7 +298,7 @@ Jste připraveni na další výzvu? Vyzkoušejte experimentovat s vícestránkov
 
 Máte otázky ohledně konkrétního okrajového případu, nebo chcete sdílet, jak jste to integrovali do mobilní aplikace? Zanechte komentář níže—šťastné kódování!  
 
-![jak OCR obrázek příklad](/images/ocr-handwritten-example.png "jak OCR obrázek ručně psaných poznámek")
+
 
 **Poslední aktualizace:** 2026-09-28  
 **Testováno s:** Aspose OCR for Java 24.11  

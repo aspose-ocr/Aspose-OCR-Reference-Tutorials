@@ -37,7 +37,7 @@ Neste guia mostraremos como **reconhecer texto de arquivos jpg**, converter o re
 
 É só isso. Sem dependências pesadas, sem serviços externos e, definitivamente, sem arquivos de configuração misteriosos.
 
-![diagrama do tutorial c# OCR](ocr-diagram.png "diagrama do tutorial c# OCR")
+
 
 ## Etapa 1: Instalar o Pacote OCR
 

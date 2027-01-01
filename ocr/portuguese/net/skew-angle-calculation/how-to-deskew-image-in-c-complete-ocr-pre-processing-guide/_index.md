@@ -241,7 +241,7 @@ Se a saída parecer confusa, verifique se a imagem fonte não está rotacionada 
 
 ## Exemplo de Imagem (Ajuda Visual)
 
-![exemplo de como desinclinar imagem](/images/deskew-example.png)
+
 
 *A imagem mostra um antes/depois de uma digitalização rotacionada 12°, ruidosa, que foi desinclinado e limpo.*
 

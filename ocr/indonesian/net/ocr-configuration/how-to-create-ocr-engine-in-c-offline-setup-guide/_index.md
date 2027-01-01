@@ -48,7 +48,7 @@ Sebelum kita mulai, pastikan Anda memiliki:
 
 Itu saja—tidak ada paket NuGet yang mengakses internet saat runtime.
 
-![Diagram showing offline OCR flow – how to create OCR engine without network calls](offline-ocr-diagram.png)
+
 
 *Teks alt gambar: diagram cara membuat mesin OCR offline*
 

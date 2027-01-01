@@ -41,7 +41,7 @@ url: /ar/python/general/run-ocr-on-image-with-aspose-ai-complete-python-tutorial
 
 في هذا الدليل سنستعرض مثالًا عمليًا لا يقتصر فقط على **تشغيل OCR على صورة** بل يوضح أيضًا كيفية **استخراج نص عادي من صورة** باستخدام محرك OCR من Aspose، ثم تحسين النتيجة بمعالج AI صغير. بنهاية الدليل ستحصل على سكريبت جاهز للتنفيذ، وفهم واضح لكل جزء، وبعض النصائح لتجنب المشكلات الشائعة.
 
-![Run OCR on Image example](/images/run-ocr-on-image.png){: .align-center alt="مخرجات وحدة التحكم لتشغيل OCR على صورة تُظهر النص الأصلي والنص المحسن بالذكاء الاصطناعي"}
+
 
 ## ما ستحتاجه
 
@@ -243,5 +243,5 @@ ai.free_resources()
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [استخراج نص صورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [استخراج نص من صورة – تحسين OCR مع Aspose.OCR لـ .NET](/ocr/english/net/ocr-optimization/)
+- [استخراج نص صورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/ar/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [استخراج نص من صورة – تحسين OCR مع Aspose.OCR لـ .NET](/ocr/ar/net/ocr-optimization/)

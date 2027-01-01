@@ -245,4 +245,4 @@ Bir sonraki adıma hazır mısınız? Farklı bir dil deneyin, özel filtrelerle
 
 Sorularınız mı var, ya da garip bir kenar durumu mu fark ettiniz? Aşağıya bir yorum bırakın; iş akışını ince ayarlamanıza yardımcı olmaktan memnuniyet duyarım. Kodlamanız keyifli olsun ve OCR'ınız her zaman kristal gibi net olsun!
 
-![Diagram showing the OCR preprocessing pipeline – extract text from image after noise reduction, adaptive threshold, and deskew](extract-text-from-image-ocr-pipeline.png)
+

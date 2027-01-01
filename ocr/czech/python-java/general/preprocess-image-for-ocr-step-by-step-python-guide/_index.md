@@ -94,7 +94,7 @@ V tomto průvodci projdeme kompletním, end‑to‑end příkladem, který **ext
 
 Níže je jádro tutoriálu – krok‑za‑krokem rozpis kódu, který budete potřebovat. Každá sekce vysvětluje **co** děláme *a* **proč**, takže můžete pipeline později upravovat bez hádání.
 
-![příklad předzpracování obrázku pro OCR](ocr-preprocess.png){alt="příklad předzpracování obrázku pro OCR"}
+
 
 ### Krok 1 – Inicializace OCR enginu a načtení zdrojového obrázku
 
@@ -244,5 +244,5 @@ Vyzkoušejte to, dolaďte síly filtrů a sledujte, jak rostou vaše míry rozpo
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Jak používat AspOCR: Filtry předzpracování OCR pro .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Extrahovat text z obrázku – Optimalizace OCR s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
+- [Jak používat AspOCR: Filtry předzpracování OCR pro .NET](/ocr/cs/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Extrahovat text z obrázku – Optimalizace OCR s Aspose.OCR pro .NET](/ocr/cs/net/ocr-optimization/)

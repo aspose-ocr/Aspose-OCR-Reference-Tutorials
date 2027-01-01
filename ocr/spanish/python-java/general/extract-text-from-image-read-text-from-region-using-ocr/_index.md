@@ -52,7 +52,7 @@ Si ya tienes todo, genial —¡vamos al grano! Si no, descarga la última versi�
 
 ---
 
-![Ejemplo de extracción de texto de una imagen](extract-text-from-image.png "Extracción de texto de una imagen – demostración de OCR basada en regiones")
+
 
 *La imagen anterior ilustra la región (rectángulo rojo) que apuntaremos para **extraer texto de una imagen**.*
 
@@ -251,5 +251,5 @@ Siéntete libre de experimentar
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Extraer texto de una imagen – Optimización OCR con Aspose.OCR para .NET](/ocr/english/net/ocr-optimization/)
-- [Cómo extraer texto de una imagen preparando rectángulos en OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Extraer texto de una imagen – Optimización OCR con Aspose.OCR para .NET](/ocr/es/net/ocr-optimization/)
+- [Cómo extraer texto de una imagen preparando rectángulos en OCR](/ocr/es/net/ocr-optimization/prepare-rectangles/)

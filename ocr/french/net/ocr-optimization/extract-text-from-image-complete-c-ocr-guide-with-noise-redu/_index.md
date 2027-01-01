@@ -246,4 +246,4 @@ Prêt pour l'étape suivante ? Essayez de changer de langue, expérimentez des
 
 Des questions, ou vous avez repéré un cas limite étrange ? Laissez un commentaire ci‑dessous ; je serai heureux de vous aider à affiner le flux de travail. Bon codage, et que votre OCR soit toujours d'une clarté cristalline !
 
-![Diagramme montrant le pipeline de prétraitement OCR – extraire du texte d'une image après réduction du bruit, seuillage adaptatif et correction d'inclinaison](extract-text-from-image-ocr-pipeline.png)
+

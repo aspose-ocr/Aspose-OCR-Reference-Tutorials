@@ -148,7 +148,7 @@ Page 2: Additional text recognized on the second page.
 
 The console output demonstrates that the pipeline works end‑to‑end for **how to run OCR** on a large scanned document.  
 
-![πώς να εκτελέσετε OCR σε μια σαρωμένη εικόνα TIFF](/images/ocr-java-example.png "Illustration of how to run OCR on a scanned TIFF image")  
+  
 
 [πώς να εκτελέσετε OCR σε μια σαρωμένη εικόνα TIFF](/images/ocr-java-example.png "Illustration of how to run OCR on a scanned TIFF image")  
 

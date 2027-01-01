@@ -194,6 +194,6 @@ Kísérletezz különböző képminőségekkel és nyelvi csomagokkal, hogy fino
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan végezzünk OCR-t C#-ban – Cirill szöveg felismerése Aspose-szal](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
-- [szöveg olvasása png-ből – cirill szöveg kinyerése Aspose OCR-rel](/ocr/english/net/ocr-configuration/read-text-from-png-extract-cyrillic-text-with-aspose-ocr/)
-- [Szöveg kinyerése képből C#-ban – Teljes Aspose OCR példa](/ocr/english/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-example/)
+- [Hogyan végezzünk OCR-t C#-ban – Cirill szöveg felismerése Aspose-szal](/ocr/hu/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
+- [szöveg olvasása png-ből – cirill szöveg kinyerése Aspose OCR-rel](/ocr/hu/net/ocr-configuration/read-text-from-png-extract-cyrillic-text-with-aspose-ocr/)
+- [Szöveg kinyerése képből C#-ban – Teljes Aspose OCR példa](/ocr/hu/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-example/)

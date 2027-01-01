@@ -186,7 +186,7 @@ Ya. `RecognitionResult` berisi `getConfidence()` yang mengembalikan nilai float 
 
 ## Gambaran Visual
 
-![Diagram contoh menjalankan OCR pada gambar](ocr_flow.png "Diagram contoh menjalankan OCR pada gambar")
+
 
 Diagram di atas menggambarkan alur: **menjalankan OCR pada gambar → konfigurasi bahasa → auto detect language OCR (opsional) → mengekstrak teks dari PNG**.
 

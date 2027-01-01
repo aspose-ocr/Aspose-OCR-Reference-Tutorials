@@ -233,4 +233,4 @@ Pruébalo con tus propias capturas, experimenta con diferentes paquetes de idiom
 
 ¡Feliz codificación, y que tus imágenes siempre estén nítidas!
 
-![Cómo usar Aspose OCR ejemplo](/images/aspose-ocr-demo.png "captura de pantalla de cómo usar Aspose OCR mostrando la salida de la consola")
+

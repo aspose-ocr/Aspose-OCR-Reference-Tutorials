@@ -36,7 +36,7 @@ url: /zh-hant/net/text-recognition/how-to-ocr-japanese-with-aspose-ocr-in-c-full
 
 如果以上項目聽起來陌生，別擔心——安裝 NuGet 套件就像右鍵點擊專案 → **Manage NuGet Packages** → 搜尋 **Aspose.OCR** 並點選 **Install** 那麼簡單。
 
-![how to ocr japanese example](/images/ocr-japanese-demo.png "how to ocr japanese demonstration")
+
 
 ## Step 1: Create the OCR Engine – the Core of **how to ocr japanese**
 

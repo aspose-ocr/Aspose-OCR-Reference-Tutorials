@@ -214,7 +214,7 @@ From here you might explore:
 
 Give the steps a try, experiment with the configuration options, and you’ll quickly see how much time you save compared to building an OCR pipeline from scratch. Happy coding!
 
-![Diagram showing OCR workflow to extract text from image](/images/ocr-workflow.png "recognize text from image workflow")
+
 
 ---
 

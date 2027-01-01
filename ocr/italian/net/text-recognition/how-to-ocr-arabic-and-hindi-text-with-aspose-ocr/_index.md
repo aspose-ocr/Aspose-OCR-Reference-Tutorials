@@ -34,7 +34,7 @@ In questo tutorial passeremo in rassegna un esempio completo e funzionante in C#
 
 ---
 
-![how to ocr arabic example](/images/arabic-ocr-sample.png "how to ocr arabic – sample Arabic sign")
+
 
 *Testo alternativo immagine:* **come fare OCR su arabo – esempio di insegna araba**  
 

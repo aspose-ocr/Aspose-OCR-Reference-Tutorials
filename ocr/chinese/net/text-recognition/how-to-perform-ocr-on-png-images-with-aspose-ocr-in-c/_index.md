@@ -304,6 +304,6 @@ namespace OcrDemo
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步说明。
 
-- [如何下载 Aspose.OCR 模型并在 C# 中从 PNG 提取文本](/ocr/english/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)
-- [如何在 C# 中执行 OCR – 使用 Aspose 识别西里尔文](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
-- [如何在 C# 中批量 OCR – 快速提取 PNG 文件文本](/ocr/english/net/ocr-optimization/how-to-batch-ocr-in-c-fast-way-to-extract-text-png-files/)
+- [如何下载 Aspose.OCR 模型并在 C# 中从 PNG 提取文本](/ocr/zh/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)
+- [如何在 C# 中执行 OCR – 使用 Aspose 识别西里尔文](/ocr/zh/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
+- [如何在 C# 中批量 OCR – 快速提取 PNG 文件文本](/ocr/zh/net/ocr-optimization/how-to-batch-ocr-in-c-fast-way-to-extract-text-png-files/)

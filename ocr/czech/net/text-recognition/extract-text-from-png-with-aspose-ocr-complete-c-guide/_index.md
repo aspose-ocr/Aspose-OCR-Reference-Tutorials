@@ -71,7 +71,7 @@ Dobrá zpráva? S Aspose.OCR můžete **provádět OCR na obrázku** během něk
 
 ---  
 
-![Diagram OCR pracovního postupu – extrahování textu z png](/images/ocr-workflow.png "Diagram ukazující, jak je obrázek PNG zpracován a převeden na text pomocí Aspose OCR")
+
 
 *Text alternativy obrázku: “Diagram ukazující proces extrahování textu z PNG pomocí Aspose OCR v C#.”*  
 
@@ -237,6 +237,6 @@ Máte otázky ohledně práce s jinými abecedami, ladění výkonu nebo integra
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.  
 
-- [Extrahování textu z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)  
-- [Jak extrahovat text z obrázku přípravou obdélníků v OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)  
-- [Převést obrázek na text – provést OCR na obrázku z URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Extrahování textu z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/cs/net/ocr-configuration/ocr-operation-with-language-selection/)  
+- [Jak extrahovat text z obrázku přípravou obdélníků v OCR](/ocr/cs/net/ocr-optimization/prepare-rectangles/)  
+- [Převést obrázek na text – provést OCR na obrázku z URL](/ocr/cs/net/ocr-optimization/perform-ocr-on-image-from-url/)

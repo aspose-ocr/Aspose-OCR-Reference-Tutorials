@@ -177,7 +177,7 @@ Console.ReadLine();
 
 ## สรุปภาพรวม
 
-![convert images to text example](/images/convert-images-to-text.png "convert images to text workflow diagram")
+
 
 *แผนภาพด้านบนแสดงกระบวนการจากต้นจนจบ: รูปภาพเข้ามา → OCR แบบแบตช์ → ไฟล์ข้อความธรรมดา*
 

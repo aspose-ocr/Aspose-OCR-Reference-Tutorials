@@ -200,7 +200,7 @@ public class LanguageOcrExample {
 
 다양한 언어로 시도해 보거나, 일괄 처리를 시도하거나, 웹 서비스에 연결해 보세요—어떤 선택을 하든 이제 OCR 관련 Java 프로젝트를 위한 탄탄한 기반을 갖추게 되었습니다.
 
-![이미지에서 텍스트 추출 Java 예제](/images/ocr-sample.png "이미지에서 텍스트 추출 Java")
+
 [이미지에서 텍스트 추출 Java 예제](/images/ocr-sample.png "이미지에서 텍스트 추출 Java")
 
 *즐거운 코딩 되세요! 문제가 발생하면 아래에 댓글을 남겨 주세요.*

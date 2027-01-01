@@ -236,4 +236,4 @@ Ricorda, la chiave per un **OCR con rilevamento automatico della lingua** fluido
 
 Hai uno scenario non coperto qui? Lascia un commento e risolviamo insieme. Buona programmazione!  
 
-![esempio di come eseguire OCR](/images/ocr-demo.png "Screenshot che mostra come eseguire OCR con Aspose OCR in Java")
+

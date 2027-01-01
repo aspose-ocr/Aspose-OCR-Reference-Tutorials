@@ -291,6 +291,6 @@ if __name__ == "__main__":
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose OCR と AI ポストプロセッサで OCR 精度を向上させる](/ocr/english/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/)
-- [Aspose OCR と AI で OCR を改善する方法 – ステップバイステップガイド](/ocr/english/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide/)
-- [Aspose OCR で OCR 精度を向上させる – 完全 Python ガイド](/ocr/english/python-java/general/improve-ocr-accuracy-with-aspose-ocr-complete-python-guide/)
+- [Aspose OCR と AI ポストプロセッサで OCR 精度を向上させる](/ocr/ja/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/)
+- [Aspose OCR と AI で OCR を改善する方法 – ステップバイステップガイド](/ocr/ja/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide/)
+- [Aspose OCR で OCR 精度を向上させる – 完全 Python ガイド](/ocr/ja/python-java/general/improve-ocr-accuracy-with-aspose-ocr-complete-python-guide/)

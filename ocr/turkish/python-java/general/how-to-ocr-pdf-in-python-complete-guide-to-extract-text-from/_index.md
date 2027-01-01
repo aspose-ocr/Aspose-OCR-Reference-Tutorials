@@ -262,12 +262,12 @@ Sırada ne var? Çıkarılan string'leri bir arama indeksine, bir dil‑modeli �
 
 Şifreli PDF'lerle nasıl başa çıkılacağı ya da bulut depolama entegrasyonu hakkında sorularınız mı var? Aşağıya yorum bırakın—mutlu kodlamalar! 
 
-![PDF OCR iş akışını gösteren diyagram – how to OCR PDF, akıştan PDF yükleme, sayfaları tanıma ve metin çıkarma](ocr-pdf-workflow.png "how to OCR PDF iş akışı diyagramı")
+
 
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/tr/net/text-recognition/recognize-pdf/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/tr/net/text-recognition/get-recognition-result/)
+- [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/tr/net/ocr-configuration/ocr-operation-with-archive/)

@@ -204,7 +204,7 @@ Elk van deze uitbreidingen bouwt voort op dezelfde kernconcepten die we hebben b
 
 Hieronder een eenvoudige diagram van de gegevensstroom. De alt‑tekst bevat bewust het belangrijkste trefwoord voor toegankelijkheid en SEO.
 
-![Diagram showing image input → Aspose OCR engine → DOCX output (create docx from image)](ocr-flow.png "OCR flow – create docx from image")
+
 
 ---
 

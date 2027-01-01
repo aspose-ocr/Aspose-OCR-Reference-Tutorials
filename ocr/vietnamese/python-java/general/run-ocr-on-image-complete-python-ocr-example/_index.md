@@ -40,7 +40,7 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn đã có:
 
 Đó là tất cả. Không có phụ thuộc nặng, không có dịch vụ bên ngoài, chỉ thuần Python.
 
-![run OCR on image example showing a scanned invoice](/images/run-ocr-on-image.png)
+
 
 *Alt text: ví dụ chạy OCR trên hình ảnh – hoá đơn đã quét đang được xử lý*
 

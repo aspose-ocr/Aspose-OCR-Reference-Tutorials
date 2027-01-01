@@ -76,7 +76,7 @@ Trong tutorial này, chúng ta sẽ đi qua một chương trình C# hoạt đ�
 
 > **Prerequisites** – Bạn cần .NET 6+ (hoặc .NET Framework 4.7.2+), Visual Studio 2022 (hoặc bất kỳ IDE nào bạn thích), và một giấy phép Aspose.OCR NuGet hợp lệ. Không cần kết nối internet sau khi các gói ngôn ngữ đã được tải xuống một lần.
 
-![ocr chinese simplified example](ocr-chinese-simplified.png "ocr chinese simplified offline demo")
+
 
 ## Bước 1: Cài đặt Aspose.OCR và Tải các Gói Ngôn Ngữ
 
@@ -273,6 +273,6 @@ Có thêm câu hỏi về OCR, gói ngôn ngữ, hoặc tối ưu hiệu năng? 
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh cùng giải thích chi tiết từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách OCR Văn Bản Ảnh Với Ngôn Ngữ Sử Dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Nhận dạng văn bản ảnh với Aspose OCR cho nhiều ngôn ngữ](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Nhận dạng văn bản ảnh với Aspose OCR – Hướng Dẫn Toàn Diện Java](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Cách OCR Văn Bản Ảnh Với Ngôn Ngữ Sử Dụng Aspose.OCR](/ocr/vi/java/ocr-operations/perform-ocr-language-selection/)
+- [Nhận dạng văn bản ảnh với Aspose OCR cho nhiều ngôn ngữ](/ocr/vi/net/ocr-settings/working-with-different-languages/)
+- [Nhận dạng văn bản ảnh với Aspose OCR – Hướng Dẫn Toàn Diện Java](/ocr/vi/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

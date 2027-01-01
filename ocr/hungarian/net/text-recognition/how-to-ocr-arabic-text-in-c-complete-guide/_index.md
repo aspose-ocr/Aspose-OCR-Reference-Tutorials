@@ -69,7 +69,7 @@ Ebben az útmutatóban végigvezetünk egy teljesen működő példán, amely **
 
 Nem szükséges további OCR motor vagy külső eszköz; az Aspose.OCR automatikusan letölti az arab nyelvi adatokat az első futtatáskor.
 
-![Hogyan OCR-eljünk arab példa](/images/how-to-ocr-arabic.png "hogyan OCR-eljünk arab példa")
+
 
 *Kép alternatív szöveg: hogyan OCR-eljünk arab példát, amely a felismert arab szöveg konzol kimenetét mutatja.*
 
@@ -245,6 +245,6 @@ Van még kérdésed a PNG fájlokból történő szövegfelismeréssel, más job
 
 ## Kapcsolódó oktatóanyagok
 
-- [Kép szövegének kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Szöveg képek felismertetése Aspose OCR-rel több nyelvhez](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Hogyan nyerjünk ki szöveget képből téglalapok előkészítésével az OCR-ben](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Kép szövegének kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Szöveg képek felismertetése Aspose OCR-rel több nyelvhez](/ocr/hu/net/ocr-settings/working-with-different-languages/)
+- [Hogyan nyerjünk ki szöveget képből téglalapok előkészítésével az OCR-ben](/ocr/hu/net/ocr-optimization/prepare-rectangles/)

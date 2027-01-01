@@ -139,7 +139,7 @@ A: ใช่, จำเป็นต้องมีลิขสิทธิ์ As
 
 ---
 
-![detect language image example](detect-language-image.png "detect language image example")
+
 [detect language image example](detect-language-image.png "detect language image example")
 
 **อัปเดตล่าสุด:** 2026-12-29  

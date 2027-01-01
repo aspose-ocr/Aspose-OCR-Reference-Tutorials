@@ -48,7 +48,7 @@ Neste tutorial vamos percorrer um **exemplo de OCR em Python** que **converte PD
 
 ---
 
-![Diagrama do fluxo de trabalho de extração de texto de PDF com OCR](extract-pdf-text-ocr.png "Diagrama do processo de extração de texto de PDF com OCR")
+
 
 *Texto alternativo: Diagrama ilustrando o fluxo de trabalho de extração de texto de PDF com OCR em Python.*
 
@@ -210,5 +210,5 @@ Se encontrar dificuldades, verifique se o PDF realmente contém imagens raster (
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Extrair Texto de Imagens – Noções Básicas de OCR com Aspose.OCR para Java](/ocr/english/java/ocr-basics/)
-- [Como Fazer OCR de Texto em Imagem com Idioma Usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Extrair Texto de Imagens – Noções Básicas de OCR com Aspose.OCR para Java](/ocr/pt/java/ocr-basics/)
+- [Como Fazer OCR de Texto em Imagem com Idioma Usando Aspose.OCR](/ocr/pt/java/ocr-operations/perform-ocr-language-selection/)

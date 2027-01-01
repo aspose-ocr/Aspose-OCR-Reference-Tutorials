@@ -256,4 +256,4 @@ Next steps? Try extending the pipeline to **extract key fields** (invoice number
 
 Szczęśliwego kodowania i niech wyniki OCR zawsze będą krystalicznie czyste! 
 
-![jak uruchomić OCR na obrazie faktury](ocr_invoice_example.png "jak uruchomić OCR na fakturze")
+

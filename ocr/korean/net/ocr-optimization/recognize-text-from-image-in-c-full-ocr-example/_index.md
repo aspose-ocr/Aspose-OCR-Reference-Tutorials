@@ -269,6 +269,6 @@ Thank you for your business!  -->  {X=12,Y=112,Width=300,Height=22}
 
 다음 튜토리얼들은 이번 가이드에서 다룬 기술을 확장하고, 추가 API 기능을 마스터하며, 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하고 있습니다.
 
-- [AspOCR 사용 방법: .NET용 이미지 OCR 필터 전처리](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [이미지에서 텍스트 추출 – .NET용 Aspose.OCR OCR 최적화](/ocr/english/net/ocr-optimization/)
-- [Aspose.OCR for .NET을 사용해 이미지에서 텍스트 추출하기](/ocr/english/net/text-recognition/get-recognition-result/)
+- [AspOCR 사용 방법: .NET용 이미지 OCR 필터 전처리](/ocr/ko/net/ocr-optimization/preprocessing-filters-for-image/)
+- [이미지에서 텍스트 추출 – .NET용 Aspose.OCR OCR 최적화](/ocr/ko/net/ocr-optimization/)
+- [Aspose.OCR for .NET을 사용해 이미지에서 텍스트 추출하기](/ocr/ko/net/text-recognition/get-recognition-result/)

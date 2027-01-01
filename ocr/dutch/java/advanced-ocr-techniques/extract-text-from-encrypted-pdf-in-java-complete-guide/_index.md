@@ -60,7 +60,7 @@ In deze tutorial zie je precies hoe je **PDF naar tekst Java** stijl kunt **conv
 
 Als je deze onderdelen al hebt, geweldig—laten we beginnen.
 
-![extract text from encrypted pdf Java example](image.png)  
+  
 *Alt-tekst: voorbeeld van tekst extraheren uit versleutelde pdf Java met codefragment en uitvoer*
 
 ## Stap 1: Pas je Aspose OCR‑licentie toe  
@@ -225,6 +225,6 @@ Als je nieuwsgierig bent naar andere manieren om **PDF naar tekst Java** te **co
 
 ## Wat moet je hierna leren?
 
-- [PDF-tekst herkennen – OCR‑operaties met Aspose.OCR voor Java](/ocr/english/java/ocr-operations/)
-- [Tekst‑afbeeldingen extraheren – OCR‑basisprincipes met Aspose.OCR voor Java](/ocr/english/java/ocr-basics/)
-- [Hoe tekst uit een afbeelding van een URL te extraheren met Aspose.OCR voor Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [PDF-tekst herkennen – OCR‑operaties met Aspose.OCR voor Java](/ocr/nl/java/ocr-operations/)
+- [Tekst‑afbeeldingen extraheren – OCR‑basisprincipes met Aspose.OCR voor Java](/ocr/nl/java/ocr-basics/)
+- [Hoe tekst uit een afbeelding van een URL te extraheren met Aspose.OCR voor Java](/ocr/nl/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

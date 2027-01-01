@@ -253,5 +253,5 @@ Model is ready for inference.
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
 - [Daftar model pembelajaran mesin dengan Python – Panduan Cepat](/ocr/indonesian/python/general/list-machine-learning-models-with-python-quick-guide/)
-- [How to Deskew Image – GPU‑Accelerated OCR Guide](/ocr/english/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/)
-- [How to Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
+- [How to Deskew Image – GPU‑Accelerated OCR Guide](/ocr/ar/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/)
+- [How to Set Threads Count to Improve OCR Accuracy in .NET](/ocr/ar/net/ocr-settings/set-threads-count/)

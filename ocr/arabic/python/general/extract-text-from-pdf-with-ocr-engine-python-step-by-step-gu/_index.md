@@ -40,7 +40,7 @@ url: /ar/python/general/extract-text-from-pdf-with-ocr-engine-python-step-by-ste
 
 ---
 
-![مخطط يوضح محرك OCR وهو يعالج ملف PDF ويخرج نصًا منظمًا.](images/ocr_flow.png "مخطط استخراج النص من pdf")
+
 
 *نص بديل للصورة: مخطط استخراج النص من pdf يوضح خطوات معالجة OCR.*
 

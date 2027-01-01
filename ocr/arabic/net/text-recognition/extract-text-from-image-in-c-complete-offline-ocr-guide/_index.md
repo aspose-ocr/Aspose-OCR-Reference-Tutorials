@@ -120,7 +120,7 @@ This is an English line.
 
 إذا رأيت أحرفًا مشوشة، تحقق مرة أخرى من أن حزمة اللغة السيريليّة موجودة في مجلد الموارد بشكل صحيح وأن الصورة ليست غير واضحة.
 
-![extract text from image example](extract_text_image.png "extract text from image")
+
 
 *نص بديل للصورة: استخراج النص من الصورة – نتيجة OCR تُظهر سطورًا إنجليزية وسيريليّة.*
 

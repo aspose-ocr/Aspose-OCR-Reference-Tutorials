@@ -250,7 +250,7 @@ public class SpellCheckDemo {
 
 例を自由に調整し、独自の辞書を追加し、コメントで体験を共有してください。コーディングを楽しんで！
 
-![手書きノートの修正された OCR 出力を示すスクリーンショット](/images/ocr_handwritten_notes_result.png "手書きノートの OCR 出力（修正済み）")
+
 
 ---
 

@@ -213,7 +213,7 @@ Vanaf hier kunt u verkennen:
 
 Probeer de stappen, experimenteer met de configuratie‑opties, en u zult snel zien hoeveel tijd u bespaart ten opzichte van het zelf bouwen van een OCR‑pipeline. Veel programmeerplezier!
 
-![Diagram dat OCR‑workflow toont om tekst uit afbeelding te extraheren](/images/ocr-workflow.png "tekst herkennen uit afbeelding workflow")
+
 
 ---
 

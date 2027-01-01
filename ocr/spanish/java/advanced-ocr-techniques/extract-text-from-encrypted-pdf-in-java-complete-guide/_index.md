@@ -58,7 +58,7 @@ En este tutorial verás exactamente cómo **convertir PDF a texto en Java**, usa
 
 Si ya tienes estos componentes, genial—¡vamos a sumergirnos!
 
-![extract text from encrypted pdf Java example](image.png)  
+  
 *Alt text: ejemplo de extracción de texto de PDF encriptado en Java que muestra fragmento de código y salida*
 
 ## Paso 1: Aplicar tu licencia Aspose OCR  
@@ -221,6 +221,6 @@ Si tienes curiosidad por otras formas de **convertir PDF a texto en Java**, revi
 
 ## ¿Qué deberías aprender a continuación?
 
-- [Reconocer texto PDF – Operaciones OCR con Aspose.OCR para Java](/ocr/english/java/ocr-operations/)
-- [Extraer texto de imágenes – Conceptos básicos de OCR con Aspose.OCR para Java](/ocr/english/java/ocr-basics/)
-- [Cómo extraer texto de una imagen desde URL usando Aspose.OCR para Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Reconocer texto PDF – Operaciones OCR con Aspose.OCR para Java](/ocr/es/java/ocr-operations/)
+- [Extraer texto de imágenes – Conceptos básicos de OCR con Aspose.OCR para Java](/ocr/es/java/ocr-basics/)
+- [Cómo extraer texto de una imagen desde URL usando Aspose.OCR para Java](/ocr/es/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

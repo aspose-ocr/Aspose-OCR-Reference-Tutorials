@@ -251,4 +251,4 @@ Boldog kódolást, és legyen az OCR eredményed mindig kristálytiszta!
 
 --- 
 
-![hogyan kiegyenlítsd a képet példa](deskew_example.png)
+

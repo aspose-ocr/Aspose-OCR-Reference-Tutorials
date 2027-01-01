@@ -38,7 +38,7 @@ Ever wondered **how to use OCR** to turn a menu photo into clean, searchable HTM
 
 ---
 
-![OCR을 사용하여 이미지를 HTML로 변환하는 과정을 보여주는 다이어그램](/images/ocr-process.png){alt="OCR을 사용하여 이미지를 HTML로 변환하는 과정을 보여주는 다이어그램"}
+
 
 ## 1단계: 프로젝트 설정 및 OCR 라이브러리 추가
 

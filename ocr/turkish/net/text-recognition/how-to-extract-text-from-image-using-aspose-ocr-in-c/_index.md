@@ -216,6 +216,6 @@ Bu öğreticideki adımları izleyerek, **görüntüyü metne dönüştürme** v
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.OCR ile .NET için Görüntüden Metin Çıkarma Nasıl Yapılır](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Aspose.OCR Kullanarak Dil Seçimiyle Görüntü Metni Çıkarma C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose OCR ile Görüntüden Metin Çıkarma – C# Hızlı Başlangıç](/ocr/english/net/text-recognition/extract-text-from-image-with-aspose-ocr-c-quickstart/)
+- [Aspose.OCR ile .NET için Görüntüden Metin Çıkarma Nasıl Yapılır](/ocr/tr/net/text-recognition/get-recognition-result/)
+- [Aspose.OCR Kullanarak Dil Seçimiyle Görüntü Metni Çıkarma C#](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose OCR ile Görüntüden Metin Çıkarma – C# Hızlı Başlangıç](/ocr/tr/net/text-recognition/extract-text-from-image-with-aspose-ocr-c-quickstart/)

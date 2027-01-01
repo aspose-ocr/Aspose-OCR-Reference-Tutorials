@@ -141,7 +141,7 @@ Finally, write the PDF to disk. Choose a path that your application has write pe
 
 When you open `result.pdf` in any PDF viewer, you’ll see the original image and be able to select the recognized Cyrillic text. A quick search for a word that appears in the source image should highlight the corresponding location in the PDF.
 
-![OCR conversion result](/images/ocr-conversion.png){alt="Screenshot showing OCR conversion from image to PDF using Aspose OCR in C#"}
+
 
 ## Full runnable example
 
@@ -227,6 +227,6 @@ Run the program (`dotnet run`) and verify that `result.pdf` appears in `C:\OCR`.
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Perform OCR in C# – Extract Text from Image Using Aspose OCR](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Perform OCR in C# – Extract Text from Image Using Aspose OCR](/ocr/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/net/text-recognition/get-recognition-result/)

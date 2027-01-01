@@ -58,7 +58,7 @@ ocr_engine.recognize_handwritten = True
 
 > **专业提示：** 如果你要处理多语言文档，建议为每种语言实例化一个独立的引擎，或在每次调用前动态切换 `ocr_engine.language`。这样可以避免加载不需要的字符集所带来的开销。
 
-![OCR 引擎配置截图，展示如何设置语言](/images/ocr-set-language.png "在 OCR 引擎上设置语言")
+
 
 *图片替代文字：“在 OCR 引擎配置屏幕上设置语言”。*
 

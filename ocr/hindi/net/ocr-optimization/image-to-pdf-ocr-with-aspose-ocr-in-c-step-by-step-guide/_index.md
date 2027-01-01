@@ -142,7 +142,7 @@ using (var ocrEngine = new Aspose.Ocr.OcrEngine())
 
 जब आप `result.pdf` को किसी भी PDF व्यूअर में खोलेंगे, तो आपको मूल इमेज दिखाई देगी और आप पहचाने गए सिरिलिक टेक्स्ट को चयनित कर पाएँगे। स्रोत इमेज में मौजूद किसी शब्द की त्वरित खोज PDF में संबंधित स्थान को हाइलाइट कर देगी।
 
-![OCR conversion result](/images/ocr-conversion.png){alt="Aspose OCR का उपयोग करके C# में इमेज से PDF में OCR रूपांतरण दिखाता स्क्रीनशॉट"}
+
 
 ## Full runnable example
 
@@ -228,6 +228,6 @@ namespace ImageToPdfOcrDemo
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर करने में मदद करेंगे।
 
-- [Aspose.OCR का उपयोग करके भाषा चयन के साथ इमेज टेक्स्ट निकालें C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [C# में OCR कैसे करें – Aspose OCR का उपयोग करके इमेज से टेक्स्ट निकालें](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
-- [Aspose.OCR for .NET का उपयोग करके इमेज से टेक्स्ट निकालें](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Aspose.OCR का उपयोग करके भाषा चयन के साथ इमेज टेक्स्ट निकालें C#](/ocr/hi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [C# में OCR कैसे करें – Aspose OCR का उपयोग करके इमेज से टेक्स्ट निकालें](/ocr/hi/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
+- [Aspose.OCR for .NET का उपयोग करके इमेज से टेक्स्ट निकालें](/ocr/hi/net/text-recognition/get-recognition-result/)

@@ -236,4 +236,4 @@ To je kompletní recept na převod libovolného podporovaného obrázku — 
 
 Neváhejte experimentovat s různými formáty obrázků, ladit předzpracování nebo propojit tento kód s dalšími Aspose knihovnami. Pokud narazíte na problém, zanechte komentář níže — šťastné kódování!  
 
-![příklad extrakce textu z obrázku](/images/ocr-example.png)
+

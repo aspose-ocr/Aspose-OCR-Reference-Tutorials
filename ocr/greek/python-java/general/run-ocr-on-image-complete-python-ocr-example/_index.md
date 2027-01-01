@@ -40,7 +40,7 @@ url: /el/python-java/general/run-ocr-on-image-complete-python-ocr-example/
 
 Αυτό είναι όλο. Χωρίς βαριές εξαρτήσεις, χωρίς εξωτερικές υπηρεσίες, μόνο καθαρό Python.
 
-![run OCR on image example showing a scanned invoice](/images/run-ocr-on-image.png)
+
 
 *Κείμενο alt: παράδειγμα εκτέλεσης OCR σε εικόνα – σκαναρισμένο τιμολόγιο σε επεξεργασία*
 

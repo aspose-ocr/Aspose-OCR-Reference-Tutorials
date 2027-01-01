@@ -203,7 +203,7 @@ Most bármely kliens POST‑olhat egy PDF‑et, és egy HTML‑string tömböt k
 
 Alább egy ábra a folyamatáról (a fő kulcsszó az alt szövegben van a SEO‑ért):
 
-![ocr többoldalas pdf konvertálási folyamat diagram](/images/ocr-multi-page-pdf-flow.png "ocr többoldalas pdf konvertálási folyamat")
+
 
 *A diagram mutatja: PDF betöltése → HTML kimenet beállítása → Recognize → Oldalankénti HTML mentése.*
 

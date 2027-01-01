@@ -49,7 +49,7 @@ url: /ar/net/text-recognition/how-to-create-searchable-pdf-from-jpg-step-by-step
 
 فيما يلي سنفصل كل خطوة، ونشرح *لماذا* هي مهمة، ونظهر الكود الدقيق الذي تحتاجه.
 
-![مخطط يوضح التدفق: JPG → محرك OCR → PDF قابل للبحث](/images/create-searchable-pdf-flow.png "مخطط يوضح كيفية إنشاء PDF قابل للبحث من JPG باستخدام OCR")
+
 
 *نص بديل: مخطط يوضح كيفية إنشاء PDF قابل للبحث من JPG باستخدام OCR.*
 

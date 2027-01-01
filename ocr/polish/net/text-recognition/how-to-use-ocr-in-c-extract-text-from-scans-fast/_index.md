@@ -54,7 +54,7 @@ Na wysokim poziomie program wykonuje trzy rzeczy:
 
 To wszystko. Kod jest celowo mały, a jednocześnie demonstruje dobre praktyki, takie jak jawny wybór języka, prawidłowe zwalnianie zasobów i obsługa błędów w najczęstszych przypadkach brzegowych.
 
-![Przykład użycia OCR w C#](/images/how-to-use-ocr-csharp.png "Ilustracja użycia OCR w C# do wyodrębniania tekstu ze skanów")
+
 
 ## Krok 1: Inicjalizacja silnika OCR (Jak używać OCR)
 

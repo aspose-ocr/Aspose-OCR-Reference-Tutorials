@@ -223,6 +223,6 @@ Mi a következő lépés? Próbáld meg a kinyert szöveget egy természetes nye
 
 Boldog kódolást! Ha bármilyen problémába ütköztél, nyugodtan hagyj megjegyzést lent — oldjuk meg együtt.
 
-![Screenshot of OCR result in console – recognize text from image](/images/ocr_console_result.png "szöveg felismerése képről példa")
+
 
 ---

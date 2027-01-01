@@ -258,7 +258,7 @@ Futtasd a `dotnet run` paranccsal. Ha minden helyesen van beállítva, a thai ki
 
 ## Vizuális áttekintés
 
-![Diagram illustrating the recognize text from image pipeline: load image → configure OCR engine → run recognition → get extracted text](/images/ocr-pipeline.png)
+
 
 *Alt text:* *szöveg felismerése képről pipeline ábra: kép betöltése → OCR motor konfigurálása → felismerés futtatása → kinyert szöveg lekérése*
 
@@ -285,6 +285,6 @@ Nyugodtan hagyj egy megjegyzést — legyen szó nyelvi csomagról, kép‑e
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd a további API‑funkciókat és alternatív megvalósítási módokat saját projektjeidben.
 
-- [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Kép szövegének kinyerése stream‑ből Aspose OCR‑rel](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Szöveg kinyerése képből – OCR optimalizálás Aspose.OCR‑rel .NET‑hez](/ocr/english/net/ocr-optimization/)
+- [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Kép szövegének kinyerése stream‑ből Aspose OCR‑rel](/ocr/hu/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Szöveg kinyerése képből – OCR optimalizálás Aspose.OCR‑rel .NET‑hez](/ocr/hu/net/ocr-optimization/)

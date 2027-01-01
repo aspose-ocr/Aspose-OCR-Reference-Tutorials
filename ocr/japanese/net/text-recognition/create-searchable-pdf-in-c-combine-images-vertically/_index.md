@@ -118,7 +118,7 @@ class AllInOneDemo
 
 生成されたファイル (`combined_searchable.pdf`) には、各ページ画像の下に選択・検索可能なテキストが埋め込まれています。これが **create searchable PDF** をスキャンソースから作る最終形です。
 
-![検索可能な PDF の例](/images/create-searchable-pdf.png "検索可能な PDF の例")
+
 
 *画像代替テキスト: 検索可能なテキストが埋め込まれた結合 PDF の例。*
 

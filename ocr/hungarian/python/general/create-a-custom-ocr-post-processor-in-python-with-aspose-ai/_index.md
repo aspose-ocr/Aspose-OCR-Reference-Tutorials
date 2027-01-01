@@ -203,4 +203,4 @@ Ezek a kiegészítések ugyanazon az `Aspose OCR AI` alapon épülnek, amelyet m
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy további API‑funkciókat saját projektjeidben is könnyedén alkalmazhasd.
 
-- [OCR Utófeldolgozás – Karakterválasztások lekérése](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
+- [OCR Utófeldolgozás – Karakterválasztások lekérése](/ocr/hu/net/text-recognition/get-choices-for-recognized-characters/)

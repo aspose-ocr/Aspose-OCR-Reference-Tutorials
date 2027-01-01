@@ -199,4 +199,4 @@ TOTAL           $8.30
 
 Happy coding, and may your receipts always be readable!  
 
-![ตัวอย่างการ run OCR บนภาพ](/images/run-ocr-on-image.png "run OCR on image – ตัวอย่าง Java")
+

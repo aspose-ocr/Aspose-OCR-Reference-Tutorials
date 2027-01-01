@@ -258,7 +258,7 @@ Gotowy na kolejny krok? Spróbuj przekazać wynik OCR do potoku przetwarzania j�
 
 ---
 
-![Diagram ilustrujący, jak włączyć GPU w kodzie Aspose OCR Java – jak włączyć GPU](gpu-ocr-diagram.png)
+
 
 [Diagram ilustrujący, jak włączyć GPU w kodzie Aspose OCR Java – jak włączyć GPU](gpu-ocr-diagram.png)
 

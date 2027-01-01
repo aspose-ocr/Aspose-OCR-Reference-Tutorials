@@ -128,7 +128,7 @@ Chạy chương trình sẽ xuất ra một nội dung giống như:
 
 Đó là cụm từ Hindi “Hello World” được trích xuất từ ảnh—chứng minh bạn đã **tải tài nguyên OCR** thành công, cấu hình engine, và **nhận dạng văn bản từ ảnh**.
 
-![Cách tải tài nguyên OCR diagram](images/ocr-download-diagram.png "Cách tải tài nguyên OCR cho xử lý offline")
+
 
 *Văn bản thay thế ảnh: Cách tải tài nguyên OCR cho xử lý offline.*
 

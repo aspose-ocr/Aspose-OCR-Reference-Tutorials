@@ -84,7 +84,7 @@ print(ocr_result.text[:200])  # Show first 200 characters for sanity check
 
 A propriedade `ocr_result.text` contém a string bruta extraída da foto. Nesta fase você provavelmente notará pontuação solta, peculiaridades de quebras de linha ou até algumas palavras com erros ortográficos — exatamente o problema que queremos resolver.
 
-![converter imagem em texto workflow](image.png){alt="diagrama do fluxo de conversão de imagem para texto"}
+
 
 ---
 

@@ -148,7 +148,7 @@ Page 2: Additional text recognized on the second page.
 
 Wyjście konsoli pokazuje, że potok działa od początku do końca dla **jak uruchomić OCR** na dużym zeskanowanym dokumencie.  
 
-![jak uruchomić OCR na zeskanowanym obrazie TIFF](/images/ocr-java-example.png "Ilustracja, jak uruchomić OCR na zeskanowanym obrazie TIFF")  
+  
 [jak uruchomić OCR na zeskanowanym obrazie TIFF](/images/ocr-java-example.png "Ilustracja, jak uruchomić OCR na zeskanowanym obrazie TIFF")  
 
 *Tekst alternatywny obrazu zawiera główne słowo kluczowe, pomagając zarówno silnikom wyszukiwania, jak i asystentom AI zrozumieć kontekst wizualny.*  

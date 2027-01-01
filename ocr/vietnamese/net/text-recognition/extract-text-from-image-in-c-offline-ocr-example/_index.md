@@ -41,7 +41,7 @@ Không cần kinh nghiệm trước với Aspose; chỉ cần SDK .NET 6 (ho�
 
 ---
 
-![Trích xuất văn bản từ hình ảnh bằng Aspose OCR trên ảnh hộ chiếu](/images/ocr-passport.jpg "trích xuất văn bản từ hình ảnh")
+
 
 ## Bước 1: Thiết lập dự án để trích xuất văn bản từ hình ảnh
 

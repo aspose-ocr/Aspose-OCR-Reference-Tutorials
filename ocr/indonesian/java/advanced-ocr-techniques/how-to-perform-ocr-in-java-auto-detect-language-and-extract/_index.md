@@ -237,4 +237,4 @@ Ingat, kunci **auto detect language OCR** yang mulus adalah membiarkan engine me
 
 Punya skenario yang belum tercakup di sini? Tinggalkan komentar, dan mari kita selesaikan bersama. Selamat coding!  
 
-![how to perform OCR example](/images/ocr-demo.png "Screenshot showing how to perform OCR with Aspose OCR in Java")
+

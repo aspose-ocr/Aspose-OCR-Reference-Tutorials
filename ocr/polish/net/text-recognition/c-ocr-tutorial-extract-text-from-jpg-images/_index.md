@@ -38,7 +38,7 @@ W tym przewodniku pokażemy, jak **rozpoznawać tekst z plików jpg**, przekszta
 
 To wszystko. Bez ciężkich zależności, bez zewnętrznych usług i zdecydowanie bez tajemniczych plików konfiguracyjnych.
 
-![diagram tutorialu OCR w C#](ocr-diagram.png "diagram tutorialu OCR w C#")
+
 
 ## Krok 1: Zainstaluj pakiet OCR
 

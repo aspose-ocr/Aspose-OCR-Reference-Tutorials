@@ -63,7 +63,7 @@ I slutet kommer du att förstå **why** varje steg är viktigt, hur du hanterar 
 
 ---
 
-![Aspose OCR GPU bearbetningsdiagram som visar CPU‑fallback](/images/aspose-ocr-gpu-diagram.png){: .align-center alt="aspose ocr gpu"}
+
 
 ## Steg 1: Aktivera GPU‑acceleration (valfritt)
 
@@ -234,6 +234,6 @@ Har du frågor om en specifik dokumenttyp eller behöver hjälp med att integrer
 
 ## Relaterade handledningar
 
-- [Extrahera text från bild – OCR‑optimering med Aspose.OCR för .NET](/ocr/english/net/ocr-optimization/)
-- [Hur man extraherar text från bild genom att förbereda rektanglar i OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Extrahera text från bild – Känn igen rad med Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
+- [Extrahera text från bild – OCR‑optimering med Aspose.OCR för .NET](/ocr/sv/net/ocr-optimization/)
+- [Hur man extraherar text från bild genom att förbereda rektanglar i OCR](/ocr/sv/net/ocr-optimization/prepare-rectangles/)
+- [Extrahera text från bild – Känn igen rad med Aspose.OCR](/ocr/sv/net/image-and-drawing-recognition/recognize-line/)

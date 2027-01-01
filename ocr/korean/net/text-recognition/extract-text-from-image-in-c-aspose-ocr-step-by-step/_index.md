@@ -237,4 +237,4 @@ dotnet run
 
 다양한 이미지 포맷을 실험하고 전처리 설정을 조정하거나 이 코드를 다른 Aspose 라이브러리와 연결해 보세요. 문제가 생기면 아래에 댓글을 남겨 주세요—행복한 코딩 되세요!  
 
-![extract text from image example](/images/ocr-example.png)
+

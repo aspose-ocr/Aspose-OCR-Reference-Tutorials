@@ -37,7 +37,7 @@ Before we dive in, make sure you have:
 
 That’s it. No extra OCR engines, no native binaries, just pure Java and Aspose.
 
-![Aspose OCR Java example screenshot](/images/aspose-ocr-java-example.png "Aspose OCR Java example showing region extraction")
+
 
 ## Aspose OCR Java Example – Initialize the OCR Engine
 

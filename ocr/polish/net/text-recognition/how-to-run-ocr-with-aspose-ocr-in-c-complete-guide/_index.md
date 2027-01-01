@@ -38,7 +38,7 @@ Wyobraź sobie, że tworzysz aplikację do śledzenia wydatków i potrzebujesz w
 
 Nie wymagana jest dodatkowa konfiguracja; biblioteka dostarcza wszystkie niezbędne modele OCR.
 
-![Obraz paragonu do przetwarzania OCR – jak uruchomić OCR](receipt.png)
+
 
 > *Tekst alternatywny: Obraz paragonu do przetwarzania OCR – jak uruchomić OCR*
 

@@ -69,7 +69,7 @@ In this tutorial we’ll walk through a practical solution that not only shows *
 
 That’s it. No heavyweight frameworks, no external services, just plain Java and Aspose.
 
-![如何在 Java 中啟用 OCR 範例](/images/ocr-example.png "說明圖示展示如何在 Java 中啟用 OCR")  
+  
 [如何在 Java 中啟用 OCR 範例](/images/ocr-example.png "說明圖示展示如何在 Java 中啟用 OCR")
 
 ## AsposeOCR 類別

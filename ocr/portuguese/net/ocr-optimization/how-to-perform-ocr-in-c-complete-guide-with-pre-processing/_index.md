@@ -30,7 +30,7 @@ Já se perguntou **como realizar OCR** em uma digitalização borrada e inclinad
 
 A boa notícia? Ao adicionar alguns passos inteligentes de pré‑processamento—**preprocess image for OCR**, **remove noise from image**, **auto deskew image** e **boost image contrast**—você pode transformar uma bagunça em texto legível em segundos. A seguir, você encontrará um exemplo pronto‑para‑executar em C# que faz exatamente isso, além do raciocínio por trás de cada filtro.
 
-![exemplo de como realizar OCR](ocr-example.png "exemplo de como realizar OCR")
+
 
 ## O que Você Vai Aprender
 

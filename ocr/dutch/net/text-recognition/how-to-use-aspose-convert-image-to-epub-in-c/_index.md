@@ -206,4 +206,4 @@ We hebben zojuist behandeld **hoe je Aspose** kunt gebruiken om **afbeelding naa
 
 Klaar voor de volgende uitdaging? Probeer OCR‑taaldetectie toe te voegen, of integreer deze flow in een web‑API zodat gebruikers afbeeldingen kunnen uploaden en direct ePub‑bestanden ontvangen. Veel programmeerplezier, en geniet van het omzetten van stoffige scans naar strakke digitale boeken! 
 
-![hoe Aspose OCR gebruiken om een ePub‑bestand te maken](/images/aspose-ocr-epub.png)
+

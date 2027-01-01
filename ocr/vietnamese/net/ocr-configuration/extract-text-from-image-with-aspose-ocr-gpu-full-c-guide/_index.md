@@ -43,7 +43,7 @@ Chúng ta sẽ đi qua một ví dụ C# hoàn chỉnh, sẵn sàng chạy, gi�
 
 ---
 
-![Sơ đồ mô tả luồng trích xuất văn bản từ hình ảnh bằng engine GPU của Aspose OCR](extract-text-from-image-aspose-ocr-gpu.png "trích xuất văn bản từ hình ảnh bằng Aspose OCR GPU")
+
 
 ## Bước 1: Khởi tạo Engine Aspose OCR cho Xử lý GPU
 

@@ -41,7 +41,7 @@ Przeprowadzimy Cię przez instalację Aspose OCR, konfigurację silnika pod wspa
 
 Jeśli którykolwiek z tych elementów jest Ci nieznany, nie martw się — instalacja pakietu NuGet jest tak prosta, jak kliknięcie prawym przyciskiem myszy na projekt → **Manage NuGet Packages** → wyszukanie **Aspose.OCR** i naciśnięcie **Install**.  
 
-![przykład jak wykonać OCR japońskiego](/images/ocr-japanese-demo.png "demonstracja jak wykonać OCR japońskiego")
+
 
 ## Krok 1: Utwórz silnik OCR – rdzeń **how to ocr japanese**
 

@@ -219,7 +219,7 @@ Dovresti vedere il **testo corretto** stampato, confermando che hai eseguito con
 
 ## Riepilogo Visivo
 
-![Perform OCR on image example](/images/ocr-example.png){alt="esegui OCR su immagine – prima e dopo la correzione ortografica"}
+
 
 Lo screenshot illustra un PNG rumoroso a sinistra e l'output pulito, corretto ortograficamente, a destra.
 

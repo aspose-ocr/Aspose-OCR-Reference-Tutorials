@@ -46,7 +46,7 @@ V tomto tutoriálu projdeme celý proces, od nastavení OCR enginu až po vylad�
 
 Pokud je máte, pojďme na to.
 
-![Vytvoření prohledávatelného PDF s Aspose OCR](image.png "Vytvoření prohledávatelného PDF s Aspose OCR")
+
 
 ## Vytvoření prohledávatelného PDF – Přehled
 

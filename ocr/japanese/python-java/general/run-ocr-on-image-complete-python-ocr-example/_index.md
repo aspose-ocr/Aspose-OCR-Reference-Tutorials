@@ -32,7 +32,7 @@ url: /ja/python-java/general/run-ocr-on-image-complete-python-ocr-example/
 - `ocrengine` パッケージ（または `OcrEngine` クラスを提供する任意のライブラリ）。`pip install ocrengine` でインストールできます。`pytesseract` など別の OCR ライブラリを使用する場合は名前を調整してください。  
 - 処理したい画像ファイル（PNG、JPG など）— 本ガイドでは `invoice.png` を使用します。  
 
-![画像で OCR を実行する例（スキャンされた請求書）](/images/run-ocr-on-image.png)
+
 
 *Alt text: 画像で OCR を実行する例 – スキャンされた請求書が処理中*
 

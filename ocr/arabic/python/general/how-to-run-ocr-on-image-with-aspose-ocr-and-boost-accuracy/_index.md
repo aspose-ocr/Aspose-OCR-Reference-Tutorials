@@ -227,4 +227,4 @@ python process_invoice.py
 
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
-- [كيفية تشغيل OCR على الفواتير – استخراج النص من صورة باستخدام Python](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
+- [كيفية تشغيل OCR على الفواتير – استخراج النص من صورة باستخدام Python](/ocr/ar/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)

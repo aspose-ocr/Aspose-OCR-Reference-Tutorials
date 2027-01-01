@@ -97,7 +97,7 @@ Programı çalıştırdığınızda “Conversion completed.” mesajı basılı
 
 | Önce (taranmış) | Sonra (aranabilir) |
 |------------------|--------------------|
-| ![Create searchable PDF example](image.png) | Aynı görsel düzen, ancak artık arama kutusuna metin yazabilir ve eşleşmeleri anında bulabilirsiniz. |
+|  | Aynı görsel düzen, ancak artık arama kutusuna metin yazabilir ve eşleşmeleri anında bulabilirsiniz. |
 
 *(Yukarıdaki görsel bir yer tutucudur; bu öğreticiyi yayınlarsanız kendi PDF'nizin ekran görüntüsüyle değiştirin.)*
 

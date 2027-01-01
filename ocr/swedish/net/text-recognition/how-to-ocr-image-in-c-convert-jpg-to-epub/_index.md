@@ -175,4 +175,4 @@ Om du är nyfiken på nästa logiska steg, prova att byta ut ePub‑utdata mot e
 
 Har du frågor om ett specifikt bildformat, eller vill du se ett exempel med flersidig ePub? Lämna en kommentar så hjälper jag gärna till. Lycka till med kodandet, och njut av att förvandla bilder till böcker!  
 
-![how to OCR image example](/images/ocr-image-to-epub.png)
+

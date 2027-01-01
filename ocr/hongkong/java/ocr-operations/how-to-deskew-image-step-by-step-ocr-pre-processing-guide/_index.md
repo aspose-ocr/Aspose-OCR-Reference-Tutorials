@@ -117,7 +117,7 @@ Total: $1,234.56
 
 以下是一張傾斜且雜訊的收據小預覽。注意傾斜角度——我們的程式碼會為你校正。
 
-![如何校正圖像傾斜示例](deskew-demo.png "如何校正圖像傾斜")
+
 
 *Alt text: how to deskew image – before and after processing.*
 

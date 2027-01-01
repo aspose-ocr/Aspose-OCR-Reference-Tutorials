@@ -197,6 +197,6 @@ Bu varyasyonları deneyerek iş akışını kendi projelerinize uyarlayın; böy
 
 Aşağıdaki eğitimler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Java'da OCR Kullanımı – Tam Adım Adım Kılavuz](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-complete-step-by-step-guide/)
-- [Java ile Görüntüde OCR Çalıştırma – Tam Aspose OCR Kılavuzu](/ocr/english/java/ocr-operations/run-ocr-on-image-with-java-complete-aspose-ocr-guide/)
-- [Java'da Aspose OCR ile OCR Gerçekleştirme – Adım Adım Kılavuz](/ocr/english/java/ocr-operations/how-to-perform-ocr-with-aspose-ocr-in-java-step-by-step-guid/)
+- [Java'da OCR Kullanımı – Tam Adım Adım Kılavuz](/ocr/tr/java/ocr-operations/how-to-use-ocr-in-java-complete-step-by-step-guide/)
+- [Java ile Görüntüde OCR Çalıştırma – Tam Aspose OCR Kılavuzu](/ocr/tr/java/ocr-operations/run-ocr-on-image-with-java-complete-aspose-ocr-guide/)
+- [Java'da Aspose OCR ile OCR Gerçekleştirme – Adım Adım Kılavuz](/ocr/tr/java/ocr-operations/how-to-perform-ocr-with-aspose-ocr-in-java-step-by-step-guid/)

@@ -210,4 +210,4 @@ Redo för nästa utmaning? Försök utöka pipelinen för att hantera flersidiga
 
 Har du frågor eller en knepig bild som fortfarande inte samarbetar? Lämna en kommentar nedan, så felsöker vi tillsammans. Lycka till med kodandet! 
 
-![exempel på hur man räta upp bild](/images/deskew-example.png "Illustration av hur man räta upp bild med Aspose OCR")
+

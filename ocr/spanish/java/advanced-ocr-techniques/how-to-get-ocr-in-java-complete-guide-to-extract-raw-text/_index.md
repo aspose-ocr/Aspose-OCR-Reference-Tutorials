@@ -64,7 +64,7 @@ Los requisitos previos son mínimos: Java 8+ instalado, un IDE compatible con 
 
 ---
 
-![Diagrama que ilustra el flujo de trabajo OCR, mostrando cómo obtener texto OCR sin procesar a partir de una imagen](/images/ocr-workflow.png){: .center alt="flujo de trabajo para obtener texto OCR sin procesar"}
+
 
 ---
 
@@ -277,6 +277,6 @@ Pruébalas y siéntete libre de dejar tus preguntas en los comentarios. ¡Feliz 
 
 ## Tutoriales relacionados
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/es/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/es/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/es/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

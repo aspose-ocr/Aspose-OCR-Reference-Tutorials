@@ -78,7 +78,7 @@ Vi kommer att skapa ett litet Python‑program som:
 
 Nu när grunden är lagd, låt oss dyka ner i koden.
 
-![exempel på OCR på bild](image.png)
+
 
 ## utför OCR på bild – Steg 1: Initiera OCR‑motorn och ladda bilden
 
@@ -260,5 +260,5 @@ Du bör se de råa och rengjorda utskrifterna skrivas ut i konsolen.
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Konvertera bild till text – Utför OCR på bild från URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/sv/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Konvertera bild till text – Utför OCR på bild från URL](/ocr/sv/net/ocr-optimization/perform-ocr-on-image-from-url/)

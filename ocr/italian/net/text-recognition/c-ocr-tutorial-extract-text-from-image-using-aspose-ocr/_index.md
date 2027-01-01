@@ -230,7 +230,7 @@ foreach (string file in Directory.GetFiles(folderPath, "*.jpg"))
 
 Se desideri un'indicazione visiva nell'articolo, puoi inserire uno screenshot dell'output della console:
 
-![output della console del tutorial OCR c# che mostra il testo estratto](/images/ocr-console.png)
+
 
 ## Domande Frequenti & Casi Limite
 

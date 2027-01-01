@@ -226,4 +226,4 @@ Hãy thử ngay—đổi đường dẫn hình ảnh, chuyển ngôn ngữ sang 
 
 Hãy để lại bình luận nếu bạn gặp khó khăn, hoặc chia sẻ cách bạn đã tùy biến mẫu này cho dự án của mình. Chúc bạn lập trình vui vẻ!  
 
-![ví dụ về cách thực hiện OCR](images/ocr_flow.png "ví dụ về cách thực hiện OCR")
+

@@ -207,7 +207,7 @@ Aspose OCR สามารถรับ PDF โดยตรง; มันจะ
 
 หากคุณชอบแผนภาพสั้น ๆ ให้นึกภาพ flow นี้:
 
-![Create searchable pdf workflow – shows input folder → preprocessing → OCR → searchable PDF output](/images/ocr-workflow.png)
+
 
 *Image alt text:* **Create searchable pdf workflow diagram** – illustrates batch OCR processing, conversion, and deskew steps.
 

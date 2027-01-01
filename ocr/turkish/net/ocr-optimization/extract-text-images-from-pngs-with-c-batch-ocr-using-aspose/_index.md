@@ -182,7 +182,7 @@ Bunu `BatchExample.cs` olarak kaydedin, `dotnet run` komutunu çalıştırın ve
 
 ## Görsel Özet
 
-![metin görüntülerini çıkar örneği](images/ocr-batch.png){alt="metin görüntülerini çıkar örneği"}
+
 
 Diagram akışı gösterir: **PNG dosyaları → ImageStream koleksiyonu → OcrEngine (maksimum paralellik) → OCR sonuçları → Konsol / sonraki depolama**.
 

@@ -257,4 +257,4 @@ A partir de aquí, considera:
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Tutorial de OCR en Python: extraer texto de tablas de imágenes](/ocr/english/python-java/general/python-ocr-tutorial-extract-table-text-from-images/)
+- [Tutorial de OCR en Python: extraer texto de tablas de imágenes](/ocr/es/python-java/general/python-ocr-tutorial-extract-table-text-from-images/)

@@ -50,7 +50,7 @@ url: /ar/net/text-recognition/perform-ocr-on-image-and-convert-to-epub-full-c-gu
 
 إذا كان لديك كل ذلك، احضر فنجانًا من القهوة ولنغص في الموضوع.
 
-![مخطط سير العمل يوضح كيفية إجراء OCR على الصورة، استخراج النص، وإنشاء ملف EPUB](perform-ocr-on-image-workflow.png "سير عمل إجراء OCR على الصورة")
+
 
 ## الخطوة 1: تحميل الصورة للـ OCR
 

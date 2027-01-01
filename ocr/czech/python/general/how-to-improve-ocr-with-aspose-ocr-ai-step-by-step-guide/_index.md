@@ -47,7 +47,7 @@ pip install aspose-ocr-python-net
 
 A to je vše. Pojďme na to.
 
-![how to improve ocr example](/images/ocr-improvement.png "how to improve ocr screenshot showing raw vs corrected text")
+
 
 ## Krok 1 – Vytvořte OCR engine (Základy zlepšování OCR)
 

@@ -177,4 +177,4 @@ Sonraki adımlar? Bir PDF topluluğunu işleyin, farklı dillerle (`OcrLanguage.
 
 **Aspose OCR async** hakkında sorularınız mı var ya da kodu kendi senaryonuza göre uyarlamakta yardıma mı ihtiyacınız var? Aşağıya yorum bırakın, mutlu kodlamalar!
 
-![async OCR tamamlandı ve metin uzunluğunu gösteren konsol çıktısının ekran görüntüsü](/images/async-ocr-output.png "async OCR konsol sonucu")
+

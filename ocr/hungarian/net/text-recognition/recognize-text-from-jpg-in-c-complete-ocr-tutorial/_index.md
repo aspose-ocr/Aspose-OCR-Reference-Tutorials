@@ -47,7 +47,7 @@ dotnet add package Aspose.OCR
 
 Most, hogy az alapok megvannak, merüljünk el a kódban.
 
-![szöveg felismerése jpg példában](/images/recognize-text-from-jpg.png "Képernyőkép, amely a C# konzol kimenetét mutatja egy JPG fájl szövegfelismerése után")
+
 
 ## 1. lépés – Próbaverzió engedélyezése (vagy licenc alkalmazása)
 

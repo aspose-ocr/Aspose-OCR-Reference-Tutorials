@@ -98,7 +98,7 @@ A program futtatása kiírja a „Conversion completed.” üzenetet, és megtal
 
 | Előtte (beolvasott) | Utána (kereshető) |
 |------------------|--------------------|
-| ![Create searchable PDF example](image.png) | Ugyanaz a vizuális elrendezés, de most már beírhatsz szöveget a keresőmezőbe, és azonnal megtalálhatod a találatokat. |
+|  | Ugyanaz a vizuális elrendezés, de most már beírhatsz szöveget a keresőmezőbe, és azonnal megtalálhatod a találatokat. |
 
 *(A fenti kép csak helyőrző; ha közzéteszed ezt az útmutatót, cseréld le a saját PDF-ed képernyőképre.)*
 

@@ -74,7 +74,7 @@ Dalam panduan ini kami akan menelusuri contoh siap‑jalankan yang tidak hanya *
 
 Tanpa layanan eksternal, tanpa keajaiban tersembunyi—hanya kode Python murni yang dapat Anda letakkan ke file `.py` dan jalankan.
 
-![Diagram of recognize text from png workflow](workflow.png){alt="diagram alur kerja mengenali teks dari png"}
+
 
 ## Prasyarat
 
@@ -304,6 +304,6 @@ Kami baru saja menelusuri alur kerja lengkap dan siap produksi untuk **mengenali
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Batch OCR Gambar dengan List di Aspose.OCR untuk .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Ekstrak Teks dari Gambar Menggunakan Operasi OCR pada Folder](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Cara Batch OCR Gambar dengan List di Aspose.OCR untuk .NET](/ocr/id/net/ocr-configuration/ocr-operation-with-list/)
+- [Ekstrak Teks dari Gambar Menggunakan Operasi OCR pada Folder](/ocr/id/net/ocr-configuration/ocr-operation-with-folder/)
+- [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/id/java/ocr-operations/perform-ocr-language-selection/)

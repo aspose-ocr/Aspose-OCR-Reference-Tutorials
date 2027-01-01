@@ -278,7 +278,7 @@ Below is a placeholder screenshot that illustrates the console output.
 
 아래는 콘솔 출력 예시를 보여주는 자리표시자 스크린샷입니다. **
 
-![convert image to text example – console showing Arabic OCR result](convert-image-to-text-example.png)
+
 
 ## Conclusion
 

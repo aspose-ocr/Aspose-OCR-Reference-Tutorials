@@ -98,7 +98,7 @@ Incorporar elimina a necessidade de enviar um arquivo de licença separado, redu
 
 > **Dica profissional:** Abra o *Object Browser* ou execute `Assembly.GetExecutingAssembly().GetManifestResourceNames()` em um aplicativo de console rápido para listar todos os recursos incorporados. Isso ajuda a evitar erros de digitação quando você posteriormente **recupera o fluxo de recurso de manifesto**.  
 > 
-> ![exemplo de como definir a licença aspose em C#](path/to/image.png "exemplo de como definir a licença aspose em C#")
+> 
 
 ## Como carregar a licença incorporada em tempo de execução
 

@@ -314,7 +314,7 @@ Tem dúvidas sobre um caso específico, ou quer compartilhar como integrou isso 
 
 ---
 
-![exemplo de OCR de imagem manuscrita](/images/ocr-handwritten-example.png "como fazer OCR de imagem de notas manuscritas")
+
 
 **Última atualização:** 2026-09-28  
 **Testado com:** Aspose OCR for Java 24.11  

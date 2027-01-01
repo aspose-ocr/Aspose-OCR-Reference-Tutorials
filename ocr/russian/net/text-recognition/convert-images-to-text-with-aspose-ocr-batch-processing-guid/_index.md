@@ -198,6 +198,6 @@ Got questions about scaling, licensing, or handling PDFs? Drop a comment below, 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Как пакетно выполнять OCR изображений со списком в Aspose.OCR для .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Извлечение текста из изображений с помощью OCR операции по папкам](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Извлечение текста из изображений C# с выбором языка с помощью Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Как пакетно выполнять OCR изображений со списком в Aspose.OCR для .NET](/ocr/ru/net/ocr-configuration/ocr-operation-with-list/)
+- [Извлечение текста из изображений с помощью OCR операции по папкам](/ocr/ru/net/ocr-configuration/ocr-operation-with-folder/)
+- [Извлечение текста из изображений C# с выбором языка с помощью Aspose.OCR](/ocr/ru/net/ocr-configuration/ocr-operation-with-language-selection/)

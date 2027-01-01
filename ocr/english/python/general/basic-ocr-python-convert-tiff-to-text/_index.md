@@ -82,7 +82,7 @@ Date: 2024-07-15
 
 Notice the *zeroes* before the letters? That’s a classic OCR artifact we’ll clean up later.
 
-![basic ocr python workflow](/images/ocr-workflow.png "basic ocr python workflow diagram")
+
 
 ---
 

@@ -40,7 +40,7 @@ Wir behandeln, wie man **Bild für OCR lädt**, wie man **OCR‑Engine erstellt*
 
 Wenn Sie das bereits haben, großartig – Sie sind startklar. Wenn nicht, holen Sie sich Python von python.org und führen Sie den Pip‑Befehl aus; das dauert nur eine Minute.
 
-![perform OCR on image example](/images/ocr-example.png)
+
 
 *Alt‑Text: OCR auf Bild ausführen – Beispielausgabe, die extrahierten Text zeigt.*
 

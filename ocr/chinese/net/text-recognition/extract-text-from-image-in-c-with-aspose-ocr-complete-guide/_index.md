@@ -261,6 +261,6 @@ Extract Text from Image
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在自己的项目中进一步掌握 API 功能并探索替代实现方式。每篇资源都提供完整可运行的代码示例和逐步解释。
 
-- [使用 Aspose.OCR 的语言选择提取图像文本（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [使用 Aspose.OCR 进行图像文本 OCR 优化（.NET）](/ocr/english/net/ocr-optimization/)
-- [使用 Aspose OCR 从流中进行图像文本提取](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [使用 Aspose.OCR 的语言选择提取图像文本（C#）](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [使用 Aspose.OCR 进行图像文本 OCR 优化（.NET）](/ocr/zh/net/ocr-optimization/)
+- [使用 Aspose OCR 从流中进行图像文本提取](/ocr/zh/net/image-and-drawing-recognition/recognize-image-from-stream/)

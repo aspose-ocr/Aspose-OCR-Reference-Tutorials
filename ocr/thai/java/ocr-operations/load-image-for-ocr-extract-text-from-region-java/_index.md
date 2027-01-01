@@ -204,7 +204,7 @@ public class RoiOcr {
 
 บันทึกไฟล์ Java, รัน `mvn compile exec:java -Dexec.mainClass=RoiOcr`, แล้วคุณจะเห็นค่าที่ดึงออกมาพิมพ์บนคอนโซล
 
-![แผนภาพแสดงวิธีโหลดภาพสำหรับ OCR และกำหนดพื้นที่](/images/ocr-region-diagram.png "ตัวอย่างการโหลดภาพสำหรับ OCR")
+
 
 *ภาพประกอบด้านบนแสดงสี่เหลี่ยม (120, 340, 560, 80) บนแบบฟอร์มตัวอย่าง*
 
@@ -225,6 +225,6 @@ public class RoiOcr {
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดที่ทำงานได้เต็มรูปแบบพร้อมคำอธิบายแบบขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณเอง
 
-- [ดึงข้อความจากภาพ – พื้นฐาน OCR ด้วย Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [ดึงข้อความจากภาพ Java ด้วย Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [วิธี OCR ข้อความในภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [ดึงข้อความจากภาพ – พื้นฐาน OCR ด้วย Aspose.OCR for Java](/ocr/th/java/ocr-basics/)
+- [ดึงข้อความจากภาพ Java ด้วย Aspose.OCR Detect Areas Mode](/ocr/th/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [วิธี OCR ข้อความในภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/th/java/ocr-operations/perform-ocr-language-selection/)

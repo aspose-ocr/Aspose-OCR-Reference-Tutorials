@@ -236,6 +236,6 @@ Nyní víte **how to perform OCR** v C# s Aspose.OCR, od instalace balíčku po 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak použít OCR v C# – Extrahovat text z obrazových souborů](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-files/)
-- [Převést obrázek na text v C# s Aspose OCR – Průvodce krok za krokem](/ocr/english/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
-- [Jak provést OCR v C# – Extrahovat text a zapisovat JSON](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-and-write-json/)
+- [Jak použít OCR v C# – Extrahovat text z obrazových souborů](/ocr/cs/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-files/)
+- [Převést obrázek na text v C# s Aspose OCR – Průvodce krok za krokem](/ocr/cs/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
+- [Jak provést OCR v C# – Extrahovat text a zapisovat JSON](/ocr/cs/net/text-recognition/how-to-perform-ocr-in-c-extract-text-and-write-json/)

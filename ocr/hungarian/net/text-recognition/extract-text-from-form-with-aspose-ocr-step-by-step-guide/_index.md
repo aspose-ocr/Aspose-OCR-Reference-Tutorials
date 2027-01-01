@@ -62,7 +62,7 @@ Mielőtt a kódba merülnénk, győződjünk meg róla, hogy a környezet késze
 
 Ennyi. A tutorial többi része feltételezi, hogy ez a három lépés megtörtént.
 
-![extract text from form example](form-region.png "extract text from form example")
+
 
 *Image alt text: szöveg kinyerése űrlapról például, amely kiemelt területet mutat egy beolvasott dokumentumon.*
 

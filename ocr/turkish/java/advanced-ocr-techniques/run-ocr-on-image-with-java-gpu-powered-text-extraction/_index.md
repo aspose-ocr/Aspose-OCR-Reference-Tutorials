@@ -200,4 +200,4 @@ Sonraki adımlar? GPU bayrağını kapatarak performans farkını gözlemleyin, 
 
 Kodlamanın tadını çıkarın, ve fişleriniz her zaman okunabilir olsun!  
 
-![run OCR on image example](/images/run-ocr-on-image.png "run OCR on image – Java example")
+

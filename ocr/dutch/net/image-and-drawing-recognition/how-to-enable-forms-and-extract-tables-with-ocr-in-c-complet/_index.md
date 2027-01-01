@@ -204,7 +204,7 @@ Je weet nu **how to enable forms c#**, **how to extract tables c#**, en de exact
 
 Probeer vervolgens de voorbeeldafbeelding te vervangen door een multi‑page factuur‑PDF, experimenteer met `ocrEngine.Config.AutoRotate`, of stuur de geëxtraheerde gegevens naar een database. Deze uitbreidingen zullen je beheersing van **detect tables OCR** en **use OCR C#** in productiescenario's verdiepen.
 
-![how to enable forms with OCR C#](image.png)
+
 [how to enable forms with OCR C#](image.png)
 
 **Laatst bijgewerkt:** 2026-09-03  

@@ -115,7 +115,7 @@ Recognized 12457 characters in 312 ms
 
 請注意，對於多 MB 的 TIFF，處理時間僅在數百毫秒左右——正是使用 **GPU OCR** 時所期待的加速效果。
 
-![執行影像 OCR 範例](/images/perform-ocr-on-image.png "執行影像 OCR 後的主控台輸出截圖")
+
 
 *上圖說明了使用 GPU 加速執行影像 OCR 後的主控台輸出畫面。*
 

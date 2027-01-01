@@ -224,7 +224,7 @@ Om bilden saknas rapporterar skriptet problemet på ett graciöst sätt iställe
 
 ## Visuell översikt
 
-![Load image OCR diagram showing engine creation, error handling, and text extraction](load_image_ocr_diagram.png "Load image OCR workflow")
+
 
 *Alt text: diagram som visar stegen för att skapa OCR‑motor, läsa in bild, hantera fel och extrahera text.*
 

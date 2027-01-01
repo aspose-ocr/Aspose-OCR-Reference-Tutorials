@@ -76,7 +76,7 @@ Dans ce tutoriel, nous passerons en revue un exemple complet, prêt à l'exécut
 
 ---
 
-![Diagramme montrant le flux d'extraction de texte d'une image à l'aide du moteur OCR Java](/images/extract-text-from-image-java.png)
+
 
 *Texte alternatif : Diagramme du processus d'extraction de texte d'une image en Java.*
 
@@ -275,6 +275,6 @@ Nous avons parcouru tout ce dont vous avez besoin pour **extraire du texte d'une
 
 ## Tutoriels associés
 
-- [reconnaître le texte d'image avec Aspose OCR – Tutoriel complet OCR Java](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Comment faire de l'OCR sur le texte d'une image avec la langue en utilisant Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Convertir une image en texte en Java avec Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [reconnaître le texte d'image avec Aspose OCR – Tutoriel complet OCR Java](/ocr/fr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Comment faire de l'OCR sur le texte d'une image avec la langue en utilisant Aspose.OCR](/ocr/fr/java/ocr-operations/perform-ocr-language-selection/)
+- [Convertir une image en texte en Java avec Aspose.OCR BufferedImage](/ocr/fr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

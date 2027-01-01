@@ -34,7 +34,7 @@ In this tutorial we’ll walk through a complete, runnable C# example that shows
 
 ---
 
-![how to ocr arabic örneği](/images/arabic-ocr-sample.png "how to ocr arabic – örnek Arapça işaret")
+
 
 *Görsel alt metni:* **how to ocr arabic – örnek Arapça işaret**  
 

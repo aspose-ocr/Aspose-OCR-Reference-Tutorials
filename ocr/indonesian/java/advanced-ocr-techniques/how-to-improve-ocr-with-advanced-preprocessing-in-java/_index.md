@@ -197,6 +197,6 @@ Kami telah membahas jawaban lengkap untuk **bagaimana cara meningkatkan OCR** di
 
 Ada pertanyaan lebih lanjut tentang trik OCR atau membutuhkan bantuan mengintegrasikan ini ke dalam aplikasi yang lebih besar? Tinggalkan komentar di bawah, dan selamat coding!
 
-![Cara meningkatkan pra‑pemrosesan OCR](/images/ocr-preprocess-example.png "cara meningkatkan ocr")
+
 
 ---

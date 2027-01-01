@@ -39,7 +39,7 @@ No extra native libraries, no cloud keys—just pure Java.
 
 ---
 
-![recognize text from image using Aspose OCR](image.png)
+
 
 *Alt text: recognize text from image using Aspose OCR*
 

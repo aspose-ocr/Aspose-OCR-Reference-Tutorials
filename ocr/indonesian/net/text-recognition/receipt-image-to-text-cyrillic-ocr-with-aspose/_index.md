@@ -113,7 +113,7 @@ OCR completed. Extracted text:
 
 Itulah hasil **gambar kwitansi ke teks** yang Anda cari.
 
-![receipt image to text example](receipt-ocr-example.png "Example of a receipt image being converted to text")
+
 
 *Teks alt gambar: konversi gambar kwitansi ke teks menampilkan karakter Cyrillic yang diekstrak oleh Aspose OCR.*
 

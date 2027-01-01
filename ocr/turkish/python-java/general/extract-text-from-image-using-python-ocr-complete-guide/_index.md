@@ -202,6 +202,6 @@ Herhangi bir tuhaflıkla karşılaşırsanız, “Yaygın Tuzaklar” bölümün
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Resmi Metne Dönüştür – URL'den Görüntü Üzerinde OCR Yap](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Resimden Metin Çıkarma – Aspose.OCR ile .NET için OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
-- [Aspose OCR ile birden fazla dilde metin tanıma](/ocr/english/net/ocr-settings/working-with-different-languages/)
+- [Resmi Metne Dönüştür – URL'den Görüntü Üzerinde OCR Yap](/ocr/tr/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Resimden Metin Çıkarma – Aspose.OCR ile .NET için OCR Optimizasyonu](/ocr/tr/net/ocr-optimization/)
+- [Aspose OCR ile birden fazla dilde metin tanıma](/ocr/tr/net/ocr-settings/working-with-different-languages/)

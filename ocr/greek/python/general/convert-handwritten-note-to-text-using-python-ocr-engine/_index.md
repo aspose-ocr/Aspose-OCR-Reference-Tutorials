@@ -208,7 +208,7 @@ for file, txt in batch_results.items():
 
 Αν θέλετε να δείτε το αποτέλεσμα OCR επικάλυψη πάνω στην αρχική εικόνα, πολλές βιβλιοθήκες παρέχουν τη λειτουργία `draw_boxes`. Παρακάτω υπάρχει μια εικονική ετικέτα εικόνας—αντικαταστήστε το `handwritten_ocr_result.png` με το δικό σας στιγμιότυπο.
 
-![Αποτέλεσμα Handwritten OCR που δείχνει πλαίσια γύρω από τις αναγνωρισμένες λέξεις – μετατροπή χειρόγραφης σημείωσης σε κείμενο](/images/handwritten_ocr_result.png)
+
 
 *Το κείμενο alt περιλαμβάνει τη βασική λέξη-κλειδί για SEO.*
 
@@ -253,6 +253,6 @@ for file, txt in batch_results.items():
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές του παρόντος οδηγού. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/el/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Convert Image to Text – Perform OCR on Image from URL](/ocr/el/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/el/java/ocr-operations/perform-ocr-language-selection/)

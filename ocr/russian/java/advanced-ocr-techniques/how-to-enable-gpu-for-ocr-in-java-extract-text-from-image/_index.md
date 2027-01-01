@@ -258,7 +258,7 @@ A: После создания движка вызовите `ocrEngine.getConfi
 
 ---
 
-![Diagram showing how to enable GPU in Aspose OCR Java code – how to enable gpu](gpu-ocr-diagram.png)
+
 
 [Диаграмма, показывающая, как включить GPU в коде Aspose OCR Java – как включить gpu](gpu-ocr-diagram.png)
 

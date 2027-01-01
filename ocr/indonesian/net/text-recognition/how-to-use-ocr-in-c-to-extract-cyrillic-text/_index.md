@@ -173,6 +173,6 @@ Anda sekarang tahu **cara menggunakan OCR** di C# untuk **mengekstrak teks Cyril
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Menggunakan AspOCR: Filter OCR Praproses Gambar untuk .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Cara Mengekstrak Teks OCR di C# – Panduan Langkah‑per‑Langkah Lengkap](/ocr/english/net/text-recognition/how-to-extract-ocr-text-in-c-complete-step-by-step-guide/)
-- [Cara Menggunakan Aspose OCR untuk Hasil JSON dalam Pengenalan Gambar](/ocr/english/net/text-recognition/get-result-as-json/)
+- [Cara Menggunakan AspOCR: Filter OCR Praproses Gambar untuk .NET](/ocr/id/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Cara Mengekstrak Teks OCR di C# – Panduan Langkah‑per‑Langkah Lengkap](/ocr/id/net/text-recognition/how-to-extract-ocr-text-in-c-complete-step-by-step-guide/)
+- [Cara Menggunakan Aspose OCR untuk Hasil JSON dalam Pengenalan Gambar](/ocr/id/net/text-recognition/get-result-as-json/)

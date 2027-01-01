@@ -256,4 +256,4 @@ ai.free_resources()
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโครงการของคุณ.
 
-- [วิธีรัน OCR บนใบแจ้งหนี้ – ดึงข้อความจากรูปภาพด้วย Python](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
+- [วิธีรัน OCR บนใบแจ้งหนี้ – ดึงข้อความจากรูปภาพด้วย Python](/ocr/th/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)

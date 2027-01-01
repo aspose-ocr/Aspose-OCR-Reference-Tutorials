@@ -199,7 +199,7 @@ Spara detta som `BatchExample.cs`, kör `dotnet run`, och se hur din konsol fyll
 
 ## Visuell sammanfattning
 
-![extract text images example](images/ocr-batch.png){alt="exempel på extrahera textbilder"}
+
 
 Diagrammet visar flödet: **PNG‑filer → ImageStream‑samling → OcrEngine (max parallelism) → OCR‑resultat → Konsol / efterföljande lagring**.
 

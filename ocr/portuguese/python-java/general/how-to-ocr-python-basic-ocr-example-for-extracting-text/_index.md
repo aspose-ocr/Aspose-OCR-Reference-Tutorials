@@ -182,4 +182,4 @@ Sinta‑se à vontade para experimentar — troque o backend OCR, ajuste o pré�
 
 Tem dúvidas sobre casos extremos, pacotes de idioma ou otimização de desempenho? Deixe um comentário abaixo, e feliz codificação! 
 
-![exemplo de como fazer OCR python](/images/ocr-python-example.png "Captura de tela da saída do script como fazer OCR python")
+

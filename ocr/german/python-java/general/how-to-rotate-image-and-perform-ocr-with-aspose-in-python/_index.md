@@ -72,7 +72,7 @@ rotated_image = source_image.rotate_flip(RotateFlipType.ROTATE_90_CLOCKWISE)
 > **Randfall:** Wenn Sie nicht sicher sind, ob das Bild um 90°, 180° oder 270° gedreht werden muss, können Sie `source_image.width` gegen `source_image.height` prüfen oder die EXIF‑Orientierungstags verwenden. Asposes `rotate_flip`‑Methode unterstützt zudem `ROTATE_180` und `ROTATE_270_CLOCKWISE`.
 
 > **Bildvorschau (optional):**  
-> ![Beispiel für Bild drehen](/assets/rotate-demo.png "Bild drehen – Vorher und nachher")
+> 
 
 ---
 

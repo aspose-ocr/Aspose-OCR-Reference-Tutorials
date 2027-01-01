@@ -35,7 +35,7 @@ Možná se ptáte, proč omezovat OCR na obdélník místo skenování celé str
 
 To je vše. Žádné další OCR enginy, žádné nativní binární soubory, jen čistá Java a Aspose.
 
-![Aspose OCR Java příklad screenshot](/images/aspose-ocr-java-example.png "Aspose OCR Java příklad zobrazující extrakci oblasti")
+
 
 ## Aspose OCR Java příklad – Inicializace OCR enginu
 

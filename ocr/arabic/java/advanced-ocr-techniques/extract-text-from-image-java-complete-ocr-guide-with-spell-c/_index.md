@@ -104,7 +104,7 @@ url: /ar/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-
 
 هذا كل شيء. لا أطر إضافية، ولا تبعيات أصلية ثقيلة.
 
-![Extract text from image Java example](extract-text-from-image-java.png "extract text from image java example")
+
 
 See the example image: [Extract text from image Java example](extract-text-from-image-java.png "extract text from image java example")
 

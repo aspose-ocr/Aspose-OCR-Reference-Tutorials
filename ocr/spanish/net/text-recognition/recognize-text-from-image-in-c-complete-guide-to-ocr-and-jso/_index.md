@@ -285,4 +285,4 @@ Acabamos de demostrar cómo **reconocer texto de una imagen** en C# usando Aspos
 
 ¿Tienes más preguntas sobre OCR, Aspose o el manejo de JSON? Deja un comentario abajo, ¡y feliz codificación! 
 
-![Ejemplo de imagen de recibo para reconocer texto de la imagen](receipt.jpg "Ejemplo de imagen de recibo")
+

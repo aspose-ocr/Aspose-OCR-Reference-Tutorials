@@ -195,7 +195,7 @@ Your extracted text appears here, line by line.
 
 ## สรุปภาพรวม
 
-![how to use OCR example](/images/ocr-example.png "how to use OCR in C# with Aspose OCR")
+
 
 *แผนภาพด้านบนแสดงกระบวนการตั้งแต่การโหลดรูปภาพจนถึงการรับข้อความที่จดจำได้*
 

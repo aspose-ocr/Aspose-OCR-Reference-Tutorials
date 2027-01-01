@@ -192,6 +192,6 @@ class OfflineExample
 
 यदि आप अन्य इमेज फ़ॉर्मेट्स से टेक्स्ट निकालने में रुचि रखते हैं, तो वही पैटर्न लागू होता है—बस फ़ाइल पाथ बदलें और वैकल्पिक रूप से प्री‑प्रोसेसिंग विकल्प समायोजित करें। कोडिंग का आनंद लें!
 
-![recognize chinese text example](/images/recognize-chinese-text.png "Screenshot showing recognize chinese text output in console")
+
 
 ---

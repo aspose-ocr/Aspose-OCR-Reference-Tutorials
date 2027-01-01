@@ -149,7 +149,7 @@ curl -X POST http://localhost:5000/ocr/upload \
 
 以下是一張示意截圖，展示成功執行 OCR 後所收到的 JSON 回應。
 
-![How to perform OCR result – screenshot of JSON response showing extracted text](/images/ocr-result.png)
+
 
 *Alt text:* **如何執行 OCR 結果 – 顯示提取文字的 JSON 回應截圖**
 
@@ -226,6 +226,6 @@ public async Task<IActionResult> BatchUpload([FromForm] List<IFormFile> files)
 
 ## 相關教學
 
-- [如何 OCR 圖片 – 在 OCR 圖像辨識中執行 OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [如何使用 Aspose 從串流辨識影像於 OCR 圖像辨識](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [如何設定 OCR 圖像辨識的閾值](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [如何 OCR 圖片 – 在 OCR 圖像辨識中執行 OCR](/ocr/zh-hant/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [如何使用 Aspose 從串流辨識影像於 OCR 圖像辨識](/ocr/zh-hant/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [如何設定 OCR 圖像辨識的閾值](/ocr/zh-hant/net/ocr-settings/set-threshold-value/)

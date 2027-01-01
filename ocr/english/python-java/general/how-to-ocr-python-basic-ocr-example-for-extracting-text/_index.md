@@ -182,4 +182,4 @@ Feel free to experiment—swap out the OCR backend, tweak the preprocessing, or 
 
 Got questions about edge cases, language packs, or performance tuning? Drop a comment below, and happy coding! 
 
-![how to ocr python example](/images/ocr-python-example.png "Screenshot of how to ocr python script output")
+

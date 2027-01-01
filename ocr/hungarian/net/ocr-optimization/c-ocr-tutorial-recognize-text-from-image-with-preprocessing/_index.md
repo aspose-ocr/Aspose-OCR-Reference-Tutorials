@@ -99,7 +99,7 @@ ocrEngine.Filters.Add(new ContrastBoostFilter { Level = 1.5 });
 Ha beágyazol egy képet, győződj meg róla, hogy az alt szöveg tartalmazza az elsődleges kulcsszót:
 
 ```markdown
-![c# ocr tutorial preprocessing example](/images/ocr-preprocess.png)
+
 ```
 
 ## 4. lépés: Szöveg felismerése képről – a döntő pillanat

@@ -257,5 +257,5 @@ With Logging health: True
 以下教學涵蓋與本指南密切相關的主題，並以此為基礎延伸技術。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在自己的專案中探索其他實作方式。
 
 - [使用 Aspose OCR 從圖像提取文字 – 步驟指南](/ocr/swedish/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [如何使用 Aspose.OCR 以語言辨識圖像文字](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [如何使用 Aspose.OCR for Java 進行 PDF 文件的 OCR](/ocr/english/java/ocr-operations/recognize-pdf/)
+- [如何使用 Aspose.OCR 以語言辨識圖像文字](/ocr/zh-hant/java/ocr-operations/perform-ocr-language-selection/)
+- [如何使用 Aspose.OCR for Java 進行 PDF 文件的 OCR](/ocr/zh-hant/java/ocr-operations/recognize-pdf/)

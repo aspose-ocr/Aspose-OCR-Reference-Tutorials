@@ -210,4 +210,4 @@ Bereit für die nächste Herausforderung? Versuchen Sie, die Pipeline zu erweite
 
 Haben Sie Fragen oder ein kniffliges Bild, das sich immer noch nicht verarbeiten lässt? Hinterlassen Sie unten einen Kommentar, und wir lösen das Problem gemeinsam. Viel Spaß beim Coden!
 
-![Beispiel für das Entkippeln eines Bildes](/images/deskew-example.png "Illustration, wie man ein Bild mit Aspose OCR entkippelt")
+

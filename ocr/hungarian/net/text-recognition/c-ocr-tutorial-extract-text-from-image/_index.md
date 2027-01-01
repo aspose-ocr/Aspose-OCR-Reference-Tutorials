@@ -118,7 +118,7 @@ A program futtatásakor valami ilyesmit kell látnod:
 
 Ez a **convert image to text** pillanat, amire vártál.
 
-![c# OCR tutorial – sample output of recognized text](/images/ocr-sample-output.png)
+
 
 *Alt szöveg: c# OCR bemutató, amely a JPEG képről kinyert szöveget mutatja.*
 

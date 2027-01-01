@@ -222,4 +222,4 @@ Ahora dispones de una solución completa y autocontenida de **OCR de imágenes p
 
 ¡Feliz codificación, y que tu extracción de texto sea rápida y precisa! 
 
-![Diagrama que muestra trabajadores OCR paralelos manejando múltiples archivos PNG](/images/batch-ocr-diagram.png){: .center alt="Diagrama de procesamiento OCR de imágenes por lotes"}
+

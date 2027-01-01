@@ -272,6 +272,6 @@ if __name__ == "__main__":
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर करने में मदद करेंगे।
 
-- [Aspose.OCR for .NET में List के साथ OCR इमेजेज को बैच करने का तरीका](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Java में Aspose OCR लाइसेंस सेट करने और सत्यापित करने का तरीका](/ocr/english/java/ocr-basics/set-license/)
-- [Aspose.OCR for .NET का उपयोग करके इमेज से टेक्स्ट निकालने का तरीका](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Aspose.OCR for .NET में List के साथ OCR इमेजेज को बैच करने का तरीका](/ocr/hi/net/ocr-configuration/ocr-operation-with-list/)
+- [Java में Aspose OCR लाइसेंस सेट करने और सत्यापित करने का तरीका](/ocr/hi/java/ocr-basics/set-license/)
+- [Aspose.OCR for .NET का उपयोग करके इमेज से टेक्स्ट निकालने का तरीका](/ocr/hi/net/text-recognition/get-recognition-result/)

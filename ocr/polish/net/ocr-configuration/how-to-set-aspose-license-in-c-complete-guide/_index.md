@@ -97,7 +97,7 @@ Osadzenie eliminuje potrzebę dostarczania osobnego pliku licencji, zmniejsza ry
 
 > **Pro tip:** Otwórz *Object Browser* lub uruchom `Assembly.GetExecutingAssembly().GetManifestResourceNames()` w szybkim programie konsolowym, aby wyświetlić wszystkie osadzone zasoby. To pomaga uniknąć literówek, gdy później **retrieve manifest resource stream**.  
 > 
-> ![przykład ustawiania licencji aspose w C#](path/to/image.png "przykład ustawiania licencji aspose w C#")
+> 
 
 ## Jak załadować osadzoną licencję w czasie wykonywania
 

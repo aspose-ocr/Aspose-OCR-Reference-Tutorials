@@ -274,6 +274,6 @@ We’ve covered everything you need to **how to list models** using Aspose AI, f
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.OCR for .NET에서 리스트로 OCR 이미지 일괄 처리 방법](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Java에서 Aspose OCR 라이선스를 설정하고 확인하는 방법](/ocr/english/java/ocr-basics/set-license/)
-- [Aspose.OCR for .NET에서 이미지에서 텍스트 추출하는 방법](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Aspose.OCR for .NET에서 리스트로 OCR 이미지 일괄 처리 방법](/ocr/ko/net/ocr-configuration/ocr-operation-with-list/)
+- [Java에서 Aspose OCR 라이선스를 설정하고 확인하는 방법](/ocr/ko/java/ocr-basics/set-license/)
+- [Aspose.OCR for .NET에서 이미지에서 텍스트 추출하는 방법](/ocr/ko/net/text-recognition/get-recognition-result/)

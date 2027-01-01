@@ -243,6 +243,6 @@ my-ocr-project/
 
 以下教程涵盖与本指南紧密相关的主题，帮助你在已有技术基础上进一步深入。每篇资源都提供完整可运行的代码示例，并配有逐步解释，帮助你掌握更多 API 功能并探索在项目中的替代实现方式。
 
-- [使用 Aspose OCR 进行图像文本识别 – 完整 Java OCR 教程](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [使用 Aspose.OCR 按语言进行图像文本 OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [使用 Aspose.OCR 检测区域模式从 Java 图像中提取文本](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [使用 Aspose OCR 进行图像文本识别 – 完整 Java OCR 教程](/ocr/zh/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [使用 Aspose.OCR 按语言进行图像文本 OCR](/ocr/zh/java/ocr-operations/perform-ocr-language-selection/)
+- [使用 Aspose.OCR 检测区域模式从 Java 图像中提取文本](/ocr/zh/java/ocr-operations/perform-ocr-detect-areas-mode/)

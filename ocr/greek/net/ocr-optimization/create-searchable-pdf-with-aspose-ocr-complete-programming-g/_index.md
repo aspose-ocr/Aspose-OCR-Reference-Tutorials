@@ -50,7 +50,7 @@ url: /el/net/ocr-optimization/create-searchable-pdf-with-aspose-ocr-complete-pro
 
 ---
 
-![Δείγμα αναζητήσιμου PDF που δημιουργήθηκε από το Aspose OCR – παράδειγμα δημιουργίας αναζητήσιμου PDF](images/searchable-pdf-sample.png "παράδειγμα δημιουργίας αναζητήσιμου PDF")
+
 
 ## Βήμα 1: Δημιουργία Αναζητήσιμου PDF – Ενεργοποίηση GPU & Ορισμός Διαδρομής Πόρων  
 
@@ -197,6 +197,6 @@ Console.WriteLine(ocrEngine.GetResultAsJson());
 
 ## Σχετικά Μαθήματα
 
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [How to extract table from image using Aspose.OCR for .NET](/ocr/english/net/text-recognition/recognize-table/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/el/net/text-recognition/recognize-pdf/)
+- [How to extract table from image using Aspose.OCR for .NET](/ocr/el/net/text-recognition/recognize-table/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/el/java/ocr-operations/perform-ocr-language-selection/)

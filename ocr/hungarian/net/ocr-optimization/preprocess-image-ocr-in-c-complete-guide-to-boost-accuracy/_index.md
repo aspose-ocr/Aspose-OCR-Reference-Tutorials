@@ -176,4 +176,4 @@ Próbáld ki a saját zajos szkennjeiddel – állítsd be a szűrőparaméterek
 
 Kellemes kódolást, és legyen az OCR mindig kristálytiszta!
 
-![preprocess image OCR példa](/images/ocr-preprocess-example.png "Az OCR előfeldolgozási lépéseinek illusztrációja")
+

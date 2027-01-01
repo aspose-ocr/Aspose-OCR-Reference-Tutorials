@@ -97,7 +97,7 @@ Wenn das Bild französische Abschnitte enthält, sehen Sie `FRENCH` als erkannte
 
 ## Bildbeispiel (Alt‑Text für SEO)
 
-![wie man Sprache in gemischtem Sprach‑OCR‑Bild erkennt](mixed_lang_invoice.png)
+
 
 *Der obige Screenshot zeigt eine Beispielrechnung, die sowohl englischen als auch französischen Text enthält und veranschaulicht, wie die OCR‑Engine **Sprache erkennen** und den Inhalt in einem Durchlauf extrahieren kann.*
 

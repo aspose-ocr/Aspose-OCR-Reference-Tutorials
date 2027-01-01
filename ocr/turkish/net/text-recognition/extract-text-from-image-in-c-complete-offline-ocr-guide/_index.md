@@ -122,7 +122,7 @@ This is an English line.
 
 Eğer bozuk karakterler görürseniz, Kiril dil paketinin kaynak klasörüne doğru yerleştirildiğini ve görüntünün çok bulanık olmadığını iki kez kontrol edin.
 
-![extract text from image example](extract_text_image.png "extract text from image")
+
 
 *Görsel alt metni: extract text from image – İngilizce ve Kiril satırlarını gösteren OCR sonucu.*
 

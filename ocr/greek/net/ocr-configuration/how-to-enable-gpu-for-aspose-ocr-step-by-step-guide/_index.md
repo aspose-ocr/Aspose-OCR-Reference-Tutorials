@@ -118,7 +118,7 @@ var ocrEngine = new OcrEngine
 
 ### Οπτική επισκόπηση  
 
-![Diagram showing how the OCR engine offloads work to the GPU when “how to enable gpu” is set](/images/enable-gpu-diagram.png){: .center .responsive alt="πώς να ενεργοποιήσετε το gpu"}
+
 
 [Διάγραμμα που δείχνει πώς η μηχανή OCR εκχωρεί εργασία στο GPU όταν έχει οριστεί “how to enable gpu”](/images/enable-gpu-diagram.png)
 

@@ -228,12 +228,12 @@ public class TableOcrDemo {
 
 楽しいコーディングを！質問や成功事例は下のコメント欄でぜひ共有してください。  
 
-![テーブルOCR例](ocr-table-diagram.png "テーブルOCR例")
+
 
 ## 次に学ぶべきこと
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、別の実装アプローチを自プロジェクトで試したりするのに役立ちます。
 
-- [Aspose.OCRでOCRテキスト認識のためのページ矩形を認識する方法](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-- [Aspose.OCR Detect Areas Mode を使用した Java での画像からテキスト抽出](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Aspose OCR を使用した画像テキスト認識 – 完全 Java OCR チュートリアル](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Aspose.OCRでOCRテキスト認識のためのページ矩形を認識する方法](/ocr/ja/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [Aspose.OCR Detect Areas Mode を使用した Java での画像からテキスト抽出](/ocr/ja/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Aspose OCR を使用した画像テキスト認識 – 完全 Java OCR チュートリアル](/ocr/ja/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

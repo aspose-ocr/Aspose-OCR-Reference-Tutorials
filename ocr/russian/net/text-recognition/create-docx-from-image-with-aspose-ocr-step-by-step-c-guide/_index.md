@@ -205,7 +205,7 @@ DOCX file created.
 
 Ниже простая диаграмма потока данных. Текст alt специально содержит основной ключевой запрос для доступности и SEO.
 
-![Diagram showing image input → Aspose OCR engine → DOCX output (create docx from image)](ocr-flow.png "OCR flow – create docx from image")
+
 
 ---
 

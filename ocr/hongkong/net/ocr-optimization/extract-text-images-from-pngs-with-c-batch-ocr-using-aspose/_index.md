@@ -196,7 +196,7 @@ class BatchExample
 
 ## 視覺摘要
 
-![提取文字圖像範例](images/ocr-batch.png){alt="提取文字圖像範例"}
+
 
 圖示說明流程：**PNG 檔案 → ImageStream 集合 → OcrEngine（最大平行度） → OCR 結果 → 主控台 / 下游儲存**。
 

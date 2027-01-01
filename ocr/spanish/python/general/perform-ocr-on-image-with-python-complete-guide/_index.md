@@ -44,7 +44,7 @@ No se requieren dependencias a nivel de sistema adicionales; el motor Aspose OCR
 
 ---
 
-![ejemplo de realizar OCR en imagen](image.png "Ejemplo de realizar OCR en imagen con Aspose OCR y un post‑procesador LLM")
+
 
 *Texto alternativo de la imagen: “realizar OCR en imagen – salida de Aspose OCR antes y después de la limpieza AI”*
 

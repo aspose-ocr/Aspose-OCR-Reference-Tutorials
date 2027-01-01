@@ -50,7 +50,7 @@ In questo tutorial percorreremo un esempio completo e eseguibile che mostra come
 
 Se hai già tutto questo, ottimo — immergiamoci. Altrimenti, scarica l'ultima versione di Python da python.org e installa il pacchetto OCR tramite `pip install your-ocr-lib`.
 
-![Esempio di estrazione testo da immagine](extract-text-from-image.png "Estrai testo da immagine – demo OCR basata su regione")
+
 
 *L'immagine sopra illustra la regione (rettangolo rosso) che prenderemo di mira per **estrarre testo da immagine**.*
 
@@ -249,5 +249,5 @@ Sentiti libero di sperimentare
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑a‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Estrai testo da immagine – Ottimizzazione OCR con Aspose.OCR per .NET](/ocr/english/net/ocr-optimization/)
-- [Come estrarre testo da immagine preparando rettangoli in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Estrai testo da immagine – Ottimizzazione OCR con Aspose.OCR per .NET](/ocr/it/net/ocr-optimization/)
+- [Come estrarre testo da immagine preparando rettangoli in OCR](/ocr/it/net/ocr-optimization/prepare-rectangles/)

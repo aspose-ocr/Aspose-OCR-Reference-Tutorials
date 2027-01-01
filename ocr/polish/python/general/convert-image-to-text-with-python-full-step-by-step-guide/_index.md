@@ -85,7 +85,7 @@ print(ocr_result.text[:200])  # Show first 200 characters for sanity check
 
 Właściwość `ocr_result.text` zawiera surowy ciąg wyodrębniony z obrazu. Na tym etapie prawdopodobnie zauważysz zbędną interpunkcję, dziwne podziały wierszy lub nawet kilka literówek — dokładnie problem, który chcemy rozwiązać.
 
-![przekształcenie obrazu na tekst – diagram przepływu](image.png){alt="przekształcenie obrazu na tekst – diagram przepływu"}
+
 
 ---
 

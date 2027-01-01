@@ -202,6 +202,6 @@ if __name__ == "__main__":
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 대안 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [이미지에서 OCR 정확도 향상을 위한 맞춤법 검사](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
-- [OCR 포스트 프로세싱 – 문자 선택 가져오기](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [AspOCR 사용법: .NET용 이미지 OCR 필터 전처리](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [이미지에서 OCR 정확도 향상을 위한 맞춤법 검사](/ocr/ko/net/ocr-optimization/result-correction-with-spell-checking/)
+- [OCR 포스트 프로세싱 – 문자 선택 가져오기](/ocr/ko/net/text-recognition/get-choices-for-recognized-characters/)
+- [AspOCR 사용법: .NET용 이미지 OCR 필터 전처리](/ocr/ko/net/ocr-optimization/preprocessing-filters-for-image/)

@@ -192,4 +192,4 @@ Bir sonraki adıma hazır mısınız? ROI dikdörtgenini değiştirerek görünt
 
 OCR, görüntü ön işleme veya Java entegrasyonu hakkında daha fazla sorunuz mu var? Yorum bırakın, iyi kodlamalar! 
 
-![OCR kullanma örneği](/images/ocr-demo.png "how to use OCR – Java örneği, ön işleme ve sonucu gösteriyor")
+

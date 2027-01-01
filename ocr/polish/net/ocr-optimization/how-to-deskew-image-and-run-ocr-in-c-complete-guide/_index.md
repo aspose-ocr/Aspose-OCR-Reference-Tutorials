@@ -41,7 +41,7 @@ Wszystko to działa z najnowszym pakietem Aspose.OCR .NET NuGet (v23.11 w mo
 
 ---
 
-![Przykład prostowania obrazu](/images/deskew-example.png "jak prostować obraz")
+
 
 *Powyższy obraz pokazuje zeskanowany dokument przed i po prostowaniu.*
 

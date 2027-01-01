@@ -62,7 +62,7 @@ Chúng tôi sẽ sử dụng Aspose.OCR cho Java, nhưng các khái niệm này 
 
 Yêu cầu trước tiên rất ít: Java 8+ đã được cài đặt, một IDE tương thích Maven (IntelliJ, Eclipse, hoặc VS Code), và một hình mẫu chứa các ký tự viết tay. Nếu bạn thiếu bất kỳ thứ nào, chỉ cần tải JDK từ Oracle và ảnh từ điện thoại của bạn—không vấn đề gì.
 
-![Sơ đồ minh họa quy trình OCR, cho thấy cách lấy văn bản thô từ hình ảnh](/images/ocr-workflow.png){: .center alt="luồng công việc lấy OCR văn bản thô"}
+
 
 ## Bước 1: Thêm Aspose.OCR vào Dự án của Bạn
 
@@ -255,6 +255,6 @@ Hãy thử những điều trên, và đừng ngại để lại câu hỏi tron
 
 ## Các Hướng Dẫn Liên Quan
 
-- [Cách OCR Văn bản Hình ảnh với Ngôn ngữ Sử dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Trích xuất Văn bản từ Hình ảnh Java với Chế độ Phát hiện Khu vực của Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [nhận dạng hình ảnh văn bản với Aspose OCR – Hướng dẫn Java OCR đầy đủ](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Cách OCR Văn bản Hình ảnh với Ngôn ngữ Sử dụng Aspose.OCR](/ocr/vi/java/ocr-operations/perform-ocr-language-selection/)
+- [Trích xuất Văn bản từ Hình ảnh Java với Chế độ Phát hiện Khu vực của Aspose.OCR](/ocr/vi/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [nhận dạng hình ảnh văn bản với Aspose OCR – Hướng dẫn Java OCR đầy đủ](/ocr/vi/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

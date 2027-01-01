@@ -234,4 +234,4 @@ class Program
 
 ---
 
-![顯示多語言文字辨識流程的圖示 – 載入圖像、設定語言、執行 OCR、取得文字](/images/multilingual-ocr-flow.png "多語言文字辨識流程圖")
+

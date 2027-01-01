@@ -228,7 +228,7 @@ Nyní, když už víte **jak komprimovat obrázky v pdf** a **převést png na p
 - Integrovat **detekci jazyka** pro vícejazyčný OCR (`new OcrConfig().setLanguage("fr")`).
 - Exportovat skrytý OCR text jako samostatný soubor `.txt` pro archivaci.
 
-![create searchable pdf example](image.png "create searchable pdf example")
+
 
 *Ilustrace ukazuje, jak se PNG převádí na prohledávatelné, komprimované PDF jedním řádkem Java kódu.*
 
@@ -246,6 +246,6 @@ Happy coding, and may your PDFs be ever searchable and delightfully lightweight!
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční kódové příklady s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Rozpoznat text v PDF – OCR operace s Aspose.OCR pro Java](/ocr/english/java/ocr-operations/)
-- [OCR rozpoznávání PDF dokumentů v Aspose.OCR pro Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [Jak provést OCR PDF v .NET s Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [Rozpoznat text v PDF – OCR operace s Aspose.OCR pro Java](/ocr/cs/java/ocr-operations/)
+- [OCR rozpoznávání PDF dokumentů v Aspose.OCR pro Java](/ocr/cs/java/ocr-operations/recognize-pdf/)
+- [Jak provést OCR PDF v .NET s Aspose.OCR](/ocr/cs/net/text-recognition/recognize-pdf/)

@@ -127,7 +127,7 @@ Tot slot, print de geëxtraheerde tekst naar de console—of schrijf het naar ee
 
 Het volledige programma is nu uitvoerbaar. Bouw en voer het uit, en je zou schone, leesbare tekst moeten zien, ook al begon de bronafbeelding scheef en ruisig.
 
-![voorbeeld van hoe je een afbeelding rechtzet](/images/deskew-demo.png "Demo van hoe je een afbeelding rechtzet met Aspose OCR")
+
 
 *De bovenstaande schermafbeelding toont een voor‑en‑na van de rechtgezette afbeelding, waarmee de impact van de voorbewerkingspipeline wordt geïllustreerd.*
 

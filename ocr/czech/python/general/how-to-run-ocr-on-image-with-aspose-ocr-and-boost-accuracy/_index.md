@@ -232,4 +232,4 @@ Experimentováním s těmito nápady proměníte jednoduchou OCR ukázku na robu
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak spustit OCR na fakturách – Extrahovat text z obrázku pomocí Pythonu](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
+- [Jak spustit OCR na fakturách – Extrahovat text z obrázku pomocí Pythonu](/ocr/cs/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)

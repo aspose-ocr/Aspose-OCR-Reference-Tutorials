@@ -37,7 +37,7 @@ Ebben a bemutatóban egy önálló példán keresztül mutatjuk be, **how to per
 
 Ha ezek ismerősen hatnak, vágjunk bele.
 
-![how to perform OCR example](image.png){alt="hogyan végezzünk OCR-t"}
+
 
 ## Hogyan végezzünk OCR-t Aspose.OCR-rel C#‑ban
 

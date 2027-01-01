@@ -211,4 +211,4 @@ class PreprocessDemo
 
 질문이나 특이한 사례가 있나요? 댓글을 남겨 주세요, 함께 문제를 해결해 봅시다. 즐거운 코딩 되세요!  
 
-![how to deskew image example](deskew-example.png "how to deskew image example")
+

@@ -199,7 +199,7 @@ Jeśli interesuje Cię **ocr on selected area** w bardziej złożonych dokumenta
 
 ### Przegląd wizualny  
 
-![Diagram showing two ROI polygons on a sample image](roi_diagram.png){alt="przykład tworzenia wielokąta ROI pokazujący dwa wybrane obszary"}
+
 
 Diagram ilustruje, jak dwa prostokąty (niebieski i zielony) nakładają się na podstawowy obraz, podkreślając dokładnie to, co silnik OCR odczyta.
 

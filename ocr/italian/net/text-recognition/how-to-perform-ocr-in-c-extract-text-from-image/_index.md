@@ -245,4 +245,4 @@ Pronto per la prossima sfida? Prova a cambiare la lingua in inglese, a fornire u
 
 Hai domande o un'immagine difficile che non collabora? Lascia un commento qui sotto e risolviamo insieme. Buona programmazione!  
 
-![how to perform OCR example](images/ocr-example.png "how to perform OCR example")
+

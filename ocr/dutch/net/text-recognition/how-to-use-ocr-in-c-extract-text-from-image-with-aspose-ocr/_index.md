@@ -41,7 +41,7 @@ We behandelen alles, van het instellen van het NuGet‑pakket tot het afstemmen 
 
 Dat is alles. Als je die vakjes hebt aangevinkt, ben je klaar om te beginnen.
 
-![Diagram dat OCR-werkstroom toont – hoe OCR te gebruiken om tekst uit een afbeelding te extraheren](/images/ocr-workflow.png)
+
 
 ## Stap 1: Installeer Aspose.OCR en voeg namespaces toe
 

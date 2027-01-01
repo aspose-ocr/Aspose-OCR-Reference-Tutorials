@@ -43,7 +43,7 @@ Po zakończeniu będziesz mieć wielokrotnego użytku skrypt, który **wyodrębn
 
 ---
 
-![Extract text from images example](/images/ocr-extract-text.png "wyodrębnianie tekstu z obrazów")
+
 
 *Tekst alternatywny obrazu: „wyodrębnianie tekstu z obrazów przy użyciu Aspose OCR w Pythonie”*
 

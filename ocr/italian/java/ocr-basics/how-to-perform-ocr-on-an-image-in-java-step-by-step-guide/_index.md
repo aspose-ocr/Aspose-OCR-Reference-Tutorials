@@ -217,6 +217,6 @@ Buon coding e divertiti a trasformare le immagini in testo ricercabile!
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come utilizzare OCR in Java – Estrarre testo da immagine con correzione ortografica](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-image-with-spell-co/)
-- [Converti immagine in testo in Java usando Aspose OCR – Guida completa](/ocr/english/java/ocr-operations/convert-image-to-text-in-java-using-aspose-ocr-full-guide/)
-- [Come abilitare GPU per OCR in Java – Estrarre testo da immagine](/ocr/english/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
+- [Come utilizzare OCR in Java – Estrarre testo da immagine con correzione ortografica](/ocr/it/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-image-with-spell-co/)
+- [Converti immagine in testo in Java usando Aspose OCR – Guida completa](/ocr/it/java/ocr-operations/convert-image-to-text-in-java-using-aspose-ocr-full-guide/)
+- [Come abilitare GPU per OCR in Java – Estrarre testo da immagine](/ocr/it/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)

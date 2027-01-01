@@ -76,7 +76,7 @@ OCR을 위한 이미지 전처리 방법이 궁금했던 적 있나요? 텍스�
 
 아래에서 각 단계를 자세히 나누고, **왜** 중요한지 설명하며, 필요한 정확한 코드를 보여드립니다.
 
-![OCR을 위한 이미지 전처리 예시](image.png "OCR을 위한 이미지 전처리 예시")
+
 
 ## 단계 1: OCR 엔진 인스턴스 생성
 
@@ -218,6 +218,6 @@ Die schnelle braune Füchsin springt über den faulen Hund.
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 관련 주제를 자세히 다룹니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [Aspose.OCR을 사용한 언어 선택 C# 이미지 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [OCR 이미지 인식에서 임계값 설정 방법](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [이미지 OCR 방법 – OCR 이미지 인식에서 이미지에 OCR 수행](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Aspose.OCR을 사용한 언어 선택 C# 이미지 텍스트 추출](/ocr/ko/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [OCR 이미지 인식에서 임계값 설정 방법](/ocr/ko/net/ocr-settings/set-threshold-value/)
+- [이미지 OCR 방법 – OCR 이미지 인식에서 이미지에 OCR 수행](/ocr/ko/net/image-and-drawing-recognition/perform-ocr-on-image/)

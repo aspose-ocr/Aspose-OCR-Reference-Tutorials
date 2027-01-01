@@ -63,7 +63,7 @@ url: /zh-hant/net/text-recognition/how-to-use-aspose-ocr-in-c-full-guide/
 
 就這些。如果你已備妥上述項目，即可立即開始編寫程式。
 
-![如何使用 aspose OCR 範例](ocr-example.png "說明如何使用 aspose OCR 處理 PNG 檔案")
+
 
 ## 步驟 1：建立專案並安裝 Aspose.OCR
 
@@ -277,6 +277,6 @@ catch (Exception ex)
 
 ## 相關教學
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extract Text from Images Using OCR Operation on Folders](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-folder/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/zh-hant/net/ocr-optimization/)

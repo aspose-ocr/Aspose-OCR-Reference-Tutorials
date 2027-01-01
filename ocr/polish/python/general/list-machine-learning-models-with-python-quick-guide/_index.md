@@ -166,7 +166,7 @@ Nie jest to tak czytelne jak wersja wieloetapowa, ale pokazuje, że **list model
 
 ## Image illustration
 
-![list machine learning models diagram showing import → query → output flow](image.png "Diagram of the model‑listing process")
+
 
 *Alt text*: “diagram listowania modeli uczenia maszynowego ilustrujący kroki importu, zapytania i wyjścia”
 

@@ -40,7 +40,7 @@ Ebben a tutorialban egy teljes, futtatható megoldást látsz, amely **kivonja a
 
 Ennyi. Nincs nehéz SDK, nincs felhőkulcs, csak néhány C# sor.
 
-![how to perform OCR on Arabic sign](/images/arabic_sign.jpg)
+
 
 *Kép alternatív szöveg: hogyan végezzünk OCR-t arab jelzésen*
 

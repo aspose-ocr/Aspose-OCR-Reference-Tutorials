@@ -191,12 +191,12 @@ Kami baru saja menyelesaikan **aspose ocr java tutorial** yang memandu Anda mela
 
 Jalankan kode tersebut, bereksperimen dengan gambar yang berbeda, dan biarkan mesin koreksi ejaan mengejutkan Anda. Ada pertanyaan atau gambar sulit yang tidak mau bekerja? Tinggalkan komentar di bawah—selamat coding!  
 
-![Tangkapan layar output OCR di konsol – aspose ocr java tutorial](/images/ocr-console-output.png "output aspose ocr java tutorial")
+
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengatur Lisensi dan Memverifikasi Lisensi Aspose.OCR di Java](/ocr/english/java/ocr-basics/set-license/)
-- [Ekstrak Teks Gambar – Dasar-dasar OCR dengan Aspose.OCR untuk Java](/ocr/english/java/ocr-basics/)
-- [Ekstrak Teks dari Gambar Java dengan Mode Deteksi Area Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Cara Mengatur Lisensi dan Memverifikasi Lisensi Aspose.OCR di Java](/ocr/id/java/ocr-basics/set-license/)
+- [Ekstrak Teks Gambar – Dasar-dasar OCR dengan Aspose.OCR untuk Java](/ocr/id/java/ocr-basics/)
+- [Ekstrak Teks dari Gambar Java dengan Mode Deteksi Area Aspose.OCR](/ocr/id/java/ocr-operations/perform-ocr-detect-areas-mode/)

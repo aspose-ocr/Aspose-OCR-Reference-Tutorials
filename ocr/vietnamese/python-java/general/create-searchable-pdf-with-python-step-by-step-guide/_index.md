@@ -223,10 +223,10 @@ Bước tiếp theo? Hãy thử nối script này với một file‑watcher đ�
 
 Có thêm câu hỏi về **cách chạy OCR** trong các ngôn ngữ hoặc framework khác? Để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ! 
 
-![Sơ đồ hiển thị luồng từ ảnh đã quét → OCR engine → PDF có thể tìm kiếm (create searchable pdf)](searchable-pdf-flow.png "Create searchable pdf flow diagram")
+
 
 ## Bạn nên học gì tiếp theo?
 
-- [Cách OCR PDF trong .NET với Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Chuyển đổi hình ảnh sang PDF C# – Lưu kết quả OCR đa trang](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [Cách OCR văn bản hình ảnh với ngôn ngữ bằng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Cách OCR PDF trong .NET với Aspose.OCR](/ocr/vi/net/text-recognition/recognize-pdf/)
+- [Chuyển đổi hình ảnh sang PDF C# – Lưu kết quả OCR đa trang](/ocr/vi/net/ocr-optimization/save-multipage-result-as-document/)
+- [Cách OCR văn bản hình ảnh với ngôn ngữ bằng Aspose.OCR](/ocr/vi/java/ocr-operations/perform-ocr-language-selection/)

@@ -193,7 +193,7 @@ Bu uzantıların tümü, kapsadığımız temel adımlara dayanır: motoru başl
 
 ## Görsel Özet
 
-![OCR kullanımı örneği](/images/ocr-example.png "C#'ta Aspose OCR ile OCR nasıl kullanılır")
+
 
 *Yukarıdaki diyagram, bir görüntünün yüklenmesinden tanınan metnin alınmasına kadar olan akışı gösterir.*
 

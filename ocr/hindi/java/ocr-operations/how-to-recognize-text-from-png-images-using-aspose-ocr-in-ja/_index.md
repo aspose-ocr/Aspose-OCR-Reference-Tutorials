@@ -215,6 +215,6 @@ Happy coding, and enjoy turning pictures into searchable text!
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोचेज़ का अन्वेषण कर सकें।
 
-- [Aspose OCR के साथ इमेज से टेक्स्ट पहचानें – पूर्ण Java गाइड](/ocr/english/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/)
-- [Java में बैच इमेज OCR – PNG फ़ाइलों से तेज़ी से टेक्स्ट निकालें](/ocr/english/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-- [Aspose OCR GPU के साथ टेक्स्ट इमेज पहचानें – Java](/ocr/english/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)
+- [Aspose OCR के साथ इमेज से टेक्स्ट पहचानें – पूर्ण Java गाइड](/ocr/hi/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/)
+- [Java में बैच इमेज OCR – PNG फ़ाइलों से तेज़ी से टेक्स्ट निकालें](/ocr/hi/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
+- [Aspose OCR GPU के साथ टेक्स्ट इमेज पहचानें – Java](/ocr/hi/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)

@@ -40,7 +40,7 @@ Než se pustíme do kódu, ujistěte se, že máte:
 
 Žádná další konfigurace není potřeba; knihovna obsahuje všechny potřebné OCR modely.
 
-![Receipt image for OCR processing – how to run OCR](receipt.png)
+
 
 > *Alt text: Obrázek účtenky pro zpracování OCR – jak spustit OCR*
 

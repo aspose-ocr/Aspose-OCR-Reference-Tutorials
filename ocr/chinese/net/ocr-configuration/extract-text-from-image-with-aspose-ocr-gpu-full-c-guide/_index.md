@@ -37,7 +37,7 @@ url: /zh/net/ocr-configuration/extract-text-from-image-with-aspose-ocr-gpu-full-
 
 > **Pro tip:** 如果你不确定 GPU 是否在被使用，运行 OCR 时检查 GPU 活动监视器（例如 NVIDIA‑SMI）。你会看到内存使用的峰值与设定的限制相匹配。
 
-![展示使用 Aspose OCR GPU 引擎从图像提取文本流程的示意图](extract-text-from-image-aspose-ocr-gpu.png "使用 Aspose OCR GPU 提取图像文本")
+
 
 ## 第 1 步：为 GPU 处理初始化 Aspose OCR 引擎
 

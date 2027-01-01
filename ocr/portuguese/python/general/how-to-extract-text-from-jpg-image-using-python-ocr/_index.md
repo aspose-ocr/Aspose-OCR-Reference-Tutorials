@@ -210,4 +210,4 @@ Feliz codificação, e aproveite transformar imagens em texto pesquisável!
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como Executar OCR em Faturas – Extrair Texto de Imagem com Python](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
+- [Como Executar OCR em Faturas – Extrair Texto de Imagem com Python](/ocr/pt/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)

@@ -232,6 +232,6 @@ wb.Save(@"C:\Output\styled_table.xlsx");
 
 準備好迎接下一個挑戰了嗎？可以將此工作流程串接至自動化的電子郵件附件處理器，或嘗試使用 Aspose PDF 直接從 PDF 抽取表格。無限可能等你探索。
 
-![從圖像建立 Excel 範例](image.png "從圖像建立 Excel - Aspose OCR 輸出")
+
 
 *圖片說明：產生的 Excel 檔案與 PNG 中捕捉的原始表格相同。*

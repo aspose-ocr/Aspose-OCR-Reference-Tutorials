@@ -242,7 +242,7 @@ Konsolda düzeltilmiş çok dilli metnin yazdırıldığını görmelisiniz.
 
 ---
 
-![Improve OCR accuracy example](/images/ocr-example.png){alt="OCR doğruluğunu artırma ekran görüntüsü, düzeltilmiş çok dilli metni gösteriyor"}
+
 
 ---
 

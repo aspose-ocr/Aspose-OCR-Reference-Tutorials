@@ -44,7 +44,7 @@ En esta guía recorreremos todo el proceso: cargar una imagen escaneada, ejecuta
 
 Sin hardware especial, sin servicios externos y sin archivos de configuración secretos. Solo unas pocas referencias NuGet y estarás listo para comenzar.
 
-![Create searchable PDF example](/images/create-searchable-pdf.png "Create searchable PDF from a scanned TIFF using Aspose OCR")
+
 
 ---
 

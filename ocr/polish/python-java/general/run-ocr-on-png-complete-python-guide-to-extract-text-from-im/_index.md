@@ -272,4 +272,4 @@ Następnie możesz rozważyć:
 
 Spróbuj, dostosuj progi pewności i zobacz, jak Twój przepływ przetwarzania dokumentów staje się prosty jak bułka z masłem. Masz więcej pytań lub ciekawy przypadek użycia? zostaw komentarz poniżej — powodzenia w OCR!  
 
-![przykład uruchamiania OCR na PNG](run-ocr-on-png.png "uruchamianie OCR na PNG – wizualny przykład wyniku OCR")
+

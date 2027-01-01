@@ -198,7 +198,7 @@ Save this as `Program.cs`, restore NuGet packages (`dotnet add package Aspose.OC
 
 ## Visual Summary
 
-![Aspose OCR GPU example showing console output with character count](aspose-ocr-gpu-example.png "aspose ocr gpu")
+
 
 ## Conclusion
 

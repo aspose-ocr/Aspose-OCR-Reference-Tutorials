@@ -200,7 +200,7 @@ Zapisz to jako `BatchExample.cs`, uruchom `dotnet run` i obserwuj, jak Twoja kon
 
 ## Podsumowanie wizualne
 
-![extract text images example](images/ocr-batch.png){alt="przykład wyodrębniania tekstu z obrazów"}
+
 
 Diagram przedstawia przepływ: **Pliki PNG → kolekcja ImageStream → OcrEngine (maksymalna równoległość) → wyniki OCR → Konsola / dalsze przechowywanie**.
 

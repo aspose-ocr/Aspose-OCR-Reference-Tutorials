@@ -181,4 +181,4 @@ OCR 백엔드를 교체하거나 전처리를 조정하거나, 결과를 후속 
 
 궁금한 점—예외 상황, 언어 팩, 성능 튜닝 등—이 있다면 아래 댓글에 남겨 주세요. 즐거운 코딩 되세요! 
 
-![how to ocr python example](/images/ocr-python-example.png "Screenshot of how to ocr python script output")
+

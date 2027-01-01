@@ -37,7 +37,7 @@ I den här handledningen går vi igenom en komplett, end‑to‑end‑lösning. 
 
 Det är allt. Har du detta kan vi hoppa rakt in i koden.
 
-![exempel på hur man OCR:ar bild](/images/ocr-demo.png){alt="exempel på hur man OCR:ar bild"}
+
 
 ## Steg 1: Initiera OCR‑motorn – hur man OCR‑ar bild korrekt  
 

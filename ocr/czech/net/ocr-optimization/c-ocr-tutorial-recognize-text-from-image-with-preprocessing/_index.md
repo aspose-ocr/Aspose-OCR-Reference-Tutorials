@@ -97,7 +97,7 @@ ocrEngine.Filters.Add(new ContrastBoostFilter { Level = 1.5 });
 Pokud vložíte obrázek, ujistěte se, že alt text obsahuje primární klíčové slovo:
 
 ```markdown
-![c# ocr tutorial preprocessing example](/images/ocr-preprocess.png)
+
 ```
 
 ## Krok 4: Rozpoznání textu z obrázku – okamžik pravdy

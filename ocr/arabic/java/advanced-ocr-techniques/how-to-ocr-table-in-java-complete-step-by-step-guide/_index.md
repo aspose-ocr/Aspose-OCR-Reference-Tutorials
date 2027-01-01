@@ -231,12 +231,12 @@ public class TableOcrDemo {
 
 برمجة سعيدة، ولا تتردد في طرح أسئلتك أو مشاركة قصص نجاحك في التعليقات أدناه! 
 
-![مثال على كيفية التعرف الضوئي على الجداول](ocr-table-diagram.png "مثال على كيفية التعرف الضوئي على الجداول")
+
 
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [كيفية التعرف على مستطيلات الصفحة لتعرف النص في Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-- [استخراج النص من صورة Java باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [التعرف على صورة نصية باستخدام Aspose OCR – دليل OCR كامل بلغة Java](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [كيفية التعرف على مستطيلات الصفحة لتعرف النص في Aspose.OCR](/ocr/ar/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [استخراج النص من صورة Java باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [التعرف على صورة نصية باستخدام Aspose OCR – دليل OCR كامل بلغة Java](/ocr/ar/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

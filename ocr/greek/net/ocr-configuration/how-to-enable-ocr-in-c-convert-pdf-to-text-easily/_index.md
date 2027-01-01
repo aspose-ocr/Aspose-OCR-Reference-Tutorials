@@ -80,7 +80,7 @@ public class OcrDemo
 > **Pro tip:** Αν γνωρίζετε ότι τα έγγραφά σας περιέχουν μόνο μία γλώσσα, περιορίστε τη σημαία σε αυτή τη γλώσσα. Αυτό επιταχύνει την επεξεργασία έως και 30 %.
 
 ### Image – Visual Overview of Enabling OCR  
-![Screenshot of OCR engine configuration showing how to enable OCR in C#](/images/enable-ocr-csharp.png)
+
 
 *Alt text: Διάγραμμα που απεικονίζει πώς να ενεργοποιήσετε το OCR σε C# χρησιμοποιώντας Aspose.OCR.*
 

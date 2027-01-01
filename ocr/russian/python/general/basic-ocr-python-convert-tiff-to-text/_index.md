@@ -84,7 +84,7 @@ Date: 2024-07-15
 
 Обратите внимание на *нули* перед буквами? Это классический артефакт OCR, который мы исправим позже.
 
-![basic ocr python workflow](/images/ocr-workflow.png "basic ocr python workflow diagram")
+
 
 ---
 

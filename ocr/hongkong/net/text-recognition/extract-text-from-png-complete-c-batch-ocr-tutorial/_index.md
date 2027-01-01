@@ -35,7 +35,7 @@ url: /zh-hant/net/text-recognition/extract-text-from-png-complete-c-batch-ocr-tu
 
 就這些。如果你已經備妥，就可以開始了。
 
-![從 PNG 取出文字範例](image.png "使用 C# 批次 OCR 從 PNG 取出文字示範截圖")
+
 
 *圖片說明：「使用 C# 批次 OCR 從 PNG 取出文字」*
 

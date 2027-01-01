@@ -172,7 +172,7 @@ The quick brown fox jumps over the lazy dog.
 
 ## نظرة بصرية عامة
 
-![مخطط تدفق استخراج النص من الصورة](ocr_flow.png "استخراج النص من الصورة")
+
 
 المخطط أعلاه يوضح سير العمل: **create OCR engine → apply median filter → load image for OCR → run OCR recognition → get text**. إنه مرجع سريع يمكنك تثبيته على مكتبك.
 

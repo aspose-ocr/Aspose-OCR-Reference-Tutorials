@@ -98,7 +98,7 @@ Ejecutar el programa muestra “Conversion completed.” y encontrarás `output.
 
 | Antes (escaneado) | Después (buscable) |
 |------------------|--------------------|
-| ![Ejemplo de PDF buscable](image.png) | Mismo diseño visual, pero ahora puedes escribir texto en el cuadro de búsqueda y localizar coincidencias al instante. |
+|  | Mismo diseño visual, pero ahora puedes escribir texto en el cuadro de búsqueda y localizar coincidencias al instante. |
 
 *(La imagen anterior es un marcador de posición; reemplázala con una captura de pantalla de tu propio PDF si publicas este tutorial.)*
 

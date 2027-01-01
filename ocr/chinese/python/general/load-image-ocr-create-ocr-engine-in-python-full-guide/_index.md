@@ -222,7 +222,7 @@ if __name__ == "__main__":
 
 ## 可视化概览
 
-![加载图像 OCR 图示，展示引擎创建、错误处理和文本提取](load_image_ocr_diagram.png "加载图像 OCR 工作流")
+
 
 *Alt text: 加载图像 OCR 图示，说明创建 OCR 引擎、加载图像、处理错误以及提取文本的步骤。*
 

@@ -279,7 +279,7 @@ Voel je vrij om te experimenteren, dingen kapot te maken en ze vervolgens te rep
 
 ---
 
-![how to use aspose OCR screenshot](/images/aspose-ocr-demo.png){alt="voorbeeld van hoe aspose OCR te gebruiken met Java-code"}
+
 
 [voorbeeld van hoe aspose OCR te gebruiken](/images/aspose-ocr-demo.png)
 

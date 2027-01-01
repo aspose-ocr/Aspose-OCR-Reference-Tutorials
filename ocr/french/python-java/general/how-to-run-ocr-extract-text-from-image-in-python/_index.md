@@ -145,7 +145,7 @@ Si la sortie semble brouillée, revérifiez que votre dictionnaire personnalisé
 
 ## Vue d’ensemble visuelle
 
-![how to run OCR diagram](ocr-workflow.png){alt="diagramme comment exécuter OCR"}
+
 
 Le diagramme ci‑dessus illustre le flux depuis le chargement d’une image jusqu’à l’obtention d’un texte propre, en soulignant les points où vous pouvez injecter des dictionnaires personnalisés et des jeux de caractères.
 

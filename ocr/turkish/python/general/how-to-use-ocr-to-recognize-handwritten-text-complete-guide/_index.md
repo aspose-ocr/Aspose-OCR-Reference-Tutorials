@@ -134,7 +134,7 @@ else:
 
 Aşağıda, fotoğraflanmış bir nottan temiz metne kadar iş akışını gösteren bir yer tutucu görüntü bulunmaktadır.
 
-![el yazısı not görüntüsü üzerinde OCR nasıl kullanılır](/images/handwritten_ocr_flow.png "el yazısı not görüntüsü üzerinde OCR nasıl kullanılır")
+
 
 ## Tam, Çalıştırılabilir Betik
 

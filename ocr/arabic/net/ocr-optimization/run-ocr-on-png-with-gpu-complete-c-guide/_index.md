@@ -41,7 +41,7 @@ url: /ar/net/ocr-optimization/run-ocr-on-png-with-gpu-complete-c-guide/
 
 بنهاية هذا الدليل ستتمكن من **تشغيل OCR على PNG** بسرعة GPU وستتحكم بثقة في حجم الذاكرة المستهلكة لمهام OCR الخاصة بك.
 
-![مخطط يوضح تشغيل OCR على PNG مع تسريع GPU](run-ocr-on-png-diagram.png "مثال تشغيل OCR على PNG")
+
 
 ## المتطلبات المسبقة
 

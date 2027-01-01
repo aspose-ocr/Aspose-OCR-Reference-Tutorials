@@ -213,7 +213,7 @@ Aspose OCR làm việc với image stream, vì vậy bạn cần raster hoá m�
 
 ## Tóm tắt trực quan
 
-![how to enable gpu for Java OCR engine](/images/gpu-ocr.png "Diagram showing GPU‑accelerated OCR pipeline")
+
 
 *Biểu đồ minh họa luồng từ việc tải ảnh → OCR bật GPU → trích xuất văn bản.*
 

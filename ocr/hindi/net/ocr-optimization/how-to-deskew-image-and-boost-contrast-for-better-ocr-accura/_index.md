@@ -248,4 +248,4 @@ foreach (var region in ocrResult.Regions)
 
 --- 
 
-![छवि को डेस्क्यू करने का उदाहरण](deskew_example.png)
+

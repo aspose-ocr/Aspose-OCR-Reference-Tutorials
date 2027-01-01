@@ -54,7 +54,7 @@ Pada akhir panduan ini Anda akan dapat:
 
 Jika Anda sudah memiliki semua itu, mari kita mulai.
 
-![how to deskew image example](deskew_before_after.png){alt="cara memperbaiki kemiringan gambar – sebelum dan sesudah koreksi"}
+
 
 ## Langkah 1: Siapkan Mesin OCR – Cara Mengoreksi Kemiringan Gambar Menggunakan Python
 
@@ -217,6 +217,6 @@ Jangan ragu meninggalkan komentar jika Anda menemui kendala, atau bagikan penyes
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menggunakan AspOCR: Filter Pra‑proses OCR untuk Gambar di .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Ekstrak teks gambar dengan C# menggunakan pemilihan bahasa melalui Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Cara OCR Gambar – Lakukan OCR pada Gambar dalam Pengenalan Gambar OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Cara Menggunakan AspOCR: Filter Pra‑proses OCR untuk Gambar di .NET](/ocr/id/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Ekstrak teks gambar dengan C# menggunakan pemilihan bahasa melalui Aspose.OCR](/ocr/id/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Cara OCR Gambar – Lakukan OCR pada Gambar dalam Pengenalan Gambar OCR](/ocr/id/net/image-and-drawing-recognition/perform-ocr-on-image/)

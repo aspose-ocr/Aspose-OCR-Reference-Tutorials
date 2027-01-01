@@ -48,7 +48,7 @@ url: /ar/net/ocr-optimization/create-searchable-pdf-with-aspose-ocr-complete-pro
 
 ---
 
-![مثال على PDF قابل للبحث تم إنشاؤه بواسطة Aspose OCR – مثال إنشاء PDF قابل للبحث](images/searchable-pdf-sample.png "مثال إنشاء PDF قابل للبحث")
+
 
 ## الخطوة 1: إنشاء PDF قابل للبحث – تفعيل GPU وتحديد مسار الموارد  
 
@@ -195,6 +195,6 @@ Console.WriteLine(ocrEngine.GetResultAsJson());
 
 ## دروس ذات صلة
 
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [How to extract table from image using Aspose.OCR for .NET](/ocr/english/net/text-recognition/recognize-table/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/ar/net/text-recognition/recognize-pdf/)
+- [How to extract table from image using Aspose.OCR for .NET](/ocr/ar/net/text-recognition/recognize-table/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-language-selection/)

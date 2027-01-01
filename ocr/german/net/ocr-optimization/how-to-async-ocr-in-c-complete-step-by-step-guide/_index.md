@@ -178,4 +178,4 @@ Nächste Schritte? Versuchen Sie, einen Stapel PDFs zu verarbeiten, experimentie
 
 Haben Sie Fragen zu **Aspose OCR async** oder benötigen Hilfe beim Anpassen des Codes für Ihren speziellen Anwendungsfall? Hinterlassen Sie einen Kommentar unten, und happy coding! 
 
-![Screenshot der Konsolenausgabe, die async OCR abgeschlossen und Textlänge anzeigt](/images/async-ocr-output.png "async OCR Konsolenergebnis")
+

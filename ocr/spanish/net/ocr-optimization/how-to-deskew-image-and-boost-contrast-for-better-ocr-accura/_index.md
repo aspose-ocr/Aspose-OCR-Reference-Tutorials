@@ -250,4 +250,4 @@ Prueba el código, ajusta los parámetros de los filtros según las particularid
 
 --- 
 
-![ejemplo de cómo enderezar imagen](deskew_example.png)
+

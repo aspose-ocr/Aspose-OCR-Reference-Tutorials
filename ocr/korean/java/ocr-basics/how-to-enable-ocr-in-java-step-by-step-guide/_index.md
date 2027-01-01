@@ -71,7 +71,7 @@ In this tutorial we’ll walk through a practical solution that not only shows *
 
 That’s it. No heavyweight frameworks, no external services, just plain Java and Aspose.
 
-![OCR 활성화 예시](/images/ocr-example.png "Java에서 OCR을 활성화하는 방법을 보여주는 일러스트")  
+  
 [OCR 활성화 예시](/images/ocr-example.png "Java에서 OCR을 활성화하는 방법을 보여주는 일러스트")
 
 ## AsposeOCR 클래스

@@ -69,7 +69,7 @@ Sie benötigen die folgenden Dinge, bevor Sie beginnen:
 
 Das war’s. Keine externen Dienste, keine Cloud‑Credits, nur Ihr Rechner und der passende Treiber‑Stack.
 
-![GPU OCR‑Arbeitsablauf – wie man GPU‑Verarbeitung aktiviert](gpu-ocr-workflow.png)
+
 
 [GPU OCR‑Arbeitsablauf – wie man GPU‑Verarbeitung aktiviert](gpu-ocr-workflow.png)
 

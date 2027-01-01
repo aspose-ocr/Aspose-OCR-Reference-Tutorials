@@ -94,7 +94,7 @@ url: /zh/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-g
 
 无需外部文档——只需复制粘贴代码并参考少量最佳实践提示。
 
-![如何检查 OCR 语言支持示意图](image.png "展示如何在 C# 控制台应用中检查 OCR 语言支持的示意图")
+
 [如何检查 OCR 语言支持示意图](image.png "展示如何在 C# 控制台应用中检查 OCR 语言支持的示意图")
 
 ## 快速答案

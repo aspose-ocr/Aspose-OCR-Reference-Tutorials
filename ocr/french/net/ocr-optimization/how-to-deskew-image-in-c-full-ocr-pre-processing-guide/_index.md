@@ -47,7 +47,7 @@ dotnet add package Aspose.OCR
 
 ---
 
-![Exemple de redressement d'image](/images/deskew-example.png "comment redresser une image")
+
 
 *Texte alternatif : comment redresser une image – avant et après le traitement*
 

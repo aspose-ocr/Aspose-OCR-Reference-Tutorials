@@ -237,4 +237,4 @@ class JsonExportExample
 
 ---  
 
-![Διάγραμμα c# ocr tutorial](image.png "Διάγραμμα που απεικονίζει τη ροή OCR")
+

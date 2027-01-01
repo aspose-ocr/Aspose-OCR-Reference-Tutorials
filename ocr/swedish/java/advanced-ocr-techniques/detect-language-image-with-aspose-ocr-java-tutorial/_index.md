@@ -149,7 +149,7 @@ Happy coding, and may your OCR pipelines be ever accurate!
 
 ---
 
-![detect language image example](detect-language-image.png "detect language image example")
+
 [detect language image example](detect-language-image.png "detect language image example")
 
 **Senast uppdaterad:** 2026-12-29  

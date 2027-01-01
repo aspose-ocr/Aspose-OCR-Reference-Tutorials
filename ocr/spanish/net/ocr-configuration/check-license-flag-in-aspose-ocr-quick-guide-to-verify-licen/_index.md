@@ -226,4 +226,4 @@ Ahora sabes exactamente **cómo verificar la bandera de licencia** para Aspose O
 
 Si encontraste algún inconveniente, deja un comentario abajo. ¡Feliz codificación, y que tus ejecuciones OCR permanezcan totalmente licenciadas!
 
-![captura de pantalla de verificar bandera de licencia](/images/check-license-flag.png "verificar bandera de licencia en la salida de consola de Aspose OCR")
+

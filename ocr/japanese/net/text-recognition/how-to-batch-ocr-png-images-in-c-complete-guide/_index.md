@@ -105,7 +105,7 @@ class Program
 
 > **期待される出力:** `image01.png` に対しては `image01.txt` が生成され、認識された文字列が格納されます。コンソールには書き込みが完了したファイル名が順に表示されます。
 
-![バッチ OCR の概要図](how-to-batch-ocr-diagram.png "C# で PNG 画像をバッチ OCR する流れを示す図")
+
 
 ---
 

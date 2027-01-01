@@ -160,7 +160,7 @@ Figyeld meg, hogy az LLM:
 
 ## 🎨 Vizuális áttekintés (OCR futtatása képen munkafolyamat)
 
-![OCR futtatása képen munkafolyamat](run_ocr_on_image_workflow.png "Diagram, amely bemutatja az OCR futtatása képen csővezetékét a modell letöltésétől a tisztított kimenetig")
+
 
 A fenti diagram összefoglalja a teljes csővezetéket: **Hugging Face modell letöltése → LLM konfigurálása → AI inicializálása → OCR motor → AI post‑processzor → tisztított OCR szöveg**.
 

@@ -241,7 +241,7 @@ Wenn die Ausgabe unleserlich aussieht, prüfen Sie, ob das Quellbild nicht um me
 
 ## Bildbeispiel (Visuelle Hilfe)
 
-![Beispiel zum Entneigen von Bildern](/images/deskew-example.png)
+
 
 *Das Bild zeigt ein Vorher/Nachher einer um 12° gedrehten, verrauschten Aufnahme, die entneigt und bereinigt wurde.*
 

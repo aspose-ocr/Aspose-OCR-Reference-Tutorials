@@ -225,6 +225,6 @@ Se incontri problemi—magari la libreria OCR che hai scelto usa un'API diversa�
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Estrarre Testo da Immagini – Nozioni di Base OCR con Aspose.OCR per Java](/ocr/english/java/ocr-basics/)
-- [Come riconoscere TIFF con Aspose.OCR per Java](/ocr/english/java/ocr-operations/recognize-tiff/)
-- [Come fare OCR su Testo di Immagine con Lingua usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Estrarre Testo da Immagini – Nozioni di Base OCR con Aspose.OCR per Java](/ocr/it/java/ocr-basics/)
+- [Come riconoscere TIFF con Aspose.OCR per Java](/ocr/it/java/ocr-operations/recognize-tiff/)
+- [Come fare OCR su Testo di Immagine con Lingua usando Aspose.OCR](/ocr/it/java/ocr-operations/perform-ocr-language-selection/)

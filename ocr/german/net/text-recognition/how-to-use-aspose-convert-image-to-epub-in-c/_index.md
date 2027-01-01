@@ -204,4 +204,4 @@ Wir haben gerade **how to use Aspose** gezeigt, um **convert image to epub**, **
 
 Bereit für die nächste Herausforderung? Versuchen Sie, die OCR‑Spracherkennung hinzuzufügen, oder integrieren Sie diesen Ablauf in eine Web‑API, damit Benutzer Bilder hochladen und sofort ePub‑Dateien erhalten können. Viel Spaß beim Coden und beim Verwandeln dieser staubigen Scans in elegante digitale Bücher! 
 
-![how to use aspose OCR to create an ePub file](/images/aspose-ocr-epub.png)
+

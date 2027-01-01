@@ -46,7 +46,7 @@ Probereme vše, co vás může zajímat: proč byste měli načíst arabský jaz
 
 Žádné další nástroje třetích stran nejsou potřeba; Aspose se postará o vše od dekódování obrázku po správu jazykových modelů.
 
-![příklad rozpoznání textu na obrázku](/images/recognize-image-text-arabic-receipt.png "Diagram ukazující rozpoznání textu na obrázku z arabské účtenky")
+
 
 ## Krok 1: Nastavení projektu a instalace Aspose OCR
 

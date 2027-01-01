@@ -213,7 +213,7 @@ Si vous exécutez le code dans un conteneur Docker avec une RAM limitée, défin
 
 ## Vue d’ensemble visuelle
 
-![exemple de comment effectuer OCR en C#](ocr-example.png "exemple de comment effectuer OCR en C#")
+
 
 *La capture d’écran montre la sortie complète de la console après l’exécution du code d’exemple.*
 

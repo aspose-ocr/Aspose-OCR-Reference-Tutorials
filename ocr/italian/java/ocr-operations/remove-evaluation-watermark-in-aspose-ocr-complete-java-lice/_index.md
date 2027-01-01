@@ -167,7 +167,7 @@ Questo approccio ibrido garantisce che la tua applicazione non vada in crash per
 
 ## Illustrazione
 
-![Diagramma che mostra come l'app Java contatta il server di licenze per recuperare il file .lic e poi esegue OCR senza watermark – flusso di rimozione del watermark di valutazione](/images/remove-evaluation-watermark-diagram.png)
+
 
 *Alt text:* *Diagramma che illustra il recupero della licenza basato su server per Aspose OCR Java.*
 

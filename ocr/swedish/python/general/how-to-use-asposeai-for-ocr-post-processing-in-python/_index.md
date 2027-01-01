@@ -204,6 +204,6 @@ Lycka till med kodningen!
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [hur man kör OCR med Aspose AI – Steg‑för‑steg guide](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
-- [Hur man korrigerar OCR‑resultat med Aspose OCR och Hugging Face – Steg‑för‑steg](/ocr/english/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
-- [Hur man frigör OCR‑resurser i Python – Steg‑för‑steg guide](/ocr/english/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/)
+- [hur man kör OCR med Aspose AI – Steg‑för‑steg guide](/ocr/sv/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
+- [Hur man korrigerar OCR‑resultat med Aspose OCR och Hugging Face – Steg‑för‑steg](/ocr/sv/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
+- [Hur man frigör OCR‑resurser i Python – Steg‑för‑steg guide](/ocr/sv/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/)

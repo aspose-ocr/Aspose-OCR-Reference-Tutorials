@@ -201,6 +201,6 @@ Happy coding!
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดตัวอย่างทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑ต่อ‑ขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ในโครงการของคุณเอง
 
-- [วิธีรัน OCR ด้วย Aspose AI – คู่มือขั้นตอน‑ต่อ‑ขั้นตอน](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
-- [วิธีแก้ไขผลลัพธ์ OCR ด้วย Aspose OCR และ Hugging Face – ขั้นตอน‑ต่อ‑ขั้นตอน](/ocr/english/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
-- [วิธีปล่อยทรัพยากร OCR ใน Python – คู่มือขั้นตอน‑ต่อ‑ขั้นตอน](/ocr/english/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/)
+- [วิธีรัน OCR ด้วย Aspose AI – คู่มือขั้นตอน‑ต่อ‑ขั้นตอน](/ocr/th/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
+- [วิธีแก้ไขผลลัพธ์ OCR ด้วย Aspose OCR และ Hugging Face – ขั้นตอน‑ต่อ‑ขั้นตอน](/ocr/th/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
+- [วิธีปล่อยทรัพยากร OCR ใน Python – คู่มือขั้นตอน‑ต่อ‑ขั้นตอน](/ocr/th/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/)

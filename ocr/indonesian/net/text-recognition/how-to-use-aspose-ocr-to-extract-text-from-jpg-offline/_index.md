@@ -232,6 +232,6 @@ Ada pertanyaan tentang kasus tepi, penyetelan kinerja, atau integrasi dengan pro
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-- [Cara Menggunakan Aspose untuk Mengenali Gambar dari Stream dalam OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Cara Menggunakan Aspose OCR untuk Hasil JSON dalam Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Cara Menggunakan Aspose untuk Mengenali Gambar dari Stream dalam OCR Image Recognition](/ocr/id/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Cara Menggunakan Aspose OCR untuk Hasil JSON dalam Image Recognition](/ocr/id/net/text-recognition/get-result-as-json/)
+- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/id/net/ocr-configuration/ocr-operation-with-language-selection/)

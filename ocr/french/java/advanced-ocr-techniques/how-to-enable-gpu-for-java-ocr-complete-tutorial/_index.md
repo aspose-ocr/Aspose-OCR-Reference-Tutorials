@@ -215,7 +215,7 @@ Aspose OCR travaille avec des flux d’image, vous devez donc rasteriser chaque 
 
 ## Résumé visuel
 
-![comment activer le GPU pour le moteur Java OCR](/images/gpu-ocr.png "Diagramme montrant le pipeline OCR accéléré par GPU")
+
 
 *Le diagramme illustre le flux depuis le chargement de l’image → OCR activé GPU → extraction du texte.*
 

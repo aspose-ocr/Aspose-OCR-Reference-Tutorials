@@ -285,4 +285,4 @@ Prossimi passi? Prova a inviare il JSON a un front‑end che disegna i bounding 
 
 Hai altre domande su OCR, Aspose o la gestione del JSON? Lascia un commento qui sotto, e buona programmazione! 
 
-![Esempio di immagine di ricevuta per riconoscere testo da immagine](receipt.jpg "Esempio di immagine di ricevuta")
+

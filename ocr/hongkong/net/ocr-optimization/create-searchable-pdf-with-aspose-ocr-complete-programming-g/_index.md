@@ -46,7 +46,7 @@ url: /zh-hant/net/ocr-optimization/create-searchable-pdf-with-aspose-ocr-complet
 
 ---
 
-![Aspose OCR 產生的可搜尋 PDF 範例 – 建立可搜尋 PDF 示例](images/searchable-pdf-sample.png "建立可搜尋 PDF 示例")
+
 
 ## 步驟 1：建立可搜尋 PDF – 啟用 GPU 並設定資源路徑  
 
@@ -193,6 +193,6 @@ Console.WriteLine(ocrEngine.GetResultAsJson());
 
 ## 相關教學
 
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [How to extract table from image using Aspose.OCR for .NET](/ocr/english/net/text-recognition/recognize-table/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/zh-hant/net/text-recognition/recognize-pdf/)
+- [How to extract table from image using Aspose.OCR for .NET](/ocr/zh-hant/net/text-recognition/recognize-table/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/zh-hant/java/ocr-operations/perform-ocr-language-selection/)

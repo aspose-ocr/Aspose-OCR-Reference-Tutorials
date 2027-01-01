@@ -233,7 +233,7 @@ Potongan kode ini menunjukkan skenario dunia nyata di mana Anda *extract text fr
 
 Jika Anda ingin petunjuk visual dalam artikel, Anda dapat menyisipkan screenshot output console:
 
-![output console tutorial c# OCR yang menampilkan teks yang diekstrak](/images/ocr-console.png)
+
 
 ## Pertanyaan Umum & Kasus Tepi
 

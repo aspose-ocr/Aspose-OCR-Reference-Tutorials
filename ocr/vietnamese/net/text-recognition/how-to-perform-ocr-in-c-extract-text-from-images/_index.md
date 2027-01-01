@@ -236,6 +236,6 @@ Bây giờ bạn đã biết **cách thực hiện OCR** trong C# với Aspose.O
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách sử dụng OCR trong C# – Trích xuất văn bản từ tệp hình ảnh](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-files/)
-- [Chuyển đổi hình ảnh thành văn bản trong C# với Aspose OCR – Hướng dẫn chi tiết](/ocr/english/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
-- [Cách thực hiện OCR trong C# – Trích xuất văn bản và ghi JSON](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-and-write-json/)
+- [Cách sử dụng OCR trong C# – Trích xuất văn bản từ tệp hình ảnh](/ocr/vi/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-files/)
+- [Chuyển đổi hình ảnh thành văn bản trong C# với Aspose OCR – Hướng dẫn chi tiết](/ocr/vi/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
+- [Cách thực hiện OCR trong C# – Trích xuất văn bản và ghi JSON](/ocr/vi/net/text-recognition/how-to-perform-ocr-in-c-extract-text-and-write-json/)

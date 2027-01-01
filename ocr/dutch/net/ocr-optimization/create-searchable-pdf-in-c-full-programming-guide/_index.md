@@ -49,7 +49,7 @@ Aan het einde van deze gids kun je:
 
 Als je dat hebt, duiken we erin.
 
-![Maak doorzoekbare PDF met Aspose OCR](image.png "Maak doorzoekbare PDF met Aspose OCR")
+
 
 ## Maak doorzoekbare PDF – Overzicht
 

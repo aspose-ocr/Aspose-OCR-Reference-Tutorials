@@ -39,7 +39,7 @@ url: /th/python/general/extract-text-from-pdf-with-ocr-engine-python-step-by-ste
 
 ---
 
-![Diagram showing the OCR engine processing a PDF and outputting structured text.](images/ocr_flow.png "แผนภาพการดึงข้อความจาก PDF ด้วย OCR")  
+  
 *ข้อความแทนภาพ: แผนภาพการดึงข้อความจาก PDF แสดงขั้นตอนการประมวลผล OCR*
 
 ## ข้อกำหนดเบื้องต้น

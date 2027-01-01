@@ -270,6 +270,6 @@ A: 设置 `ocrEngine.Language = OcrLanguage.Arabic`。JSON 包含正确的文本
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式。每个资源都包含完整的可运行代码示例和逐步说明。
 
-- [在 C# 中从图像识别文本 – OCR 与 JSON 完整指南](/ocr/english/net/text-recognition/recognize-text-from-image-in-c-complete-guide-to-ocr-and-jso/)
-- [使用 Aspose OCR 将图像转换为文本 – 步骤指南](/ocr/english/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
-- [如何使用 Aspose.OCR for .NET 从图像提取文本](/ocr/english/net/text-recognition/get-recognition-result/)
+- [在 C# 中从图像识别文本 – OCR 与 JSON 完整指南](/ocr/zh/net/text-recognition/recognize-text-from-image-in-c-complete-guide-to-ocr-and-jso/)
+- [使用 Aspose OCR 将图像转换为文本 – 步骤指南](/ocr/zh/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
+- [如何使用 Aspose.OCR for .NET 从图像提取文本](/ocr/zh/net/text-recognition/get-recognition-result/)

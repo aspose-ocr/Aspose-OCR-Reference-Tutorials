@@ -221,7 +221,7 @@ Mindezek a kiterjesztések ugyanazon alapminta alapján épülnek: egyszer letö
 
 Alább egy egyszerű folyamatábra látható, amely összefoglalja az offline OCR csővezetékét.  
 
-![Extract text from image flow diagram showing download → configure → load image → recognize → output](/images/ocr-flow.png)
+
 
 *Kép alternatív szövege:* *Kép szövegének kinyerése – offline OCR csővezeték ábrázolása.*
 

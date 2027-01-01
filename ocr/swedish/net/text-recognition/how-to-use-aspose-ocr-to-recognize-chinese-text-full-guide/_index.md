@@ -40,7 +40,7 @@ Vid slutet av den här guiden har du en körbar C#-konsolapp som kan läsa en ki
 
 Det är allt—inget mer. Låt oss börja.
 
-![How to Use Aspose OCR example](/images/how-to-use-aspose-ocr.png "how to use aspose OCR example")
+
 
 ## Steg 1: Installera Aspose.OCR NuGet‑paketet
 

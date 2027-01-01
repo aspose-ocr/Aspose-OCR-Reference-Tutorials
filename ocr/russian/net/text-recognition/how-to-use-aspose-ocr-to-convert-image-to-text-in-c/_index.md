@@ -233,4 +233,4 @@ namespace AsposeOcrDemo
 
 Счастливого кодинга, и пусть ваши изображения всегда будут кристально чистыми! 
 
-![How to use Aspose OCR example](/images/aspose-ocr-demo.png "how to use aspose OCR screenshot showing console output")
+

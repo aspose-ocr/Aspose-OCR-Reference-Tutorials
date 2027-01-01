@@ -196,7 +196,7 @@ for page, result in zip(tiff_image.pages, page_results):
     page.show()   # Opens the annotated page
 ```
 
-![PythonでOCRを使用する方法 – TIFFページ上のOCRオーバーレイ](ocr_overlay_example.png)
+
 
 *Alt text:* PythonでOCRを使用する方法 – 認識されたテキストをTIFFページ上に視覚的にオーバーレイした例。
 
@@ -234,6 +234,6 @@ for page, result in zip(tiff_image.pages, page_results):
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Aspose OCRで画像からテキストを抽出 – ステップバイステップガイド](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Aspose.OCR for JavaでTIFFからテキストを抽出する方法](/ocr/english/java/ocr-operations/recognize-tiff/)
-- [Aspose OCRを使用したストリームからの画像テキスト抽出の実行方法](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Aspose OCRで画像からテキストを抽出 – ステップバイステップガイド](/ocr/ja/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Aspose.OCR for JavaでTIFFからテキストを抽出する方法](/ocr/ja/java/ocr-operations/recognize-tiff/)
+- [Aspose OCRを使用したストリームからの画像テキスト抽出の実行方法](/ocr/ja/net/image-and-drawing-recognition/recognize-image-from-stream/)

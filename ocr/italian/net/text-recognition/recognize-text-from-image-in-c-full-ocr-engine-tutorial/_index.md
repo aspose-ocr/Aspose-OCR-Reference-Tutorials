@@ -249,6 +249,6 @@ Prova il codice, personalizzalo,
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come usare Aspose OCR per ottenere risultati JSON nel riconoscimento delle immagini](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Estrarre il testo da un'immagine in C# con selezione della lingua usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Convertire immagine in testo – Eseguire OCR su un'immagine da URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Come usare Aspose OCR per ottenere risultati JSON nel riconoscimento delle immagini](/ocr/it/net/text-recognition/get-result-as-json/)
+- [Estrarre il testo da un'immagine in C# con selezione della lingua usando Aspose.OCR](/ocr/it/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Convertire immagine in testo – Eseguire OCR su un'immagine da URL](/ocr/it/net/ocr-optimization/perform-ocr-on-image-from-url/)

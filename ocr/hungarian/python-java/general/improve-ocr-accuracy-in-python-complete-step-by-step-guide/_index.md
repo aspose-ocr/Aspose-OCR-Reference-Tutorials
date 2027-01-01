@@ -62,7 +62,7 @@ Nem szükséges külső könyvtár az OCR SDK‑n kívül, de Python 3.8+ és 
 
 ---
 
-![Diagram showing steps to improve OCR accuracy in Python](image.png "Improve OCR accuracy workflow")
+
 
 *Alt szöveg: OCR pontosság javításának munkafolyamatai, amely bemutatja az előfeldolgozási és felismerési lépéseket.*
 
@@ -244,5 +244,5 @@ Van kérdésed egy konkrét kép típussal kapcsolatban, vagy szeretnéd tudni, 
 
 ## Mit érdemes még tanulni?
 
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/hu/net/ocr-optimization/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/hu/net/ocr-optimization/prepare-rectangles/)

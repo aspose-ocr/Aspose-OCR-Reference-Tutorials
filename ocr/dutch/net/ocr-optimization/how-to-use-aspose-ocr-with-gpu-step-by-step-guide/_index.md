@@ -29,7 +29,7 @@ Heb je ooit een stapel gescande facturen in een oogwenk moeten verwerken, maar b
 
 Beschouw het als een koffiepauze‑walkthrough—geen poespas, alleen de stukjes die je kunt copy‑paste in Visual Studio en de magie kunt zien gebeuren. Aan het einde heb je een zelfstandige C# console‑app die draait op elke moderne Windows‑machine met een NVIDIA‑ of AMD‑GPU.
 
-![how to use aspose OCR with GPU](/images/aspose-gpu-example.png)
+
 
 ## Wat je nodig hebt
 

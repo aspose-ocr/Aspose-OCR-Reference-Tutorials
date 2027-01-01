@@ -226,4 +226,4 @@ Viel Spaß beim Coden und mögen Ihre OCR‑Pipelines stets schnell sein!
 
 ---
 
-![Diagramm, das den Ablauf eines c# ocr tutorial zeigt, das ein TIFF lädt, das Bild mit GPU verarbeitet, OCR ausführt und Text ausgibt](csharp-ocr-tutorial-diagram.png "c# ocr tutorial Diagramm – Bild mit GPU verarbeiten, um Text aus TIFF zu extrahieren")
+

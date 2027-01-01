@@ -145,7 +145,7 @@ De **verwachte output** is een UTF‑8‑gecodeerd `.hocr`‑bestand dat er onge
 
 Als je de PDF‑sectie uitcommentarieert, krijg je ook `article_searchable.pdf`, die je in elke PDF‑viewer kunt openen en met de **Ctrl + F**‑zoekbalk direct woorden kunt vinden.
 
-![Voorbeeldoutput OCR op afbeelding](example.png "OCR op afbeelding – hOCR- en PDF-resultaten")
+
 
 ## Hoe tekst uit PNG te extraheren met OcrEngine
 

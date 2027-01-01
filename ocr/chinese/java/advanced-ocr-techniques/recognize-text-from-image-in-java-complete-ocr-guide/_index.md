@@ -215,6 +215,6 @@ try (Stream<Path> files = Files.list(dir)) {
 
 以下教程涵盖与本指南紧密相关的主题，帮助你在已有技术之上进一步深入。每篇资源都提供完整可运行的代码示例，并配有逐步解释，助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何使用 Aspose.OCR 进行语言识别的图像 OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [使用 Aspose.OCR 检测区域模式从 Java 提取图像文字](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [image to text java：使用 Aspose.OCR 将图像转换为文字](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [如何使用 Aspose.OCR 进行语言识别的图像 OCR](/ocr/zh/java/ocr-operations/perform-ocr-language-selection/)
+- [使用 Aspose.OCR 检测区域模式从 Java 提取图像文字](/ocr/zh/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [image to text java：使用 Aspose.OCR 将图像转换为文字](/ocr/zh/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

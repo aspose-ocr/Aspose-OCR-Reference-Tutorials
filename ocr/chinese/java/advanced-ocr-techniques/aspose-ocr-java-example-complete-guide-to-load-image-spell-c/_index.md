@@ -67,7 +67,7 @@ public class AsposeOcrDemo {
 
 > **为什么重要：** `setImage` 调用是 **加载图像 OCR** 的核心。没有有效的图像，引擎无从识别，只会返回空字符串或抛出异常。  
 
-![aspose ocr java example loading image](image.png){alt="aspose ocr java example loading image"}
+
 
 ---
 
@@ -175,6 +175,6 @@ The OCR engine has successfully recognized and corrected the content.
 
 以下教程涵盖与本指南紧密相关的主题，帮助你进一步掌握 API 功能并探索不同实现方式：
 
-- [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Aspose OCR Java Example – Recognizing Lines in Images](/ocr/english/java/advanced-ocr-techniques/recognize-lines/)
+- [How to Set License and Verify Aspose.OCR License in Java](/ocr/zh/java/ocr-basics/set-license/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/zh/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR Java Example – Recognizing Lines in Images](/ocr/zh/java/advanced-ocr-techniques/recognize-lines/)

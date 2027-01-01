@@ -58,7 +58,7 @@ Bu öğreticide, **preprocesses image for OCR** yapan, görüntüyü düzeltme, 
 
 Hepsi bu. Ek yerel kütüphane yok, Docker konteyneri yok—sadece saf yönetilen kod.
 
-![Görüntüyü nasıl düzeltileceğini, gürültünün nasıl giderileceğini, kontrastın nasıl artırılacağını ve ardından OCR işlemini gösteren diyagram](/images/ocr-pipeline.png "Görüntüyü düzeltme iş akışı – OCR öncesi ön işleme adımları")
+
 
 *Görsel alt metni: “Görüntüyü düzeltme iş akışı, OCR için ön işleme adımlarını gösteriyor.”*
 
@@ -217,6 +217,6 @@ Tüm bunlar C#'ta 30 satırın altında ve harici yerel bağımlılıklar olmada
 
 ## İlgili Öğreticiler
 
-- [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/tr/net/ocr-optimization/preprocessing-filters-for-image/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/tr/net/ocr-optimization/prepare-rectangles/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/tr/net/ocr-settings/set-threshold-value/)

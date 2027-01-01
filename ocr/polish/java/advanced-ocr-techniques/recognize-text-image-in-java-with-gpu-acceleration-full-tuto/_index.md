@@ -250,6 +250,6 @@ Jeśli podobał Ci się ten przewodnik, sprawdź nasze powiązane tutoriale o **
 
 ## Powiązane tutoriale
 
-- [Wyodrębnianie obrazów tekstowych – podstawy OCR z Aspose.OCR dla Java](/ocr/english/java/ocr-basics/)
-- [Wyodrębnianie tekstu z obrazu w Javie przy użyciu trybu wykrywania obszarów Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Jak wykonać OCR tekstu obrazu z wyborem języka przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Wyodrębnianie obrazów tekstowych – podstawy OCR z Aspose.OCR dla Java](/ocr/pl/java/ocr-basics/)
+- [Wyodrębnianie tekstu z obrazu w Javie przy użyciu trybu wykrywania obszarów Aspose.OCR](/ocr/pl/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Jak wykonać OCR tekstu obrazu z wyborem języka przy użyciu Aspose.OCR](/ocr/pl/java/ocr-operations/perform-ocr-language-selection/)

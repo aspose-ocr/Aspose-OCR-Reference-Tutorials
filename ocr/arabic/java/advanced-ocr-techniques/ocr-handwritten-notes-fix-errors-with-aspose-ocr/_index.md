@@ -250,7 +250,7 @@ public class SpellCheckDemo {
 
 لا تتردد في تعديل المثال، إضافة قواميسك الخاصة، ومشاركة تجاربك في التعليقات. برمجة سعيدة!
 
-![Screenshot showing corrected OCR output for handwritten notes](/images/ocr_handwritten_notes_result.png "ocr handwritten notes output")
+
 
 ---
 

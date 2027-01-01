@@ -40,7 +40,7 @@ Before we dive in, make sure you have:
 
 That’s it—no extra libraries, no crazy configuration. Ready? Let’s roll.
 
-![Create searchable PDF example](create-searchable-pdf.png "create searchable pdf example")
+
 
 ## Step 1 – Initialize the OCR Engine (Create Searchable PDF)
 

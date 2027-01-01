@@ -207,7 +207,7 @@ Now that you know **how to use Aspose** لتدفق أساسي، فكر في ال
 
 فيما يلي مخطط بسيط لتدفق البيانات. نص alt يحتوي عمدًا على الكلمة المفتاحية الأساسية من أجل إمكانية الوصول وتحسين محركات البحث.
 
-![Diagram showing image input → Aspose OCR engine → DOCX output (create docx from image)](ocr-flow.png "OCR flow – create docx from image")
+
 
 ---
 

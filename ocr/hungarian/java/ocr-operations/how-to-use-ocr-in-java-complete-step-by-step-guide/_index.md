@@ -194,4 +194,4 @@ Készen állsz a következő lépésre? Próbáld ki a ROI téglalap cseréjét,
 
 További kérdéseid vannak az OCR-rel, a kép előfeldolgozással vagy a Java integrációval kapcsolatban? Hagyj egy megjegyzést, és jó kódolást! 
 
-![Hogyan használjunk OCR-t példa](/images/ocr-demo.png "hogyan használjunk OCR – Java példa az előfeldolgozás és az eredmény bemutatásával")
+

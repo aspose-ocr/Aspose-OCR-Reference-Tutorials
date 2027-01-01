@@ -38,7 +38,7 @@ Ebben az útmutatóban egy teljes, vég‑től‑végig megoldáson vezetünk v�
 
 Ennyi. Ha ezek megvannak, közvetlenül a kódba ugorhatunk.
 
-![hogyan OCR-eljünk képet példa](/images/ocr-demo.png){alt="hogyan OCR-eljünk képet példa"}
+
 
 ## 1. lépés: Az OCR motor inicializálása – hogyan OCR-eljünk képet helyesen  
 

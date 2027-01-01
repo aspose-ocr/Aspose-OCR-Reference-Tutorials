@@ -79,7 +79,7 @@ Kết thúc phần này, bạn sẽ có một lớp Java tự chứa có thể *
 
 Nếu bất kỳ mục nào trên đây còn lạ, hãy tạm dừng và lấy những thứ còn thiếu. Phần còn lại của hướng dẫn giả định bạn đã sẵn sàng.
 
-![Sơ đồ minh họa cách đọc văn bản OCR từ nhiều hình ảnh một cách song song](read-ocr-text-diagram.png)
+
 
 *Hình ảnh mô tả: Sơ đồ minh họa cách đọc văn bản OCR từ nhiều hình ảnh một cách song song.*
 
@@ -306,6 +306,6 @@ Nếu gặp khó khăn, hãy để lại bình luận bên dưới hoặc xem t�
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh cùng giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/vi/java/ocr-basics/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/vi/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/vi/java/ocr-operations/perform-ocr-language-selection/)

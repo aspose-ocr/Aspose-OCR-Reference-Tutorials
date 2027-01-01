@@ -166,7 +166,7 @@ namespace SearchablePdfDemo
 
 Zapisz, zbuduj i uruchom (`dotnet run`). Jeśli wszystko jest poprawnie skonfigurowane, zobaczysz wiadomość ✅ oraz nowy przeszukiwalny PDF w folderze `YOUR_DIRECTORY`.
 
-![Przykład tworzenia przeszukiwalnego PDF](/images/searchable-pdf.png "Utwórz przeszukiwalny PDF z obrazu przy użyciu Aspose OCR")
+
 
 ## Najczęściej zadawane pytania
 

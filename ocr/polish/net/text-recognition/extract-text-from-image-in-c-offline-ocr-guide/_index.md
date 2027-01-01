@@ -146,7 +146,7 @@ class OfflineModeTutorial
 
 Uruchom program (`dotnet run` w terminalu lub naciśnij F5 w Visual Studio) i obserwuj wyjście konsoli. Jeśli wszystko jest poprawnie podłączone, właśnie **wyodrębniłeś tekst z obrazu** bez opuszczania swojego komputera.
 
-![Wyodrębnianie tekstu z obrazu przy użyciu trybu offline Aspose OCR](extract-text-image.png)
+
 
 *Tekst alternatywny obrazu: „wyodrębnić tekst z obrazu przy użyciu trybu offline Aspose OCR”*  
 

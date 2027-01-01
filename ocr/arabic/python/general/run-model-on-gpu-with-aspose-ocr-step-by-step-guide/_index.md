@@ -129,7 +129,7 @@ print(result.text)
 
 ## ملخص بصري
 
-![Run model on GPU diagram](run-model-on-gpu.png "Diagram showing model download, GPU layer allocation, and inference flow")
+
 
 *Alt text:* *مخطط تشغيل النموذج على وحدة معالجة الرسومات يوضح تحميل مستودع Hugging Face، تخصيص طبقات GPU، وتدفق الاستدلال.*
 

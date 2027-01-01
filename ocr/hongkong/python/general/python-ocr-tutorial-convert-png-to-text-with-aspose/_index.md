@@ -251,4 +251,4 @@ python python_ocr_tutorial.py
 
 以下教學涵蓋與本指南密切相關的主題，並以此為基礎延伸技術。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在專案中探索其他實作方式。
 
-- [Python OCR 教學：從影像中提取表格文字](/ocr/english/python-java/general/python-ocr-tutorial-extract-table-text-from-images/)
+- [Python OCR 教學：從影像中提取表格文字](/ocr/zh-hant/python-java/general/python-ocr-tutorial-extract-table-text-from-images/)

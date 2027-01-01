@@ -38,7 +38,7 @@ url: /hi/net/ocr-optimization/how-to-ocr-image-boost-contrast-remove-noise/
 
 बस इतना ही। अगर आपके पास ये सब है, तो हम सीधे कोड की ओर बढ़ सकते हैं।
 
-![इमेज OCR कैसे करें उदाहरण](/images/ocr-demo.png){alt="इमेज OCR कैसे करें उदाहरण"}
+
 
 ## चरण 1: OCR इंजन को इनिशियलाइज़ करें – इमेज OCR सही तरीके से  
 

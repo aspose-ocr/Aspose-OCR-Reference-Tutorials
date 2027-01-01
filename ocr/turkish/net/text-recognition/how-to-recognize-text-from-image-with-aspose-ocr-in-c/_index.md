@@ -198,6 +198,6 @@ Ek diller, daha büyük toplular veya son‑işlem mantığıyla denemeler yapma
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.OCR kullanarak dil seçimiyle C# içinde görüntü metni çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose OCR ile birden çok dil için metin görüntüsü tanıma](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [ocr ön işleme hattı – C# içinde Görüntüden Metin Tanıma](/ocr/english/net/ocr-optimization/ocr-preprocessing-pipeline-how-to-recognize-text-from-image/)
+- [Aspose.OCR kullanarak dil seçimiyle C# içinde görüntü metni çıkarma](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose OCR ile birden çok dil için metin görüntüsü tanıma](/ocr/tr/net/ocr-settings/working-with-different-languages/)
+- [ocr ön işleme hattı – C# içinde Görüntüden Metin Tanıma](/ocr/tr/net/ocr-optimization/ocr-preprocessing-pipeline-how-to-recognize-text-from-image/)

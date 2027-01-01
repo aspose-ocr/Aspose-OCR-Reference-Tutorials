@@ -38,7 +38,7 @@ url: /ru/net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-in-c-st
 
 Никаких сторонних сложных инструментов — только библиотека Aspose.OCR и немного знаний C#.
 
-![Пример исправления наклона изображения](/images/deskew-demo.png "Как исправить наклон изображения – оригинал vs исправленное")
+
 
 ---
 

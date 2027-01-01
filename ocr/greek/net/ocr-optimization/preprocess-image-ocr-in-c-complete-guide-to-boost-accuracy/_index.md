@@ -178,4 +178,4 @@ The quick brown fox jumps over the lazy dog.
 
 Καλό κώδικα, και να είναι πάντα το OCR σας κρυστάλλινα καθαρό!
 
-![παράδειγμα προεπεξεργασίας OCR εικόνας](/images/ocr-preprocess-example.png "Εικονογράφηση των βημάτων προεπεξεργασίας για OCR")
+

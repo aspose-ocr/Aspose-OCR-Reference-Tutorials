@@ -150,7 +150,7 @@ Evaluation limit remaining: 9873
 
 Your numbers will differ based on the image content and your current quota, but the structure stays the same.
 
-![how to recognize text example](ocr-screenshot.png "how to recognize text example")
+
 
 ## Common Questions & Edge Cases
 

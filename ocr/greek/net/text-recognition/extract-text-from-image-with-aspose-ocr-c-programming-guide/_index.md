@@ -187,4 +187,4 @@ namespace ExtractCyrillicDemo
 
 Δοκιμάστε το με τις δικές σας στιγμιότυπες, αντικαταστήστε το language pack με Αραβικά ή Κινέζικα, και δείτε πώς το ίδιο μοτίβο λειτουργεί παγκοσμίως. Καλό προγραμματισμό, και εύχομαι τα αποτελέσματα OCR σας να είναι πάντα kristall‑clear! 
 
-![Extract text from image example](extract-text-from-image.png "Extract text from image example")
+

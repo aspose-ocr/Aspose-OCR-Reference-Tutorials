@@ -48,7 +48,7 @@ pip install aspose-ocr-python-net
 
 Ennyi. Merüljünk el benne.
 
-![hogyan javítsuk az OCR példát](/images/ocr-improvement.png "hogyan javítsuk az OCR képernyőkép, nyers vs javított szöveg")
+
 
 ## 1. lépés – OCR motor létrehozása (Az OCR alapjainak javítása)
 

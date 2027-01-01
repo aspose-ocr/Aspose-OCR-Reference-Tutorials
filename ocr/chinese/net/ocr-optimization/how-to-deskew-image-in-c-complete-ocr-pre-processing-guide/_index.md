@@ -57,7 +57,7 @@ url: /zh/net/ocr-optimization/how-to-deskew-image-in-c-complete-ocr-pre-processi
 
 就这些。无需额外的本地库，也不需要 Docker 容器——纯托管代码即可。
 
-![展示如何校正图像倾斜、去噪、提升对比度，然后进行 OCR 的流程图](/images/ocr-pipeline.png "如何校正图像倾斜的工作流 – OCR 前的预处理步骤")
+
 
 *图片说明：“展示如何校正图像倾斜的工作流，说明 OCR 的预处理步骤。”*
 
@@ -220,6 +220,6 @@ Console.WriteLine($"Clean confidence: {cleanConfidence:P2}");
 
 ## 相关教程
 
-- [使用 Aspose.OCR 过滤器进行 .NET 图像 OCR 预处理](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [通过在 OCR 中准备矩形来提取图像文字](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [在 OCR 图像识别中设置阈值](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [使用 Aspose.OCR 过滤器进行 .NET 图像 OCR 预处理](/ocr/zh/net/ocr-optimization/preprocessing-filters-for-image/)
+- [通过在 OCR 中准备矩形来提取图像文字](/ocr/zh/net/ocr-optimization/prepare-rectangles/)
+- [在 OCR 图像识别中设置阈值](/ocr/zh/net/ocr-settings/set-threshold-value/)

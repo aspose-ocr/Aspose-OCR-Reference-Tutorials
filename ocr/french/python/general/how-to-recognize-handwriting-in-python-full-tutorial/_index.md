@@ -39,7 +39,7 @@ Nous couvrirons tout, de l'installation de la bibliothèque à l'ajustement des 
 
 Si vous avez ces éléments prêts, plongeons‑y.
 
-![Exemple de reconnaissance d'écriture manuscrite](/images/handwritten-sample.jpg "Exemple de reconnaissance d'écriture manuscrite")
+
 
 *(Texte alternatif : « exemple de reconnaissance d'écriture manuscrite montrant une note manuscrite numérisée »)*
   

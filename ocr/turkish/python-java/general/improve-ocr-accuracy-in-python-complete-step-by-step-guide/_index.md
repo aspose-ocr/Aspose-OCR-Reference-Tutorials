@@ -62,7 +62,7 @@ OCR SDK dışındaki ek kütüphanelere gerek yok, ancak Python 3.8+ ve okumak
 
 ---
 
-![Diagram showing steps to improve OCR accuracy in Python](image.png "Improve OCR accuracy workflow")
+
 
 *Alt metin: OCR doğruluğunu artırma iş akışını gösteren, ön‑işleme ve tanıma adımlarını açıklayan diyagram.*
 
@@ -244,5 +244,5 @@ Belirli bir görüntü türü hakkında sorularınız mı var ya da bunu bir web
 
 ## Sonraki Öğrenmeniz Gerekenler
 
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/tr/net/ocr-optimization/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/tr/net/ocr-optimization/prepare-rectangles/)

@@ -205,6 +205,6 @@ Tiếp theo là gì? Hãy thử đưa văn bản đã trích xuất vào một p
 
 Chúc lập trình vui vẻ! Nếu bạn gặp bất kỳ khó khăn nào, hãy để lại bình luận bên dưới—cùng nhau giải quyết.
 
-![Screenshot of OCR result in console – recognize text from image](/images/ocr_console_result.png "recognize text from image example")
+
 
 ---

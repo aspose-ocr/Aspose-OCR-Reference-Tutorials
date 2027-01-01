@@ -69,7 +69,7 @@ Avrai bisogno dei seguenti elementi prima di iniziare:
 
 È tutto. Nessun servizio esterno, nessun credito cloud, solo la tua macchina e lo stack di driver corretto.
 
-![Flusso di lavoro OCR GPU – come abilitare l'elaborazione GPU](gpu-ocr-workflow.png)
+
 
 [Flusso di lavoro OCR GPU – come abilitare l'elaborazione GPU](gpu-ocr-workflow.png)
 

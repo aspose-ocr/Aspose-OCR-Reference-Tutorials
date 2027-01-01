@@ -249,12 +249,12 @@ Co dalej? Spróbuj przekazać wyodrębnione ciągi znaków do indeksu wyszukiwan
 
 Masz pytania dotyczące obsługi zaszyfrowanych PDF‑ów lub integracji z przechowywaniem w chmurze? zostaw komentarz poniżej — happy coding!
 
-![Diagram przedstawiający przepływ OCR PDF – jak wykonać OCR PDF, wczytać PDF ze strumienia, rozpoznawać strony i wyodrębniać tekst](ocr-pdf-workflow.png "diagram przepływu OCR PDF")
+
 
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki pokazane w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak wykonać OCR PDF w .NET z Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Jak wyodrębnić tekst z obrazu przy użyciu Aspose.OCR dla .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Jak wyodrębnić tekst z archiwów ZIP przy użyciu Aspose.OCR dla .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [Jak wykonać OCR PDF w .NET z Aspose.OCR](/ocr/pl/net/text-recognition/recognize-pdf/)
+- [Jak wyodrębnić tekst z obrazu przy użyciu Aspose.OCR dla .NET](/ocr/pl/net/text-recognition/get-recognition-result/)
+- [Jak wyodrębnić tekst z archiwów ZIP przy użyciu Aspose.OCR dla .NET](/ocr/pl/net/ocr-configuration/ocr-operation-with-archive/)

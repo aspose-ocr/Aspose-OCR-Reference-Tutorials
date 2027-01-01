@@ -127,7 +127,7 @@ Po spuštění programu by se mělo zobrazit něco jako:
 
 Jedná se o hindštinu „Hello World“ extrahovanou z obrázku — důkaz, že jste úspěšně **stáhli OCR** zdroje, nakonfigurovali engine a **rozpoznali text z obrázku**.
 
-![Jak stáhnout OCR zdroje diagram](images/ocr-download-diagram.png "Jak stáhnout OCR zdroje")
+
 
 *Alt text obrázku: Jak stáhnout OCR zdroje pro offline zpracování.*
 

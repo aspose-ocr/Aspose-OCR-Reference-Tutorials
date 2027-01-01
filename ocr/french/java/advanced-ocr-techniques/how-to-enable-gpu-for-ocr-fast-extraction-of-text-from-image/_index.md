@@ -213,7 +213,7 @@ C’est l’ensemble du programme — aucun service externe, aucun fichier de co
 
 ## Vue d'ensemble visuelle
 
-![comment activer le gpu pour l'ocr](gpu-ocr-diagram.png "Diagramme montrant le flux du chargement d'image à l'OCR accéléré par GPU")
+
 
 [comment activer le gpu pour l'ocr](gpu-ocr-diagram.png "Diagramme montrant le flux du chargement d'image à l'OCR accéléré par GPU")
 

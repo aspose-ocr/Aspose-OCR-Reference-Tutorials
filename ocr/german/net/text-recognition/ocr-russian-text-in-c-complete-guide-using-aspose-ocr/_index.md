@@ -289,10 +289,10 @@ Denken Sie daran, dass der Schlüssel zu zuverlässiger OCR gutes Ausgangsmateri
 
 Haben Sie Fragen oder ein kniffliges Bild, das nicht mitarbeiten will? Hinterlassen Sie unten einen Kommentar, und viel Spaß beim Coden!  
 
-![Beispiel für OCR russischen Text](ocr-russian-example.png){alt="Beispiel für OCR russischen Text"}
+
 
 ## Verwandte Tutorials
 
-- [Bildtext in C# mit Sprachauswahl mit Aspose.OCR extrahieren](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Bildtext mit Aspose OCR für mehrere Sprachen erkennen](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Text aus Bild mit Aspose.OCR .NET extrahieren](/ocr/english/net/image-and-drawing-recognition/)
+- [Bildtext in C# mit Sprachauswahl mit Aspose.OCR extrahieren](/ocr/de/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Bildtext mit Aspose OCR für mehrere Sprachen erkennen](/ocr/de/net/ocr-settings/working-with-different-languages/)
+- [Text aus Bild mit Aspose.OCR .NET extrahieren](/ocr/de/net/image-and-drawing-recognition/)

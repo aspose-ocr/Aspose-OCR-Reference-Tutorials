@@ -217,6 +217,6 @@ Vad blir nästa steg? Prova att mata in den extraherade texten i en naturlig spr
 
 Lycklig kodning, och må dina PDF:er alltid vara sökbara! 
 
-![exempel på hur man använder OCR](/images/ocr_workflow.png "how to use OCR")
+
 
 ---

@@ -77,7 +77,7 @@ Aspose.OCR podporuje **50+ image formats**, dokáže zpracovat **multi‑hundred
 
 > **Pro tip:** Umístěte TIFF soubor do stejného adresáře jako váš zdrojový kód nebo na něj odkazujte pomocí absolutní cesty; engine bude interně provádět rozdělení na dlaždice, takže nemusíte obrázek rozdělovat ručně.
 
-![Vytvořit OCR engine v Javě workflow](ocr-workflow.png){alt="Diagram workflow vytvoření OCR engine v Javě"}  
+  
 [Vytvořit OCR engine v Javě workflow](ocr-workflow.png)
 
 ## Jak extrahovat text z TIFF v Javě?

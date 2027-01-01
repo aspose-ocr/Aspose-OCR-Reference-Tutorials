@@ -76,7 +76,7 @@ Görüntünüzü yükleyin, GPU'yu açın ve `recognize` çağırın—bu kadar 
 
 Maven yok mu? JAR dosyasını sınıf yolunuza (classpath) bırakmanız yeterlidir.
 
-![GPU'yu etkinleştirme öğreticisi](gpu-ocr.png)
+
 
 [GPU'yu etkinleştirme öğreticisi](gpu-ocr.png)
 

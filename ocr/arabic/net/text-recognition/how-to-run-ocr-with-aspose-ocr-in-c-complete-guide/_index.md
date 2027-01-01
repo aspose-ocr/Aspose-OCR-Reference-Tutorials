@@ -40,7 +40,7 @@ url: /ar/net/text-recognition/how-to-run-ocr-with-aspose-ocr-in-c-complete-guide
 
 لا تحتاج إلى أي إعدادات إضافية؛ المكتبة تُضمّن جميع نماذج OCR اللازمة.
 
-![Receipt image for OCR processing – how to run OCR](receipt.png)
+
 
 > *نص بديل: صورة إيصال لمعالجة OCR – كيفية تشغيل OCR*
 

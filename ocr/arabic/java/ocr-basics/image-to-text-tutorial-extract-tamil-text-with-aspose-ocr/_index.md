@@ -80,7 +80,7 @@ url: /ar/java/ocr-basics/image-to-text-tutorial-extract-tamil-text-with-aspose-o
 
 إذا كان أي من هذه العناصر غير مألوف لك، تتضمن الأقسام أدناه شروحات مختصرة لتسريع عملية التعلم.
 
-![image to text tutorial example](image-to-text.png)
+
 
 *نص بديل: “image to text tutorial showing Aspose OCR Java code”*
 

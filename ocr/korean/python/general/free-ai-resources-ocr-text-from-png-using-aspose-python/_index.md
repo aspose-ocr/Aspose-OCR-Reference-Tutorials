@@ -39,7 +39,7 @@ url: /ko/python/general/free-ai-resources-ocr-text-from-png-using-aspose-python/
 
 ---
 
-![무료 AI 리소스 일러스트레이션: 노트북이 PNG 이미지를 처리하는 모습](/images/free-ai-resources.png "무료 AI 리소스")
+
 
 ## 무료 AI 리소스: Aspose OCR Python 사용하기
 

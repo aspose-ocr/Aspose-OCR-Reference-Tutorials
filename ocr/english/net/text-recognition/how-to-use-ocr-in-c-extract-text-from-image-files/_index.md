@@ -199,4 +199,4 @@ Ready for the next step? Try feeding a PDF page converted to an image, experimen
 
 If you have questions about performance, language support, or error handling, feel free to drop a comment below. Happy coding, and enjoy turning those pictures into plain text!  
 
-![how to use OCR diagram](ocr-process.png "Diagram showing the OCR workflow from image loading to text extraction")
+

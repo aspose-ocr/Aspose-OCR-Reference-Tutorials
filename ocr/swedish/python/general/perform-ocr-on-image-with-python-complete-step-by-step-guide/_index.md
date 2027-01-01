@@ -203,7 +203,7 @@ Om bilden är skarp och teckensnittet matchar OCR‑modellen får du en nästan 
 | Fel orientering | Bilden roterad 90° | Set `ocr_engine.auto_rotate = True` |
 | Långsam prestanda | Stor bild ( >5 MP ) | Resize with `aocr.Image.resize(width=1024)` before recognition |
 
-![perform OCR on image example](ocr_example.png "perform OCR on image example")
+
 
 *Alt text: “perform OCR on image example visar Python‑kod som extraherar kyrillisk text från en passskanning.”*
 
@@ -226,6 +226,6 @@ Lycka till med kodandet, och må dina bilder alltid vara läsbara!
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Extrahera text från bild med Aspose OCR – Steg‑för‑steg guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Konvertera bild till text – Utföra OCR på bild från URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extrahera text från bild med Aspose OCR – Steg‑för‑steg guide](/ocr/sv/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Konvertera bild till text – Utföra OCR på bild från URL](/ocr/sv/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/sv/net/ocr-configuration/ocr-operation-with-language-selection/)

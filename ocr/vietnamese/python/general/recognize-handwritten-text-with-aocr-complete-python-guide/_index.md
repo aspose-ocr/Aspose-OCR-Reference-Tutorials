@@ -262,6 +262,6 @@ Có thêm câu hỏi hoặc muốn chia sẻ kết quả? Hãy để lại bình
 
 ## Bạn nên học gì tiếp theo?
 
-- [Trích xuất văn bản từ ảnh với Aspose OCR – Hướng dẫn từng bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Cách trích xuất văn bản từ ảnh bằng cách chuẩn bị các hình chữ nhật trong OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Trích xuất văn bản từ ảnh Java với Aspose.OCR chế độ Detect Areas](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Trích xuất văn bản từ ảnh với Aspose OCR – Hướng dẫn từng bước](/ocr/vi/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Cách trích xuất văn bản từ ảnh bằng cách chuẩn bị các hình chữ nhật trong OCR](/ocr/vi/net/ocr-optimization/prepare-rectangles/)
+- [Trích xuất văn bản từ ảnh Java với Aspose.OCR chế độ Detect Areas](/ocr/vi/java/ocr-operations/perform-ocr-detect-areas-mode/)

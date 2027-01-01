@@ -120,7 +120,7 @@ Hello World
 
 Αν η εικόνα είναι θολή, θα παρατηρήσετε ότι το ακατέργαστο κείμενο περιέχει περίεργους χαρακτήρες, ενώ η γραμμή με ορθογραφικό έλεγχο συνήθως διαβάζεται πιο φυσικά.
 
-![Diagram showing the flow to recognize text from image using Aspose OCR](/images/ocr-flow.png "recognize text from image workflow")
+
 
 *Σημειώστε ότι το alt text περιλαμβάνει τη βασική λέξη-κλειδί, βοηθώντας τόσο τις μηχανές αναζήτησης όσο και τους αναγνώστες οθόνης.*
 

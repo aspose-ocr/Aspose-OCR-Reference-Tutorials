@@ -70,7 +70,7 @@ A szükséges NuGet csomag telepítésével kezdünk, végigvezetünk minden kó
 
 Ha ezek megvannak, vágjunk bele.
 
-![c# OCR tutorial képernyőkép](ocr-demo.png "c# OCR tutorial eredmény JSON kimenettel")
+
 
 ## c# OCR tutorial – Az Aspose OCR motor beállítása
 
@@ -205,6 +205,6 @@ Boldog kódolást, és legyenek a nyugtáid mindig olvashatóak!
 
 ## Kapcsolódó tutorialok
 
-- [Kép szövegének kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Szöveg kinyerése képből – OCR optimalizálás Aspose.OCR-rel .NET-hez](/ocr/english/net/ocr-optimization/)
-- [Hogyan használjuk az OCR-t – Kép felismerése szövegterület-érzékelés nélkül](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
+- [Kép szövegének kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Szöveg kinyerése képből – OCR optimalizálás Aspose.OCR-rel .NET-hez](/ocr/hu/net/ocr-optimization/)
+- [Hogyan használjuk az OCR-t – Kép felismerése szövegterület-érzékelés nélkül](/ocr/hu/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)

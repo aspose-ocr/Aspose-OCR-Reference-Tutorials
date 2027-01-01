@@ -179,7 +179,7 @@ Most az alkalmazásod **valós időben dolgozza fel a képeket OCR‑rel**, mind
 
 ## Vizuális összefoglaló
 
-![képek szöveggé konvertálása példa](/images/convert-images-to-text.png "képek szöveggé konvertálása munkafolyamat diagram")
+
 
 *A fenti diagram a teljes folyamatot ábrázolja: bejövő képek → kötegelt OCR → egyszerű szövegfájlok.*
 

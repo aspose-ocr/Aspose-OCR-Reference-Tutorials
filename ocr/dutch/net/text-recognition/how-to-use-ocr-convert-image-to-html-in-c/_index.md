@@ -40,7 +40,7 @@ Als je later nieuwsgierig bent naar **extract text from image** voor andere form
 
 ---
 
-![Diagram dat laat zien hoe OCR te gebruiken om afbeelding naar HTML te converteren](/images/ocr-process.png){alt="Diagram dat laat zien hoe OCR te gebruiken om afbeelding naar HTML te converteren"}
+
 
 ## Stap 1: Het project opzetten en de OCR‑bibliotheek toevoegen
 

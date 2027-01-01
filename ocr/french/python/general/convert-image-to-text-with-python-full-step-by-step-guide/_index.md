@@ -83,7 +83,7 @@ print(ocr_result.text[:200])  # Show first 200 characters for sanity check
 
 La propriété `ocr_result.text` contient la chaîne brute extraite de l'image. À ce stade, vous remarquerez probablement une ponctuation errante, des particularités de sauts de ligne, ou même quelques mots mal orthographiés — exactement le problème que nous voulions résoudre.
 
-![convert image to text workflow](image.png){alt="diagramme du flux de conversion d'image en texte"}
+
 
 ---
 

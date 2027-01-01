@@ -74,7 +74,7 @@ url: /ko/net/ocr-configuration/create-searchable-pdf-from-an-image-full-step-by-
 
 ---
 
-![검색 가능한 PDF 예시 – 청구서 이미지가 숨겨진 텍스트 레이어와 함께 PDF로 변환된 모습](/images/create-searchable-pdf.png)
+
 
 ## Step 1: Initialize the OCR Engine – **how to ocr image**
 
@@ -230,6 +230,6 @@ OCR 없이 **이미지를 PDF로 변환**하고 싶다면 `AddTextLayer = false`
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 관련 주제를 깊이 있게 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하므로 API 기능을 마스터하고 다양한 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/ko/net/text-recognition/recognize-pdf/)
+- [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/ko/net/ocr-optimization/save-multipage-result-as-document/)
+- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/ko/net/image-and-drawing-recognition/perform-ocr-on-image/)

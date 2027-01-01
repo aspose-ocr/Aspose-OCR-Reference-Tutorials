@@ -83,7 +83,7 @@ print(ocr_result.text[:200])  # Show first 200 characters for sanity check
 
 Az `ocr_result.text` tulajdonság a képből kinyert nyers karakterláncot tartalmazza. Ebben a szakaszban valószínűleg felesleges írásjeleket, sortörés‑furcsaságokat vagy akár néhány helytelenül írt szót is észre fogsz venni – pontosan azt a problémát, amelyet meg akartunk oldani.
 
-![convert image to text workflow](image.png){alt="kép szöveggé konvertálás munkafolyamat diagram"}
+
 
 ## 2. lépés: AI helyesírás-ellenőrző beállítása (Clean OCR Text Python)
 

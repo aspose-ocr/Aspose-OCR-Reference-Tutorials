@@ -184,7 +184,7 @@ Yes. `RecognitionResult` contains `getConfidence()` which returns a float betwee
 
 ## Visual Overview
 
-![Run OCR on image example diagram](ocr_flow.png "Run OCR on image example diagram")
+
 
 The diagram above illustrates the flow: **run OCR on image → language configuration → auto detect language OCR (optional) → extract text from PNG**.
 

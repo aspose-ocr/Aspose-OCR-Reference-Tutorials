@@ -161,7 +161,7 @@ Die Stapelverarbeitung ist ein gängiges Szenario in der Praxis, wenn Sie **Text
 
 Unten sehen Sie einen kleinen Screenshot der Konsolenausgabe. Der Alt‑Text enthält das Haupt‑Keyword und erfüllt damit die SEO‑Anforderung.
 
-![Beispiel Texterkennung von PNG](path/to/console_screenshot.png "Konsolenausgabe nach Ausführen des OCR‑Skripts – Texterkennung von PNG")
+
 
 ## Häufige Fragen & Randfälle
 

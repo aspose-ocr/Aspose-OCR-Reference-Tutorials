@@ -38,7 +38,7 @@ Vamos percorrer um exemplo completo, pronto‑para‑executar, que mostra cada p
 
 Se estiver faltando os pacotes de idioma, baixe‑os uma única vez no portal da Aspose, descompacte‑os em uma pasta como `AsposeOCRResources` e pronto. Nenhum download adicional ocorrerá depois que você desativar o recurso de download automático.
 
-![Como desativar OCR offline](/images/how-to-disable-ocr.png "ilustração de como desativar OCR")
+
 
 ## Etapa 1 – Criar a Instância do OCR Engine  
 

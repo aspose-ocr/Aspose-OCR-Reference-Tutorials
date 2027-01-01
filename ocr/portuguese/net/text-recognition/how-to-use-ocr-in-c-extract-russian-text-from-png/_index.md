@@ -204,7 +204,7 @@ Salve o arquivo, execute `dotnet run` e veja o console exibir a frase russa embu
 
 ## Resumo Visual
 
-![como usar OCR em C# console output mostrando texto russo extraído](ocr_console_output.png "como usar OCR em C# – saída de exemplo")
+
 
 *A imagem acima ilustra a janela do console após a conclusão do programa, confirmando que conseguimos **ler texto de PNG** e **converter imagem em texto** com sucesso.*
 

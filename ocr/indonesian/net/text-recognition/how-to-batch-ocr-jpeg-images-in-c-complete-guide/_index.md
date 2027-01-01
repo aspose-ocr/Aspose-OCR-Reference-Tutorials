@@ -49,7 +49,7 @@ Tanpa layanan eksternal, tanpa menyalin‑tempel manual—hanya C# murni dan per
 
 Jika Anda belum memiliki salah satu dari itu, berhenti sejenak dan instal dulu; sisanya mengasumsikan semuanya sudah siap.
 
-![Contoh cara batch OCR](/images/how-to-batch-ocr.png "diagram cara batch ocr")
+
 
 ## Langkah 1: Instal Paket NuGet Aspose.OCR
 

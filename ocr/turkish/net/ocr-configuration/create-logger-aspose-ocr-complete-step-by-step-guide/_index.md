@@ -279,6 +279,6 @@ Model yolları, logger entegrasyonları ya da performans ayarları hakkında sor
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Aspose OCR Öğreticisi – Optik Karakter Tanıma](/ocr/english/)
-- [Aspose.OCR Kullanarak Dil ile Görüntü Metnini OCR'lamak](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Aspose.OCR ile Dil Seçimi Kullanarak Görüntü Metnini C#'da Çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose OCR Öğreticisi – Optik Karakter Tanıma](/ocr/tr/)
+- [Aspose.OCR Kullanarak Dil ile Görüntü Metnini OCR'lamak](/ocr/tr/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose.OCR ile Dil Seçimi Kullanarak Görüntü Metnini C#'da Çıkarma](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)

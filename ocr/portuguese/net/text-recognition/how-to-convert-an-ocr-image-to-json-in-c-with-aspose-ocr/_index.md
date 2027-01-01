@@ -270,6 +270,6 @@ Sinta-se à vontade para experimentar diferentes idiomas, formatos de imagem e o
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [reconhecer texto de imagem em C# – Guia completo de OCR e JSON](/ocr/english/net/text-recognition/recognize-text-from-image-in-c-complete-guide-to-ocr-and-jso/)
-- [Converter imagem em texto em C# com Aspose OCR – Guia passo a passo](/ocr/english/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
-- [Como extrair texto de imagem usando Aspose.OCR para .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [reconhecer texto de imagem em C# – Guia completo de OCR e JSON](/ocr/pt/net/text-recognition/recognize-text-from-image-in-c-complete-guide-to-ocr-and-jso/)
+- [Converter imagem em texto em C# com Aspose OCR – Guia passo a passo](/ocr/pt/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
+- [Como extrair texto de imagem usando Aspose.OCR para .NET](/ocr/pt/net/text-recognition/get-recognition-result/)

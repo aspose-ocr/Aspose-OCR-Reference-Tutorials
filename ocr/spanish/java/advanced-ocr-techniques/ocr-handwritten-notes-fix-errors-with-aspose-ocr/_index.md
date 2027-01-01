@@ -252,7 +252,7 @@ Ahora tienes una solución completa de extremo a extremo para **convertir notas 
 
 ¡Siéntete libre de modificar el ejemplo, añadir tus propios diccionarios y compartir tus experiencias en los comentarios! ¡Feliz codificación!
 
-![Screenshot showing corrected OCR output for handwritten notes](/images/ocr_handwritten_notes_result.png "ocr handwritten notes output")
+
 
 ---
 

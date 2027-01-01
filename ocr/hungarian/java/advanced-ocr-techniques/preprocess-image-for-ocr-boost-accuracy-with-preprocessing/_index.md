@@ -165,7 +165,7 @@ Ha még mindig furcsa karaktereket kapsz, ellenőrizd a szűrők sorrendjét –
 
 Az alábbiakban egy vázlat látható arról, hogyan áramlik a kép minden egyes szűrőn keresztül. Segíthet a folyamat magyarázatában a csapattagoknak vagy a dokumentációba ágyazva.
 
-![preprocess image for OCR csővezeték diagram](pipeline.png "Diagram, amely az AutoDeskew → DenoiseMedian → ContrastStretch szakaszokat mutatja a preprocess image for OCR-hez")
+
 
 *Alt szöveg:* *preprocess image for OCR diagram, amely bemutatja a három szűrőt, amely a felismerés előtt alkalmazásra kerül.*
 
@@ -225,6 +225,6 @@ Mentsd el `PreprocessDemo.java` néven, add hozzá az Aspose OCR JAR-t az osztá
 
 ## Mit érdemes még megtanulni?
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [How to calculate skew angle java using Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/hu/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [How to calculate skew angle java using Aspose.OCR](/ocr/hu/java/ocr-basics/calculate-skew-angle/)

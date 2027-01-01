@@ -38,7 +38,7 @@ url: /hi/net/ocr-optimization/remove-background-ocr-with-aspose-ocr-complete-gpu
 
 > **Prerequisites** – .NET 6+ (या .NET Core 3.1+), Visual Studio 2022 (या कोई भी IDE), CUDA सपोर्ट वाला NVIDIA GPU, और Aspose.OCR for .NET लाइसेंस। यदि आपके पास अभी लाइसेंस नहीं है, तो आप Aspose से एक मुफ्त टेम्पररी की मांग सकते हैं।
 
-![remove background ocr example](remove-background-ocr.png "remove background ocr"){: .align-center alt="remove background ocr"}
+
 
 ## Step 1: Remove Background OCR – Initialize the GPU Engine
 

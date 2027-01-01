@@ -254,4 +254,4 @@ Készen állsz a következő kihívásra? Próbáld ki a alapértelmezett Aspose
 
 Van kérdésed vagy saját trükköd? Hagyj egy megjegyzést, oszd meg a tapasztalataidat, és tartsuk életben az OCR közösséget. Boldog kódolást! 
 
-![Diagram, amely bemutatja az OCR erőforrások felszabadítását a feldolgozás után](image.png)
+

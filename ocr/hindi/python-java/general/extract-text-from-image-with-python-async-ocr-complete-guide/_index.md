@@ -42,7 +42,7 @@ url: /hi/python-java/general/extract-text-from-image-with-python-async-ocr-compl
 
 ---
 
-![extract text from image workflow](workflow.png){: .align-center alt="इमेज से टेक्स्ट निकालने की वर्कफ़्लो"}
+
 
 ## इमेज से टेक्स्ट निकालें – Async OCR Overview
 

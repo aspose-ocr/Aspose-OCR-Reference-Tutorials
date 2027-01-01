@@ -44,7 +44,7 @@ Neste tutorial vamos percorrer um exemplo completo, pronto‑para‑executar em 
 
 ## Converter imagem para JSON com Aspose OCR
 
-![exemplo de conversão de imagem para json](image.png "exemplo de conversão de imagem para json")
+
 
 A seguir está um **programa completo e autocontido** que faz tudo, desde a criação do engine até a gravação do arquivo. Cada bloco está anotado para que você possa ver *por que* fazemos o que fazemos.
 

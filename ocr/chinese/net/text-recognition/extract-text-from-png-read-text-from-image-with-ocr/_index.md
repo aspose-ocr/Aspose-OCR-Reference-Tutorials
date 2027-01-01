@@ -226,7 +226,7 @@ namespace ReceiptOcrDemo
 
 保存后运行 `dotnet run`，即可在控制台看到收据内容的打印结果。
 
-![从 PNG 中提取文本示例](receipt.png "从 PNG 中提取文本示例")
+
 
 *上图展示了代码可以处理的示例收据 PNG。*
 

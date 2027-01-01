@@ -141,7 +141,7 @@ Als het resultaat vreemde symbolen bevat, controleer dan of je de juiste taal en
 
 Als je de voorkeur geeft aan een snel diagram van de stroom, zie dan de afbeelding hieronder. De alt‑tekst bevat ons primaire zoekwoord, wat voldoet aan SEO‑vereisten.
 
-![Improve OCR accuracy flow diagram](/images/ocr-accuracy-flow.png "Diagram showing steps to improve OCR accuracy")
+
 
 ## Geavanceerde tips om **OCR-nauwkeurigheid verder te verbeteren**
 

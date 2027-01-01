@@ -211,4 +211,4 @@ Pronto para o próximo desafio? Tente estender o pipeline para lidar com PDFs de
 
 Tem perguntas ou uma imagem complicada que ainda não colabora? Deixe um comentário abaixo, e vamos solucionar juntos. Feliz codificação! 
 
-![exemplo de como desinclinar imagem](/images/deskew-example.png "Ilustração de como desinclinar imagem usando Aspose OCR")
+

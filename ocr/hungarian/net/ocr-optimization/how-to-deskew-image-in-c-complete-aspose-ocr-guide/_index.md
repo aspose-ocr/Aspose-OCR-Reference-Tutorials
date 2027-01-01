@@ -114,7 +114,7 @@ class DeskewExample
 ```
 
 > **Kép példa**  
-> ![hogyan korrigáljuk a kép dőlését példa](/images/deskew-example.png "hogyan korrigáljuk a kép dőlését példa")
+> 
 
 ### Miért először a Deskew szűrő?
 
@@ -275,6 +275,6 @@ Próbáld ki a saját dokumentumaiddal, finomítsd a szűrő paramétereket, és
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan használjuk az AspOCR‑t: Kép OCR szűrők előfeldolgozása .NET‑hez](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Hogyan OCR‑eljünk képet – OCR képfelismerés végrehajtása](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [Hogyan állítsuk be a küszöbértéket OCR képfelismerésben](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Hogyan használjuk az AspOCR‑t: Kép OCR szűrők előfeldolgozása .NET‑hez](/ocr/hu/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Hogyan OCR‑eljünk képet – OCR képfelismerés végrehajtása](/ocr/hu/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Hogyan állítsuk be a küszöbértéket OCR képfelismerésben](/ocr/hu/net/ocr-settings/set-threshold-value/)

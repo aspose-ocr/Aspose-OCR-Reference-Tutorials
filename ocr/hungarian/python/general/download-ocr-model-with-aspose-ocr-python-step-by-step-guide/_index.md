@@ -141,7 +141,7 @@ Most már sikeresen **letöltötted az ocr modellt**, beállítottad a könyvtá
 
 Az alábbi egyszerű diagram a konfigurációtól a használatra kész modellig mutatja a folyamatot.  
 
-![ocr modell letöltés folyamatábra, amely bemutatja a konfigurációt, az automatikus letöltést és a helyi útvonalat](/images/download-ocr-model-flow.png)
+
 
 *Az alt szöveg tartalmazza a fő kulcsszót a SEO érdekében.*
 

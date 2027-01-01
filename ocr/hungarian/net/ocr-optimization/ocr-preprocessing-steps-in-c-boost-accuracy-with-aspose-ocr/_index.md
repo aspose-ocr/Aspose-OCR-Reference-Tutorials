@@ -225,6 +225,6 @@ Nyugodtan kísérletezzen: cserélje le a `Language.Spanish`‑t egy többnyelv�
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és felfedezni alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Szálak számának beállítása az OCR pontosság javításához .NET‑ben](/ocr/english/net/ocr-settings/set-threads-count/)
-- [Ferdeség szögének kiszámítása OCR kép előfeldolgozáshoz](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
+- [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Szálak számának beállítása az OCR pontosság javításához .NET‑ben](/ocr/hu/net/ocr-settings/set-threads-count/)
+- [Ferdeség szögének kiszámítása OCR kép előfeldolgozáshoz](/ocr/hu/net/skew-angle-calculation/calculate-skew-angle/)

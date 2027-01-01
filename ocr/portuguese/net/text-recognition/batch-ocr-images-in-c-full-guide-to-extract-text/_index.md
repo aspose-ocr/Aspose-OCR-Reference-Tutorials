@@ -158,4 +158,4 @@ Próximos passos? Experimente adicionar uma UI simples com WinForms ou WPF, inte
 
 Feliz codificação, e que seus lotes de OCR estejam livres de erros!  
 
-![Diagrama do processo de imagens OCR em lote](batch-ocr-images-diagram.png "Fluxo de trabalho de imagens OCR em lote")
+

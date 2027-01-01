@@ -140,7 +140,7 @@ using (var ocrEngine = new Aspose.Ocr.OcrEngine())
 
 `result.pdf`를 PDF 뷰어에서 열면 원본 이미지가 표시되고 인식된 키릴 텍스트를 선택할 수 있습니다. 원본 이미지에 포함된 단어를 빠르게 검색하면 PDF 내 해당 위치가 강조 표시됩니다.
 
-![OCR conversion result](/images/ocr-conversion.png){alt="Aspose OCR을 사용한 C# 이미지 → PDF OCR 변환 스크린샷"}
+
 
 ## 전체 실행 가능한 예제
 
@@ -226,6 +226,6 @@ namespace ImageToPdfOcrDemo
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스에는 단계별 설명과 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 다양한 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.OCR을 사용한 언어 선택이 가능한 C# 이미지 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [C#에서 OCR 수행 방법 – Aspose OCR을 사용한 이미지에서 텍스트 추출](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
-- [.NET용 Aspose.OCR을 사용한 이미지 텍스트 추출 방법](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Aspose.OCR을 사용한 언어 선택이 가능한 C# 이미지 텍스트 추출](/ocr/ko/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [C#에서 OCR 수행 방법 – Aspose OCR을 사용한 이미지에서 텍스트 추출](/ocr/ko/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
+- [.NET용 Aspose.OCR을 사용한 이미지 텍스트 추출 방법](/ocr/ko/net/text-recognition/get-recognition-result/)

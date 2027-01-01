@@ -171,7 +171,7 @@ L’elaborazione batch è uno scenario reale comune quando devi **estrarre testo
 
 Di seguito una piccola schermata dell’output della console. Il testo alternativo contiene la keyword principale, soddisfacendo il requisito SEO.
 
-![esempio di recognize text png](path/to/console_screenshot.png "Output della console dopo l'esecuzione dello script OCR – recognize text png")
+
 
 ---
 

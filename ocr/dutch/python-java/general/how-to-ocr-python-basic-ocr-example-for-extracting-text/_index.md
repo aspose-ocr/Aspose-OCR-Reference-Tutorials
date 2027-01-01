@@ -181,4 +181,4 @@ Voel je vrij om te experimenteren—verwissel de OCR‑backend, pas de preproces
 
 Heb je vragen over randgevallen, taalpakketten of prestatie‑afstemming? Laat een reactie achter hieronder, en happy coding!
 
-![how to ocr python example](/images/ocr-python-example.png "Screenshot of how to ocr python script output")
+
