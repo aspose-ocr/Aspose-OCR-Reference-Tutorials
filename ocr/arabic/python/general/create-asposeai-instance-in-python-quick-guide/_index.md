@@ -259,6 +259,6 @@ With Logging health: True
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف طرق تنفيذ بديلة في مشاريعك.
 
-- [استخراج النص من صورة باستخدام Aspose OCR – دليل خطوة‑بخطوة](/ocr/swedish/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [استخراج النص من صورة باستخدام Aspose OCR – دليل خطوة‑بخطوة](/ocr/ar/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [كيفية التعرف على نص الصورة باستخدام لغة معينة عبر Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-language-selection/)
 - [كيفية التعرف على نصوص PDF باستخدام Aspose.OCR للـ Java](/ocr/ar/java/ocr-operations/recognize-pdf/)

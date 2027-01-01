@@ -173,4 +173,4 @@ A: क्लाउड SDK छवियों को प्रोसेसिं�
 
 - [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट को OCR कैसे करें](/ocr/hi/java/ocr-operations/perform-ocr-language-selection/)
 - [Java के लिए Aspose.OCR का उपयोग करके URL से इमेज से टेक्स्ट निकालना कैसे करें](/ocr/hi/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [Aspose OCR के साथ इमेज से टेक्स्ट निकालें – चरण‑दर‑चरण गाइड](/ocr/swedish/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Aspose OCR के साथ इमेज से टेक्स्ट निकालें – चरण‑दर‑चरण गाइड](/ocr/hi/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)

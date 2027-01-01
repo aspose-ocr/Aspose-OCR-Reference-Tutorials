@@ -285,4 +285,4 @@ Total $60.50
 
 - [كيفية استخراج نص الصورة باستخدام اللغة مع Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-language-selection/)
 - [كيفية استخدام OCR - تقنيات متقدمة مع Aspose.OCR للـ Java](/ocr/ar/java/advanced-ocr-techniques/)
-- [تحسين دقة OCR – وضع اكتشاف المناطق في OCR](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)
+- [تحسين دقة OCR – وضع اكتشاف المناطق في OCR](/ocr/ar/net/text-recognition/ocr-detect-areas-mode/)

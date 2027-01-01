@@ -285,4 +285,4 @@ De följande handledningarna täcker närliggande ämnen som bygger på tekniker
 
 - [Hur man OCR‑ar bildtext med språk med Aspose.OCR](/ocr/sv/java/ocr-operations/perform-ocr-language-selection/)
 - [Hur man använder OCR – avancerade tekniker med Aspose.OCR för Java](/ocr/sv/java/advanced-ocr-techniques/)
-- [Förbättra OCR‑noggrannhet – Detektera områden‑läge i OCR](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)
+- [Förbättra OCR‑noggrannhet – Detektera områden‑läge i OCR](/ocr/sv/net/text-recognition/ocr-detect-areas-mode/)

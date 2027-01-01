@@ -247,5 +247,5 @@ Neváhejte kód přizpůsobit svému konkrétnímu SDK nebo jej rozšířit o lo
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným krok‑za‑krokem vysvětlením, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
 - [seznam modelů strojového učení v Pythonu – rychlý průvodce](/ocr/cs/python/general/list-machine-learning-models-with-python-quick-guide/)
-- [Seznamování modelů strojového učení v Pythonu – rychlý návod](/ocr/hungarian/python/general/list-machine-learning-models-with-python-quick-guide/)
-- [Seznam modelů strojového učení v Pythonu – rychlý průvodce](/ocr/spanish/python/general/list-machine-learning-models-with-python-quick-guide/)
+- [Seznamování modelů strojového učení v Pythonu – rychlý návod](/ocr/cs/python/general/list-machine-learning-models-with-python-quick-guide/)
+- [Seznam modelů strojového učení v Pythonu – rychlý průvodce](/ocr/cs/python/general/list-machine-learning-models-with-python-quick-guide/)

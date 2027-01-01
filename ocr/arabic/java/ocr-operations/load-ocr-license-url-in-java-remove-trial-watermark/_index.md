@@ -228,4 +228,4 @@ public class CloudLicenseDemo {
 
 - [كيفية تعيين الرخصة والتحقق من رخصة Aspose.OCR في جافا](/ocr/ar/java/ocr-basics/set-license/)
 - [كيفية استخراج النص من صورة عبر URL باستخدام Aspose.OCR لجافا](/ocr/ar/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [حساب الزاوية المائلة باستخدام Aspose OCR Java – دليل كامل](/ocr/swedish/java/)
+- [حساب الزاوية المائلة باستخدام Aspose OCR Java – دليل كامل](/ocr/ar/java/)

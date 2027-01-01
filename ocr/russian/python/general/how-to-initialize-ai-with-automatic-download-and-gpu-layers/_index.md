@@ -252,6 +252,6 @@ Model is ready for inference.
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом пособии. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Daftar model pembelajaran mesin dengan Python – Panduan Cepat](/ocr/indonesian/python/general/list-machine-learning-models-with-python-quick-guide/)
+- [Daftar model pembelajaran mesin dengan Python – Panduan Cepat](/ocr/ru/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [How to Deskew Image – GPU‑Accelerated OCR Guide](/ocr/ru/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/)
 - [How to Set Threads Count to Improve OCR Accuracy in .NET](/ocr/ru/net/ocr-settings/set-threads-count/)

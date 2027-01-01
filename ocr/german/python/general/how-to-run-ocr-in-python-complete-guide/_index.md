@@ -284,4 +284,4 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [Wie man Bildtext mit Sprache mit Aspose.OCR OCR‑t](/ocr/de/java/ocr-operations/perform-ocr-language-selection/)
 - [Wie man OCR verwendet – Fortgeschrittene Techniken mit Aspose.OCR für Java](/ocr/de/java/advanced-ocr-techniques/)
-- [OCR‑Genauigkeit verbessern – Erkennungs‑Bereich‑Modus in OCR](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)
+- [OCR‑Genauigkeit verbessern – Erkennungs‑Bereich‑Modus in OCR](/ocr/de/net/text-recognition/ocr-detect-areas-mode/)

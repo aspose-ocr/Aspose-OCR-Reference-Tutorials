@@ -202,6 +202,6 @@ Jeśli napotkasz problemy, zostaw komentarz poniżej lub sprawdź oficjalną dok
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Reconocer texto PDF – Operaciones OCR con Aspose.OCR para Java](/ocr/spanish/java/ocr-operations/)
-- [Reconocimiento OCR de documentos PDF en Aspose.OCR para Java](/ocr/spanish/java/ocr-operations/recognize-pdf/)
+- [Reconocer texto PDF – Operaciones OCR con Aspose.OCR para Java](/ocr/pl/java/ocr-operations/)
+- [Reconocimiento OCR de documentos PDF en Aspose.OCR para Java](/ocr/pl/java/ocr-operations/recognize-pdf/)
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/pl/java/ocr-operations/)

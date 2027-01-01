@@ -286,4 +286,4 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/fr/java/ocr-operations/perform-ocr-language-selection/)
 - [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/fr/java/advanced-ocr-techniques/)
-- [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)
+- [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/fr/net/text-recognition/ocr-detect-areas-mode/)

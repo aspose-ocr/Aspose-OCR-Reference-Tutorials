@@ -272,4 +272,4 @@ python create_searchable_pdf.py
 
 - [Как выполнить OCR PDF в .NET с помощью Aspose.OCR](/ocr/ru/net/text-recognition/recognize-pdf/)
 - [Конвертировать изображения в PDF C# — Сохранить многостраничный результат OCR](/ocr/ru/net/ocr-optimization/save-multipage-result-as-document/)
-- [OCR распознавание PDF‑документов в Aspose.OCR для Java](/ocr/hongkong/java/ocr-operations/recognize-pdf/)
+- [OCR распознавание PDF‑документов в Aspose.OCR для Java](/ocr/ru/java/ocr-operations/recognize-pdf/)

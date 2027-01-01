@@ -286,5 +286,5 @@ Neváhejte upravit ukázku, integrovat ji do vašeho pipeline pro správu dokume
 ## Související tutoriály
 
 - [Jak provést OCR PDF v .NET s Aspose.OCR](/ocr/cs/net/text-recognition/recognize-pdf/)
-- [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/spanish/net/text-recognition/recognize-pdf/)
-- [كيفية إجراء OCR لملف PDF في .NET باستخدام Aspose.OCR](/ocr/arabic/net/text-recognition/recognize-pdf/)
+- [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/cs/net/text-recognition/recognize-pdf/)
+- [كيفية إجراء OCR لملف PDF في .NET باستخدام Aspose.OCR](/ocr/cs/net/text-recognition/recognize-pdf/)

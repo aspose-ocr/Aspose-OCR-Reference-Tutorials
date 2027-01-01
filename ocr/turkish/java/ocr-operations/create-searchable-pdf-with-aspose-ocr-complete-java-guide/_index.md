@@ -256,4 +256,4 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 
 - [PDF Metni Tanıma – Aspose.OCR for Java ile OCR İşlemleri](/ocr/tr/java/ocr-operations/)
 - [Aspose.OCR for Java ile PDF Belgelerinde OCR Tanıma](/ocr/tr/java/ocr-operations/recognize-pdf/)
-- [Aspose.OCR for Java’da PDF Belgelerinde OCR Tanıma (İspanyolca)](/ocr/spanish/java/ocr-operations/recognize-pdf/)
+- [Aspose.OCR for Java’da PDF Belgelerinde OCR Tanıma (İspanyolca)](/ocr/tr/java/ocr-operations/recognize-pdf/)

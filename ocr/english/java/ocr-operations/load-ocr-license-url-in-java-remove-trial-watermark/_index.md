@@ -228,4 +228,4 @@ The following tutorials cover closely related topics that build on the technique
 
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/java/ocr-basics/set-license/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [Beräkna snedvinkel med Aspose OCR Java – Fullständig guide](/ocr/swedish/java/)
+- [Beräkna snedvinkel med Aspose OCR Java – Fullständig guide](/ocr/java/)

@@ -229,4 +229,4 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [Wie man die Lizenz setzt und die Aspose.OCR‑Lizenz in Java überprüft](/ocr/de/java/ocr-basics/set-license/)
 - [Wie man Text aus einem Bild von einer URL mit Aspose.OCR für Java extrahiert](/ocr/de/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [Berechnen Sie den Schrägwinkel mit Aspose OCR Java – Vollständige Anleitung](/ocr/swedish/java/)
+- [Berechnen Sie den Schrägwinkel mit Aspose OCR Java – Vollständige Anleitung](/ocr/de/java/)

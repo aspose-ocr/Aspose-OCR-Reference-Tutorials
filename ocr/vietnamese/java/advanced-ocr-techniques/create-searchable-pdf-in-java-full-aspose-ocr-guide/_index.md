@@ -263,4 +263,4 @@ Các hướng dẫn sau đây bao quát các chủ đề liên quan chặt chẽ
 
 - [Nhận dạng văn bản PDF – Các thao tác OCR với Aspose.OCR cho Java](/ocr/vi/java/ocr-operations/)
 - [OCR nhận dạng tài liệu PDF trong Aspose.OCR cho Java](/ocr/vi/java/ocr-operations/recognize-pdf/)
-- [Reconocimiento OCR de documentos PDF en Aspose.OCR para Java](/ocr/spanish/java/ocr-operations/recognize-pdf/)
+- [Reconocimiento OCR de documentos PDF en Aspose.OCR para Java](/ocr/vi/java/ocr-operations/recognize-pdf/)

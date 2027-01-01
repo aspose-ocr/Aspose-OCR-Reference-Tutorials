@@ -283,4 +283,4 @@ Total $60.50
 
 - [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/ko/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose.OCR for Java 고급 OCR 기술 사용법](/ocr/ko/java/advanced-ocr-techniques/)
-- [OCR 정확도 향상 – 영역 감지 모드](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)
+- [OCR 정확도 향상 – 영역 감지 모드](/ocr/ko/net/text-recognition/ocr-detect-areas-mode/)

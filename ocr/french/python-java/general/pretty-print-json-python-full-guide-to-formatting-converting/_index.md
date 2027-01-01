@@ -300,5 +300,5 @@ Vous verrez le JSON formaté, le type dictionnaire, chaque mot avec son score de
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités d’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/fr/net/text-recognition/get-result-as-json/)
-- [Cómo usar Aspose OCR para obtener resultados JSON en reconocimiento de imágenes](/ocr/spanish/net/text-recognition/get-result-as-json/)
-- [Wie man Aspose OCR für JSON‑Ergebnisse bei der Bilderkennung verwendet](/ocr/german/net/text-recognition/get-result-as-json/)
+- [Cómo usar Aspose OCR para obtener resultados JSON en reconocimiento de imágenes](/ocr/fr/net/text-recognition/get-result-as-json/)
+- [Wie man Aspose OCR für JSON‑Ergebnisse bei der Bilderkennung verwendet](/ocr/fr/net/text-recognition/get-result-as-json/)

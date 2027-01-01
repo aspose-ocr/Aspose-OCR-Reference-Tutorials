@@ -172,4 +172,4 @@ A: SDK แบบคลาวด์ส่งภาพไปยังเซิร�
 
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/th/java/ocr-operations/perform-ocr-language-selection/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/th/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [Extrahera text från bild med Aspose OCR – Steg‑för‑steg guide](/ocr/swedish/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Extrahera text från bild med Aspose OCR – Steg‑för‑steg guide](/ocr/th/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)

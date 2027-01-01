@@ -298,5 +298,5 @@ A kimenetben a pretty‑printelt JSON, a szótár típusa, minden szó a biztons
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódpéldákat tartalmaz lépés‑ről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/hu/net/text-recognition/get-result-as-json/)
-- [Cómo usar Aspose OCR para obtener resultados JSON en reconocimiento de imágenes](/ocr/spanish/net/text-recognition/get-result-as-json/)
-- [Wie man Aspose OCR für JSON‑Ergebnisse bei der Bilderkennung verwendet](/ocr/german/net/text-recognition/get-result-as-json/)
+- [Cómo usar Aspose OCR para obtener resultados JSON en reconocimiento de imágenes](/ocr/hu/net/text-recognition/get-result-as-json/)
+- [Wie man Aspose OCR für JSON‑Ergebnisse bei der Bilderkennung verwendet](/ocr/hu/net/text-recognition/get-result-as-json/)

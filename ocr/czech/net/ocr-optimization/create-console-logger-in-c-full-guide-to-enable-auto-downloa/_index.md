@@ -349,4 +349,4 @@ Nyní, když ovládáte základy, zvažte následující kroky:
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční kódové příklady s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/cs/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Extrahera text från bilder – OCR-inställningar med Aspose.OCR](/ocr/swedish/net/ocr-settings/)
+- [Extrahera text från bilder – OCR-inställningar med Aspose.OCR](/ocr/cs/net/ocr-settings/)

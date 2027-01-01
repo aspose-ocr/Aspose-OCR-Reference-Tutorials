@@ -261,6 +261,6 @@ Acabas de aprender cómo **crear una instancia de AsposeAI** en Python, tanto co
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Extrahera text från bild med Aspose OCR – Steg‑för‑steg guide](/ocr/swedish/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Extrahera text från bild med Aspose OCR – Steg‑för‑steg guide](/ocr/es/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/es/java/ocr-operations/perform-ocr-language-selection/)
 - [How to OCR PDF Documents with Aspose.OCR for Java](/ocr/es/java/ocr-operations/recognize-pdf/)

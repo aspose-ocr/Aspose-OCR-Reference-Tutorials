@@ -251,5 +251,5 @@ Jika Anda telah mengikuti, Anda kini memiliki fondasi yang kuat untuk membangun 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Cara OCR PDF di .NET dengan Aspose.OCR](/ocr/id/net/text-recognition/recognize-pdf/)
-- [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)
-- [.NET에서 Aspose.OCR을 사용하여 PDF OCR하는 방법](/ocr/korean/net/text-recognition/recognize-pdf/)
+- [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/id/net/text-recognition/recognize-pdf/)
+- [.NET에서 Aspose.OCR을 사용하여 PDF OCR하는 방법](/ocr/id/net/text-recognition/recognize-pdf/)

@@ -266,5 +266,5 @@ class PdfExportTutorial
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบทางเลือกในโปรเจกต์ของคุณ
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/th/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose.OCR के साथ .NET में PDF को OCR कैसे करें](/ocr/hindi/net/text-recognition/recognize-pdf/)
-- [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)
+- [Aspose.OCR के साथ .NET में PDF को OCR कैसे करें](/ocr/th/net/text-recognition/recognize-pdf/)
+- [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/th/net/text-recognition/recognize-pdf/)

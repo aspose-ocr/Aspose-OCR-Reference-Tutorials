@@ -285,4 +285,4 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayalı yakın 
 
 - [Aspose.OCR Kullanarak Görüntü Metnini Dil Seçimiyle OCR Yapma](/ocr/tr/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose.OCR ile Java’da Gelişmiş OCR Teknikleri](/ocr/tr/java/advanced-ocr-techniques/)
-- [OCR Doğruluğunu Artır – Alanları Algıla Modu](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)
+- [OCR Doğruluğunu Artır – Alanları Algıla Modu](/ocr/tr/net/text-recognition/ocr-detect-areas-mode/)

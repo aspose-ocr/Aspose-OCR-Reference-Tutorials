@@ -282,5 +282,5 @@ python pretty_json_demo.py
 Bu öğreticiler, bu rehberde gösterilen tekniklere dayanan yakın konuları kapsar. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri içerir ve ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olur.
 
 - [Aspose OCR'ı Görüntü Tanıma'da JSON Sonucu İçin Nasıl Kullanılır](/ocr/tr/net/text-recognition/get-result-as-json/)
-- [Aspose OCR'ı Görüntü Tanıma'da JSON Sonuçları Almak İçin Nasıl Kullanılır](/ocr/spanish/net/text-recognition/get-result-as-json/)
-- [Aspose OCR'ı Görüntü Tanıma'da JSON Sonuçları İçin Nasıl Kullanılır](/ocr/german/net/text-recognition/get-result-as-json/)
+- [Aspose OCR'ı Görüntü Tanıma'da JSON Sonuçları Almak İçin Nasıl Kullanılır](/ocr/tr/net/text-recognition/get-result-as-json/)
+- [Aspose OCR'ı Görüntü Tanıma'da JSON Sonuçları İçin Nasıl Kullanılır](/ocr/tr/net/text-recognition/get-result-as-json/)

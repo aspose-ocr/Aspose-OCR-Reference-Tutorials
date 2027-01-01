@@ -298,5 +298,5 @@ Zobaczysz ładnie sformatowany JSON, typ słownika, każde słowo z jego pewnoś
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Jak używać Aspose OCR do uzyskiwania wyników JSON w rozpoznawaniu obrazów](/ocr/pl/net/text-recognition/get-result-as-json/)
-- [Jak używać Aspose OCR, aby uzyskać wyniki JSON w rozpoznawaniu obrazów](/ocr/spanish/net/text-recognition/get-result-as-json/)
-- [Jak używać Aspose OCR do wyników JSON w rozpoznawaniu obrazów](/ocr/german/net/text-recognition/get-result-as-json/)
+- [Jak używać Aspose OCR, aby uzyskać wyniki JSON w rozpoznawaniu obrazów](/ocr/pl/net/text-recognition/get-result-as-json/)
+- [Jak używać Aspose OCR do wyników JSON w rozpoznawaniu obrazów](/ocr/pl/net/text-recognition/get-result-as-json/)

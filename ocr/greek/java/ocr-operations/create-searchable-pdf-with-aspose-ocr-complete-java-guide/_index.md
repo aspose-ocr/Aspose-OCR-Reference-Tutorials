@@ -257,4 +257,4 @@ engine.getPdfExportSettings().setImageQuality(80); // 0‑100
 
 - [Αναγνώριση Κειμένου PDF – Λειτουργίες OCR με Aspose.OCR για Java](/ocr/el/java/ocr-operations/)
 - [OCR Αναγνώριση Εγγράφων PDF σε Aspose.OCR για Java](/ocr/el/java/ocr-operations/recognize-pdf/)
-- [Reconocimiento OCR de documentos PDF en Aspose.OCR para Java](/ocr/spanish/java/ocr-operations/recognize-pdf/)
+- [Reconocimiento OCR de documentos PDF en Aspose.OCR para Java](/ocr/el/java/ocr-operations/recognize-pdf/)

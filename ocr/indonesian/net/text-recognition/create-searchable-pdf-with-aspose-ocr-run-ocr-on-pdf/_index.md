@@ -286,5 +286,5 @@ Silakan ubah contoh, integrasikan ke dalam pipeline manajemen dokumen Anda, atau
 ## Tutorial Terkait
 
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/id/net/text-recognition/recognize-pdf/)
-- [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/spanish/net/text-recognition/recognize-pdf/)
-- [كيفية إجراء OCR لملف PDF في .NET باستخدام Aspose.OCR](/ocr/arabic/net/text-recognition/recognize-pdf/)
+- [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/id/net/text-recognition/recognize-pdf/)
+- [كيفية إجراء OCR لملف PDF في .NET باستخدام Aspose.OCR](/ocr/id/net/text-recognition/recognize-pdf/)

@@ -308,4 +308,4 @@ Kami telah membahas resep lengkap, end‑to‑end untuk **bagaimana cara meningk
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/id/net/ocr-optimization/)
-- [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)
+- [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/id/net/text-recognition/ocr-detect-areas-mode/)

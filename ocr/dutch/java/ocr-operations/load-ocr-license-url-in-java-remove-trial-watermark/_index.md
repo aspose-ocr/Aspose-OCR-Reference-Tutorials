@@ -219,4 +219,4 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Hoe je licentie instelt en Aspose.OCR‑licentie verifieert in Java](/ocr/nl/java/ocr-basics/set-license/)
 - [Hoe je tekst uit een afbeelding via URL extraheert met Aspose.OCR voor Java](/ocr/nl/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [Bereken schuine hoek met Aspose OCR Java – Volledige gids](/ocr/swedish/java/)
+- [Bereken schuine hoek met Aspose OCR Java – Volledige gids](/ocr/nl/java/)

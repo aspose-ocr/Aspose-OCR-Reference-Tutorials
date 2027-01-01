@@ -296,4 +296,4 @@ Futtasd, és látni fogod a **original** zajos karakterláncot, majd a **cleaned
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [Szöveg kinyerése képből – OCR optimalizálás Aspose.OCR-rel .NET-hez](/ocr/hu/net/ocr-optimization/)
-- [OCR pontosság javítása – Területek detektálása mód az OCR-ben](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)
+- [OCR pontosság javítása – Területek detektálása mód az OCR-ben](/ocr/hu/net/text-recognition/ocr-detect-areas-mode/)

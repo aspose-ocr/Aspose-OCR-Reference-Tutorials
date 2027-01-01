@@ -281,4 +281,4 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 
 - [Comment faire de l'OCR de PDF en .NET avec Aspose.OCR](/ocr/fr/net/text-recognition/recognize-pdf/)
 - [Convertir des images en PDF C# – Enregistrer le résultat OCR multi‑pages](/ocr/fr/net/ocr-optimization/save-multipage-result-as-document/)
-- [Comment effectuer l'OCR de PDF avec Aspose.OCR en .NET](/ocr/hongkong/net/text-recognition/recognize-pdf/)
+- [Comment effectuer l'OCR de PDF avec Aspose.OCR en .NET](/ocr/fr/net/text-recognition/recognize-pdf/)

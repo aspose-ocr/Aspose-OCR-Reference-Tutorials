@@ -259,6 +259,6 @@ Heb je vragen over aangepaste configuraties of geavanceerde logging? Laat een re
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Tekst uit afbeelding extraheren met Aspose OCR – Stapsgewijze gids](/ocr/swedish/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Tekst uit afbeelding extraheren met Aspose OCR – Stapsgewijze gids](/ocr/nl/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Hoe afbeeldingstekst OCR‑en met taal met behulp van Aspose.OCR](/ocr/nl/java/ocr-operations/perform-ocr-language-selection/)
 - [Hoe PDF‑documenten OCR‑en met Aspose.OCR voor Java](/ocr/nl/java/ocr-operations/recognize-pdf/)

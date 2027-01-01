@@ -173,4 +173,4 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 
 - [Cómo OCR texto de imagen con idioma usando Aspose.OCR](/ocr/es/java/ocr-operations/perform-ocr-language-selection/)
 - [Cómo extraer texto de una imagen desde URL usando Aspose.OCR para Java](/ocr/es/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [Extraer texto de imagen con Aspose OCR – Guía paso a paso](/ocr/swedish/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Extraer texto de imagen con Aspose OCR – Guía paso a paso](/ocr/es/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)

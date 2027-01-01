@@ -258,4 +258,4 @@ Aspose OCR จะตรวจจับการแบ่งหน้าโดย
 
 - [วิธีทำ OCR PDF ใน .NET ด้วย Aspose.OCR](/ocr/th/net/text-recognition/recognize-pdf/)
 - [แปลงภาพเป็น PDF C# – บันทึกผลลัพธ์ OCR หลายหน้า](/ocr/th/net/ocr-optimization/save-multipage-result-as-document/)
-- [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/spanish/net/text-recognition/recognize-pdf/)
+- [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/th/net/text-recognition/recognize-pdf/)

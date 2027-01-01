@@ -286,4 +286,4 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 
 - [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/id/java/ocr-operations/perform-ocr-language-selection/)
 - [Cara Menggunakan OCR - Teknik Lanjutan dengan Aspose.OCR untuk Java](/ocr/id/java/advanced-ocr-techniques/)
-- [Tingkatkan Akurasi OCR – Mode Deteksi Area dalam OCR](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)
+- [Tingkatkan Akurasi OCR – Mode Deteksi Area dalam OCR](/ocr/id/net/text-recognition/ocr-detect-areas-mode/)

@@ -267,5 +267,5 @@ Pruébalo, ajusta la lista de idiomas y observa cómo tus PDFs se vuelven instan
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques alternativos en tus propios proyectos.
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/es/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose.OCR के साथ .NET में PDF को OCR कैसे करें](/ocr/hindi/net/text-recognition/recognize-pdf/)
-- [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)
+- [Aspose.OCR के साथ .NET में PDF को OCR कैसे करें](/ocr/es/net/text-recognition/recognize-pdf/)
+- [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/es/net/text-recognition/recognize-pdf/)

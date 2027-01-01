@@ -201,4 +201,4 @@ Hello
 
 - [如何在 Java 中設定與驗證 Aspose.OCR 授權](/ocr/zh-hant/java/ocr-basics/set-license/)
 - [使用 Aspose.OCR 偵測區域模式從影像中擷取文字（Java）](/ocr/zh-hant/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [在 Aspose.OCR for Java 中辨識 PDF 文件](/ocr/hongkong/java/ocr-operations/recognize-pdf/)
+- [在 Aspose.OCR for Java 中辨識 PDF 文件](/ocr/zh-hant/java/ocr-operations/recognize-pdf/)

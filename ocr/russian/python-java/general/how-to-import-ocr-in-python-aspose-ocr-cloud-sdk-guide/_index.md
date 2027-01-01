@@ -173,4 +173,4 @@ Aspose OCR Cloud SDK version: 23.5.0
 
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/ru/java/ocr-operations/perform-ocr-language-selection/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/ru/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [Extrahera text från bild med Aspose OCR – Steg‑för‑steg guide](/ocr/swedish/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Extrahera text från bild med Aspose OCR – Steg‑för‑steg guide](/ocr/ru/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)

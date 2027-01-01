@@ -326,4 +326,4 @@ Setelah Anda menguasai dasar‑dasarnya, pertimbangkan langkah selanjutnya berik
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/id/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Ekstrak teks dari gambar – Pengaturan OCR dengan Aspose.OCR](/ocr/swedish/net/ocr-settings/)
+- [Ekstrak teks dari gambar – Pengaturan OCR dengan Aspose.OCR](/ocr/id/net/ocr-settings/)

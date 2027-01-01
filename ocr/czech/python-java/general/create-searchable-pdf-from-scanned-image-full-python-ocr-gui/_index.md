@@ -254,4 +254,4 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Jak OCR PDF v .NET s Aspose.OCR](/ocr/cs/net/text-recognition/recognize-pdf/)
 - [Převod obrázků do PDF C# – Uložení více‑stránkového OCR výsledku](/ocr/cs/net/ocr-optimization/save-multipage-result-as-document/)
-- [OCR rozpoznávání PDF dokumentů v Aspose.OCR pro Java](/ocr/hongkong/java/ocr-operations/recognize-pdf/)
+- [OCR rozpoznávání PDF dokumentů v Aspose.OCR pro Java](/ocr/cs/java/ocr-operations/recognize-pdf/)

@@ -257,4 +257,4 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/cs/java/ocr-operations/)
 - [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/cs/java/ocr-operations/recognize-pdf/)
-- [Reconocimiento OCR de documentos PDF en Aspose.OCR para Java](/ocr/spanish/java/ocr-operations/recognize-pdf/)
+- [Reconocimiento OCR de documentos PDF en Aspose.OCR para Java](/ocr/cs/java/ocr-operations/recognize-pdf/)

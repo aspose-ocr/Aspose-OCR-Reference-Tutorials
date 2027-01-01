@@ -245,5 +245,5 @@ Känn dig fri att anpassa koden till ditt specifika SDK eller utöka den med log
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [lista maskininlärningsmodeller med Python – Snabbguide](/ocr/sv/python/general/list-machine-learning-models-with-python-quick-guide/)
-- [Lista maskininlärningsmodeller i Python – Snabbguide](/ocr/hungarian/python/general/list-machine-learning-models-with-python-quick-guide/)
-- [Lista över maskininlärningsmodeller med Python – Snabbguide](/ocr/spanish/python/general/list-machine-learning-models-with-python-quick-guide/)
+- [Lista maskininlärningsmodeller i Python – Snabbguide](/ocr/sv/python/general/list-machine-learning-models-with-python-quick-guide/)
+- [Lista över maskininlärningsmodeller med Python – Snabbguide](/ocr/sv/python/general/list-machine-learning-models-with-python-quick-guide/)

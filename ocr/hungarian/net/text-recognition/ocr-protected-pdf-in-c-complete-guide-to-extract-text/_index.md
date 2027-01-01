@@ -281,4 +281,4 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 
 - [Hogyan OCR PDF-et .NET-ben az Aspose.OCR használatával](/ocr/hu/net/text-recognition/recognize-pdf/)
 - [Képek PDF-be konvertálása C# – Többoldalas OCR eredmény mentése](/ocr/hu/net/ocr-optimization/save-multipage-result-as-document/)
-- [Hogyan használjuk az Aspose.OCR-t PDF OCR-hez .NET-ben](/ocr/hongkong/net/text-recognition/recognize-pdf/)
+- [Hogyan használjuk az Aspose.OCR-t PDF OCR-hez .NET-ben](/ocr/hu/net/text-recognition/recognize-pdf/)

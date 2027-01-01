@@ -241,5 +241,5 @@ Model directory: /home/user/.ai/models
 以下教學涵蓋與本指南密切相關的主題，提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能並探索替代實作方式。
 
 - [使用 Python 列出機器學習模型 – 快速指南](/ocr/zh-hant/python/general/list-machine-learning-models-with-python-quick-guide/)
-- [在 Python 中列出機器學習模型 – 快速指南 (匈牙利語)](/ocr/hungarian/python/general/list-machine-learning-models-with-python-quick-guide/)
-- [使用 Python 列出機器學習模型 – 快速指南 (西班牙語)](/ocr/spanish/python/general/list-machine-learning-models-with-python-quick-guide/)
+- [在 Python 中列出機器學習模型 – 快速指南 (匈牙利語)](/ocr/zh-hant/python/general/list-machine-learning-models-with-python-quick-guide/)
+- [使用 Python 列出機器學習模型 – 快速指南 (西班牙語)](/ocr/zh-hant/python/general/list-machine-learning-models-with-python-quick-guide/)

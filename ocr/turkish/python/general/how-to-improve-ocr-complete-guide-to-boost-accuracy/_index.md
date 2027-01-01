@@ -308,4 +308,4 @@ if __name__ == "__main__":
 Bu rehberde gösterilen teknikler üzerine inşa edilen, yakından ilgili konuları kapsayan aşağıdaki öğreticiler bulunmaktadır. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
 - [Görüntüden Metin Çıkarma – .NET için Aspose.OCR ile OCR Optimizasyonu](/ocr/tr/net/ocr-optimization/)
-- [OCR Doğruluğunu Artırma – OCR'da Alanları Algıla Modu](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)
+- [OCR Doğruluğunu Artırma – OCR'da Alanları Algıla Modu](/ocr/tr/net/text-recognition/ocr-detect-areas-mode/)

@@ -230,4 +230,4 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 
 - [Jak ustawić licencję i zweryfikować licencję Aspose.OCR w Javie](/ocr/pl/java/ocr-basics/set-license/)
 - [Jak wyodrębnić tekst z obrazu z URL przy użyciu Aspose.OCR dla Javy](/ocr/pl/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [Oblicz pochylenie z Aspose OCR Java – Pełny przewodnik](/ocr/swedish/java/)
+- [Oblicz pochylenie z Aspose OCR Java – Pełny przewodnik](/ocr/pl/java/)

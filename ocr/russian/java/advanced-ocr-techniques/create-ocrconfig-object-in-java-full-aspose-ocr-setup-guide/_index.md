@@ -205,4 +205,4 @@ Hello
 
 - [Как установить лицензию и проверить лицензию Aspose.OCR в Java](/ocr/ru/java/ocr-basics/set-license/)
 - [Извлечение текста из изображения в Java с режимом Detect Areas Aspose.OCR](/ocr/ru/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Распознавание PDF‑документов в Aspose.OCR для Java](/ocr/hongkong/java/ocr-operations/recognize-pdf/)
+- [Распознавание PDF‑документов в Aspose.OCR для Java](/ocr/ru/java/ocr-operations/recognize-pdf/)

@@ -279,4 +279,4 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 
 - [Aspose.OCR ile .NET'te PDF OCR Nasıl Yapılır](/ocr/tr/net/text-recognition/recognize-pdf/)
 - [Görüntüleri PDF'e Dönüştür C# – Çok Sayfalı OCR Sonucunu Kaydet](/ocr/tr/net/ocr-optimization/save-multipage-result-as-document/)
-- [Aspose.OCR kullanarak .NET'te PDF OCR Nasıl Yapılır (Çince)](/ocr/hongkong/net/text-recognition/recognize-pdf/)
+- [Aspose.OCR kullanarak .NET'te PDF OCR Nasıl Yapılır (Çince)](/ocr/tr/net/text-recognition/recognize-pdf/)

@@ -203,4 +203,4 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 
 - [Cách Đặt License và Xác Minh License Aspose.OCR trong Java](/ocr/vi/java/ocr-basics/set-license/)
 - [Trích Xuất Văn Bản từ Hình Ảnh Java với Chế Độ Phát Hiện Vùng của Aspose.OCR](/ocr/vi/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [OCR Nhận Dạng Tài Liệu PDF trong Aspose.OCR cho Java](/ocr/hongkong/java/ocr-operations/recognize-pdf/)
+- [OCR Nhận Dạng Tài Liệu PDF trong Aspose.OCR cho Java](/ocr/vi/java/ocr-operations/recognize-pdf/)

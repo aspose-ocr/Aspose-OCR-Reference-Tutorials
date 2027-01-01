@@ -267,5 +267,5 @@ Hãy thử, điều chỉnh danh sách ngôn ngữ, và xem các PDF của bạn
 Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Trích xuất văn bản từ hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/vi/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Cách thực hiện OCR cho PDF trong .NET với Aspose.OCR](/ocr/hindi/net/text-recognition/recognize-pdf/)
-- [Cách sử dụng Aspose.OCR để thực hiện OCR PDF trong .NET](/ocr/hongkong/net/text-recognition/recognize-pdf/)
+- [Cách thực hiện OCR cho PDF trong .NET với Aspose.OCR](/ocr/vi/net/text-recognition/recognize-pdf/)
+- [Cách sử dụng Aspose.OCR để thực hiện OCR PDF trong .NET](/ocr/vi/net/text-recognition/recognize-pdf/)

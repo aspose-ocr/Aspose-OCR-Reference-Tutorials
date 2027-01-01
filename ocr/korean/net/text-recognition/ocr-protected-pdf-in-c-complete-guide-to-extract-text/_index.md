@@ -279,4 +279,4 @@ dotnet run -- "C:\Docs\protected.pdf" "mySecret"
 
 - [Aspose.OCR을 사용한 .NET에서 PDF OCR 방법](/ocr/ko/net/text-recognition/recognize-pdf/)
 - [이미지를 PDF C#으로 변환 – 다중 페이지 OCR 결과 저장](/ocr/ko/net/ocr-optimization/save-multipage-result-as-document/)
-- [Aspose.OCR을 사용하여 .NET에서 PDF OCR 수행 방법](/ocr/hongkong/net/text-recognition/recognize-pdf/)
+- [Aspose.OCR을 사용하여 .NET에서 PDF OCR 수행 방법](/ocr/ko/net/text-recognition/recognize-pdf/)

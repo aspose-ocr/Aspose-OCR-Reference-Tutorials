@@ -171,4 +171,4 @@ A: 云 SDK 会将图像发送到 Aspose 服务器进行处理，因此 OCR 操�
 
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/zh/java/ocr-operations/perform-ocr-language-selection/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/zh/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [Extrahera text från bild med Aspose OCR – Steg‑för‑steg guide](/ocr/swedish/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Extrahera text från bild med Aspose OCR – Steg‑för‑steg guide](/ocr/zh/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)

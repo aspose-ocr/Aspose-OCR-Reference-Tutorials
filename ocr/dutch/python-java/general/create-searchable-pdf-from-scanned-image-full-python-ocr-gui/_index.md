@@ -269,4 +269,4 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/nl/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/nl/net/ocr-optimization/save-multipage-result-as-document/)
-- [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/hongkong/java/ocr-operations/recognize-pdf/)
+- [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/nl/java/ocr-operations/recognize-pdf/)

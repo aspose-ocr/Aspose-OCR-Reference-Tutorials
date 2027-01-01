@@ -284,5 +284,5 @@ Searchable PDF created at: C:\Docs\handbook_searchable.pdf
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/th/net/text-recognition/recognize-pdf/)
-- [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/spanish/net/text-recognition/recognize-pdf/)
-- [كيفية إجراء OCR لملف PDF في .NET باستخدام Aspose.OCR](/ocr/arabic/net/text-recognition/recognize-pdf/)
+- [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/th/net/text-recognition/recognize-pdf/)
+- [كيفية إجراء OCR لملف PDF في .NET باستخدام Aspose.OCR](/ocr/th/net/text-recognition/recognize-pdf/)

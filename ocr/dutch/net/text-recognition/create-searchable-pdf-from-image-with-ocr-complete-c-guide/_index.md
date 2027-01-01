@@ -267,5 +267,5 @@ Probeer het, pas de taallijst aan, en zie hoe jouw PDF‑bestanden direct doorzo
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementaties in je eigen projecten te verkennen.
 
 - [Afbeeldingstekst extraheren in C# met taalselectie met Aspose.OCR](/ocr/nl/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Hoe PDF OCR te doen in .NET met Aspose.OCR](/ocr/hindi/net/text-recognition/recognize-pdf/)
-- [Hoe PDF OCR te gebruiken in .NET met Aspose.OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)
+- [Hoe PDF OCR te doen in .NET met Aspose.OCR](/ocr/nl/net/text-recognition/recognize-pdf/)
+- [Hoe PDF OCR te gebruiken in .NET met Aspose.OCR](/ocr/nl/net/text-recognition/recognize-pdf/)

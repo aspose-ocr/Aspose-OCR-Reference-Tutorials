@@ -286,5 +286,5 @@ Senti libero di modificare il campione, integrarlo nella tua pipeline di gestion
 ## Tutorial Correlati
 
 - [Come fare OCR su PDF in .NET con Aspose.OCR](/ocr/it/net/text-recognition/recognize-pdf/)
-- [Come fare OCR a PDF in .NET con Aspose.OCR](/ocr/spanish/net/text-recognition/recognize-pdf/)
-- [Come eseguire OCR su un file PDF in .NET usando Aspose.OCR](/ocr/arabic/net/text-recognition/recognize-pdf/)
+- [Come fare OCR a PDF in .NET con Aspose.OCR](/ocr/it/net/text-recognition/recognize-pdf/)
+- [Come eseguire OCR su un file PDF in .NET usando Aspose.OCR](/ocr/it/net/text-recognition/recognize-pdf/)

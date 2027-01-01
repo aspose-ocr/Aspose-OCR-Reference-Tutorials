@@ -211,6 +211,6 @@ mvn clean compile exec:java -Dexec.mainClass="com.example.OcrBatchTutorial"
 
 以下教程与本指南紧密相关，进一步扩展所示技术。每篇资源都提供完整可运行的代码示例和逐步解释，帮助你掌握更多 API 功能，并在自己的项目中探索替代实现方式。
 
-- [Reconocer texto PDF – Operaciones OCR con Aspose.OCR para Java](/ocr/spanish/java/ocr-operations/)
-- [Reconocimiento OCR de documentos PDF en Aspose.OCR para Java](/ocr/spanish/java/ocr-operations/recognize-pdf/)
+- [Reconocer texto PDF – Operaciones OCR con Aspose.OCR para Java](/ocr/zh/java/ocr-operations/)
+- [Reconocimiento OCR de documentos PDF en Aspose.OCR para Java](/ocr/zh/java/ocr-operations/recognize-pdf/)
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/zh/java/ocr-operations/)

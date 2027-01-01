@@ -277,4 +277,4 @@ C# で **ocr protected pdf** ファイルを扱うために必要な手順はす
 
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/ja/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/ja/net/ocr-optimization/save-multipage-result-as-document/)
-- [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)
+- [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/ja/net/text-recognition/recognize-pdf/)

@@ -286,5 +286,5 @@ Nyugodtan módosítsd a mintát, integráld a dokumentumkezelő folyamatodba, va
 ## Kapcsolódó útmutatók
 
 - [Hogyan OCR-elj PDF-et .NET-ben az Aspose.OCR-rel](/ocr/hu/net/text-recognition/recognize-pdf/)
-- [Hogyan készíts OCR-t PDF-re .NET-ben az Aspose.OCR-rel](/ocr/spanish/net/text-recognition/recognize-pdf/)
-- [Hogyan végezz OCR-t PDF fájlon .NET-ben az Aspose.OCR használatával](/ocr/arabic/net/text-recognition/recognize-pdf/)
+- [Hogyan készíts OCR-t PDF-re .NET-ben az Aspose.OCR-rel](/ocr/hu/net/text-recognition/recognize-pdf/)
+- [Hogyan végezz OCR-t PDF fájlon .NET-ben az Aspose.OCR használatával](/ocr/hu/net/text-recognition/recognize-pdf/)

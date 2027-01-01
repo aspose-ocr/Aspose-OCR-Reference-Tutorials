@@ -201,4 +201,4 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Jak nastavit licenci a ověřit Aspose.OCR licenci v Javě](/ocr/cs/java/ocr-basics/set-license/)
 - [Extrahování textu z obrázku v Javě s Aspose.OCR režimem Detekce oblastí](/ocr/cs/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Rozpoznávání PDF dokumentů v Aspose.OCR pro Java](/ocr/hongkong/java/ocr-operations/recognize-pdf/)
+- [Rozpoznávání PDF dokumentů v Aspose.OCR pro Java](/ocr/cs/java/ocr-operations/recognize-pdf/)

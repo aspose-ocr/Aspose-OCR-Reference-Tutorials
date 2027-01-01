@@ -266,4 +266,4 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a b
 
 - [Hogyan OCR-eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)
 - [Hogyan használjunk OCR-t – Haladó technikák az Aspose.OCR-rel Java-ban](/ocr/hu/java/advanced-ocr-techniques/)
-- [OCR pontosság javítása – Területek felismerése mód OCR-ban](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)
+- [OCR pontosság javítása – Területek felismerése mód OCR-ban](/ocr/hu/net/text-recognition/ocr-detect-areas-mode/)

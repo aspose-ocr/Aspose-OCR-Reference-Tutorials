@@ -306,4 +306,4 @@ if __name__ == "__main__":
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك الخاصة.
 
 - [استخراج نص من صورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/ar/net/ocr-optimization/)
-- [تحسين دقة OCR – وضع اكتشاف المناطق في OCR](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)
+- [تحسين دقة OCR – وضع اكتشاف المناطق في OCR](/ocr/ar/net/text-recognition/ocr-detect-areas-mode/)

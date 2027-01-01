@@ -279,4 +279,4 @@ dotnet run -- "C:\Docs\protected.pdf" "mySecret"
 
 - [วิธีการ OCR PDF ใน .NET ด้วย Aspose.OCR](/ocr/th/net/text-recognition/recognize-pdf/)
 - [แปลงรูปภาพเป็น PDF C# – บันทึกผลลัพธ์ OCR หลายหน้า](/ocr/th/net/ocr-optimization/save-multipage-result-as-document/)
-- [วิธีใช้ Aspose.OCR ใน .NET เพื่อทำ PDF OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)
+- [วิธีใช้ Aspose.OCR ใน .NET เพื่อทำ PDF OCR](/ocr/th/net/text-recognition/recognize-pdf/)

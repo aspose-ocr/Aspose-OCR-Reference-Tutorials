@@ -230,4 +230,4 @@ public class CloudLicenseDemo {
 
 - [Πώς να Ορίσετε Άδεια και να Επαληθεύσετε την Άδεια Aspose.OCR σε Java](/ocr/el/java/ocr-basics/set-license/)
 - [Πώς να εξάγετε κείμενο από εικόνα μέσω URL χρησιμοποιώντας Aspose.OCR για Java](/ocr/el/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [Υπολογισμός κλίσης με Aspose OCR Java – Πλήρης οδηγός](/ocr/swedish/java/)
+- [Υπολογισμός κλίσης με Aspose OCR Java – Πλήρης οδηγός](/ocr/el/java/)

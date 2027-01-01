@@ -256,4 +256,4 @@ The following tutorials cover closely related topics that build on the technique
 
 - [如何在 .NET 中使用 Aspose.OCR 进行 PDF OCR](/ocr/zh/net/text-recognition/recognize-pdf/)
 - [将图像转换为 PDF C# – 保存多页 OCR 结果](/ocr/zh/net/ocr-optimization/save-multipage-result-as-document/)
-- [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/spanish/net/text-recognition/recognize-pdf/)
+- [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/zh/net/text-recognition/recognize-pdf/)

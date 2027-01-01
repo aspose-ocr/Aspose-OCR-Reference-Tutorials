@@ -266,4 +266,4 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 
 - [Hur man OCR‑PDF i .NET med Aspose.OCR](/ocr/sv/net/text-recognition/recognize-pdf/)
 - [Konvertera bilder till PDF C# – Spara flersidigt OCR‑resultat](/ocr/sv/net/ocr-optimization/save-multipage-result-as-document/)
-- [OCR‑igenkänning av PDF‑dokument i Aspose.OCR för Java](/ocr/hongkong/java/ocr-operations/recognize-pdf/)
+- [OCR‑igenkänning av PDF‑dokument i Aspose.OCR för Java](/ocr/sv/java/ocr-operations/recognize-pdf/)

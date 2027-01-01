@@ -262,4 +262,4 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 
 - [Riconosci Testo PDF – Operazioni OCR con Aspose.OCR per Java](/ocr/it/java/ocr-operations/)
 - [Riconoscimento OCR di Documenti PDF in Aspose.OCR per Java](/ocr/it/java/ocr-operations/recognize-pdf/)
-- [Riconoscimento OCR di documenti PDF in Aspose.OCR per Java](/ocr/spanish/java/ocr-operations/recognize-pdf/)
+- [Riconoscimento OCR di documenti PDF in Aspose.OCR per Java](/ocr/it/java/ocr-operations/recognize-pdf/)

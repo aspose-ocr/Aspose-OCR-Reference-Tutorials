@@ -243,5 +243,5 @@ Model directory: /home/user/.ai/models
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
 
 - [在 Python 中列出机器学习模型 – 快速指南](/ocr/zh/python/general/list-machine-learning-models-with-python-quick-guide/)
-- [Gépi tanulási modellek listázása Pythonban – Gyors útmutató](/ocr/hungarian/python/general/list-machine-learning-models-with-python-quick-guide/)
-- [Lista de modelos de aprendizaje automático con Python – Guía rápida](/ocr/spanish/python/general/list-machine-learning-models-with-python-quick-guide/)
+- [Gépi tanulási modellek listázása Pythonban – Gyors útmutató](/ocr/zh/python/general/list-machine-learning-models-with-python-quick-guide/)
+- [Lista de modelos de aprendizaje automático con Python – Guía rápida](/ocr/zh/python/general/list-machine-learning-models-with-python-quick-guide/)

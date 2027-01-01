@@ -268,5 +268,5 @@ Probieren Sie es aus, passen Sie die Sprachliste an und sehen Sie zu, wie Ihre P
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [Bildtext in C# mit Sprachauswahl extrahieren mit Aspose.OCR](/ocr/de/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Wie man PDF in .NET mit Aspose.OCR OCR macht](/ocr/hindi/net/text-recognition/recognize-pdf/)
-- [Wie man PDF OCR in .NET mit Aspose.OCR verwendet](/ocr/hongkong/net/text-recognition/recognize-pdf/)
+- [Wie man PDF in .NET mit Aspose.OCR OCR macht](/ocr/de/net/text-recognition/recognize-pdf/)
+- [Wie man PDF OCR in .NET mit Aspose.OCR verwendet](/ocr/de/net/text-recognition/recognize-pdf/)

@@ -173,4 +173,4 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [Hogyan OCR-eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)
 - [Hogyan nyerjünk ki szöveget képből URL-ről az Aspose.OCR Java verziójával](/ocr/hu/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [Kép szövegének kinyerése Aspose OCR-rel – Lépés‑ről‑lépésre útmutató](/ocr/swedish/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Kép szövegének kinyerése Aspose OCR-rel – Lépés‑ről‑lépésre útmutató](/ocr/hu/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)

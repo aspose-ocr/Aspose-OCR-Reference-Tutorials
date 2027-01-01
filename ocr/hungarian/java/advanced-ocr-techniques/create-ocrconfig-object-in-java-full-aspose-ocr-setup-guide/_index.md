@@ -204,4 +204,4 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 
 - [Hogyan állíts be licencet és ellenőrizd az Aspose.OCR licencet Java-ban](/ocr/hu/java/ocr-basics/set-license/)
 - [Szöveg kinyerése képből Java-val az Aspose.OCR Detect Areas móddal](/ocr/hu/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [OCR PDF dokumentumok felismerése az Aspose.OCR for Java-ban](/ocr/hongkong/java/ocr-operations/recognize-pdf/)
+- [OCR PDF dokumentumok felismerése az Aspose.OCR for Java-ban](/ocr/hu/java/ocr-operations/recognize-pdf/)

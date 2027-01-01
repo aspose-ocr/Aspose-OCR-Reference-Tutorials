@@ -226,4 +226,4 @@ public class CloudLicenseDemo {
 
 - [如何在 Java 中設定授權並驗證 Aspose.OCR 授權](/ocr/zh-hant/java/ocr-basics/set-license/)
 - [如何使用 Aspose.OCR for Java 從 URL 提取圖像文字](/ocr/zh-hant/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [Beräkna snedvinkel med Aspose OCR Java – Fullständig guide](/ocr/swedish/java/)
+- [Beräkna snedvinkel med Aspose OCR Java – Fullständig guide](/ocr/zh-hant/java/)

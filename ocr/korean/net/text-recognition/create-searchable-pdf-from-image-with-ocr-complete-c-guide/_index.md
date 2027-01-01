@@ -266,5 +266,5 @@ class PdfExportTutorial
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
 - [Aspose.OCR을 사용한 언어 선택 이미지 텍스트 추출 C#](/ocr/ko/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose.OCR을 사용해 .NET에서 PDF를 OCR하는 방법](/ocr/hindi/net/text-recognition/recognize-pdf/)
-- [Aspose.OCR을 사용해 .NET에서 PDF OCR 수행하기](/ocr/hongkong/net/text-recognition/recognize-pdf/)
+- [Aspose.OCR을 사용해 .NET에서 PDF를 OCR하는 방법](/ocr/ko/net/text-recognition/recognize-pdf/)
+- [Aspose.OCR을 사용해 .NET에서 PDF OCR 수행하기](/ocr/ko/net/text-recognition/recognize-pdf/)

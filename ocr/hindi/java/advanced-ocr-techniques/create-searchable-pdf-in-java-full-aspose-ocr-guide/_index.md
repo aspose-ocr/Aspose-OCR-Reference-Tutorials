@@ -264,4 +264,4 @@ public class FullFeatureDemo {
 
 - [PDF टेक्स्ट पहचानें – Aspose.OCR for Java के साथ OCR ऑपरेशन्स](/ocr/hi/java/ocr-operations/)
 - [Aspose.OCR for Java में PDF दस्तावेज़ों की OCR पहचान](/ocr/hi/java/ocr-operations/recognize-pdf/)
-- [Aspose.OCR for Java में PDF दस्तावेज़ों का OCR Reconocimiento](/ocr/spanish/java/ocr-operations/recognize-pdf/)
+- [Aspose.OCR for Java में PDF दस्तावेज़ों का OCR Reconocimiento](/ocr/hi/java/ocr-operations/recognize-pdf/)

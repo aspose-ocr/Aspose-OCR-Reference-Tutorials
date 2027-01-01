@@ -286,5 +286,5 @@ Właśnie pokazaliśmy, jak **tworzyć przeszukiwalne PDF** przy użyciu Aspose 
 ## Powiązane samouczki
 
 - [Jak zrobić OCR PDF w .NET z Aspose.OCR](/ocr/pl/net/text-recognition/recognize-pdf/)
-- [Jak zrobić OCR PDF w .NET z Aspose.OCR](/ocr/spanish/net/text-recognition/recognize-pdf/)
-- [Jak przeprowadzić OCR pliku PDF w .NET przy użyciu Aspose.OCR](/ocr/arabic/net/text-recognition/recognize-pdf/)
+- [Jak zrobić OCR PDF w .NET z Aspose.OCR](/ocr/pl/net/text-recognition/recognize-pdf/)
+- [Jak przeprowadzić OCR pliku PDF w .NET przy użyciu Aspose.OCR](/ocr/pl/net/text-recognition/recognize-pdf/)

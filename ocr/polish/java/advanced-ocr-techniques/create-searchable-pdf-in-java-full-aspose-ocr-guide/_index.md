@@ -263,4 +263,4 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 
 - [Rozpoznawanie tekstu PDF – operacje OCR z Aspose.OCR dla Java](/ocr/pl/java/ocr-operations/)
 - [Rozpoznawanie dokumentów PDF w Aspose.OCR dla Java](/ocr/pl/java/ocr-operations/recognize-pdf/)
-- [Rozpoznawanie OCR dokumentów PDF w Aspose.OCR dla Java](/ocr/spanish/java/ocr-operations/recognize-pdf/)
+- [Rozpoznawanie OCR dokumentów PDF w Aspose.OCR dla Java](/ocr/pl/java/ocr-operations/recognize-pdf/)

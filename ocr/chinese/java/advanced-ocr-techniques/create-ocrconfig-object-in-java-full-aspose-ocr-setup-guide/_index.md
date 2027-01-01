@@ -199,4 +199,4 @@ Hello
 
 - [如何在 Java 中设置和验证 Aspose.OCR 许可证](/ocr/zh/java/ocr-basics/set-license/)
 - [使用 Aspose.OCR 检测区域模式在 Java 中从图像提取文本](/ocr/zh/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [在 Aspose.OCR for Java 中识别 PDF 文档的 OCR](/ocr/hongkong/java/ocr-operations/recognize-pdf/)
+- [在 Aspose.OCR for Java 中识别 PDF 文档的 OCR](/ocr/zh/java/ocr-operations/recognize-pdf/)

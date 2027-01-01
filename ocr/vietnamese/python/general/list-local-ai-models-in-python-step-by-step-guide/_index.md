@@ -247,5 +247,5 @@ Bạn có thể tùy chỉnh mã cho SDK cụ thể của mình hoặc mở rộ
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [liệt kê các mô hình học máy với Python – Hướng dẫn nhanh](/ocr/vi/python/general/list-machine-learning-models-with-python-quick-guide/)
-- [Liệt kê các mô hình học máy trong Python – Hướng dẫn nhanh](/ocr/hungarian/python/general/list-machine-learning-models-with-python-quick-guide/)
-- [Danh sách các mô hình học máy với Python – Hướng dẫn nhanh](/ocr/spanish/python/general/list-machine-learning-models-with-python-quick-guide/)
+- [Liệt kê các mô hình học máy trong Python – Hướng dẫn nhanh](/ocr/vi/python/general/list-machine-learning-models-with-python-quick-guide/)
+- [Danh sách các mô hình học máy với Python – Hướng dẫn nhanh](/ocr/vi/python/general/list-machine-learning-models-with-python-quick-guide/)

@@ -297,5 +297,5 @@ Bạn sẽ thấy JSON đã được pretty‑print, kiểu dictionary, mỗi t�
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã nguồn hoàn chỉnh với các ví dụ hoạt động và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Cách sử dụng Aspose OCR để nhận kết quả JSON trong nhận dạng hình ảnh](/ocr/vi/net/text-recognition/get-result-as-json/)
-- [Cách sử dụng Aspose OCR để lấy kết quả JSON trong nhận dạng hình ảnh](/ocr/spanish/net/text-recognition/get-result-as-json/)
-- [Cách sử dụng Aspose OCR để nhận kết quả JSON trong nhận dạng hình ảnh (tiếng Đức)](/ocr/german/net/text-recognition/get-result-as-json/)
+- [Cách sử dụng Aspose OCR để lấy kết quả JSON trong nhận dạng hình ảnh](/ocr/vi/net/text-recognition/get-result-as-json/)
+- [Cách sử dụng Aspose OCR để nhận kết quả JSON trong nhận dạng hình ảnh (tiếng Đức)](/ocr/vi/net/text-recognition/get-result-as-json/)

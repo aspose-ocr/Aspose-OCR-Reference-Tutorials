@@ -348,4 +348,4 @@ Bây giờ bạn đã nắm vững các kiến thức cơ bản, hãy xem xét c
 Các hướng dẫn sau đây liên quan chặt chẽ đến các chủ đề đã trình bày trong bài viết này. Mỗi tài nguyên đều bao gồm mã nguồn đầy đủ cùng các giải thích chi tiết từng bước, giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/vi/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Extrahera text från bilder – OCR-inställningar med Aspose.OCR](/ocr/swedish/net/ocr-settings/)
+- [Extrahera text från bilder – OCR-inställningar med Aspose.OCR](/ocr/vi/net/ocr-settings/)

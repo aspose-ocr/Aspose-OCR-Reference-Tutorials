@@ -265,4 +265,4 @@ public class FullFeatureDemo {
 
 - [Αναγνώριση Κειμένου PDF – Λειτουργίες OCR με Aspose.OCR για Java](/ocr/el/java/ocr-operations/)
 - [OCR Αναγνώριση Εγγράφων PDF στο Aspose.OCR για Java](/ocr/el/java/ocr-operations/recognize-pdf/)
-- [OCR Αναγνώριση εγγράφων PDF στο Aspose.OCR για Java](/ocr/spanish/java/ocr-operations/recognize-pdf/)
+- [OCR Αναγνώριση εγγράφων PDF στο Aspose.OCR για Java](/ocr/el/java/ocr-operations/recognize-pdf/)

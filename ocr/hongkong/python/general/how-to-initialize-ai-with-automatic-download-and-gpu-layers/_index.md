@@ -249,6 +249,6 @@ Model is ready for inference.
 
 以下教學與本指南的技術緊密相關，能幫助您進一步掌握 API 功能並探索其他實作方式：
 
-- [Python 機器學習模型清單 – 快速指南](/ocr/indonesian/python/general/list-machine-learning-models-with-python-quick-guide/)
+- [Python 機器學習模型清單 – 快速指南](/ocr/zh-hant/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [如何校正圖像 – GPU 加速 OCR 指南](/ocr/zh-hant/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/)
 - [如何設定執行緒數以提升 .NET OCR 準確度](/ocr/zh-hant/net/ocr-settings/set-threads-count/)

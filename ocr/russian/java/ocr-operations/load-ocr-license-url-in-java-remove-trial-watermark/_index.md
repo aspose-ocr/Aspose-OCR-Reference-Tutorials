@@ -229,4 +229,4 @@ public class CloudLicenseDemo {
 
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/ru/java/ocr-basics/set-license/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/ru/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [Beräkna snedvinkel med Aspose OCR Java – Fullständig guide](/ocr/swedish/java/)
+- [Beräkna snedvinkel med Aspose OCR Java – Fullständig guide](/ocr/ru/java/)

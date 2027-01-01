@@ -200,4 +200,4 @@ Hello
 
 - [كيفية تعيين الترخيص والتحقق من ترخيص Aspose.OCR في Java](/ocr/ar/java/ocr-basics/set-license/)
 - [استخراج النص من صورة Java باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [التعرف على مستندات PDF باستخدام Aspose.OCR لـ Java](/ocr/hongkong/java/ocr-operations/recognize-pdf/)
+- [التعرف على مستندات PDF باستخدام Aspose.OCR لـ Java](/ocr/ar/java/ocr-operations/recognize-pdf/)

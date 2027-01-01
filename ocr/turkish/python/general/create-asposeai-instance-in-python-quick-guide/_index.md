@@ -260,6 +260,6 @@ Python'da **create AsposeAI instance** nasıl yapılacağını, en basit **defau
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen teknikleri temel alan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Aspose OCR ile Görüntüden Metin Çıkarma – Adım‑adım Kılavuz](/ocr/swedish/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Aspose OCR ile Görüntüden Metin Çıkarma – Adım‑adım Kılavuz](/ocr/tr/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose.OCR Kullanarak Dil ile Görüntü Metni OCR Yapma](/ocr/tr/java/ocr-operations/perform-ocr-language-selection/)
 - [Java için Aspose.OCR ile PDF Belgelerini OCR Yapma](/ocr/tr/java/ocr-operations/recognize-pdf/)

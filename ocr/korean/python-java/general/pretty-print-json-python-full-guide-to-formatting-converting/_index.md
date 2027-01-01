@@ -296,5 +296,5 @@ python pretty_json_demo.py
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움을 줍니다.
 
 - [이미지 인식에서 JSON 결과를 얻기 위한 Aspose OCR 사용 방법](/ocr/ko/net/text-recognition/get-result-as-json/)
-- [이미지 인식에서 JSON 결과를 얻기 위한 Aspose OCR 사용 방법 (스페인어)](/ocr/spanish/net/text-recognition/get-result-as-json/)
-- [이미지 인식에서 JSON 결과를 얻기 위한 Aspose OCR 사용 방법 (독일어)](/ocr/german/net/text-recognition/get-result-as-json/)
+- [이미지 인식에서 JSON 결과를 얻기 위한 Aspose OCR 사용 방법 (스페인어)](/ocr/ko/net/text-recognition/get-result-as-json/)
+- [이미지 인식에서 JSON 결과를 얻기 위한 Aspose OCR 사용 방법 (독일어)](/ocr/ko/net/text-recognition/get-result-as-json/)

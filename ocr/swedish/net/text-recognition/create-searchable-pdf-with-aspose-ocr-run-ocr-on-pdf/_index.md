@@ -284,5 +284,5 @@ Känn dig fri att justera exemplet, integrera det i din dokumenthanterings‑pip
 ## Relaterade handledningar
 
 - [Hur man OCR‑ar PDF i .NET med Aspose.OCR](/ocr/sv/net/text-recognition/recognize-pdf/)
-- [Hur man gör OCR på PDF i .NET med Aspose.OCR](/ocr/spanish/net/text-recognition/recognize-pdf/)
-- [Hur man utför OCR på en PDF‑fil i .NET med Aspose.OCR](/ocr/arabic/net/text-recognition/recognize-pdf/)
+- [Hur man gör OCR på PDF i .NET med Aspose.OCR](/ocr/sv/net/text-recognition/recognize-pdf/)
+- [Hur man utför OCR på en PDF‑fil i .NET med Aspose.OCR](/ocr/sv/net/text-recognition/recognize-pdf/)

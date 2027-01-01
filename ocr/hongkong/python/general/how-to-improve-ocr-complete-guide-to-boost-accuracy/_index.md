@@ -304,4 +304,4 @@ if __name__ == "__main__":
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎延伸技術。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
 - [從影像擷取文字 – 使用 Aspose.OCR 於 .NET 的 OCR 最佳化](/ocr/zh-hant/net/ocr-optimization/)
-- [提升 OCR 準確度 – OCR 偵測區域模式](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)
+- [提升 OCR 準確度 – OCR 偵測區域模式](/ocr/zh-hant/net/text-recognition/ocr-detect-areas-mode/)

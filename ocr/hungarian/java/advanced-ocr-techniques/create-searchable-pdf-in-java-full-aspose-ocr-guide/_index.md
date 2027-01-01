@@ -265,4 +265,4 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [PDF szöveg felismerése – OCR műveletek Aspose.OCR for Java használatával](/ocr/hu/java/ocr-operations/)
 - [PDF dokumentumok OCR felismerése Aspose.OCR for Java-ban](/ocr/hu/java/ocr-operations/recognize-pdf/)
-- [PDF dokumentumok OCR felismerése Aspose.OCR for Java-ban (spanyol)](/ocr/spanish/java/ocr-operations/recognize-pdf/)
+- [PDF dokumentumok OCR felismerése Aspose.OCR for Java-ban (spanyol)](/ocr/hu/java/ocr-operations/recognize-pdf/)

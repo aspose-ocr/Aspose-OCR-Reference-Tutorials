@@ -228,4 +228,4 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Jak nastavit licenci a ověřit licenci Aspose.OCR v Javě](/ocr/cs/java/ocr-basics/set-license/)
 - [Jak extrahovat text z obrázku z URL pomocí Aspose.OCR pro Java](/ocr/cs/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [Beräkna snedvinkel med Aspose OCR Java – Fullständig guide](/ocr/swedish/java/)
+- [Beräkna snedvinkel med Aspose OCR Java – Fullständig guide](/ocr/cs/java/)

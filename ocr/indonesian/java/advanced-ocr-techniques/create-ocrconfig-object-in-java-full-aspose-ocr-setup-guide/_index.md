@@ -216,4 +216,4 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/id/java/ocr-basics/set-license/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/id/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/hongkong/java/ocr-operations/recognize-pdf/)
+- [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/id/java/ocr-operations/recognize-pdf/)

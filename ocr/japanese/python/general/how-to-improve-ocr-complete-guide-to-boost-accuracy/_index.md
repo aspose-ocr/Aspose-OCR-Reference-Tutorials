@@ -304,4 +304,4 @@ if __name__ == "__main__":
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装を試したりするのに役立ちます。
 
 - [Aspose.OCR for .NET による OCR 最適化](/ocr/ja/net/ocr-optimization/)
-- [OCR の領域検出モードで精度向上](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)
+- [OCR の領域検出モードで精度向上](/ocr/ja/net/text-recognition/ocr-detect-areas-mode/)

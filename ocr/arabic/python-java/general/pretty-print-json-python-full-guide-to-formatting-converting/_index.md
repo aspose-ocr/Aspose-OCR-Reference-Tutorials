@@ -296,5 +296,5 @@ python pretty_json_demo.py
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
 - [كيفية استخدام Aspose OCR للحصول على نتيجة JSON في التعرف على الصور](/ocr/ar/net/text-recognition/get-result-as-json/)
-- [كيفية استخدام Aspose OCR للحصول على نتائج JSON في التعرف على الصور](/ocr/spanish/net/text-recognition/get-result-as-json/)
-- [كيفية استخدام Aspose OCR لنتائج JSON في التعرف على الصور](/ocr/german/net/text-recognition/get-result-as-json/)
+- [كيفية استخدام Aspose OCR للحصول على نتائج JSON في التعرف على الصور](/ocr/ar/net/text-recognition/get-result-as-json/)
+- [كيفية استخدام Aspose OCR لنتائج JSON في التعرف على الصور](/ocr/ar/net/text-recognition/get-result-as-json/)

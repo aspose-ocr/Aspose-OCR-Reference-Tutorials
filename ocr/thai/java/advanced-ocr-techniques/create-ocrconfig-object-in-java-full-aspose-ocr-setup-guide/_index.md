@@ -219,4 +219,4 @@ Hello
 
 - [วิธีตั้งค่าไลเซนส์และตรวจสอบไลเซนส์ Aspose.OCR ใน Java](/ocr/th/java/ocr-basics/set-license/)
 - [สกัดข้อความจากภาพใน Java ด้วย Aspose.OCR Detect Areas Mode](/ocr/th/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [OCR จดจำเอกสาร PDF ใน Aspose.OCR สำหรับ Java](/ocr/hongkong/java/ocr-operations/recognize-pdf/)
+- [OCR จดจำเอกสาร PDF ใน Aspose.OCR สำหรับ Java](/ocr/th/java/ocr-operations/recognize-pdf/)

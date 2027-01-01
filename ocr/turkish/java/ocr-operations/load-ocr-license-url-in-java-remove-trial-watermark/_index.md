@@ -227,4 +227,4 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 
 - [Java’da Aspose.OCR Lisansını Ayarlama ve Doğrulama](/ocr/tr/java/ocr-basics/set-license/)
 - [Java için Aspose.OCR kullanarak URL’den görüntüden metin çıkarma](/ocr/tr/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [Aspose OCR Java ile Eğim Açısını Hesaplama – Tam Kılavuz](/ocr/swedish/java/)
+- [Aspose OCR Java ile Eğim Açısını Hesaplama – Tam Kılavuz](/ocr/tr/java/)

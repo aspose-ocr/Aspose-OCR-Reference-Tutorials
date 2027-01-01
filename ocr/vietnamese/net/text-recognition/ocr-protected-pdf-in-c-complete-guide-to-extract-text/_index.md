@@ -279,4 +279,4 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 
 - [Cách OCR PDF trong .NET với Aspose.OCR](/ocr/vi/net/text-recognition/recognize-pdf/)
 - [Chuyển Hình ảnh sang PDF C# – Lưu Kết quả OCR Đa trang](/ocr/vi/net/ocr-optimization/save-multipage-result-as-document/)
-- [Cách sử dụng Aspose.OCR trong .NET để thực hiện PDF OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)
+- [Cách sử dụng Aspose.OCR trong .NET để thực hiện PDF OCR](/ocr/vi/net/text-recognition/recognize-pdf/)

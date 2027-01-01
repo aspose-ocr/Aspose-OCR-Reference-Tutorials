@@ -260,4 +260,4 @@ public class FullFeatureDemo {
 
 - [识别 PDF 文本 – Aspose.OCR for Java 的 OCR 操作](/ocr/zh/java/ocr-operations/)
 - [在 Aspose.OCR for Java 中进行 PDF 文档的 OCR 识别](/ocr/zh/java/ocr-operations/recognize-pdf/)
-- [Reconocimiento OCR de documentos PDF en Aspose.OCR para Java](/ocr/spanish/java/ocr-operations/recognize-pdf/)
+- [Reconocimiento OCR de documentos PDF en Aspose.OCR para Java](/ocr/zh/java/ocr-operations/recognize-pdf/)

@@ -255,4 +255,4 @@ engine.getPdfExportSettings().setImageQuality(80); // 0‑100
 
 - [PDF テキストの認識 – Aspose.OCR for Java の OCR 操作](/ocr/ja/java/ocr-operations/)
 - [Aspose.OCR for Java で PDF ドキュメントを OCR で認識](/ocr/ja/java/ocr-operations/recognize-pdf/)
-- [Aspose.OCR for Java における PDF ドキュメントの OCR 認識（スペイン語）](/ocr/spanish/java/ocr-operations/recognize-pdf/)
+- [Aspose.OCR for Java における PDF ドキュメントの OCR 認識（スペイン語）](/ocr/ja/java/ocr-operations/recognize-pdf/)

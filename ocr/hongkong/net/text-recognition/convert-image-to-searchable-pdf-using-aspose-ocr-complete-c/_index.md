@@ -277,4 +277,4 @@ PdfAStandard = PdfAStandard.PdfA1b
 
 - [如何在 .NET 使用 Aspose.OCR 進行 PDF OCR](/ocr/zh-hant/net/text-recognition/recognize-pdf/)
 - [C# 影像轉 PDF – 儲存多頁 OCR 結果](/ocr/zh-hant/net/ocr-optimization/save-multipage-result-as-document/)
-- [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/spanish/net/text-recognition/recognize-pdf/)
+- [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/zh-hant/net/text-recognition/recognize-pdf/)

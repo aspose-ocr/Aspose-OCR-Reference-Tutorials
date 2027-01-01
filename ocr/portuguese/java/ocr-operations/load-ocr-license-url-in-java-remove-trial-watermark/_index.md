@@ -229,4 +229,4 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 
 - [Como definir licença e verificar a licença Aspose.OCR em Java](/ocr/pt/java/ocr-basics/set-license/)
 - [Como extrair texto de imagem a partir de URL usando Aspose.OCR para Java](/ocr/pt/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [Calcular ângulo inclinado com Aspose OCR Java – Guia completa](/ocr/swedish/java/)
+- [Calcular ângulo inclinado com Aspose OCR Java – Guia completa](/ocr/pt/java/)

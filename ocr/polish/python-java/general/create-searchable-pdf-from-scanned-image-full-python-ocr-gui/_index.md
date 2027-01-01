@@ -271,4 +271,4 @@ Następujące samouczki obejmują ściśle powiązane tematy, które rozwijają 
 
 - [Jak wykonać OCR PDF w .NET przy użyciu Aspose.OCR](/ocr/pl/net/text-recognition/recognize-pdf/)
 - [Konwertowanie obrazów do PDF w C# – zapis wyniku OCR wielostronicowego](/ocr/pl/net/ocr-optimization/save-multipage-result-as-document/)
-- [Rozpoznawanie dokumentów PDF w Aspose.OCR dla Java](/ocr/hongkong/java/ocr-operations/recognize-pdf/)
+- [Rozpoznawanie dokumentów PDF w Aspose.OCR dla Java](/ocr/pl/java/ocr-operations/recognize-pdf/)

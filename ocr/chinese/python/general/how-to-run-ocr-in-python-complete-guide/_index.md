@@ -281,4 +281,4 @@ Total $60.50
 
 - [如何使用 Aspose.OCR 进行带语言的图像文本 OCR](/ocr/zh/java/ocr-operations/perform-ocr-language-selection/)
 - [如何使用 OCR - Aspose.OCR for Java 的高级技术](/ocr/zh/java/advanced-ocr-techniques/)
-- [提升 OCR 准确率 – OCR 中的检测区域模式](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)
+- [提升 OCR 准确率 – OCR 中的检测区域模式](/ocr/zh/net/text-recognition/ocr-detect-areas-mode/)

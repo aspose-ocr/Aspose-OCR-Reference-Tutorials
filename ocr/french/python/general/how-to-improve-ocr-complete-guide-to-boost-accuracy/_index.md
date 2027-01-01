@@ -308,4 +308,4 @@ Nous avons couvert une recette complète, de bout en bout, pour **comment améli
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Extraire du texte d'image – Optimisation OCR avec Aspose.OCR pour .NET](/ocr/fr/net/ocr-optimization/)
-- [Améliorer la précision OCR – Mode de détection des zones dans OCR](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)
+- [Améliorer la précision OCR – Mode de détection des zones dans OCR](/ocr/fr/net/text-recognition/ocr-detect-areas-mode/)

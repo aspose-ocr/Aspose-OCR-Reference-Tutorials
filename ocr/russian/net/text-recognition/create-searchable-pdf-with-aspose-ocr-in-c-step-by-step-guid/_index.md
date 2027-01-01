@@ -260,4 +260,4 @@ Aspose OCR автоматически определяет разрывы стр
 
 - [Как выполнять OCR PDF в .NET с Aspose.OCR](/ocr/ru/net/text-recognition/recognize-pdf/)  
 - [Преобразование изображений в PDF C# – сохранение многостраничного результата OCR](/ocr/ru/net/ocr-optimization/save-multipage-result-as-document/)  
-- [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/spanish/net/text-recognition/recognize-pdf/)
+- [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/ru/net/text-recognition/recognize-pdf/)

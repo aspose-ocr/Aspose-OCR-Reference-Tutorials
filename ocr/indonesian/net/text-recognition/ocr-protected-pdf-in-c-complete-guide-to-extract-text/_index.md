@@ -279,4 +279,4 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 
 - [Cara OCR PDF di .NET dengan Aspose.OCR](/ocr/id/net/text-recognition/recognize-pdf/)
 - [Mengonversi Gambar ke PDF C# – Simpan Hasil OCR Multi‑halaman](/ocr/id/net/ocr-optimization/save-multipage-result-as-document/)
-- [Cara melakukan PDF OCR di .NET menggunakan Aspose.OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)
+- [Cara melakukan PDF OCR di .NET menggunakan Aspose.OCR](/ocr/id/net/text-recognition/recognize-pdf/)
