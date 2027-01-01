@@ -172,4 +172,4 @@ class EpubExportDemo
 
 对特定图像格式有疑问，或想看到多页 ePub 示例？欢迎留言，我会乐于帮助。祝编码愉快，享受将图片变成书籍的过程！  
 
-![如何 OCR 图像示例](/images/ocr-image-to-epub.png)
+

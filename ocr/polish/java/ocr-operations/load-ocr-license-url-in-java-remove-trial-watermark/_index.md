@@ -228,6 +228,6 @@ Miłego kodowania i niech wyniki OCR pozostaną czyste i wolne od znaków wodnyc
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak ustawić licencję i zweryfikować licencję Aspose.OCR w Javie](/ocr/english/java/ocr-basics/set-license/)
-- [Jak wyodrębnić tekst z obrazu z URL przy użyciu Aspose.OCR dla Javy](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Jak ustawić licencję i zweryfikować licencję Aspose.OCR w Javie](/ocr/pl/java/ocr-basics/set-license/)
+- [Jak wyodrębnić tekst z obrazu z URL przy użyciu Aspose.OCR dla Javy](/ocr/pl/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Oblicz pochylenie z Aspose OCR Java – Pełny przewodnik](/ocr/swedish/java/)

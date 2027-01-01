@@ -240,4 +240,4 @@ Chúc bạn lập trình vui vẻ, và hy vọng kết quả OCR luôn trong su�
 
 ---
 
-![Sơ đồ mô tả luồng nhận dạng văn bản đa ngôn ngữ – tải ảnh, đặt ngôn ngữ, chạy OCR, lấy văn bản](/images/multilingual-ocr-flow.png "Sơ đồ luồng nhận dạng văn bản đa ngôn ngữ")
+

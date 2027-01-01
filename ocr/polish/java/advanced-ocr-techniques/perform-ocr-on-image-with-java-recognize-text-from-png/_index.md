@@ -201,7 +201,7 @@ Powinieneś zobaczyć wydrukowany **corrected text**, potwierdzający, że pomy�
 
 ## Podsumowanie wizualne
 
-![Perform OCR on image example](/images/ocr-example.png){alt="perform OCR on image – przed i po korekcie pisowni"}
+
 
 Zrzut ekranu ilustruje zaszumiony PNG po lewej i czysty, skorygowany wynik po prawej.
 

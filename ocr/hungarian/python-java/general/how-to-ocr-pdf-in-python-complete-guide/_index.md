@@ -76,7 +76,7 @@ engine = ocr.OcrEngine()
 
 > **Pro tipp:** A motor inicializálása olcsó, de ha egy csomagban tucatnyi PDF-et szeretnél feldolgozni, használd újra ugyanazt a `engine` objektumot a memória megtakarítása érdekében.
 
-![Diagram of the OCR pipeline illustrating how to OCR PDF](/images/ocr-pdf-workflow.png "How to OCR PDF workflow")
+
 
 ## 2. lépés – A megfelelő nyelv kiválasztása (Futtasd az OCR-t a PDF-en)
 
@@ -201,6 +201,6 @@ Van kérdésed a **load PDF for OCR** kapcsán, vagy elakadtál a **run OCR on P
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan OCR PDF-et .NET-ben az Aspose.OCR-rel](/ocr/english/net/text-recognition/recognize-pdf/)
-- [PDF szöveg felismerése – OCR műveletek Aspose.OCR Java-hoz](/ocr/english/java/ocr-operations/)
-- [Képek konvertálása PDF C#-ra – Többoldalas OCR eredmény mentése](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
+- [Hogyan OCR PDF-et .NET-ben az Aspose.OCR-rel](/ocr/hu/net/text-recognition/recognize-pdf/)
+- [PDF szöveg felismerése – OCR műveletek Aspose.OCR Java-hoz](/ocr/hu/java/ocr-operations/)
+- [Képek konvertálása PDF C#-ra – Többoldalas OCR eredmény mentése](/ocr/hu/net/ocr-optimization/save-multipage-result-as-document/)

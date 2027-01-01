@@ -39,7 +39,7 @@ In deze tutorial lopen we stap voor stap door het laden van een hoge resolutie a
 
 **Prerequisites:** Java 11+ (of een recente JDK), een OCR‑bibliotheek die `OcrEngine` exposeert (bijv. Tesseract‑Java of een commerciële SDK), en een TIFF‑bestand dat je wilt scannen. Geen andere externe tools zijn vereist.
 
-![hoe OCR uit te voeren op een hoge resolutie TIFF‑afbeelding](ocr-highres.png)
+
 
 *Afbeeldings‑alt‑tekst: hoe OCR uit te voeren op een hoge resolutie TIFF‑afbeelding*
 

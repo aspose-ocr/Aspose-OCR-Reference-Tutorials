@@ -46,7 +46,7 @@ Kami akan membahas semua yang mungkin Anda tanyakan: mengapa Anda harus memuat b
 
 Tidak diperlukan alat pihak ketiga lainnya; Aspose menangani semua hal mulai dari decoding gambar hingga manajemen model bahasa.
 
-![contoh mengenali teks gambar](/images/recognize-image-text-arabic-receipt.png "Diagram yang menunjukkan mengenali teks gambar dari kwitansi Arab")
+
 
 ## Langkah 1: Siapkan Proyek dan Instal Aspose OCR
 

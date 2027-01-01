@@ -207,4 +207,4 @@ Artık motorunuzu herhangi bir PNG veya JPEG üzerinde güvenle **recognize Chin
 
 OCR ayarlarını ayarlama veya diğer betikleri işleme hakkında sorularınız mı var? Yorum bırakın, iyi kodlamalar!
 
-![Run OCR on image example](image.png "Run OCR on image example")
+

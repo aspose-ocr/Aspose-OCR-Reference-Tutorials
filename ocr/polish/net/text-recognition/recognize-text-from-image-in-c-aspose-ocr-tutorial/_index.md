@@ -120,7 +120,7 @@ Hello World
 
 Jeśli obraz jest rozmyty, zauważysz, że surowy tekst zawiera dziwne znaki, podczas gdy linia po korekcie ortograficznej zazwyczaj czyta się bardziej naturalnie.
 
-![Diagram przedstawiający przepływ rozpoznawania tekstu z obrazu przy użyciu Aspose OCR](/images/ocr-flow.png "przepływ rozpoznawania tekstu z obrazu")
+
 
 *Zauważ, że tekst alternatywny zawiera główne słowo kluczowe, co pomaga zarówno robotom wyszukiwarek, jak i czytnikom ekranu.*
 

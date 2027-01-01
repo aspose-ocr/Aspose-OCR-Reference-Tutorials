@@ -257,6 +257,6 @@ class OcrDemo
 
 以下教學與本指南緊密相關，能進一步深化您對 API 功能的掌握，並探索在專案中實作的其他方式。
 
-- [如何使用 Aspose.OCR for .NET 從圖像中擷取文字](/ocr/english/net/text-recognition/get-recognition-result/)
-- [使用 Aspose.OCR 進行語言選擇的圖像文字擷取 C# 範例](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [如何使用 Aspose OCR 從串流執行圖像文字擷取](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [如何使用 Aspose.OCR for .NET 從圖像中擷取文字](/ocr/zh-hant/net/text-recognition/get-recognition-result/)
+- [使用 Aspose.OCR 進行語言選擇的圖像文字擷取 C# 範例](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [如何使用 Aspose OCR 從串流執行圖像文字擷取](/ocr/zh-hant/net/image-and-drawing-recognition/recognize-image-from-stream/)

@@ -39,7 +39,7 @@ Dans ce tutoriel, nous allons parcourir un exemple complet, prêt à l’emploi,
 
 Aucun service externe, aucun fichier de configuration caché — juste du code C# pur que vous pouvez compiler et exécuter dès aujourd’hui.
 
-![Diagramme illustrant le flux de traitement OCR par lots](/images/how-to-batch-ocr-flow.png "diagramme du flux OCR par lots")
+
 
 ## Étape 1 : Installer Aspose.OCR et configurer le projet
 

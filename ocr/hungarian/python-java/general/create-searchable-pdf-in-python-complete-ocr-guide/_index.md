@@ -290,6 +290,6 @@ Futtasd a szkriptet, nyisd meg a generált PDF‑et, és próbálj meg keresni e
 
 A következő oktatóanyagok szorosan kapcsolódnak ehhez a témához, és a bemutatott technikákra építenek. Minden forrás komplett, működő kódrészleteket tartalmaz lépés‑ről‑lépésre magyarázatokkal, hogy további API‑funkciókat saját projektjeidben is könnyedén alkalmazhasd.
 
-- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
+- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/hu/java/ocr-operations/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/hu/net/text-recognition/recognize-pdf/)
+- [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/hu/net/ocr-optimization/save-multipage-result-as-document/)

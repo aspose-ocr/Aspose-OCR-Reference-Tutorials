@@ -258,6 +258,6 @@ Aspose OCR автоматически определяет разрывы стр
 
 Следующие руководства охватывают близкие темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как выполнять OCR PDF в .NET с Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)  
-- [Преобразование изображений в PDF C# – сохранение многостраничного результата OCR](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)  
+- [Как выполнять OCR PDF в .NET с Aspose.OCR](/ocr/ru/net/text-recognition/recognize-pdf/)  
+- [Преобразование изображений в PDF C# – сохранение многостраничного результата OCR](/ocr/ru/net/ocr-optimization/save-multipage-result-as-document/)  
 - [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/spanish/net/text-recognition/recognize-pdf/)

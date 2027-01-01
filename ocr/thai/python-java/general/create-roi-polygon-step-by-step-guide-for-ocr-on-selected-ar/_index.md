@@ -198,7 +198,7 @@ print(result)
 
 ### ภาพรวมเชิงภาพ  
 
-![Diagram showing two ROI polygons on a sample image](roi_diagram.png){alt="ตัวอย่างการสร้าง ROI polygon แสดงสองพื้นที่ที่เลือก"}
+
 
 แผนภาพแสดงว่า rectangle สองอัน (สีน้ำเงินและสีเขียว) ตรงกับภาพพื้นฐานอย่างไร, เน้นส่วนที่ OCR เอนจินจะอ่าน.
 

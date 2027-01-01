@@ -249,6 +249,6 @@ ocrEngine.Settings.Language = OcrLanguage.French;
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом гайде. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/ru/net/text-recognition/get-recognition-result/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/ru/net/ocr-optimization/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/ru/net/ocr-configuration/ocr-operation-with-language-selection/)

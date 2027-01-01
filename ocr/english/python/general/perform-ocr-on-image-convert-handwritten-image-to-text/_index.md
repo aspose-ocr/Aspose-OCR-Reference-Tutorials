@@ -38,7 +38,7 @@ In this guide we’ll show you how to **convert handwritten image** files, **ext
 
 That’s it. No external services, no API keys, just a local engine that can **perform OCR on image** data.
 
-![perform OCR on image screenshot](example.png)
+
 
 *Alt text: perform OCR on image screenshot showing code editor with OCR script.*
 

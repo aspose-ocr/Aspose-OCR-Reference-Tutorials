@@ -78,7 +78,7 @@ public class OcrDemo
 > **เคล็ดลับ:** หากเอกสารของคุณมีเพียงภาษาเดียว ให้จำกัด flag ไว้ที่ภาษานั้น จะทำให้การประมวลผลเร็วขึ้นถึง 30 %
 
 ### รูปภาพ – ภาพรวมการเปิดใช้งาน OCR  
-![Screenshot of OCR engine configuration showing how to enable OCR in C#](/images/enable-ocr-csharp.png)
+
 
 *Alt text: Diagram illustrating how to enable OCR in C# using Aspose.OCR.*
 

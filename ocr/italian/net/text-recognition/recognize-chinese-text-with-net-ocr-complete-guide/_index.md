@@ -227,6 +227,6 @@ Provalo, modifica la pre‑elaborazione dell’immagine e lascia che il motore O
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [Extract Text from Image – Recognize Line with Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
+- [recognize text image with Aspose OCR for multiple languages](/ocr/it/net/ocr-settings/working-with-different-languages/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/it/net/ocr-optimization/)
+- [Extract Text from Image – Recognize Line with Aspose.OCR](/ocr/it/net/image-and-drawing-recognition/recognize-line/)

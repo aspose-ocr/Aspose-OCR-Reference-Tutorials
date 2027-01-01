@@ -213,6 +213,6 @@ Hãy thử với một vài bố cục biên lai khác nhau, tinh chỉnh cấu 
 
 ## Các tutorial liên quan
 
-- [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Trích xuất Văn bản từ Ảnh – Tối ưu hoá OCR với Aspose.OCR cho .NET](/ocr/english/net/ocr-optimization/)
-- [Cách Trích xuất Văn bản từ Ảnh bằng cách Chuẩn bị Các Hình Chữ Nhật trong OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/vi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Trích xuất Văn bản từ Ảnh – Tối ưu hoá OCR với Aspose.OCR cho .NET](/ocr/vi/net/ocr-optimization/)
+- [Cách Trích xuất Văn bản từ Ảnh bằng cách Chuẩn bị Các Hình Chữ Nhật trong OCR](/ocr/vi/net/ocr-optimization/prepare-rectangles/)

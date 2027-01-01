@@ -222,6 +222,6 @@ System.out.println("Text saved to " + outputPath);
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
 
-- [Aspose.OCR for Java के साथ TIFF से टेक्स्ट निकालना](/ocr/english/java/ocr-operations/recognize-tiff/)
-- [Aspose.OCR BufferedImage का उपयोग करके जावा में इमेज को टेक्स्ट में बदलना](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [Aspose.OCR के साथ भाषा चयन करके इमेज टेक्स्ट OCR करना](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose.OCR for Java के साथ TIFF से टेक्स्ट निकालना](/ocr/hi/java/ocr-operations/recognize-tiff/)
+- [Aspose.OCR BufferedImage का उपयोग करके जावा में इमेज को टेक्स्ट में बदलना](/ocr/hi/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Aspose.OCR के साथ भाषा चयन करके इमेज टेक्स्ट OCR करना](/ocr/hi/java/ocr-operations/perform-ocr-language-selection/)

@@ -219,6 +219,6 @@ Neváhejte experimentovat s kódem, přizpůsobit jej vlastnímu pipeline aktiv 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak extrahovat OCR – OCR konfigurace](/ocr/english/net/ocr-configuration/)
-- [Jak nastavit počet vláken pro zlepšení přesnosti OCR v .NET](/ocr/english/net/ocr-settings/set-threads-count/)
-- [Jak dávkovat OCR obrázky pomocí List v Aspose.OCR pro .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
+- [Jak extrahovat OCR – OCR konfigurace](/ocr/cs/net/ocr-configuration/)
+- [Jak nastavit počet vláken pro zlepšení přesnosti OCR v .NET](/ocr/cs/net/ocr-settings/set-threads-count/)
+- [Jak dávkovat OCR obrázky pomocí List v Aspose.OCR pro .NET](/ocr/cs/net/ocr-configuration/ocr-operation-with-list/)

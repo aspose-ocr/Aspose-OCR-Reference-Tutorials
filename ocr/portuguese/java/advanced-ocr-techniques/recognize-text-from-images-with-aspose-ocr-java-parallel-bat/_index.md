@@ -315,6 +315,6 @@ Feliz codificação, e que sua extração de texto seja rápida e precisa!
 
 ## O que você deve aprender a seguir?
 
-- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/pt/java/ocr-basics/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/pt/java/ocr-operations/perform-ocr-language-selection/)
+- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/pt/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

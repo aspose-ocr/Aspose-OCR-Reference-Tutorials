@@ -42,7 +42,7 @@ We behandelen ook het “hoe” en het “waarom” achter elke stap, zodat je n
 
 Aan het einde van deze gids kun je **OCR op PNG**‑bestanden uitvoeren met GPU‑snelheid en de geheugenvoetafdruk van je OCR‑taken zelfverzekerd beheren.
 
-![Diagram dat OCR op PNG met GPU‑versnelling toont](run-ocr-on-png-diagram.png "voorbeeld van OCR op PNG")
+
 
 ## Vereisten
 

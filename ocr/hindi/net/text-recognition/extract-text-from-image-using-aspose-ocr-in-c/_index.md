@@ -257,6 +257,6 @@ string cleaned = result.Text
 
 निम्नलिखित ट्यूटोरियल्स उन संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर करने में मदद करती हैं।
 
-- [Aspose.OCR का उपयोग करके भाषा चयन के साथ C# में इमेज टेक्स्ट निकालें](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [इमेज से टेक्स्ट निकालें – .NET के लिए Aspose.OCR के साथ OCR ऑप्टिमाइज़ेशन](/ocr/english/net/ocr-optimization/)
-- [Aspose OCR का उपयोग करके स्ट्रीम से इमेज टेक्स्ट एक्सट्रैक्शन कैसे करें](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Aspose.OCR का उपयोग करके भाषा चयन के साथ C# में इमेज टेक्स्ट निकालें](/ocr/hi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [इमेज से टेक्स्ट निकालें – .NET के लिए Aspose.OCR के साथ OCR ऑप्टिमाइज़ेशन](/ocr/hi/net/ocr-optimization/)
+- [Aspose OCR का उपयोग करके स्ट्रीम से इमेज टेक्स्ट एक्सट्रैक्शन कैसे करें](/ocr/hi/net/image-and-drawing-recognition/recognize-image-from-stream/)

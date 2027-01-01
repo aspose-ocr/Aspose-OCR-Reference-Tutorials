@@ -50,7 +50,7 @@ url: /ru/python-java/general/extract-text-from-image-read-text-from-region-using
 
 Если у вас уже всё есть, отлично — приступаем. Если нет, скачайте последнюю версию Python с python.org и установите OCR‑пакет командой `pip install your-ocr-lib`.
 
-![Пример извлечения текста из изображения](extract-text-from-image.png "Извлечение текста из изображения – демонстрация OCR по области")
+
 
 *На изображении выше показана область (красный прямоугольник), которую мы будем использовать для **извлечения текста из изображения**.*
 
@@ -229,5 +229,5 @@ for name, rect in fields.items():
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/ru/net/ocr-optimization/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/ru/net/ocr-optimization/prepare-rectangles/)

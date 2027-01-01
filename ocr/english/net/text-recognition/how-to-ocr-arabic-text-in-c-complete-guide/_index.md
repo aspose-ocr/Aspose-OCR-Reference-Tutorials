@@ -68,7 +68,7 @@ In this tutorial weâ€™ll walk through a fully working example that **recognizes 
 
 No additional OCR engines or external tools are required; Aspose.OCR downloads the Arabic language data automatically the first time you run the code.
 
-![How to OCR Arabic example](/images/how-to-ocr-arabic.png "how to OCR Arabic example")
+
 
 *Image alt text: how to OCR Arabic example showing console output of recognized Arabic text.*
 
@@ -244,6 +244,6 @@ Got more questions about recognizing text from PNG files, handling other rightâ€
 
 ## Related Tutorials
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [recognize text image with Aspose OCR for multiple languages](/ocr/net/ocr-settings/working-with-different-languages/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/net/ocr-optimization/prepare-rectangles/)

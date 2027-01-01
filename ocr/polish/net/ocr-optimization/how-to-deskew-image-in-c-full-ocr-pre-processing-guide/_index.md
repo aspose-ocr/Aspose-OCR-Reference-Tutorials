@@ -49,7 +49,7 @@ dotnet add package Aspose.OCR
 
 ---
 
-![Przykład wyprostowania obrazu](/images/deskew-example.png "jak wyprostować obraz")
+
 
 *Alt text: jak wyprostować obraz – przed i po przetworzeniu*
 

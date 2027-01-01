@@ -245,6 +245,6 @@ Tyto rozšíření staví přímo na konceptech pokrytých v tomto **java ocr tu
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětlením, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [rozpoznat text z obrázku s Aspose OCR – Kompletní Java OCR tutoriál](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Extrahovat text z obrázku v Javě s Aspose.OCR Detekční oblastí](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Jak OCR text z obrázku s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [rozpoznat text z obrázku s Aspose OCR – Kompletní Java OCR tutoriál](/ocr/cs/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Extrahovat text z obrázku v Javě s Aspose.OCR Detekční oblastí](/ocr/cs/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Jak OCR text z obrázku s jazykem pomocí Aspose.OCR](/ocr/cs/java/ocr-operations/perform-ocr-language-selection/)

@@ -253,7 +253,7 @@ foreach (var file in Directory.GetFiles(@"YOUR_DIRECTORY", "*.jpg"))
 
 ลองทำดู ปรับตั้งค่า แล้วคุณจะเห็นว่า Aspose แปลงภาพให้เป็นเนื้อหาเว็บได้อย่างง่ายดาย หากเจออุปสรรคใด ๆ คอมเมนต์ไว้ได้—ขอให้สนุกกับการเขียนโค้ด!  
 
-![Diagram showing OCR pipeline from image to HTML layout – how to use Aspose](/images/ocr-pipeline.png "how to use aspose")
+
 
 ---
 
@@ -261,6 +261,6 @@ foreach (var file in Directory.GetFiles(@"YOUR_DIRECTORY", "*.jpg"))
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑โดย‑ขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบต่าง ๆ ในโปรเจกต์ของคุณ
 
-- [ดึงข้อความจากรูปภาพด้วย C# พร้อมเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [แปลงรูปภาพเป็นข้อความ – ทำ OCR บนรูปจาก URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [จดจำข้อความในรูปด้วย Aspose OCR สำหรับหลายภาษา](/ocr/english/net/ocr-settings/working-with-different-languages/)
+- [ดึงข้อความจากรูปภาพด้วย C# พร้อมเลือกภาษาโดยใช้ Aspose.OCR](/ocr/th/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [แปลงรูปภาพเป็นข้อความ – ทำ OCR บนรูปจาก URL](/ocr/th/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [จดจำข้อความในรูปด้วย Aspose OCR สำหรับหลายภาษา](/ocr/th/net/ocr-settings/working-with-different-languages/)

@@ -293,6 +293,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Extract Text from Image in C# – Offline OCR with Aspose (Step‑by‑Step Guide)](/ocr/english/net/text-recognition/extract-text-from-image-in-c-offline-ocr-with-aspose-step-by/)
-- [Extract Text from Image in C# – Complete Aspose OCR Guide](/ocr/english/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-guide/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/ar/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extract Text from Image in C# – Offline OCR with Aspose (Step‑by‑Step Guide)](/ocr/ar/net/text-recognition/extract-text-from-image-in-c-offline-ocr-with-aspose-step-by/)
+- [Extract Text from Image in C# – Complete Aspose OCR Guide](/ocr/ar/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-guide/)

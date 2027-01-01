@@ -226,7 +226,7 @@ The script is ready to drop into any pipeline, whether you’re processing recei
 
 Got questions? Feel free to comment below, and happy coding!
 
-![Diagram przepływu python batch ocr tutorial przetwarzającego wiele plików PNG równolegle](/images/python-batch-ocr-workflow.png){.center width=600 alt="Diagram przepływu python batch ocr tutorial"}
+
 
 ---
 
@@ -234,6 +234,6 @@ Got questions? Feel free to comment below, and happy coding!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Samouczek Aspose OCR – Rozpoznawanie znaków optycznych](/ocr/english/)
-- [Jak przetwarzać wsadowo obrazy OCR z listą w Aspose.OCR dla .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Wyodrębnianie tekstu z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Samouczek Aspose OCR – Rozpoznawanie znaków optycznych](/ocr/pl/)
+- [Jak przetwarzać wsadowo obrazy OCR z listą w Aspose.OCR dla .NET](/ocr/pl/net/ocr-configuration/ocr-operation-with-list/)
+- [Wyodrębnianie tekstu z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/pl/net/ocr-configuration/ocr-operation-with-language-selection/)

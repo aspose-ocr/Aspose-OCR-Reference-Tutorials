@@ -170,6 +170,6 @@ Most már tudja, **hogyan használjunk OCR-t** C#-ban **cirill szöveg kinyerés
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan használjuk az AspOCR-t: Kép előfeldolgozási OCR szűrők .NET-hez](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Hogyan nyerjünk ki OCR szöveget C#‑ban – Teljes lépésről‑lépésre útmutató](/ocr/english/net/text-recognition/how-to-extract-ocr-text-in-c-complete-step-by-step-guide/)
-- [Hogyan használjuk az Aspose OCR-t JSON eredményhez képfelismerésben](/ocr/english/net/text-recognition/get-result-as-json/)
+- [Hogyan használjuk az AspOCR-t: Kép előfeldolgozási OCR szűrők .NET-hez](/ocr/hu/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Hogyan nyerjünk ki OCR szöveget C#‑ban – Teljes lépésről‑lépésre útmutató](/ocr/hu/net/text-recognition/how-to-extract-ocr-text-in-c-complete-step-by-step-guide/)
+- [Hogyan használjuk az Aspose OCR-t JSON eredményhez képfelismerésben](/ocr/hu/net/text-recognition/get-result-as-json/)

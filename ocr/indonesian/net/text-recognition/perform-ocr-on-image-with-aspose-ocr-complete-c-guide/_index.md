@@ -182,6 +182,6 @@ Selamat coding, semoga gambar Anda selalu dapat dibaca!
 
 Tutorial berikut mencakup topik terkait yang memperluas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/id/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [recognize text image with Aspose OCR for multiple languages](/ocr/id/net/ocr-settings/working-with-different-languages/)
+- [Convert Image to Text – Perform OCR on Image from URL](/ocr/id/net/ocr-optimization/perform-ocr-on-image-from-url/)

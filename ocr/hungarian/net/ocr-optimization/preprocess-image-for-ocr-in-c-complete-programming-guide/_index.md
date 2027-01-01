@@ -306,7 +306,7 @@ public static string PreprocessAndRecognize(string imagePath, double threshold =
 
 ## Vizuális áttekintés (Kép)
 
-![Diagram a preprocess image for OCR csővezetékről: bemenet → bináris küszöb → zajszűrés → OCR motor → kimeneti szöveg](preprocess-ocr-pipeline.png "preprocess image for OCR pipeline")
+
 
 *Alt text:* *preprocess image for OCR csővezeték illusztráció*
 
@@ -331,6 +331,6 @@ Ha követed a fenti lépéseket, észrevehetően nagyobb pontosságot látsz a z
 
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan használjuk az AspOCR-t: Kép OCR szűrők előfeldolgozása .NET-hez](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Hogyan állítsuk be a küszöbértéket OCR képfelismerésben](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [Hogyan nyerjünk ki szöveget képből az Aspose.OCR .NET használatával](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Hogyan használjuk az AspOCR-t: Kép OCR szűrők előfeldolgozása .NET-hez](/ocr/hu/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Hogyan állítsuk be a küszöbértéket OCR képfelismerésben](/ocr/hu/net/ocr-settings/set-threshold-value/)
+- [Hogyan nyerjünk ki szöveget képből az Aspose.OCR .NET használatával](/ocr/hu/net/text-recognition/get-recognition-result/)

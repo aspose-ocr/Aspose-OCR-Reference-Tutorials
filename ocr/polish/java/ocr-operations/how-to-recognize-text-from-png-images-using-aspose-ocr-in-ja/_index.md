@@ -214,6 +214,6 @@ Miłego kodowania i ciesz się przekształcaniem obrazów w tekst przeszukiwalny
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Recognize Text from Image with Aspose OCR – Full Java Guide](/ocr/english/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/)
-- [Batch Image OCR in Java – Extract Text from PNG Files Fast](/ocr/english/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-- [recognize text image using Aspose OCR GPU – Java](/ocr/english/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)
+- [Recognize Text from Image with Aspose OCR – Full Java Guide](/ocr/pl/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/)
+- [Batch Image OCR in Java – Extract Text from PNG Files Fast](/ocr/pl/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
+- [recognize text image using Aspose OCR GPU – Java](/ocr/pl/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)

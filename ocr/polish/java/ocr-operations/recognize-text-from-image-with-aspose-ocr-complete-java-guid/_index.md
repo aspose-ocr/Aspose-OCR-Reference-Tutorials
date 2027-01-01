@@ -281,6 +281,6 @@ Miłego kodowania i niech tekst w Twoich obrazach pracuje dla Ciebie!
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i poznać alternatywne podejścia w własnych projektach.
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/pl/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/pl/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/pl/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

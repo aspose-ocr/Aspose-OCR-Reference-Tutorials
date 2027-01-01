@@ -81,7 +81,7 @@ Aspose OCR ondersteunt **70+ languages**, inclusief Tamil, en kan afbeeldingen t
 
 Als een van deze items onbekend is, bevatten de onderstaande secties korte uitleg zodat u snel op snelheid komt.
 
-![image to text tutorial example](image-to-text.png)
+
 
 *Alt‑tekst: “afbeelding‑naar‑tekst tutorial met Aspose OCR Java‑code”*
 

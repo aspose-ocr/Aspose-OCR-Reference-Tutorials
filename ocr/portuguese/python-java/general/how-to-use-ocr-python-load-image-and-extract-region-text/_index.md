@@ -227,6 +227,6 @@ Se encontrou algum problema ou tem ideias de melhoria, deixe um comentário abai
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Extrair Texto de Imagem com Aspose OCR – Guia Passo a Passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Como Extrair Texto de Imagem Preparando Retângulos no OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Como Usar AspOCR: Filtros de Pré‑Processamento de Imagem para OCR em .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Extrair Texto de Imagem com Aspose OCR – Guia Passo a Passo](/ocr/pt/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Como Extrair Texto de Imagem Preparando Retângulos no OCR](/ocr/pt/net/ocr-optimization/prepare-rectangles/)
+- [Como Usar AspOCR: Filtros de Pré‑Processamento de Imagem para OCR em .NET](/ocr/pt/net/ocr-optimization/preprocessing-filters-for-image/)

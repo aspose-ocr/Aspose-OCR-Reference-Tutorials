@@ -97,7 +97,7 @@ L’intégration supprime la nécessité d’expédier un fichier de licence sé
 
 > **Astuce :** Ouvrez le *Object Browser* ou exécutez `Assembly.GetExecutingAssembly().GetManifestResourceNames()` dans une petite application console pour lister chaque ressource intégrée. Cela vous aide à éviter les fautes de frappe lorsque vous **récupérez le flux de ressource manifeste** plus tard.  
 > 
-> ![exemple de définition de licence aspose en C#](path/to/image.png "exemple de définition de licence aspose en C#")
+> 
 
 ## Comment charger la licence intégrée à l’exécution
 

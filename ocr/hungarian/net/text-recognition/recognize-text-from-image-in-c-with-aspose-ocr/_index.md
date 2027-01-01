@@ -190,7 +190,7 @@ foreach (var path in images)
 
 Mindezek a kiegészítések is ugyanarra a központi mintára épülnek: licenc betöltése, motor létrehozása, kép betáplálása, és a szöveg kiolvasása.
 
-![Screenshot of console showing recognized text from image](/images/ocr-result.png "recognize text from image result screenshot")
+
 
 ## Következtetés  
 

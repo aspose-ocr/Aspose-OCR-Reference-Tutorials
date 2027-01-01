@@ -206,7 +206,7 @@ Below is a before‑and‑after snapshot of the preprocessing pipeline. Notice h
 
 ด้านล่างเป็นภาพก่อน‑และ‑หลังของ pipeline การ preprocess. สังเกตว่าคอนทราสต์เพิ่มขึ้นและสัญญาณรบกวนหายไป.
 
-![Preprocess image for OCR – ดั้งเดิม vs ทำความสะอาด](/images/ocr_preprocess_example.png){: .align-center alt="preprocess image for OCR ตัวอย่าง"}
+
 
 *หากคุณสนใจ:* แทนที่ `ocrutil.preprocess` ด้วย routine ของ OpenCV ของคุณเองและคุณยังคงปฏิบัติตามปรัชญา **preprocess image for OCR** เดียวกัน—threshold, filter, แล้วจึงส่งต่อ
 
@@ -250,6 +250,6 @@ The following tutorials cover closely related topics that build on the technique
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบอื่นในโปรเจกต์ของคุณ
 
-- [ดึงข้อความจากภาพด้วย Aspose OCR – คู่มือขั้นตอนโดยละเอียด](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [ดึงข้อความจากภาพ – การปรับแต่ง OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-optimization/)
-- [วิธีตั้งค่า Threshold Value ในการจดจำภาพ OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [ดึงข้อความจากภาพด้วย Aspose OCR – คู่มือขั้นตอนโดยละเอียด](/ocr/th/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [ดึงข้อความจากภาพ – การปรับแต่ง OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/th/net/ocr-optimization/)
+- [วิธีตั้งค่า Threshold Value ในการจดจำภาพ OCR](/ocr/th/net/ocr-settings/set-threshold-value/)

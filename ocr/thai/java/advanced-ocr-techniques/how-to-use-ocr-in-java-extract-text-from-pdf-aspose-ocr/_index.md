@@ -91,7 +91,7 @@ url: /th/java/advanced-ocr-techniques/how-to-use-ocr-in-java-extract-text-from-p
 
 คุณยังจะได้เรียนรู้ว่าเมื่อใดควรปรับจำนวนเธรดเพื่อประสิทธิภาพสูงสุด วิธีจัดการกับ PDF ที่เข้ารหัส และทำไมวิธีนี้จึงเหมาะอย่างยิ่งสำหรับการแปลงเอกสาร PDF ที่สแกนเป็นคลังข้อมูลที่ค้นหาได้
 
-![วิธีใช้ OCR กับ Aspose OCR Java](/images/ocr-parallel.png "Illustration of parallel OCR processing in Java – how to use OCR")
+
 [วิธีใช้ OCR กับ Aspose OCR Java](/images/ocr-parallel.png "Illustration of parallel OCR processing in Java – how to use OCR")
 
 ## คำตอบอย่างรวดเร็ว

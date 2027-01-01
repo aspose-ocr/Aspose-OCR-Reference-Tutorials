@@ -97,7 +97,7 @@ ocrEngine.Filters.Add(new ContrastBoostFilter { Level = 1.5 });
 Bir görsel ekliyorsanız, alt metnin ana anahtar kelimeyi içerdiğinden emin olun:
 
 ```markdown
-![c# ocr tutorial preprocessing example](/images/ocr-preprocess.png)
+
 ```
 
 ## Adım 4: Görüntüden Metin Tanıma – Gerçek An

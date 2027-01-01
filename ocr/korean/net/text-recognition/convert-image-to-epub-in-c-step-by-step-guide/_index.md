@@ -38,7 +38,7 @@ C# 프로젝트를 떠나지 않고 **convert image to epub** 하고 싶으신�
 
 팁: 두 Aspose 라이브러리 모두 상용 사용 시 라이선스가 필요하지만, 학습용으로는 30일 무료 체험판을 제공하니 활용해 보세요.
 
-![convert image to epub workflow diagram](image.png "convert image to epub workflow diagram")
+
 
 ## Step 1 – Convert Image to ePub: Load and OCR the JPG
 

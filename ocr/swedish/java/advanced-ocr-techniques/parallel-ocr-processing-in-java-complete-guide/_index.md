@@ -213,6 +213,6 @@ Har du frågor eller vill dela dina egna prestandatips? Lämna en kommentar neda
 
 ## Relaterade handledningar
 
-- [igenkänna textbild med Aspose OCR – Full Java OCR‑handledning](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Extrahera textbilder – OCR‑grunder med Aspose.OCR för Java](/ocr/english/java/ocr-basics/)
-- [Konvertera bild till text i Java med Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [igenkänna textbild med Aspose OCR – Full Java OCR‑handledning](/ocr/sv/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Extrahera textbilder – OCR‑grunder med Aspose.OCR för Java](/ocr/sv/java/ocr-basics/)
+- [Konvertera bild till text i Java med Aspose.OCR BufferedImage](/ocr/sv/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

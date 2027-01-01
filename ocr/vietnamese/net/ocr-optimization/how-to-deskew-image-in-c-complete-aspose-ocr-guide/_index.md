@@ -113,7 +113,7 @@ class DeskewExample
 ```
 
 > **Ví dụ hình ảnh**  
-> ![how to deskew image example](/images/deskew-example.png "how to deskew image example")
+> 
 
 ### Tại Sao Đặt Bộ Lọc Định Thẳng Lên Đầu?
 
@@ -274,6 +274,6 @@ Hãy thử trên bộ tài liệu của bạn, điều chỉnh các tham số b�
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Sử Dụng AspOCR: Bộ Lọc Tiền Xử Lý Hình Ảnh OCR cho .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Cách Thực Hiện OCR trên Hình Ảnh – Thực Hiện OCR trong Nhận Diện Hình Ảnh OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [Cách Đặt Giá Trị Ngưỡng trong Nhận Diện Hình Ảnh OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Cách Sử Dụng AspOCR: Bộ Lọc Tiền Xử Lý Hình Ảnh OCR cho .NET](/ocr/vi/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Cách Thực Hiện OCR trên Hình Ảnh – Thực Hiện OCR trong Nhận Diện Hình Ảnh OCR](/ocr/vi/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Cách Đặt Giá Trị Ngưỡng trong Nhận Diện Hình Ảnh OCR](/ocr/vi/net/ocr-settings/set-threshold-value/)

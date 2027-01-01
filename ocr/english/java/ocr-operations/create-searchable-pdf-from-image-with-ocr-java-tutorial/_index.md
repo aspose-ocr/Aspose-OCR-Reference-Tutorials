@@ -186,4 +186,4 @@ Now you can **convert image to PDF**, **recognize text from image**, and **gener
 
 Got questions about edge cases, licensing, or performance tuning? Drop a comment below, and happy coding! 
 
-![Diagram illustrating OCR pipeline – create searchable pdf](/images/ocr-pipeline.png "Create searchable PDF diagram")
+

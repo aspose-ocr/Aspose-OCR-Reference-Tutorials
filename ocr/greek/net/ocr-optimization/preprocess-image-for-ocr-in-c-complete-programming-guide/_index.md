@@ -308,7 +308,7 @@ public static string PreprocessAndRecognize(string imagePath, double threshold =
 
 ## Οπτική Επισκόπηση (Εικόνα)
 
-![Διάγραμμα που δείχνει τη ροή προεπεξεργασίας εικόνας για OCR: είσοδος → binary threshold → denoise → μηχανή OCR → κείμενο εξόδου](preprocess-ocr-pipeline.png "ροή προεπεργασίας εικόνας για OCR")
+
 
 *Κείμενο εναλλακτικής περιγραφής:* *εικόνα εικονογράφησης ροής προεπεξεργασίας εικόνας για OCR*
 
@@ -333,6 +333,6 @@ A: Το `OcrImage.FromFile` υποστηρίζει τις περισσότερε
 
 Τα παρακάτω σεμινάρια καλύπτουν στενά σχετικούς τομείς που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Χρησιμοποιήσετε AspOCR: Φίλτρα Προεπεξεργασίας Εικόνας OCR για .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Πώς να Ορίσετε Τιμή Κατωφλίου στην Αναγνώριση Εικόνας OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [Πώς να Εξάγετε Κείμενο από Εικόνα Χρησιμοποιώντας Aspose.OCR για .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Πώς να Χρησιμοποιήσετε AspOCR: Φίλτρα Προεπεξεργασίας Εικόνας OCR για .NET](/ocr/el/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Πώς να Ορίσετε Τιμή Κατωφλίου στην Αναγνώριση Εικόνας OCR](/ocr/el/net/ocr-settings/set-threshold-value/)
+- [Πώς να Εξάγετε Κείμενο από Εικόνα Χρησιμοποιώντας Aspose.OCR για .NET](/ocr/el/net/text-recognition/get-recognition-result/)

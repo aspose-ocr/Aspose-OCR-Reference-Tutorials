@@ -233,4 +233,4 @@ Pronto para o próximo desafio? Tente encadear a saída do OCR a um índice de b
 
 Bom código, e que suas imagens estejam sempre nítidas!
 
-![Como usar exemplo Aspose OCR](/images/aspose-ocr-demo.png "captura de tela do how to use aspose OCR mostrando a saída do console")
+

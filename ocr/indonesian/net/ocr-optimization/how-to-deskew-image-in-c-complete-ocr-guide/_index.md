@@ -232,4 +232,4 @@ Selamat coding, semoga hasil OCR Anda jernih seperti kristal!
 
 --- 
 
-![contoh cara mengoreksi kemiringan gambar](/images/deskew-example.png "cara mengoreksi kemiringan gambar")
+

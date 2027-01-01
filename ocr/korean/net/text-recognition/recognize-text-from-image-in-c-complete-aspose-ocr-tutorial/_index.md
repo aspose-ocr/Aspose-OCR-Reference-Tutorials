@@ -198,4 +198,4 @@ A: In most benchmarks Aspose OCR matches or exceeds Tesseract’s accuracy, espe
 
 다음 도전에 준비되셨나요? 이미지를 병렬로 배치 처리해 보거나, 언어 팩을 실험하거나, OCR 출력을 자연어 처리와 결합해 청구서를 자동 분류해 보세요. 가능성은 무한합니다—행복한 코딩 되세요!
 
-![이미지에서 텍스트 인식](/images/ocr-sample.png "이미지에서 텍스트 인식 예시")
+

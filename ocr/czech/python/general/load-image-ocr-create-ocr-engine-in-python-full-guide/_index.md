@@ -224,7 +224,7 @@ Pokud obrázek chybí, skript elegantně nahlásí problém místo zhroucení �
 
 ## Vizualizace
 
-![Load image OCR diagram showing engine creation, error handling, and text extraction](load_image_ocr_diagram.png "Load image OCR workflow")
+
 
 *Alt text: diagram načtení OCR z obrázku ilustrující kroky vytvoření OCR enginu, načtení obrázku, ošetření chyb a extrakci textu.*
 

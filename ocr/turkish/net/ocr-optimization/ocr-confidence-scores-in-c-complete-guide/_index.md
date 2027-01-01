@@ -252,6 +252,6 @@ Kodlamaktan keyif alın ve confidence score'larınız her zaman yüksek olsun!
 
 ## Bir Sonraki Öğrenmeniz Gerekenler
 
-- [Aspose.OCR kullanarak dil seçimiyle C#'de görüntü metni çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Görüntü Tanıma'da Tanınan Karakterler İçin OCR Karakter Seçeneklerini Nasıl Alırsınız](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [Görüntü Tanıma'da JSON Sonucu İçin Aspose OCR Nasıl Kullanılır](/ocr/english/net/text-recognition/get-result-as-json/)
+- [Aspose.OCR kullanarak dil seçimiyle C#'de görüntü metni çıkarma](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Görüntü Tanıma'da Tanınan Karakterler İçin OCR Karakter Seçeneklerini Nasıl Alırsınız](/ocr/tr/net/text-recognition/get-choices-for-recognized-characters/)
+- [Görüntü Tanıma'da JSON Sonucu İçin Aspose OCR Nasıl Kullanılır](/ocr/tr/net/text-recognition/get-result-as-json/)

@@ -67,7 +67,7 @@ image_path = "YOUR_DIRECTORY/multilingual.png"  # replace with your actual path
 engine.load_image(image_path)
 ```
 
-> ![如何执行 OCR 示例](/images/ocr-example.png "在多语言图像上执行 OCR 的方法")
+> 
 
 **为什么重要：**  
 `load_image` 调用会将像素数据读取到内存，为 OCR 算法做好准备。如果图像较大，引擎可能会自动降采样；你可以稍后使用 `engine.set_max_resolution(3000)` 对高分辨率扫描进行微调。

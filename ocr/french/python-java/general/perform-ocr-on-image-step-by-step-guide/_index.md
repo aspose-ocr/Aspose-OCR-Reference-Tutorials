@@ -43,7 +43,7 @@ Nous couvrirons comment **load image for OCR**, comment **create OCR engine**, e
 
 Si vous avez déjà tout cela, super—vous êtes prêt. Sinon, téléchargez Python depuis python.org et exécutez la commande pip ; cela ne prend qu’une minute.
 
-![exemple d'OCR sur image](/images/ocr-example.png)
+
 
 *Texte alternatif : perform OCR on image – exemple de sortie montrant le texte extrait.*
 

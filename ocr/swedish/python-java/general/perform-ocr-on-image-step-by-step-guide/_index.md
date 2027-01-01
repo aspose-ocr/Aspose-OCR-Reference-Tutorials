@@ -39,7 +39,7 @@ Vi kommer att gå igenom hur man **load image for OCR**, hur man **create OCR en
 
 Om du redan har dem, bra—du är klar. Om inte, hämta Python från python.org och kör pip‑kommandot; det tar bara en minut.
 
-![perform OCR on image – exempel på utdata som visar extraherad text](/images/ocr-example.png)
+
 
 *Alt text: perform OCR on image – exempel på utdata som visar extraherad text.*
 

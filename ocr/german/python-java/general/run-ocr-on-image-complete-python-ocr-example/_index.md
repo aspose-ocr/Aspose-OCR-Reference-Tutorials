@@ -38,7 +38,7 @@ Wir behandeln alles, was Sie benötigen: die erforderliche Bibliothek, wie Sie d
 
 Das war’s. Keine schweren Abhängigkeiten, keine externen Dienste, nur reines Python.
 
-![run OCR on image example – gescannte Rechnung](/images/run-ocr-on-image.png)
+
 
 *Alt-Text: run OCR on image example – gescannte Rechnung*
 

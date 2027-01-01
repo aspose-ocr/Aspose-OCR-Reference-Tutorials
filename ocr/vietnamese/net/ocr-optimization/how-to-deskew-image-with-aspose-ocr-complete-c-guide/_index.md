@@ -204,4 +204,4 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử nối nhiều ảnh lại v
 
 Có câu hỏi về một loại tệp cụ thể hoặc cần trợ giúp điều chỉnh giá trị `ContrastBoost`? Để lại bình luận bên dưới hoặc tham gia các diễn đàn Aspose. Chúc lập trình vui vẻ, và hy vọng OCR của bạn luôn chính xác!  
 
-![Sơ đồ hiển thị ảnh gốc lệch bên trái và kết quả đã deskew, làm sạch bên phải](deskew-diagram.png "Sơ đồ hiển thị ảnh gốc lệch và kết quả deskew – ví dụ cách deskew ảnh")
+

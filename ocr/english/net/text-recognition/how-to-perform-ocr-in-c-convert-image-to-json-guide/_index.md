@@ -225,7 +225,7 @@ This snippet demonstrates **extract text image c#** without the layout detailsâ€
 
 ---
 
-![Diagram showing OCR workflow â€“ how to perform OCR, convert image to JSON, and extract text image c#](/images/ocr-workflow.png "how to perform OCR workflow")
+
 
 *Image alt text: "how to perform OCR workflow diagram illustrating convert image to JSON and extract text image c#"*  
 

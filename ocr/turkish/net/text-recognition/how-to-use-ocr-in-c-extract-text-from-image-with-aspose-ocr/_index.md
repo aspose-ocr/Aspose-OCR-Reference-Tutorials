@@ -41,7 +41,7 @@ NuGet paketini kurmaktan OCR motorunu daha yüksek doğruluk için ayarlamaya ka
 
 Hepsi bu. Bu maddeleri işaretlediyseniz, başlayabilirsiniz.
 
-![Diagram showing OCR workflow – how to use OCR to extract text from an image](/images/ocr-workflow.png)
+
 
 ## Adım 1: Aspose.OCR'ı Yükleyin ve Namespace'leri Ekleyin
 

@@ -114,7 +114,7 @@ System.out.println("GPU‑accelerated result:\n" + extractedText);
 
 如果一切配置正确，你会立即看到转录的文本出现。在普通的 RTX 2060 上，3000 × 2000 像素的图像处理时间不足一秒。
 
-![使用 GPU Aspose OCR 进行图像文本识别](/images/gpu-ocr-demo.png "GPU 加速 OCR 演示")
+
 
 *图片说明文字:* **recognize text from image** – GPU OCR 之后控制台输出的截图。
 

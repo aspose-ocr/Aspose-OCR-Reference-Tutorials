@@ -45,7 +45,7 @@ dotnet add package Aspose.OCR
 
 ---
 
-![Ví dụ cách chỉnh nghiêng ảnh](/images/deskew-example.png "cách chỉnh nghiêng ảnh")
+
 
 *Alt text: cách chỉnh nghiêng ảnh – trước và sau khi xử lý*
 

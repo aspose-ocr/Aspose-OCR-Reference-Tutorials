@@ -69,7 +69,7 @@ Dalam tutorial ini kami akan membahas seluruh alur: memuat gambar struk, menjala
 
 Jika Anda sudah memiliki itu, mari kita mulai—tanpa basa‑basi, hanya solusi yang berfungsi yang dapat Anda salin‑tempel.
 
-![how to perform OCR example diagram](ocr_flow.png)
+
 
 ## Cara Melakukan OCR pada Struk – Ikhtisar
 
@@ -238,5 +238,5 @@ Selamat coding, dan semoga struk Anda selalu dapat dibaca!
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Cara Menggunakan AspOCR: Filter Pra‑proses OCR Gambar untuk .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/id/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Cara Menggunakan AspOCR: Filter Pra‑proses OCR Gambar untuk .NET](/ocr/id/net/ocr-optimization/preprocessing-filters-for-image/)

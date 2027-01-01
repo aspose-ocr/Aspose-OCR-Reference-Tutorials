@@ -168,7 +168,7 @@ ocrEngine.setLanguage(OcrLanguage.FRENCH); // or OcrLanguage.GERMAN, etc.
 
 Παρακάτω υπάρχει ένα απλό διάγραμμα που δείχνει τη ροή από **image to text java** επεξεργασία.  
 
-![Διάγραμμα της ροής image to text java – φόρτωση εικόνας, προεπεξεργασία (deskew, binarization), OCR, έξοδος κειμένου](image-to-text-java-workflow.png)
+
 
 *(Το κείμενο alt περιέχει τη βασική λέξη‑κλειδί, ικανοποιώντας την απαίτηση SEO.)*
 

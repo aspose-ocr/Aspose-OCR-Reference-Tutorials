@@ -84,7 +84,7 @@ Date: 2024-07-15
 
 अक्षरों से पहले के *zeroes* पर ध्यान दें? यह एक क्लासिक OCR आर्टिफैक्ट है जिसे हम बाद में साफ़ करेंगे।
 
-![basic ocr python workflow](/images/ocr-workflow.png "basic ocr python workflow diagram")
+
 
 ---
 

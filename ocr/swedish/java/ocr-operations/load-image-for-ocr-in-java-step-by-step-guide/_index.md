@@ -187,7 +187,7 @@ Om OCR‑motorn inte hittar någon text, returnerar `ocrResult.getText()` en tom
 
 Alla dessa utökningar bygger på det grundmönster vi just gått igenom: **ladda bild för OCR**, konfigurera **hur du ställer in OCR**, definiera ett område, kör motorn och hantera resultatet.
 
-![Screenshot showing ROI highlighted on a form – load image for OCR example](roi-screenshot.png "load image for OCR example")
+
 
 *Bild‑alt‑text: ladda bild för OCR – markerat intresseområde på ett exempel‑formulär.*
 

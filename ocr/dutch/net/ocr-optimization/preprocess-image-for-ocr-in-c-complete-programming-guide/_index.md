@@ -308,7 +308,7 @@ Nu kan elk deel van je systeem—web‑API, achtergrondservice of desktop‑UI�
 
 ## Visueel overzicht (Afbeelding)
 
-![Diagram showing the preprocess image for OCR pipeline: input → binary threshold → denoise → OCR engine → output text](preprocess-ocr-pipeline.png "preprocess image for OCR pipeline")
+
 
 *Alt‑tekst:* *illustratie van preprocess image for OCR pipeline*
 
@@ -333,6 +333,6 @@ Volg je de bovenstaande stappen, dan zie je merkbaar hogere nauwkeurigheid bij r
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe AspOCR te gebruiken: Preprocess Image OCR Filters voor .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Hoe de drempelwaarde in OCR‑beeldherkenning in te stellen](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [Hoe tekst uit een afbeelding te extraheren met Aspose.OCR voor .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Hoe AspOCR te gebruiken: Preprocess Image OCR Filters voor .NET](/ocr/nl/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Hoe de drempelwaarde in OCR‑beeldherkenning in te stellen](/ocr/nl/net/ocr-settings/set-threshold-value/)
+- [Hoe tekst uit een afbeelding te extraheren met Aspose.OCR voor .NET](/ocr/nl/net/text-recognition/get-recognition-result/)

@@ -189,6 +189,6 @@ Ekstensi ini dibangun di atas konsep inti yang dibahas dalam panduan ini.
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Java OCR Example – Load Image and Recognize Text with Aspose](/ocr/english/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/)
-- [Batch Image OCR in Java – Extract Text from PNG Files Fast](/ocr/english/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-- [Extract text from image java using Aspose OCR – guide](/ocr/english/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)
+- [Java OCR Example – Load Image and Recognize Text with Aspose](/ocr/id/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/)
+- [Batch Image OCR in Java – Extract Text from PNG Files Fast](/ocr/id/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
+- [Extract text from image java using Aspose OCR – guide](/ocr/id/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)

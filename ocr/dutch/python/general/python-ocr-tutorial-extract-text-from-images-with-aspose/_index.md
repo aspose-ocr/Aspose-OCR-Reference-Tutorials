@@ -176,7 +176,7 @@ if __name__ == "__main__":
 
 Het uitvoeren van dit script print de geëxtraheerde tekens naar de console en schrijft ze naar `result.txt`. Dat is de volledige **python ocr tutorial** die je in elk project kunt gebruiken.
 
-![Python OCR tutorial resultaat met geëxtraheerde tekst](/images/python-ocr-result.png "Python OCR tutorial schermafbeelding")
+
 
 *De afbeelding hierboven visualiseert de console‑output nadat het script een voorbeeld‑PNG heeft verwerkt.*
 

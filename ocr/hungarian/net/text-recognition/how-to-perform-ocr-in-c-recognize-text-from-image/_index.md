@@ -213,7 +213,7 @@ Ha Docker konténerben korlátozott RAM-mal futsz, állítsd be az `ocrEngine.Ma
 
 ## Vizuális áttekintés
 
-![hogyan végezzünk OCR példát C#‑ban](ocr-example.png "hogyan végezzünk OCR példát C#‑ban")
+
 
 *Az ábra a teljes konzolos kimenetet mutatja a minta kód futtatása után.*
 

@@ -48,7 +48,7 @@ url: /zh/net/text-recognition/how-to-create-searchable-pdf-from-jpg-step-by-step
 
 下面我们将逐步展开每一步，解释其 *原因*，并展示所需的完整代码。
 
-![展示流程的图示：JPG → OCR 引擎 → 可搜索的 PDF](/images/create-searchable-pdf-flow.png "展示如何使用 OCR 从 JPG 创建可搜索 PDF 的图示")
+
 
 *Alt text: 展示如何使用 OCR 从 JPG 创建可搜索 PDF 的图示.*
 

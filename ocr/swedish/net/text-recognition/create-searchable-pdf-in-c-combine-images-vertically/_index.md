@@ -121,7 +121,7 @@ De flesta skannade dokument är flersidiga PDF‑er, så vi måste sy ihop de en
 
 Den resulterande filen (`combined_searchable.pdf`) innehåller markerbar, sökbar text under varje sidbild—precis vad du behöver för att **create searchable PDF** från skannade källor.
 
-![Exempel på skapa sökbar PDF](/images/create-searchable-pdf.png "exempel på skapa sökbar pdf")
+
 
 *Bildtext: exempel på skapa sökbar pdf som visar en kombinerad PDF med sökbar text.*
 

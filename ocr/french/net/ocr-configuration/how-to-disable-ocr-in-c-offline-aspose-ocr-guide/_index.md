@@ -40,7 +40,7 @@ Nous parcourrons un exemple complet, prêt à l'exécution, qui montre chaque é
 
 Si vous ne disposez pas des packs de langues, récupérez‑les depuis le portail Aspose une fois, décompressez‑les dans un dossier comme `AsposeOCRResources`, et le tour est joué. Aucun téléchargement supplémentaire ne sera effectué une fois que vous avez désactivé la fonction de téléchargement automatique.
 
-![Comment désactiver l'OCR hors ligne](/images/how-to-disable-ocr.png "illustration de la désactivation de l'OCR")
+
 
 ## Étape 1 – Créer l'instance du moteur OCR  
 

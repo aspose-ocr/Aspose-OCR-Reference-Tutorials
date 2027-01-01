@@ -49,7 +49,7 @@ C’est pourquoi ce guide vous montre, étape par étape, comment **extraire du 
 
 ---
 
-![Diagram showing OCR process on a photo](path/to/ocr-diagram.png "Diagram showing OCR process on a photo")
+
 
 ## Comment utiliser l’OCR : configurer le moteur
 

@@ -163,7 +163,7 @@ Nó không dễ đọc bằng phiên bản đa bước, nhưng chứng minh rằ
 
 ## Minh hoạ hình ảnh
 
-![sơ đồ liệt kê các mô hình học máy thể hiện quy trình import → query → output flow](image.png "Sơ đồ quá trình liệt kê mô hình")
+
 
 *Alt text*: “sơ đồ liệt kê các mô hình học máy minh họa các bước import, query và output”
 

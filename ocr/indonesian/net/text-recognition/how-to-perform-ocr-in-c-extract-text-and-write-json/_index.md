@@ -38,7 +38,7 @@ Kami akan menggunakan pustaka Aspose.OCR karena memberikan kepercayaan per‑sim
 
 Itu saja. Jika Anda sudah memiliki semua itu, Anda siap memulai.
 
-![Ilustrasi cara melakukan OCR](ocr-example.png "Cara melakukan OCR di C#")
+
 
 *Teks alt gambar: ilustrasi cara melakukan OCR yang menunjukkan aplikasi konsol C# memproses PNG.*
 

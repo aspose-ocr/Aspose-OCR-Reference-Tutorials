@@ -79,7 +79,7 @@ url: /hi/java/advanced-ocr-techniques/read-ocr-text-in-java-complete-guide-to-pa
 
 यदि इनमें से कोई भी परिचित नहीं लग रहा है, तो यहाँ रुकें और आवश्यक चीज़ प्राप्त करें। गाइड का बाकी हिस्सा मानता है कि आपके पास ये सब तैयार हैं।
 
-![छवियों से निकाले गए टेक्स्ट तक बैच फ्लो दिखाने वाला OCR टेक्स्ट डायग्राम](read-ocr-text-diagram.png)
+
 
 *छवि वैकल्पिक पाठ: कई छवियों से समानांतर में OCR टेक्स्ट पढ़ने का डायग्राम*
 
@@ -306,6 +306,6 @@ public class BatchOcrDemo {
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएं शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर करने में मदद करती हैं।
 
-- [छवियों से टेक्स्ट निकालें – Aspose.OCR for Java के साथ OCR बेसिक्स](/ocr/english/java/ocr-basics/)
-- [Aspose.OCR डिटेक्ट एरिया मोड के साथ जावा में इमेज से टेक्स्ट निकालें](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट OCR कैसे करें](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [छवियों से टेक्स्ट निकालें – Aspose.OCR for Java के साथ OCR बेसिक्स](/ocr/hi/java/ocr-basics/)
+- [Aspose.OCR डिटेक्ट एरिया मोड के साथ जावा में इमेज से टेक्स्ट निकालें](/ocr/hi/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट OCR कैसे करें](/ocr/hi/java/ocr-operations/perform-ocr-language-selection/)

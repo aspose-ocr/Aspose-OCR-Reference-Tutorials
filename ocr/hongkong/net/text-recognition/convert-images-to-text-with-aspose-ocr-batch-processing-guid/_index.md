@@ -193,6 +193,6 @@ Meeting Minutes – 2024
 
 以下教學與本指南所示技術緊密相關，提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-list/)
+- [Extract Text from Images Using OCR Operation on Folders](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-folder/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)

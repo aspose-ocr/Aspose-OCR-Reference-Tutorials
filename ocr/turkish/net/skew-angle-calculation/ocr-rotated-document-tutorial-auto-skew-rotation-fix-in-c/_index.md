@@ -253,6 +253,6 @@ PDF'lerle, çok sayfalı TIFF'lerle başa çıkma veya Azure Functions ile enteg
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakın konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [ocr document mode – Detect Areas Mode in OCR Image Recognition](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
+- [ocr document mode – Detect Areas Mode in OCR Image Recognition](/ocr/tr/net/text-recognition/ocr-detect-areas-mode/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose OCR Tutorial – Optical Character Recognition](/ocr/tr/)

@@ -162,7 +162,7 @@ Teraz nie tylko **run OCR on image**, ale także stworzyłeś wielokrotnego uży
 
 Poniżej znajduje się przykładowy zrzut ekranu wyniku konsoli.
 
-![Przykładowy wynik uruchomienia OCR na obrazie](example.png "Uruchomienie OCR na obrazie – wynik konsoli pokazujący rozpoznany tekst w języku hindi")
+
 
 ---
 

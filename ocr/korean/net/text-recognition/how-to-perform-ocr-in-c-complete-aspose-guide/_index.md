@@ -33,7 +33,7 @@ url: /ko/net/text-recognition/how-to-perform-ocr-in-c-complete-aspose-guide/
 > * Aspose.OCR NuGet 패키지 (`Install-Package Aspose.OCR`)  
 > * 샘플 이미지 – 예를 들어 `photo_receipt.jpg` 라는 이름의 영수증 사진  
 
-![how to perform OCR example](image.png){alt="how to perform OCR"}
+
 
 ## Aspose.OCR을 사용한 C#에서 OCR 수행 방법
 

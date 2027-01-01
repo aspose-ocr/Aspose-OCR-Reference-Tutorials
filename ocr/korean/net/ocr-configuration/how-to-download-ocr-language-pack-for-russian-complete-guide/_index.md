@@ -44,7 +44,7 @@ dotnet add package Aspose.OCR
 
 그게 전부—추가 DLL이나 네이티브 종속성은 없습니다.
 
-![Visual Studio에서 Aspose.OCR 참조를 보여주는 스크린샷](/images/how-to-download-ocr-russian.png "Visual Studio에서 러시아어 OCR 언어 팩을 다운로드하는 방법")
+
 
 *이미지 대체 텍스트: “Visual Studio에서 러시아어 OCR 언어 팩을 다운로드하는 방법”*
 

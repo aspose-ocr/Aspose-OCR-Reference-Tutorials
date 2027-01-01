@@ -249,6 +249,6 @@ Van kérdésed vagy elakadtál? Hagyj egy megjegyzést alább, és jó kódolás
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutató technikáira épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy további API‑funkciókat saját projektjeidben is könnyedén felfedezhess.
 
-- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-- [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/hu/java/ocr-operations/)
+- [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/hu/java/ocr-operations/recognize-pdf/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/hu/net/text-recognition/recognize-pdf/)

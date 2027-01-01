@@ -199,7 +199,7 @@ Sla dit op als `BatchExample.cs`, voer `dotnet run` uit, en zie hoe je console v
 
 ## Visuele Samenvatting
 
-![voorbeeld tekst uit afbeeldingen](images/ocr-batch.png){alt="voorbeeld tekst uit afbeeldingen"}
+
 
 Het diagram toont de stroom: **PNG‑bestanden → ImageStream‑collectie → OcrEngine (max parallelisme) → OCR‑resultaten → Console / downstream opslag**.
 

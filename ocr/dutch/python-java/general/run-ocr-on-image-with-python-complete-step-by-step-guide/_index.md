@@ -314,6 +314,6 @@ We hebben net **OCR uitvoeren op afbeelding** gedaan met Python, de algehele ver
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe drempelwaarde in OCR‑beeldherkenning instellen](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [Hoe Aspose OCR gebruiken voor JSON‑resultaat in beeldherkenning](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Tekst extraheren uit afbeelding – OCR‑optimalisatie met Aspose.OCR voor .NET](/ocr/english/net/ocr-optimization/)
+- [Hoe drempelwaarde in OCR‑beeldherkenning instellen](/ocr/nl/net/ocr-settings/set-threshold-value/)
+- [Hoe Aspose OCR gebruiken voor JSON‑resultaat in beeldherkenning](/ocr/nl/net/text-recognition/get-result-as-json/)
+- [Tekst extraheren uit afbeelding – OCR‑optimalisatie met Aspose.OCR voor .NET](/ocr/nl/net/ocr-optimization/)

@@ -120,7 +120,7 @@ Recognized 12457 characters in 312 ms
 
 Figyeld meg, hogy a feldolgozási idő alacsony százas milliszekundumban van egy több megabájtos TIFF esetén – pontosan az a gyorsulás, amit a **use GPU OCR** ígér.
 
-![OCR végrehajtása képen példa](/images/perform-ocr-on-image.png "Képernyőkép, amely a konzol kimenetét mutatja OCR végrehajtása után képen")
+
 
 *A fenti képernyőkép a konzol kimenetét mutatja OCR végrehajtása után GPU gyorsítással.*
 

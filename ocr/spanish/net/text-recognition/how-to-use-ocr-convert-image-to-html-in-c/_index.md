@@ -37,7 +37,7 @@ En este tutorial recorreremos todo el proceso: desde cargar un JPEG, configurar 
 
 Si tienes curiosidad sobre **extraer texto de imagen** para otros formatos más adelante, el mismo patrón se aplica—solo cambia la ruta del archivo y quizá ajusta el formato de salida.
 
-![Diagrama que muestra cómo usar OCR para convertir una imagen a HTML](/images/ocr-process.png){alt="Diagrama que muestra cómo usar OCR para convertir una imagen a HTML"}
+
 
 ## Paso 1: Configurar el proyecto y agregar la biblioteca OCR
 

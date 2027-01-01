@@ -35,7 +35,7 @@ In this tutorial we’ll walk through a complete, end‑to‑end solution.  By t
 
 That’s it.  If you’ve got those, we can jump straight into the code.
 
-![如何 OCR 圖像示例](/images/ocr-demo.png){alt="如何 OCR 圖像示例"}
+
 
 ## 步驟 1：初始化 OCR 引擎 – 正確的 OCR 圖像方法  
 

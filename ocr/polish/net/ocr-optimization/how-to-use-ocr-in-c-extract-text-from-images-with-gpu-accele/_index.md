@@ -43,7 +43,7 @@ Dodamy także tematy poboczne, które możesz wyszukiwać: **extract text image*
 
 ---
 
-![Jak używać OCR z przyspieszeniem GPU w C#](ocr-gpu.png "przykład użycia OCR pokazujący wykorzystanie GPU")
+
 
 *Tekst alternatywny obrazu: ilustracja pokazująca użycie OCR z przyspieszeniem GPU*
 

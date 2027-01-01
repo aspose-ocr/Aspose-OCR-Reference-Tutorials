@@ -115,7 +115,7 @@ System.out.println("GPU‑accelerated result:\n" + extractedText);
 
 यदि सब कुछ सही ढंग से जुड़ा है तो आप ट्रांसक्राइब किया हुआ टेक्स्ट तुरंत दिखाई देगा। एक मध्यम RTX 2060 पर, 3000 × 2000 px की छवि एक सेकंड से कम समय में प्रोसेस होती है।
 
-![GPU Aspose OCR का उपयोग करके छवि से टेक्स्ट पहचानें](/images/gpu-ocr-demo.png "GPU‑त्वरित OCR डेमो")
+
 
 *छवि वैकल्पिक टेक्स्ट:* **recognize text from image** – GPU OCR के बाद कंसोल आउटपुट का स्क्रीनशॉट।
 

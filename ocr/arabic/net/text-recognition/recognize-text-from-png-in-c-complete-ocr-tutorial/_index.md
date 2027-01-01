@@ -251,6 +251,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف طرق تنفيذ بديلة في مشاريعك.
 
-- [استخراج النص من الصورة باستخدام Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
-- [استخراج نص الصورة في C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [كيفية استخدام OCR - التعرف على الصورة دون اكتشاف منطقة النص](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
+- [استخراج النص من الصورة باستخدام Aspose.OCR .NET](/ocr/ar/net/image-and-drawing-recognition/)
+- [استخراج نص الصورة في C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/ar/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [كيفية استخدام OCR - التعرف على الصورة دون اكتشاف منطقة النص](/ocr/ar/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)

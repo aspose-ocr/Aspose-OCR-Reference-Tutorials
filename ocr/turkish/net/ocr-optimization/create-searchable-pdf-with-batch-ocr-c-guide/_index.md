@@ -209,7 +209,7 @@ Kesinlikle. `MaxDegreeOfParallelism` değerini `1` veya `2` yapın. Toplu işlem
 
 Hızlı bir diyagram isterseniz, bu akışı hayal edin:
 
-![Aranabilir pdf oluşturma iş akışı – giriş klasörü → ön‑işleme → OCR → aranabilir PDF çıktısı](/images/ocr-workflow.png)
+
 
 *Image alt text:* **Aranabilir pdf iş akışı diyagramı** – toplu OCR işleme, dönüşüm ve deskew adımlarını gösterir.
 

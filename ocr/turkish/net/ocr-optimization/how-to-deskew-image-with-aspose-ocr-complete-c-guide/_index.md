@@ -204,4 +204,4 @@ Bir sonraki meydan okumaya hazır mısınız? Birden fazla görüntüyü zincirl
 
 Belirli bir dosya türü hakkında sorunuz mu var ya da `ContrastBoost` değerini ayarlamakta yardıma mı ihtiyacınız var? Aşağıya yorum bırakın ya da Aspose forumlarını ziyaret edin. İyi kodlamalar, OCR’unuz her zaman kusursuz olsun!  
 
-![Orijinal eğik görüntünün solda ve düzeltilmiş, temizlenmiş sonucun sağda gösterildiği diyagram](deskew-diagram.png "Orijinal eğik görüntü ve düzeltilmiş sonuç diyagramı – görüntüyü düzeltme örneği")
+

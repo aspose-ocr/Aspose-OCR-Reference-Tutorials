@@ -205,6 +205,6 @@ Desde aquí puedes experimentar con diferentes modelos de lenguaje, enriquecer e
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funcionalidades adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [cómo ejecutar OCR con Aspose AI – Guía paso a paso](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
-- [Cómo corregir resultados OCR con Aspose OCR y Hugging Face – Paso a paso](/ocr/english/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
-- [Cómo liberar recursos OCR en Python – Guía paso a paso](/ocr/english/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/)
+- [cómo ejecutar OCR con Aspose AI – Guía paso a paso](/ocr/es/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
+- [Cómo corregir resultados OCR con Aspose OCR y Hugging Face – Paso a paso](/ocr/es/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
+- [Cómo liberar recursos OCR en Python – Guía paso a paso](/ocr/es/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/)

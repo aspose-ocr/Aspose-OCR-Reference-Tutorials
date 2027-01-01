@@ -155,7 +155,7 @@ Total: $1,299.00
 ```
 
 > **Bildexempel**  
-> ![känna igen text från png output](images/ocr_result.png)  
+>   
 > *Alt‑text:* *känna igen text från png – exempel på OCR‑resultat visat i konsolen.*
 
 Skärmdumpen visar en ren extraktion där vår anpassade ordlista såg till att produktkoden förblev intakt.
@@ -218,5 +218,5 @@ Nedan är det kompletta, körklara skriptet som binder ihop allt. Spara det som 
 
 De följande handledningarna täcker närliggande ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man utför bildtextutdragning från ström med Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Konvertera bild till text – Utför OCR på bild från URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Hur man utför bildtextutdragning från ström med Aspose OCR](/ocr/sv/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Konvertera bild till text – Utför OCR på bild från URL](/ocr/sv/net/ocr-optimization/perform-ocr-on-image-from-url/)

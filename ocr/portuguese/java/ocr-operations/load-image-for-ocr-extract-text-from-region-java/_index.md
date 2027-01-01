@@ -205,7 +205,7 @@ public class RoiOcr {
 
 Salve o arquivo Java, execute `mvn compile exec:java -Dexec.mainClass=RoiOcr` e você deverá ver o valor extraído impresso no console.
 
-![Diagrama mostrando como carregar imagem para OCR e definir uma região](/images/ocr-region-diagram.png "exemplo de carregar imagem para OCR")
+
 
 *A ilustração acima visualiza o retângulo (120, 340, 560, 80) sobre um formulário de exemplo.*
 
@@ -226,6 +226,6 @@ Salve o arquivo Java, execute `mvn compile exec:java -Dexec.mainClass=RoiOcr` e 
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Extrair Texto de Imagens – Conceitos Básicos de OCR com Aspose.OCR para Java](/ocr/english/java/ocr-basics/)
-- [Extrair Texto de Imagem Java com Modo Detectar Áreas do Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Como fazer OCR de Texto em Imagem com Idioma usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Extrair Texto de Imagens – Conceitos Básicos de OCR com Aspose.OCR para Java](/ocr/pt/java/ocr-basics/)
+- [Extrair Texto de Imagem Java com Modo Detectar Áreas do Aspose.OCR](/ocr/pt/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Como fazer OCR de Texto em Imagem com Idioma usando Aspose.OCR](/ocr/pt/java/ocr-operations/perform-ocr-language-selection/)

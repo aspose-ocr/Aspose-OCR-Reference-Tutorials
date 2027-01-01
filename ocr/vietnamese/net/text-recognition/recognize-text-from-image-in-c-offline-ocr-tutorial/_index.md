@@ -112,7 +112,7 @@ This is an offline test.
 
 Nếu kết quả rỗng, hãy kiểm tra lại `ResourcesPath` và chắc chắn rằng mô-đun ngôn ngữ (ví dụ, `English`) đã có trong thư mục tài nguyên.
 
-![nhận dạng văn bản từ hình ảnh bằng Aspose OCR](/images/offline_ocr_demo.png "nhận dạng văn bản từ hình ảnh")
+
 
 *Ảnh chụp màn hình phía trên hiển thị đầu ra console sau khi trích xuất văn bản từ png.*
 

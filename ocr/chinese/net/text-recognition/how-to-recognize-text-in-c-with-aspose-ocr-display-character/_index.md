@@ -147,7 +147,7 @@ Evaluation limit remaining: 9873
 
 你的数字会因图像内容和当前配额而不同，但结构保持不变。
 
-![如何识别文本示例](ocr-screenshot.png "如何识别文本示例")
+
 
 ## 常见问题与边缘情况
 

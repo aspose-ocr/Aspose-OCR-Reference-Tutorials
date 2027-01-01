@@ -162,7 +162,7 @@ Om utskriften ser förvrängd ut, dubbelkolla att bilden är tydlig och att spr�
 
 Nedan är ett enkelt diagram som visar flödet från bildfil till extraherad text.  
 
-![How to use OCR flow diagram – image to text conversion](/images/ocr-flow.png)
+
 
 *Alt text:* *How to use OCR flow diagram showing image to text conversion in C#.*
 

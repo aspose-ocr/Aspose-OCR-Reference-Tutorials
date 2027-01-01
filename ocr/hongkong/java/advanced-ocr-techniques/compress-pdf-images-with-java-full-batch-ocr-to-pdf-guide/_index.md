@@ -284,6 +284,6 @@ name.toLowerCase().endsWith(".bmp")
 
 以下教學與本指南的技術緊密相關，提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能或探索其他實作方式。
 
-- [辨識 PDF 文字 – 使用 Aspose.OCR for Java 的 OCR 操作](/ocr/english/java/ocr-operations/)
-- [使用 Aspose OCR 辨識文字影像 – 完整 Java OCR 教學](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [使用 Aspose.OCR BufferedImage 在 Java 中將影像轉成文字](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [辨識 PDF 文字 – 使用 Aspose.OCR for Java 的 OCR 操作](/ocr/zh-hant/java/ocr-operations/)
+- [使用 Aspose OCR 辨識文字影像 – 完整 Java OCR 教學](/ocr/zh-hant/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [使用 Aspose.OCR BufferedImage 在 Java 中將影像轉成文字](/ocr/zh-hant/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

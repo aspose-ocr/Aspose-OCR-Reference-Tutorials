@@ -187,7 +187,7 @@ Total: $1,250.00
 
 इन सभी एक्सटेंशन का आधार वही कोर पैटर्न है जो हमने अभी कवर किया: **load image for OCR**, configure **how to set OCR**, define a region, run the engine, and handle the result।
 
-![Screenshot showing ROI highlighted on a form – load image for OCR example](roi-screenshot.png "load image for OCR example")
+
 
 *Image alt text: load image for OCR – सैंपल फॉर्म पर हाइलाइटेड ROI (Region of Interest)।*
 

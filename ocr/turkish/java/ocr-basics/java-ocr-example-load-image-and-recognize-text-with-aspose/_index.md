@@ -223,6 +223,6 @@ Daha fazla sorunuz mu var ya da ilginç bir kullanım senaryosu paylaşmak ister
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ek API özelliklerini keşfetmenize yardımcı olacak tam çalışan kod örnekleri içerir.
 
-- [Aspose OCR ile Görüntüden Metin Tanıma – Tam Java OCR Öğreticisi](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Aspose.OCR Detect Areas Modu ile Java’da Görüntüden Metin Çıkarma](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Java’da Aspose.OCR BufferedImage Kullanarak Görüntüyü Metne Dönüştürme](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Aspose OCR ile Görüntüden Metin Tanıma – Tam Java OCR Öğreticisi](/ocr/tr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Aspose.OCR Detect Areas Modu ile Java’da Görüntüden Metin Çıkarma](/ocr/tr/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Java’da Aspose.OCR BufferedImage Kullanarak Görüntüyü Metne Dönüştürme](/ocr/tr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

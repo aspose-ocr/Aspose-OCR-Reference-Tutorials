@@ -78,7 +78,7 @@ public class OcrDemo
 > **Tips profesional:** Jika Anda tahu dokumen Anda hanya berisi satu bahasa, batasi flag hanya pada bahasa tersebut. Ini dapat mempercepat pemrosesan hingga 30 %.
 
 ### Gambar – Ikhtisar Visual Mengaktifkan OCR  
-![Tangkapan layar konfigurasi mesin OCR yang menunjukkan cara mengaktifkan OCR di C#](/images/enable-ocr-csharp.png)
+
 
 *Alt text: Diagram yang menggambarkan cara mengaktifkan OCR di C# menggunakan Aspose.OCR.*
 

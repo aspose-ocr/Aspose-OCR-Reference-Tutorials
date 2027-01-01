@@ -76,7 +76,7 @@ url: /ru/java/ocr-basics/extract-text-from-image-in-java-get-text-from-ocr/
 
 ---
 
-![Диаграмма, показывающая процесс извлечения текста из изображения с использованием Java OCR движка](/images/extract-text-from-image-java.png)
+
 
 *Alt text: Диаграмма процесса извлечения текста из изображения в Java.*
 
@@ -289,6 +289,6 @@ public class FullDemo {
 
 ## Связанные руководства
 
-- [распознавание текста на изображении с Aspose OCR – Полный Java OCR учебник](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Как выполнять OCR текста изображения с указанием языка с помощью Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Конвертировать изображение в текст в Java с использованием Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [распознавание текста на изображении с Aspose OCR – Полный Java OCR учебник](/ocr/ru/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Как выполнять OCR текста изображения с указанием языка с помощью Aspose.OCR](/ocr/ru/java/ocr-operations/perform-ocr-language-selection/)
+- [Конвертировать изображение в текст в Java с использованием Aspose.OCR BufferedImage](/ocr/ru/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

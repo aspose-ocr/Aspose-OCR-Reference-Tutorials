@@ -196,4 +196,4 @@ Boldog kódolást, és élvezd a GPU gyorsítás által nyújtott extra teljesí
 
 ---
 
-![hogyan engedélyezzük a GPU-t illusztráció](gpu-ocr-diagram.png "hogyan engedélyezzük a GPU-t illusztráció")
+

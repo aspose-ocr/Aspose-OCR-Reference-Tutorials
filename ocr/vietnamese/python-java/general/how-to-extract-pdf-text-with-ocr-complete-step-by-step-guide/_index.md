@@ -213,6 +213,6 @@ Bước tiếp theo? Hãy thử đổi chế độ engine mặc định sang cà
 
 ---
 
-![ví dụ cách trích xuất pdf](images/ocr_flowchart.png){alt="lưu đồ quy trình trích xuất pdf"}
+
 
 ---

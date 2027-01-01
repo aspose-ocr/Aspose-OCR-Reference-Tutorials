@@ -181,7 +181,7 @@ OCR 準確度在低於 300 dpi 時會急劇下降。使用適當的插值演算�
 
 ## 視覺概覽  
 
-![顯示圖像輸入 → Aspose OCR 引擎 → DOCX 輸出（create docx from image）](ocr-flow.png "OCR 流程 – create docx from image")
+
 
 ## 結論  
 

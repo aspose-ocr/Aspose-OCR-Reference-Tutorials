@@ -173,4 +173,4 @@ foreach (var file in pngFiles)
 
 هل لديك أسئلة حول الحالات الخاصة أو تحسين الأداء؟ اترك تعليقًا أدناه—برمجة سعيدة! 
 
-![recognize text from image demo](/images/ocr-demo.png "Diagram showing how Aspose OCR recognizes text from image")
+

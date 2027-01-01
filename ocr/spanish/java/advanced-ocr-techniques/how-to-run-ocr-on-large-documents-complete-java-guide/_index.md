@@ -148,7 +148,7 @@ Page 2: Additional text recognized on the second page.
 
 La salida en consola demuestra que la canalización funciona de extremo a extremo para **cómo ejecutar OCR** en un documento escaneado grande.  
 
-![how to run OCR on a scanned TIFF image](/images/ocr-java-example.png "Illustration of how to run OCR on a scanned TIFF image")  
+  
 
 [how to run OCR on a scanned TIFF image](/images/ocr-java-example.png "Illustration of how to run OCR on a scanned TIFF image")  
 

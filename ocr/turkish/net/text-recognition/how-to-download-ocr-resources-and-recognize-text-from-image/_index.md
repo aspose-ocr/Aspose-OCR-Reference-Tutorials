@@ -128,7 +128,7 @@ Programı çalıştırdığınızda aşağıdakine benzer bir çıktı almanız 
 
 Bu, görüntüden çıkarılan “Hello World” Hintçe ifadesidir—**OCR kaynaklarını indirdiğinizi**, motoru yapılandırdığınızı ve **görüntüden metin tanıma** yaptığınızı kanıtlar.
 
-![How to download OCR resources diagram](images/ocr-download-diagram.png "How to download OCR resources")
+
 
 *Görsel alt metni: Çevrim dışı işleme için OCR kaynaklarının nasıl indirileceği.*
 

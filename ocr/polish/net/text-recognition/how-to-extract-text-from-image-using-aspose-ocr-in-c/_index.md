@@ -211,6 +211,6 @@ Postępując zgodnie z krokami w tym samouczku, masz solidne podstawy dla każde
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak wyodrębnić tekst z obrazu przy użyciu Aspose.OCR dla .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Wyodrębnij tekst z obrazu C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Wyodrębnij tekst z obrazu przy użyciu Aspose OCR – szybki start C#](/ocr/english/net/text-recognition/extract-text-from-image-with-aspose-ocr-c-quickstart/)
+- [Jak wyodrębnić tekst z obrazu przy użyciu Aspose.OCR dla .NET](/ocr/pl/net/text-recognition/get-recognition-result/)
+- [Wyodrębnij tekst z obrazu C# z wyborem języka przy użyciu Aspose.OCR](/ocr/pl/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Wyodrębnij tekst z obrazu przy użyciu Aspose OCR – szybki start C#](/ocr/pl/net/text-recognition/extract-text-from-image-with-aspose-ocr-c-quickstart/)

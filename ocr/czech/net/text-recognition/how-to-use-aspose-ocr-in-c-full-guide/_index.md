@@ -66,7 +66,7 @@ Než se ponoříme, ujistěte se, že máte:
 
 To je vše. Pokud máte tyto součásti, můžeme okamžitě začít kódovat.
 
-![příklad použití aspose OCR](ocr-example.png "Ilustrace, jak použít aspose OCR k zpracování PNG souborů")
+
 
 ## Krok 1: Nastavení projektu a instalace Aspose.OCR
 
@@ -280,6 +280,6 @@ Máte otázky nebo jste narazili na problém? Zanechte komentář níže a šťa
 
 ## Související tutoriály
 
-- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Extrahovat text z obrázků pomocí OCR operace ve složkách](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Extrahovat text z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
+- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/cs/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extrahovat text z obrázků pomocí OCR operace ve složkách](/ocr/cs/net/ocr-configuration/ocr-operation-with-folder/)
+- [Extrahovat text z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/cs/net/ocr-optimization/)

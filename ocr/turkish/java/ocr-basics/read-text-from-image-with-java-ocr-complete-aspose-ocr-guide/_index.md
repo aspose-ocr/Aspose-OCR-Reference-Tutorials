@@ -260,6 +260,6 @@ Başka diller, performans ayarı ya da Spring Boot entegrasyonu hakkında sorula
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım‑adım kod örnekleri içerir.
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/tr/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/tr/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/tr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

@@ -225,6 +225,6 @@ Om du stötte på problem eller har idéer för förbättringar, lämna en komme
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Extrahera text från bild med Aspose OCR – Steg‑för‑steg‑guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Hur man extraherar text från bild genom att förbereda rektanglar i OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Hur man använder AspOCR: Förbehandla bild‑OCR‑filter för .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Extrahera text från bild med Aspose OCR – Steg‑för‑steg‑guide](/ocr/sv/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Hur man extraherar text från bild genom att förbereda rektanglar i OCR](/ocr/sv/net/ocr-optimization/prepare-rectangles/)
+- [Hur man använder AspOCR: Förbehandla bild‑OCR‑filter för .NET](/ocr/sv/net/ocr-optimization/preprocessing-filters-for-image/)

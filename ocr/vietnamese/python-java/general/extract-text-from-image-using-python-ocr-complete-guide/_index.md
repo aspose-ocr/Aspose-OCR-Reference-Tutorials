@@ -202,6 +202,6 @@ Nếu gặp bất kỳ vấn đề nào, hãy quay lại phần “Những Cạm
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong bài viết này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh cùng giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
+- [Convert Image to Text – Perform OCR on Image from URL](/ocr/vi/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/vi/net/ocr-optimization/)
+- [recognize text image with Aspose OCR for multiple languages](/ocr/vi/net/ocr-settings/working-with-different-languages/)

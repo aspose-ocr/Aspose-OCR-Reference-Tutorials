@@ -229,7 +229,7 @@ Das Ausführen dieses Tests gibt Ihnen die Sicherheit, dass Ihre Deployment‑Pi
 
 Wenn Sie Dinge gerne grafisch sehen, hier ein kurzer schematischer Überblick über den Ablauf:
 
-![Aspose OCR-Lizenz in Java anwenden](apply-aspose-ocr-license.png "Aspose OCR-Lizenz in Java anwenden")
+
 
 *Alt-Text: Aspose OCR-Lizenz in Java – Diagramm, das das Laden der Lizenz und die OCR‑Verarbeitung ohne Wasserzeichen zeigt.*
 
@@ -249,6 +249,6 @@ Jetzt können Sie Aspose OCR in jedes Java‑Projekt integrieren und sind sicher
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man die Lizenz festlegt und die Aspose.OCR‑Lizenz in Java verifiziert](/ocr/english/java/ocr-basics/set-license/)
-- [Textbild mit Aspose OCR erkennen – Vollständiges Java OCR‑Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Schrägwinkel berechnen mit Aspose OCR Java – Vollständige Anleitung](/ocr/english/java/)
+- [Wie man die Lizenz festlegt und die Aspose.OCR‑Lizenz in Java verifiziert](/ocr/de/java/ocr-basics/set-license/)
+- [Textbild mit Aspose OCR erkennen – Vollständiges Java OCR‑Tutorial](/ocr/de/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Schrägwinkel berechnen mit Aspose OCR Java – Vollständige Anleitung](/ocr/de/java/)

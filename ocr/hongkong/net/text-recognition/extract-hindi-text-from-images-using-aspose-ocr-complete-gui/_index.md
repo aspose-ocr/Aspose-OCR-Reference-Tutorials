@@ -73,7 +73,7 @@ url: /zh-hant/net/text-recognition/extract-hindi-text-from-images-using-aspose-o
 
 > **前置條件：** .NET 6.0 或更新版本、基本的 C# 知識，以及包含印地語字元的圖像（例如 `hindi-sample.png`）。不需要先前的 OCR 經驗。
 
-![提取印地語文字範例螢幕截圖](image.png "顯示在主控台中提取的印地語文字的螢幕截圖")
+
 
 ## 安裝 Aspose OCR 並設定您的專案
 
@@ -197,6 +197,6 @@ Console.WriteLine(liveText);
 
 以下教學涵蓋與本指南示範技術密切相關的主題。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通其他 API 功能，並在自己的專案中探索替代實作方式。
 
-- [使用 Aspose.OCR 以語言選擇提取圖像文字的 C# 範例](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [使用 Aspose OCR 辨識多語言圖像文字](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [從圖像提取文字 – 使用 Aspose.OCR 於 .NET 的 OCR 最佳化](/ocr/english/net/ocr-optimization/)
+- [使用 Aspose.OCR 以語言選擇提取圖像文字的 C# 範例](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [使用 Aspose OCR 辨識多語言圖像文字](/ocr/zh-hant/net/ocr-settings/working-with-different-languages/)
+- [從圖像提取文字 – 使用 Aspose.OCR 於 .NET 的 OCR 最佳化](/ocr/zh-hant/net/ocr-optimization/)

@@ -200,6 +200,6 @@ We’ve covered the complete answer to **how to improve OCR** in Java by enablin
 
 Got more questions about OCR tricks or need help integrating this into a larger application?  Drop a comment below, and happy coding!  
 
-![How to improve OCR preprocessing](/images/ocr-preprocess-example.png "how to improve ocr")
+
 
 ---

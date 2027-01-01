@@ -29,7 +29,7 @@ Har du någonsin behövt bearbeta en hög med skannade fakturor på ett ögonbli
 
 Tänk på det som en kaffepaus‑genomgång—ingen fluff, bara de delar du kan kopiera‑klistra in i Visual Studio och se magin hända. När du är klar har du en fristående C#‑konsolapp som körs på vilken modern Windows‑maskin som helst med ett NVIDIA‑ eller AMD‑GPU.
 
-![how to use aspose OCR with GPU](/images/aspose-gpu-example.png)
+
 
 ## Vad du behöver
 

@@ -72,7 +72,7 @@ url: /el/java/ocr-operations/how-to-batch-ocr-in-java-complete-guide-to-extract-
 
 ---
 
-![Διάγραμμα που δείχνει πώς γίνεται batch OCR σε πολλαπλά αρχεία εικόνας](/images/batch-ocr-diagram.png "πώς να κάνετε batch OCR")
+
 
 *Κείμενο alt εικόνας: διάγραμμα που δείχνει πώς γίνεται batch OCR σε πολλαπλά αρχεία εικόνας.*
 

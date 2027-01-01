@@ -254,7 +254,7 @@ You now have a complete, end‑to‑end solution for **convert notes to text** t
 
 Feel free to tweak the example, add your own dictionaries, and share your experiences in the comments. Happy coding!
 
-![Screenshot showing corrected OCR output for handwritten notes](/images/ocr_handwritten_notes_result.png "ocr handwritten notes output")
+
 
 ---
 

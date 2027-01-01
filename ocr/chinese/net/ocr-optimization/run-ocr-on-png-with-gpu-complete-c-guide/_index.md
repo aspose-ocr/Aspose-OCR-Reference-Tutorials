@@ -39,7 +39,7 @@ url: /zh/net/ocr-optimization/run-ocr-on-png-with-gpu-complete-c-guide/
 
 通过本指南，您将能够以 GPU 速度 **run OCR on PNG** 文件，并自信地控制 OCR 作业的内存占用。  
 
-![展示使用 GPU 加速运行 OCR 的 PNG 示例图](run-ocr-on-png-diagram.png "run OCR on PNG 示例")
+
 
 ## 前置条件
 

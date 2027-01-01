@@ -147,7 +147,7 @@ Console.WriteLine($"Text saved to {Path.GetFullPath(outputPath)}");
 
 以下はコンソール出力のプレースホルダー画像です。
 
-![Run OCR on image example output](example.png "Run OCR on image – console result showing recognized Hindi text")
+
 
 ## まとめと次のステップ
 

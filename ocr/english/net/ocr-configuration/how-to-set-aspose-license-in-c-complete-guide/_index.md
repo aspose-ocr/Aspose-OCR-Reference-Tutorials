@@ -99,7 +99,7 @@ Embedding removes the need to ship a separate license file, reduces the risk of 
 
 > **Pro tip:** Open the *Object Browser* or run `Assembly.GetExecutingAssembly().GetManifestResourceNames()` in a quick console app to list every embedded resource. This helps you avoid typos when you later **retrieve manifest resource stream**.  
 > 
-> ![how to set aspose license in C# example](path/to/image.png "how to set aspose license in C# example")
+> 
 
 ## How to load the embedded license at runtime
 

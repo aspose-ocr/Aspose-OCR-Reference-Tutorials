@@ -254,7 +254,7 @@ Now you have a persistent file you can ship to other services.
 
 ## Visual Summary
 
-![convert image to json example](convert-image-to-json.png "convert image to json example")
+
 
 *The screenshot shows the console output of the JSON payload after running the demo.*
 

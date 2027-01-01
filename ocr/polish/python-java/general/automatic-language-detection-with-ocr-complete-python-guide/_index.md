@@ -213,6 +213,6 @@ Jeśli jesteś gotów pójść dalej, rozważ:
 
 ## Co powinieneś się nauczyć dalej?
 
-- [Jak wykonać OCR tekstu obrazu z językiem przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Wyodrębnij tekst obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [rozpoznaj tekst obrazu przy użyciu Aspose OCR dla wielu języków](/ocr/english/net/ocr-settings/working-with-different-languages/)
+- [Jak wykonać OCR tekstu obrazu z językiem przy użyciu Aspose.OCR](/ocr/pl/java/ocr-operations/perform-ocr-language-selection/)
+- [Wyodrębnij tekst obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/pl/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [rozpoznaj tekst obrazu przy użyciu Aspose OCR dla wielu języków](/ocr/pl/net/ocr-settings/working-with-different-languages/)

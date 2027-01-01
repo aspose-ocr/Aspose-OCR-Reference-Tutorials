@@ -108,7 +108,7 @@ class AutoDownloadExample
 ```
 
 > **图片示例**  
-> ![Sample PNG containing Cyrillic text used to recognize text from image](cyrillic_sample.png)
+> 
 
 `OcrImage.FromFile` 方法支持 PNG、JPEG、BMP 以及其他少数格式。如果需要使用 `Stream`（例如来自 Web API），也有接受 `Stream` 对象的重载。
 
@@ -243,6 +243,6 @@ class AutoDownloadExample
 
 以下教程涵盖与本指南紧密相关的主题，基于本指南展示的技术。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [使用 Aspose.OCR 进行语言选择的 C# 图像文字提取](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [使用 Aspose OCR 进行多语言图像文字识别](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [从图像提取文字 – Aspose.OCR for .NET 的 OCR 优化](/ocr/english/net/ocr-optimization/)
+- [使用 Aspose.OCR 进行语言选择的 C# 图像文字提取](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [使用 Aspose OCR 进行多语言图像文字识别](/ocr/zh/net/ocr-settings/working-with-different-languages/)
+- [从图像提取文字 – Aspose.OCR for .NET 的 OCR 优化](/ocr/zh/net/ocr-optimization/)

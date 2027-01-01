@@ -227,4 +227,4 @@ Veel programmeerplezier, en moge je logs altijd net zo helder zijn als je OCR‑
 
 ---
 
-![how to log ai screenshot](image.png "how to log ai example")
+

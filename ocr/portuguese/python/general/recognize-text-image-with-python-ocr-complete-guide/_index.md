@@ -228,5 +228,5 @@ Experimente com suas próprias capturas de tela, brinque com o pré‑processame
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como Realizar Extração de Texto de Imagem a partir de Stream Usando Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Converter Imagem em Texto – Executar OCR em Imagem a partir de URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Como Realizar Extração de Texto de Imagem a partir de Stream Usando Aspose OCR](/ocr/pt/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Converter Imagem em Texto – Executar OCR em Imagem a partir de URL](/ocr/pt/net/ocr-optimization/perform-ocr-on-image-from-url/)

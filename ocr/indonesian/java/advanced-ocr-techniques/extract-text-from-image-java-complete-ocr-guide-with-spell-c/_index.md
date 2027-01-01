@@ -105,7 +105,7 @@ Sebelum kita mulai, pastikan Anda memiliki:
 
 Itu saja. Tidak ada kerangka kerja tambahan, tidak ada ketergantungan native yang berat.
 
-![Ekstrak teks dari gambar contoh Java](extract-text-from-image-java.png "ekstrak teks dari gambar contoh java")
+
 
 Lihat gambar contoh: [Ekstrak teks dari gambar contoh Java](extract-text-from-image-java.png "ekstrak teks dari gambar contoh java")
 

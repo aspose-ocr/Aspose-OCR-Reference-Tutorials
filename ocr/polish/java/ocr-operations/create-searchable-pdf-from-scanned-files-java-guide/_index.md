@@ -99,7 +99,7 @@ Uruchomienie programu wypisze „Conversion completed.” i znajdziesz `output.p
 
 | Przed (zeskanowany) | Po (przeszukiwalny) |
 |---------------------|----------------------|
-| ![Przykład tworzenia przeszukiwalnego PDF](image.png) | Ten sam układ wizualny, ale teraz możesz wpisać tekst w polu wyszukiwania i natychmiast znaleźć dopasowania. |
+|  | Ten sam układ wizualny, ale teraz możesz wpisać tekst w polu wyszukiwania i natychmiast znaleźć dopasowania. |
 
 *(Powyższy obraz jest jedynie przykładem; zamień go na zrzut ekranu własnego PDF, jeśli publikujesz ten tutorial.)*
 

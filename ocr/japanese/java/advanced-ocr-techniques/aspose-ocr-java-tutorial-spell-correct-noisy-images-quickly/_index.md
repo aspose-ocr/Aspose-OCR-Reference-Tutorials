@@ -189,12 +189,12 @@ public class SpellCorrectDemo {
 
 コードを実行してみて、さまざまな画像で実験し、スペル修正エンジンの効果を体感してください。質問やうまく認識できない画像があれば、下にコメントを残してください—楽しいコーディングを！
 
-![Screenshot of OCR output in console – aspose ocr java tutorial](/images/ocr-console-output.png "aspose ocr java tutorial output")
+
 
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連するトピックをカバーしています。各リソースには、完全に動作するコード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Java で Aspose.OCR ライセンスを設定および検証する方法](/ocr/english/java/ocr-basics/set-license/)
-- [テキスト画像の抽出 – Aspose.OCR for Java による OCR 基礎](/ocr/english/java/ocr-basics/)
-- [Aspose.OCR の検出領域モードで画像からテキストを抽出（Java）](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Java で Aspose.OCR ライセンスを設定および検証する方法](/ocr/ja/java/ocr-basics/set-license/)
+- [テキスト画像の抽出 – Aspose.OCR for Java による OCR 基礎](/ocr/ja/java/ocr-basics/)
+- [Aspose.OCR の検出領域モードで画像からテキストを抽出（Java）](/ocr/ja/java/ocr-operations/perform-ocr-detect-areas-mode/)

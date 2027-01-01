@@ -222,4 +222,4 @@ Pronto para o próximo passo? Experimente trocar o idioma para francês, teste d
 
 Happy coding, and may your text extraction be swift and spot‑on! 
 
-![Diagram showing parallel OCR workers handling multiple PNG files](/images/batch-ocr-diagram.png){: .center alt="Diagrama mostrando workers de OCR paralelos processando múltiplos arquivos PNG"}
+

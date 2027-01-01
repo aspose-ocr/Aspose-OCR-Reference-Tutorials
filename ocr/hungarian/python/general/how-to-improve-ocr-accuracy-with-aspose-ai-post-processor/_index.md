@@ -293,6 +293,6 @@ Ebben a tutorialban megtanultad, hogyan **javítsd az OCR pontosságát** a nyer
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [OCR pontosság javítása Aspose OCR & AI utófeldolgozóval](/ocr/english/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/)
-- [hogyan javítsuk az OCR-t Aspose OCR & AI‑val – lépésről‑lépésre útmutató](/ocr/english/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide/)
-- [OCR pontosság növelése Aspose OCR‑val – Teljes Python útmutató](/ocr/english/python-java/general/improve-ocr-accuracy-with-aspose-ocr-complete-python-guide/)
+- [OCR pontosság javítása Aspose OCR & AI utófeldolgozóval](/ocr/hu/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/)
+- [hogyan javítsuk az OCR-t Aspose OCR & AI‑val – lépésről‑lépésre útmutató](/ocr/hu/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide/)
+- [OCR pontosság növelése Aspose OCR‑val – Teljes Python útmutató](/ocr/hu/python-java/general/improve-ocr-accuracy-with-aspose-ocr-complete-python-guide/)

@@ -147,7 +147,7 @@ if __name__ == "__main__":
 
 Pokud odkomentujete část s PDF, získáte také `article_searchable.pdf`, který můžete otevřít v libovolném PDF prohlížeči a pomocí vyhledávacího pole **Ctrl + F** okamžitě najít slova.
 
-![Příklad výstupu OCR na obrázku](example.png "OCR na obrázku – výsledky hOCR a PDF")
+
 
 ## Jak extrahovat text z PNG pomocí OcrEngine
 

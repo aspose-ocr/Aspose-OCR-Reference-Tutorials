@@ -72,7 +72,7 @@ url: /ru/net/text-recognition/extract-text-from-png-with-aspose-ocr-complete-c-g
 
 ---
 
-![Схема рабочего процесса OCR – извлечение текста из PNG](/images/ocr-workflow.png "Схема, иллюстрирующая процесс обработки PNG‑изображения и преобразования его в текст с помощью Aspose OCR")
+
 
 *Текст альтернативного изображения: “Схема, показывающая процесс извлечения текста из PNG с помощью Aspose OCR на C#.”*
 
@@ -238,6 +238,6 @@ Console.WriteLine("Text saved to extracted_text.txt");
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/ru/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/ru/net/ocr-optimization/prepare-rectangles/)
+- [Convert Image to Text – Perform OCR on Image from URL](/ocr/ru/net/ocr-optimization/perform-ocr-on-image-from-url/)

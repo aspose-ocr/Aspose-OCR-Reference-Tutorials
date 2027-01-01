@@ -205,7 +205,7 @@ Sla het bestand op, voer `dotnet run` uit, en zie de console de Russische zin di
 
 ## Visuele samenvatting
 
-![hoe OCR te gebruiken in C# console-uitvoer die geëxtraheerde Russische tekst toont](ocr_console_output.png "hoe OCR te gebruiken in C# – voorbeeldoutput")
+
 
 *De afbeelding hierboven toont het console‑venster nadat het programma is voltooid, wat bevestigt dat we succesvol **tekst uit PNG** hebben **gelezen** en **afbeelding naar tekst hebben geconverteerd**.*
 

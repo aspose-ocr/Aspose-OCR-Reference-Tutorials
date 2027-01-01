@@ -205,12 +205,12 @@ Thank you for your business!
 
 若遇到任何問題，歡迎在下方留言或查閱 Aspose 官方的 Java 文件，取得最新 API 說明。祝開發順利，願你的掃描永遠保持水平！
 
-![說明在 OCR 抽取前自動校正傾斜圖像的流程圖 – auto deskew image process](auto-deskew-diagram.png "auto deskew image workflow")
+
 
 ## 接下來該學什麼？
 
 以下教學與本指南緊密相關，提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在專案中探索其他實作方式。
 
-- [如何使用 Aspose.OCR 計算 Java 中的傾斜角度](/ocr/english/java/ocr-basics/calculate-skew-angle/)
-- [使用 Aspose OCR 進行文字辨識 – 完整 Java OCR 教學](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [使用 Aspose.OCR 偵測區域模式從 Java 圖像抽取文字](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [如何使用 Aspose.OCR 計算 Java 中的傾斜角度](/ocr/zh-hant/java/ocr-basics/calculate-skew-angle/)
+- [使用 Aspose OCR 進行文字辨識 – 完整 Java OCR 教學](/ocr/zh-hant/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [使用 Aspose.OCR 偵測區域模式從 Java 圖像抽取文字](/ocr/zh-hant/java/ocr-operations/perform-ocr-detect-areas-mode/)

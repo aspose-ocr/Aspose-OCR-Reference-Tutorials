@@ -37,7 +37,7 @@ Bu öğreticide, bir OCR toplu işlemcisini nasıl kuracağınızı, ön işleme
 
 Harici hizmetler, gizli yapılandırma dosyaları yok—sadece bugün derleyip çalıştırabileceğiniz saf C# kodu.
 
-![Diagram illustrating how to batch ocr processing flow](/images/how-to-batch-ocr-flow.png "how to batch ocr flow diagram")
+
 
 ## Adım 1: Aspose.OCR'ı Yükleyin ve Projeyi Hazırlayın
 

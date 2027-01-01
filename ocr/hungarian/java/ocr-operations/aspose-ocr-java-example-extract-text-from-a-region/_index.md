@@ -37,7 +37,7 @@ Mielőtt belevágna, győződjön meg róla, hogy rendelkezik a következőkkel:
 
 Ennyi. Nincs szükség extra OCR motorokra, natív binárisokra, csak tiszta Java és Aspose.
 
-![Aspose OCR Java example screenshot](/images/aspose-ocr-java-example.png "Aspose OCR Java example showing region extraction")
+
 
 ## Aspose OCR Java példa – Az OCR motor inicializálása
 

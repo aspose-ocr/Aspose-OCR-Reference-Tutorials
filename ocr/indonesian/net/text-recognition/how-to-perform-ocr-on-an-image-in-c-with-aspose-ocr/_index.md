@@ -214,6 +214,6 @@ Silakan bereksperimen dengan format gambar, bahasa, dan strategi pemrosesan batc
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun pada teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [How to extract text from image using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/id/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Convert Image to Text – Perform OCR on Image from URL](/ocr/id/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [How to extract text from image using Aspose.OCR for .NET](/ocr/id/net/text-recognition/get-recognition-result/)

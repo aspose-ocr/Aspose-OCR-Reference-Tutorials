@@ -255,6 +255,6 @@ Aspose OCR for Java 을 사용해 **perform OCR on image** 파일을 처리하�
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 확장하거나 변형하는 데 도움이 되는 관련 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하여 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있도록 돕습니다.
 
-- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/ko/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/ko/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/ko/java/ocr-operations/perform-ocr-detect-areas-mode/)

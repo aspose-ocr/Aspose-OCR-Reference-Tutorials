@@ -35,7 +35,7 @@ url: /zh-hant/java/ocr-operations/aspose-ocr-java-example-extract-text-from-a-re
 
 就這樣。無需額外的 OCR 引擎、原生二進位檔，只要純 Java 加上 Aspose。
 
-![Aspose OCR Java example screenshot](/images/aspose-ocr-java-example.png "Aspose OCR Java example showing region extraction")
+
 
 ## Aspose OCR Java Example – Initialize the OCR Engine
 

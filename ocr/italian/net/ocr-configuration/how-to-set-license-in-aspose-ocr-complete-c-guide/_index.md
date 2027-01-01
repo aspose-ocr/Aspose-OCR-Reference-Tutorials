@@ -39,7 +39,7 @@ Hai mai provato a eseguire un lavoro di OCR solo per vedere un banner “Version
 
 Non sono necessarie librerie di terze parti aggiuntive; tutto è contenuto nel pacchetto Aspose.
 
-![Illustrazione su come impostare la licenza](image.png "Come impostare la licenza")
+
 
 ## Passo 1: Installa il pacchetto NuGet Aspose.OCR
 

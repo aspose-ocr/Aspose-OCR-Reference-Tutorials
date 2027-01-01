@@ -289,6 +289,6 @@ ocrEngine.setLanguage(detected);
 
 ## अगले क्या सीखें?
 
-- [Aspose.OCR Detect Areas Mode के साथ जावा में इमेज से टेक्स्ट निकालें](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट को OCR कैसे करें](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Aspose.OCR BufferedImage का उपयोग करके जावा में इमेज को टेक्स्ट में बदलें](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Aspose.OCR Detect Areas Mode के साथ जावा में इमेज से टेक्स्ट निकालें](/ocr/hi/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट को OCR कैसे करें](/ocr/hi/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose.OCR BufferedImage का उपयोग करके जावा में इमेज को टेक्स्ट में बदलें](/ocr/hi/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

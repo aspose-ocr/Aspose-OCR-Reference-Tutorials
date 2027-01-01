@@ -207,7 +207,7 @@ Ready for the next level? Try feeding a batch of images through a `Parallel.ForE
 
 If you hit any snags or have ideas for improvement, drop a comment—happy coding!  
 
-![如何在 OCR 引擎中启用 GPU](/images/ocr-gpu-setup.png "展示 GPU 启用的 OCR 流程图 – 如何启用 GPU")
+
 
 ---
 
@@ -215,6 +215,6 @@ If you hit any snags or have ideas for improvement, drop a comment—happy codin
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [如何 OCR 图像 – 在 OCR 图像识别中执行图像 OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [如何使用 Aspose 从流中识别图像 – 在 OCR 图像识别中](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [如何在 OCR 图像识别中设置阈值](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [如何 OCR 图像 – 在 OCR 图像识别中执行图像 OCR](/ocr/zh/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [如何使用 Aspose 从流中识别图像 – 在 OCR 图像识别中](/ocr/zh/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [如何在 OCR 图像识别中设置阈值](/ocr/zh/net/ocr-settings/set-threshold-value/)

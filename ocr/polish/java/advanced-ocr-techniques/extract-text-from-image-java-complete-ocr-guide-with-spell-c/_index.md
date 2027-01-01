@@ -104,7 +104,7 @@ Przed rozpoczęciem upewnij się, że masz:
 
 To wszystko. Bez dodatkowych frameworków, bez ciężkich natywnych zależności.
 
-![Wyodrębnianie tekstu z obrazu przykład Java](extract-text-from-image-java.png "wyodrębnianie tekstu z obrazu przykład Java")
+
 
 Zobacz przykładowy obraz: [Wyodrębnianie tekstu z obrazu przykład Java](extract-text-from-image-java.png "wyodrębnianie tekstu z obrazu przykład Java")
 

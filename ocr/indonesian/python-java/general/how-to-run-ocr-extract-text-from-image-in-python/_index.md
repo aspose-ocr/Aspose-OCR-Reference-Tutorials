@@ -144,7 +144,7 @@ Jika output terlihat berantakan, periksa kembali apakah kamus khusus dan karakte
 
 ## Gambaran Visual
 
-![how to run OCR diagram](ocr-workflow.png){alt="how to run OCR diagram"}
+
 
 Diagram di atas menggambarkan alur dari memuat gambar hingga mendapatkan teks bersih, menyoroti titik di mana Anda dapat menyuntikkan kamus khusus dan set karakter.
 

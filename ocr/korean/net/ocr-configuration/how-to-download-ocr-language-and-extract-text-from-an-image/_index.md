@@ -262,6 +262,6 @@ A: 각 `OcrEngine` 인스턴스는 스레드‑안전하지 않습니다. 스레
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [C#에서 OCR 수행 방법 – Aspose를 사용한 키릴 텍스트 인식](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
-- [C#에서 OCR 리소스 다운로드 및 이미지에서 텍스트 인식 방법](/ocr/english/net/text-recognition/how-to-download-ocr-resources-and-recognize-text-from-image/)
-- [C#에서 Aspose.OCR 모델 다운로드 및 PNG에서 텍스트 추출 방법](/ocr/english/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)
+- [C#에서 OCR 수행 방법 – Aspose를 사용한 키릴 텍스트 인식](/ocr/ko/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
+- [C#에서 OCR 리소스 다운로드 및 이미지에서 텍스트 인식 방법](/ocr/ko/net/text-recognition/how-to-download-ocr-resources-and-recognize-text-from-image/)
+- [C#에서 Aspose.OCR 모델 다운로드 및 PNG에서 텍스트 추출 방법](/ocr/ko/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)

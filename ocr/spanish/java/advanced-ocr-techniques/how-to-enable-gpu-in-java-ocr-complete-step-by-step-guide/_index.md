@@ -239,6 +239,6 @@ Acabamos de cubrir **cómo habilitar GPU** en un **java ocr example**, mostramos
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Extraer texto de imágenes – Conceptos básicos de OCR con Aspose.OCR para Java](/ocr/english/java/ocr-basics/)
-- [Convertir imagen a texto en Java usando Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [Cómo OCR texto de imagen con idioma usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Extraer texto de imágenes – Conceptos básicos de OCR con Aspose.OCR para Java](/ocr/es/java/ocr-basics/)
+- [Convertir imagen a texto en Java usando Aspose.OCR BufferedImage](/ocr/es/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Cómo OCR texto de imagen con idioma usando Aspose.OCR](/ocr/es/java/ocr-operations/perform-ocr-language-selection/)

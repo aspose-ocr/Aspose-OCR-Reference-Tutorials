@@ -243,6 +243,6 @@ C# を使用した **aspose ocr example** を通じて、**how to ocr image**、
 
 ## 関連チュートリアル
 
-- [Aspose.OCR for .NET を使用して画像からテーブルを抽出する方法](/ocr/english/net/text-recognition/recognize-table/)
-- [画像認識で JSON 結果を取得するための Aspose OCR の使用方法](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Aspose.OCR を使用した言語選択付き画像テキスト抽出（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose.OCR for .NET を使用して画像からテーブルを抽出する方法](/ocr/ja/net/text-recognition/recognize-table/)
+- [画像認識で JSON 結果を取得するための Aspose OCR の使用方法](/ocr/ja/net/text-recognition/get-result-as-json/)
+- [Aspose.OCR を使用した言語選択付き画像テキスト抽出（C#）](/ocr/ja/net/ocr-configuration/ocr-operation-with-language-selection/)

@@ -238,4 +238,4 @@ Hello World
 
 कोडिंग का आनंद लें, और आपकी इमेज हमेशा पूरी तरह सीधी रहें! 
 
-![Illustration of a corrected document after deskewing](deskewed_example.png "how to deskew image")
+

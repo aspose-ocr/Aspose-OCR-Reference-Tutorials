@@ -277,6 +277,6 @@ Bir sonraki adıma hazır mısınız? Bu karakter listesini özel bir kelime‑l
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece ek API özelliklerini ustalaşabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Specify Allowed Characters OCR – Using Aspose.OCR for .NET](/ocr/english/net/ocr-settings/specify-allowed-characters/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
+- [Specify Allowed Characters OCR – Using Aspose.OCR for .NET](/ocr/tr/net/ocr-settings/specify-allowed-characters/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/tr/java/ocr-operations/perform-ocr-language-selection/)
+- [OCR Post Processing – Get Character Choices](/ocr/tr/net/text-recognition/get-choices-for-recognized-characters/)

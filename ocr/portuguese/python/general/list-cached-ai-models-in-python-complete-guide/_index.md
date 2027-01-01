@@ -302,6 +302,6 @@ Boa codificação, e que seus caches permaneçam enxutos!
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/pt/net/ocr-configuration/ocr-operation-with-list/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/pt/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/pt/net/ocr-configuration/ocr-operation-with-archive/)

@@ -260,6 +260,6 @@ def main(image_path: str, output_tsv: str = "extracted_table.tsv"):
 
 以下教程涵盖与本指南紧密相关的主题，帮助你在本教程的技术基础上进一步深入。每个资源都包含完整可运行的代码示例和逐步解释，帮助你掌握更多 API 功能，并在自己的项目中探索替代实现方案。
 
-- [使用 Aspose OCR 从图像中提取文本 – 步骤指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [使用 Aspose.OCR for .NET 从图像中提取表格](/ocr/english/net/text-recognition/recognize-table/)
-- [通过在 OCR 中准备矩形来提取图像文本](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [使用 Aspose OCR 从图像中提取文本 – 步骤指南](/ocr/zh/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [使用 Aspose.OCR for .NET 从图像中提取表格](/ocr/zh/net/text-recognition/recognize-table/)
+- [通过在 OCR 中准备矩形来提取图像文本](/ocr/zh/net/ocr-optimization/prepare-rectangles/)

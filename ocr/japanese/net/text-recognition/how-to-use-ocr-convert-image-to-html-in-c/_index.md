@@ -37,7 +37,7 @@ url: /ja/net/text-recognition/how-to-use-ocr-convert-image-to-html-in-c/
 
 ---
 
-![OCR を使用して画像を HTML に変換する手順を示す図](/images/ocr-process.png){alt="OCR を使用して画像を HTML に変換する手順を示す図"}
+
 
 ## 手順 1: プロジェクトのセットアップと OCR ライブラリの追加
 

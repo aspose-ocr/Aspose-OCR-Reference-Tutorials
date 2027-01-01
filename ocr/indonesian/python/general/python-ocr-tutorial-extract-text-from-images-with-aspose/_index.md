@@ -175,7 +175,7 @@ if __name__ == "__main__":
 
 Menjalankan skrip ini mencetak karakter yang diekstrak ke konsol dan menuliskannya ke `result.txt`. Itulah **python ocr tutorial** lengkap yang dapat Anda sisipkan ke proyek mana pun.
 
-![Python OCR tutorial result showing extracted text](/images/python-ocr-result.png "Python OCR tutorial screenshot")
+
 
 *Gambar di atas memperlihatkan output konsol setelah skrip memproses contoh PNG.*
 

@@ -49,7 +49,7 @@ Bu rehberde tüm süreci adım adım inceleyeceğiz: **OCR için görüntüyü y
 
 Eğer bunlara sahipseniz, bir fincan kahve alın ve başlayalım.
 
-![Görüntü üzerinde OCR yapma, metin çıkarma ve bir EPUB dosyası oluşturma sürecini gösteren iş akışı diyagramı](perform-ocr-on-image-workflow.png "görüntü üzerinde OCR iş akışı")
+
 
 ## Adım 1: OCR İçin Görüntüyü Yükleme
 

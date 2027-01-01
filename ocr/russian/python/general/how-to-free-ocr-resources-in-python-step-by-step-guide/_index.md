@@ -252,4 +252,4 @@ Ready for the next challenge? Try swapping the default Aspose model with a custo
 
 Got questions or a clever tip of your own? Drop a comment, share your experience, and let’s keep the OCR community humming. Happy coding! 
 
-![Диаграмма, показывающая, как освободить ресурсы OCR после обработки](image.png)
+

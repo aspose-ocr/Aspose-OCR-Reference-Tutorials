@@ -61,7 +61,7 @@ Ebben az útmutatóban pontosan **hogyan végezzünk OCR-t** láthatod az Aspose
 
 ---
 
-![Diagram, amely bemutatja, hogyan végezzünk OCR-t az Aspose.OCR-rel C#-ban](ocr-flow.png "hogyan végezzünk OCR-t")
+
 
 ## Mit fogsz megtanulni
 
@@ -239,6 +239,6 @@ Boldog kódolást, és legyen a szövegkinyerésed mindig pontos!
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan használjuk az Aspose OCR-t JSON eredményhez képfelismerésben](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Kép szövegének kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Hogyan nyerjünk ki szöveget képből az Aspose.OCR .NET-hez](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Hogyan használjuk az Aspose OCR-t JSON eredményhez képfelismerésben](/ocr/hu/net/text-recognition/get-result-as-json/)
+- [Kép szövegének kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Hogyan nyerjünk ki szöveget képből az Aspose.OCR .NET-hez](/ocr/hu/net/text-recognition/get-recognition-result/)

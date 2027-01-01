@@ -223,6 +223,6 @@ public class FilterPipelineDemo {
 
 以下教學與本指南緊密相關，能幫助你進一步掌握 API 功能並探索其他實作方式：
 
-- [使用 Aspose OCR 識別圖像文字 – 完整 Java OCR 教程](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [如何使用 Aspose.OCR 計算 Java 偏斜角度](/ocr/english/java/ocr-basics/calculate-skew-angle/)
-- [使用 Aspose.OCR 的偵測區域模式從 Java 圖像提取文字](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [使用 Aspose OCR 識別圖像文字 – 完整 Java OCR 教程](/ocr/zh-hant/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [如何使用 Aspose.OCR 計算 Java 偏斜角度](/ocr/zh-hant/java/ocr-basics/calculate-skew-angle/)
+- [使用 Aspose.OCR 的偵測區域模式從 Java 圖像提取文字](/ocr/zh-hant/java/ocr-operations/perform-ocr-detect-areas-mode/)

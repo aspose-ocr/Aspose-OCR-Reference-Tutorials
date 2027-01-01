@@ -240,6 +240,6 @@ Happy coding!
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 관련 주제를 자세히 설명합니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하므로 API 기능을 마스터하고 다양한 구현 방식을 프로젝트에 적용하는 데 도움이 됩니다.
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/ko/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/ko/net/ocr-optimization/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/ko/net/text-recognition/get-recognition-result/)

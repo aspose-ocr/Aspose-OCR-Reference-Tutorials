@@ -252,6 +252,6 @@ Hemos recorrido una solución concisa, de extremo a extremo, que **realiza OCR e
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo usar Aspose OCR para obtener resultados JSON en reconocimiento de imágenes](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Extraer texto de imagen en C# con selección de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Extraer texto de imagen – Reconocer línea con Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
+- [Cómo usar Aspose OCR para obtener resultados JSON en reconocimiento de imágenes](/ocr/es/net/text-recognition/get-result-as-json/)
+- [Extraer texto de imagen en C# con selección de idioma usando Aspose.OCR](/ocr/es/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extraer texto de imagen – Reconocer línea con Aspose.OCR](/ocr/es/net/image-and-drawing-recognition/recognize-line/)

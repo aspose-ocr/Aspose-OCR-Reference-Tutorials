@@ -295,6 +295,6 @@ Jste připraveni na další krok? Zkuste rozšířit skript o automatické staho
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [Jak dávkovat OCR obrázky pomocí List v Aspose.OCR pro .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Jak extrahovat text ze ZIP archivů pomocí Aspose.OCR pro .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [Jak dávkovat OCR obrázky pomocí List v Aspose.OCR pro .NET](/ocr/cs/net/ocr-configuration/ocr-operation-with-list/)
+- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/cs/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Jak extrahovat text ze ZIP archivů pomocí Aspose.OCR pro .NET](/ocr/cs/net/ocr-configuration/ocr-operation-with-archive/)

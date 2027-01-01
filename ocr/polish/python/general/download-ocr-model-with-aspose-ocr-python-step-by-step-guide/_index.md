@@ -141,7 +141,7 @@ Teraz udało Ci się **pobrać model OCR**, ustawić katalog i potwierdzić ści
 
 Poniżej prosty diagram ilustrujący przepływ od konfiguracji do gotowego do użycia modelu.  
 
-![diagram przepływu pobierania modelu OCR pokazujący konfigurację, automatyczne pobranie i lokalną ścieżkę](/images/download-ocr-model-flow.png)
+
 
 ---
 

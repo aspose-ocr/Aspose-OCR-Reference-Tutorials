@@ -172,12 +172,12 @@ Give it a spin with your own forms, tweak the coordinates, and soon you’ll be 
 
 ---
 
-![Java OCR ROI 예제 – recognize text in ROI](/images/ocr-roi-example.png){alt="Aspose OCR Java를 사용한 recognize text in ROI"}
+
 
 ---
 
 ## 다음에 배울 내용
 
-- [Aspose.OCR에서 OCR 텍스트 인식을 위한 페이지 사각형 인식 방법](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-- [Aspose.OCR Detect Areas 모드로 Java 이미지에서 텍스트 추출](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [이미지를 텍스트로 변환 – 이미지에서 텍스트 인식 및 텍스트 영역 사각형 가져오기](/ocr/english/java/ocr-basics/get-rectangles-with-text-areas/)
+- [Aspose.OCR에서 OCR 텍스트 인식을 위한 페이지 사각형 인식 방법](/ocr/ko/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [Aspose.OCR Detect Areas 모드로 Java 이미지에서 텍스트 추출](/ocr/ko/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [이미지를 텍스트로 변환 – 이미지에서 텍스트 인식 및 텍스트 영역 사각형 가져오기](/ocr/ko/java/ocr-basics/get-rectangles-with-text-areas/)

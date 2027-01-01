@@ -55,7 +55,7 @@ implementation 'com.aspose:aspose-ocr:23.9'
 
 अब जब प्री‑रिक्विज़िट्स तैयार हैं, चलिए कोड में डुबकी लगाते हैं।
 
-![Create searchable PDF illustration showing a scanned document turning into searchable text](/images/create-searchable-pdf.png)
+
 
 *Image alt text: searchable PDF बनाने का चित्रण*
 

@@ -160,7 +160,7 @@ Console.WriteLine($"Text saved to {Path.GetFullPath(outputPath)}");
 
 以下是主控台輸出畫面的示意圖。
 
-![Run OCR on image example output](example.png "Run OCR on image – console result showing recognized Hindi text")
+
 
 ---
 

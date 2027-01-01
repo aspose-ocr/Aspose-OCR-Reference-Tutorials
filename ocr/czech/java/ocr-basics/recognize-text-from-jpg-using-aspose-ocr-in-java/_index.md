@@ -235,6 +235,6 @@ my-ocr-project/
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [rozpoznat textový obrázek s Aspose OCR – Kompletní Java OCR tutoriál](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Jak OCR obrázkový text s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extrahovat text z obrázku v Javě s Aspose.OCR Detekce oblastí](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [rozpoznat textový obrázek s Aspose OCR – Kompletní Java OCR tutoriál](/ocr/cs/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Jak OCR obrázkový text s jazykem pomocí Aspose.OCR](/ocr/cs/java/ocr-operations/perform-ocr-language-selection/)
+- [Extrahovat text z obrázku v Javě s Aspose.OCR Detekce oblastí](/ocr/cs/java/ocr-operations/perform-ocr-detect-areas-mode/)

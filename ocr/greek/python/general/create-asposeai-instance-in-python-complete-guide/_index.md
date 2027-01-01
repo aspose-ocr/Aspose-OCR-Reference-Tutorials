@@ -219,6 +219,6 @@ if __name__ == "__main__":
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Εξάγετε OCR – Ρύθμιση OCR](/ocr/english/net/ocr-configuration/)
-- [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Εξαγωγή Κειμένου από Εικόνες Χρησιμοποιώντας OCR Λειτουργία σε Φακέλους](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
+- [Πώς να Εξάγετε OCR – Ρύθμιση OCR](/ocr/el/net/ocr-configuration/)
+- [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/el/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Εξαγωγή Κειμένου από Εικόνες Χρησιμοποιώντας OCR Λειτουργία σε Φακέλους](/ocr/el/net/ocr-configuration/ocr-operation-with-folder/)

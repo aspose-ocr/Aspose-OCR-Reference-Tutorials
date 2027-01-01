@@ -210,12 +210,12 @@ Cobalah dengan foto Anda sendiri, sesuaikan ambang kepercayaan, dan lihat sudut 
 
 Jika Anda mengalami kendala, tinggalkan komentar di bawah atau periksa dokumentasi resmi Java Aspose untuk pembaruan API terbaru. Selamat coding, semoga pemindaian Anda selalu rata! 
 
-![Diagram illustrating automatic deskew of a tilted image before OCR extraction – auto deskew image process](auto-deskew-diagram.png "auto deskew image workflow")
+
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara menghitung sudut skew java menggunakan Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
-- [mengenali teks gambar dengan Aspose OCR – Tutorial Java OCR Lengkap](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Ekstrak Teks dari Gambar Java dengan Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Cara menghitung sudut skew java menggunakan Aspose.OCR](/ocr/id/java/ocr-basics/calculate-skew-angle/)
+- [mengenali teks gambar dengan Aspose OCR – Tutorial Java OCR Lengkap](/ocr/id/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Ekstrak Teks dari Gambar Java dengan Aspose.OCR Detect Areas Mode](/ocr/id/java/ocr-operations/perform-ocr-detect-areas-mode/)

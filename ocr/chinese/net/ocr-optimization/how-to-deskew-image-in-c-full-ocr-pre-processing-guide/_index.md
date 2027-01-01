@@ -43,7 +43,7 @@ dotnet add package Aspose.OCR
 
 ---
 
-![how to deskew image – 前后处理对比](/images/deskew-example.png "how to deskew image")
+
 
 *Alt 文本：how to deskew image – 前后处理对比*
 

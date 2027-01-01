@@ -204,6 +204,6 @@ Farklı konfigürasyonlarla deney yapın ve bulgularınızı toplulukla paylaş�
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Improve OCR Accuracy with Spell Checking in Images](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
-- [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Improve OCR Accuracy with Spell Checking in Images](/ocr/tr/net/ocr-optimization/result-correction-with-spell-checking/)
+- [OCR Post Processing – Get Character Choices](/ocr/tr/net/text-recognition/get-choices-for-recognized-characters/)
+- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/tr/net/ocr-optimization/preprocessing-filters-for-image/)

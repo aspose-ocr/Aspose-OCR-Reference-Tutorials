@@ -179,4 +179,4 @@ Probieren Sie es mit Ihren eigenen verrauschten Scans aus – passen Sie die Fil
 
 Viel Spaß beim Coden und möge Ihre OCR immer kristallklar sein!
 
-![preprocess image OCR example](/images/ocr-preprocess-example.png "Illustration of preprocessing steps for OCR")
+

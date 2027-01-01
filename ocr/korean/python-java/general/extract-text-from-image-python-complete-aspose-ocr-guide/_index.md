@@ -209,6 +209,6 @@ Aspose OCR은 내장된 디스키유와 노이즈 감소 기능을 제공하지�
 
 다른 사용 사례가 있거나 문제가 발생했나요? 댓글로 경험을 공유하고 대화를 이어가세요. 즐거운 코딩 되세요!  
 
-![Extract text from image python example](/images/extract-text-from-image-python.png "Screenshot showing OCR output – extract text from image python")
+
 
 ---

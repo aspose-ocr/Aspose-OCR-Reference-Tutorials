@@ -190,12 +190,12 @@ System.out.println(testEngine.recognize());
 
 ---
 
-![Java OCR ROI 示例 – 在 ROI 中识别文本](/images/ocr-roi-example.png){alt="使用 Aspose OCR Java 进行 ROI 文本识别"}
+
 
 ---
 
 ## 接下来该学习什么？
 
-- [如何在 Aspose.OCR 中为 OCR 文本识别准备页面矩形](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-- [使用 Aspose.OCR 检测区域模式从图像中提取文本（Java）](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [将图像转换为文本 – 识别图像中的文本并获取文本区域矩形](/ocr/english/java/ocr-basics/get-rectangles-with-text-areas/)
+- [如何在 Aspose.OCR 中为 OCR 文本识别准备页面矩形](/ocr/zh/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [使用 Aspose.OCR 检测区域模式从图像中提取文本（Java）](/ocr/zh/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [将图像转换为文本 – 识别图像中的文本并获取文本区域矩形](/ocr/zh/java/ocr-basics/get-rectangles-with-text-areas/)

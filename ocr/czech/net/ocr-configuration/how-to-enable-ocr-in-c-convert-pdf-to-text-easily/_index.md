@@ -78,7 +78,7 @@ public class OcrDemo
 > **Tip:** Pokud víte, že vaše dokumenty obsahují jen jeden jazyk, omezte příznak jen na tento jazyk. Zrychlí to zpracování až o 30 %.
 
 ### Obrázek – Přehled nastavení OCR  
-![Snímek obrazovky konfigurace OCR enginu ukazující, jak povolit OCR v C#](/images/enable-ocr-csharp.png)
+
 
 *Alt text: Diagram ilustrující, jak povolit OCR v C# pomocí Aspose.OCR.*
 

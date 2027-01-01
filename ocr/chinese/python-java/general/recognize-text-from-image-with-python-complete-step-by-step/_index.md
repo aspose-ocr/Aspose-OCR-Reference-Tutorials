@@ -249,6 +249,6 @@ if __name__ == "__main__":
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并探索不同实现方式，每篇都提供完整可运行的代码示例和逐步解释。
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/zh/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/zh/net/ocr-settings/set-threshold-value/)
+- [Convert Image to Text – Perform OCR on Image from URL](/ocr/zh/net/ocr-optimization/perform-ocr-on-image-from-url/)

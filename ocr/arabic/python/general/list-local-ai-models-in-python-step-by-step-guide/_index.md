@@ -246,6 +246,6 @@ Model directory: /home/user/.ai/models
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [قائمة نماذج التعلم الآلي باستخدام بايثون – دليل سريع](/ocr/english/python/general/list-machine-learning-models-with-python-quick-guide/)
+- [قائمة نماذج التعلم الآلي باستخدام بايثون – دليل سريع](/ocr/ar/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Gépi tanulási modellek listázása Pythonban – Gyors útmutató](/ocr/hungarian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Lista de modelos de aprendizaje automático con Python – Guía rápida](/ocr/spanish/python/general/list-machine-learning-models-with-python-quick-guide/)

@@ -198,6 +198,6 @@ Ukázali jsme vám, jak **definovat oblast zájmu v OCR**, **načíst obrázek p
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětlením, aby vám pomohl ovládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak extrahovat text z obrázku přípravou obdélníků v OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Extrahovat text z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
+- [Jak extrahovat text z obrázku přípravou obdélníků v OCR](/ocr/cs/net/ocr-optimization/prepare-rectangles/)
+- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/cs/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extrahovat text z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/cs/net/ocr-optimization/)

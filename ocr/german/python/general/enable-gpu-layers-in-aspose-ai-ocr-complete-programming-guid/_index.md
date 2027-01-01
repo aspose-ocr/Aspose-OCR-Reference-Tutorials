@@ -233,5 +233,5 @@ Haben Sie Fragen oder stoßen Sie auf ein Problem? Hinterlassen Sie unten einen 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [OCR‑Genauigkeit mit Rechtschreibprüfung in Bildern verbessern](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
-- [OCR‑Genauigkeit – Erkennungs‑Bereich‑Modus](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
+- [OCR‑Genauigkeit mit Rechtschreibprüfung in Bildern verbessern](/ocr/de/net/ocr-optimization/result-correction-with-spell-checking/)
+- [OCR‑Genauigkeit – Erkennungs‑Bereich‑Modus](/ocr/de/net/text-recognition/ocr-detect-areas-mode/)

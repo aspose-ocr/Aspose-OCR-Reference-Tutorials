@@ -59,7 +59,7 @@ Before we dive in, make sure you have:
 
 That’s all. No extra native libraries, no Docker containers—just pure managed code.
 
-![Diagram showing how to deskew image, denoise, boost contrast, then OCR](/images/ocr-pipeline.png "How to deskew image workflow – preprocessing steps before OCR")
+
 
 *Image alt text: “How to deskew image workflow illustrating preprocessing steps for OCR.”*
 
@@ -222,6 +222,6 @@ Happy coding, and may your OCR results be crystal‑clear!
 
 ## Related Tutorials
 
-- [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/net/ocr-optimization/prepare-rectangles/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/net/ocr-settings/set-threshold-value/)

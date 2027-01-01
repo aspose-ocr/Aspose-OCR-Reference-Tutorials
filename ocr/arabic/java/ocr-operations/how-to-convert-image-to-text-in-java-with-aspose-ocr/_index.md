@@ -238,6 +238,6 @@ public class SimpleOcrExample {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية قراءة النص من صورة في Java باستخدام Aspose OCR – دليل كامل](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
-- [صورة إلى نص Java: تحويل الصورة إلى نص باستخدام Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [كيفية التعرف على نص الصورة باستخدام اللغة مع Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [كيفية قراءة النص من صورة في Java باستخدام Aspose OCR – دليل كامل](/ocr/ar/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
+- [صورة إلى نص Java: تحويل الصورة إلى نص باستخدام Aspose.OCR](/ocr/ar/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [كيفية التعرف على نص الصورة باستخدام اللغة مع Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-language-selection/)

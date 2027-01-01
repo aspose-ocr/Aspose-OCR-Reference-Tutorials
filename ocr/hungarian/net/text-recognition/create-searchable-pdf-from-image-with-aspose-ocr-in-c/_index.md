@@ -166,7 +166,7 @@ namespace SearchablePdfDemo
 
 Mentse, építse, és futtassa (`dotnet run`). Ha minden helyesen van beállítva, látni fogja a ✅ üzenetet és egy vadonatúj kereshető PDF-et a `YOUR_DIRECTORY` könyvtárban.
 
-![Kereshető PDF létrehozása példa](/images/searchable-pdf.png "Kereshető PDF létrehozása képből az Aspose OCR használatával")
+
 
 ## Gyakran Ismételt Kérdések
 

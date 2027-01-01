@@ -130,7 +130,7 @@ Hello World
 
 Chương trình thực hiện chính xác những gì đoạn mã bốn bước gốc mô tả, nhưng nó bổ sung xử lý lỗi, tính linh hoạt dòng lệnh, và các chú thích rõ ràng giải thích mỗi giai đoạn của quy trình **convert image to text**.
 
-![Đường ống OCR nhận dạng PNG chứa văn bản](/images/ocr-pipeline.png "Đường ống OCR nhận dạng các tệp PNG chứa văn bản")
+
 
 *Alt text:* *Sơ đồ một đường ống OCR Java nhận dạng các tệp PNG chứa văn bản.*
 
@@ -203,6 +203,6 @@ Trong hướng dẫn này, bạn đã học cách **recognize text PNG** ảnh b
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, hoạt động với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tìm hiểu cách nhận dạng văn bản từ ảnh PNG bằng Aspose OCR trong Java – Trích xuất văn bản hiệu quả](/ocr/english/java/ocr-operations/how-to-recognize-text-from-png-images-using-aspose-ocr-in-ja/)
-- [OCR Hình ảnh hàng loạt trong Java – Trích xuất Văn bản từ các tệp PNG nhanh chóng](/ocr/english/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-- [Trích xuất văn bản từ hình ảnh – chuyển PNG sang văn bản trong Java](/ocr/english/java/ocr-basics/extract-text-from-image-convert-png-to-text-in-java/)
+- [Tìm hiểu cách nhận dạng văn bản từ ảnh PNG bằng Aspose OCR trong Java – Trích xuất văn bản hiệu quả](/ocr/vi/java/ocr-operations/how-to-recognize-text-from-png-images-using-aspose-ocr-in-ja/)
+- [OCR Hình ảnh hàng loạt trong Java – Trích xuất Văn bản từ các tệp PNG nhanh chóng](/ocr/vi/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
+- [Trích xuất văn bản từ hình ảnh – chuyển PNG sang văn bản trong Java](/ocr/vi/java/ocr-basics/extract-text-from-image-convert-png-to-text-in-java/)

@@ -195,6 +195,6 @@ with open("extracted.txt", "w", encoding="utf-8") as f:
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Tekst uit afbeelding halen met Aspose OCR – Stapsgewijze gids](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Afbeelding naar tekst converteren – OCR uitvoeren op afbeelding van URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Tekst uit afbeelding halen – OCR‑optimalisatie met Aspose OCR voor .NET](/ocr/english/net/ocr-optimization/)
+- [Tekst uit afbeelding halen met Aspose OCR – Stapsgewijze gids](/ocr/nl/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Afbeelding naar tekst converteren – OCR uitvoeren op afbeelding van URL](/ocr/nl/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Tekst uit afbeelding halen – OCR‑optimalisatie met Aspose OCR voor .NET](/ocr/nl/net/ocr-optimization/)

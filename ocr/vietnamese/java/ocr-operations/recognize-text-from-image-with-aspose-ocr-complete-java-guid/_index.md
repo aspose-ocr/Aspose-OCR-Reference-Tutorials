@@ -279,6 +279,6 @@ Chúc lập trình vui vẻ, và để văn bản trong hình ảnh của bạn 
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách OCR Văn bản Hình ảnh với Ngôn ngữ Sử dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Trích xuất Văn bản từ Hình ảnh Java với Aspose.OCR Chế độ Phát hiện Vùng](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [nhận dạng văn bản hình ảnh với Aspose OCR – Hướng dẫn Java OCR đầy đủ](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Cách OCR Văn bản Hình ảnh với Ngôn ngữ Sử dụng Aspose.OCR](/ocr/vi/java/ocr-operations/perform-ocr-language-selection/)
+- [Trích xuất Văn bản từ Hình ảnh Java với Aspose.OCR Chế độ Phát hiện Vùng](/ocr/vi/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [nhận dạng văn bản hình ảnh với Aspose OCR – Hướng dẫn Java OCR đầy đủ](/ocr/vi/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

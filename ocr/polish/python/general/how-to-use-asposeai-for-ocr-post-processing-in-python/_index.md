@@ -205,6 +205,6 @@ Miłego kodowania!
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu oraz szczegółowe wyjaśnienia krok po kroku, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [how to run OCR with Aspose AI – Step‑by‑Step Guide](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
-- [How to Correct OCR Results with Aspose OCR and Hugging Face – Step‑by‑Step](/ocr/english/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
-- [How to Free OCR Resources in Python – Step‑by‑Step Guide](/ocr/english/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/)
+- [how to run OCR with Aspose AI – Step‑by‑Step Guide](/ocr/pl/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
+- [How to Correct OCR Results with Aspose OCR and Hugging Face – Step‑by‑Step](/ocr/pl/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
+- [How to Free OCR Resources in Python – Step‑by‑Step Guide](/ocr/pl/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/)

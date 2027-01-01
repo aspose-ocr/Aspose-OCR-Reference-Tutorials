@@ -243,4 +243,4 @@ Neváhejte experimentovat s různými technikami předzpracování obrázků, r�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětlením, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Extrahujte text z obrázku – Optimalizace OCR s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
+- [Extrahujte text z obrázku – Optimalizace OCR s Aspose.OCR pro .NET](/ocr/cs/net/ocr-optimization/)

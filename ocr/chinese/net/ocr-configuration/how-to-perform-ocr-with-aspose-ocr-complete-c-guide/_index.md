@@ -57,7 +57,7 @@ url: /zh/net/ocr-configuration/how-to-perform-ocr-with-aspose-ocr-complete-c-gui
 
 ---
 
-![展示如何使用 Aspose.OCR 在 C# 中执行 OCR 的流程图](ocr-flow.png "如何执行 OCR")
+
 
 ## 您将学习到
 
@@ -235,6 +235,6 @@ OCR complete! JSON saved to C:\Invoices\invoice.json
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在已有技巧的基础上进一步深入。每个资源都提供完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在自己的项目中探索替代实现方案。
 
-- [如何在图像识别中使用 Aspose OCR 获取 JSON 结果](/ocr/english/net/text-recognition/get-result-as-json/)
-- [使用 Aspose.OCR 提取图像文本（C#）并选择语言](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [如何使用 Aspose.OCR for .NET 提取图像文本](/ocr/english/net/text-recognition/get-recognition-result/)
+- [如何在图像识别中使用 Aspose OCR 获取 JSON 结果](/ocr/zh/net/text-recognition/get-result-as-json/)
+- [使用 Aspose.OCR 提取图像文本（C#）并选择语言](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [如何使用 Aspose.OCR for .NET 提取图像文本](/ocr/zh/net/text-recognition/get-recognition-result/)

@@ -185,4 +185,4 @@ Wir haben gerade gezeigt, wie man **extract text from image** mit Aspose OCR d
 
 Probieren Sie es mit Ihren eigenen Screenshots aus, tauschen Sie das Sprachpaket gegen Arabisch oder Chinesisch aus und sehen Sie, wie das gleiche Muster weltweit funktioniert. Viel Spaß beim Programmieren, und mögen Ihre OCR‑Ergebnisse stets kristallklar sein!
 
-![Extract text from image example](extract-text-from-image.png "Extract text from image example")
+

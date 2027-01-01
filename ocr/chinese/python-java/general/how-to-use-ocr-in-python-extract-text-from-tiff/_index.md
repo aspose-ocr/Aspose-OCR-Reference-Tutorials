@@ -197,7 +197,7 @@ for page, result in zip(tiff_image.pages, page_results):
     page.show()   # Opens the annotated page
 ```
 
-![如何在 Python 中使用 OCR – 在 TIFF 页面上可视化叠加识别文本](ocr_overlay_example.png)
+
 
 *Alt text:* 如何在 Python 中使用 OCR – 在 TIFF 页面上可视化叠加识别文本。
 
@@ -235,6 +235,6 @@ for page, result in zip(tiff_image.pages, page_results):
 
 以下教程涵盖了与本指南技术紧密相关的主题，每篇资源都提供完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在自己的项目中探索替代实现方式。
 
-- [使用 Aspose OCR 从图像中提取文本 – 步骤指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [使用 Aspose.OCR for Java 提取 TIFF 文本](/ocr/english/java/ocr-operations/recognize-tiff/)
-- [使用 Aspose OCR 从流中执行图像文本提取](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [使用 Aspose OCR 从图像中提取文本 – 步骤指南](/ocr/zh/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [使用 Aspose.OCR for Java 提取 TIFF 文本](/ocr/zh/java/ocr-operations/recognize-tiff/)
+- [使用 Aspose OCR 从流中执行图像文本提取](/ocr/zh/net/image-and-drawing-recognition/recognize-image-from-stream/)

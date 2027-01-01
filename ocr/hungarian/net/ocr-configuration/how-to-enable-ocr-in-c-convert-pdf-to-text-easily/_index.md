@@ -79,7 +79,7 @@ public class OcrDemo
 > **Pro tipp:** Ha tudod, hogy a dokumentumaid csak egy nyelvet tartalmaznak, korlátozd a jelzőt arra a nyelvre. Ez akár 30 %-kal is felgyorsíthatja a feldolgozást.
 
 ### Image – Visual Overview of Enabling OCR  
-![Screenshot of OCR engine configuration showing how to enable OCR in C#](/images/enable-ocr-csharp.png)
+
 
 *Alt text: Diagram, amely bemutatja, hogyan engedélyezzük az OCR-t C#-ban az Aspose.OCR használatával.*
 

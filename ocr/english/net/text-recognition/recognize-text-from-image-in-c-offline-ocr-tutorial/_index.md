@@ -111,7 +111,7 @@ This is an offline test.
 
 If the output is empty, double‑check the `ResourcesPath` and make sure the language module (e.g., `English`) is present.
 
-![recognize text from image using Aspose OCR](/images/offline_ocr_demo.png "recognize text from image")
+
 
 *The screenshot above shows the console output after extracting text from png.*
 

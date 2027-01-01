@@ -270,6 +270,6 @@ A: Ναι, η μηχανή υλοποιεί το `IDisposable`. Σε μια πρ
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να κάνετε OCR κειμένου εικόνας με γλώσσα χρησιμοποιώντας Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Πώς να εξάγετε κείμενο από εικόνα από URL χρησιμοποιώντας Aspose.OCR για Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [Πώς να εκτελέσετε εξαγωγή κειμένου εικόνας από ροή χρησιμοποιώντας Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Πώς να κάνετε OCR κειμένου εικόνας με γλώσσα χρησιμοποιώντας Aspose.OCR](/ocr/el/java/ocr-operations/perform-ocr-language-selection/)
+- [Πώς να εξάγετε κείμενο από εικόνα από URL χρησιμοποιώντας Aspose.OCR για Java](/ocr/el/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Πώς να εκτελέσετε εξαγωγή κειμένου εικόνας από ροή χρησιμοποιώντας Aspose OCR](/ocr/el/net/image-and-drawing-recognition/recognize-image-from-stream/)

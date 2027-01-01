@@ -281,6 +281,6 @@ Bu çıktıyı `jq` ya da herhangi bir JSON ayrıştırıcıya yönlendirerek ya
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [PDF Metin Tanıma – Aspose.OCR for Java ile OCR İşlemleri](/ocr/english/java/ocr-operations/)
-- [Birden çok dil için Aspose OCR ile metin görüntüsü tanıma](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Görüntüden Metin Çıkarma – Aspose.OCR for .NET ile OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
+- [PDF Metin Tanıma – Aspose.OCR for Java ile OCR İşlemleri](/ocr/tr/java/ocr-operations/)
+- [Birden çok dil için Aspose OCR ile metin görüntüsü tanıma](/ocr/tr/net/ocr-settings/working-with-different-languages/)
+- [Görüntüden Metin Çıkarma – Aspose.OCR for .NET ile OCR Optimizasyonu](/ocr/tr/net/ocr-optimization/)

@@ -229,7 +229,7 @@ Skript je připraven vložit do jakéhokoli pipeline, ať už zpracováváte ú�
 
 Máte otázky? Neváhejte zanechat komentář níže a šťastné programování!
 
-![Diagram pracovního postupu python batch ocr tutorial zpracovávajícího více PNG souborů paralelně](/images/python-batch-ocr-workflow.png){.center width=600 alt="pracovní postup python batch ocr tutorial"}
+
 
 ---
 
@@ -237,6 +237,6 @@ Máte otázky? Neváhejte zanechat komentář níže a šťastné programování
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Aspose OCR Tutorial – Optické rozpoznávání znaků](/ocr/english/)
-- [Jak dávkově OCR obrázky s List v Aspose.OCR pro .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose OCR Tutorial – Optické rozpoznávání znaků](/ocr/cs/)
+- [Jak dávkově OCR obrázky s List v Aspose.OCR pro .NET](/ocr/cs/net/ocr-configuration/ocr-operation-with-list/)
+- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/cs/net/ocr-configuration/ocr-operation-with-language-selection/)

@@ -236,6 +236,6 @@ Siap untuk tantangan berikutnya? Coba rangkaikan alur kerja ini dengan pemroses 
 
 ---
 
-![Create Excel from Image example](image.png "Create Excel from image - Aspose OCR output")
+
 
 *Keterangan gambar: File Excel yang dihasilkan mencerminkan tabel asli yang diambil dalam PNG.*

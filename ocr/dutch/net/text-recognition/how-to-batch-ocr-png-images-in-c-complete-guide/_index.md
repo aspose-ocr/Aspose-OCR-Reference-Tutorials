@@ -109,7 +109,7 @@ class Program
 
 > **Verwachte output:** Voor elke `image01.png` vind je een `image01.txt` met de herkende tekens. De console zal elk bestand vermelden zodra het is weggeschreven.
 
-![Diagram batch OCR](how-to-batch-ocr-diagram.png "Diagram dat laat zien hoe je PNG-afbeeldingen batch-OCR't met C#")
+
 
 ---
 

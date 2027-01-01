@@ -212,6 +212,6 @@ Co dalej? Spróbuj przełączyć domyślny tryb silnika na ustawienie wysokiej d
 
 ---
 
-![przykład wyodrębniania pdf](images/ocr_flowchart.png){alt="diagram przepływu jak wyodrębnić pdf"}
+
 
 ---

@@ -116,7 +116,7 @@ Meeting notes:
 - Review budget next week
 ```
 
-![如何 OCR 手寫文字範例輸出](handwriting_ocr_result.png)
+
 
 *圖片說明：如何 OCR 手寫文字範例輸出，顯示手寫筆記的辨識文字。*
 
@@ -215,6 +215,6 @@ if __name__ == "__main__":
 
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [提取圖像文字 – Aspose.OCR for Java OCR 基礎](/ocr/english/java/ocr-basics/)
-- [如何使用 Aspose.OCR 以語言 OCR 圖像文字](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [如何透過準備矩形於 OCR 中從圖像提取文字](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [提取圖像文字 – Aspose.OCR for Java OCR 基礎](/ocr/zh-hant/java/ocr-basics/)
+- [如何使用 Aspose.OCR 以語言 OCR 圖像文字](/ocr/zh-hant/java/ocr-operations/perform-ocr-language-selection/)
+- [如何透過準備矩形於 OCR 中從圖像提取文字](/ocr/zh-hant/net/ocr-optimization/prepare-rectangles/)

@@ -259,6 +259,6 @@ A: 이미지를 전처리하십시오: DPI를 300 이상으로 높이고, 대비
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하여 밀접하게 연관된 주제를 다룹니다. 각 리소스에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Aspose.OCR BufferedImage를 사용한 Java 이미지 텍스트 변환](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [Aspose.OCR Detect Areas 모드로 Java 이미지에서 텍스트 추출](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/ko/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose.OCR BufferedImage를 사용한 Java 이미지 텍스트 변환](/ocr/ko/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Aspose.OCR Detect Areas 모드로 Java 이미지에서 텍스트 추출](/ocr/ko/java/ocr-operations/perform-ocr-detect-areas-mode/)

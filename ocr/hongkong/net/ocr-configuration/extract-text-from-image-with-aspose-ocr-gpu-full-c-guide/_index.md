@@ -39,7 +39,7 @@ url: /zh-hant/net/ocr-configuration/extract-text-from-image-with-aspose-ocr-gpu-
 
 ---
 
-![說明使用 Aspose OCR GPU 引擎從影像擷取文字流程的圖示](extract-text-from-image-aspose-ocr-gpu.png "使用 Aspose OCR GPU 擷取影像文字")
+
 
 ## 步驟 1：為 GPU 處理初始化 Aspose OCR 引擎
 

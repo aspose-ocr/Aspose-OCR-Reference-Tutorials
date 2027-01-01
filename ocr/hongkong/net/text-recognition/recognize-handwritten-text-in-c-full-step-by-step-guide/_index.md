@@ -226,12 +226,12 @@ class Program
 
 ---
 
-![recognize handwritten text example](/images/recognize-handwritten-text.png "Screenshot showing OCR engine recognizing handwritten text")
+
 
 ## 接下來該學什麼？
 
 以下教學與本指南的技巧緊密相關，能幫助你進一步掌握 API 功能，並在自己的專案中探索其他實作方式。每篇資源皆附完整可執行的程式碼範例與逐步說明。
 
-- [從影像擷取文字 – 使用 Aspose.OCR 辨識行](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-- [使用 Aspose.OCR 依語言選擇擷取影像文字](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [透過設定矩形區域擷取影像文字](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [從影像擷取文字 – 使用 Aspose.OCR 辨識行](/ocr/zh-hant/net/image-and-drawing-recognition/recognize-line/)
+- [使用 Aspose.OCR 依語言選擇擷取影像文字](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [透過設定矩形區域擷取影像文字](/ocr/zh-hant/net/ocr-optimization/prepare-rectangles/)

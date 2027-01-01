@@ -116,7 +116,7 @@ var ocrEngine = new OcrEngine
 > **Why this matters** – CPU संस्करण प्रत्येक पिक्सेल को क्रमिक रूप से प्रोसेस करता है, जो उच्च‑रिज़ॉल्यूशन इमेज के लिए बाधा बन सकता है। GPU संस्करण समानांतर में हजारों थ्रेड्स चलाता है, जिससे प्रति पृष्ठ समय में नाटकीय कमी आती है।
 
 ### दृश्य अवलोकन  
-![जब “how to enable gpu” सेट किया जाता है तो OCR इंजन कैसे कार्य GPU को सौंपता है इसका आरेख](/images/enable-gpu-diagram.png){: .center .responsive alt="how to enable gpu"}
+
 
 [जब “how to enable gpu” सेट किया जाता है तो OCR इंजन कैसे कार्य GPU को सौंपता है का आरेख](/images/enable-gpu-diagram.png)
 

@@ -185,6 +185,6 @@ Als je een probleem tegenkomt, bekijk dan opnieuw de “Veelvoorkomende valkuile
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe OCR te gebruiken - Geavanceerde technieken met Aspose.OCR voor Java](/ocr/english/java/advanced-ocr-techniques/)
-- [Hoe tekst uit een afbeelding van een URL te extraheren met Aspose.OCR voor Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [Hoe OCR‑afbeeldingstekst met taal te gebruiken met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Hoe OCR te gebruiken - Geavanceerde technieken met Aspose.OCR voor Java](/ocr/nl/java/advanced-ocr-techniques/)
+- [Hoe tekst uit een afbeelding van een URL te extraheren met Aspose.OCR voor Java](/ocr/nl/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Hoe OCR‑afbeeldingstekst met taal te gebruiken met Aspose.OCR](/ocr/nl/java/ocr-operations/perform-ocr-language-selection/)

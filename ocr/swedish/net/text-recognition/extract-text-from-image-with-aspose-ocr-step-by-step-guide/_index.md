@@ -158,7 +158,7 @@ Om bilden är helt tom kommer `ocrResult.Text` att vara en tom sträng—inget a
 
 ## Visuell översikt
 
-![Flödesdiagram för att extrahera text från bild](ocr_flow.png "Extrahera text från bild")
+
 
 Diagrammet ovan illustrerar pipeline: **skapa OCR‑motor → tillämpa medianfilter → läsa in bild för OCR → köra OCR‑igenkänning → hämta text**. Det är en snabb referens som du kan fästa på ditt skrivbord.
 

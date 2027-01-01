@@ -200,5 +200,5 @@ if __name__ == "__main__":
 
 다음 튜토리얼들은 이 가이드에서 소개한 기술을 기반으로 하며, 관련 주제를 깊이 있게 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 도와줍니다.
 
-- [폴더에서 OCR 작업으로 이미지에서 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Aspose.OCR으로 이미지에서 텍스트 추출 – 허용 문자 지정](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
+- [폴더에서 OCR 작업으로 이미지에서 텍스트 추출](/ocr/ko/net/ocr-configuration/ocr-operation-with-folder/)
+- [Aspose.OCR으로 이미지에서 텍스트 추출 – 허용 문자 지정](/ocr/ko/java/advanced-ocr-techniques/specify-allowed-characters/)

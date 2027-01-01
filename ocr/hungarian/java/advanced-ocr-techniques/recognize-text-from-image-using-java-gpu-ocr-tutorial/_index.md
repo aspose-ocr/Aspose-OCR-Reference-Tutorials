@@ -264,6 +264,6 @@ V: Az Aspose OCR >95 % pontosságot jelent tiszta, 300 DPI-s beolvasásokná
 
 ## Mit érdemes legközelebb megtanulni?
 
-- [Képek szövegének kinyerése – OCR alapok Aspose.OCR for Java-val](/ocr/english/java/ocr-basics/)
-- [Képek szövegének kinyerése Java-val Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Hogyan OCR-ozzunk képszöveget nyelvvel az Aspose.OCR segítségével](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Képek szövegének kinyerése – OCR alapok Aspose.OCR for Java-val](/ocr/hu/java/ocr-basics/)
+- [Képek szövegének kinyerése Java-val Aspose.OCR Detect Areas Mode](/ocr/hu/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Hogyan OCR-ozzunk képszöveget nyelvvel az Aspose.OCR segítségével](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)

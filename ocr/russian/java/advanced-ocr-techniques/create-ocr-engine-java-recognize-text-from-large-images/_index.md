@@ -79,7 +79,7 @@ Aspose.OCR поддерживает **более 50 форматов изобр�
 
 > **Pro tip:** Поместите TIFF‑файл в ту же директорию, что и ваш исходный код, или укажите абсолютный путь; движок будет обрабатывать тайлинг внутренне, поэтому вам не нужно разбивать изображение вручную.
 
-![Создание OCR Engine Java workflow](ocr-workflow.png){alt="Создание OCR Engine Java workflow diagram"}  
+  
 [Создание OCR Engine Java workflow](ocr-workflow.png)
 
 ## Как извлечь текст из TIFF на Java?

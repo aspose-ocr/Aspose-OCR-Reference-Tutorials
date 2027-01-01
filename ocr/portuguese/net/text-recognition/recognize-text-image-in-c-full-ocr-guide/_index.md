@@ -228,6 +228,6 @@ Bom código, e que seus escaneamentos estejam sempre nítidos!
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Extrair texto de imagem C# com seleção de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Converter imagem em texto – Executar OCR em imagem a partir de URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Como extrair texto de imagem preparando retângulos no OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Extrair texto de imagem C# com seleção de idioma usando Aspose.OCR](/ocr/pt/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Converter imagem em texto – Executar OCR em imagem a partir de URL](/ocr/pt/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Como extrair texto de imagem preparando retângulos no OCR](/ocr/pt/net/ocr-optimization/prepare-rectangles/)

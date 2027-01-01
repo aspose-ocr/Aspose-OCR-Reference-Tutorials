@@ -302,6 +302,6 @@ Feliz codificação, e que suas aplicações leiam o mundo corretamente!
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/pt/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/pt/java/ocr-basics/)
+- [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/pt/java/advanced-ocr-techniques/)

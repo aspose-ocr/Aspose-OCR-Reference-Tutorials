@@ -37,7 +37,7 @@ We’ll use the Aspose.OCR library because it gives per‑symbol confidence out 
 
 That’s it. If you’ve got those pieces, you’re good to go.
 
-![How to perform OCR example](ocr-example.png "How to perform OCR in C#")
+
 
 *Image alt text: how to perform OCR illustration showing a C# console app processing a PNG.*
 

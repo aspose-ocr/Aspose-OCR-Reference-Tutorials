@@ -203,7 +203,7 @@ Bu uzantıların her biri, az önce ele aldığımız aynı temel modele dayanı
 
 Aşağıda, çevrimdışı OCR boru hattını özetleyen basit bir akış diyagramı bulunmaktadır.  
 
-![Görüntüden metin çıkarma akış diyagramı: indirme → yapılandırma → görüntüyü yükleme → tanıma → çıktı](/images/ocr-flow.png)
+
 
 *Image alt text:* *Görüntüden metin çıkarma – çevrimdışı OCR boru hattı illüstrasyonu.*
 

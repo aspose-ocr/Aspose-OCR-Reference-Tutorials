@@ -176,4 +176,4 @@ Aspose.OCR는 다양한 필터를 제공합니다: `GammaCorrectionFilter`, `Col
 
 코딩 즐겁게 하시고, OCR이 언제나 선명하기를 바랍니다!
 
-![preprocess image OCR 예시](/images/ocr-preprocess-example.png "OCR 전처리 단계 일러스트")
+

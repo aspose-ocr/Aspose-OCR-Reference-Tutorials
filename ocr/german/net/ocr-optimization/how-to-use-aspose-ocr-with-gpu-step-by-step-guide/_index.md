@@ -30,7 +30,7 @@ Haben Sie jemals einen Stapel gescannter Rechnungen im Handumdrehen verarbeiten 
 
 Betrachten Sie es als einen kurzen Durchlauf während der Kaffeepause – kein Schnickschnack, nur die Teile, die Sie in Visual Studio kopieren‑und‑einfügen können, um die Magie zu sehen. Am Ende haben Sie eine eigenständige C#‑Konsolenanwendung, die auf jedem modernen Windows‑Rechner mit einer NVIDIA‑ oder AMD‑GPU läuft.
 
-![how to use aspose OCR with GPU](/images/aspose-gpu-example.png)
+
 
 ## Was Sie benötigen
 

@@ -174,4 +174,4 @@ Pokud vás zajímá další logický krok, zkuste nahradit výstup ePub PDF (`Oc
 
 Máte otázky ohledně konkrétního formátu obrázku, nebo chcete vidět příklad vícestránkového ePub? Zanechte komentář a rád pomohu. Šťastné programování a užívejte si převod obrázků na knihy!  
 
-![how to OCR image example](/images/ocr-image-to-epub.png)
+

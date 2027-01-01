@@ -122,7 +122,7 @@ Hello World
 
 Görüntü bulanıksa, ham metinde garip karakterler göreceksiniz; imla kontrolü yapılan satır ise genellikle daha doğal okunur.
 
-![Diagram showing the flow to recognize text from image using Aspose OCR](/images/ocr-flow.png "recognize text from image workflow")
+
 
 *Alt metnin içinde ana anahtar kelime yer alıyor; bu hem arama motorları hem de ekran okuyucular için faydalıdır.*
 

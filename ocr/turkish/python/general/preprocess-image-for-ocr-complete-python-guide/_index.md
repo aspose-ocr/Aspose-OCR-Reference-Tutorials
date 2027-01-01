@@ -182,7 +182,7 @@ JSON'un bir kesiti şöyle görünebilir:
 
 Aşağıda ön işleme hattının ön‑ve‑son anlık görüntüsü yer alıyor. Kontrastın nasıl arttığını ve gürültünün nasıl yok olduğunu fark edin.
 
-![Preprocess image for OCR – original vs cleaned](/images/ocr_preprocess_example.png){: .align-center alt="preprocess image for OCR example"}
+
 
 *Merak ediyorsanız:* `ocrutil.preprocess`'i kendi OpenCV rutininizle değiştirin ve yine aynı **preprocess image for OCR** felsefesini takip edeceksiniz—eşikleme, filtreleme, ardından besleme.
 
@@ -214,6 +214,6 @@ Kodlamaktan keyif alın, ve OCR sonuçlarınız her zaman net olsun!
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [.NET için Aspose.OCR ile OCR Optimizasyonu – Görüntüden Metin Çıkarma](/ocr/english/net/ocr-optimization/)
-- [OCR Görüntü Tanıma’da Eşik Değerini Nasıl Ayarlarsınız](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/tr/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [.NET için Aspose.OCR ile OCR Optimizasyonu – Görüntüden Metin Çıkarma](/ocr/tr/net/ocr-optimization/)
+- [OCR Görüntü Tanıma’da Eşik Değerini Nasıl Ayarlarsınız](/ocr/tr/net/ocr-settings/set-threshold-value/)

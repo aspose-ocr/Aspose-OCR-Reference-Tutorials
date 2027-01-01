@@ -45,7 +45,7 @@ url: /ru/python-java/general/how-to-run-ocr-and-preprocess-images-extract-text-f
 
 Если вы используете реальную OCR‑библиотеку, например `pytesseract`, замените `OcrEngine` на соответствующий класс — всё остальное остаётся без изменений.
 
-![](how-to-run-ocr-example.png "how to run OCR example showing a scanned form and extracted text")
+
 
 *Alt text: как запустить OCR на отсканированном документе и просмотреть извлечённый текст.*
 

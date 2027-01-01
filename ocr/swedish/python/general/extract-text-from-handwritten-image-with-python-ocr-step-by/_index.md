@@ -199,6 +199,6 @@ Prova med dina egna anteckningar, justera förbehandlingsstegen, och låt OCR‑
 
 De följande handledningarna täcker närbesläktade ämnen som bygger på teknikerna i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Extrahera text från bild med Aspose OCR – steg‑för‑steg‑guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Hur man förbereder rektanglar för OCR‑textigenkänning i Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-- [Hur man använder OCR – känna igen bild utan textområdesdetektering](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
+- [Extrahera text från bild med Aspose OCR – steg‑för‑steg‑guide](/ocr/sv/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Hur man förbereder rektanglar för OCR‑textigenkänning i Aspose.OCR](/ocr/sv/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [Hur man använder OCR – känna igen bild utan textområdesdetektering](/ocr/sv/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)

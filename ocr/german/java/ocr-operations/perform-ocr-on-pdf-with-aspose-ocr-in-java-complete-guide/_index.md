@@ -65,7 +65,7 @@ In diesem Tutorial gehen wir Schritt für Schritt ein praktisches End‑to‑End
 
 Keine zusätzlichen nativen Binaries, keine obskuren Konfigurationsdateien – nur reines Java und ein einziger Maven‑Koordinate.
 
-![OCR-Workflow-Diagram für PDF](images/ocr-workflow.png "OCR-Workflow für PDF")
+
 
 *(Bildbeschreibung: OCR-Workflow-Diagram für PDF)*
 
@@ -231,6 +231,6 @@ Viel Spaß beim Coden, und mögen Ihre PDFs stets durchsuchbar sein!
 
 ## Verwandte Tutorials
 
-- [PDF-Text erkennen – OCR-Operationen mit Aspose.OCR für Java](/ocr/english/java/ocr-operations/)
-- [OCR-Erkennung von PDF-Dokumenten in Aspose.OCR für Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [Wie man Text aus einem Bild von einer URL mit Aspose.OCR für Java extrahiert](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [PDF-Text erkennen – OCR-Operationen mit Aspose.OCR für Java](/ocr/de/java/ocr-operations/)
+- [OCR-Erkennung von PDF-Dokumenten in Aspose.OCR für Java](/ocr/de/java/ocr-operations/recognize-pdf/)
+- [Wie man Text aus einem Bild von einer URL mit Aspose.OCR für Java extrahiert](/ocr/de/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

@@ -204,7 +204,7 @@ DOCX file created.
 
 नीचे डेटा फ्लो का एक सरल डायग्राम है। एक्सेसिबिलिटी और SEO के लिए alt टेक्स्ट जानबूझकर मुख्य कीवर्ड शामिल करता है।
 
-![Diagram showing image input → Aspose OCR engine → DOCX output (create docx from image)](ocr-flow.png "OCR flow – create docx from image")
+
 
 ---
 

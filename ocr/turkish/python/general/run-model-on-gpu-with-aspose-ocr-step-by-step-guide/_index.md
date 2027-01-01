@@ -129,7 +129,7 @@ print(result.text)
 
 ## Görsel Özet
 
-![GPU’da model çalıştırma diyagramı](run-model-on-gpu.png "Model indirme, GPU katman tahsisi ve çıkarım akışını gösteren diyagram")
+
 
 *Alt metin:* *GPU’da model çalıştırma diyagramı, bir Hugging Face deposunun indirilmesini, GPU katmanlarının ayarlanmasını ve Aspose OCR aracılığıyla Qwen2.5 modelinin yürütülmesini gösterir.*
 

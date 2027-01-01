@@ -38,7 +38,7 @@ Imagine que você está construindo um aplicativo de controle de despesas e prec
 
 Nenhuma configuração adicional é necessária; a biblioteca já inclui todos os modelos OCR necessários.
 
-![Imagem de recibo para processamento OCR – como executar OCR](receipt.png)
+
 
 > *Texto alternativo: Imagem de recibo para processamento OCR – como executar OCR*
 

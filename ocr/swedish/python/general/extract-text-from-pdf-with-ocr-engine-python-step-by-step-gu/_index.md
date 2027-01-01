@@ -40,7 +40,7 @@ I slutet av den här handledningen har du ett skript som på ett tillförlitligt
 
 ---
 
-![Diagram som visar OCR‑motorn som bearbetar en PDF och genererar strukturerad text.](images/ocr_flow.png "extrahera text från pdf-diagram")
+
 
 *Bildtext: diagram som visar OCR‑bearbetningssteg för att extrahera text från PDF.*
 

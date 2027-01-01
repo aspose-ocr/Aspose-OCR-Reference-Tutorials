@@ -212,4 +212,4 @@ Jste připraveni na další výzvu? Zkuste předat multi‑page PDF do stejné p
 
 Máte otázky nebo podivný okrajový případ? Zanechte komentář a pojďme to společně vyřešit. Šťastné kódování!  
 
-![příklad jak narovnat obrázek](deskew-example.png "příklad jak narovnat obrázek")
+

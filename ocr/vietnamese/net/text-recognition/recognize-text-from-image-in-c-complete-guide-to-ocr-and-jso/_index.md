@@ -281,4 +281,4 @@ Bước tiếp theo? Hãy thử đưa JSON vào giao diện front‑end để v�
 
 Có thêm câu hỏi về OCR, Aspose, hoặc xử lý JSON? Hãy để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ! 
 
-![Ví dụ hình ảnh biên lai cho nhận dạng văn bản từ hình ảnh](receipt.jpg "Ví dụ hình ảnh biên lai")
+

@@ -98,7 +98,7 @@ ocrEngine.Filters.Add(new ContrastBoostFilter { Level = 1.5 });
 Jika Anda menyisipkan gambar, pastikan teks alt berisi kata kunci utama:
 
 ```markdown
-![c# ocr tutorial preprocessing example](/images/ocr-preprocess.png)
+
 ```
 
 ## Langkah 4: Mengenali Teks dari Gambar – momen kebenaran

@@ -107,7 +107,7 @@ Aspose упрощает этот шаг: `recognizeToPdf` запускает д�
 
 Запустите программу, затем откройте `french_invoice_searchable.pdf`. Попробуйте поискать слово, которое точно есть в счёте (например, “Total”). Если подсветка попадает в нужное место, вы успешно **create searchable pdf**.  
 
-![Пример создания поискового PDF](example.png)<!-- alt text includes primary keyword -->
+<!-- alt text includes primary keyword -->
 
 ### Ожидаемый вывод
 

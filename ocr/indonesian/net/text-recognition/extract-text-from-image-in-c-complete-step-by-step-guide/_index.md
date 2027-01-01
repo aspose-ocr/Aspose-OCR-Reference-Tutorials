@@ -128,7 +128,7 @@ Jika `receipt_ru.jpg` berisi baris seperti `Сумма: 123,45 ₽`, Anda akan m
 
 Itulah seluruh alur—**mengekstrak teks dari gambar**, **mengonversi gambar ke teks**, **membaca gambar struk**, **mengenali teks berbahasa Rusia**, dan **mengenali teks dari file**—semua dibungkus dalam satu aplikasi console yang rapi.
 
-![contoh mengekstrak teks dari gambar](/images/ocr-receipt-example.png "Contoh mengekstrak teks dari gambar menggunakan Aspose OCR")
+
 
 ---
 

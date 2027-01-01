@@ -199,7 +199,7 @@ Mindez a korábban bemutatott alaplépésekre épül: motor inicializálása, ny
 
 ## Vizuális összefoglaló
 
-![how to use OCR example](/images/ocr-example.png "how to use OCR in C# with Aspose OCR")
+
 
 *Az ábra a képfeltöltéstől a felismert szöveg megkapásáig tartó folyamatot szemlélteti.*
 

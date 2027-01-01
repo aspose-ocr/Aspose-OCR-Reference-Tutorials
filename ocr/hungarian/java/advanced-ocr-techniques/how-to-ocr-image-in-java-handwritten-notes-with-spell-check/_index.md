@@ -298,7 +298,7 @@ Készen állsz a következő kihívásra? Kísérletezz többoldalas PDF‑ekkel
 
 Van kérdésed egy konkrét szélhelyzettel kapcsolatban, vagy szeretnéd megosztani, hogyan integráltad ezt egy mobilalkalmazásba? Hagyj megjegyzést alább — jó kódolást!
 
-![hogyan OCR-eljünk képet példa](/images/ocr-handwritten-example.png "hogyan OCR-eljünk képet kézírásos jegyzetekről")
+
 
 **Utoljára frissítve:** 2026-09-28  
 **Tesztelve:** Aspose OCR for Java 24.11  

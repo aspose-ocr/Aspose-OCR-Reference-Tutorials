@@ -286,6 +286,6 @@ Des questions ou des ajustements à partager ? Laissez un commentaire ci‑des
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/fr/java/ocr-operations/)
+- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/fr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/fr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

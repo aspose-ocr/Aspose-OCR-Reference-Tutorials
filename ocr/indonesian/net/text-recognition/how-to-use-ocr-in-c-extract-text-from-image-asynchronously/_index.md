@@ -199,7 +199,7 @@ Semua ekstensi ini tetap bergantung pada langkah inti yang telah kami bahas: men
 
 ## Ringkasan Visual
 
-![contoh cara menggunakan OCR](/images/ocr-example.png "cara menggunakan OCR di C# dengan Aspose OCR")
+
 
 *Diagram di atas menggambarkan alur dari memuat gambar hingga menerima teks yang dikenali.*
 

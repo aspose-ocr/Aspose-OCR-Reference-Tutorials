@@ -59,7 +59,7 @@ In deze tutorial zie je precies **hoe OCR uit te voeren** met de Aspose.OCR‑bi
 
 ---
 
-![Diagram die laat zien hoe OCR uit te voeren met Aspose.OCR in C#](ocr-flow.png "hoe OCR uit te voeren")
+
 
 ## Wat je zult leren
 
@@ -237,6 +237,6 @@ Veel plezier met coderen, en moge je tekste­xtractie voor altijd nauwkeurig zij
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Aspose OCR te gebruiken voor JSON-resultaat bij beeldherkenning](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Afbeeldingstekst extraheren C# met taalselectie met Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Hoe tekst uit afbeelding te extraheren met Aspose.OCR voor .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Hoe Aspose OCR te gebruiken voor JSON-resultaat bij beeldherkenning](/ocr/nl/net/text-recognition/get-result-as-json/)
+- [Afbeeldingstekst extraheren C# met taalselectie met Aspose.OCR](/ocr/nl/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Hoe tekst uit afbeelding te extraheren met Aspose.OCR voor .NET](/ocr/nl/net/text-recognition/get-recognition-result/)

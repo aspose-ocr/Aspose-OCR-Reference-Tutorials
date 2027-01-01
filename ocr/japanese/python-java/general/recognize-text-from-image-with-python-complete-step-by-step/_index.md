@@ -249,6 +249,6 @@ if __name__ == "__main__":
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、API の追加機能をマスターしたり、プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [画像からテキストを抽出する（Aspose OCR） – ステップバイステップガイド](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [OCR画像認識でしきい値を設定する方法](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [画像をURLから取得してOCRを実行 – 画像をテキストに変換](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [画像からテキストを抽出する（Aspose OCR） – ステップバイステップガイド](/ocr/ja/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [OCR画像認識でしきい値を設定する方法](/ocr/ja/net/ocr-settings/set-threshold-value/)
+- [画像をURLから取得してOCRを実行 – 画像をテキストに変換](/ocr/ja/net/ocr-optimization/perform-ocr-on-image-from-url/)

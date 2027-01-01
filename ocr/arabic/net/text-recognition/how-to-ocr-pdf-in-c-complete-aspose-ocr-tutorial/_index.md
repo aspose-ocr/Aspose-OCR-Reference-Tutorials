@@ -216,4 +216,4 @@ dotnet run > extracted_text.txt
 
 جرّبه على ملفات PDF الخاصة بك، عدّل قائمة الصفحات، وسترى مدى السرعة التي يمكنك بها تحويل المسحات غير القابلة للقراءة إلى نص قابل للبحث. برمجة سعيدة!
 
-![how to ocr pdf](/images/how-to-ocr-pdf.png "how to OCR PDF – Aspose OCR example")
+

@@ -228,6 +228,6 @@ Console.WriteLine(text);
 
 Следующие учебники охватывают смежные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/ru/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Convert Image to Text – Perform OCR on Image from URL](/ocr/ru/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/ru/net/ocr-optimization/prepare-rectangles/)

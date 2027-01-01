@@ -181,4 +181,4 @@ Your scanned document’s text appears here, line by line.
 
 มีคำถามเกี่ยวกับกรณีขอบ, แพ็คภาษาต่าง ๆ, หรือการปรับประสิทธิภาพ? แสดงความคิดเห็นด้านล่าง, แล้วขอให้เขียนโค้ดอย่างสนุกสนาน!
 
-![how to ocr python example](/images/ocr-python-example.png "Screenshot of how to ocr python script output")
+

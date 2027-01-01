@@ -40,7 +40,7 @@ url: /th/net/text-recognition/how-to-run-ocr-with-aspose-ocr-in-c-complete-guide
 
 ไม่ต้องตั้งค่าพิเศษเพิ่มเติม; ไลบรารีมาพร้อมโมเดล OCR ที่จำเป็นทั้งหมดแล้ว
 
-![รูปใบเสร็จสำหรับการประมวลผล OCR – วิธีรัน OCR](receipt.png)
+
 
 > *ข้อความแทนรูป: รูปใบเสร็จสำหรับการประมวลผล OCR – วิธีรัน OCR*
 

@@ -248,6 +248,6 @@ Har du frågor om att finjustera igenkänningsinställningarna eller integrera J
 
 ## Relaterade handledningar
 
-- [Hur man extraherar tabell från bild med Aspose.OCR för .NET](/ocr/english/net/text-recognition/recognize-table/)
-- [Hur man använder Aspose OCR för JSON‑resultat i bildigenkänning](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Hur man extraherar tabell från bild med Aspose.OCR för .NET](/ocr/sv/net/text-recognition/recognize-table/)
+- [Hur man använder Aspose OCR för JSON‑resultat i bildigenkänning](/ocr/sv/net/text-recognition/get-result-as-json/)
+- [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/sv/net/ocr-configuration/ocr-operation-with-language-selection/)

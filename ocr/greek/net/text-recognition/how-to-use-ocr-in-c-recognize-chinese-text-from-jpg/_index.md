@@ -282,10 +282,10 @@ namespace OcrChineseDemo
 
 ---
 
-![Στιγμιότυπο οθόνης της εξόδου της κονσόλας που δείχνει πώς να χρησιμοποιήσετε OCR σε C# για την αναγνώριση Κινέζου κειμένου από εικόνα JPG](ocr-chinese-demo.png "πώς να χρησιμοποιήσετε την έξοδο της κονσόλας OCR")
+
 
 ## Σχετικά Μαθήματα
 
-- [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [αναγνώριση κειμένου εικόνας με Aspose OCR για πολλαπλές γλώσσες](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Πώς να Εξάγετε Κείμενο από Εικόνα Προετοιμάζοντας Ορθογώνια στην OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/el/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [αναγνώριση κειμένου εικόνας με Aspose OCR για πολλαπλές γλώσσες](/ocr/el/net/ocr-settings/working-with-different-languages/)
+- [Πώς να Εξάγετε Κείμενο από Εικόνα Προετοιμάζοντας Ορθογώνια στην OCR](/ocr/el/net/ocr-optimization/prepare-rectangles/)

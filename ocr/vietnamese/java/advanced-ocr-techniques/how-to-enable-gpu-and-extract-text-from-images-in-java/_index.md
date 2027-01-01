@@ -232,6 +232,6 @@ Hãy tự do điều chỉnh mẫu, tích hợp vào dịch vụ của bạn, v�
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Read Text from an Image in Java Using Aspose OCR – Complete Guide](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
-- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [image to text java: Convert Image to Text with Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [How to Read Text from an Image in Java Using Aspose OCR – Complete Guide](/ocr/vi/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
+- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/vi/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [image to text java: Convert Image to Text with Aspose.OCR](/ocr/vi/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

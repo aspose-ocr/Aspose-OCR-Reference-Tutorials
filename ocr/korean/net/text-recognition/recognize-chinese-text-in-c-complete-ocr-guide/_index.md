@@ -41,7 +41,7 @@ url: /ko/net/text-recognition/recognize-chinese-text-in-c-complete-ocr-guide/
 
 ---
 
-![recognize Chinese text example](/images/ocr-chinese.png "Example of recognizing Chinese text from a JPG")
+
 
 *Image alt text: “Aspose.OCR을 사용하여 JPEG에서 중국어 텍스트 인식”*
 

@@ -216,6 +216,6 @@ Desde aquí, siéntete libre de experimentar con diferentes valores de `GpuEngin
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo establecer la licencia y verificar la licencia Aspose.OCR en Java](/ocr/english/java/ocr-basics/set-license/)
-- [Extraer texto de una imagen Java con el modo Detect Areas de Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Convertir imagen a texto en Java usando Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Cómo establecer la licencia y verificar la licencia Aspose.OCR en Java](/ocr/es/java/ocr-basics/set-license/)
+- [Extraer texto de una imagen Java con el modo Detect Areas de Aspose.OCR](/ocr/es/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Convertir imagen a texto en Java usando Aspose.OCR BufferedImage](/ocr/es/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

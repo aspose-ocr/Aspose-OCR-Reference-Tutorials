@@ -201,4 +201,4 @@ Next steps? Try swapping the GPU flag off to see the performance difference, exp
 
 Happy coding, and may your receipts always be readable!  
 
-![esempio di esecuzione OCR su immagine](/images/run-ocr-on-image.png "run OCR on image – Java example")
+

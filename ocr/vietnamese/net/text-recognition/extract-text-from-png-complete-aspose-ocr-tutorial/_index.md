@@ -213,4 +213,4 @@ Sẵn sàng cho bước tiếp theo? Hãy thử thay PNG bằng một biên lai 
 
 Chúc lập trình vui vẻ, và hy vọng OCR của bạn luôn “spot‑on”!
 
-![Ví dụ trích xuất văn bản từ png](/images/extract-text-from-png.png "trích xuất văn bản từ png – demo Aspose OCR")
+

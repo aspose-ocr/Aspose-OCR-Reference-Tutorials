@@ -248,4 +248,4 @@ Lycka till med kodandet, och må dina OCR‑resultat alltid vara kristallklara!
 
 --- 
 
-![exempel på hur man räta upp bild](deskew_example.png)
+

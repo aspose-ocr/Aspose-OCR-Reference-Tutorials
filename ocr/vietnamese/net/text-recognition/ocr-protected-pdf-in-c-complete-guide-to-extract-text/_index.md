@@ -71,7 +71,7 @@ Trong hướng dẫn này, chúng tôi sẽ đi qua một ví dụ C# hoàn ch�
 
 Nếu bạn đã có những yêu cầu trên, hãy bắt đầu.
 
-![ocr protected pdf workflow](ocr-protected-pdf.png "ocr protected pdf workflow")
+
 
 ## PDF được bảo vệ bằng OCR: Cài đặt Môi trường
 
@@ -277,6 +277,6 @@ Có câu hỏi hoặc gặp PDF khó xử lý? Để lại bình luận bên dư
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách OCR PDF trong .NET với Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Chuyển Hình ảnh sang PDF C# – Lưu Kết quả OCR Đa trang](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
+- [Cách OCR PDF trong .NET với Aspose.OCR](/ocr/vi/net/text-recognition/recognize-pdf/)
+- [Chuyển Hình ảnh sang PDF C# – Lưu Kết quả OCR Đa trang](/ocr/vi/net/ocr-optimization/save-multipage-result-as-document/)
 - [Cách sử dụng Aspose.OCR trong .NET để thực hiện PDF OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)

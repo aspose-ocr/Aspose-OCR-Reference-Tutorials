@@ -138,7 +138,7 @@ using (var ocrEngine = new Aspose.Ocr.OcrEngine())
 
 `result.pdf` を任意の PDF ビューアで開くと、元の画像が表示され、認識されたキリル文字テキストを選択できるようになります。元画像に含まれる単語をすばやく検索すると、PDF 内の該当箇所がハイライトされます。
 
-![OCR conversion result](/images/ocr-conversion.png){alt="Aspose OCR を使用した画像から PDF への OCR 変換を示すスクリーンショット（C#）"}
+
 
 ## 完全に実行可能なサンプル
 
@@ -224,6 +224,6 @@ namespace ImageToPdfOcrDemo
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.OCR を使用した言語選択付き画像テキスト抽出 C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [C# で OCR を実行する方法 – Aspose OCR を使用した画像からのテキスト抽出](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
-- [.NET 用 Aspose.OCR を使用した画像からテキストを抽出する方法](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Aspose.OCR を使用した言語選択付き画像テキスト抽出 C#](/ocr/ja/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [C# で OCR を実行する方法 – Aspose OCR を使用した画像からのテキスト抽出](/ocr/ja/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
+- [.NET 用 Aspose.OCR を使用した画像からテキストを抽出する方法](/ocr/ja/net/text-recognition/get-recognition-result/)

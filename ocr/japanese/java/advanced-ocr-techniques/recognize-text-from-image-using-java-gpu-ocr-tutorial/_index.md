@@ -263,6 +263,6 @@ A: Aspose OCR reports >95 % accuracy on clean, 300 DPI scans. For noisy imag
 
 ## What Should You Learn Next?
 
-- [画像からテキストを抽出 – Aspose.OCR for Java の OCR 基礎](/ocr/english/java/ocr-basics/)
-- [Java で画像テキスト抽出 – Aspose.OCR の検出領域モード](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [言語別 OCR 画像テキスト抽出 – Aspose.OCR の使用方法](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [画像からテキストを抽出 – Aspose.OCR for Java の OCR 基礎](/ocr/ja/java/ocr-basics/)
+- [Java で画像テキスト抽出 – Aspose.OCR の検出領域モード](/ocr/ja/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [言語別 OCR 画像テキスト抽出 – Aspose.OCR の使用方法](/ocr/ja/java/ocr-operations/perform-ocr-language-selection/)

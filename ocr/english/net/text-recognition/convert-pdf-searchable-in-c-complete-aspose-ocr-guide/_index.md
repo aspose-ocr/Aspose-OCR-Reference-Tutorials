@@ -48,7 +48,7 @@ Before we dive in, make sure you have the following:
 
 If any of these are missing, grab them now—otherwise the code won’t compile.
 
-![convert pdf searchable example](convert-pdf-searchable.png){: .center alt="convert pdf searchable example"}
+
 
 ## Step 1: Initialize the OCR Engine (the heart of **convert pdf searchable**)
 

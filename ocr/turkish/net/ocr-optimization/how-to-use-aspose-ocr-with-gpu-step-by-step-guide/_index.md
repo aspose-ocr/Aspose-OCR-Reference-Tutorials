@@ -30,7 +30,7 @@ Bir yığın taranmış faturayı anında işlemek isterken CPU’nun yavaşlama
 
 Bunu bir kahve molası yürüyüşü gibi düşünün—gereksiz ayrıntı yok, sadece Visual Studio’ya kopyalayıp yapıştırabileceğiniz ve sihrin gerçekleştiğini izleyebileceğiniz bölümler. Sonunda, NVIDIA veya AMD GPU’su bulunan modern bir Windows makinede çalışacak bağımsız bir C# konsol uygulamanız olacak.
 
-![GPU ile Aspose OCR kullanımı](/images/aspose-gpu-example.png)
+
 
 ## Gereksinimler
 

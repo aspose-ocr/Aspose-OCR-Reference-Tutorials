@@ -219,6 +219,6 @@ Mi a következő? Próbáld meg a kinyert szöveget egy természetes nyelvi cső
 
 Boldog kódolást, és legyenek a PDF-jeid mindig kereshetők! 
 
-![OCR használatának példája](/images/ocr_workflow.png "OCR használata")
+
 
 ---

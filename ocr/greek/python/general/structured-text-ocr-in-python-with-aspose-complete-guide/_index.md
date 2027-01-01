@@ -235,7 +235,7 @@ for ent in doc.ents:
 
 ---
 
-![Διάγραμμα του Pipeline OCR Δομημένου Κειμένου – δείχνει φόρτωση εικόνας OCR, προεπεξεργασία, μηχανή OCR, AI post‑processing και έξοδο](/images/structured_ocr_pipeline.png "pipeline OCR δομημένου κειμένου")
+
 
 *Κείμενο alt: εικονογράφηση του pipeline OCR δομημένου κειμένου*  
 
@@ -251,5 +251,5 @@ for ent in doc.ents:
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/el/net/text-recognition/get-result-as-json/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/el/java/ocr-operations/perform-ocr-language-selection/)

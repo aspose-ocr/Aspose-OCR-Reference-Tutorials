@@ -97,7 +97,7 @@ ocrEngine.Filters.Add(new ContrastBoostFilter { Level = 1.5 });
 If you embed an image, make sure the alt text contains the primary keyword:
 
 ```markdown
-![c# ocr tutorial preprocessing example](/images/ocr-preprocess.png)
+
 ```
 
 ## Step 4: Recognize Text from Image – the moment of truth

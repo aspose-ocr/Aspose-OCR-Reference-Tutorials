@@ -60,7 +60,7 @@ Než se ponoříme do kódu, ujistěme se, že je prostředí připravené. Krok
 
 To je vše. Zbytek tutoriálu předpokládá, že tyto tři kroky jsou hotové.
 
-![příklad extrahování textu z formuláře](form-region.png "příklad extrahování textu z formuláře")
+
 
 *Alt text obrázku: příklad extrahování textu z formuláře ukazující zvýrazněnou oblast na naskenovaném dokumentu.*
 

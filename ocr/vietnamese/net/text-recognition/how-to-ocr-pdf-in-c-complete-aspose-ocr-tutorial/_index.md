@@ -220,4 +220,4 @@ Chúng tôi đã hướng dẫn một **hướng dẫn Aspose OCR C#** đầy đ
 
 Hãy thử trên các PDF của bạn, điều chỉnh danh sách trang, và xem bạn có thể nhanh chóng biến các bản quét không đọc được thành văn bản có thể tìm kiếm như thế nào. Chúc lập trình vui vẻ!
 
-![how to ocr pdf](/images/how-to-ocr-pdf.png "how to OCR PDF – Aspose OCR example")
+

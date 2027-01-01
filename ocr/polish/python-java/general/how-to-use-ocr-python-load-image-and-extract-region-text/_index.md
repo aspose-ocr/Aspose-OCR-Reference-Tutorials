@@ -227,6 +227,6 @@ Jeśli napotkasz jakiekolwiek trudności lub masz pomysły na ulepszenia, zostaw
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/pl/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/pl/net/ocr-optimization/prepare-rectangles/)
+- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/pl/net/ocr-optimization/preprocessing-filters-for-image/)

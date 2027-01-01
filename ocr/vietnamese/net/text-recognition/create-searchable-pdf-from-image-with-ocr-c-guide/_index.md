@@ -181,4 +181,4 @@ Tất cả những điều này dựa trên cùng một mẫu cốt lõi mà ch�
 
 *Bạn đã sẵn sàng biến các kho lưu trữ đã quét thành PDF có thể tìm kiếm chưa? Lấy mã nguồn, chỉ vào các ảnh của bạn, và để Aspose thực hiện công việc nặng. Chúc lập trình vui vẻ!*
 
-![Ví dụ tạo PDF có thể tìm kiếm](/images/create-searchable-pdf.png "Minh họa PDF có thể tìm kiếm được tạo từ một hình ảnh")
+

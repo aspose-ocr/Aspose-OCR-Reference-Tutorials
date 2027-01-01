@@ -265,6 +265,6 @@ Le programme montre **télécharger toutes les ressources**, **téléchargement 
 
 Les tutoriels suivants abordent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Télécharger le modèle de langue OCR en C# avec Aspose – Guide complet](/ocr/english/net/ocr-configuration/download-ocr-language-model-in-c-with-aspose-full-guide/)
-- [Comment vérifier la prise en charge des langues OCR en C# – Guide complet](/ocr/english/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/)
-- [Extraire le texte d’une image en C# avec sélection de langue en utilisant Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Télécharger le modèle de langue OCR en C# avec Aspose – Guide complet](/ocr/fr/net/ocr-configuration/download-ocr-language-model-in-c-with-aspose-full-guide/)
+- [Comment vérifier la prise en charge des langues OCR en C# – Guide complet](/ocr/fr/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/)
+- [Extraire le texte d’une image en C# avec sélection de langue en utilisant Aspose.OCR](/ocr/fr/net/ocr-configuration/ocr-operation-with-language-selection/)

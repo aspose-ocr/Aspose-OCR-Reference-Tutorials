@@ -72,7 +72,7 @@ rotated_image = source_image.rotate_flip(RotateFlipType.ROTATE_90_CLOCKWISE)
 > **Edge case:** Jika Anda tidak yakin apakah gambar membutuhkan putaran 90°, 180°, atau 270°, Anda dapat memeriksa `source_image.width` vs `source_image.height` atau menggunakan tag orientasi `exif`. Metode `rotate_flip` Aspose juga mendukung `ROTATE_180` dan `ROTATE_270_CLOCKWISE`.  
 > 
 > **Image preview (optional):**  
-> ![contoh cara memutar gambar](/assets/rotate-demo.png "Cara memutar gambar – sebelum dan sesudah rotasi")
+> 
 
 ---
 

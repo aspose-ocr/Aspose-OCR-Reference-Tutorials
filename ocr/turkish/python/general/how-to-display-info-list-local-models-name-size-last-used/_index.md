@@ -109,7 +109,7 @@ whisper‑large‑audio – 1580 MB – last used 2025-09-30 22:41:02
 
 Eğer hızlı bir görsel ipucu isterseniz, aşağıdaki diyagram istemci başlatmadan son görüntülemeye kadar akışı gösterir.  
 
-![AsposeAI istemcisinden bilgi nasıl görüntülenir gösteren diyagram](/images/how-to-display-info.png "bilgi nasıl görüntülenir diyagramı")
+
 
 *Alt metin*: **bilgi nasıl görüntülenir** – AsposeAI istemci başlatma, model listeleme ve bilgi gösterme şeması.
 

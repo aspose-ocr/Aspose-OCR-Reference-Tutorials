@@ -263,6 +263,6 @@ A: Aspose OCR meldt >95 % nauwkeurigheid op schone, 300 DPI scans. Voor ruis
 
 ## Wat moet je hierna leren?
 
-- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/nl/java/ocr-basics/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/nl/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/nl/java/ocr-operations/perform-ocr-language-selection/)

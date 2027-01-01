@@ -62,7 +62,7 @@ ocr_engine.recognize_handwritten = True
 
 > **Astuce pro :** Si vous traitez des documents en plusieurs langues, créez une instance distincte du moteur par langue ou changez dynamiquement `ocr_engine.language` avant chaque appel. Cela évite le surcoût de chargement de jeux de caractères inutilisés.
 
-![Capture d’écran de la configuration du moteur OCR montrant comment définir la langue](/images/ocr-set-language.png "Comment définir la langue sur le moteur OCR")
+
 
 *Texte alternatif de l’image : « Comment définir la langue sur l’écran de configuration du moteur OCR. »*
 

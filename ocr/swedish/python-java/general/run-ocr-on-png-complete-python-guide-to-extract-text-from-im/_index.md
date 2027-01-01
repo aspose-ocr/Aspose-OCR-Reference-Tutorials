@@ -271,4 +271,4 @@ Nästa steg kan vara att:
 
 Prova, justera förtroendetrösklarna och se ditt dokument‑bearbetningsflöde bli en barnlek. Har du fler frågor eller ett coolt användningsfall att dela? Kommentera nedan—lycka till med OCR!  
 
-![Kör OCR på PNG‑exempel](run-ocr-on-png.png "Kör OCR på PNG – visuell exempel på OCR‑resultat")
+

@@ -279,6 +279,6 @@ Oczywiście. Po prostu zmień `model_config.hugging_face_repo_id` na dowolny mod
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Wyodrębnij tekst z obrazu przy użyciu Aspose OCR – przewodnik krok po kroku](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Jak używać AspOCR: filtry przetwarzania obrazu OCR dla .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Wyodrębnij tekst z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Wyodrębnij tekst z obrazu przy użyciu Aspose OCR – przewodnik krok po kroku](/ocr/pl/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Jak używać AspOCR: filtry przetwarzania obrazu OCR dla .NET](/ocr/pl/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Wyodrębnij tekst z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/pl/net/ocr-configuration/ocr-operation-with-language-selection/)

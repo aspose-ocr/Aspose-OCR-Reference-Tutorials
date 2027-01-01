@@ -267,5 +267,5 @@ Chạy đoạn này sẽ cho bạn cùng một đầu ra ngắn gọn như trư�
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
-- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/vi/net/text-recognition/get-result-as-json/)
+- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/vi/net/image-and-drawing-recognition/recognize-image-from-stream/)

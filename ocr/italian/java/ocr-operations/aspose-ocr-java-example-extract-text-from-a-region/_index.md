@@ -38,7 +38,7 @@ Prima di iniziare, assicurati di avere:
 
 Tutto qui. Nessun motore OCR aggiuntivo, nessun binario nativo, solo Java puro e Aspose.
 
-![Screenshot dell'esempio Aspose OCR Java](/images/aspose-ocr-java-example.png "Esempio Aspose OCR Java che mostra l'estrazione della regione")
+
 
 ## Esempio Aspose OCR Java – Inizializzare il Motore OCR
 

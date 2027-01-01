@@ -45,7 +45,7 @@ In deze gids lopen we een real‑world scenario door: een tabel uit een afbeeldi
 
 Als je dat hebt, laten we erin duiken—geen poespas, alleen bruikbare code.
 
-![python ocr tutorial voorbeeld van tabelgebied](table_region_example.png){alt="python ocr tutorial voorbeeld dat tabelgebied toont"}
+
 
 ## Stap 1: Installeer en importeer Aspose OCR
 

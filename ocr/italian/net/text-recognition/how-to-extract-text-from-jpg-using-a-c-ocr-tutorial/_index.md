@@ -292,6 +292,6 @@ Sentiti libero di adattare il codice ai tuoi progetti e condividi i tuoi risulta
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Estrarre testo da immagine C# con selezione della lingua usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Estrarre testo da immagine in C# – OCR offline con Aspose (Guida passo‑passo)](/ocr/english/net/text-recognition/extract-text-from-image-in-c-offline-ocr-with-aspose-step-by/)
-- [Estrarre testo da immagine in C# – Guida completa Aspose OCR](/ocr/english/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-guide/)
+- [Estrarre testo da immagine C# con selezione della lingua usando Aspose.OCR](/ocr/it/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Estrarre testo da immagine in C# – OCR offline con Aspose (Guida passo‑passo)](/ocr/it/net/text-recognition/extract-text-from-image-in-c-offline-ocr-with-aspose-step-by/)
+- [Estrarre testo da immagine in C# – Guida completa Aspose OCR](/ocr/it/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-guide/)

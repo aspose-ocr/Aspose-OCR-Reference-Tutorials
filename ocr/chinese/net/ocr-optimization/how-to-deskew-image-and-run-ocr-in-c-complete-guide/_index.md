@@ -40,7 +40,7 @@ url: /zh/net/ocr-optimization/how-to-deskew-image-and-run-ocr-in-c-complete-guid
 
 ---
 
-![如何去倾斜图像示例](/images/deskew-example.png "how to deskew image")
+
 
 *上图展示了扫描文档在去倾斜前后的对比。*
 

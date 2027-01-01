@@ -291,6 +291,6 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Create Spell Check Processor with Aspose OCR AI – Full Guide](/ocr/english/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/)
-- [How to Run OCR with Aspose – Complete Guide to Adding a Postprocessor](/ocr/english/python/general/how-to-run-ocr-with-aspose-complete-guide-to-adding-a-postpr/)
-- [how to run OCR with Aspose AI – Step‑by‑Step Guide](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
+- [Create Spell Check Processor with Aspose OCR AI – Full Guide](/ocr/el/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/)
+- [How to Run OCR with Aspose – Complete Guide to Adding a Postprocessor](/ocr/el/python/general/how-to-run-ocr-with-aspose-complete-guide-to-adding-a-postpr/)
+- [how to run OCR with Aspose AI – Step‑by‑Step Guide](/ocr/el/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)

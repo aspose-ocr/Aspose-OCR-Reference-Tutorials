@@ -38,7 +38,7 @@ Bu öğreticide yüksek çözünürlüklü bir görüntüyü yüklemeyi, paralel
 
 **Önkoşullar:** Java 11+ (veya herhangi bir güncel JDK), `OcrEngine` sağlayan bir OCR kütüphanesi (ör. Tesseract‑Java veya ticari bir SDK) ve taramak istediğiniz bir TIFF dosyası. Başka bir dış araç gerekmez.
 
-![yüksek çözünürlüklü TIFF görüntüsünde OCR nasıl çalıştırılır](ocr-highres.png)
+
 
 *Görsel alt metni: yüksek çözünürlüklü TIFF görüntüsünde OCR nasıl çalıştırılır*
 

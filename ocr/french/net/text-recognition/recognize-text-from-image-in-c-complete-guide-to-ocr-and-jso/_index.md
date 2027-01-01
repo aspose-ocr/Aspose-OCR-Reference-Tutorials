@@ -286,4 +286,4 @@ Prochaines étapes ? Essayez d’alimenter le JSON dans un front‑end qui des
 
 Vous avez d’autres questions sur l’OCR, Aspose ou la manipulation du JSON ? Laissez un commentaire ci‑dessous, et bon codage ! 
 
-![Exemple d'image de reçu pour reconnaître du texte à partir d'une image](receipt.jpg "Exemple d'image de reçu")
+

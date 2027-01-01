@@ -41,7 +41,7 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 
 Không cần cấu hình bổ sung; thư viện đã bao gồm tất cả các mô hình OCR cần thiết.
 
-![Receipt image for OCR processing – how to run OCR](receipt.png)
+
 
 > *Văn bản thay thế: Ảnh biên lai để xử lý OCR – cách chạy OCR*
 

@@ -171,6 +171,6 @@ Semua topik ini secara alami melibatkan **Aspose OCR Cloud SDK** yang baru saja 
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/id/java/ocr-operations/perform-ocr-language-selection/)
+- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/id/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Extrahera text från bild med Aspose OCR – Steg‑för‑steg guide](/ocr/swedish/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)

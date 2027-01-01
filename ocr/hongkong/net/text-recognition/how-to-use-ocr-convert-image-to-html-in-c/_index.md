@@ -36,7 +36,7 @@ url: /zh-hant/net/text-recognition/how-to-use-ocr-convert-image-to-html-in-c/
 
 ---
 
-![Diagram illustrating how to use OCR to convert image to HTML](/images/ocr-process.png){alt="Diagram illustrating how to use OCR to convert image to HTML"}
+
 
 ## 步驟 1：設定專案並加入 OCR 函式庫
 

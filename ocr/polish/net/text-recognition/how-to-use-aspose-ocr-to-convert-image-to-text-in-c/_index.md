@@ -231,4 +231,4 @@ Gotowy na kolejne wyzwanie? Spróbuj połączyć wynik OCR z indeksem wyszukiwan
 
 Szczęśliwego kodowania i niech Twoje obrazy zawsze będą krystalicznie czyste! 
 
-![How to use Aspose OCR example](/images/aspose-ocr-demo.png "how to use aspose OCR screenshot showing console output")
+

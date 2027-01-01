@@ -213,12 +213,12 @@ class ExcelOutputExample
 
 有任何邊緣案例的疑問，或想分享成功經驗嗎？歡迎在下方留言，我們一起討論。祝 coding 愉快！  
 
-![Diagram showing the OCR Image to Excel workflow – the scanned table image is processed and turned into an Excel file](/images/ocr-image-to-excel-workflow.png){: .center alt="ocr image to excel workflow diagram"}
+
 
 ## 接下來該學什麼？
 
 以下教學與本篇內容密切相關，能幫助你進一步掌握 API 功能，或探索其他實作方式：
 
-- [How to extract table from image using Aspose.OCR for .NET](/ocr/english/net/text-recognition/recognize-table/)
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [How to extract table from image using Aspose.OCR for .NET](/ocr/zh-hant/net/text-recognition/recognize-table/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/zh-hant/net/text-recognition/get-recognition-result/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/zh-hant/net/ocr-optimization/prepare-rectangles/)

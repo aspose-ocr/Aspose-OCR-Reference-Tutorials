@@ -194,6 +194,6 @@ Meeting Minutes – 2024
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックを扱っています。各リソースには、完全に動作するコード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自のプロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.OCR for .NETでリストを使用したバッチOCR画像処理方法](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [フォルダー上でOCR操作を使用して画像からテキストを抽出](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Aspose.OCRを使用した言語選択付きC#で画像テキスト抽出](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose.OCR for .NETでリストを使用したバッチOCR画像処理方法](/ocr/ja/net/ocr-configuration/ocr-operation-with-list/)
+- [フォルダー上でOCR操作を使用して画像からテキストを抽出](/ocr/ja/net/ocr-configuration/ocr-operation-with-folder/)
+- [Aspose.OCRを使用した言語選択付きC#で画像テキスト抽出](/ocr/ja/net/ocr-configuration/ocr-operation-with-language-selection/)

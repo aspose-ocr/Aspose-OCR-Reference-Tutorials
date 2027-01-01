@@ -230,4 +230,4 @@ Happy coding, and may your OCR results be crystal‑clear!
 
 --- 
 
-![how to deskew image example](/images/deskew-example.png "how to deskew image")
+

@@ -226,6 +226,6 @@ Hello, Aspose OCR!
 
 ## 接下来您可以学习什么？
 
-- [Aspose OCR 教程 – 光学字符识别](/ocr/english/)
-- [如何在 Java 中设置 License 并验证 Aspose.OCR License](/ocr/english/java/ocr-basics/set-license/)
-- [如何使用 Aspose.OCR 进行语言选择的图像文字 OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR 教程 – 光学字符识别](/ocr/zh/)
+- [如何在 Java 中设置 License 并验证 Aspose.OCR License](/ocr/zh/java/ocr-basics/set-license/)
+- [如何使用 Aspose.OCR 进行语言选择的图像文字 OCR](/ocr/zh/java/ocr-operations/perform-ocr-language-selection/)

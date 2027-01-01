@@ -220,4 +220,4 @@ Redo för nästa steg? Prova att byta språk till franska, experimentera med egn
 
 Lycka till med kodandet, och må din textutvinning vara snabb och prickfri! 
 
-![Diagram showing parallel OCR workers handling multiple PNG files](/images/batch-ocr-diagram.png){: .center alt="Diagram som visar parallella OCR‑arbetare som hanterar flera PNG‑filer"}
+

@@ -252,4 +252,4 @@ Další kroky? Zkuste rozšířit pipeline o **extrakci klíčových polí** (č
 
 Šťastné kódování a ať jsou vaše OCR výsledky vždy krystalicky čisté! 
 
-![jak spustit OCR na obrázku faktury](ocr_invoice_example.png "jak spustit OCR na faktuře")
+

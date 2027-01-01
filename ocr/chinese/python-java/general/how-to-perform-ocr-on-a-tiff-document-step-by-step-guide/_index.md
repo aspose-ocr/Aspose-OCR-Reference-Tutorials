@@ -43,7 +43,7 @@ url: /zh/python-java/general/how-to-perform-ocr-on-a-tiff-document-step-by-step-
 
 ---
 
-![how to perform ocr example](/images/ocr-example.png "how to perform OCR on a TIFF document")
+
 *图片替代文字：对 TIFF 文档执行 OCR 示例 – 提取文本的预览。*
 
 ---

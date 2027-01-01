@@ -120,7 +120,7 @@ class AllInOneDemo
 
 ไฟล์ที่ได้ (`combined_searchable.pdf`) จะมีข้อความที่สามารถเลือกและค้นหาได้ใต้ภาพแต่ละหน้า—ตรงกับสิ่งที่คุณต้องการเพื่อ **create searchable PDF** จากแหล่งสแกน.
 
-![ตัวอย่างการสร้าง searchable PDF](/images/create-searchable-pdf.png "ตัวอย่างการสร้าง searchable pdf")
+
 
 *ข้อความแทนภาพ: ตัวอย่างการสร้าง searchable pdf แสดง PDF ที่รวมกับข้อความที่ค้นหาได้.*
 

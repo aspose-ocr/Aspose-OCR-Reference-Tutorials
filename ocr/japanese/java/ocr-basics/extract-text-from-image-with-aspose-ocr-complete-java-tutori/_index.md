@@ -287,6 +287,6 @@ OCR の信頼度が低い場合は、次の対策を試してください：
 
 ## 次に学ぶべきことは？
 
-- [Aspose.OCR の検出領域モードで画像からテキストを抽出（Java）](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Aspose.OCR を使用した言語別画像テキスト OCR の方法](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Aspose.OCR BufferedImage を使って Java で画像をテキストに変換](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Aspose.OCR の検出領域モードで画像からテキストを抽出（Java）](/ocr/ja/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Aspose.OCR を使用した言語別画像テキスト OCR の方法](/ocr/ja/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose.OCR BufferedImage を使って Java で画像をテキストに変換](/ocr/ja/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

@@ -209,6 +209,6 @@ From here you could explore advanced topics like **image to text conversion** fo
 
 Got a different use case or ran into an issue? Drop a comment, share your experience, and let’s keep the conversation going. Happy coding!  
 
-![Příklad extrahování textu z obrázku v Pythonu](/images/extract-text-from-image-python.png "Snímek obrazovky ukazující výstup OCR – extrahování textu z obrázku v Pythonu")
+
 
 ---

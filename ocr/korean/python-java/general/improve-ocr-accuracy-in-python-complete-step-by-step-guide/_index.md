@@ -60,7 +60,7 @@ OCR 정확도를 **향상**하려고 시도했지만 엉망진창인 결과만 �
 
 ---
 
-![Python에서 OCR 정확도 향상 단계](image.png "OCR 정확도 향상 워크플로우")
+
 
 *Alt text: 전처리 및 인식 단계를 보여주는 OCR 정확도 향상 워크플로우 다이어그램.*
 
@@ -240,5 +240,5 @@ if __name__ == "__main__":
 
 ## 다음에 배울 내용은?
 
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/ko/net/ocr-optimization/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/ko/net/ocr-optimization/prepare-rectangles/)

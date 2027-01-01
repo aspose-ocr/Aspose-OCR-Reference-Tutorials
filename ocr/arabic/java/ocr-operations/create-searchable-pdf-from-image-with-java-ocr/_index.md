@@ -106,7 +106,7 @@ Aspose يجعل هذه الخطوة سهلة: `recognizeToPdf` تشغل محرك
 ```
 
 شغّل البرنامج، ثم افتح `french_invoice_searchable.pdf`. جرّب البحث عن كلمة تعرف أنها موجودة في الفاتورة (مثلاً “Total”). إذا تم تمييز الكلمة في المكان الصحيح، فقد نجحت في **إنشاء PDF قابل للبحث**.  
-![مثال على إنشاء PDF قابل للبحث](example.png)<!-- alt text includes primary keyword -->
+<!-- alt text includes primary keyword -->
 
 ### النتيجة المتوقعة
 

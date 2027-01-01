@@ -199,7 +199,7 @@ Uložte to jako `Program.cs`, obnovte NuGet balíčky (`dotnet add package Aspos
 
 ## Vizuální shrnutí
 
-![Příklad Aspose OCR GPU zobrazující výstup konzole s počtem znaků](aspose-ocr-gpu-example.png "aspose ocr gpu")
+
 
 ## Závěr
 

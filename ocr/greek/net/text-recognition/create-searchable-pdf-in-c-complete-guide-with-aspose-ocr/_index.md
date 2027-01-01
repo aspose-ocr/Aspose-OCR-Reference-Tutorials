@@ -255,6 +255,6 @@ Searchable PDF saved.
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας projects.
 
-- [Εξαγωγή κειμένου από εικόνα C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Μετατροπή Εικόνων σε PDF C# – Αποθήκευση Πολυσέλιδου Αποτελέσματος OCR](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [Πώς να κάνετε OCR σε PDF στο .NET με Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [Εξαγωγή κειμένου από εικόνα C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/el/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Μετατροπή Εικόνων σε PDF C# – Αποθήκευση Πολυσέλιδου Αποτελέσματος OCR](/ocr/el/net/ocr-optimization/save-multipage-result-as-document/)
+- [Πώς να κάνετε OCR σε PDF στο .NET με Aspose.OCR](/ocr/el/net/text-recognition/recognize-pdf/)

@@ -57,7 +57,7 @@ In this tutorial we’ll walk through a practical, end‑to‑end solution that 
 
 그게 전부입니다. 별도의 네이티브 라이브러리나 Docker 컨테이너 없이 순수 관리 코드만 사용합니다.
 
-![이미지 기울기 보정, 잡음 제거, 대비 강화 후 OCR 과정을 보여주는 다이어그램](/images/ocr-pipeline.png "이미지 기울기 보정 워크플로 – OCR 전처리 단계")
+
 
 *이미지 대체 텍스트: “OCR 전처리 단계를 보여주는 이미지 기울기 보정 워크플로.”*
 
@@ -220,6 +220,6 @@ Happy coding, and may your OCR results be crystal‑clear!
 
 ## 관련 튜토리얼
 
-- [Aspose.OCR 필터를 사용한 .NET 이미지 OCR 전처리](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [OCR에서 사각형을 준비하여 이미지에서 텍스트 추출하는 방법](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [OCR 이미지 인식에서 임계값 설정 방법](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Aspose.OCR 필터를 사용한 .NET 이미지 OCR 전처리](/ocr/ko/net/ocr-optimization/preprocessing-filters-for-image/)
+- [OCR에서 사각형을 준비하여 이미지에서 텍스트 추출하는 방법](/ocr/ko/net/ocr-optimization/prepare-rectangles/)
+- [OCR 이미지 인식에서 임계값 설정 방법](/ocr/ko/net/ocr-settings/set-threshold-value/)

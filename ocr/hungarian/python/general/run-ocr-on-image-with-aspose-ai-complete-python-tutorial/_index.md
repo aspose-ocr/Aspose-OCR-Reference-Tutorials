@@ -42,7 +42,7 @@ Gondolkodtál már azon, hogyan **run OCR on image** fájlokon anélkül, hogy a
 
 Ebben az útmutatóban egy gyakorlati példán keresztül vezetünk végig, amely nem csak **run OCR on image**, hanem megmutatja, hogyan **extract plain text from image** az Aspose OCR motorjával, majd egy apró AI utófeldolgozóval finomítja az eredményt. A végére egy azonnal futtatható szkriptet, a folyamat minden részletének világos megértését, és néhány tippet kapsz a gyakori buktatók elkerüléséhez.
 
-![Run OCR on Image example](/images/run-ocr-on-image.png){: .align-center alt="Az OCR futtatása képen konzolkimenete, amely az eredeti és az AI‑fejlesztett szöveget mutatja"}
+
 
 ## Amire szükséged lesz
 
@@ -242,5 +242,5 @@ Sikeresen **run OCR on image** fájlokon használtuk az Aspose OCR‑t, bemutatt
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Kép szövegének kinyerése – OCR optimalizálás Aspose.OCR for .NET‑tel](/ocr/english/net/ocr-optimization/)
+- [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Kép szövegének kinyerése – OCR optimalizálás Aspose.OCR for .NET‑tel](/ocr/hu/net/ocr-optimization/)

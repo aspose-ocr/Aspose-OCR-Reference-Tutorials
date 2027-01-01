@@ -120,7 +120,7 @@ Hello World
 
 Wenn das Bild unscharf ist, werden Sie bemerken, dass der Rohtext seltsame Zeichen enthält, während die spell‑geprüfte Zeile in der Regel natürlicher wirkt.
 
-![Diagramm, das den Ablauf zur Texterkennung aus Bild mit Aspose OCR zeigt](/images/ocr-flow.png "Workflow zur Texterkennung aus Bild")
+
 
 *Beachten Sie, dass der Alt‑Text das Hauptkeyword enthält, was sowohl Suchmaschinen‑Crawlern als auch Screen‑Readern hilft.*
 

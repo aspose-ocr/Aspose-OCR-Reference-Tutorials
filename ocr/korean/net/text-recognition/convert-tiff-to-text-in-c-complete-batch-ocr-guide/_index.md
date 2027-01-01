@@ -65,7 +65,7 @@ We’ll also touch on **batch image to text conversion** best practices, so by t
 
 그게 전부입니다. 외부 서비스나 API 키 없이 순수 C#와 Aspose만 사용합니다.
 
-![처리 중인 TIFF 파일과 결과 텍스트 파일의 스크린샷](/images/ocr-result.png "TIFF를 텍스트로 변환한 결과를 보여주는 OCR 결과")
+
 
 *(Alt text: 화면에 변환된 TIFF 텍스트 출력이 표시된 스크린샷)*
 
@@ -200,6 +200,6 @@ Now that you can **extract text from TIFF** files in bulk, you might want to:
 
 ## 관련 튜토리얼
 
-- [폴더에서 OCR 작업을 사용하여 이미지에서 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [이미지에서 텍스트 추출 – Aspose.OCR for .NET을 사용한 OCR 최적화](/ocr/english/net/ocr-optimization/)
-- [Aspose.OCR을 사용한 언어 선택이 가능한 C# 이미지 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [폴더에서 OCR 작업을 사용하여 이미지에서 텍스트 추출](/ocr/ko/net/ocr-configuration/ocr-operation-with-folder/)
+- [이미지에서 텍스트 추출 – Aspose.OCR for .NET을 사용한 OCR 최적화](/ocr/ko/net/ocr-optimization/)
+- [Aspose.OCR을 사용한 언어 선택이 가능한 C# 이미지 텍스트 추출](/ocr/ko/net/ocr-configuration/ocr-operation-with-language-selection/)

@@ -128,7 +128,7 @@ class Program
 
 هذه هي السلسلة الكاملة—**extract text from image**، **convert image to text**، **read receipt image**، **recognize russian text**، و **recognize text from file**—كلها مجمعة في تطبيق كونسول منظم.
 
-![مثال لاستخراج النص من الصورة](/images/ocr-receipt-example.png "مثال على استخراج النص من الصورة باستخدام Aspose OCR")
+
 
 ---
 

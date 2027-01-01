@@ -228,4 +228,4 @@ Give the code a spin, replace the sample images with your own, and experiment wi
 
 Happy coding, and may your text‑extraction adventures be error‑free! 
 
-![how to perform OCR example](/images/ocr-demo.png "how to perform OCR example")
+

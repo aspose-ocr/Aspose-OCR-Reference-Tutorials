@@ -117,7 +117,7 @@ Recognized 12457 characters in 312 ms
 
 ध्यान दें कि मल्टी‑मेगाबाइट TIFF के लिए प्रोसेसिंग टाइम कुछ सौ मिलीसेकंड में मापा गया है—बिल्कुल वही स्पीड‑अप जो आप **GPU OCR** उपयोग करने पर उम्मीद करते हैं।
 
-![perform OCR on image example](/images/perform-ocr-on-image.png "Screenshot showing console output after performing OCR on image")
+
 
 *ऊपर का स्क्रीनशॉट GPU एक्सेलेरेशन के साथ इमेज पर OCR करने के बाद कंसोल आउटपुट को दर्शाता है।*
 

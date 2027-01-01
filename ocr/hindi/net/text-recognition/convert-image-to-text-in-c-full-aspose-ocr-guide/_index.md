@@ -133,7 +133,7 @@ This is a sample image containing text.
 
 यह आउटपुट साबित करता है कि हमने सफलतापूर्वक **इमेज को टेक्स्ट में बदल दिया** है। कंसोल अब वही अक्षर दिखाता है जो OCR इंजन ने पहचाने हैं, जिससे आप उन्हें आगे प्रोसेस, स्टोर या एनालाइज़ कर सकते हैं।
 
-![Convert image to text console output](convert-image-to-text.png){alt="इमेज को टेक्स्ट में बदलने का कंसोल आउटपुट, जिसमें सैंपल पिक्चर से पहचाना गया टेक्स्ट दिखाया गया है"}
+
 
 ## Handling Common Edge Cases
 
@@ -254,6 +254,6 @@ Next
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक रिसोर्स में पूर्ण कार्यशील कोड उदाहरण और स्टेप‑बाय‑स्टेप व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
 
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/hi/net/text-recognition/get-recognition-result/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/hi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/hi/net/image-and-drawing-recognition/recognize-image-from-stream/)

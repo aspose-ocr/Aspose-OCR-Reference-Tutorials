@@ -47,7 +47,7 @@ url: /ja/net/text-recognition/perform-ocr-on-image-and-convert-to-epub-full-c-gu
 
 もしすでに揃っているなら、コーヒーを一杯用意して、さっそく始めましょう。
 
-![画像でOCRを実行し、テキストを抽出し、EPUBファイルを生成するワークフローダイアグラム](perform-ocr-on-image-workflow.png "画像でOCRを実行するワークフロー")
+
 
 ## ステップ 1: OCR 用に画像をロード
 

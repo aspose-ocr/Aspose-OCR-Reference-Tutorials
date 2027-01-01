@@ -290,6 +290,6 @@ Jika Anda mengalami kendala—misalnya gambar gagal dimuat atau tabel tidak terd
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/english/net/ocr-optimization/)
-- [Meningkatkan Akurasi OCR dengan Pemeriksaan Ejaan pada Gambar](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
-- [Meningkatkan Akurasi OCR – Mode Deteksi Area dalam OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
+- [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/id/net/ocr-optimization/)
+- [Meningkatkan Akurasi OCR dengan Pemeriksaan Ejaan pada Gambar](/ocr/id/net/ocr-optimization/result-correction-with-spell-checking/)
+- [Meningkatkan Akurasi OCR – Mode Deteksi Area dalam OCR](/ocr/id/net/text-recognition/ocr-detect-areas-mode/)

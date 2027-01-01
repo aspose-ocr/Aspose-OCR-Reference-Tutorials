@@ -178,4 +178,4 @@ Próximos passos? Experimente processar um lote de PDFs, teste diferentes idioma
 
 Tem dúvidas sobre **Aspose OCR async** ou precisa de ajuda para ajustar o código ao seu caso específico? Deixe um comentário abaixo e feliz codificação! 
 
-![Screenshot of console output showing async OCR completed and text length](/images/async-ocr-output.png "async OCR console result")
+

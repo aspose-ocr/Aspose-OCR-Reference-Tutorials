@@ -41,7 +41,7 @@ Nincs fizetős előfizetés, rejtett díj – csak ingyenes AI erőforrások, am
 
 ---
 
-![Ingyenes AI erőforrások illusztrációja, amely egy laptopot mutat, ahogy PNG képet dolgoz fel](/images/free-ai-resources.png "Ingyenes AI erőforrások")
+
 
 ## Ingyenes AI erőforrások: Aspose OCR Python használata
 

@@ -75,7 +75,7 @@ I den här handledningen går vi igenom de exakta stegen för att **konvertera b
 
 ---
 
-![Exempel på skapad sökbar PDF som visar en fakturabild omvandlad till en PDF med dolt textlager](/images/create-searchable-pdf.png)
+
 
 ## Steg 1: Initiera OCR‑motorn – **how to ocr image**
 
@@ -231,6 +231,6 @@ Redo för nästa utmaning? Prova att lägga till vattenstämplar, slå ihop fler
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man OCR‑ar PDF i .NET med Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Konvertera bilder till PDF C# – Spara flersidig OCR‑resultat](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [Hur man OCR‑ar bild – Utför OCR på bild i OCR‑bildigenkänning](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Hur man OCR‑ar PDF i .NET med Aspose.OCR](/ocr/sv/net/text-recognition/recognize-pdf/)
+- [Konvertera bilder till PDF C# – Spara flersidig OCR‑resultat](/ocr/sv/net/ocr-optimization/save-multipage-result-as-document/)
+- [Hur man OCR‑ar bild – Utför OCR på bild i OCR‑bildigenkänning](/ocr/sv/net/image-and-drawing-recognition/perform-ocr-on-image/)

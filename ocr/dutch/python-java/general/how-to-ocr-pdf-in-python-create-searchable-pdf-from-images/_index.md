@@ -259,6 +259,6 @@ Probeer het uit met je eigen facturen, bonnen of gescande contracten. Als je teg
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe PDF OCR'en in .NET met Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [PDF-tekst herkennen – OCR‑operaties met Aspose.OCR voor Java](/ocr/english/java/ocr-operations/)
-- [Afbeeldingen naar PDF C# – Meerdere pagina's OCR‑resultaat opslaan](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
+- [Hoe PDF OCR'en in .NET met Aspose.OCR](/ocr/nl/net/text-recognition/recognize-pdf/)
+- [PDF-tekst herkennen – OCR‑operaties met Aspose.OCR voor Java](/ocr/nl/java/ocr-operations/)
+- [Afbeeldingen naar PDF C# – Meerdere pagina's OCR‑resultaat opslaan](/ocr/nl/net/ocr-optimization/save-multipage-result-as-document/)

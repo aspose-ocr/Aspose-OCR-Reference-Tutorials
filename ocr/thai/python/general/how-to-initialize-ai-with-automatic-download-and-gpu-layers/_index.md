@@ -252,5 +252,5 @@ Model is ready for inference.
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑ต่อ‑ขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบต่าง ๆ ในโปรเจกต์ของคุณ
 
 - [Daftar model pembelajaran mesin dengan Python – Panduan Cepat](/ocr/indonesian/python/general/list-machine-learning-models-with-python-quick-guide/)
-- [How to Deskew Image – GPU‑Accelerated OCR Guide](/ocr/english/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/)
-- [How to Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
+- [How to Deskew Image – GPU‑Accelerated OCR Guide](/ocr/th/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/)
+- [How to Set Threads Count to Improve OCR Accuracy in .NET](/ocr/th/net/ocr-settings/set-threads-count/)

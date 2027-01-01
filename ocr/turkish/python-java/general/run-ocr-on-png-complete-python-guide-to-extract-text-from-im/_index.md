@@ -271,4 +271,4 @@ Python kullanarak **PNG üzerinde OCR çalıştırma** için ihtiyacınız olan 
 
 Deneyin, güven eşiğini ayarlayın ve belge‑işleme akışınızın ne kadar kolaylaştığını izleyin. Daha fazla sorunuz veya paylaşmak istediğiniz bir kullanım senaryonuz varsa aşağıya yorum bırakın—iyi OCRlamalar!
 
-![run OCR on PNG example](run-ocr-on-png.png "run OCR on PNG – visual example of OCR result")
+

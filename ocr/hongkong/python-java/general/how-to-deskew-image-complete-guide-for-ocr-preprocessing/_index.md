@@ -48,7 +48,7 @@ url: /zh-hant/python-java/general/how-to-deskew-image-complete-guide-for-ocr-pre
 
 如果你已具備上述條件，讓我們開始吧。
 
-![how to deskew image example](deskew_before_after.png){alt="如何校正影像傾斜 – 校正前後比較"}
+
 
 ## 步驟 1：設定 OCR 引擎 – 使用 Python 校正影像傾斜
 
@@ -209,6 +209,6 @@ show_comparison(raw_image, preprocessed)
 
 以下教學涵蓋與本指南密切相關的主題，建立在本篇示範的技術之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在專案中探索其他實作方式。
 
-- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/zh-hant/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/zh-hant/net/image-and-drawing-recognition/perform-ocr-on-image/)

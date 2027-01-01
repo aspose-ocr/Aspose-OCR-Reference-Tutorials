@@ -62,7 +62,7 @@ Wir gehen auch auf bewährte Methoden der **Batch-Bild‑zu‑Text-Konvertierung
 
 Das war’s. Keine externen Dienste, keine API‑Schlüssel, nur reines C# und Aspose.
 
-![Screenshot einer verarbeiteten TIFF‑Datei und der resultierenden Textdatei](/images/ocr-result.png "OCR‑Ergebnis, das die konvertierte TIFF‑zu‑Text‑Ausgabe zeigt")
+
 
 *(Alt‑Text: Screenshot, der die konvertierte TIFF‑zu‑Text‑Ausgabe auf dem Bildschirm zeigt)*
 
@@ -189,6 +189,6 @@ Probieren Sie es aus, passen Sie die Parallelität an und füttern Sie die neu e
 
 ## Verwandte Tutorials
 
-- [Text aus Bildern mit OCR‑Operation in Ordnern extrahieren](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Text aus Bild extrahieren – OCR‑Optimierung mit Aspose.OCR für .NET](/ocr/english/net/ocr-optimization/)
-- [Bildtext in C# mit Sprachauswahl extrahieren mit Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Text aus Bildern mit OCR‑Operation in Ordnern extrahieren](/ocr/de/net/ocr-configuration/ocr-operation-with-folder/)
+- [Text aus Bild extrahieren – OCR‑Optimierung mit Aspose.OCR für .NET](/ocr/de/net/ocr-optimization/)
+- [Bildtext in C# mit Sprachauswahl extrahieren mit Aspose.OCR](/ocr/de/net/ocr-configuration/ocr-operation-with-language-selection/)

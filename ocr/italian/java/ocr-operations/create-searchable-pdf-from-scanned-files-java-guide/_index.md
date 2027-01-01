@@ -98,7 +98,7 @@ L’esecuzione del programma stampa “Conversion completed.” e troverai `outp
 
 | Prima (scansionato) | Dopo (ricercabile) |
 |---------------------|--------------------|
-| ![Esempio di PDF ricercabile](image.png) | Stesso layout visivo, ma ora puoi digitare testo nella casella di ricerca e trovare corrispondenze istantaneamente. |
+|  | Stesso layout visivo, ma ora puoi digitare testo nella casella di ricerca e trovare corrispondenze istantaneamente. |
 
 *(L’immagine sopra è un segnaposto; sostituiscila con uno screenshot del tuo PDF se pubblichi questo tutorial.)*
 

@@ -281,12 +281,12 @@ Sekarang Anda dapat menyematkan logika ini ke dalam aplikasi yang lebih besar—
 
 Punya pertanyaan tentang kasus edge, atau ingin berbagi contoh penggunaan keren? Tinggalkan komentar di bawah. Selamat coding, dan nikmati mengubah gambar menjadi teks yang dapat dicari!  
 
-![cara mendeteksi bahasa dari gambar](ocr-demo.png "Tangkapan layar yang menunjukkan cara mendeteksi bahasa dari gambar menggunakan Python OCR")
+
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah‑per‑Langkah](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Cara Menggunakan AspOCR: Filter Pra‑proses OCR untuk .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah‑per‑Langkah](/ocr/id/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/id/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Cara Menggunakan AspOCR: Filter Pra‑proses OCR untuk .NET](/ocr/id/net/ocr-optimization/preprocessing-filters-for-image/)

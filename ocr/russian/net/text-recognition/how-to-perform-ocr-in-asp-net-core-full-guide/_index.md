@@ -154,7 +154,7 @@ curl -X POST http://localhost:5000/ocr/upload \
 
 Ниже — заглушка‑скриншот, демонстрирующая JSON‑ответ, который вы получите после успешного OCR‑запроса.
 
-![Как выполнить OCR результат – скриншот JSON‑ответа, показывающий извлечённый текст](/images/ocr-result.png)
+
 
 *Alt text:* **скриншот результата OCR, показывающий извлечённый текст из изображения**
 
@@ -231,6 +231,6 @@ public async Task<IActionResult> BatchUpload([FromForm] List<IFormFile> files)
 
 ## Похожие руководства
 
-- [Как выполнить OCR изображения – Выполнить OCR на изображении в распознавании изображений](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [Как использовать Aspose для распознавания изображения из потока в распознавании изображений OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Как установить пороговое значение в распознавании изображений OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Как выполнить OCR изображения – Выполнить OCR на изображении в распознавании изображений](/ocr/ru/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Как использовать Aspose для распознавания изображения из потока в распознавании изображений OCR](/ocr/ru/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Как установить пороговое значение в распознавании изображений OCR](/ocr/ru/net/ocr-settings/set-threshold-value/)

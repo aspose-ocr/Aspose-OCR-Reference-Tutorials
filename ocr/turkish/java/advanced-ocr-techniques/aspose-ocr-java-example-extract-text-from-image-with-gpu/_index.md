@@ -215,6 +215,6 @@ Got questions or need help tweaking the memory settings for your specific hardwa
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Java'da Lisansı Ayarlama ve Aspose.OCR Lisansını Doğrulama](/ocr/english/java/ocr-basics/set-license/)
-- [Aspose.OCR Detect Areas Modu ile Java'da Görüntüden Metin Çıkarma](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Aspose.OCR BufferedImage kullanarak Java'da Görüntüyü Metne Dönüştürme](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Java'da Lisansı Ayarlama ve Aspose.OCR Lisansını Doğrulama](/ocr/tr/java/ocr-basics/set-license/)
+- [Aspose.OCR Detect Areas Modu ile Java'da Görüntüden Metin Çıkarma](/ocr/tr/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Aspose.OCR BufferedImage kullanarak Java'da Görüntüyü Metne Dönüştürme](/ocr/tr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

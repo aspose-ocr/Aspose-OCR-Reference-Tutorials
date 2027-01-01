@@ -247,6 +247,6 @@ public class RoiDemo {
 
 以下のチュートリアルは、本ガイドで示したテクニックを踏まえてさらに深く学べる関連トピックです。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能や代替実装アプローチを自分のプロジェクトに取り入れる際に役立ちます。
 
-- [How to Recognize Page Rectangles for OCR Text Recognition in Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [How to Recognize Page Rectangles for OCR Text Recognition in Aspose.OCR](/ocr/ja/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/ja/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/ja/java/ocr-operations/perform-ocr-language-selection/)

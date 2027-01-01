@@ -75,7 +75,7 @@ Aspose OCR supports **50+ input formats** (including PDF, TIFF, JPEG, PNG, BMP) 
 
 If you’ve got those, let’s dive in.
 
-![OCR पाइपलाइन दिखाता चित्र – जावा में समानांतर प्रोसेसिंग के साथ OCR कैसे उपयोग करें](how-to-use-ocr-pipeline.png)
+
 
 *छवि वैकल्पिक पाठ: OCR उदाहरण आरेख का उपयोग कैसे करें*
 

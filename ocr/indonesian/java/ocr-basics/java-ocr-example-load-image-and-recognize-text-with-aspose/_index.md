@@ -220,6 +220,6 @@ Ada pertanyaan lebih lanjut atau ingin berbagi kasus penggunaan menarik? Tinggal
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-- [mengenali gambar teks dengan Aspose OCR – Tutorial Java OCR Lengkap](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Ekstrak Teks dari Gambar Java dengan Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Konversi Gambar ke Teks di Java menggunakan Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [mengenali gambar teks dengan Aspose OCR – Tutorial Java OCR Lengkap](/ocr/id/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Ekstrak Teks dari Gambar Java dengan Aspose.OCR Detect Areas Mode](/ocr/id/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Konversi Gambar ke Teks di Java menggunakan Aspose.OCR BufferedImage](/ocr/id/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

@@ -111,7 +111,7 @@ whisper‑large‑audio – 1580 MB – last used 2025-09-30 22:41:02
 
 Se preferisci un'indicazione visiva rapida, il diagramma qui sotto illustra il flusso dall'inizializzazione del client alla visualizzazione finale.  
 
-![Diagramma che mostra come visualizzare le informazioni dal client AsposeAI](/images/how-to-display-info.png "diagramma di visualizzazione delle informazioni")
+
 
 *Testo alternativo*: **come visualizzare le informazioni** – schema dell'inizializzazione del client AsposeAI, elencazione dei modelli e visualizzazione delle informazioni.
 

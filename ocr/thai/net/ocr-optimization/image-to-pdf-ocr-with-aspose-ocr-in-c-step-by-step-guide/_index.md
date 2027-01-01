@@ -140,7 +140,7 @@ using (var ocrEngine = new Aspose.Ocr.OcrEngine())
 
 เมื่อคุณเปิด `result.pdf` ในโปรแกรมอ่าน PDF ใดก็ได้ คุณจะเห็นภาพต้นฉบับและสามารถเลือกข้อความ Cyrillic ที่จดจำได้ การค้นหาอย่างรวดเร็วสำหรับคำที่ปรากฏในภาพต้นฉบับควรไฮไลท์ตำแหน่งที่สอดคล้องใน PDF
 
-![OCR conversion result](/images/ocr-conversion.png){alt="ภาพหน้าจอแสดงการแปลง OCR จากภาพเป็น PDF ด้วย Aspose OCR ใน C#"}
+
 
 ## ตัวอย่างที่สามารถรันได้เต็มรูปแบบ
 
@@ -226,6 +226,6 @@ namespace ImageToPdfOcrDemo
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณเอง
 
-- [สกัดข้อความจากภาพ C# ด้วยการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [วิธีทำ OCR ใน C# – สกัดข้อความจากภาพโดยใช้ Aspose OCR](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
-- [วิธีสกัดข้อความจากภาพโดยใช้ Aspose.OCR สำหรับ .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [สกัดข้อความจากภาพ C# ด้วยการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/th/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [วิธีทำ OCR ใน C# – สกัดข้อความจากภาพโดยใช้ Aspose OCR](/ocr/th/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
+- [วิธีสกัดข้อความจากภาพโดยใช้ Aspose.OCR สำหรับ .NET](/ocr/th/net/text-recognition/get-recognition-result/)

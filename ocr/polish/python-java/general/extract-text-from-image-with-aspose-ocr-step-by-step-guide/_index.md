@@ -192,4 +192,4 @@ Gotowy na kolejny krok? Spróbuj zintegrować ten skrypt z API Flask, aby Twoja 
 
 Miłego kodowania i niech Twój wyodrębniony tekst zawsze będzie czysty!  
 
-![Workflow diagram showing how to extract text from image using Aspose OCR](workflow.png){: .center-image alt="Diagram przepływu pokazujący, jak wyodrębnić tekst z obrazu przy użyciu Aspose OCR"}
+

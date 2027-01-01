@@ -65,7 +65,7 @@ Aan het einde begrijp je **waarom** elke stap belangrijk is, hoe je veelvoorkome
 
 ---
 
-![Aspose OCR GPU processing diagram showing CPU fallback](/images/aspose-ocr-gpu-diagram.png){: .align-center alt="aspose ocr gpu"}
+
 
 ## Stap 1: GPU‑versnelling inschakelen (optioneel)
 
@@ -240,6 +240,6 @@ Heb je vragen over een specifiek documenttype of hulp nodig bij het integreren v
 
 ## Gerelateerde tutorials
 
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Extract Text from Image – Recognize Line with Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/nl/net/ocr-optimization/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/nl/net/ocr-optimization/prepare-rectangles/)
+- [Extract Text from Image – Recognize Line with Aspose.OCR](/ocr/nl/net/image-and-drawing-recognition/recognize-line/)

@@ -120,7 +120,7 @@ Hello World
 
 Pokud je obrázek rozmazaný, všimnete si, že surový text obsahuje podivné znaky, zatímco řádek po kontrole pravopisu obvykle čte přirozeněji.
 
-![Diagram zobrazující tok rozpoznání textu z obrázku pomocí Aspose OCR](/images/ocr-flow.png "workflow rozpoznání textu z obrázku")
+
 
 *Všimněte si, že alt text obsahuje primární klíčové slovo, což pomáhá jak vyhledávačům, tak čtečkám obrazovky.*
 

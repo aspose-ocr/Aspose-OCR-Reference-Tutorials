@@ -72,7 +72,7 @@ rotated_image = source_image.rotate_flip(RotateFlipType.ROTATE_90_CLOCKWISE)
 > **Cas particulier :** Si vous n’êtes pas sûr que l’image nécessite une rotation de 90°, 180° ou 270°, vous pouvez inspecter `source_image.width` vs `source_image.height` ou utiliser les balises d’orientation `exif`. La méthode `rotate_flip` d’Aspose prend également en charge `ROTATE_180` et `ROTATE_270_CLOCKWISE`.
 
 > **Aperçu de l’image (optionnel) :**  
-> ![exemple de rotation d’image](/assets/rotate-demo.png "Comment faire pivoter une image – avant et après rotation")
+> 
 
 ---
 

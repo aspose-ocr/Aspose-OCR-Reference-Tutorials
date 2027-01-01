@@ -286,6 +286,6 @@ PDF OCR'ı ya da çok sayfalı TIFF'ler gibi bir varyasyonunuz varsa yorumlarda 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Klasörlerde OCR İşlemi Kullanarak Görüntülerden Metin Çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Aspose.OCR for .NET ile Listede Toplu OCR Görüntü İşleme](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Aspose.OCR for .NET ile ZIP Arşivlerinden Metin Çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [Klasörlerde OCR İşlemi Kullanarak Görüntülerden Metin Çıkarma](/ocr/tr/net/ocr-configuration/ocr-operation-with-folder/)
+- [Aspose.OCR for .NET ile Listede Toplu OCR Görüntü İşleme](/ocr/tr/net/ocr-configuration/ocr-operation-with-list/)
+- [Aspose.OCR for .NET ile ZIP Arşivlerinden Metin Çıkarma](/ocr/tr/net/ocr-configuration/ocr-operation-with-archive/)

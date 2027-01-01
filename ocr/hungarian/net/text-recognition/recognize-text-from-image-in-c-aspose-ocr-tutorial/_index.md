@@ -120,7 +120,7 @@ Hello World
 
 Ha a kép homályos, észre fogod venni, hogy a nyers szöveg furcsa karaktereket tartalmaz, míg a helyesírás‑ellenőrzött sor általában természetesebben olvasható.
 
-![Diagram a szöveg felismerése képről Aspose OCR használatával folyamatáról](/images/ocr-flow.png "szöveg felismerése képről munkafolyamat")
+
 
 *Vedd észre, hogy az alt szöveg tartalmazza az elsődleges kulcsszót, ami segíti a keresőrobotokat és a képernyőolvasókat is.*
 

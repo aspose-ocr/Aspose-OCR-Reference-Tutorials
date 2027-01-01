@@ -65,7 +65,7 @@ Alla fine comprenderai **perché** ogni passaggio è importante, come gestire i 
 
 ---
 
-![Aspose OCR GPU processing diagram showing CPU fallback](/images/aspose-ocr-gpu-diagram.png){: .align-center alt="aspose ocr gpu"}
+
 
 ## Passo 1: Abilitare l'Accelerazione GPU (Opzionale)
 
@@ -239,6 +239,6 @@ Hai domande su un tipo di documento specifico o hai bisogno di aiuto per integra
 
 ## Tutorial Correlati
 
-- [Estrai Testo da Immagine – Ottimizzazione OCR con Aspose.OCR per .NET](/ocr/english/net/ocr-optimization/)
-- [Come Estrarre Testo da Immagine Preparando Rettangoli in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Estrai Testo da Immagine – Riconoscere Linea con Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
+- [Estrai Testo da Immagine – Ottimizzazione OCR con Aspose.OCR per .NET](/ocr/it/net/ocr-optimization/)
+- [Come Estrarre Testo da Immagine Preparando Rettangoli in OCR](/ocr/it/net/ocr-optimization/prepare-rectangles/)
+- [Estrai Testo da Immagine – Riconoscere Linea con Aspose.OCR](/ocr/it/net/image-and-drawing-recognition/recognize-line/)

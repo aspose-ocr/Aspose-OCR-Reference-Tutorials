@@ -41,7 +41,7 @@ Al final de esta guía tendrás un script listo‑para‑ejecutar que extrae blo
 
 Si ya tienes esto, genial—¡pasemos directamente al código.
 
-![Diagrama de cómo hacer OCR de ROI](ocr-roi.png "Ejemplo de cómo hacer OCR de ROI")
+
 
 *Texto alternativo: diagrama de cómo hacer OCR de ROI mostrando cajas de ROI en una imagen de factura*
 

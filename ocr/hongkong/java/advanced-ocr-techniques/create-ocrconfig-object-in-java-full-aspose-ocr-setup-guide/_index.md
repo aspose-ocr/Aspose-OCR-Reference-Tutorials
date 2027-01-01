@@ -193,12 +193,12 @@ Hello
 
 還有其他問題嗎？歡迎留言、嘗試不同的限制設定，祝開發愉快！
 
-![顯示如何在 Java 中建立 OCRConfig 物件的螢幕截圖](/images/create-ocrconfig-object-java.png "建立 OCRConfig 物件 Java 範例")
+
 
 ## 接下來該學什麼？
 
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [如何在 Java 中設定與驗證 Aspose.OCR 授權](/ocr/english/java/ocr-basics/set-license/)
-- [使用 Aspose.OCR 偵測區域模式從影像中擷取文字（Java）](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [如何在 Java 中設定與驗證 Aspose.OCR 授權](/ocr/zh-hant/java/ocr-basics/set-license/)
+- [使用 Aspose.OCR 偵測區域模式從影像中擷取文字（Java）](/ocr/zh-hant/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [在 Aspose.OCR for Java 中辨識 PDF 文件](/ocr/hongkong/java/ocr-operations/recognize-pdf/)

@@ -42,7 +42,7 @@ No se requieren paquetes NuGet adicionales; Aspose.OCR incluye todo lo necesario
 
 ---
 
-![Cómo crear ePub a partir de una imagen escaneada](/images/how-to-create-epub.png "Cómo crear ePub a partir de una imagen escaneada usando Aspose OCR")
+
 
 ## Paso 1 – Configurar el proyecto e instalar Aspose.OCR
 

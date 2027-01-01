@@ -206,7 +206,7 @@ engine.load_image(downscaled_path)
 
 ## Tóm tắt hình ảnh
 
-![Ảnh chụp màn hình cách bật GPU OCR](how_to_enable_gpu_ocr.png "cách bật gpu cho engine ocr python")
+
 
 *Sơ đồ minh họa luồng từ tải ảnh → OCR bật GPU → đầu ra văn bản.*
 
@@ -235,6 +235,6 @@ Mỗi chủ đề này xây dựng trên nền tảng bạn vừa tạo, và ch�
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoạt động đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Trích xuất văn bản từ hình ảnh với Aspose OCR – Hướng dẫn từng bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Trích xuất văn bản từ hình ảnh – Cơ bản OCR với Aspose.OCR cho Java](/ocr/english/java/ocr-basics/)
-- [Chuyển đổi hình ảnh thành văn bản – Thực hiện OCR trên hình ảnh từ URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Trích xuất văn bản từ hình ảnh với Aspose OCR – Hướng dẫn từng bước](/ocr/vi/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Trích xuất văn bản từ hình ảnh – Cơ bản OCR với Aspose.OCR cho Java](/ocr/vi/java/ocr-basics/)
+- [Chuyển đổi hình ảnh thành văn bản – Thực hiện OCR trên hình ảnh từ URL](/ocr/vi/net/ocr-optimization/perform-ocr-on-image-from-url/)

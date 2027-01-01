@@ -29,7 +29,7 @@ Moet u **afbeelding naar DOCX** converteren maar weet u niet waar te beginnen? H
 
 > **Pro tip:** Aspose OCR werkt met .NET 6, .NET Framework 4.8 en .NET Core, zodat u deze code in vrijwel elk C#‑project kunt gebruiken.
 
-![voorbeeld van afbeelding naar docx converteren](image.png "voorbeeld van afbeelding naar docx converteren")
+
 
 ## Wat u zult bereiken
 

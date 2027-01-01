@@ -281,7 +281,7 @@ Feel free to experiment, break things, and then fix them—that’s how you trul
 
 ---
 
-![how to use aspose OCR screenshot](/images/aspose-ocr-demo.png){alt="how to use aspose OCR example showing Java code"}
+
 
 [how to use aspose OCR screenshot](/images/aspose-ocr-demo.png)
 

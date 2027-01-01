@@ -257,6 +257,6 @@ python ocr_demo.py
 
 以下教程与本指南紧密相关，基于本章节展示的技术，提供完整可运行的代码示例和逐步解释，帮助你掌握更多 API 功能并探索替代实现方案。
 
-- [使用 Aspose OCR 提取图像文字 – 步骤指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [使用 Aspose.OCR for .NET 优化图像文字提取](/ocr/english/net/ocr-optimization/)
-- [如何对图像进行 OCR – 在 OCR 图像识别中执行 OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [使用 Aspose OCR 提取图像文字 – 步骤指南](/ocr/zh/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [使用 Aspose.OCR for .NET 优化图像文字提取](/ocr/zh/net/ocr-optimization/)
+- [如何对图像进行 OCR – 在 OCR 图像识别中执行 OCR](/ocr/zh/net/image-and-drawing-recognition/perform-ocr-on-image/)

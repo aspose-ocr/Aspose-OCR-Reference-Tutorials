@@ -254,4 +254,4 @@ Aspose OCR で **recognize text from image python** ができるようになっ�
 
 以下のチュートリアルは、本ガイドで示した手法に基づく関連トピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、独自の実装アプローチを探求したりするのに役立ちます。
 
-- [How to Run OCR on Invoices – Extract Text from Image with Python](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
+- [How to Run OCR on Invoices – Extract Text from Image with Python](/ocr/ja/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)

@@ -261,6 +261,6 @@ Har du frågor om andra språk, prestandaoptimering eller integration med Spring
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man OCR‑ar bildtext med språk med Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extrahera text från bild i Java med Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Konvertera bild till text i Java med Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Hur man OCR‑ar bildtext med språk med Aspose.OCR](/ocr/sv/java/ocr-operations/perform-ocr-language-selection/)
+- [Extrahera text från bild i Java med Aspose.OCR Detect Areas Mode](/ocr/sv/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Konvertera bild till text i Java med Aspose.OCR BufferedImage](/ocr/sv/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

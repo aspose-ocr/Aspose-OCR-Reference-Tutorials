@@ -68,7 +68,7 @@ var image = Image.Load(imagePath);
 
 Ha a fájl nem ugyanabban a mappában van, mint a végrehajtható állományod, állítsd be a megfelelő útvonalat. Az `Image.Load` hívás **konvertálja a képszöveget** egy belső reprezentációvá, amelyet az OCR motor megért.
 
-![hogyan használjuk az aspose OCR példát](/images/aspose-ocr-korean.png "hogyan használjuk az aspose OCR-t a koreai szöveg felismeréséhez")
+
 
 *Kép alternatív szövege: “hogyan használjuk az aspose OCR példát, amely egy koreai utcajelzést mutat.”*
 

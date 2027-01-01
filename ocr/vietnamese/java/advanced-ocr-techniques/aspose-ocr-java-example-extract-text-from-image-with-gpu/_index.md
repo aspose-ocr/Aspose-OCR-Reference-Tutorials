@@ -215,6 +215,6 @@ Có câu hỏi hoặc cần trợ giúp điều chỉnh cài đặt bộ nhớ c
 
 Các hướng dẫn sau đây đề cập tới các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm code mẫu đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [How to Set License and Verify Aspose.OCR License in Java](/ocr/vi/java/ocr-basics/set-license/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/vi/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/vi/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

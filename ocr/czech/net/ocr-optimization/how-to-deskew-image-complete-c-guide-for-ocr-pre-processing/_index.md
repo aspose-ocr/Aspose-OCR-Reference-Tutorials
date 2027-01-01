@@ -210,4 +210,4 @@ Jste připraveni na další výzvu? Zkuste rozšířit pipeline tak, aby zvláda
 
 Máte otázky nebo obtížný obrázek, který stále ne spolupracuje? Zanechte komentář níže a společně to vyřešíme. Šťastné kódování!
 
-![how to deskew image example](/images/deskew-example.png "Illustration of how to deskew image using Aspose OCR")
+

@@ -273,6 +273,6 @@ Bu uzantılar, temel deseni bozmadan belirli senaryolar için değer katar.
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan tam çalışan kod örnekleri içerir. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım‑adım açıklamalar sunar.
 
-- [Aspose.OCR .NET ile Görüntüden Metin Çıkarma](/ocr/english/net/image-and-drawing-recognition/)
-- [Aspose.OCR .NET için OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
-- [Aspose.OCR ile Dil Seçimi Kullanarak C#'ta Görüntü Metni Çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose.OCR .NET ile Görüntüden Metin Çıkarma](/ocr/tr/net/image-and-drawing-recognition/)
+- [Aspose.OCR .NET için OCR Optimizasyonu](/ocr/tr/net/ocr-optimization/)
+- [Aspose.OCR ile Dil Seçimi Kullanarak C#'ta Görüntü Metni Çıkarma](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)

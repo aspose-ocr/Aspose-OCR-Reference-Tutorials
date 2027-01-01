@@ -209,6 +209,6 @@ All diese Themen knüpfen an unsere sekundären Schlüsselwörter – **load ima
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren Projekten erkunden können.
 
-- [Wie man Bildtext mit Sprache mittels Aspose.OCR OCR‑t](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Text aus Bild mit Aspose OCR erkennen – Vollständiges Java‑OCR‑Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Text aus Bild mit Aspose.OCR im Erkennungs‑Bereich‑Modus extrahieren](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Wie man Bildtext mit Sprache mittels Aspose.OCR OCR‑t](/ocr/de/java/ocr-operations/perform-ocr-language-selection/)
+- [Text aus Bild mit Aspose OCR erkennen – Vollständiges Java‑OCR‑Tutorial](/ocr/de/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Text aus Bild mit Aspose.OCR im Erkennungs‑Bereich‑Modus extrahieren](/ocr/de/java/ocr-operations/perform-ocr-detect-areas-mode/)

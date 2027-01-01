@@ -276,6 +276,6 @@ Chúng ta đã bao quát mọi thứ cần thiết để **liệt kê mô hình*
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã nguồn hoạt động đầy đủ với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [How to Set Aspose OCR License and Verify It in Java](/ocr/english/java/ocr-basics/set-license/)
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/vi/net/ocr-configuration/ocr-operation-with-list/)
+- [How to Set Aspose OCR License and Verify It in Java](/ocr/vi/java/ocr-basics/set-license/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/vi/net/text-recognition/get-recognition-result/)

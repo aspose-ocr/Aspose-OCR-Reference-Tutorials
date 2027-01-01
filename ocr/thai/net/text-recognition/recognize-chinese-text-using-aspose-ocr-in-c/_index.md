@@ -250,4 +250,4 @@ Parallel.ForEach(imageFiles, file =>
 
 --- 
 
-![แผนภาพแสดงกระบวนการ OCR เพื่อจดจำข้อความจีน](ocr-flow.png)
+

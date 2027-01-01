@@ -258,6 +258,6 @@ Hai domande o un caso d'uso interessante? Lascia un commento, e continuiamo la c
 
 ## Cosa dovresti imparare dopo?
 
-- [Estrai testo da immagine con Aspose OCR – Guida passo‑passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Come ottenere risultati OCR con Aspose.OCR per .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Come fare OCR di PDF in .NET con Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [Estrai testo da immagine con Aspose OCR – Guida passo‑passo](/ocr/it/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Come ottenere risultati OCR con Aspose.OCR per .NET](/ocr/it/net/text-recognition/get-recognition-result/)
+- [Come fare OCR di PDF in .NET con Aspose.OCR](/ocr/it/net/text-recognition/recognize-pdf/)

@@ -204,6 +204,6 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [كيفية تشغيل OCR باستخدام Aspose AI – دليل خطوة بخطوة](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
-- [كيفية تصحيح نتائج OCR باستخدام Aspose OCR و Hugging Face – خطوة بخطوة](/ocr/english/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
-- [كيفية تحرير موارد OCR في بايثون – دليل خطوة بخطوة](/ocr/english/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/)
+- [كيفية تشغيل OCR باستخدام Aspose AI – دليل خطوة بخطوة](/ocr/ar/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
+- [كيفية تصحيح نتائج OCR باستخدام Aspose OCR و Hugging Face – خطوة بخطوة](/ocr/ar/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
+- [كيفية تحرير موارد OCR في بايثون – دليل خطوة بخطوة](/ocr/ar/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/)

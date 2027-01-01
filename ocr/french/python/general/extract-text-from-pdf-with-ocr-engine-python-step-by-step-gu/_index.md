@@ -40,7 +40,7 @@ Dans ce guide, nous parcourrons une solution pratique, de bout en bout, qui mont
 
 ---
 
-![Diagramme montrant le moteur OCR traitant un PDF et produisant du texte structuré.](images/ocr_flow.png "diagramme d'extraction de texte d'un pdf")
+
 
 *Texte alternatif de l'image : diagramme d'extraction de texte d'un pdf illustrant les étapes de traitement OCR.*
 

@@ -205,7 +205,7 @@ engine.load_image(downscaled_path)
 
 ## Vizualní shrnutí
 
-![Screenshot jak povolit GPU OCR](how_to_enable_gpu_ocr.png "jak povolit gpu pro python ocr engine")
+
 
 *Diagram ukazuje tok od načtení obrázku → GPU‑povolené OCR → výstup textu.*
 
@@ -232,6 +232,6 @@ Nyní, když jste zvládli **how to enable GPU** pro váš **python ocr engine**
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Extrahovat text z obrázku pomocí Aspose OCR – krok za krokem](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Extrahovat text z obrázků – základy OCR s Aspose.OCR pro Java](/ocr/english/java/ocr-basics/)
-- [Převést obrázek na text – provést OCR na obrázku z URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Extrahovat text z obrázku pomocí Aspose OCR – krok za krokem](/ocr/cs/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Extrahovat text z obrázků – základy OCR s Aspose.OCR pro Java](/ocr/cs/java/ocr-basics/)
+- [Převést obrázek na text – provést OCR na obrázku z URL](/ocr/cs/net/ocr-optimization/perform-ocr-on-image-from-url/)

@@ -40,7 +40,7 @@ Al final de este tutorial tendrás un script que **extrae texto de PDF** de form
 
 ---
 
-![Diagrama que muestra el motor OCR procesando un PDF y generando texto estructurado.](images/ocr_flow.png "extraer texto de pdf diagrama")
+
 
 *Texto alternativo de la imagen: diagrama que ilustra los pasos de procesamiento OCR para extraer texto de pdf.*
 

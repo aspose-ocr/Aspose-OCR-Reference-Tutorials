@@ -243,4 +243,4 @@ Em seguida, você pode explorar **como extrair texto** de PDFs, integrar a etapa
 
 Tem mais perguntas? Deixe um comentário, experimente o código em seus próprios documentos e feliz codificação! 
 
-![captura de tela do tutorial c# OCR mostrando saída do console](/images/csharp-ocr-tutorial.png "c# OCR tutorial – exemplo de saída do console")
+

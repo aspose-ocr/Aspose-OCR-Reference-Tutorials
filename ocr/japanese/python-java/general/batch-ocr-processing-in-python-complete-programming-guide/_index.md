@@ -241,5 +241,5 @@ YOUR_DIRECTORY/page5.png → 845 characters recognized
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、別の実装アプローチを自プロジェクトに取り入れたりするのに役立ちます。
 
-- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/ja/net/ocr-configuration/ocr-operation-with-list/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/ja/net/ocr-optimization/)

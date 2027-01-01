@@ -58,7 +58,7 @@ url: /th/net/text-recognition/recognize-text-from-image-in-c-a-complete-ocr-exam
 
 ---
 
-![แผนภาพแสดงกระบวนการจดจำข้อความจากรูปภาพโดยใช้ Aspose OCR ใน C#](/images/ocr-workflow.png "แผนภาพกระบวนการจดจำข้อความจากรูปภาพ")
+
 
 ## ขั้นตอนที่ 1: ติดตั้งแพ็กเกจ NuGet ของ Aspose.OCR
 
@@ -207,6 +207,6 @@ A: แปลงหน้าของ PDF เป็นภาพก่อน (เ�
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบอื่นในโครงการของคุณ.
 
-- [ดึงข้อความจากภาพ C# ด้วยการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [จดจำข้อความจากภาพด้วย Aspose OCR สำหรับหลายภาษา](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [วิธีดึงข้อความจากภาพโดยใช้ Aspose.OCR สำหรับ .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [ดึงข้อความจากภาพ C# ด้วยการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/th/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [จดจำข้อความจากภาพด้วย Aspose OCR สำหรับหลายภาษา](/ocr/th/net/ocr-settings/working-with-different-languages/)
+- [วิธีดึงข้อความจากภาพโดยใช้ Aspose.OCR สำหรับ .NET](/ocr/th/net/text-recognition/get-recognition-result/)

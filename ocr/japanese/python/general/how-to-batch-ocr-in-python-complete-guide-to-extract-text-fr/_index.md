@@ -189,5 +189,5 @@ A: もちろんです。まず各 PDF ページを画像に変換（例：`pdf2i
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [フォルダー上で OCR 操作を使用して画像からテキストを抽出](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Aspose.OCR for .NET を使用して ZIP アーカイブからテキストを抽出する方法](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [フォルダー上で OCR 操作を使用して画像からテキストを抽出](/ocr/ja/net/ocr-configuration/ocr-operation-with-folder/)
+- [Aspose.OCR for .NET を使用して ZIP アーカイブからテキストを抽出する方法](/ocr/ja/net/ocr-configuration/ocr-operation-with-archive/)

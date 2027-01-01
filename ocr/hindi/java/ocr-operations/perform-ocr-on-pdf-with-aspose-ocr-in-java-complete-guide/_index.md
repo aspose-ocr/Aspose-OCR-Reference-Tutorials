@@ -65,7 +65,7 @@ url: /hi/java/ocr-operations/perform-ocr-on-pdf-with-aspose-ocr-in-java-complete
 
 कोई अतिरिक्त नेटिव बाइनरी नहीं, कोई अस्पष्ट कॉन्फ़िग फ़ाइल नहीं—सिर्फ साधारण Java और एक ही Maven कोऑर्डिनेट।
 
-![perform ocr on pdf workflow diagram](images/ocr-workflow.png "perform ocr on pdf workflow")
+
 
 *(छवि वैकल्पिक पाठ: perform ocr on pdf workflow diagram)*
 
@@ -231,6 +231,6 @@ System.out.println("PDF converted to text file at " + output.toAbsolutePath());
 
 ## संबंधित ट्यूटोरियल्स
 
-- [PDF टेक्स्ट पहचानें – Aspose.OCR for Java के साथ OCR ऑपरेशन्स](/ocr/english/java/ocr-operations/)
-- [Aspose.OCR for Java में PDF दस्तावेज़ों की OCR पहचान](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [Aspose.OCR for Java का उपयोग करके URL से छवि से टेक्स्ट निकालने का तरीका](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [PDF टेक्स्ट पहचानें – Aspose.OCR for Java के साथ OCR ऑपरेशन्स](/ocr/hi/java/ocr-operations/)
+- [Aspose.OCR for Java में PDF दस्तावेज़ों की OCR पहचान](/ocr/hi/java/ocr-operations/recognize-pdf/)
+- [Aspose.OCR for Java का उपयोग करके URL से छवि से टेक्स्ट निकालने का तरीका](/ocr/hi/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

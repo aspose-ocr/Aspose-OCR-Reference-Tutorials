@@ -223,4 +223,4 @@ Redo för nästa utmaning? Prova att lägga till ett **language detection**‑st
 
 Lycka till med kodningen, och må dina bilder alltid vara perfekt raka! 
 
-![Illustration av ett korrigerat dokument efter deskewing](deskewed_example.png "hur man räta upp bild")
+

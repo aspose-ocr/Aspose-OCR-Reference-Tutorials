@@ -173,4 +173,4 @@ Sonraki adımlar? JSON’u bir arama indeksine besleyin, dil algılamasıyla bir
 
 Kenarı durumlar veya performans ayarlarıyla ilgili sorularınız mı var? Aşağıya yorum bırakın—mutlu kodlamalar! 
 
-![recognize text from image demo](/images/ocr-demo.png "Aspose OCR'un görüntüden metin tanıma sürecini gösteren diyagram")
+

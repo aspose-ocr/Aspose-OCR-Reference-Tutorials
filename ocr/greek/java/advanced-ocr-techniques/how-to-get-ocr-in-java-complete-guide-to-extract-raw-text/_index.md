@@ -65,7 +65,7 @@ url: /el/java/advanced-ocr-techniques/how-to-get-ocr-in-java-complete-guide-to-e
 
 ---
 
-![Διάγραμμα που απεικονίζει τη ροή εργασίας OCR, δείχνοντας πώς να λάβετε ακατέργαστο κείμενο OCR από μια εικόνα](/images/ocr-workflow.png){: .center alt="πώς να λάβετε ακατέργαστο κείμενο OCR ροή εργασίας"}
+
 
 ---
 
@@ -278,6 +278,6 @@ mvn compile exec:java -Dexec.mainClass=SpellCorrectDemo
 
 ## Σχετικά Tutorials
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/el/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/el/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/el/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

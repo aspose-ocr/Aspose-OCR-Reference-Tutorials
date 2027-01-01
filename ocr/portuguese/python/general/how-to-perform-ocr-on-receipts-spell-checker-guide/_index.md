@@ -69,7 +69,7 @@ Neste tutorial vamos percorrer todo o pipeline: carregar a imagem do recibo, exe
 
 Se você tem isso, vamos mergulhar—sem enrolação, apenas uma solução funcional que você pode copiar‑colar.
 
-![diagrama de exemplo de como realizar OCR](ocr_flow.png)
+
 
 ## Como Realizar OCR em Recibos – Visão Geral
 
@@ -238,5 +238,5 @@ Feliz codificação, e que seus recibos estejam sempre legíveis!
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/pt/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/pt/net/ocr-optimization/preprocessing-filters-for-image/)

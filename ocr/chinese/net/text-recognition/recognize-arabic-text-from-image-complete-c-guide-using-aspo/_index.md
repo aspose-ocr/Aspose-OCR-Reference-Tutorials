@@ -284,6 +284,6 @@ Vietnamese: Hoá đơn: 12345
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在已有技巧的基础上进一步深入。每篇资源都提供完整可运行的代码示例和逐步解释，帮助你掌握更多 API 功能并探索在项目中的替代实现方式。
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [recognize text image with Aspose OCR for multiple languages](/ocr/zh/net/ocr-settings/working-with-different-languages/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/zh/net/text-recognition/get-recognition-result/)

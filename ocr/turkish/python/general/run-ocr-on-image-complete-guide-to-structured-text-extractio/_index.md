@@ -150,7 +150,7 @@ img.save("annotated_output.png")
 img.show()
 ```
 
-![run OCR on image örneği, sınırlama kutularını gösteriyor](/images/ocr-bounding-boxes.png "run OCR on image – sınırlama kutusu katmanı")
+
 
 ---
 

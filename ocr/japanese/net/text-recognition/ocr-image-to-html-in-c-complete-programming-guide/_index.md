@@ -292,6 +292,6 @@ Happy coding, and may your OCR conversions be ever accurate! 🚀
 
 以下のチュートリアルは、本ガイドで示した手法に密接に関連するトピックを扱っており、追加の API 機能習得や代替実装アプローチの探求に役立ちます。各リソースには完全なコード例とステップバイステップの解説が含まれています。
 
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/ja/net/text-recognition/get-recognition-result/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/ja/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/ja/net/ocr-optimization/prepare-rectangles/)

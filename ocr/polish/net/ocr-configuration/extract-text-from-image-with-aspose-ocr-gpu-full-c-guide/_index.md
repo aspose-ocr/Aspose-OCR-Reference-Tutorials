@@ -45,7 +45,7 @@ Przejdziemy przez kompletny, gotowy do uruchomienia przykład w C#, wyjaśnimy, 
 
 ---
 
-![Diagram przedstawiający przepływ wyodrębniania tekstu z obrazu przy użyciu silnika Aspose OCR GPU](extract-text-from-image-aspose-ocr-gpu.png "wyodrębnianie tekstu z obrazu przy użyciu Aspose OCR GPU")
+
 
 ## Krok 1: Inicjalizacja silnika Aspose OCR do przetwarzania na GPU
 

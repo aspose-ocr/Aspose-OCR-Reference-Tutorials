@@ -35,7 +35,7 @@ Bu öğreticide, Aspose.OCR ile **OCR nasıl yapılır** gösteren bağımsız b
 
 Eğer bunlar size tanıdık geliyorsa, harika – hemen başlayalım.
 
-![how to perform OCR example](image.png){alt="OCR nasıl yapılır"}
+
 
 ## Aspose.OCR ile C#'ta OCR Nasıl Yapılır
 

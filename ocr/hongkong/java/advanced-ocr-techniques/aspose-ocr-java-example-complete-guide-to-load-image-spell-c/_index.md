@@ -67,7 +67,7 @@ public class AsposeOcrDemo {
 
 > **Why this matters:** `setImage` 呼叫是 **load image OCR** 的核心。若影像無效，引擎就沒有可辨識的內容，最終只會得到空字串或拋出例外。  
 
-![aspose ocr java example loading image](image.png){alt="Aspose OCR Java 示例載入影像"}
+
 
 ---
 
@@ -175,6 +175,6 @@ The OCR engine has successfully recognized and corrected the content.
 
 以下教學與本指南的技巧緊密相關，提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在專案中探索其他實作方式。
 
-- [如何在 Java 中設定授權並驗證 Aspose.OCR 授權](/ocr/english/java/ocr-basics/set-license/)
-- [如何使用 Aspose.OCR 以語言辨識影像文字](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Aspose OCR Java 示例 – 影像中辨識行](/ocr/english/java/advanced-ocr-techniques/recognize-lines/)
+- [如何在 Java 中設定授權並驗證 Aspose.OCR 授權](/ocr/zh-hant/java/ocr-basics/set-license/)
+- [如何使用 Aspose.OCR 以語言辨識影像文字](/ocr/zh-hant/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR Java 示例 – 影像中辨識行](/ocr/zh-hant/java/advanced-ocr-techniques/recognize-lines/)

@@ -301,6 +301,6 @@ The following tutorials cover closely related topics that build on the technique
 
 다음 튜토리얼들은 이 가이드에서 소개한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 다양한 구현 방법을 탐색할 수 있습니다.
 
-- [텍스트 이미지 추출 – Aspose.OCR for Java OCR 기본](/ocr/english/java/ocr-basics/)
-- [Java에서 Aspose.OCR BufferedImage 사용하여 이미지 텍스트 변환](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [텍스트 이미지 추출 – Aspose.OCR for Java OCR 기본](/ocr/ko/java/ocr-basics/)
+- [Java에서 Aspose.OCR BufferedImage 사용하여 이미지 텍스트 변환](/ocr/ko/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/ko/java/ocr-operations/perform-ocr-language-selection/)

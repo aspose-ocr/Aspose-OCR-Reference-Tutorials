@@ -69,7 +69,7 @@ Chúng tôi sẽ bắt đầu bằng cách cài đặt gói NuGet cần thiết,
 
 Nếu bạn đã có những thứ này, hãy bắt đầu.
 
-![ảnh chụp màn hình hướng dẫn OCR c#](ocr-demo.png "kết quả hướng dẫn OCR c# hiển thị đầu ra JSON")
+
 
 ## Hướng dẫn OCR c# – Cài đặt Aspose OCR Engine
 
@@ -206,6 +206,6 @@ Chúc lập trình vui vẻ, và hy vọng biên lai của bạn luôn dễ đ�
 
 ## Các hướng dẫn liên quan
 
-- [Trích xuất văn bản hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Trích xuất Văn bản từ Hình ảnh – Tối ưu hoá OCR với Aspose.OCR cho .NET](/ocr/english/net/ocr-optimization/)
-- [Cách sử dụng OCR - Nhận dạng hình ảnh mà không cần phát hiện vùng văn bản](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
+- [Trích xuất văn bản hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/vi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Trích xuất Văn bản từ Hình ảnh – Tối ưu hoá OCR với Aspose.OCR cho .NET](/ocr/vi/net/ocr-optimization/)
+- [Cách sử dụng OCR - Nhận dạng hình ảnh mà không cần phát hiện vùng văn bản](/ocr/vi/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)

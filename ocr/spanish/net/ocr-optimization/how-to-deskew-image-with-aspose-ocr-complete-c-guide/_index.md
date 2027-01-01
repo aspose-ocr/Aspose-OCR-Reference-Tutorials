@@ -205,4 +205,4 @@ Hemos cubierto **cómo enderezar una imagen** usando Aspose OCR, te hemos mostra
 
 ¿Tienes preguntas sobre un tipo de archivo específico o necesitas ayuda ajustando el valor de `ContrastBoost`? Deja un comentario abajo o visita los foros de Aspose. ¡Feliz codificación, y que tu OCR siempre sea impecable!  
 
-![Diagrama que muestra la imagen original inclinada a la izquierda y el resultado enderezado y limpiado a la derecha](deskew-diagram.png "Diagrama que muestra la imagen original inclinada y el resultado enderezado – ejemplo de cómo enderezar una imagen")
+

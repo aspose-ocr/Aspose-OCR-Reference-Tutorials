@@ -208,12 +208,12 @@ Hãy thử với những bức ảnh của bạn, điều chỉnh ngưỡng đ�
 
 Nếu gặp khó khăn, để lại bình luận bên dưới hoặc kiểm tra tài liệu chính thức của Aspose cho Java để biết các cập nhật API mới nhất. Chúc lập trình vui vẻ, và hy vọng các bản quét của bạn luôn thẳng!
 
-![Diagram illustrating automatic deskew of a tilted image before OCR extraction – auto deskew image process](auto-deskew-diagram.png "auto deskew image workflow")
+
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to calculate skew angle java using Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
-- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [How to calculate skew angle java using Aspose.OCR](/ocr/vi/java/ocr-basics/calculate-skew-angle/)
+- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/vi/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/vi/java/ocr-operations/perform-ocr-detect-areas-mode/)

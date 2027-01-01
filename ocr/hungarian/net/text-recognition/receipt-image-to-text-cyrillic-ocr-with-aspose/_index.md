@@ -114,7 +114,7 @@ OCR completed. Extracted text:
 
 Ez a **nyugta kép szöveggé** eredmény, amit kerestél.
 
-![receipt image to text example](receipt-ocr-example.png "Example of a receipt image being converted to text")
+
 
 *Kép alternatív szövege: nyugta kép szöveggé konvertálása, amelyen az Aspose OCR által kinyert cirill karakterek láthatók.*
 

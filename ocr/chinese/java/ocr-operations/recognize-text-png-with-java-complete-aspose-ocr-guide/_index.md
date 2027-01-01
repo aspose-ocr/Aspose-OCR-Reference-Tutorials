@@ -206,6 +206,6 @@ try {
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行扩展。每个资源都提供完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能，并在项目中探索替代实现方式。
 
-- [使用 Aspose.OCR BufferedImage 将图像转换为文本（Java）](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [使用 Aspose.OCR 进行语言识别图像文本](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [使用 Aspose.OCR 检测区域模式从图像中提取文本（Java）](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [使用 Aspose.OCR BufferedImage 将图像转换为文本（Java）](/ocr/zh/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [使用 Aspose.OCR 进行语言识别图像文本](/ocr/zh/java/ocr-operations/perform-ocr-language-selection/)
+- [使用 Aspose.OCR 检测区域模式从图像中提取文本（Java）](/ocr/zh/java/ocr-operations/perform-ocr-detect-areas-mode/)

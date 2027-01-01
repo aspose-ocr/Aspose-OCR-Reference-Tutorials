@@ -41,7 +41,7 @@ Dans ce guide, nous vous montrerons comment **convertir des images manuscrites**
 
 C'est tout. Aucun service externe, aucune clé API, juste un moteur local capable d'**effectuer une OCR sur une image**.
 
-![capture d'écran d'effectuer OCR sur une image montrant l'éditeur de code avec le script OCR](example.png)
+
 
 *Texte alternatif : capture d'écran d'effectuer OCR sur une image montrant l'éditeur de code avec le script OCR.*
 

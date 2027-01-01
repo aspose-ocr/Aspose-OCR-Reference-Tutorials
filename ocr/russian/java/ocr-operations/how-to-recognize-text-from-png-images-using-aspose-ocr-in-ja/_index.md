@@ -204,6 +204,6 @@ Recognized text: Hello, world! This is a sample PNG image.
 
 ## Следующие шаги
 
-- [Распознавание текста из изображения с Aspose OCR – Полное руководство по Java](/ocr/english/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/)
-- [Пакетное OCR изображений в Java – Быстрое извлечение текста из PNG‑файлов](/ocr/english/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-- [распознавание текстового изображения с использованием Aspose OCR GPU – Java](/ocr/english/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)
+- [Распознавание текста из изображения с Aspose OCR – Полное руководство по Java](/ocr/ru/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/)
+- [Пакетное OCR изображений в Java – Быстрое извлечение текста из PNG‑файлов](/ocr/ru/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
+- [распознавание текстового изображения с использованием Aspose OCR GPU – Java](/ocr/ru/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)

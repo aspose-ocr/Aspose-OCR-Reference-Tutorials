@@ -207,4 +207,4 @@ Hello World!
 
 有任何問題或遇到仍無法處理的影像嗎？在下方留言，我們會一起排除故障。祝開發愉快！
 
-![如何校正影像傾斜範例](/images/deskew-example.png "使用 Aspose OCR 校正影像的示意圖")
+

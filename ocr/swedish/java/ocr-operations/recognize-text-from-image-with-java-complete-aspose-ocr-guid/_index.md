@@ -72,7 +72,7 @@ No prior experience with Aspose is required; just a basic Java setup and an imag
 
 If you prefer a quick start, just download the JAR from the Aspose website and add it to your classpath.
 
-![Diagram som visar OCR-arbetsflöde som igenkänner text från bild och extraherar tekniskt innehåll](ocr-workflow.png){alt="igenkänna text från bild arbetsflödesdiagram"}
+
 
 ## Steg 1: Initiera Aspose OCR-motorn
 
@@ -196,6 +196,6 @@ Feel free to drop a comment if you run into any snags, or share how you customiz
 
 ## Relaterade handledningar
 
-- [igenkänna text bild med Aspose OCR – Full Java OCR-handledning](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Extrahera text från bild Java med Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Hur man OCR:ar bildtext med språk med Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [igenkänna text bild med Aspose OCR – Full Java OCR-handledning](/ocr/sv/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Extrahera text från bild Java med Aspose.OCR Detect Areas Mode](/ocr/sv/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Hur man OCR:ar bildtext med språk med Aspose.OCR](/ocr/sv/java/ocr-operations/perform-ocr-language-selection/)

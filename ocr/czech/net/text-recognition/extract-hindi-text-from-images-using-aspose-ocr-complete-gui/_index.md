@@ -77,7 +77,7 @@ V tomto tutoriálu projdeme vše, co potřebujete k *převodu obrázku na text*,
 
 > **Požadavek:** .NET 6.0 nebo novější, základní znalost C#, a obrázek obsahující hindské znaky (např. `hindi-sample.png`). Předchozí zkušenost s OCR není vyžadována.
 
-![ukázka extrahování hindského textu](image.png "Snímek obrazovky zobrazující extrahovaný hindský text v konzoli")
+
 
 ## Instalace Aspose OCR a nastavení projektu
 
@@ -201,6 +201,6 @@ Máte otázky ohledně okrajových případů nebo ladění výkonu? Zanechte ko
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Extrahování textu z obrázku C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [rozpoznání textu z obrázku s Aspose OCR pro více jazyků](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Extrahování textu z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
+- [Extrahování textu z obrázku C# s výběrem jazyka pomocí Aspose.OCR](/ocr/cs/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [rozpoznání textu z obrázku s Aspose OCR pro více jazyků](/ocr/cs/net/ocr-settings/working-with-different-languages/)
+- [Extrahování textu z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/cs/net/ocr-optimization/)

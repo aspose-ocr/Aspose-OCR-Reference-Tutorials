@@ -206,6 +206,6 @@ Als je vergeet een bestand mee te sturen, krijg je:
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functionaliteiten onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe tekst uit afbeelding extraheren vanuit een stream met Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Tekst uit afbeelding extraheren – OCR‑optimalisatie met Aspose.OCR voor .NET](/ocr/english/net/ocr-optimization/)
-- [Afbeeldingstekst extraheren in C# met taalselectie via Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Hoe tekst uit afbeelding extraheren vanuit een stream met Aspose OCR](/ocr/nl/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Tekst uit afbeelding extraheren – OCR‑optimalisatie met Aspose.OCR voor .NET](/ocr/nl/net/ocr-optimization/)
+- [Afbeeldingstekst extraheren in C# met taalselectie via Aspose.OCR](/ocr/nl/net/ocr-configuration/ocr-operation-with-language-selection/)

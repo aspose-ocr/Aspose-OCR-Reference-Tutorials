@@ -251,6 +251,6 @@ class Program
 
 以下教學涵蓋與本指南技術緊密相關的主題，並以完整可執行的程式碼範例與逐步說明，協助您掌握其他 API 功能，並在專案中探索替代實作方式。
 
-- [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [How to Calculate OCR with Aspose.OCR for .NET](/ocr/english/net/)
+- [OCR Post Processing – Get Character Choices](/ocr/zh-hant/net/text-recognition/get-choices-for-recognized-characters/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/zh-hant/java/ocr-operations/perform-ocr-language-selection/)
+- [How to Calculate OCR with Aspose.OCR for .NET](/ocr/zh-hant/net/)

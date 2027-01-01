@@ -157,4 +157,4 @@ Thank you for your business!
 
 برمجة سعيدة، ولتكن دفعات OCR خالية من الأخطاء!  
 
-![Diagram of batch OCR images process](batch-ocr-images-diagram.png "Batch OCR images workflow")
+

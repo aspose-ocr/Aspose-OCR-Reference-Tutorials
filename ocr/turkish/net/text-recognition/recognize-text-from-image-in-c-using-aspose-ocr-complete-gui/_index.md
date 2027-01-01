@@ -111,7 +111,7 @@ Motor hazır olduğuna göre, ona bir görüntü vermemiz gerekiyor. Çoğu ger�
 ```
 
 > **Görsel örneği**  
-> ![Sample PNG containing Cyrillic text used to recognize text from image](cyrillic_sample.png)
+> 
 
 `OcrImage.FromFile` metodu PNG, JPEG, BMP ve birkaç diğer formatı destekler. Bir `Stream` ile çalışmanız (ör. bir web API'sinden) gerekirse, `Stream` nesnelerini kabul eden bir aşırı yükleme de mevcuttur.
 
@@ -240,6 +240,6 @@ Bu kılavuz size yardımcı olduysa, bir ⭐ verin, bir ekip arkadaşınızla pa
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.OCR kullanarak dil seçimiyle C# görüntü metni çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Birden fazla dil için Aspose OCR ile görüntü metni tanıma](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Görüntüden Metin Çıkarma – .NET için Aspose.OCR ile OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
+- [Aspose.OCR kullanarak dil seçimiyle C# görüntü metni çıkarma](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Birden fazla dil için Aspose OCR ile görüntü metni tanıma](/ocr/tr/net/ocr-settings/working-with-different-languages/)
+- [Görüntüden Metin Çıkarma – .NET için Aspose.OCR ile OCR Optimizasyonu](/ocr/tr/net/ocr-optimization/)

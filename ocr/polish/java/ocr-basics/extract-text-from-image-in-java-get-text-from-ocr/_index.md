@@ -76,7 +76,7 @@ Po przeczytaniu tego przewodnika będziesz mieć samodzielny program, który odc
 
 ---
 
-![Diagram przedstawiający przepływ wyodrębniania tekstu z obrazu przy użyciu silnika OCR w Javie](/images/extract-text-from-image-java.png)
+
 
 *Alt text: Diagram przedstawiający przepływ wyodrębniania tekstu z obrazu przy użyciu silnika OCR w Javie.*
 
@@ -289,6 +289,6 @@ Przeszliśmy przez wszystko, co potrzebne, aby **wyodrębnić tekst z obrazu** p
 
 ## Powiązane samouczki
 
-- [rozpoznaj tekst na obrazie przy użyciu Aspose OCR – Pełny samouczek OCR w Javie](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Jak wykonać OCR tekstu obrazu z językiem przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Konwertuj obraz na tekst w Javie przy użyciu Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [rozpoznaj tekst na obrazie przy użyciu Aspose OCR – Pełny samouczek OCR w Javie](/ocr/pl/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Jak wykonać OCR tekstu obrazu z językiem przy użyciu Aspose.OCR](/ocr/pl/java/ocr-operations/perform-ocr-language-selection/)
+- [Konwertuj obraz na tekst w Javie przy użyciu Aspose.OCR BufferedImage](/ocr/pl/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

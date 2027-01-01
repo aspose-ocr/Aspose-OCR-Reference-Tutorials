@@ -133,7 +133,7 @@ This is a sample image containing text.
 
 Αυτή η έξοδος αποδεικνύει ότι έχουμε μετατρέψει επιτυχώς **converted image to text**. Η κονσόλα τώρα εμφανίζει τους ακριβείς χαρακτήρες που ανίχνευσε το OCR engine, επιτρέποντάς σας να τους επεξεργαστείτε, αποθηκεύσετε ή αναλύσετε περαιτέρω.
 
-![Convert image to text console output](convert-image-to-text.png){alt="Έξοδος κονσόλας μετατροπής εικόνας σε κείμενο που δείχνει το αναγνωρισμένο κείμενο από ένα δείγμα εικόνας"}
+
 
 ## Διαχείριση Κοινών Ακραίων Περιπτώσεων
 
@@ -254,6 +254,6 @@ Next
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικά θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετα χαρακτηριστικά API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Εξάγετε Κείμενο από Εικόνα Χρησιμοποιώντας το Aspose.OCR για .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας το Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Πώς να Εκτελέσετε Εξαγωγή Κειμένου Εικόνας από Stream Χρησιμοποιώντας το Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Πώς να Εξάγετε Κείμενο από Εικόνα Χρησιμοποιώντας το Aspose.OCR για .NET](/ocr/el/net/text-recognition/get-recognition-result/)
+- [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας το Aspose.OCR](/ocr/el/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Πώς να Εκτελέσετε Εξαγωγή Κειμένου Εικόνας από Stream Χρησιμοποιώντας το Aspose OCR](/ocr/el/net/image-and-drawing-recognition/recognize-image-from-stream/)

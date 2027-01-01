@@ -195,6 +195,6 @@ Feliz codificação, e que seus pipelines OCR sejam sempre precisos!
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extract Text from Images Using Aspose.OCR – Allowed Characters](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
-- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/pt/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text from Images Using Aspose.OCR – Allowed Characters](/ocr/pt/java/advanced-ocr-techniques/specify-allowed-characters/)
+- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/pt/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

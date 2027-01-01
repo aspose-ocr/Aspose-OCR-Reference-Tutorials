@@ -261,6 +261,6 @@ Kodlamaktan keyif alın ve doğru OCR'ın net bir görüntü ve doğru dil model
 
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.OCR for .NET kullanarak Görüntüden Metin Çıkarma](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Aspose.OCR kullanarak dil seçimiyle C#'ta görüntü metni çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose OCR kullanarak Akıştan Görüntü Metni Çıkarma](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Aspose.OCR for .NET kullanarak Görüntüden Metin Çıkarma](/ocr/tr/net/text-recognition/get-recognition-result/)
+- [Aspose.OCR kullanarak dil seçimiyle C#'ta görüntü metni çıkarma](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose OCR kullanarak Akıştan Görüntü Metni Çıkarma](/ocr/tr/net/image-and-drawing-recognition/recognize-image-from-stream/)

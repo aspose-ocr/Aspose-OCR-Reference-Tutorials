@@ -29,7 +29,7 @@ Já precisou processar uma pilha de notas fiscais escaneadas em um instante, mas
 
 Pense nisso como um passo‑a‑passo de intervalo de café — sem enrolação, apenas os trechos que você pode copiar‑colar no Visual Studio e ver a mágica acontecer. Ao final você terá um aplicativo console C# autônomo que roda em qualquer máquina Windows moderna com GPU NVIDIA ou AMD.
 
-![how to use aspose OCR with GPU](/images/aspose-gpu-example.png)
+
 
 ## O Que Você Precisa
 

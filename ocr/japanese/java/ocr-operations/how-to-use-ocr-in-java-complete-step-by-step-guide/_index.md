@@ -190,4 +190,4 @@ Java で **how to use OCR** を最初から最後までカバーしました：�
 
 OCR、画像前処理、または Java との統合についてさらに質問がありますか？ コメントを残してください。ハッピーコーディング！
 
-![OCR の使用例](/images/ocr-demo.png "how to use OCR – 前処理と結果を示す Java の例")
+

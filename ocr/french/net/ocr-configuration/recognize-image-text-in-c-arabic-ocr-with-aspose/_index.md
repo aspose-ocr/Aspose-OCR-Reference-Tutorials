@@ -46,7 +46,7 @@ Nous couvrirons tout ce qui pourrait vous intéresser : pourquoi vous devez char
 
 Aucun autre outil tiers n'est requis ; Aspose gère tout, du décodage d'image à la gestion du modèle de langue.
 
-![recognize image text example](/images/recognize-image-text-arabic-receipt.png "Diagram showing recognize image text from an Arabic receipt")
+
 
 ## Étape 1 : Configurer le projet et installer Aspose OCR
 

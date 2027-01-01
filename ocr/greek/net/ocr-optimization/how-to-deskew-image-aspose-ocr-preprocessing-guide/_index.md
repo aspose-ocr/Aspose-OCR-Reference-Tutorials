@@ -214,4 +214,4 @@ class PreprocessDemo
 
 Έχετε ερωτήσεις ή κάποιο παράξενο edge case; Αφήστε ένα σχόλιο και ας το λύσουμε μαζί. Καλό coding!  
 
-![how to deskew image example](deskew-example.png "how to deskew image example")
+

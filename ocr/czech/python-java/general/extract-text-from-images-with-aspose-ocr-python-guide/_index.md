@@ -42,7 +42,7 @@ Na konci budete mít znovupoužitelný skript, který **extrahuje text z obrázk
 
 ---
 
-![Extract text from images example](/images/ocr-extract-text.png "extract text from images")
+
 
 *Alt text obrázku: “příklad extrakce textu z obrázků pomocí Aspose OCR v Pythonu”*
 

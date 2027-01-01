@@ -76,7 +76,7 @@ W tym samouczku przeprowadzimy praktyczny przykład, który pokazuje **jak przet
 5. **Uruchom OCR** na zaszumionym niemieckim skanie.  
 6. **Wypisz wyodrębniony tekst**, aby zweryfikować wynik.
 
-![jak przetwarzać obrazy pod OCR przykład](image.png "jak przetwarzać obrazy pod OCR przykład")
+
 
 ## Krok 1: Utwórz instancję silnika OCR
 
@@ -218,6 +218,6 @@ Powodzenia w kodowaniu i niech Twój OCR będzie zawsze precyzyjny!
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Wyodrębnij tekst z obrazu C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Jak ustawić wartość progu w rozpoznawaniu obrazu OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [Jak wykonać OCR obrazu – Przeprowadź OCR na obrazie w rozpoznawaniu obrazu OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Wyodrębnij tekst z obrazu C# z wyborem języka przy użyciu Aspose.OCR](/ocr/pl/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Jak ustawić wartość progu w rozpoznawaniu obrazu OCR](/ocr/pl/net/ocr-settings/set-threshold-value/)
+- [Jak wykonać OCR obrazu – Przeprowadź OCR na obrazie w rozpoznawaniu obrazu OCR](/ocr/pl/net/image-and-drawing-recognition/perform-ocr-on-image/)

@@ -179,7 +179,7 @@ Nyní vaše aplikace **zpracovává obrázky OCR** v reálném čase, převádí
 
 ## Vizualizace
 
-![příklad převodu obrázků na text](/images/convert-images-to-text.png "diagram pracovního postupu převodu obrázků na text")
+
 
 *Diagram výše vizualizuje celý tok: příchozí obrázky → hromadné OCR → soubory s prostým textem.*
 

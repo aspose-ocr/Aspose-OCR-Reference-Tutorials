@@ -262,6 +262,6 @@ if __name__ == "__main__":
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、実装例とステップバイステップの解説が含まれており、API の追加機能や代替実装アプローチを自分のプロジェクトで活用できるようになります。
 
-- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/ja/java/ocr-operations/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/ja/net/text-recognition/recognize-pdf/)
+- [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/ja/net/ocr-configuration/ocr-operation-with-archive/)

@@ -35,7 +35,7 @@ Du kanske undrar varför du skulle begränsa OCR till en rektangel istället fö
 
 Det är allt. Inga extra OCR‑motorer, inga inhemska binärer, bara ren Java och Aspose.
 
-![Aspose OCR Java‑exempel skärmbild](/images/aspose-ocr-java-example.png "Aspose OCR Java‑exempel som visar regionsextraktion")
+
 
 ## Aspose OCR Java‑exempel – Initiera OCR‑motorn
 

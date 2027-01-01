@@ -251,7 +251,7 @@ Du har nu en komplett, end‑to‑end‑lösning för **konvertera anteckningar 
 
 Känn dig fri att justera exemplet, lägga till dina egna ordlistor och dela dina erfarenheter i kommentarerna. Lycka till med kodandet!
 
-![Screenshot showing corrected OCR output for handwritten notes](/images/ocr_handwritten_notes_result.png "ocr handwritten notes output")
+
 
 ---
 

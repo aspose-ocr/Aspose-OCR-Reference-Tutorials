@@ -246,6 +246,6 @@ public class RoiDemo {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้ทางเลือกในโครงการของคุณ
 
-- [วิธีการจดจำสี่เหลี่ยมหน้ากระดาษสำหรับการจดจำข้อความ OCR ใน Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-- [ดึงข้อความจากภาพ Java ด้วย Aspose.OCR โหมดตรวจจับพื้นที่](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [วิธี OCR ข้อความภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [วิธีการจดจำสี่เหลี่ยมหน้ากระดาษสำหรับการจดจำข้อความ OCR ใน Aspose.OCR](/ocr/th/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [ดึงข้อความจากภาพ Java ด้วย Aspose.OCR โหมดตรวจจับพื้นที่](/ocr/th/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [วิธี OCR ข้อความภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/th/java/ocr-operations/perform-ocr-language-selection/)

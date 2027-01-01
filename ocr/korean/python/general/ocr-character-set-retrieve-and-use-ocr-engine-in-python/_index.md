@@ -162,7 +162,7 @@ def plot_character_grid(chars, title="OCR Character Set"):
 plot_character_grid(latin_chars, title="Latin OCR Character Set")
 ```
 
-> **Image alt text:** ![OCR character set diagram](ocr_character_set.png){alt="OCR character set overview"}
+> **Image alt text:** 
 
 이 다이어그램은 핵심 솔루션에 필수는 아니지만, **OCR 엔진** 메타데이터를 단순 출력 이상으로 활용할 수 있음을 보여줍니다.
 
@@ -241,6 +241,6 @@ def plot_character_grid(chars, title="OCR Character Set"):
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 포함하고 있어, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
-- [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Aspose OCR Tutorial – Optical Character Recognition](/ocr/ko/)
+- [OCR Post Processing – Get Character Choices](/ocr/ko/net/text-recognition/get-choices-for-recognized-characters/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/ko/net/ocr-settings/set-threshold-value/)

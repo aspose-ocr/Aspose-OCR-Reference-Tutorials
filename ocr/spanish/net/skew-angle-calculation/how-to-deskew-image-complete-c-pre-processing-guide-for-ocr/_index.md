@@ -134,7 +134,7 @@ Thank you for your business!
 
 Si la salida se ve distorsionada, verifica la imagen original—un desenfoque excesivo o una oscuridad extrema podrían requerir pre‑procesamiento adicional (p. ej., un `SharpenFilter`).
 
-![ejemplo de cómo enderezar una imagen](images/deskewed_example.png "cómo enderezar una imagen – antes y después del procesamiento")
+
 
 *La imagen anterior muestra la escaneada original inclinada a la izquierda y la versión corregida, sin ruido y con alto contraste a la derecha.*
 

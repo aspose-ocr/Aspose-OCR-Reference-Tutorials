@@ -201,4 +201,4 @@ Co dalej? Spróbuj wyłączyć flagę GPU, aby zobaczyć różnicę w wydajnośc
 
 Miłego kodowania i niech Twoje paragony zawsze będą czytelne!  
 
-![run OCR on image example](/images/run-ocr-on-image.png "run OCR on image – Java example")
+

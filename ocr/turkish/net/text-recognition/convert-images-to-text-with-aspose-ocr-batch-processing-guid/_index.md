@@ -196,6 +196,6 @@ Sırada ne? Konsol çıktısını bir CSV dosyasına yönlendirin, görüntüler
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/tr/net/ocr-configuration/ocr-operation-with-list/)
+- [Extract Text from Images Using OCR Operation on Folders](/ocr/tr/net/ocr-configuration/ocr-operation-with-folder/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)

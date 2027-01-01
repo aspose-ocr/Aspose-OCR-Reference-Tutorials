@@ -40,7 +40,7 @@ Kami akan memandu Anda melalui pemasangan Aspose OCR, mengonfigurasi mesin untuk
 
 Jika ada yang belum Anda kenal, jangan khawatir—menginstal paket NuGet semudah meng‑klik kanan proyek Anda → **Manage NuGet Packages** → cari **Aspose.OCR** dan tekan **Install**.  
 
-![contoh cara OCR bahasa Jepang](/images/ocr-japanese-demo.png "demonstrasi cara OCR bahasa Jepang")
+
 
 ## Langkah 1: Buat OCR Engine – Inti dari **bagaimana cara OCR bahasa Jepang**
 

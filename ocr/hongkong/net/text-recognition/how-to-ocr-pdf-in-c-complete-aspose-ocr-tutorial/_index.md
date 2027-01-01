@@ -232,4 +232,4 @@ A: 將密碼作為第三個參數傳入：`ocrEngine.RecognizePdf(path, selected
 我們已完整說明 **Aspose OCR 教程 C#**，展示了 **如何 OCR PDF** 檔案、針對特定頁面以及取得文字與信心分數的方式。依循這些步驟並套用效能技巧，你就能可靠地 **從 PDF 中擷取文字**——即使面對龐大、掃描的文件。  
 試著在自己的 PDF 上執行，調整頁面清單，看看多快就能將無法閱讀的掃描檔轉換為可搜尋的文字。祝開發愉快！
 
-![how to ocr pdf](/images/how-to-ocr-pdf.png "how to OCR PDF – Aspose OCR example")
+

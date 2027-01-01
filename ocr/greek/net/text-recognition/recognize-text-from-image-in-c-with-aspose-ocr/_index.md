@@ -190,7 +190,7 @@ foreach (var path in images)
 
 Όλες αυτές οι επεκτάσεις βασίζονται στο ίδιο βασικό μοτίβο: φορτώστε άδεια, δημιουργήστε κινητήρα, δώστε εικόνα, και διαβάστε το κείμενο.
 
-![Screenshot of console showing recognized text from image](/images/ocr-result.png "σcreenshot αποτελέσματος αναγνώρισης κειμένου από εικόνα")
+
 
 ## Συμπέρασμα  
 

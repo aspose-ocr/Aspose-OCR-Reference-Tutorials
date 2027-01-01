@@ -253,6 +253,6 @@ Thank you for your business!  -->  {X=12,Y=112,Width=300,Height=22}
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/ja/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/ja/net/ocr-optimization/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/ja/net/text-recognition/get-recognition-result/)

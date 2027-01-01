@@ -76,7 +76,7 @@ Bu öğreticide, **loads an image for OCR** yapan tam çalışan bir C# program�
 
 > **Önkoşullar** – .NET 6+ (veya .NET Framework 4.7.2+), Visual Studio 2022 (veya istediğiniz herhangi bir IDE) ve geçerli bir Aspose.OCR NuGet lisansına ihtiyacınız var. Dil paketleri bir kez indirildikten sonra internet bağlantısı gerekmez.
 
-![ocr chinese simplified example](ocr-chinese-simplified.png "ocr chinese simplified offline demo")
+
 
 ## Adım 1: Aspose.OCR'yi Kurun ve Dil Paketlerini İndirin
 
@@ -273,6 +273,6 @@ OCR, dil paketleri veya performans ayarlamaları hakkında daha fazla sorunuz mu
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.OCR Kullanarak Dil ile Görüntü Metnini OCR Yapma](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Aspose OCR ile Çoklu Diller için Metin Görüntüsü Tanıma](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Aspose OCR ile Metin Görüntüsü Tanıma – Tam Java OCR Öğreticisi](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Aspose.OCR Kullanarak Dil ile Görüntü Metnini OCR Yapma](/ocr/tr/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR ile Çoklu Diller için Metin Görüntüsü Tanıma](/ocr/tr/net/ocr-settings/working-with-different-languages/)
+- [Aspose OCR ile Metin Görüntüsü Tanıma – Tam Java OCR Öğreticisi](/ocr/tr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

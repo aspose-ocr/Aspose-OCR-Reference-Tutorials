@@ -184,7 +184,7 @@ Nếu bạn xử lý một cuốn sách nhiều trang, console sẽ hiển thị
 
 Dưới đây là một hình minh hoạ nhanh về quy trình làm việc. Văn bản alt được viết chuẩn SEO.
 
-![luồng công việc OCR PDF hiển thị khởi tạo engine, cài đặt ngôn ngữ, tùy chọn render, nhận dạng và trích xuất văn bản](/images/ocr-workflow.png)
+
 
 *Biểu đồ không bắt buộc để code chạy, nhưng nó giúp những người học bằng hình ảnh thấy được vị trí của mỗi bước trong quy trình.*
 
@@ -206,6 +206,6 @@ Chúc lập trình vui vẻ, và hy vọng các tài liệu đã quét của b�
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Nhận Diện Văn Bản PDF – Các Hoạt Động OCR với Aspose.OCR cho Java](/ocr/english/java/ocr-operations/)
-- [Cách OCR Văn Bản Ảnh Với Ngôn Ngữ Sử Dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Cách OCR PDF trong .NET với Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [Nhận Diện Văn Bản PDF – Các Hoạt Động OCR với Aspose.OCR cho Java](/ocr/vi/java/ocr-operations/)
+- [Cách OCR Văn Bản Ảnh Với Ngôn Ngữ Sử Dụng Aspose.OCR](/ocr/vi/java/ocr-operations/perform-ocr-language-selection/)
+- [Cách OCR PDF trong .NET với Aspose.OCR](/ocr/vi/net/text-recognition/recognize-pdf/)

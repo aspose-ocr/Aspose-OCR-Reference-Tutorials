@@ -211,6 +211,6 @@ Please remit payment within 30 days.
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [AspOCR の使い方: .NET 用画像 OCR フィルタの前処理](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [OCR 画像前処理の傾き角度計算](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
-- [OCR 画像認識で閾値を設定する方法](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [AspOCR の使い方: .NET 用画像 OCR フィルタの前処理](/ocr/ja/net/ocr-optimization/preprocessing-filters-for-image/)
+- [OCR 画像前処理の傾き角度計算](/ocr/ja/net/skew-angle-calculation/calculate-skew-angle/)
+- [OCR 画像認識で閾値を設定する方法](/ocr/ja/net/ocr-settings/set-threshold-value/)

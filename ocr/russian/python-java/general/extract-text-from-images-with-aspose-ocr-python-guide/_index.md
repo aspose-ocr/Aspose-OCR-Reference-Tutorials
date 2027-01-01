@@ -43,7 +43,7 @@ url: /ru/python-java/general/extract-text-from-images-with-aspose-ocr-python-gui
 
 ---
 
-![Extract text from images example](/images/ocr-extract-text.png "extract text from images")
+
 
 *Текст альтернативы изображения: “извлечение текста из изображений с помощью Aspose OCR в Python”*
 

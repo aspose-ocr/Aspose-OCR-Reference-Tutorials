@@ -212,4 +212,4 @@ Futtasd a kódot, cseréld le a mintaképeket a sajátjaidra, és kísérletezz 
 
 Boldog kódolást, és legyen a szövegkinyerési kalandod hibamentes! 
 
-![hogyan végezzünk OCR példát](/images/ocr-demo.png "hogyan végezzünk OCR példát")
+

@@ -257,6 +257,6 @@ Máte otázky nebo narazíte na ohraničený případ? Zanechte komentář níž
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak extrahovat text z obrázku z URL pomocí Aspose.OCR pro Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [Převod obrázku na text v Javě pomocí Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [Extrahování textu z obrázku v Javě s Aspose.OCR Detekcí oblastí](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Jak extrahovat text z obrázku z URL pomocí Aspose.OCR pro Java](/ocr/cs/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Převod obrázku na text v Javě pomocí Aspose.OCR BufferedImage](/ocr/cs/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Extrahování textu z obrázku v Javě s Aspose.OCR Detekcí oblastí](/ocr/cs/java/ocr-operations/perform-ocr-detect-areas-mode/)

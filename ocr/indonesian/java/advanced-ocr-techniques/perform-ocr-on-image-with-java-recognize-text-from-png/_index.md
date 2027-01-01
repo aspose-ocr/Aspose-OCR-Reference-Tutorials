@@ -219,7 +219,7 @@ Anda akan melihat **corrected text** tercetak, mengonfirmasi bahwa Anda telah be
 
 ## Ringkasan Visual
 
-![Contoh perform OCR pada gambar](/images/ocr-example.png){alt="perform OCR on image – before and after spell correction"}
+
 
 Screenshot menggambarkan PNG berisik di sebelah kiri dan output bersih yang telah dikoreksi ejaannya di sebelah kanan.
 

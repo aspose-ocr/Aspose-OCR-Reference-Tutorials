@@ -292,6 +292,6 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم استعراضها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [Improve OCR Accuracy with Aspose OCR & AI Post‑Processor](/ocr/english/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/)
-- [how to improve ocr with Aspose OCR & AI – Step‑by‑Step Guide](/ocr/english/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide/)
-- [Boost OCR Accuracy with Aspose OCR – Complete Python Guide](/ocr/english/python-java/general/improve-ocr-accuracy-with-aspose-ocr-complete-python-guide/)
+- [Improve OCR Accuracy with Aspose OCR & AI Post‑Processor](/ocr/ar/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/)
+- [how to improve ocr with Aspose OCR & AI – Step‑by‑Step Guide](/ocr/ar/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide/)
+- [Boost OCR Accuracy with Aspose OCR – Complete Python Guide](/ocr/ar/python-java/general/improve-ocr-accuracy-with-aspose-ocr-complete-python-guide/)

@@ -248,12 +248,12 @@ Mi a következő lépés? Próbáld meg a kinyert karakterláncokat egy keresői
 
 Van kérdésed titkosított PDF‑ek kezelésével vagy felhő‑tárolóval való integrációval kapcsolatban? Írj egy megjegyzést alább—boldog kódolást! 
 
-![Diagram a OCR PDF munkafolyamatáról – hogyan OCR PDF, PDF betöltése streamből, oldalak felismerése és szöveg kinyerése](ocr-pdf-workflow.png "hogyan OCR PDF munkafolyamat diagram")
+
 
 ## Mit Tanulj Meg Következőként?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépés‑ről‑lépésre magyarázatokkal, hogy segítsenek további API funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében a saját projektjeidben.
 
-- [Hogyan OCR PDF-et .NET‑ben az Aspose.OCR‑rel](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Hogyan nyerjünk ki szöveget képből az Aspose.OCR for .NET segítségével](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Hogyan nyerjünk ki szöveget ZIP archívumokból az Aspose.OCR for .NET használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [Hogyan OCR PDF-et .NET‑ben az Aspose.OCR‑rel](/ocr/hu/net/text-recognition/recognize-pdf/)
+- [Hogyan nyerjünk ki szöveget képből az Aspose.OCR for .NET segítségével](/ocr/hu/net/text-recognition/get-recognition-result/)
+- [Hogyan nyerjünk ki szöveget ZIP archívumokból az Aspose.OCR for .NET használatával](/ocr/hu/net/ocr-configuration/ocr-operation-with-archive/)

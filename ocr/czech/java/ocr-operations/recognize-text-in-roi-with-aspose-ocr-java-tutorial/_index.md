@@ -171,12 +171,12 @@ Nyní máte kompletní, připravený příklad ke kopírování a vložení, kte
 
 Vyzkoušejte to s vlastními formuláři, upravte souřadnice a brzy budete automatizovat zadávání dat ze skenovaných dokumentů jako profesionál. Máte otázky nebo obtížný formulář, který odmítá spolupracovat? Zanechte komentář níže — šťastné kódování!
 
-![Příklad Java OCR ROI – rozpoznání textu v ROI](/images/ocr-roi-example.png){alt="rozpoznání textu v ROI pomocí Aspose OCR Java"}
+
 
 ---
 
 ## Co byste se měli naučit dál?
 
-- [Jak rozpoznat obdélníky stránky pro OCR rozpoznávání textu v Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-- [Extrahovat text z obrázku Java pomocí Aspose.OCR Detekční režim oblastí](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Převést obrázek na text – rozpoznat text z obrázku a získat obdélníky oblastí textu](/ocr/english/java/ocr-basics/get-rectangles-with-text-areas/)
+- [Jak rozpoznat obdélníky stránky pro OCR rozpoznávání textu v Aspose.OCR](/ocr/cs/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [Extrahovat text z obrázku Java pomocí Aspose.OCR Detekční režim oblastí](/ocr/cs/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Převést obrázek na text – rozpoznat text z obrázku a získat obdélníky oblastí textu](/ocr/cs/java/ocr-basics/get-rectangles-with-text-areas/)

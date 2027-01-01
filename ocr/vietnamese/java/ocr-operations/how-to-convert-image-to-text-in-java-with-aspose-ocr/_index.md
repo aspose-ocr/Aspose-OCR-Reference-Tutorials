@@ -239,6 +239,6 @@ Sẵn sàng tiến xa hơn? Hãy cân nhắc:
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách đọc văn bản từ hình ảnh trong Java bằng Aspose OCR – Hướng dẫn đầy đủ](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
-- [image to text java: Chuyển đổi hình ảnh thành văn bản với Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [Cách OCR văn bản hình ảnh với ngôn ngữ sử dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Cách đọc văn bản từ hình ảnh trong Java bằng Aspose OCR – Hướng dẫn đầy đủ](/ocr/vi/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
+- [image to text java: Chuyển đổi hình ảnh thành văn bản với Aspose.OCR](/ocr/vi/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Cách OCR văn bản hình ảnh với ngôn ngữ sử dụng Aspose.OCR](/ocr/vi/java/ocr-operations/perform-ocr-language-selection/)

@@ -199,7 +199,7 @@ class SpellCheckDemo
 
 ## 可视化概览（图片替代文字）
 
-![展示对图像执行 OCR、从图像提取文本，然后检测拼写错误并提供拼写建议的流程图](perform-ocr-on-image-flow.png)
+
 
 *上图展示了端到端的流水线：图像 → OCR 引擎 → 原始文本 → 拼写检查器 → 建议。*
 
@@ -225,6 +225,6 @@ class SpellCheckDemo
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并探索在项目中的其他实现方式，每篇都包含完整可运行的代码示例和逐步解释。
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Extract Text from Image Using Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extract Text from Image Using Aspose.OCR .NET](/ocr/zh/net/image-and-drawing-recognition/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/zh/net/ocr-optimization/)

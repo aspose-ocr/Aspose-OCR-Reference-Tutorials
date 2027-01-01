@@ -224,6 +224,6 @@ Nyugodtan kísérletezz különböző képminőségekkel, nyelvi csomagokkal és
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Kép előfeldolgozása OCR-hez Java-ban az Aspose OCR-rel – Pontosság növelése és szöveg kinyerése](/ocr/english/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-- [Hogyan használjuk az OCR-t Java-ban – Szöveg gyors felismerése képről](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-recognize-text-from-image-quickly/)
-- [Szöveg felismerése képről az Aspose OCR-rel – Teljes Java útmutató](/ocr/english/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/)
+- [Kép előfeldolgozása OCR-hez Java-ban az Aspose OCR-rel – Pontosság növelése és szöveg kinyerése](/ocr/hu/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
+- [Hogyan használjuk az OCR-t Java-ban – Szöveg gyors felismerése képről](/ocr/hu/java/ocr-operations/how-to-use-ocr-in-java-recognize-text-from-image-quickly/)
+- [Szöveg felismerése képről az Aspose OCR-rel – Teljes Java útmutató](/ocr/hu/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/)

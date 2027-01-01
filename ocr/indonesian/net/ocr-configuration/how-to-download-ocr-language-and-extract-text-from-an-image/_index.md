@@ -265,6 +265,6 @@ Selamat coding, dan nikmati kekuatan pengunduhan bahasa OCR secara dinamis!
 
 Tutorial berikut mencakup topik terkait yang erat dengan teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Melakukan OCR di C# – Mengenali Teks Cyrillic dengan Aspose](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
-- [Cara Mengunduh Sumber Daya OCR dan Mengenali Teks dari Gambar di C#](/ocr/english/net/text-recognition/how-to-download-ocr-resources-and-recognize-text-from-image/)
-- [Cara Mengunduh Model Aspose.OCR dan Mengekstrak Teks dari PNG di C#](/ocr/english/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)
+- [Cara Melakukan OCR di C# – Mengenali Teks Cyrillic dengan Aspose](/ocr/id/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
+- [Cara Mengunduh Sumber Daya OCR dan Mengenali Teks dari Gambar di C#](/ocr/id/net/text-recognition/how-to-download-ocr-resources-and-recognize-text-from-image/)
+- [Cara Mengunduh Model Aspose.OCR dan Mengekstrak Teks dari PNG di C#](/ocr/id/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)

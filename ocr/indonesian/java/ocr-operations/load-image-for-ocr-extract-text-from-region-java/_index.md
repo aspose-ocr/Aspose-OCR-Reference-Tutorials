@@ -207,7 +207,7 @@ public class RoiOcr {
 
 Simpan file Java, jalankan `mvn compile exec:java -Dexec.mainClass=RoiOcr`, dan Anda akan melihat nilai yang diekstrak tercetak di konsol.
 
-![Diagram yang menunjukkan cara memuat gambar untuk OCR dan mendefinisikan wilayah](/images/ocr-region-diagram.png "contoh memuat gambar untuk OCR")
+
 
 *Ilustrasi di atas memvisualisasikan persegi panjang (120, 340, 560, 80) pada contoh formulir.*
 
@@ -228,6 +228,6 @@ Simpan file Java, jalankan `mvn compile exec:java -Dexec.mainClass=RoiOcr`, dan 
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/id/java/ocr-basics/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/id/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/id/java/ocr-operations/perform-ocr-language-selection/)

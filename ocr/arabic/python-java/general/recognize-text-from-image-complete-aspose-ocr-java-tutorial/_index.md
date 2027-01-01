@@ -38,7 +38,7 @@ url: /ar/python-java/general/recognize-text-from-image-complete-aspose-ocr-java-
 
 ---
 
-![التعرف على النص من الصورة باستخدام Aspose OCR](image.png)
+
 
 *نص بديل: التعرف على النص من الصورة باستخدام Aspose OCR*
 

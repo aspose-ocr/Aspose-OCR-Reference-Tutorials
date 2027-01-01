@@ -249,12 +249,12 @@ python ocr_pdf.py > extracted_text.txt
 
 如果对处理加密 PDF 或与云存储集成有疑问，请在下方留言——祝编码愉快！ 
 
-![展示 OCR PDF 工作流的示意图 – how to OCR PDF、从流加载 PDF、识别页面并提取文本](ocr-pdf-workflow.png "how to OCR PDF 工作流示意图")
+
 
 ## 接下来你应该学习什么？
 
 以下教程涵盖与本指南紧密相关的主题，基于本教程展示的技术。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何在 .NET 中使用 Aspose.OCR 进行 OCR PDF](/ocr/english/net/text-recognition/recognize-pdf/)
-- [如何使用 Aspose.OCR for .NET 从图像中提取文本](/ocr/english/net/text-recognition/get-recognition-result/)
-- [如何使用 Aspose.OCR for .NET 从 ZIP 档案中提取文本](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [如何在 .NET 中使用 Aspose.OCR 进行 OCR PDF](/ocr/zh/net/text-recognition/recognize-pdf/)
+- [如何使用 Aspose.OCR for .NET 从图像中提取文本](/ocr/zh/net/text-recognition/get-recognition-result/)
+- [如何使用 Aspose.OCR for .NET 从 ZIP 档案中提取文本](/ocr/zh/net/ocr-configuration/ocr-operation-with-archive/)

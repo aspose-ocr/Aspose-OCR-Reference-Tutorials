@@ -228,6 +228,6 @@ Sizinle C# ile **görüntüde OCR gerçekleştirme** dosyalarını nasıl yapaca
 
 ## İlgili Öğreticiler
 
-- [Aspose.OCR kullanarak dil seçimiyle görüntü metni çıkarma C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [OCR'da Dikdörtgen Hazırlayarak Görüntüden Metin Çıkarma](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Görüntüden Metin Çıkarma – Aspose.OCR ile Satır Tanıma](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
+- [Aspose.OCR kullanarak dil seçimiyle görüntü metni çıkarma C#](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [OCR'da Dikdörtgen Hazırlayarak Görüntüden Metin Çıkarma](/ocr/tr/net/ocr-optimization/prepare-rectangles/)
+- [Görüntüden Metin Çıkarma – Aspose.OCR ile Satır Tanıma](/ocr/tr/net/image-and-drawing-recognition/recognize-line/)

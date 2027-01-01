@@ -199,6 +199,6 @@ Kendi notlarınızla deneyin, ön işleme adımlarını ayarlayın ve OCR'un ağ
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Aspose.OCR'da OCR Metin Tanıma için Sayfa Dikdörtgenlerini Tanıma](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-- [OCR Kullanımı - Metin Alanı Algılamadan Görüntü Tanıma](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
+- [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/tr/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Aspose.OCR'da OCR Metin Tanıma için Sayfa Dikdörtgenlerini Tanıma](/ocr/tr/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [OCR Kullanımı - Metin Alanı Algılamadan Görüntü Tanıma](/ocr/tr/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)

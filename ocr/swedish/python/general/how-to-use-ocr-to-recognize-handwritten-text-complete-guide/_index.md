@@ -134,7 +134,7 @@ else:
 
 Nedan är en platshållarbild som illustrerar arbetsflödet—från en fotograferad anteckning till ren text. Alt‑texten innehåller huvudnyckelordet, vilket gör bilden SEO‑vänlig.
 
-![hur man använder OCR på en handskriven anteckningsbild](/images/handwritten_ocr_flow.png "hur man använder OCR på en handskriven anteckningsbild")
+
 
 ## Fullt, körbart skript
 

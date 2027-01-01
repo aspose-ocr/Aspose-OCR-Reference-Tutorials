@@ -92,7 +92,7 @@ Você precisa de uma máquina com GPU habilitada, da biblioteca Aspose OCR para 
 
 > **Dica:** Em laptops com gráficos integrados e discretos, force a JVM a usar a GPU discreta via painel de controle do driver; caso contrário a biblioteca recai silenciosamente para CPU.
 
-![exemplo de como habilitar gpu](image.png "exemplo de como habilitar gpu")
+
 [exemplo de como habilitar gpu](image.png "exemplo de como habilitar gpu")
 
 *Texto alternativo: exemplo de como habilitar gpu mostrando trecho de código Java.*

@@ -312,7 +312,7 @@ Java で **画像をテキストにOCRする方法** を最初から最後まで
 
 ---
 
-![手書きメモの OCR 例](/images/ocr-handwritten-example.png "手書きメモの OCR 例")
+
 
 **最終更新日:** 2026-09-28  
 **テスト環境:** Aspose OCR for Java 24.11  

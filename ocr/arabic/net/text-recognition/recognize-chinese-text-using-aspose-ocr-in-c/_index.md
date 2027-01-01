@@ -252,4 +252,4 @@ Parallel.ForEach(imageFiles, file =>
 
 --- 
 
-![مخطط يوضح تدفق OCR للتعرف على النص الصيني](ocr-flow.png)
+

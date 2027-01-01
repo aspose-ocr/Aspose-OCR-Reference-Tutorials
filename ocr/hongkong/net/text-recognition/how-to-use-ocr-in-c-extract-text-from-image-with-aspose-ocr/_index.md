@@ -37,7 +37,7 @@ url: /zh-hant/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-w
 
 就這樣。如果你已勾選以上項目，即可開始。
 
-![顯示 OCR 工作流程的圖示 – 如何使用 OCR 從圖像提取文字](/images/ocr-workflow.png)
+
 
 ## 步驟 1：安裝 Aspose.OCR 並加入命名空間
 

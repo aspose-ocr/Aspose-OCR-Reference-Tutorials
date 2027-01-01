@@ -231,7 +231,7 @@ foreach (string file in Directory.GetFiles(folderPath, "*.jpg"))
 
 記事に視覚的なヒントを入れたい場合は、コンソール出力のスクリーンショットを埋め込むことができます：
 
-![c# OCR チュートリアル コンソール出力（抽出されたテキスト）](/images/ocr-console.png)
+
 
 ## よくある質問とエッジケース
 

@@ -291,6 +291,6 @@ Des questions sur un scénario spécifique—peut‑être l'OCR sur des notes ma
 
 ## Que devriez‑vous apprendre ensuite ?
 
-- [Extraire du texte à partir d'une image Java avec Aspose.OCR mode Détection de zones](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Comment OCR le texte d'une image avec la langue en utilisant Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Convertir une image en texte en Java avec Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Extraire du texte à partir d'une image Java avec Aspose.OCR mode Détection de zones](/ocr/fr/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Comment OCR le texte d'une image avec la langue en utilisant Aspose.OCR](/ocr/fr/java/ocr-operations/perform-ocr-language-selection/)
+- [Convertir une image en texte en Java avec Aspose.OCR BufferedImage](/ocr/fr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

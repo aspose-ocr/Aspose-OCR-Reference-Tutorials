@@ -39,7 +39,7 @@ Ebben az útmutatóban végigvezetünk egy **c# ocr example** keresztül, amely 
 
 Az Aspose‑szal kapcsolatos előzetes tapasztalat nem szükséges; elegendő egy .NET 6 (vagy újabb) SDK és a Visual Studio 2022 (vagy VS Code).
 
-![Szöveg kinyerése képből Aspose OCR használatával egy útlevél fotón](/images/ocr-passport.jpg "szöveg kinyerése képből")
+
 
 ## 1. lépés: A projekt beállítása a képből történő szöveg kinyeréséhez
 

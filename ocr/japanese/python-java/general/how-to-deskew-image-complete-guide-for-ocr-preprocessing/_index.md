@@ -48,7 +48,7 @@ Ever wondered **how to deskew image** files that look like they were taken from 
 
 これらが揃っていれば、さっそく始めましょう。
 
-![how to deskew image example](deskew_before_after.png){alt="画像の傾き補正 – 補正前後"}
+
 
 ## ステップ 1: OCR エンジンのセットアップ – Python で画像の傾き補正を行う
 
@@ -209,6 +209,6 @@ show_comparison(raw_image, preprocessed)
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを扱っています。各リソースは、完全な動作コード例とステップバイステップの解説を含み、追加の API 機能を習得し、プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [AspOCR の使い方: .NET 用画像 OCR フィルタの前処理](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Aspose.OCR を使用した C# の画像テキスト抽出（言語選択）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [画像の OCR 方法 – OCR 画像認識で画像に OCR を実行](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [AspOCR の使い方: .NET 用画像 OCR フィルタの前処理](/ocr/ja/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Aspose.OCR を使用した C# の画像テキスト抽出（言語選択）](/ocr/ja/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [画像の OCR 方法 – OCR 画像認識で画像に OCR を実行](/ocr/ja/net/image-and-drawing-recognition/perform-ocr-on-image/)

@@ -69,7 +69,7 @@ In questo tutorial percorreremo l’intera pipeline: caricamento dell’immagine
 
 Se li hai, immergiamoci—senza fronzoli, solo una soluzione funzionante che puoi copiare‑incollare.
 
-![how to perform OCR example diagram](ocr_flow.png)
+
 
 ## Come eseguire OCR su ricevute – Panoramica
 
@@ -238,5 +238,5 @@ Buon coding, e che le tue ricevute siano sempre leggibili!
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Estrarre testo immagine C# con selezione della lingua usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Come usare AspOCR: filtri di pre‑elaborazione immagine per .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Estrarre testo immagine C# con selezione della lingua usando Aspose.OCR](/ocr/it/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Come usare AspOCR: filtri di pre‑elaborazione immagine per .NET](/ocr/it/net/ocr-optimization/preprocessing-filters-for-image/)

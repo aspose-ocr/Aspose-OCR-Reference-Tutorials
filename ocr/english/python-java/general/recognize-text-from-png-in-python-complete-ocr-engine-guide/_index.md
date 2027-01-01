@@ -154,7 +154,7 @@ Total: $1,299.00
 ```
 
 > **Image Example**  
-> ![recognize text from png output](images/ocr_result.png)  
+>   
 > *Alt text:* *recognize text from png – sample OCR result displayed in console.*
 
 That screenshot demonstrates a clean extraction where our custom dictionary ensured the product code stayed intact.
@@ -281,5 +281,5 @@ def main():
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Convert Image to Text – Perform OCR on Image from URL](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)

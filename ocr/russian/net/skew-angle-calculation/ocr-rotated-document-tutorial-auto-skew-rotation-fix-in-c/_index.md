@@ -257,6 +257,6 @@ dotnet run
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [режим документа OCR – Detect Areas Mode в распознавании изображений OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
-- [Извлечение текста из изображения C# с выбором языка с помощью Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose OCR Tutorial – Оптическое распознавание символов](/ocr/english/)
+- [режим документа OCR – Detect Areas Mode в распознавании изображений OCR](/ocr/ru/net/text-recognition/ocr-detect-areas-mode/)
+- [Извлечение текста из изображения C# с выбором языка с помощью Aspose.OCR](/ocr/ru/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose OCR Tutorial – Оптическое распознавание символов](/ocr/ru/)

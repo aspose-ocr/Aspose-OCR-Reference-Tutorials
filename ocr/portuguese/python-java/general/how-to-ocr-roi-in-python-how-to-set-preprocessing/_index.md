@@ -43,7 +43,7 @@ Se você já tem isso, ótimo — vamos direto ao código.
 
 ---
 
-![Diagrama de como fazer OCR de ROI](ocr-roi.png "Exemplo de como fazer OCR de ROI")
+
 
 *Alt text: diagrama de como fazer OCR de ROI mostrando caixas de ROI em uma imagem de nota fiscal*
 

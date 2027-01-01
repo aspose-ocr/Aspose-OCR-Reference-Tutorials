@@ -43,7 +43,7 @@ A végére egy újrahasználható szkriptet kapsz, amely **képek szövegét** i
 
 ---
 
-![Képek szövegének kinyerése példa](/images/ocr-extract-text.png "képek szövegének kinyerése")
+
 
 *Kép alternatív szövege: “képek szövegének kinyerése Aspose OCR használatával Pythonban”*
 

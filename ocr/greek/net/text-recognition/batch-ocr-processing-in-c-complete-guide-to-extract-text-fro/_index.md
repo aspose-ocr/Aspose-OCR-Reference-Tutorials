@@ -72,7 +72,7 @@ url: /el/net/text-recognition/batch-ocr-processing-in-c-complete-guide-to-extrac
 
 Αν έχετε τσεκάρει όλα τα παραπάνω, ας βουτήξουμε.
 
-![Diagram illustrating batch OCR processing flow](batch-ocr-workflow.png "Batch OCR processing flow")
+
 
 ## Βήμα 1: Εγκατάσταση Aspose.OCR μέσω NuGet
 
@@ -267,6 +267,6 @@ ocrBatchProcessor.OnError += (sender, args) =>
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση των δικών σας έργων.
 
-- [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [Extract Text from Images Using OCR Operation on Folders](/ocr/el/net/ocr-configuration/ocr-operation-with-folder/)
+- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/el/net/ocr-configuration/ocr-operation-with-list/)
+- [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/el/net/ocr-configuration/ocr-operation-with-archive/)

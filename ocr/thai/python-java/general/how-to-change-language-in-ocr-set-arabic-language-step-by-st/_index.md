@@ -270,6 +270,6 @@ Next steps? Try adding support for more languages, experiment with multi‑langu
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [วิธี OCR ข้อความในรูปภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [ดึงข้อความจากรูปภาพ C# ด้วยการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [วิธีดึง OCR – การกำหนดค่า OCR](/ocr/english/net/ocr-configuration/)
+- [วิธี OCR ข้อความในรูปภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/th/java/ocr-operations/perform-ocr-language-selection/)
+- [ดึงข้อความจากรูปภาพ C# ด้วยการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/th/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [วิธีดึง OCR – การกำหนดค่า OCR](/ocr/th/net/ocr-configuration/)

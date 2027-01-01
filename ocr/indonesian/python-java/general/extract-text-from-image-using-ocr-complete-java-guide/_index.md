@@ -260,6 +260,6 @@ Selamat coding, dan jangan ragu meninggalkan komentar jika menemukan kendala—s
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Konversi Gambar ke Teks di Java menggunakan Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [Ekstrak Teks dari Gambar Java dengan Aspose.OCR Mode Deteksi Area](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/id/java/ocr-operations/perform-ocr-language-selection/)
+- [Konversi Gambar ke Teks di Java menggunakan Aspose.OCR BufferedImage](/ocr/id/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Ekstrak Teks dari Gambar Java dengan Aspose.OCR Mode Deteksi Area](/ocr/id/java/ocr-operations/perform-ocr-detect-areas-mode/)

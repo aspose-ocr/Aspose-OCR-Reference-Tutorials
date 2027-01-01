@@ -188,7 +188,7 @@ if __name__ == "__main__":
 
 ## Visual Summary
 
-![how to recognize handwriting example output](/images/handwriting_ocr_output.png)
+
 
 *Alt text:* how to recognize handwriting example showing extracted text from a mixed handwritten image.
 
@@ -206,6 +206,6 @@ Készen állsz a következő kihívásra? Próbáld meg a kimenetet egy termész
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeidben.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/hu/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/hu/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/hu/net/ocr-optimization/)

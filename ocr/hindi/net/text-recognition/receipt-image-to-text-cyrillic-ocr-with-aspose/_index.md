@@ -113,7 +113,7 @@ OCR completed. Extracted text:
 
 यह वही **receipt image to text** परिणाम है जिसकी आप तलाश में थे।
 
-![रसीद छवि से टेक्स्ट उदाहरण](receipt-ocr-example.png "एक रसीद छवि को टेक्स्ट में परिवर्तित करने का उदाहरण")
+
 
 *छवि वैकल्पिक पाठ: receipt image to text रूपांतरण जिसमें Aspose OCR द्वारा निकाले गए Cyrillic अक्षर दिखाए गए हैं।*
 

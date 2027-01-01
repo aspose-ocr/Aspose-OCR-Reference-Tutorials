@@ -211,6 +211,6 @@ Volgende stappen? Probeer de standaard engine‑modus te vervangen door een high
 
 ---
 
-![how to extract pdf example](images/ocr_flowchart.png){alt="how to extract pdf workflow diagram"}
+
 
 ---

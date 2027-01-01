@@ -129,7 +129,7 @@ print(result.text)
 
 ## Vizuális összefoglaló
 
-![A GPU-n modell futtatása diagram, amely bemutatja a Hugging Face repo letöltését, a GPU rétegek beállítását és a Qwen2.5 modell Aspose OCR-rel történő végrehajtását.](run-model-on-gpu.png "Diagram a modell letöltéséről, a GPU réteg kiosztásáról és az inferencia folyamatról")
+
 
 *Alt text:* *A GPU-n modell futtatása diagram, amely bemutatja a Hugging Face repo letöltését, a GPU rétegek beállítását és a Qwen2.5 modell Aspose OCR-rel történő végrehajtását.*
 

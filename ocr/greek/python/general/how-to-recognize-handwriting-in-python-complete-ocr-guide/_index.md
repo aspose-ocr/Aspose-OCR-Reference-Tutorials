@@ -189,7 +189,7 @@ if __name__ == "__main__":
 
 ## Οπτική Σύνοψη
 
-![how to recognize handwriting example output](/images/handwriting_ocr_output.png)
+
 
 *Alt text:* παράδειγμα εξόδου που δείχνει εξαγόμενο κείμενο από μια μικτή εικόνα χειρόγραφου.
 
@@ -207,6 +207,6 @@ if __name__ == "__main__":
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση των δικών σας έργων.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/el/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/el/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/el/net/ocr-optimization/)

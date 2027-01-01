@@ -202,4 +202,4 @@ Ready for the next challenge? Try chaining multiple images together to create a 
 
 Got questions about a specific file type or need help tweaking the `ContrastBoost` value? Drop a comment below or fire up the Aspose forums. Happy coding, and may your OCR always be spot‑on!  
 
-![Diagram showing original skewed image on the left and the deskewed, cleaned result on the right](deskew-diagram.png "Diagram showing original skewed image and deskewed result – how to deskew image example")
+

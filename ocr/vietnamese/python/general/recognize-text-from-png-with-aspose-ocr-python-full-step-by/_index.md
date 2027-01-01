@@ -274,6 +274,6 @@ Bạn có câu hỏi về xử lý nền màu hoặc tài liệu đa ngôn ngữ
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Trích xuất Văn bản từ Hình ảnh với Aspose OCR – Hướng dẫn Từng Bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Cách OCR Văn bản Hình ảnh với Ngôn ngữ Sử dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Cách trích xuất văn bản từ hình ảnh qua URL bằng Aspose.OCR cho Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Trích xuất Văn bản từ Hình ảnh với Aspose OCR – Hướng dẫn Từng Bước](/ocr/vi/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Cách OCR Văn bản Hình ảnh với Ngôn ngữ Sử dụng Aspose.OCR](/ocr/vi/java/ocr-operations/perform-ocr-language-selection/)
+- [Cách trích xuất văn bản từ hình ảnh qua URL bằng Aspose.OCR cho Java](/ocr/vi/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

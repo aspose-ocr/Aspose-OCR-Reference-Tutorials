@@ -233,7 +233,7 @@ for ent in doc.ents:
 
 ---
 
-![结构化 OCR 流水线示意图 – 包含加载图像 OCR、预处理、OCR 引擎、AI 后处理和输出](/images/structured_ocr_pipeline.png "结构化文本 OCR 流水线")
+
 
 *图片说明：结构化文本 OCR 流水线示意图*  
 
@@ -249,5 +249,5 @@ for ent in doc.ents:
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并在项目中探索替代实现方式，每篇都提供完整可运行的代码示例和逐步解释。
 
-- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/zh/net/text-recognition/get-result-as-json/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/zh/java/ocr-operations/perform-ocr-language-selection/)

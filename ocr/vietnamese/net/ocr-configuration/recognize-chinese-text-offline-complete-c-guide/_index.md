@@ -201,4 +201,4 @@ Có thêm các kịch bản bạn muốn tìm hiểu—như xử lý PDF đa tra
 
 ---  
 
-![Screenshot of console output showing recognized Chinese text](/images/recognize-chinese-text-console.png "recognize chinese text console output")
+

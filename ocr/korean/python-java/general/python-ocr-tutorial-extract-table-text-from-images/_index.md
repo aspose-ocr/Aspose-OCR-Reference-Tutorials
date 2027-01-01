@@ -43,7 +43,7 @@ url: /ko/python-java/general/python-ocr-tutorial-extract-table-text-from-images/
 
 위 조건을 갖추셨다면, 바로 시작해봅시다—불필요한 설명 없이 바로 실행 가능한 코드만 제공합니다.
 
-![python ocr tutorial example of table region](table_region_example.png){alt="python ocr tutorial example showing table region"}
+
 
 ## Step 1: Aspose OCR 설치 및 가져오기
 

@@ -243,4 +243,4 @@ Selanjutnya, Anda dapat mengeksplorasi **how to extract text** dari PDF, mengint
 
 Ada pertanyaan lain? Tinggalkan komentar, coba kode pada dokumen Anda sendiri, dan selamat coding! 
 
-![c# OCR tutorial screenshot showing console output](/images/csharp-ocr-tutorial.png "c# OCR tutorial – console output example")
+

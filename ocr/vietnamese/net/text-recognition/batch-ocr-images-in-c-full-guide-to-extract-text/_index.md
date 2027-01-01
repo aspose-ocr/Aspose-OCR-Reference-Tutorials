@@ -160,4 +160,4 @@ Bước tiếp theo? Thử thêm một UI đơn giản với WinForms hoặc WPF
 
 Chúc lập trình vui vẻ, và hy vọng các batch OCR của bạn luôn không lỗi!  
 
-![Diagram of batch OCR images process](batch-ocr-images-diagram.png "Batch OCR images workflow")
+

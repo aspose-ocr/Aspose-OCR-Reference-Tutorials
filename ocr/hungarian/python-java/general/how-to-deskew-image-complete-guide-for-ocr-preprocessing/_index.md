@@ -52,7 +52,7 @@ Ebben az útmutatóban egy gyakorlati, végponttól végpontig tartó példán k
 
 Ha ezek megvannak, vágjunk bele.
 
-![how to deskew image example](deskew_before_after.png){alt="hogyan egyenesítsünk ki egy képet – javítás előtti és utáni állapot"}
+
 
 ## 1. lépés: Az OCR motor beállítása – Hogyan egyenesítsünk ki egy képet Python használatával
 
@@ -213,6 +213,6 @@ Nyugodtan hagyj megjegyzést, ha elakadsz, vagy oszd meg a saját trükkjeidet a
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan használjuk az AspOCR-t: Kép OCR szűrők előfeldolgozása .NET-hez](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Kép szövegének kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Hogyan OCR-eljünk képet – OCR végrehajtása képen az OCR Képfelismerésben](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Hogyan használjuk az AspOCR-t: Kép OCR szűrők előfeldolgozása .NET-hez](/ocr/hu/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Kép szövegének kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Hogyan OCR-eljünk képet – OCR végrehajtása képen az OCR Képfelismerésben](/ocr/hu/net/image-and-drawing-recognition/perform-ocr-on-image/)

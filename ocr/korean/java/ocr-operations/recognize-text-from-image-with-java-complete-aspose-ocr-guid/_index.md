@@ -74,7 +74,7 @@ Aspose 사용 경험이 없어도 괜찮습니다; 기본적인 Java 환경과 �
 
 빠르게 시작하고 싶다면 Aspose 웹사이트에서 JAR를 다운로드하여 클래스패스에 추가하면 됩니다.
 
-![Diagram showing OCR workflow that recognize text from image and extracts technical content](ocr-workflow.png){alt="이미지에서 텍스트 인식 워크플로우 다이어그램"}
+
 
 ## 단계 1: Aspose OCR 엔진 초기화
 
@@ -198,6 +198,6 @@ Files.write(Paths.get("output.json"), json.getBytes(StandardCharsets.UTF_8));
 
 ## 관련 튜토리얼
 
-- [Aspose OCR로 이미지 텍스트 인식 – 전체 Java OCR 튜토리얼](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Aspose.OCR 감지 영역 모드로 이미지에서 텍스트 추출 Java](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR로 이미지 텍스트 인식 – 전체 Java OCR 튜토리얼](/ocr/ko/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Aspose.OCR 감지 영역 모드로 이미지에서 텍스트 추출 Java](/ocr/ko/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/ko/java/ocr-operations/perform-ocr-language-selection/)

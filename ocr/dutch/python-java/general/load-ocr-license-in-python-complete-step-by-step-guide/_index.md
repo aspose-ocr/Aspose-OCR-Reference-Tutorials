@@ -197,6 +197,6 @@ Happy coding, en moge je OCR altijd gelicentieerd blijven!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑features onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Aspose OCR‑licentie instellen en verifiëren in Java](/ocr/english/java/ocr-basics/set-license/)
-- [Hoe tekst uit een afbeelding OCR‑en met taalkeuze met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Hoe tekst uit een tiff extraheren met Aspose.OCR voor Java](/ocr/english/java/ocr-operations/recognize-tiff/)
+- [Hoe Aspose OCR‑licentie instellen en verifiëren in Java](/ocr/nl/java/ocr-basics/set-license/)
+- [Hoe tekst uit een afbeelding OCR‑en met taalkeuze met Aspose.OCR](/ocr/nl/java/ocr-operations/perform-ocr-language-selection/)
+- [Hoe tekst uit een tiff extraheren met Aspose.OCR voor Java](/ocr/nl/java/ocr-operations/recognize-tiff/)

@@ -39,7 +39,7 @@ Bu öğreticide, tam olarak bunu yapan hazır bir konsol uygulamasını adım ad
 
 Hepsi bu. Eğer bunlar zaten elinizdeyse, hazırsınız demektir.
 
-![png'den metin çıkarma örneği](image.png "png'den metin çıkarma demo ekran görüntüsü")
+
 
 *Resim alt metni: “C# toplu OCR kullanarak png'den metin çıkarma”*
 

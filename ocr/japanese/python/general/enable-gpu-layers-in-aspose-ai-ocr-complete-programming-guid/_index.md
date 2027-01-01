@@ -214,5 +214,5 @@ print("AI‑enhanced OCR:", ai_result.text)
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、完全に動作するコード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [画像内のスペルチェックでOCR精度を向上](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
-- [OCR精度向上 – エリア検出モード](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
+- [画像内のスペルチェックでOCR精度を向上](/ocr/ja/net/ocr-optimization/result-correction-with-spell-checking/)
+- [OCR精度向上 – エリア検出モード](/ocr/ja/net/text-recognition/ocr-detect-areas-mode/)

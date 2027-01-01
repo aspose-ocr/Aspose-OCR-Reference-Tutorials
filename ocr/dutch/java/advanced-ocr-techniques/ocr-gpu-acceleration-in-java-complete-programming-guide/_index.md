@@ -243,6 +243,6 @@ Je zou de console‑dump van de tekst in `sample.jpg` moeten zien. Als je merkt 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [tekst afbeelding herkennen met Aspose OCR – Volledige Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Tekst extraheren uit afbeelding Java met Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Hoe OCR afbeeldingstekst met taal te gebruiken met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [tekst afbeelding herkennen met Aspose OCR – Volledige Java OCR Tutorial](/ocr/nl/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Tekst extraheren uit afbeelding Java met Aspose.OCR Detect Areas Mode](/ocr/nl/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Hoe OCR afbeeldingstekst met taal te gebruiken met Aspose.OCR](/ocr/nl/java/ocr-operations/perform-ocr-language-selection/)

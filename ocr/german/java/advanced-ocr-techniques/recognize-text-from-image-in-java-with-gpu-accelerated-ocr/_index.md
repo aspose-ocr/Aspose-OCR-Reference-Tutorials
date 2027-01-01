@@ -247,6 +247,6 @@ Diese Erweiterungen bauen direkt auf den in diesem **Java OCR Tutorial** behande
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Text aus Bild mit Aspose OCR erkennen – Vollständiges Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Text aus Bild in Java mit Aspose.OCR Detect Areas Mode extrahieren](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Wie man Bildtext mit Sprache mit Aspose.OCR OCR‑t](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Text aus Bild mit Aspose OCR erkennen – Vollständiges Java OCR Tutorial](/ocr/de/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Text aus Bild in Java mit Aspose.OCR Detect Areas Mode extrahieren](/ocr/de/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Wie man Bildtext mit Sprache mit Aspose.OCR OCR‑t](/ocr/de/java/ocr-operations/perform-ocr-language-selection/)

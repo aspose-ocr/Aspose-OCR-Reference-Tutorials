@@ -43,7 +43,7 @@ That’s why this guide shows you a step‑by‑step way to **extract text from 
 
 > **Pro tip:** まだ中国語モデルファイルを持っていない場合は、ベンダーのサイトから一度ダウンロードし、`C:\OcrResources` のようなフォルダーに配置してください。エンジンは以後オンラインにアクセスする必要がなくなります。
 
-![Diagram showing OCR process on a photo](path/to/ocr-diagram.png "Diagram showing OCR process on a photo")
+
 
 ## OCR の使用方法：エンジンのセットアップ
 

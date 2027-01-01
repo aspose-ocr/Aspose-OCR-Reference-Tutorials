@@ -198,7 +198,7 @@ Lưu lại dưới tên `Program.cs`, khôi phục các gói NuGet (`dotnet add 
 
 ## Tóm tắt Hình ảnh
 
-![Ví dụ Aspose OCR GPU hiển thị đầu ra console với số ký tự](aspose-ocr-gpu-example.png "aspose ocr gpu")
+
 
 ## Kết luận
 

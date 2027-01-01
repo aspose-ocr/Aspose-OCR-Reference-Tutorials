@@ -93,7 +93,7 @@ url: /th/net/ocr-configuration/how-to-set-aspose-license-in-c-complete-guide/
 
 > **เคล็ดลับ:** เปิด *Object Browser* หรือรัน `Assembly.GetExecutingAssembly().GetManifestResourceNames()` ในแอปคอนโซลอย่างรวดเร็วเพื่อแสดงรายการ resource ที่ฝังทั้งหมด. สิ่งนี้ช่วยให้คุณหลีกเลี่ยงการพิมพ์ผิดเมื่อคุณต่อมา **ดึงสตรีมทรัพยากร manifest**.  
 > 
-> ![วิธีตั้งค่าใบอนุญาต aspose ในตัวอย่าง C#](path/to/image.png "วิธีตั้งค่าใบอนุญาต aspose ในตัวอย่าง C#")
+> 
 
 ## วิธีโหลดใบอนุญาตที่ฝังไว้ใน runtime
 เพื่อเปิดใช้งานใบอนุญาต, อ่านสตรีมทรัพยากรที่ฝังไว้และส่งตรงไปยังคลาส `License` ของ Aspose. วิธีนี้หลีกเลี่ยงการเขียนไฟล์ลงดิสก์และทำงานได้บน .NET runtime ทั้งหมด.

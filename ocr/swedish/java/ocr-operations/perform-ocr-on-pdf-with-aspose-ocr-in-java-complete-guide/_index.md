@@ -65,7 +65,7 @@ Innan vi dyker ner, se till att du har följande:
 
 Inga extra inhemska binärer, inga kryptiska konfigurationsfiler—bara ren Java och en enda Maven‑koordinat.
 
-![utför OCR på PDF arbetsflödesdiagram](images/ocr-workflow.png "utför OCR på PDF arbetsflöde")
+
 
 *(Image alt text: utför OCR på PDF arbetsflödesdiagram)*
 
@@ -231,6 +231,6 @@ Lycka till med kodandet, och må dina PDF‑er alltid vara sökbara!
 
 ## Relaterade handledningar
 
-- [Känna igen PDF‑text – OCR‑operationer med Aspose.OCR för Java](/ocr/english/java/ocr-operations/)
-- [OCR‑igenkänning av PDF‑dokument i Aspose.OCR för Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [Hur man extraherar text från bild från URL med Aspose.OCR för Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Känna igen PDF‑text – OCR‑operationer med Aspose.OCR för Java](/ocr/sv/java/ocr-operations/)
+- [OCR‑igenkänning av PDF‑dokument i Aspose.OCR för Java](/ocr/sv/java/ocr-operations/recognize-pdf/)
+- [Hur man extraherar text från bild från URL med Aspose.OCR för Java](/ocr/sv/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

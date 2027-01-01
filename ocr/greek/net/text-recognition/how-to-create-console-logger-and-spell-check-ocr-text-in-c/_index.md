@@ -180,6 +180,6 @@ The quick brown fox jumps over the lazy dog.
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να εξάγετε κείμενο από εικόνα χρησιμοποιώντας το Aspose.OCR για .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας το Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Πώς να δημιουργήσετε PDF με δυνατότητα αναζήτησης με το Aspose OCR Batch Processing – Οδηγός C#](/ocr/english/net/ocr-optimization/create-searchable-pdf-with-batch-ocr-c-guide/)
+- [Πώς να εξάγετε κείμενο από εικόνα χρησιμοποιώντας το Aspose.OCR για .NET](/ocr/el/net/text-recognition/get-recognition-result/)
+- [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας το Aspose.OCR](/ocr/el/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Πώς να δημιουργήσετε PDF με δυνατότητα αναζήτησης με το Aspose OCR Batch Processing – Οδηγός C#](/ocr/el/net/ocr-optimization/create-searchable-pdf-with-batch-ocr-c-guide/)

@@ -227,6 +227,6 @@ Feliz codificação, e que seus resultados OCR permaneçam limpos e sem marca d'
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como definir licença e verificar a licença Aspose.OCR em Java](/ocr/english/java/ocr-basics/set-license/)
-- [Como extrair texto de imagem a partir de URL usando Aspose.OCR para Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Como definir licença e verificar a licença Aspose.OCR em Java](/ocr/pt/java/ocr-basics/set-license/)
+- [Como extrair texto de imagem a partir de URL usando Aspose.OCR para Java](/ocr/pt/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Calcular ângulo inclinado com Aspose OCR Java – Guia completa](/ocr/swedish/java/)

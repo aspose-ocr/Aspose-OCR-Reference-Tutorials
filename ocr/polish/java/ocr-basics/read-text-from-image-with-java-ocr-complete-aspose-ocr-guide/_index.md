@@ -262,6 +262,6 @@ Masz pytania dotyczące innych języków, optymalizacji wydajności lub integrac
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletny działający kod z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak wykonać OCR tekstu obrazu z uwzględnieniem języka przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Wyodrębnianie tekstu z obrazu w Javie przy użyciu Aspose.OCR w trybie wykrywania obszarów](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Konwersja obrazu na tekst w Javie przy użyciu Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Jak wykonać OCR tekstu obrazu z uwzględnieniem języka przy użyciu Aspose.OCR](/ocr/pl/java/ocr-operations/perform-ocr-language-selection/)
+- [Wyodrębnianie tekstu z obrazu w Javie przy użyciu Aspose.OCR w trybie wykrywania obszarów](/ocr/pl/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Konwersja obrazu na tekst w Javie przy użyciu Aspose.OCR BufferedImage](/ocr/pl/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

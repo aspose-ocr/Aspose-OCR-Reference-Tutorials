@@ -93,7 +93,7 @@ Ebben az útmutatóban megtudja, **hogyan használjon egy Aspose OCR Java péld�
 
 Megtanulja, mikor kell a szálak számát optimalizálni a legjobb teljesítmény érdekében, hogyan kezelje a titkosított PDF‑eket, és miért ideális ez a megközelítés a beolvasott PDF‑dokumentumok kereshető archívumokká alakításához.
 
-![hogyan használja az OCR‑t az Aspose OCR Java-val](/images/ocr-parallel.png "Illusztráció a párhuzamos OCR feldolgozásról Java‑ban – hogyan használja az OCR‑t")
+
 [hogyan használja az OCR‑t az Aspose OCR Java-val](/images/ocr-parallel.png "Illusztráció a párhuzamos OCR feldolgozásról Java‑ban – hogyan használja az OCR‑t")
 
 ## Gyors válaszok

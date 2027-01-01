@@ -162,7 +162,7 @@ Artık sadece **run OCR on image** yapmadınız, aynı zamanda daha büyük belg
 
 Aşağıda, konsol çıktısının bir yer tutucu ekran görüntüsü yer alıyor. Alt metin, SEO amaçlarıyla kasıtlı olarak ana anahtar kelimeyi içeriyor.
 
-![Görüntü üzerinde OCR çalıştırma örnek çıktısı](example.png "Görüntü üzerinde OCR – tanınan Hindi metnini gösteren konsol sonucu")
+
 
 ---
 

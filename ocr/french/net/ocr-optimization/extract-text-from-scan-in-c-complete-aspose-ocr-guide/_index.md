@@ -126,7 +126,7 @@ Thank you for your business!
 
 Si la sortie apparaît illisible, vérifiez que le chemin de l’image est correct et que les options de prétraitement sont activées. Souvent, une rotation subtile ou un bruit important est la cause.
 
-![extract text from scan example](/images/ocr-example.png)
+
 
 *Texte alternatif : capture d’écran montrant l’extraction de texte à partir d’une numérisation avec Aspose OCR en C#*
 

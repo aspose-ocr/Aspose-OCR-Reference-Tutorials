@@ -212,5 +212,5 @@ finally:
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [How to perform OCR on image using Aspose OCR and AI post‑processor in Python](/ocr/english/python/general/how-to-perform-ocr-on-image-using-aspose-ocr-and-ai-post-pro/)
-- [How to Set Language in Aspose OCR with Python – Full Guide](/ocr/english/python-java/general/how-to-set-language-in-aspose-ocr-with-python-full-guide/)
+- [How to perform OCR on image using Aspose OCR and AI post‑processor in Python](/ocr/ar/python/general/how-to-perform-ocr-on-image-using-aspose-ocr-and-ai-post-pro/)
+- [How to Set Language in Aspose OCR with Python – Full Guide](/ocr/ar/python-java/general/how-to-set-language-in-aspose-ocr-with-python-full-guide/)

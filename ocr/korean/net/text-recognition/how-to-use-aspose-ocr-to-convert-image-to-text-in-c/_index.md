@@ -231,4 +231,4 @@ namespace AsposeOcrDemo
 
 코딩을 즐기세요, 그리고 여러분의 이미지가 언제나 선명하기를 바랍니다!
 
-![Aspose OCR 사용 예제](/images/aspose-ocr-demo.png "Aspose OCR 사용 방법 스크린샷 (콘솔 출력)")
+

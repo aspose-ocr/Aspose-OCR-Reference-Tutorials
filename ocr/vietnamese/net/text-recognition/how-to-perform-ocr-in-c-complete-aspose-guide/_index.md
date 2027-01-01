@@ -37,7 +37,7 @@ Trong hướng dẫn này, chúng ta sẽ đi qua một ví dụ tự chứa cho
 
 Nếu những thứ trên đã quen thuộc, tuyệt vời – chúng ta bắt đầu thôi.
 
-![how to perform OCR example](image.png){alt="cách thực hiện OCR"}
+
 
 ## Cách Thực Hiện OCR với Aspose.OCR trong C#
 

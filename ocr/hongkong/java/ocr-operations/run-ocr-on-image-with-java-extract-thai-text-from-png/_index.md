@@ -144,7 +144,7 @@ public class ThaiOcrDemo {
 }
 ```
 
-![執行影像 OCR 範例](image.png "執行影像 OCR 範例 – Java 程式碼從 PNG 提取泰文文字")
+
 
 ## 第五步：常見變形與邊緣情況
 

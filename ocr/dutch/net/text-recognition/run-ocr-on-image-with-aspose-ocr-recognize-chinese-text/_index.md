@@ -209,4 +209,4 @@ Nu kun je met vertrouwen **recognize Chinese text** in elke PNG of JPEG die je a
 
 Heb je vragen over het aanpassen van de OCR‑instellingen of het verwerken van andere scripts? Laat een reactie achter, en happy coding! 
 
-![Run OCR on image example](image.png "Run OCR on image example")
+

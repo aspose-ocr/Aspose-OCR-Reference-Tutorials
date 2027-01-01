@@ -78,7 +78,7 @@ Dans ce tutoriel, nous parcourrons un exemple pratique qui montre **comment pré
 
 Ci‑dessous, nous détaillons chaque étape, expliquons **pourquoi** c’est important, et montrons le code exact dont vous avez besoin.
 
-![exemple de prétraitement d'images pour OCR](image.png "exemple de prétraitement d'images pour OCR")
+
 
 ## Étape 1 : Créer une instance du moteur OCR
 
@@ -220,6 +220,6 @@ Bon codage, et que votre OCR soit toujours précis !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Extraire le texte d'image C# avec sélection de langue en utilisant Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Comment définir la valeur de seuil dans la reconnaissance d'image OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [Comment OCR une image – Effectuer l'OCR sur une image dans la reconnaissance d'image OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Extraire le texte d'image C# avec sélection de langue en utilisant Aspose.OCR](/ocr/fr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Comment définir la valeur de seuil dans la reconnaissance d'image OCR](/ocr/fr/net/ocr-settings/set-threshold-value/)
+- [Comment OCR une image – Effectuer l'OCR sur une image dans la reconnaissance d'image OCR](/ocr/fr/net/image-and-drawing-recognition/perform-ocr-on-image/)

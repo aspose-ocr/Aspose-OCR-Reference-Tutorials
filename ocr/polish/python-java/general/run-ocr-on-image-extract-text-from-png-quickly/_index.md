@@ -147,7 +147,7 @@ Oczekiwanym wynikiem jest plik `.hocr` zakodowany w UTF‑8, który wygląda mni
 
 Jeśli odkomentujesz sekcję PDF, otrzymasz również `article_searchable.pdf`, który możesz otworzyć w dowolnej przeglądarce PDF i użyć pola wyszukiwania **Ctrl + F**, aby natychmiast znaleźć słowa.
 
-![Run OCR on image example output](example.png "Run OCR on image – hOCR and PDF results")
+
 
 ## Jak wyodrębnić tekst z PNG przy użyciu OcrEngine
 

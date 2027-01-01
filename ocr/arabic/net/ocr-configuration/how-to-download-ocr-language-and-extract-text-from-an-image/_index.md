@@ -264,6 +264,6 @@ dotnet run
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [كيفية تنفيذ OCR في C# – التعرف على النص السيريلي باستخدام Aspose](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
-- [كيفية تنزيل موارد OCR والتعرف على النص من صورة في C#](/ocr/english/net/text-recognition/how-to-download-ocr-resources-and-recognize-text-from-image/)
-- [كيفية تنزيل نموذج Aspose.OCR واستخراج النص من PNG في C#](/ocr/english/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)
+- [كيفية تنفيذ OCR في C# – التعرف على النص السيريلي باستخدام Aspose](/ocr/ar/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
+- [كيفية تنزيل موارد OCR والتعرف على النص من صورة في C#](/ocr/ar/net/text-recognition/how-to-download-ocr-resources-and-recognize-text-from-image/)
+- [كيفية تنزيل نموذج Aspose.OCR واستخراج النص من PNG في C#](/ocr/ar/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)

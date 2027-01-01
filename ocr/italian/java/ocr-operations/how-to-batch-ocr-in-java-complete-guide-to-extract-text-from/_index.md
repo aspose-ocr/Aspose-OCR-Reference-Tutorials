@@ -72,7 +72,7 @@ Non è necessaria alcuna esperienza pregressa con Aspose—basta un'installazion
 
 ---
 
-![Diagramma che illustra come eseguire OCR batch su più file immagine](/images/batch-ocr-diagram.png "come eseguire OCR batch")
+
 
 *Testo alternativo dell'immagine: diagramma di come eseguire OCR batch che mostra più file immagine elaborati insieme.*
 

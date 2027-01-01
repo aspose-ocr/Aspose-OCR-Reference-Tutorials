@@ -216,7 +216,7 @@ That’s the whole program—no external services, no hidden configuration files
 
 ## Visual overview
 
-![how to enable gpu for OCR](gpu-ocr-diagram.png "Diagram showing the flow from image loading to GPU‑accelerated OCR")
+
 
 [how to enable gpu for OCR](gpu-ocr-diagram.png "Diagram showing the flow from image loading to GPU‑accelerated OCR")
 

@@ -290,6 +290,6 @@ Viel Spaß beim Coden und möge Ihre OCR‑Konvertierung stets exakt sein! 🚀
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Text aus Bild mit Aspose.OCR für .NET extrahiert](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Bildtext in C# mit Sprachauswahl mithilfe von Aspose.OCR extrahieren](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Wie man Text aus Bild extrahiert, indem man Rechtecke für OCR vorbereitet](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Wie man Text aus Bild mit Aspose.OCR für .NET extrahiert](/ocr/de/net/text-recognition/get-recognition-result/)
+- [Bildtext in C# mit Sprachauswahl mithilfe von Aspose.OCR extrahieren](/ocr/de/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Wie man Text aus Bild extrahiert, indem man Rechtecke für OCR vorbereitet](/ocr/de/net/ocr-optimization/prepare-rectangles/)

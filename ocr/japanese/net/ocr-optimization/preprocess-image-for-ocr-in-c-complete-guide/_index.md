@@ -123,7 +123,7 @@ class PreprocessDemo
 
 フィルタを追加するだけでも効果はありますが、実際に効果を見ることは別です。以下はシンプルなビフォーアフターのイラストです（テスト時に自分のスクリーンショットに置き換えてください）。
 
-![OCR 用画像前処理パイプラインの図](image.png){alt="OCR 用画像前処理パイプラインの図"}
+
 
 左側は生のノイズが多いスキャンを示し、右側は **enhance image contrast**、**remove noise from scanned image**、そしてデスクュー後の同じ画像です。文字が鮮明かつ分離されていることに注目してください—まさに OCR エンジンが必要とする状態です。
 
@@ -167,6 +167,6 @@ The quick brown fox jumps over the lazy dog.
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースは、ステップバイステップの解説と完全な動作コード例を含み、追加の API 機能を習得し、プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [AspOCR の使い方: .NET 用画像 OCR フィルタの前処理](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [画像からテキスト抽出 – Aspose.OCR for .NET を使用した OCR 最適化](/ocr/english/net/ocr-optimization/)
-- [Aspose.OCR for .NET を使用した画像からテキスト抽出方法](/ocr/english/net/text-recognition/get-recognition-result/)
+- [AspOCR の使い方: .NET 用画像 OCR フィルタの前処理](/ocr/ja/net/ocr-optimization/preprocessing-filters-for-image/)
+- [画像からテキスト抽出 – Aspose.OCR for .NET を使用した OCR 最適化](/ocr/ja/net/ocr-optimization/)
+- [Aspose.OCR for .NET を使用した画像からテキスト抽出方法](/ocr/ja/net/text-recognition/get-recognition-result/)

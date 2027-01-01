@@ -155,7 +155,7 @@ Total: $1,299.00
 ```
 
 > **Příklad obrázku**  
-> ![výstup rozpoznání textu z png](images/ocr_result.png)  
+>   
 > *Alt text:* *rozpoznání textu z png – ukázkový výsledek OCR zobrazený v konzoli.*
 
 Tento snímek ukazuje čistý výstup, kde náš vlastní slovník zajistil, že produktový kód zůstal neporušený.
@@ -282,5 +282,5 @@ def main():
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/cs/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Convert Image to Text – Perform OCR on Image from URL](/ocr/cs/net/ocr-optimization/perform-ocr-on-image-from-url/)

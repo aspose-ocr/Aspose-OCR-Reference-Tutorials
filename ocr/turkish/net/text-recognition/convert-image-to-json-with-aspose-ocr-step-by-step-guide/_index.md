@@ -41,7 +41,7 @@ Hepsi bu—ekstra hizmet yok, harici API anahtarları yok. Hazır mısınız? Ha
 
 ## Aspose OCR ile Görüntüyü JSON'a Dönüştürme
 
-![convert image to json example](image.png "convert image to json example")
+
 
 Aşağıda, motor oluşturulmasından dosya yazımına kadar her şeyi yapan **complete, self‑contained program** bulunmaktadır. Her blok, *neden* yaptığımızı görebilmeniz için açıklanmıştır.
 

@@ -201,5 +201,5 @@ Tem alguma variação que gostaria de compartilhar—talvez OCR em notas manuscr
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Extrair Texto de Imagens Usando Operação OCR em Pastas](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Extrair Texto de Imagens Usando Aspose.OCR – Caracteres Permitidos](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
+- [Extrair Texto de Imagens Usando Operação OCR em Pastas](/ocr/pt/net/ocr-configuration/ocr-operation-with-folder/)
+- [Extrair Texto de Imagens Usando Aspose.OCR – Caracteres Permitidos](/ocr/pt/java/advanced-ocr-techniques/specify-allowed-characters/)

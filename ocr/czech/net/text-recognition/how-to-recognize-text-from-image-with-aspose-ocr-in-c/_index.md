@@ -197,6 +197,6 @@ Neváhejte experimentovat s dalšími jazyky, většími dávkami nebo logikou p
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Extrahovat text z obrázku C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Rozpoznat text z obrázku pomocí Aspose OCR pro více jazyků](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [OCR pipeline předzpracování – Jak rozpoznat text z obrázku v C#](/ocr/english/net/ocr-optimization/ocr-preprocessing-pipeline-how-to-recognize-text-from-image/)
+- [Extrahovat text z obrázku C# s výběrem jazyka pomocí Aspose.OCR](/ocr/cs/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Rozpoznat text z obrázku pomocí Aspose OCR pro více jazyků](/ocr/cs/net/ocr-settings/working-with-different-languages/)
+- [OCR pipeline předzpracování – Jak rozpoznat text z obrázku v C#](/ocr/cs/net/ocr-optimization/ocr-preprocessing-pipeline-how-to-recognize-text-from-image/)

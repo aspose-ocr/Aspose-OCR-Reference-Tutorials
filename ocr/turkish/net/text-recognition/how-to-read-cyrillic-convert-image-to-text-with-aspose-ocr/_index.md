@@ -107,7 +107,7 @@ Recognized Cyrillic text:
 
 Bu, Aspose OCR kullanarak tam **görüntüyü metne dönüştürme** işlem hattıdır.
 
-![Screenshot of console output showing recognized Cyrillic text](/images/ocr-output.png "how to read cyrillic result")
+
 
 ## Gerçek Projelerde Görüntü Dosyalarında OCR Çalıştırma
 

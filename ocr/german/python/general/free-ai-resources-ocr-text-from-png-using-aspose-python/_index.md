@@ -39,7 +39,7 @@ Wir behandeln alles, was Sie wissen müssen: die erforderlichen Pakete, Schritt�
 
 Kein kostenpflichtiges Abonnement, keine versteckten Gebühren – nur kostenlose KI‑Ressourcen, die Sie selbst kontrollieren.
 
-![Illustration zu kostenlosen KI‑Ressourcen, die einen Laptop zeigt, der ein PNG‑Bild verarbeitet](/images/free-ai-resources.png "Kostenlose KI‑Ressourcen")
+
 
 ## Kostenlose KI‑Ressourcen: Verwendung von Aspose OCR Python
 

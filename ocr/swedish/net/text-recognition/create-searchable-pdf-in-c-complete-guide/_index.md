@@ -256,4 +256,4 @@ Känn dig fri att justera `PdfExportOptions` (komprimering, PDF‑version, osv.)
 
 Har du frågor om hur du skalar detta till tusentals filer eller integrerar det i ett ASP.NET‑API? Lämna en kommentar nedan eller kontakta mig på GitHub – happy coding!  
 
-![Create searchable PDF example](/images/searchable-pdf.png "Create searchable PDF example")
+

@@ -197,6 +197,6 @@ Miłego kodowania i niech Twoje OCR zawsze pozostaje licencjonowane!
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak ustawić licencję Aspose OCR i zweryfikować ją w Javie](/ocr/english/java/ocr-basics/set-license/)
-- [Jak rozpoznawać tekst na obrazie z językiem przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Jak wyodrębnić tekst z pliku TIFF przy użyciu Aspose.OCR dla Javy](/ocr/english/java/ocr-operations/recognize-tiff/)
+- [Jak ustawić licencję Aspose OCR i zweryfikować ją w Javie](/ocr/pl/java/ocr-basics/set-license/)
+- [Jak rozpoznawać tekst na obrazie z językiem przy użyciu Aspose.OCR](/ocr/pl/java/ocr-operations/perform-ocr-language-selection/)
+- [Jak wyodrębnić tekst z pliku TIFF przy użyciu Aspose.OCR dla Javy](/ocr/pl/java/ocr-operations/recognize-tiff/)

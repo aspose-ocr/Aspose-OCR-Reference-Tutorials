@@ -142,7 +142,7 @@ Na koniec zapisz PDF na dysk. Wybierz ścieżkę, do której Twoja aplikacja ma 
 
 Gdy otworzysz `result.pdf` w dowolnej przeglądarce PDF, zobaczysz oryginalny obraz i będziesz mógł zaznaczyć rozpoznany tekst cyrylicą. Szybkie wyszukiwanie słowa, które pojawia się w obrazie źródłowym, powinno podświetlić odpowiednie miejsce w PDF.
 
-![Wynik konwersji OCR](/images/ocr-conversion.png){alt="Zrzut ekranu pokazujący konwersję OCR z obrazu do PDF przy użyciu Aspose OCR w C#"}
+
 
 ## Pełny działający przykład
 
@@ -228,6 +228,6 @@ Uruchom program (`dotnet run`) i sprawdź, czy `result.pdf` pojawia się w `C:\O
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Wyodrębnij tekst z obrazu C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Jak wykonać OCR w C# – Wyodrębnić tekst z obrazu przy użyciu Aspose OCR](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
-- [Jak wyodrębnić tekst z obrazu przy użyciu Aspose.OCR dla .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Wyodrębnij tekst z obrazu C# z wyborem języka przy użyciu Aspose.OCR](/ocr/pl/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Jak wykonać OCR w C# – Wyodrębnić tekst z obrazu przy użyciu Aspose OCR](/ocr/pl/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
+- [Jak wyodrębnić tekst z obrazu przy użyciu Aspose.OCR dla .NET](/ocr/pl/net/text-recognition/get-recognition-result/)

@@ -146,7 +146,7 @@ public class ThaiOcrDemo {
 }
 ```
 
-![executar OCR em exemplo de imagem](image.png "executar OCR em exemplo de imagem – código Java extraindo texto tailandês de PNG")
+
 
 ## Etapa 5: Variações Comuns & Casos de Borda
 

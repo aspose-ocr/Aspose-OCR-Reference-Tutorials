@@ -248,6 +248,6 @@ Searchable PDF generated at YOUR_DIRECTORY/searchable.pdf
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в собственных проектах.
 
-- [Распознавание текста PDF – операции OCR с Aspose.OCR для Java](/ocr/english/java/ocr-operations/)
-- [OCR распознавание PDF‑документов в Aspose.OCR для Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [Как выполнить OCR PDF в .NET с Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [Распознавание текста PDF – операции OCR с Aspose.OCR для Java](/ocr/ru/java/ocr-operations/)
+- [OCR распознавание PDF‑документов в Aspose.OCR для Java](/ocr/ru/java/ocr-operations/recognize-pdf/)
+- [Как выполнить OCR PDF в .NET с Aspose.OCR](/ocr/ru/net/text-recognition/recognize-pdf/)

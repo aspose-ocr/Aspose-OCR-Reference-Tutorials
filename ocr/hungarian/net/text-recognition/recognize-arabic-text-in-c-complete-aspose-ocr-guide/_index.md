@@ -202,6 +202,6 @@ Van kérdésed a többoldalas PDF‑ek kezeléséről vagy a bizalmi küszöbök
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Képszöveg kinyerése C#‑ban nyelvválasztással az Aspose.OCR segítségével](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Szöveg felismerése képen több nyelvhez az Aspose OCR használatával](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Hogyan nyerjünk ki szöveget képből az Aspose.OCR .NET‑hez](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Képszöveg kinyerése C#‑ban nyelvválasztással az Aspose.OCR segítségével](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Szöveg felismerése képen több nyelvhez az Aspose OCR használatával](/ocr/hu/net/ocr-settings/working-with-different-languages/)
+- [Hogyan nyerjünk ki szöveget képből az Aspose.OCR .NET‑hez](/ocr/hu/net/text-recognition/get-recognition-result/)

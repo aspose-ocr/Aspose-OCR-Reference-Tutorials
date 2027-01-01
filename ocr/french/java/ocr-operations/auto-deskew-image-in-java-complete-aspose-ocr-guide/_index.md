@@ -210,12 +210,12 @@ Testez-le avec vos propres photos, ajustez le seuil de confiance, et observez l�
 
 Si vous rencontrez des problèmes, laissez un commentaire ci‑dessous ou consultez la documentation officielle Java d’Aspose pour les dernières modifications d’API. Bon codage, et que vos numérisations restent toujours de niveau !
 
-![Diagramme illustrant le redressement automatique d’une image inclinée avant l’extraction OCR – processus auto deskew image process](auto-deskew-diagram.png "flux de travail auto deskew image")
+
 
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment calculer l’angle d’inclinaison en Java avec Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
-- [Reconnaître du texte sur image avec Aspose OCR – Tutoriel complet Java OCR](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Extraire du texte d’une image Java avec Aspose.OCR en mode Détection de zones](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Comment calculer l’angle d’inclinaison en Java avec Aspose.OCR](/ocr/fr/java/ocr-basics/calculate-skew-angle/)
+- [Reconnaître du texte sur image avec Aspose OCR – Tutoriel complet Java OCR](/ocr/fr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Extraire du texte d’une image Java avec Aspose.OCR en mode Détection de zones](/ocr/fr/java/ocr-operations/perform-ocr-detect-areas-mode/)

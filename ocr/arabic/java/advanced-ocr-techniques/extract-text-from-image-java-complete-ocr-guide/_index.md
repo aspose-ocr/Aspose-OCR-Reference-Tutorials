@@ -200,7 +200,7 @@ public class LanguageOcrExample {
 
 ---
 
-![مثال استخراج النص من الصورة Java](/images/ocr-sample.png "مثال استخراج النص من الصورة Java")  
+  
 [مثال استخراج النص من الصورة Java](/images/ocr-sample.png "مثال استخراج النص من الصورة Java")
 
 *برمجة سعيدة! إذا واجهت أي مشاكل، لا تتردد في ترك تعليق أدناه.*

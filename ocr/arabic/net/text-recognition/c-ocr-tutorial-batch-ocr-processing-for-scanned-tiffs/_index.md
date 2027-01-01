@@ -39,7 +39,7 @@ url: /ar/net/text-recognition/c-ocr-tutorial-batch-ocr-processing-for-scanned-ti
 
 لا تحتاج إلى مكتبات خارجية بخلاف SDK الـ OCR الذي تملكه بالفعل، ويعمل الكود على .NET 6+ مباشرة. جاهز؟ لنبدأ.
 
-![مخطط تدفق OCR لمعالجة دفعة من ملف TIFF متعدد الصفحات](/images/ocr-pipeline.png "مخطط دليل c# OCR")
+
 
 *نص بديل للصورة: مخطط دليل c# OCR يُظهر معالجة دفعة OCR لملف TIFF.*
 

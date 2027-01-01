@@ -242,7 +242,7 @@ Deberías ver el texto multilingüe corregido impreso en la consola.
 
 ---
 
-![Improve OCR accuracy example](/images/ocr-example.png){alt="Captura de pantalla que muestra texto multilingüe corregido"}
+
 
 ---
 

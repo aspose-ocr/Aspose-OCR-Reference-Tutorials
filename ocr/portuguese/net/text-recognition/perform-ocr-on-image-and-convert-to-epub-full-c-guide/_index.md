@@ -49,7 +49,7 @@ Neste guia percorreremos todo o pipeline: **carregar imagem para OCR**, extrair 
 
 Se já tem tudo isso, pegue uma xícara de café e vamos começar.
 
-![Diagrama de fluxo mostrando como realizar OCR em imagem, extrair texto e gerar um arquivo EPUB](perform-ocr-on-image-workflow.png "perform OCR on image workflow")
+
 
 ## Etapa 1: Carregar Imagem para OCR
 

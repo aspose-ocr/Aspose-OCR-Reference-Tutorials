@@ -154,7 +154,7 @@ Si la imagen no contiene caracteres reconocibles, la cadena estará vacía—no 
 
 A continuación hay una captura de pantalla de marcador de posición que muestra la respuesta JSON que recibirás después de una solicitud OCR exitosa.
 
-![How to perform OCR result – screenshot of JSON response showing extracted text](/images/ocr-result.png)
+
 
 *Alt text:* **captura de pantalla del resultado de cómo realizar OCR mostrando el texto extraído de la imagen**
 
@@ -231,6 +231,6 @@ Siéntete libre de experimentar—cambiar el motor OCR, probar diferentes pasos 
 
 ## Tutoriales relacionados
 
-- [Cómo hacer OCR de imagen – Realizar OCR en imagen en Reconocimiento de Imagen OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [Cómo usar Aspose para reconocer imagen desde stream en Reconocimiento de Imagen OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Cómo establecer el valor de umbral en Reconocimiento de Imagen OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Cómo hacer OCR de imagen – Realizar OCR en imagen en Reconocimiento de Imagen OCR](/ocr/es/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Cómo usar Aspose para reconocer imagen desde stream en Reconocimiento de Imagen OCR](/ocr/es/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Cómo establecer el valor de umbral en Reconocimiento de Imagen OCR](/ocr/es/net/ocr-settings/set-threshold-value/)

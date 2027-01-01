@@ -204,4 +204,4 @@ Got questions about a particular image format, or want to see a multi‑page ePu
 
 特定の画像形式について質問がある、またはマルチページ ePub の例が見たい場合はコメントを残してください。喜んでお手伝いします。コーディングを楽しみ、画像を本に変える体験をお楽しみください！
 
-![how to OCR image example](/images/ocr-image-to-epub.png)
+

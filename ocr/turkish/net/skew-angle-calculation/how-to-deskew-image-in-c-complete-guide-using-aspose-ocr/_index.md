@@ -40,7 +40,7 @@ Bu öğreticide, kütüphaneyi kurmaktan otomatik düzleştirmeyi etkinleştirme
 
 Başka bir üçüncü‑taraf araca ihtiyaç yok. Kütüphane, düzleştirme, OCR ve hatta dil algılamayı dahili olarak yönetir.
 
-![how to deskew image example](/images/deskew-example.png "how to deskew image using Aspose OCR")
+
 
 ## Adım 1: Projeyi Oluşturun ve Aspose.OCR'ı Yükleyin
 

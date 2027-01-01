@@ -230,12 +230,12 @@ Siéntete libre de ajustar las banderas de preprocesamiento, cambiar el proveedo
 
 ---
 
-![ejemplo de reconocimiento de texto manuscrito](/images/recognize-handwritten-text.png "Captura de pantalla que muestra al motor OCR reconociendo texto manuscrito")
+
 
 ## ¿Qué Deberías Aprender a Continuación?
 
 Los tutoriales siguientes cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Extraer Texto de Imagen – Reconocer Línea con Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-- [Extraer texto de imagen C# con selección de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Cómo Extraer Texto de Imagen Preparando Rectángulos en OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Extraer Texto de Imagen – Reconocer Línea con Aspose.OCR](/ocr/es/net/image-and-drawing-recognition/recognize-line/)
+- [Extraer texto de imagen C# con selección de idioma usando Aspose.OCR](/ocr/es/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Cómo Extraer Texto de Imagen Preparando Rectángulos en OCR](/ocr/es/net/ocr-optimization/prepare-rectangles/)

@@ -227,6 +227,6 @@ Próbáld ki, finomítsd a képelőfeldolgozást, és hagyd, hogy az OCR motor v
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [kép szövegének felismerése Aspose OCR-rel több nyelvre](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Szöveg kinyerése képből – OCR optimalizálás Aspose.OCR-rel .NET-hez](/ocr/english/net/ocr-optimization/)
-- [Szöveg kinyerése képből – Sor felismerése Aspose.OCR-rel](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
+- [kép szövegének felismerése Aspose OCR-rel több nyelvre](/ocr/hu/net/ocr-settings/working-with-different-languages/)
+- [Szöveg kinyerése képből – OCR optimalizálás Aspose.OCR-rel .NET-hez](/ocr/hu/net/ocr-optimization/)
+- [Szöveg kinyerése képből – Sor felismerése Aspose.OCR-rel](/ocr/hu/net/image-and-drawing-recognition/recognize-line/)

@@ -208,7 +208,7 @@ string json = await reader.ReadToEndAsync();
 
 ## Vizuális áttekintés
 
-![Diagram, amely bemutatja a beágyazott erőforrás olvasását és az Aspose licenc beállítását](read-embedded-resource-diagram.png)
+
 
 *Alt text:* beágyazott erőforrás – diagram, amely bemutatja a beágyazást, a GetManifestResourceStream használatával történő lekérést, és az Aspose licenc alkalmazását.
 

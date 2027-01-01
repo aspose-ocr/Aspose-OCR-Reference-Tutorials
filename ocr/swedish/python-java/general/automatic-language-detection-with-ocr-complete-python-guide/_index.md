@@ -229,6 +229,6 @@ Känn dig fri att experimentera med olika bildformat (`.jpg`, `.tif`) och se hur
 
 ## Vad bör du lära dig härnäst?
 
-- [Hur man OCR‑ar bildtext med språk med Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Känna igen bildtext med Aspose OCR för flera språk](/ocr/english/net/ocr-settings/working-with-different-languages/)
+- [Hur man OCR‑ar bildtext med språk med Aspose.OCR](/ocr/sv/java/ocr-operations/perform-ocr-language-selection/)
+- [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/sv/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Känna igen bildtext med Aspose OCR för flera språk](/ocr/sv/net/ocr-settings/working-with-different-languages/)

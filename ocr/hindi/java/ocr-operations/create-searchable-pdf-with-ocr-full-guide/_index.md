@@ -206,6 +206,6 @@ searchable.save("YOUR_DIRECTORY/searchable-from-pdf.pdf");
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
 
-- [PDF टेक्स्ट पहचानें – Aspose.OCR for Java के साथ OCR ऑपरेशन्स](/ocr/english/java/ocr-operations/)
-- [Aspose.OCR for Java में PDF डॉक्यूमेंट्स की OCR पहचान](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [Images को PDF C# में कन्वर्ट करें – मल्टी‑पेज OCR रिज़ल्ट सहेजें](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
+- [PDF टेक्स्ट पहचानें – Aspose.OCR for Java के साथ OCR ऑपरेशन्स](/ocr/hi/java/ocr-operations/)
+- [Aspose.OCR for Java में PDF डॉक्यूमेंट्स की OCR पहचान](/ocr/hi/java/ocr-operations/recognize-pdf/)
+- [Images को PDF C# में कन्वर्ट करें – मल्टी‑पेज OCR रिज़ल्ट सहेजें](/ocr/hi/net/ocr-optimization/save-multipage-result-as-document/)

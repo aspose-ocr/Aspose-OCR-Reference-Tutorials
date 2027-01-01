@@ -77,7 +77,7 @@ Trong hướng dẫn này, chúng tôi sẽ đi qua mọi thứ bạn cần đ�
 
 > **Yêu cầu trước:** .NET 6.0 trở lên, kiến thức cơ bản về C#, và một hình ảnh chứa ký tự Hindi (ví dụ, `hindi-sample.png`). Không cần kinh nghiệm OCR trước.
 
-![ví dụ trích xuất văn bản Hindi](image.png "Ảnh chụp màn hình hiển thị văn bản Hindi đã được trích xuất trong console")
+
 
 ## Cài đặt Aspose OCR và thiết lập dự án của bạn
 
@@ -201,6 +201,6 @@ Có câu hỏi về các trường hợp đặc biệt hoặc tối ưu hiệu n
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh cùng giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Trích xuất văn bản hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Nhận dạng văn bản hình ảnh với Aspose OCR cho nhiều ngôn ngữ](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Trích xuất văn bản từ hình ảnh – Tối ưu hóa OCR với Aspose.OCR cho .NET](/ocr/english/net/ocr-optimization/)
+- [Trích xuất văn bản hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/vi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Nhận dạng văn bản hình ảnh với Aspose OCR cho nhiều ngôn ngữ](/ocr/vi/net/ocr-settings/working-with-different-languages/)
+- [Trích xuất văn bản từ hình ảnh – Tối ưu hóa OCR với Aspose.OCR cho .NET](/ocr/vi/net/ocr-optimization/)

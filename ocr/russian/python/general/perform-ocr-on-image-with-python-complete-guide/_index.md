@@ -41,7 +41,7 @@ url: /ru/python/general/perform-ocr-on-image-with-python-complete-guide/
 
 Дополнительные системные зависимости не требуются; движок Aspose OCR уже включает всё необходимое.
 
-![perform OCR on image example](image.png "Пример выполнения OCR на изображении с помощью Aspose OCR и пост‑процессора LLM")
+
 *Image alt text: “perform OCR on image – вывод Aspose OCR до и после очистки ИИ”*
 
 ## Выполнение OCR на изображении – пошаговый обзор

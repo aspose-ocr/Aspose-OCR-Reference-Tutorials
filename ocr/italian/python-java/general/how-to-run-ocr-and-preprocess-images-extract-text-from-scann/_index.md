@@ -45,7 +45,7 @@ Alla fine avrai uno script autonomo che potrai eseguire su qualsiasi file immagi
 
 Se usi una libreria OCR reale come `pytesseract`, puoi sostituire `OcrEngine` con la classe appropriata—tutto il resto rimane invariato.
 
-![](how-to-run-ocr-example.png "esempio di come eseguire OCR che mostra un modulo scansionato e il testo estratto")
+
 
 *Alt text: come eseguire OCR su un documento scansionato e visualizzare il testo estratto.*
 

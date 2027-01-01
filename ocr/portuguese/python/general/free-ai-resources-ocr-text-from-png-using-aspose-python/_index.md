@@ -39,7 +39,7 @@ Sem assinatura paga, sem taxas ocultas — apenas recursos de IA gratuitos que v
 
 ---
 
-![Ilustração de recursos de IA gratuitos mostrando um laptop processando uma imagem PNG](/images/free-ai-resources.png "Recursos de IA gratuitos")
+
 
 ## Recursos de IA Gratuitos: Usando Aspose OCR Python
 

@@ -41,7 +41,7 @@ Předchozí zkušenost s Aspose není vyžadována; stačí .NET 6 (nebo nově
 
 ---
 
-![Extrahovat text z obrázku pomocí Aspose OCR na fotografii pasu](/images/ocr-passport.jpg "extrahovat text z obrázku")
+
 
 ## Krok 1: Nastavení projektu pro extrahování textu z obrázku
 

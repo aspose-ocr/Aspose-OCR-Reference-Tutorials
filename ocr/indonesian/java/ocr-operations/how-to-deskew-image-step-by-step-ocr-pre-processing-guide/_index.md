@@ -121,7 +121,7 @@ Jika output masih berisi karakter yang kacau, periksa kembali:
 
 Berikut adalah pratinjau kecil dari kwitansi yang miring dan berisik. Perhatikan kemiringannya—kode kami akan meluruskannya untuk Anda.
 
-![how to deskew image example](deskew-demo.png "how to deskew image")
+
 
 *Alt text: how to deskew image – before and after processing.*
 

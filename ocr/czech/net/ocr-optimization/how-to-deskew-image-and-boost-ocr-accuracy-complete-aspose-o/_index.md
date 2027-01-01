@@ -288,10 +288,10 @@ Vyzkoušejte to, experimentujte s dalšími filtry a sledujte, jak vaše OCR vý
 
 ---
 
-![Deskewed image example](deskewed_example.png){alt="jak narovnat obrázek pomocí Aspose OCR"}
+
 
 ## Související tutoriály
 
-- [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/cs/net/ocr-optimization/preprocessing-filters-for-image/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/cs/net/ocr-settings/set-threshold-value/)
+- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/cs/net/image-and-drawing-recognition/perform-ocr-on-image/)

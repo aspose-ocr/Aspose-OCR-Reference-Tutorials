@@ -239,6 +239,6 @@ Siap melangkah lebih jauh? Pertimbangkan:
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Membaca Teks dari Gambar di Java Menggunakan Aspose OCR – Panduan Lengkap](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
-- [image to text java: Mengonversi Gambar menjadi Teks dengan Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Cara Membaca Teks dari Gambar di Java Menggunakan Aspose OCR – Panduan Lengkap](/ocr/id/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
+- [image to text java: Mengonversi Gambar menjadi Teks dengan Aspose.OCR](/ocr/id/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/id/java/ocr-operations/perform-ocr-language-selection/)

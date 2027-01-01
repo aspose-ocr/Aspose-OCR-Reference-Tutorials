@@ -199,6 +199,6 @@ Betik çalıştırıldığında isim konsola yazdırılacaktır. Diğer alanlar�
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [OCR'de Dikdörtgen Hazırlayarak Görüntüden Metin Çıkarma](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Aspose.OCR ile Dil Seçimi Kullanarak C#'ta Görüntü Metni Çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose.OCR for .NET ile OCR Optimizasyonu – Görüntüden Metin Çıkarma](/ocr/english/net/ocr-optimization/)
+- [OCR'de Dikdörtgen Hazırlayarak Görüntüden Metin Çıkarma](/ocr/tr/net/ocr-optimization/prepare-rectangles/)
+- [Aspose.OCR ile Dil Seçimi Kullanarak C#'ta Görüntü Metni Çıkarma](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose.OCR for .NET ile OCR Optimizasyonu – Görüntüden Metin Çıkarma](/ocr/tr/net/ocr-optimization/)

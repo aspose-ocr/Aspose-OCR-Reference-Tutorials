@@ -151,7 +151,7 @@ Pohráváním s těmito možnostmi můžete předejít „překorigování“ sp
 
 ## Visual Overview (Optional)
 
-![Diagram toku OCR ukazující kroky zpracování aspose ocr java example](/images/ocr-flow.png){alt="aspose ocr java example flow"}
+
 
 Diagram ilustruje čtyřkrokovou pipeline: konfigurace → inicializace engine → rozpoznání obrázku → opravený výstup.
 
@@ -177,6 +177,6 @@ Neváhejte upravit cestu k obrázku, experimentovat s dalšími jazyky nebo zapo
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/cs/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/cs/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/cs/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

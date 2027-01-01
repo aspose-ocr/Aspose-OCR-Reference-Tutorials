@@ -207,7 +207,7 @@ Aspose OCR kan werken op een bitmap die uit een PDF is gehaald. Converteer de pa
 
 ## Visuele Hulp
 
-![hoe aspose OCR voorbeeld gebruiken](/images/aspose-ocr-arabic.png "hoe aspose OCR voorbeeld gebruiken – C# code screenshot")
+
 
 De screenshot hierboven toont de console‑output na het uitvoeren van het volledige voorbeeld. De alt‑tekst bevat het primaire zoekwoord, wat voldoet aan SEO‑vereisten.
 

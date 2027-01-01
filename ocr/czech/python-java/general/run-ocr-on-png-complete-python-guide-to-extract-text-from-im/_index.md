@@ -252,4 +252,4 @@ Dále můžete zkoumat:
 
 Vyzkoušejte to, upravte prahy důvěry a sledujte, jak se váš workflow pro zpracování dokumentů stane hračkou. Máte další otázky nebo zajímavý případ použití? Zanechte komentář níže—příjemné OCRování!
 
-![run OCR on PNG example](run-ocr-on-png.png "run OCR on PNG – visual example of OCR result")
+

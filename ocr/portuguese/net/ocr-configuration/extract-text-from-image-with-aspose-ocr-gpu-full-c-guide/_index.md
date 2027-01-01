@@ -43,7 +43,7 @@ Vamos percorrer um exemplo completo, pronto‑para‑executar em C#, explicar po
 
 ---
 
-![Diagrama mostrando o fluxo de extração de texto de imagem usando o motor Aspose OCR GPU](extract-text-from-image-aspose-ocr-gpu.png "extrair texto de imagem usando Aspose OCR GPU")
+
 
 ## Etapa 1: Inicializar o Motor Aspose OCR para Processamento GPU
 

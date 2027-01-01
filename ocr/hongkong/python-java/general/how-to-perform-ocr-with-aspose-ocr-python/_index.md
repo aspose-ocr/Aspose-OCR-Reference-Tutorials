@@ -266,5 +266,5 @@ if __name__ == "__main__":
 
 以下教學涵蓋與本指南緊密相關的主題，並在此基礎上延伸技巧。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通其他 API 功能，並在專案中探索替代實作方式。
 
-- [如何在影像辨識中使用 Aspose OCR 取得 JSON 結果](/ocr/english/net/text-recognition/get-result-as-json/)
-- [如何使用 Aspose OCR 從串流執行影像文字擷取](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [如何在影像辨識中使用 Aspose OCR 取得 JSON 結果](/ocr/zh-hant/net/text-recognition/get-result-as-json/)
+- [如何使用 Aspose OCR 從串流執行影像文字擷取](/ocr/zh-hant/net/image-and-drawing-recognition/recognize-image-from-stream/)

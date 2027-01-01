@@ -276,6 +276,6 @@ Happy coding, en moge je teken‑sets altijd compleet zijn!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑features onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Specify Allowed Characters OCR – Using Aspose.OCR for .NET](/ocr/english/net/ocr-settings/specify-allowed-characters/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
+- [Specify Allowed Characters OCR – Using Aspose.OCR for .NET](/ocr/nl/net/ocr-settings/specify-allowed-characters/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/nl/java/ocr-operations/perform-ocr-language-selection/)
+- [OCR Post Processing – Get Character Choices](/ocr/nl/net/text-recognition/get-choices-for-recognized-characters/)

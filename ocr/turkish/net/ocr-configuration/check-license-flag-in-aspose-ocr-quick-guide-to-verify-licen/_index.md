@@ -222,4 +222,4 @@ Sırada ne var? Bu kontrolü daha büyük bir OCR hattına entegre etmeyi deneyi
 
 Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın. Mutlu kodlamalar ve OCR işlemlerinizin tam lisanslı kalması dileğiyle! 
 
-![check license flag screenshot](/images/check-license-flag.png "check license flag in Aspose OCR console output")
+

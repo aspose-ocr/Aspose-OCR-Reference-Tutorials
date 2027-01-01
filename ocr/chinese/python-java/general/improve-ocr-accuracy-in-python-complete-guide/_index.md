@@ -300,6 +300,6 @@ python improve_ocr_accuracy.py
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在已有技巧之上进一步深入。每篇资源都提供完整可运行的代码示例以及逐步解释，助你掌握更多 API 功能并探索项目中的替代实现方式。
 
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/zh/net/ocr-optimization/)
+- [recognize text image with Aspose OCR for multiple languages](/ocr/zh/net/ocr-settings/working-with-different-languages/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/zh/net/ocr-settings/set-threshold-value/)

@@ -223,4 +223,4 @@ namespace ArabicOcrDemo
 
 如果在實作過程中遇到任何問題，或想分享你如何將此模式套用到自己的專案，歡迎留言討論。祝開發順利！
 
-![如何執行 OCR 範例](images/ocr_flow.png "how to perform OCR example")
+

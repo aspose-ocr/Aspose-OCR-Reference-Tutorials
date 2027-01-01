@@ -199,7 +199,7 @@ Guarda esto como `BatchExample.cs`, ejecuta `dotnet run` y observa cómo tu cons
 
 ## Resumen visual
 
-![extract text images example](images/ocr-batch.png){alt="ejemplo de extracción de imágenes de texto"}
+
 
 El diagrama muestra el flujo: **archivos PNG → colección ImageStream → OcrEngine (paralelismo máximo) → resultados OCR → Consola / almacenamiento posterior**.
 

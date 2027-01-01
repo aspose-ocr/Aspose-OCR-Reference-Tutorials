@@ -167,7 +167,7 @@ except ocr.OcrError as e:
 
 Unten sehen Sie einen Screenshot der Beispielrechnung, die wir in der Demo verwendet haben. Beachten Sie die leichte Neigung – genau das, was `auto_skew` korrigiert.
 
-![wie man OCR auf einer Rechnung anwendet – Bild zeigt automatische Schräglagenkorrektur](/images/ocr-example.png)
+
 
 *Alt-Text:* wie man OCR auf einer Rechnung anwendet – Bild zeigt automatische Schräglagenkorrektur.
 

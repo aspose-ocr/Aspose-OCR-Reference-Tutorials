@@ -205,7 +205,7 @@ public class RoiOcr {
 
 Java फ़ाइल को सेव करें, `mvn compile exec:java -Dexec.mainClass=RoiOcr` चलाएँ, और आपको कंसोल में निकाला गया मान प्रिंट होता दिखेगा।
 
-![OCR के लिए इमेज लोड करने और क्षेत्र निर्धारित करने का आरेख](/images/ocr-region-diagram.png "load image for OCR example")
+
 
 *ऊपर का चित्र एक नमूना फॉर्म पर आयत (120, 340, 560, 80) को विज़ुअलाइज़ करता है।*
 
@@ -226,6 +226,6 @@ Java फ़ाइल को सेव करें, `mvn compile exec:java -Dexe
 
 निम्नलिखित ट्यूटोरियल्स निकट‑संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर सीख सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच का अन्वेषण कर सकें।
 
-- [इमेज से टेक्स्ट निकालें – Aspose.OCR for Java के साथ OCR मूल बातें](/ocr/english/java/ocr-basics/)
-- [Aspose.OCR Detect Areas Mode के साथ Java में इमेज से टेक्स्ट निकालें](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट OCR कैसे करें](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [इमेज से टेक्स्ट निकालें – Aspose.OCR for Java के साथ OCR मूल बातें](/ocr/hi/java/ocr-basics/)
+- [Aspose.OCR Detect Areas Mode के साथ Java में इमेज से टेक्स्ट निकालें](/ocr/hi/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट OCR कैसे करें](/ocr/hi/java/ocr-operations/perform-ocr-language-selection/)

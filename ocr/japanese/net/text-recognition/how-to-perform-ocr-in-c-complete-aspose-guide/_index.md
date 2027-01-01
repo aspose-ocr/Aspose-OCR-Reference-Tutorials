@@ -33,7 +33,7 @@ url: /ja/net/text-recognition/how-to-perform-ocr-in-c-complete-aspose-guide/
 
 これらに心当たりがあるなら、さっそく始めましょう。
 
-![how to perform OCR example](image.png){alt="OCR の実行方法"}
+
 
 ## Aspose.OCR を使った C# での OCR 実行手順
 

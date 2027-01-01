@@ -200,6 +200,6 @@ DjvuOcrDemo/
 
 以下教學涵蓋與本指南密切相關的主題，並在此基礎上延伸技術。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何使用 Aspose.OCR for .NET 從影像提取文字](/ocr/english/net/text-recognition/get-recognition-result/)
-- [使用 Aspose.OCR 以語言選擇提取影像文字（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [從影像提取文字 – 使用 Aspose.OCR for .NET 進行 OCR 最佳化](/ocr/english/net/ocr-optimization/)
+- [如何使用 Aspose.OCR for .NET 從影像提取文字](/ocr/zh-hant/net/text-recognition/get-recognition-result/)
+- [使用 Aspose.OCR 以語言選擇提取影像文字（C#）](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [從影像提取文字 – 使用 Aspose.OCR for .NET 進行 OCR 最佳化](/ocr/zh-hant/net/ocr-optimization/)

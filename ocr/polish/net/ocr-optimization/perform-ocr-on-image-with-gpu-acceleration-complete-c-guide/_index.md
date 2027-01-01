@@ -119,7 +119,7 @@ Recognized 12457 characters in 312 ms
 
 Zauważ, że czas przetwarzania wynosi kilkaset milisekund dla wielomegabitowego pliku TIFF – dokładnie taki przyspieszenie, jakiego oczekujesz, gdy **use GPU OCR**.
 
-![perform OCR on image example](/images/perform-ocr-on-image.png "Screenshot showing console output after performing OCR on image")
+
 
 *Powyższy zrzut ekranu ilustruje wyjście konsoli po wykonaniu OCR na obrazie z przyspieszeniem GPU.*
 

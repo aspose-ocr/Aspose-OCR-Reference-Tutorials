@@ -187,6 +187,6 @@ Hello World
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Παράδειγμα Java OCR – Φόρτωση εικόνας και αναγνώριση κειμένου με Aspose](/ocr/english/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/)
-- [OCR εικόνας σε batch σε Java – Γρήγορη εξαγωγή κειμένου από αρχεία PNG](/ocr/english/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-- [Εξαγωγή κειμένου από εικόνα java χρησιμοποιώντας Aspose OCR – οδηγός](/ocr/english/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)
+- [Παράδειγμα Java OCR – Φόρτωση εικόνας και αναγνώριση κειμένου με Aspose](/ocr/el/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/)
+- [OCR εικόνας σε batch σε Java – Γρήγορη εξαγωγή κειμένου από αρχεία PNG](/ocr/el/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
+- [Εξαγωγή κειμένου από εικόνα java χρησιμοποιώντας Aspose OCR – οδηγός](/ocr/el/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)

@@ -144,7 +144,7 @@ public class ThaiOcrDemo {
 }
 ```
 
-![run OCR on image example](image.png "run OCR on image example – Java code extracting Thai text from PNG")
+
 
 ## 步骤 5：常见变体与边缘情况
 

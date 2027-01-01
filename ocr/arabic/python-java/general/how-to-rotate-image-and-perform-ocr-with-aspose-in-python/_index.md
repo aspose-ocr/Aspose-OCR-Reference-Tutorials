@@ -68,7 +68,7 @@ rotated_image = source_image.rotate_flip(RotateFlipType.ROTATE_90_CLOCKWISE)
 > **حالة حافة:** إذا لم تكن متأكدًا ما إذا كانت الصورة تحتاج إلى تدوير 90°، 180°، أو 270°، يمكنك فحص `source_image.width` مقابل `source_image.height` أو استخدام وسوم توجيه `exif`. طريقة `rotate_flip` في Aspose تدعم أيضًا `ROTATE_180` و `ROTATE_270_CLOCKWISE`.
 
 > **معاينة الصورة (اختياري):**  
-> ![مثال على كيفية تدوير الصورة](/assets/rotate-demo.png "كيفية تدوير الصورة – قبل وبعد التدوير")
+> 
 
 ## الخطوة 3: قص منطقة الاهتمام – معالجة الصورة للـ OCR
 

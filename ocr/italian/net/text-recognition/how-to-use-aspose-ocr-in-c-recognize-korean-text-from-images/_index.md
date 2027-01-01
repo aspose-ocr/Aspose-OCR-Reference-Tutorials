@@ -68,7 +68,7 @@ var image = Image.Load(imagePath);
 
 Se il file non si trova nella stessa cartella dell'eseguibile, regola il percorso di conseguenza. La chiamata `Image.Load` **converte il testo dell'immagine** in una rappresentazione interna che il motore OCR può comprendere.
 
-![come usare aspose OCR esempio](/images/aspose-ocr-korean.png "come usare aspose OCR per riconoscere il testo coreano")
+
 
 *Testo alternativo dell'immagine: “esempio di come usare aspose OCR che mostra un cartello stradale coreano.”*
 

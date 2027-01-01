@@ -287,10 +287,10 @@ Ge den ett försök, experimentera med ytterligare filter, och se dina OCR‑res
 
 ---
 
-![Deskewed image example](deskewed_example.png){alt="hur man räta upp bild med Aspose OCR"}
+
 
 ## Relaterade handledningar
 
-- [Förbehandla bild OCR med Aspose.OCR‑filter för .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Hur man ställer in tröskelvärde i OCR‑bildigenkänning](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [Hur man OCR‑bilder – Utför OCR på bild i OCR‑bildigenkänning](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Förbehandla bild OCR med Aspose.OCR‑filter för .NET](/ocr/sv/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Hur man ställer in tröskelvärde i OCR‑bildigenkänning](/ocr/sv/net/ocr-settings/set-threshold-value/)
+- [Hur man OCR‑bilder – Utför OCR på bild i OCR‑bildigenkänning](/ocr/sv/net/image-and-drawing-recognition/perform-ocr-on-image/)

@@ -228,6 +228,6 @@ Acabamos de demostrar cómo **crear PDF buscables** en Java usando Aspose OCR, c
 
 ## Tutoriales relacionados
 
-- [Reconocer texto PDF – Operaciones OCR con Aspose.OCR para Java](/ocr/english/java/ocr-operations/)
-- [Reconocimiento OCR de documentos PDF en Aspose.OCR para Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [Cómo hacer OCR de PDF en .NET con Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [Reconocer texto PDF – Operaciones OCR con Aspose.OCR para Java](/ocr/es/java/ocr-operations/)
+- [Reconocimiento OCR de documentos PDF en Aspose.OCR para Java](/ocr/es/java/ocr-operations/recognize-pdf/)
+- [Cómo hacer OCR de PDF en .NET con Aspose.OCR](/ocr/es/net/text-recognition/recognize-pdf/)

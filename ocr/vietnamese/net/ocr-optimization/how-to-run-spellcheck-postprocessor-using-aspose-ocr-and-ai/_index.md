@@ -286,6 +286,6 @@ Nếu bạn gặp ngoại lệ như `ModelNotFoundException`, hãy kiểm tra l�
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo Bộ Xử Lý Kiểm Tra Chính Tả với Aspose OCR AI – Hướng Dẫn Đầy Đủ](/ocr/english/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/)
-- [Cách Chạy OCR với Aspose – Hướng Dẫn Toàn Diện về Thêm Bộ Xử Lý Hậu Xử Lý](/ocr/english/python/general/how-to-run-ocr-with-aspose-complete-guide-to-adding-a-postpr/)
-- [cách chạy OCR với Aspose AI – Hướng Dẫn Từng Bước](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
+- [Tạo Bộ Xử Lý Kiểm Tra Chính Tả với Aspose OCR AI – Hướng Dẫn Đầy Đủ](/ocr/vi/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/)
+- [Cách Chạy OCR với Aspose – Hướng Dẫn Toàn Diện về Thêm Bộ Xử Lý Hậu Xử Lý](/ocr/vi/python/general/how-to-run-ocr-with-aspose-complete-guide-to-adding-a-postpr/)
+- [cách chạy OCR với Aspose AI – Hướng Dẫn Từng Bước](/ocr/vi/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)

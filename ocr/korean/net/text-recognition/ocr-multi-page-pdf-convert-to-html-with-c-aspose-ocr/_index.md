@@ -199,7 +199,7 @@ public class OcrController : ControllerBase
 
 ## 시각적 개요
 
-![ocr multi page pdf 변환 흐름도](/images/ocr-multi-page-pdf-flow.png "ocr multi page pdf 변환 흐름")
+
 
 *다이어그램은 다음 과정을 보여줍니다: PDF 로드 → HTML 출력 설정 → Recognize → 페이지별 HTML 저장.*
 

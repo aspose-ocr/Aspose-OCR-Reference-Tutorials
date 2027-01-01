@@ -292,6 +292,6 @@ Si vous rencontrez des problèmes — par exemple l’image qui ne se charge
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [Improve OCR Accuracy with Spell Checking in Images](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
-- [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/fr/net/ocr-optimization/)
+- [Improve OCR Accuracy with Spell Checking in Images](/ocr/fr/net/ocr-optimization/result-correction-with-spell-checking/)
+- [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/fr/net/text-recognition/ocr-detect-areas-mode/)

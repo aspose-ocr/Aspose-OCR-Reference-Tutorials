@@ -308,7 +308,7 @@ Ahora cualquier parte de tu sistema —API web, servicio en segundo plano o UI d
 
 ## Visión general visual (Imagen)
 
-![Diagrama que muestra la canalización de preprocess image for OCR: entrada → umbral binario → denoise → motor OCR → texto de salida](preprocess-ocr-pipeline.png "pipeline de preprocess image for OCR")
+
 
 *Texto alternativo:* *ilustración del pipeline de preprocess image for OCR*
 
@@ -333,6 +333,6 @@ Si sigues los pasos anteriores, verás una precisión notablemente mayor en docu
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo usar AspOCR: filtros de preprocess image OCR para .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Cómo establecer el valor de umbral en el reconocimiento de imágenes OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [Cómo extraer texto de una imagen usando Aspose.OCR para .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Cómo usar AspOCR: filtros de preprocess image OCR para .NET](/ocr/es/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Cómo establecer el valor de umbral en el reconocimiento de imágenes OCR](/ocr/es/net/ocr-settings/set-threshold-value/)
+- [Cómo extraer texto de una imagen usando Aspose.OCR para .NET](/ocr/es/net/text-recognition/get-recognition-result/)

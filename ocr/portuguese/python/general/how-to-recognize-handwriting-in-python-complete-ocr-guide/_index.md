@@ -189,7 +189,7 @@ if __name__ == "__main__":
 
 ## Resumo Visual
 
-![how to recognize handwriting example output](/images/handwriting_ocr_output.png)
+
 
 *Texto alternativo:* exemplo de como reconhecer caligrafia mostrando o texto extraído de uma imagem com manuscrito misto.
 
@@ -207,6 +207,6 @@ Pronto para o próximo desafio? Tente alimentar a saída em um analisador de lin
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Extrair Texto de Imagem com Aspose OCR – Guia Passo a Passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Como Executar Extração de Texto de Imagem a partir de Stream Usando Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Extrair Texto de Imagem – Otimização OCR com Aspose.OCR para .NET](/ocr/english/net/ocr-optimization/)
+- [Extrair Texto de Imagem com Aspose OCR – Guia Passo a Passo](/ocr/pt/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Como Executar Extração de Texto de Imagem a partir de Stream Usando Aspose OCR](/ocr/pt/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Extrair Texto de Imagem – Otimização OCR com Aspose.OCR para .NET](/ocr/pt/net/ocr-optimization/)

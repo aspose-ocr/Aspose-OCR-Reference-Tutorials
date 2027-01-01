@@ -207,4 +207,4 @@ Gotowy na kolejne wyzwanie? Spróbuj podać wielostronicowy PDF do tego samego p
 
 Masz pytania lub nietypowy przypadek? Dodaj komentarz, a wspólnie rozwiążemy problem. Szczęśliwego kodowania!  
 
-![przykład prostowania obrazu](deskew-example.png "przykład prostowania obrazu")
+

@@ -197,7 +197,7 @@ Všechny tyto rozšíření stále spoléhají na základní kroky, které jsme 
 
 ## Vizualizovaný přehled
 
-![how to use OCR example](/images/ocr-example.png "how to use OCR in C# with Aspose OCR")
+
 
 *Diagram výše ilustruje tok od načtení obrázku po získání rozpoznaného textu.*
 

@@ -98,7 +98,7 @@ A beágyazás megszünteti a külön licencfájl szállításának szükségess�
 
 > **Pro tip:** Nyisd meg az *Object Browser*-t vagy futtasd a `Assembly.GetExecutingAssembly().GetManifestResourceNames()`‑t egy gyors konzol‑alkalmazásban, hogy felsorold az összes beágyazott erőforrást. Ez segít elkerülni a helyesírási hibákat, amikor később **retrieve manifest resource stream**‑t hajtasz végre.  
 > 
-> ![how to set aspose license in C# example](path/to/image.png "how to set aspose license in C# example")
+> 
 
 ## Hogyan töltsük be a beágyazott licencet futásidőben
 

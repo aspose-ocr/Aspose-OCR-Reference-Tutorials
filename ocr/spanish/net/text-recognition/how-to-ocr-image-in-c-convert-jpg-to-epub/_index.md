@@ -174,4 +174,4 @@ Si tienes curiosidad por el siguiente paso lógico, prueba cambiar la salida ePu
 
 ¿Tienes preguntas sobre un formato de imagen en particular, o quieres ver un ejemplo de ePub de varias páginas? Deja un comentario y estaré encantado de ayudar. ¡Feliz codificación y disfruta convirtiendo imágenes en libros!  
 
-![how to OCR image example](/images/ocr-image-to-epub.png)
+

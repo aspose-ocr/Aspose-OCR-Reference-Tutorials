@@ -275,7 +275,7 @@ A: Aspose OCR 支持 Java 8 到 Java 21，包括 LTS 版本。
 
 ---
 
-![如何使用 Aspose OCR 截图](/images/aspose-ocr-demo.png){alt="展示 Java 代码的 Aspose OCR 使用示例"}
+
 
 [如何使用 Aspose OCR 截图](/images/aspose-ocr-demo.png)
 

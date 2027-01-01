@@ -43,7 +43,7 @@ url: /el/net/ocr-configuration/extract-text-from-image-with-aspose-ocr-gpu-full-
 
 ---
 
-![Διάγραμμα που δείχνει τη ροή εξαγωγής κειμένου από εικόνα χρησιμοποιώντας τη μηχανή Aspose OCR GPU engine](extract-text-from-image-aspose-ocr-gpu.png "εξαγωγή κειμένου από εικόνα χρησιμοποιώντας Aspose OCR GPU")
+
 
 ## Βήμα 1: Αρχικοποίηση της Μηχανής Aspose OCR για Επεξεργασία με GPU
 

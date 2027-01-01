@@ -117,7 +117,7 @@ Recognized 12457 characters in 312 ms
 
 可以看到，对于多兆字节的 TIFF，处理时间仅在几百毫秒左右——这正是使用 **use GPU OCR** 时所期待的加速效果。
 
-![perform OCR on image example](/images/perform-ocr-on-image.png "Screenshot showing console output after performing OCR on image")
+
 
 *上图展示了在使用 GPU 加速执行图像 OCR 后的控制台输出。*
 

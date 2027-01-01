@@ -222,6 +222,6 @@ Kodla denemeler yapmaktan, kendi varlık iş akışınıza uyarlamaktan ve sonu�
 
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [OCR Nasıl Çıkarılır – OCR Yapılandırması](/ocr/english/net/ocr-configuration/)
-- [.NET'te OCR Doğruluğunu Artırmak İçin İş Parçacığı Sayısını Nasıl Ayarlarsınız](/ocr/english/net/ocr-settings/set-threads-count/)
-- [.NET için Aspose.OCR'de Liste ile OCR Görüntülerini Toplu İşleme](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
+- [OCR Nasıl Çıkarılır – OCR Yapılandırması](/ocr/tr/net/ocr-configuration/)
+- [.NET'te OCR Doğruluğunu Artırmak İçin İş Parçacığı Sayısını Nasıl Ayarlarsınız](/ocr/tr/net/ocr-settings/set-threads-count/)
+- [.NET için Aspose.OCR'de Liste ile OCR Görüntülerini Toplu İşleme](/ocr/tr/net/ocr-configuration/ocr-operation-with-list/)

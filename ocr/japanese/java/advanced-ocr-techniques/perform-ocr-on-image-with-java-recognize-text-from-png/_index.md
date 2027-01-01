@@ -217,7 +217,7 @@ mvn compile exec:java -Dexec.mainClass=SpellCorrectExample
 
 ## ビジュアルサマリー
 
-![Perform OCR on image example](/images/ocr-example.png){alt="perform OCR on image – スペル補正前後"}
+
 
 左側がノイズの多い PNG、右側がクリーンでスペル補正された出力を示すスクリーンショットです。
 

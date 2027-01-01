@@ -263,6 +263,6 @@ Extract Text from Image
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 관련 주제를 심도 있게 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하므로, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Aspose.OCR을 사용한 언어 선택 기반 C# 이미지 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose.OCR for .NET을 활용한 이미지 텍스트 추출 최적화](/ocr/english/net/ocr-optimization/)
-- [스트림을 이용한 Aspose OCR 이미지 텍스트 추출 방법](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Aspose.OCR을 사용한 언어 선택 기반 C# 이미지 텍스트 추출](/ocr/ko/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose.OCR for .NET을 활용한 이미지 텍스트 추출 최적화](/ocr/ko/net/ocr-optimization/)
+- [스트림을 이용한 Aspose OCR 이미지 텍스트 추출 방법](/ocr/ko/net/image-and-drawing-recognition/recognize-image-from-stream/)

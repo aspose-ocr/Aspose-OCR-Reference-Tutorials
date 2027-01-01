@@ -219,7 +219,7 @@ Bạn sẽ thấy **văn bản đã được sửa** được in ra, xác nhận
 
 ## Tóm tắt bằng hình ảnh
 
-![Thực hiện OCR trên hình ảnh – trước và sau khi sửa lỗi chính tả](/images/ocr-example.png){alt="Thực hiện OCR trên hình ảnh – trước và sau khi sửa lỗi chính tả"}
+
 
 Ảnh chụp màn hình minh họa một PNG nhiễu ở phía trái và kết quả sạch, đã được sửa lỗi chính tả ở phía phải.
 

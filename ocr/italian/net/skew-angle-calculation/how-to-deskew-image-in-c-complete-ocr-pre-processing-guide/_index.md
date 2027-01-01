@@ -225,7 +225,7 @@ Se l'output appare illeggibile, verifica che l'immagine sorgente non sia ruotata
 
 ## Esempio immagine (ausilio visivo)
 
-![esempio di come deskeware un'immagine](/images/deskew-example.png)
+
 
 *L'immagine mostra un prima/dopo di una scansione ruotata di 12°, rumorosa, che è stata deskewata e pulita.*
 

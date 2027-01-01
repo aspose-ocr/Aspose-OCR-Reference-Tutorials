@@ -205,7 +205,7 @@ Aspose OCR은 PDF에서 추출한 비트맵에서도 작동합니다. 페이지�
 
 ## 시각 자료
 
-![Aspose OCR 예제 사용 방법](/images/aspose-ocr-arabic.png "Aspose OCR 예제 사용 방법 – C# 코드 스크린샷")
+
 
 위 스크린샷은 전체 예제를 실행한 후 콘솔 출력이 표시된 모습입니다.
 

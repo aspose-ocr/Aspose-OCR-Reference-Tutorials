@@ -250,4 +250,4 @@ Happy coding, and if you hit a snag, remember to double‑check that the Chinese
 
 --- 
 
-![Diagram showing OCR flow to recognize chinese text](ocr-flow.png)
+

@@ -185,7 +185,7 @@ if __name__ == "__main__":
 
 ## 視覺摘要
 
-![展示從混合手寫影像中提取文字的範例圖示](/images/handwriting_ocr_output.png)
+
 
 *Alt text:* 展示從混合手寫影像中提取文字的範例圖示。
 
@@ -203,6 +203,6 @@ if __name__ == "__main__":
 
 以下教學涵蓋與本指南密切相關的主題，並以此為基礎延伸技巧。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [使用 Aspose OCR 從影像提取文字 – 步驟指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [如何使用 Aspose OCR 從串流執行影像文字提取](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [從影像提取文字 – 使用 Aspose.OCR for .NET 進行 OCR 最佳化](/ocr/english/net/ocr-optimization/)
+- [使用 Aspose OCR 從影像提取文字 – 步驟指南](/ocr/zh-hant/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [如何使用 Aspose OCR 從串流執行影像文字提取](/ocr/zh-hant/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [從影像提取文字 – 使用 Aspose.OCR for .NET 進行 OCR 最佳化](/ocr/zh-hant/net/ocr-optimization/)

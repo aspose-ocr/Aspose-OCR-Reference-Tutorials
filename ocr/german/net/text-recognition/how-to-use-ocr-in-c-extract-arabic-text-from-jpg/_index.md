@@ -162,7 +162,7 @@ Wenn die Ausgabe unleserlich erscheint, überprüfen Sie, ob das Bild klar ist u
 
 Unten sehen Sie ein einfaches Diagramm, das den Ablauf von der Bilddatei zum extrahierten Text darstellt.  
 
-![How to use OCR flow diagram – image to text conversion](/images/ocr-flow.png)
+
 
 *Alt-Text:* *Wie man OCR-Flussdiagramm verwendet – Bild‑zu‑Text‑Umwandlung in C#.*
 

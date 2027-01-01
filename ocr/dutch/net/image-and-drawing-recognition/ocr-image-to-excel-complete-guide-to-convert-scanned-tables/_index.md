@@ -220,12 +220,12 @@ Nu kun je vol vertrouwen zeggen dat je **ocr‑afbeelding naar excel** kunt uitv
 
 Heb je vragen over randgevallen of wil je een succesverhaal delen? Laat een reactie achter—laten we het gesprek gaande houden. Veel programmeerplezier!  
 
-![Diagram showing the OCR Image to Excel workflow – the scanned table image is processed and turned into an Excel file](/images/ocr-image-to-excel-workflow.png){: .center alt="ocr‑afbeelding‑naar‑excel workflow diagram"}
+
 
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑aanpakken in je eigen projecten te verkennen.
 
-- [Hoe een tabel uit een afbeelding te extraheren met Aspose.OCR voor .NET](/ocr/english/net/text-recognition/recognize-table/)
-- [Hoe tekst uit een afbeelding te extraheren met Aspose.OCR voor .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Hoe tekst uit een afbeelding te extraheren door rechthoeken voor te bereiden in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Hoe een tabel uit een afbeelding te extraheren met Aspose.OCR voor .NET](/ocr/nl/net/text-recognition/recognize-table/)
+- [Hoe tekst uit een afbeelding te extraheren met Aspose.OCR voor .NET](/ocr/nl/net/text-recognition/get-recognition-result/)
+- [Hoe tekst uit een afbeelding te extraheren door rechthoeken voor te bereiden in OCR](/ocr/nl/net/ocr-optimization/prepare-rectangles/)

@@ -69,7 +69,7 @@ public class AsposeOcrDemo {
 
 > **Neden önemli:** `setImage` çağrısı **load image OCR**'ın kalbidir. Geçerli bir görüntü olmadan, motorun tanıyacak bir şeyi yoktur ve boş bir dize ya da bir istisna ile karşılaşırsınız.  
 
-![aspose ocr java example loading image](image.png){alt="aspose ocr java örneği görüntü yükleme"}
+
 
 ## Adım 2: OCR Hatalarını Düzeltmek İçin Yazım‑Düzeltmeyi Etkinleştir
 
@@ -163,6 +163,6 @@ Herhangi bir sorunla karşılaşırsanız ya da ek geliştirme fikirleriniz vars
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Java'da Lisans Ayarlama ve Aspose.OCR Lisansını Doğrulama](/ocr/english/java/ocr-basics/set-license/)
-- [Aspose.OCR Kullanarak Dil ile Görüntü Metnini OCR'lama](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Aspose OCR Java Example – Görüntülerde Satırları Tanıma](/ocr/english/java/advanced-ocr-techniques/recognize-lines/)
+- [Java'da Lisans Ayarlama ve Aspose.OCR Lisansını Doğrulama](/ocr/tr/java/ocr-basics/set-license/)
+- [Aspose.OCR Kullanarak Dil ile Görüntü Metnini OCR'lama](/ocr/tr/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR Java Example – Görüntülerde Satırları Tanıma](/ocr/tr/java/advanced-ocr-techniques/recognize-lines/)

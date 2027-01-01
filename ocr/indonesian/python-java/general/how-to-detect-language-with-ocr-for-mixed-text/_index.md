@@ -106,7 +106,7 @@ Jika gambar berisi bagian berbahasa Prancis, Anda akan melihat `FRENCH` sebagai 
 
 ## Contoh Gambar (Teks Alt untuk SEO)
 
-![cara mendeteksi bahasa dalam OCR bahasa campuran gambar](mixed_lang_invoice.png)
+
 
 *Cuplikan layar di atas menunjukkan contoh faktur yang berisi teks bahasa Inggris dan Prancis, menggambarkan bagaimana mesin OCR dapat **mendeteksi bahasa** dan mengekstrak kontennya dalam satu langkah.*
 

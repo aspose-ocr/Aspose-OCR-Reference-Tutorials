@@ -256,6 +256,6 @@ Experimentieren Sie mit verschiedenen Eingabequellen – PDFs, Word‑Dateien od
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit schrittweisen Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [How to Calculate OCR with Aspose.OCR for .NET](/ocr/english/net/)
+- [OCR Post Processing – Get Character Choices](/ocr/de/net/text-recognition/get-choices-for-recognized-characters/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/de/java/ocr-operations/perform-ocr-language-selection/)
+- [How to Calculate OCR with Aspose.OCR for .NET](/ocr/de/net/)

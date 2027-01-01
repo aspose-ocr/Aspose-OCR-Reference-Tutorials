@@ -293,6 +293,6 @@ A: 當然可以。只要將 `aocr` 的呼叫改為 `pytesseract.image_to` 即可
 
 以下教學與本指南緊密相關，能在此基礎上進一步深化技巧。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並探索在專案中使用的其他實作方式。
 
-- [如何在 .NET 使用 Aspose.OCR 進行 PDF OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [如何使用 Aspose OCR 從串流執行影像文字提取](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [如何使用 Aspose.OCR for Java 從 URL 提取影像文字](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [如何在 .NET 使用 Aspose.OCR 進行 PDF OCR](/ocr/zh-hant/net/text-recognition/recognize-pdf/)
+- [如何使用 Aspose OCR 從串流執行影像文字提取](/ocr/zh-hant/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [如何使用 Aspose.OCR for Java 從 URL 提取影像文字](/ocr/zh-hant/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

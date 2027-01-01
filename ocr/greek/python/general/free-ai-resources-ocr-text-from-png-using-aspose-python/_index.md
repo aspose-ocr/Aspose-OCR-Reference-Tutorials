@@ -41,7 +41,7 @@ url: /el/python/general/free-ai-resources-ocr-text-from-png-using-aspose-python/
 
 ---
 
-![Εικονογράφηση δωρεάν πόρων AI που δείχνει ένα laptop να επεξεργάζεται μια εικόνα PNG](/images/free-ai-resources.png "Δωρεάν πόροι AI")
+
 
 ## Δωρεάν Πόροι AI: Χρήση Aspose OCR Python
 

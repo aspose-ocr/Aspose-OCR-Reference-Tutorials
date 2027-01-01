@@ -248,6 +248,6 @@ Chúc lập trình vui vẻ, và hy vọng OCR của bạn luôn chính xác!
 
 Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ thuật đã trình bày trong bài này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/vi/net/text-recognition/get-recognition-result/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/vi/net/ocr-optimization/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/vi/net/ocr-configuration/ocr-operation-with-language-selection/)

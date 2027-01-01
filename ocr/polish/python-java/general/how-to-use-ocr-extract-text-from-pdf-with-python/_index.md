@@ -217,6 +217,6 @@ Co dalej? Spróbuj przekazać wyodrębniony tekst do pipeline’u przetwarzania 
 
 Miłego kodowania i niech Twoje PDFy zawsze będą przeszukiwalne! 
 
-![przykład użycia OCR](/images/ocr_workflow.png "użycie OCR")
+
 
 ---

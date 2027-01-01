@@ -349,5 +349,5 @@ Ahora que dominas lo básico, considera los siguientes pasos:
 
 Los tutoriales siguientes cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/es/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extrahera text från bilder – OCR-inställningar med Aspose.OCR](/ocr/swedish/net/ocr-settings/)

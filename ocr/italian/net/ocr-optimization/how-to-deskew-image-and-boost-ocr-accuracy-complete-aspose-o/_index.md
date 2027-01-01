@@ -286,10 +286,10 @@ Provalo, sperimenta con filtri aggiuntivi, e guarda i risultati OCR passare da �
 
 ---
 
-![Deskewed image example](deskewed_example.png){alt="come correggere l'inclinazione dell'immagine usando Aspose OCR"}
+
 
 ## Tutorial correlati
 
-- [Pre‑elaborare l'immagine OCR con filtri Aspose.OCR per .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Come impostare il valore di soglia nel riconoscimento OCR di immagini](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [Come fare OCR su immagine – Eseguire OCR su immagine nel riconoscimento OCR di immagini](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Pre‑elaborare l'immagine OCR con filtri Aspose.OCR per .NET](/ocr/it/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Come impostare il valore di soglia nel riconoscimento OCR di immagini](/ocr/it/net/ocr-settings/set-threshold-value/)
+- [Come fare OCR su immagine – Eseguire OCR su immagine nel riconoscimento OCR di immagini](/ocr/it/net/image-and-drawing-recognition/perform-ocr-on-image/)

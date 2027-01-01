@@ -252,7 +252,7 @@ Most már egy teljes, vég‑végi megoldással rendelkezel a **jegyzetek szöve
 
 Nyugodtan módosítsd a példát, adj hozzá saját szótárakat, és oszd meg tapasztalataidat a hozzászólásokban. Boldog kódolást!
 
-![Képernyőkép a javított OCR kimenetről kézírásos jegyzetek esetén](/images/ocr_handwritten_notes_result.png "ocr kézírásos jegyzetek kimenete")
+
 
 ---
 

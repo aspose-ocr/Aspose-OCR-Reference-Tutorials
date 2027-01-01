@@ -39,7 +39,7 @@ Provedeme vás instalací Aspose OCR, nastavením enginu pro podporu japonského
 
 Pokud vám některá z těchto položek není známá, nebojte se — instalace NuGet balíčku je tak jednoduchá jako kliknutí pravým tlačítkem na váš projekt → **Manage NuGet Packages** → vyhledání **Aspose.OCR** a kliknutí na **Install**.  
 
-![příklad jak provést OCR japonštiny](/images/ocr-japanese-demo.png "ukázka jak provést OCR japonštiny")
+
 
 ## Krok 1: Vytvoření OCR enginu – jádro **jak provést OCR japonštiny**
 

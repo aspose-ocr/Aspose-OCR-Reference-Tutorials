@@ -256,4 +256,4 @@ Neváhejte upravit `PdfExportOptions` (komprese, verze PDF, atd.) nebo spojit v�
 
 Máte otázky ohledně škálování na tisíce souborů nebo integrace do ASP.NET API? Zanechte komentář níže nebo mě kontaktujte na GitHubu — šťastné kódování!  
 
-![Create searchable PDF example](/images/searchable-pdf.png "Create searchable PDF example")
+

@@ -199,7 +199,7 @@ class Program
 
 ## ملخص بصري
 
-![مثال Aspose OCR GPU يظهر مخرجات console مع عدد الأحرف](aspose-ocr-gpu-example.png "aspose ocr gpu")
+
 
 *نص alt للصورة يتضمن الكلمة المفتاحية الأساسية لتحسين محركات البحث.*
 

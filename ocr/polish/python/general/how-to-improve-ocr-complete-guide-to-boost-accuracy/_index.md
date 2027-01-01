@@ -65,7 +65,7 @@ W tym samouczku przeprowadzimy praktyczny przepływ pracy, który **wyodrębnia 
 
 **Wymagania wstępne** – potrzebujesz Pythona 3.8+, biblioteki OCR takiej jak `pytesseract` oraz pakietu sprawdzającego pisownię, np. `pyspellchecker`. Jeśli masz to wszystko, zaczynajmy.
 
-![Diagram przepływu OCR pokazujący surowy tekst, sprawdzacz pisowni i ostateczny wynik](/images/ocr-workflow.png){.center width=600px alt="Diagram przedstawiający przepływ OCR z post‑processingiem w celu korekcji błędów"}
+
 
 ## Krok 1: Uruchom OCR na obrazie i wyodrębnij tekst
 
@@ -307,5 +307,5 @@ Omówiliśmy kompletny, end‑to‑end przepis na **jak poprawić OCR**: uruchom
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i eksplorować alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Wyodrębnianie tekstu z obrazu – optymalizacja OCR z Aspose.OCR dla .NET](/ocr/english/net/ocr-optimization/)
+- [Wyodrębnianie tekstu z obrazu – optymalizacja OCR z Aspose.OCR dla .NET](/ocr/pl/net/ocr-optimization/)
 - [Popraw dokładność OCR – tryb wykrywania obszarów w OCR](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)

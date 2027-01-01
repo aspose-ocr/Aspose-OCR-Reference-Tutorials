@@ -37,7 +37,7 @@ Trong hướng dẫn này, chúng ta sẽ đi qua một giải pháp hoàn chỉ
 
 Đó là tất cả. Nếu bạn đã có những thứ trên, chúng ta có thể ngay lập tức chuyển sang code.
 
-![how to ocr image example](/images/ocr-demo.png){alt="ví dụ cách OCR ảnh"}
+
 
 ## Bước 1: Khởi tạo OCR Engine – cách OCR ảnh đúng cách  
 

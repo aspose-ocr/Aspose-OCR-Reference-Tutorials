@@ -118,7 +118,7 @@ var ocrEngine = new OcrEngine
 
 ### Vizuální přehled  
 
-![Diagram ukazující, jak OCR engine přenáší práci na GPU, když je nastaveno „povolit GPU“](/images/enable-gpu-diagram.png){: .center .responsive alt="povolit gpu"}
+
 
 [Diagram ukazující, jak OCR engine přenáší práci na GPU, když je nastaveno „povolit GPU“](/images/enable-gpu-diagram.png)
 

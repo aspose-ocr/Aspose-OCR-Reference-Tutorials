@@ -174,6 +174,6 @@ public class Downloader {
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर करने में मदद करेंगे।
 
-- [जावा में Aspose OCR लाइसेंस कैसे सेट करें और सत्यापित करें](/ocr/english/java/ocr-basics/set-license/)
-- [जावा में Aspose OCR का उपयोग करके इमेज से टेक्स्ट पढ़ना – पूर्ण गाइड](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
-- [जावा में OCR सक्षम करना – चरण‑दर‑चरण गाइड](/ocr/english/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/)
+- [जावा में Aspose OCR लाइसेंस कैसे सेट करें और सत्यापित करें](/ocr/hi/java/ocr-basics/set-license/)
+- [जावा में Aspose OCR का उपयोग करके इमेज से टेक्स्ट पढ़ना – पूर्ण गाइड](/ocr/hi/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
+- [जावा में OCR सक्षम करना – चरण‑दर‑चरण गाइड](/ocr/hi/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/)

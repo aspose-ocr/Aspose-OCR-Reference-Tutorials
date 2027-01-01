@@ -43,7 +43,7 @@ Khi hoàn thành, bạn sẽ có một script có thể **trích xuất văn b�
 
 ---
 
-![Extract text from images example](/images/ocr-extract-text.png "extract text from images")
+
 
 *Image alt text: “extract text from images using Aspose OCR in Python”*
 

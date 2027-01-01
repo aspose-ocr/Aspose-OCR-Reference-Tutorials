@@ -92,7 +92,7 @@ url: /ja/net/ocr-configuration/how-to-set-aspose-license-in-c-complete-guide/
 
 > **Pro tip:** *Object Browser* を開くか、簡易コンソールアプリで `Assembly.GetExecutingAssembly().GetManifestResourceNames()` を実行して、すべての埋め込みリソースを一覧表示しましょう。これにより、後で **retrieve manifest resource stream** を行う際のタイプミスを防げます。  
 > 
-> ![C#でAsposeライセンスを設定する例](path/to/image.png "C#でAsposeライセンスを設定する例")
+> 
 
 ## 実行時に埋め込みライセンスをロードする方法
 

@@ -295,7 +295,7 @@ A: 可以启动多个 `OcrEngine` 实例，每个实例绑定不同的 `GpuDevic
 
 ---
 
-![enable GPU OCR workflow diagram](workflow.png "Diagram illustrating the enable GPU OCR process from image loading to text output")
+
 
 ---
 
@@ -303,6 +303,6 @@ A: 可以启动多个 `OcrEngine` 实例，每个实例绑定不同的 `GpuDevic
 
 以下教程与本指南所示技术紧密相关，帮助你进一步掌握 API 功能并探索项目中的替代实现方案，每篇资源均提供完整可运行的代码示例和逐步说明。
 
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Extract Text from Image Using Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/zh/net/ocr-optimization/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extract Text from Image Using Aspose.OCR .NET](/ocr/zh/net/image-and-drawing-recognition/)

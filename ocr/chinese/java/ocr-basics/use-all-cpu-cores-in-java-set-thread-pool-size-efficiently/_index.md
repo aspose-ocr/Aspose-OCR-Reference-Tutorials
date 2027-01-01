@@ -81,7 +81,7 @@ url: /zh/java/ocr-basics/use-all-cpu-cores-in-java-set-thread-pool-size-efficien
 
 如果你已满足上述条件，即可开始。
 
-![使用所有 CPU 核心示意图](cpu-cores.png){alt="在 Java 中使用所有 CPU 核心"}
+
 
 ## 步骤 1：访问引擎配置
 
@@ -249,6 +249,6 @@ Fork/Join 池同样默认使用 `availableProcessors()`。如果已经使用自�
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在项目中进一步掌握 API 功能并探索替代实现方式，每篇都提供完整可运行的代码示例和逐步解释。
 
-- [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
-- [How to Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
-- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/zh/java/advanced-ocr-techniques/)
+- [How to Set Threads Count to Improve OCR Accuracy in .NET](/ocr/zh/net/ocr-settings/set-threads-count/)
+- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/zh/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

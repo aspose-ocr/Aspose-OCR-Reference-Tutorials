@@ -200,5 +200,5 @@ Veel plezier met coderen!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe OCR op afbeelding – OCR uitvoeren op afbeelding in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [Hoe AspOCR te gebruiken: Preprocess Image OCR-filters voor .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Hoe OCR op afbeelding – OCR uitvoeren op afbeelding in OCR Image Recognition](/ocr/nl/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Hoe AspOCR te gebruiken: Preprocess Image OCR-filters voor .NET](/ocr/nl/net/ocr-optimization/preprocessing-filters-for-image/)

@@ -289,10 +289,10 @@ Ne feledd, a megbízható OCR kulcsa a jó forrásanyag: tiszta betűtípusok, m
 
 Van kérdésed vagy egy nehéz kép, ami nem működik? Írj egy megjegyzést alább, és jó kódolást!  
 
-![ocr russian text example](ocr-russian-example.png){alt="ocr orosz szöveg példa"}
+
 
 ## Kapcsolódó oktatóanyagok
 
-- [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [szövegkép felismerése több nyelvhez az Aspose OCR-rel](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Szöveg kinyerése képből az Aspose.OCR .NET használatával](/ocr/english/net/image-and-drawing-recognition/)
+- [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [szövegkép felismerése több nyelvhez az Aspose OCR-rel](/ocr/hu/net/ocr-settings/working-with-different-languages/)
+- [Szöveg kinyerése képből az Aspose.OCR .NET használatával](/ocr/hu/net/image-and-drawing-recognition/)

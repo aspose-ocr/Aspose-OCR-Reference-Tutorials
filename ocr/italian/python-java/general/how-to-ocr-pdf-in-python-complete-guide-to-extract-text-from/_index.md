@@ -248,12 +248,12 @@ What’s next? Try feeding the extracted strings into a search index, a language
 
 Got questions about handling encrypted PDFs or integrating with cloud storage? Drop a comment below—happy coding! 
 
-![Diagramma che mostra il flusso di lavoro OCR PDF – come fare OCR su PDF, caricare PDF da stream, riconoscere le pagine ed estrarre il testo](ocr-pdf-workflow.png "diagramma del flusso di lavoro OCR PDF")
+
 
 ## Cosa dovresti imparare dopo?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Come fare OCR su PDF in .NET con Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Come estrarre testo da immagine usando Aspose.OCR per .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Come estrarre testo da archivi ZIP usando Aspose.OCR per .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [Come fare OCR su PDF in .NET con Aspose.OCR](/ocr/it/net/text-recognition/recognize-pdf/)
+- [Come estrarre testo da immagine usando Aspose.OCR per .NET](/ocr/it/net/text-recognition/get-recognition-result/)
+- [Come estrarre testo da archivi ZIP usando Aspose.OCR per .NET](/ocr/it/net/ocr-configuration/ocr-operation-with-archive/)

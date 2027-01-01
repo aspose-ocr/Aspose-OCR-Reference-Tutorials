@@ -49,7 +49,7 @@ Sem serviços externos, sem copiar‑e‑colar manual — apenas C# puro e uma b
 
 Se estiver faltando algum desses, pause agora e instale; o restante do guia assume que tudo já está pronto.
 
-![Exemplo de OCR em lote](/images/how-to-batch-ocr.png "diagrama de OCR em lote")
+
 
 ## Etapa 1: Instalar o pacote NuGet Aspose.OCR
 

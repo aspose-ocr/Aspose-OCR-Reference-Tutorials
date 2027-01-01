@@ -263,12 +263,12 @@ Hai domande o vuoi condividere i tuoi risultati? Lascia un commento qui sotto o 
 
 ---
 
-![Esempio di utilizzo OCR in Java](/images/ocr-java-example.png "Come usare OCR in Java – Screenshot demo Aspose")
+
 
 ## Cosa dovresti imparare dopo?
 
 I tutorial seguenti trattano argomenti strettamente correlati che approfondiscono le tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell’API e a esplorare approcci alternativi nei tuoi progetti.
 
-- [Come fare OCR di testo immagine con lingua usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Estrarre testo da immagine Java con Aspose.OCR in modalità Detect Areas](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Come usare OCR - Tecniche avanzate con Aspose.OCR per Java](/ocr/english/java/advanced-ocr-techniques/)
+- [Come fare OCR di testo immagine con lingua usando Aspose.OCR](/ocr/it/java/ocr-operations/perform-ocr-language-selection/)
+- [Estrarre testo da immagine Java con Aspose.OCR in modalità Detect Areas](/ocr/it/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Come usare OCR - Tecniche avanzate con Aspose.OCR per Java](/ocr/it/java/advanced-ocr-techniques/)

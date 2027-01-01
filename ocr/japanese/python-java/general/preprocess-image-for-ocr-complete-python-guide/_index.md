@@ -257,7 +257,7 @@ def batch_extract(folder: str):
 
 ## ビジュアルサマリー
 
-![preprocess image for OCR example](/images/ocr_preprocess_example.png "Diagram showing the preprocess image for OCR pipeline: deskew → binarize → denoise → OCR engine")
+
 
 *この図は **preprocess image for OCR** ワークフローの各段階（生スキャン → 最終テキスト出力）を示しています。*
 
@@ -275,6 +275,6 @@ Happy coding, and may your OCR results be ever crystal‑clear!
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには、ステップバイステップの説明と完全なコード例が含まれており、API の追加機能習得や代替実装アプローチの探求に役立ちます。
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Calculate Skew Angle for OCR Image Preprocessing](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/ja/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Calculate Skew Angle for OCR Image Preprocessing](/ocr/ja/net/skew-angle-calculation/calculate-skew-angle/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/ja/net/ocr-settings/set-threshold-value/)

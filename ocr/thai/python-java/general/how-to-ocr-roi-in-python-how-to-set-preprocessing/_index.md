@@ -41,7 +41,7 @@ url: /th/python-java/general/how-to-ocr-roi-in-python-how-to-set-preprocessing/
 
 ---
 
-![How to OCR ROI diagram](ocr-roi.png "How to OCR ROI example")
+
 
 *Alt text: แผนภาพวิธีทำ OCR ROI แสดงกล่อง ROI บนภาพใบแจ้งหนี้*
 

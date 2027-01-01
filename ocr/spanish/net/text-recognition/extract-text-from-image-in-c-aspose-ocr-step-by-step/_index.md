@@ -239,4 +239,4 @@ Esa es la receta completa para convertir cualquier imagen compatible —incluido
 
 Siéntete libre de experimentar con diferentes formatos de imagen, ajustar la configuración de preprocesamiento o encadenar este código con otras bibliotecas Aspose. Si encuentras algún problema, deja un comentario abajo — ¡feliz codificación!  
 
-![extract text from image example](/images/ocr-example.png)
+

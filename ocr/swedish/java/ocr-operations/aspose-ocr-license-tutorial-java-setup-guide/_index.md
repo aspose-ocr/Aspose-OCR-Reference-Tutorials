@@ -188,6 +188,6 @@ Lycka till med kodandet, och njut av hela kraften i Aspose OCR utan några vatte
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [How to Set Aspose OCR License and Verify It in Java](/ocr/english/java/ocr-basics/set-license/)
-- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [How to extract text from tiff with Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-tiff/)
+- [How to Set Aspose OCR License and Verify It in Java](/ocr/sv/java/ocr-basics/set-license/)
+- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/sv/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [How to extract text from tiff with Aspose.OCR for Java](/ocr/sv/java/ocr-operations/recognize-tiff/)

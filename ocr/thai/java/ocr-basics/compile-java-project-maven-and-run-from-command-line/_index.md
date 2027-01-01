@@ -197,6 +197,6 @@ mvn clean compile exec:java -Dexec.mainClass="com.aspose.ocr.examples.SimpleOcrD
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอน‑ต่อ‑ขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบอื่นในโปรเจกต์ของคุณ.
 
-- [วิธีใช้ OCR ใน Java – คู่มือขั้นตอน‑ต่อ‑ขั้นตอนเต็มรูปแบบ](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-complete-step-by-step-guide/)
-- [รัน OCR บนภาพด้วย Java – คู่มือ Aspose OCR เต็มรูปแบบ](/ocr/english/java/ocr-operations/run-ocr-on-image-with-java-complete-aspose-ocr-guide/)
-- [วิธีทำ OCR ด้วย Aspose OCR ใน Java – คู่มือขั้นตอน‑ต่อ‑ขั้นตอน](/ocr/english/java/ocr-operations/how-to-perform-ocr-with-aspose-ocr-in-java-step-by-step-guid/)
+- [วิธีใช้ OCR ใน Java – คู่มือขั้นตอน‑ต่อ‑ขั้นตอนเต็มรูปแบบ](/ocr/th/java/ocr-operations/how-to-use-ocr-in-java-complete-step-by-step-guide/)
+- [รัน OCR บนภาพด้วย Java – คู่มือ Aspose OCR เต็มรูปแบบ](/ocr/th/java/ocr-operations/run-ocr-on-image-with-java-complete-aspose-ocr-guide/)
+- [วิธีทำ OCR ด้วย Aspose OCR ใน Java – คู่มือขั้นตอน‑ต่อ‑ขั้นตอน](/ocr/th/java/ocr-operations/how-to-perform-ocr-with-aspose-ocr-in-java-step-by-step-guid/)

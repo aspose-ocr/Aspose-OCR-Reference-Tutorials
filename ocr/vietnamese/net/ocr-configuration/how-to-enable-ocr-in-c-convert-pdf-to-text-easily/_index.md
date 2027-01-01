@@ -78,7 +78,7 @@ public class OcrDemo
 > **Mẹo chuyên nghiệp:** Nếu bạn biết tài liệu của mình chỉ chứa một ngôn ngữ duy nhất, hãy giới hạn cờ cho ngôn ngữ đó. Điều này sẽ tăng tốc xử lý lên đến 30 %.
 
 ### Hình ảnh – Tổng quan trực quan về việc bật OCR  
-![Ảnh chụp màn hình cấu hình engine OCR cho thấy cách bật OCR trong C#](/images/enable-ocr-csharp.png)
+
 
 *Văn bản thay thế: Sơ đồ minh họa cách bật OCR trong C# bằng Aspose.OCR.*
 

@@ -197,7 +197,7 @@ class Program
 
 ## สรุปภาพรวม
 
-![Aspose OCR GPU example showing console output with character count](aspose-ocr-gpu-example.png "aspose ocr gpu")
+
 
 ## สรุป
 

@@ -69,7 +69,7 @@ Dalam tutorial ini kami akan membahas contoh yang sepenuhnya berfungsi yang **me
 
 Tidak diperlukan mesin OCR tambahan atau alat eksternal; Aspose.OCR mengunduh data bahasa Arab secara otomatis pada pertama kali Anda menjalankan kode.
 
-![Contoh cara OCR Arab](/images/how-to-ocr-arabic.png "contoh cara OCR Arab")
+
 
 *Teks alt gambar: contoh cara OCR Arab yang menampilkan output konsol dari teks Arab yang dikenali.*
 
@@ -243,6 +243,6 @@ Ada pertanyaan lebih lanjut tentang mengenali teks dari file PNG, menangani baha
 
 ## Tutorial Terkait
 
-- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [mengenali teks gambar dengan Aspose OCR untuk banyak bahasa](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Cara Mengekstrak Teks dari Gambar dengan Menyiapkan Persegi Panjang di OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/id/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [mengenali teks gambar dengan Aspose OCR untuk banyak bahasa](/ocr/id/net/ocr-settings/working-with-different-languages/)
+- [Cara Mengekstrak Teks dari Gambar dengan Menyiapkan Persegi Panjang di OCR](/ocr/id/net/ocr-optimization/prepare-rectangles/)

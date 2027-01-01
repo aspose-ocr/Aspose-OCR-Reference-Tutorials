@@ -38,7 +38,7 @@ url: /ko/net/text-recognition/c-ocr-tutorial-batch-ocr-processing-for-scanned-ti
 
 외부 라이브러리는 OCR SDK 외에 필요하지 않으며, 코드는 .NET 6+에서 바로 실행됩니다. 준비됐나요? 이제 손을 더럽혀 봅시다.
 
-![다중 페이지 TIFF의 배치 처리용 OCR 파이프라인 다이어그램](/images/ocr-pipeline.png "c# OCR 튜토리얼 다이어그램")
+
 
 *이미지 대체 텍스트: TIFF 파일의 배치 OCR 처리를 보여주는 c# OCR 튜토리얼 다이어그램.*
 

@@ -162,7 +162,7 @@ Jeśli wynik wygląda na zniekształcony, sprawdź ponownie, czy obraz jest wyra
 
 Poniżej prosty diagram ilustrujący przepływ od pliku obrazu do wyodrębnionego tekstu.  
 
-![How to use OCR flow diagram – image to text conversion](/images/ocr-flow.png)
+
 
 *Alt text:* *Diagram przepływu użycia OCR pokazujący konwersję obrazu na tekst w C#.*
 

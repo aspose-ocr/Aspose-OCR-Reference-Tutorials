@@ -255,6 +255,6 @@ Beklediğiniz gibi çalışmayan bir şey olursa yorum bırakmaktan çekinmeyin 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Metin Görsellerini Çıkar – Aspose.OCR for Java ile OCR Temelleri](/ocr/english/java/ocr-basics/)
-- [Aspose.OCR Kullanarak Dil ile Görsel Metni OCR Nasıl Yapılır](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Aspose OCR ile Metin Görselini Tanıma – Tam Java OCR Öğreticisi](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Metin Görsellerini Çıkar – Aspose.OCR for Java ile OCR Temelleri](/ocr/tr/java/ocr-basics/)
+- [Aspose.OCR Kullanarak Dil ile Görsel Metni OCR Nasıl Yapılır](/ocr/tr/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR ile Metin Görselini Tanıma – Tam Java OCR Öğreticisi](/ocr/tr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

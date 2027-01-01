@@ -225,4 +225,4 @@ Spróbuj — zamień ścieżkę obrazu, zmień język na urdu lub podłącz wyj�
 
 Śmiało zostaw komentarz, jeśli napotkasz problemy, lub podziel się, jak dostosowałeś ten wzorzec do własnych projektów. Szczęśliwego kodowania!  
 
-![how to perform OCR example](images/ocr_flow.png "how to perform OCR example")
+

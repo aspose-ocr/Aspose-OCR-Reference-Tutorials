@@ -39,7 +39,7 @@ Başlamadan önce şunların yüklü olduğundan emin olun:
 
 Hepsi bu. Ağır bağımlılıklar, harici servisler yok, sadece saf Python.
 
-![run OCR on image example showing a scanned invoice](/images/run-ocr-on-image.png)
+
 
 *Alt metin: run OCR on image örneği – işlenen taranmış fatura*
 

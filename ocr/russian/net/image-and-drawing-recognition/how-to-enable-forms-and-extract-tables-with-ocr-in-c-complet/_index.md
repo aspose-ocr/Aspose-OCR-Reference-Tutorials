@@ -212,7 +212,7 @@ class Program
 
 Далее попробуйте заменить примерное изображение на многостраничный PDF‑счёт, поэкспериментировать с `ocrEngine.Config.AutoRotate` или передать извлечённые данные в базу данных. Эти расширения углубят ваше владение **detect tables OCR** и **use OCR C#** в производственных сценариях.
 
-![how to enable forms with OCR C#](image.png)
+
 [how to enable forms with OCR C#](image.png)
 
 ---

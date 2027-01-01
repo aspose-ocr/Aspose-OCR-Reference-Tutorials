@@ -198,7 +198,7 @@ Nếu bạn quan tâm đến **ocr on selected area** cho các tài liệu phứ
 
 ### Tổng Quan Hình Ảnh  
 
-![Diagram showing two ROI polygons on a sample image](roi_diagram.png){alt="ví dụ tạo roi polygon hiển thị hai vùng được chọn"}
+
 
 Sơ đồ minh họa cách hai hình chữ nhật (màu xanh và màu xanh lá) được bố trí trên ảnh nền, chỉ ra chính xác những gì engine OCR sẽ đọc.
 

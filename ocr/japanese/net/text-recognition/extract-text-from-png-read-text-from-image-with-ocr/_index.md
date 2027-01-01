@@ -227,7 +227,7 @@ namespace ReceiptOcrDemo
 
 保存して `dotnet run` を実行すれば、レシートの内容がコンソールに表示されます。
 
-![extract text from png example](receipt.png "extract text from png example")
+
 
 *上の画像は、コードで処理できるサンプルのレシート PNG を示しています。*
 

@@ -226,6 +226,6 @@ Další kroky? Zkuste předávat motoru PDF pomocí `PdfInput`, experimentujte s
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak nastavit licenci a ověřit licenci Aspose.OCR v Javě](/ocr/english/java/ocr-basics/set-license/)
-- [Jak extrahovat text z obrázku z URL pomocí Aspose.OCR pro Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Jak nastavit licenci a ověřit licenci Aspose.OCR v Javě](/ocr/cs/java/ocr-basics/set-license/)
+- [Jak extrahovat text z obrázku z URL pomocí Aspose.OCR pro Java](/ocr/cs/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Beräkna snedvinkel med Aspose OCR Java – Fullständig guide](/ocr/swedish/java/)

@@ -71,7 +71,7 @@ V tomto tutoriálu projdeme praktické řešení, které nejen ukazuje **jak pov
 
 To je vše. Žádné těžké frameworky, žádné externí služby, jen čistá Java a Aspose.
 
-![příklad jak povolit OCR](/images/ocr-example.png "Ilustrace ukazující, jak povolit OCR v Javě")  
+  
 [příklad jak povolit OCR](/images/ocr-example.png "Ilustrace ukazující, jak povolit OCR v Javě")
 
 ## Třída AsposeOCR

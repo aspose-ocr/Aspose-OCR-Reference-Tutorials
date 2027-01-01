@@ -205,11 +205,11 @@ We hebben een volledig, productie‑klaar voorbeeld doorgenomen van hoe je **per
 
 Probeer het script, pas de drempels aan, en zie je documenten binnen enkele minuten doorzoekbaar worden. Heb je vragen of een lastig formulier dat niet wil meewerken? Laat een reactie achter hieronder, en laten we samen problemen oplossen. Veel programmeerplezier! 
 
-![Voorbeeld van OCR uitvoeren op afbeelding](example.png "OCR uitvoeren op afbeelding")
+
 
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe AspOCR te gebruiken: afbeelding voorbewerken met OCR-filters voor .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Afbeeldingstekst extraheren in C# met taalkeuze via Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Hoe AspOCR te gebruiken: afbeelding voorbewerken met OCR-filters voor .NET](/ocr/nl/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Afbeeldingstekst extraheren in C# met taalkeuze via Aspose.OCR](/ocr/nl/net/ocr-configuration/ocr-operation-with-language-selection/)

@@ -208,7 +208,7 @@ Console.ReadKey();
 
 หากคุณเจออุปสรรคหรือมีไอเดียปรับปรุง แสดงความคิดเห็นได้เลย—ขอให้เขียนโค้ดสนุก!  
 
-![วิธีเปิดใช้งาน GPU ใน OCR Engine](/images/ocr-gpu-setup.png "แผนภาพแสดงกระบวนการ OCR ที่เปิดใช้งาน GPU – วิธีเปิดใช้งาน GPU")
+
 
 ---
 
@@ -216,6 +216,6 @@ Console.ReadKey();
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบต่าง ๆ ในโปรเจกต์ของคุณ
 
-- [วิธี OCR รูปภาพ – ทำ OCR บนรูปภาพใน OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [วิธีใช้ Aspose เพื่อจดจำรูปภาพจากสตรีมใน OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [วิธีตั้งค่าค่าธรณีใน OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [วิธี OCR รูปภาพ – ทำ OCR บนรูปภาพใน OCR Image Recognition](/ocr/th/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [วิธีใช้ Aspose เพื่อจดจำรูปภาพจากสตรีมใน OCR Image Recognition](/ocr/th/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [วิธีตั้งค่าค่าธรณีใน OCR Image Recognition](/ocr/th/net/ocr-settings/set-threshold-value/)

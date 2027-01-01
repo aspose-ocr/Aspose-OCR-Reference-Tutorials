@@ -238,4 +238,4 @@ Testa det med några olika foton, lek med filterradien, och se igenkänningsnogg
 
 Lycka till med kodningen, och må din OCR alltid läsa rent! 
 
-![preprocess image OCR example](/images/preprocess-image-ocr.png "preprocess image OCR – before and after processing")
+

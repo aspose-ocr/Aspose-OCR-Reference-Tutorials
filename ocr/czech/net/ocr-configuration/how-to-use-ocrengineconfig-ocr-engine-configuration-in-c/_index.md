@@ -217,6 +217,6 @@ Pokud narazíte na problém, vraťte se k sekci řešení výše nebo si prostud
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [How to Extract OCR – OCR Configuration](/ocr/cs/net/ocr-configuration/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/cs/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/cs/net/ocr-settings/set-threshold-value/)

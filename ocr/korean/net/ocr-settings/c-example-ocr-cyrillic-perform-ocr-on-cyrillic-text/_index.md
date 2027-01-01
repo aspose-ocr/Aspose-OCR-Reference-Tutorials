@@ -192,6 +192,6 @@ From here you can:
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [C#에서 OCR 수행 방법 – Aspose로 키릴 텍스트 인식](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
-- [png에서 텍스트 읽기 – Aspose OCR로 키릴 텍스트 추출](/ocr/english/net/ocr-configuration/read-text-from-png-extract-cyrillic-text-with-aspose-ocr/)
-- [C#에서 이미지에서 텍스트 추출 – 완전한 Aspose OCR 예제](/ocr/english/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-example/)
+- [C#에서 OCR 수행 방법 – Aspose로 키릴 텍스트 인식](/ocr/ko/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
+- [png에서 텍스트 읽기 – Aspose OCR로 키릴 텍스트 추출](/ocr/ko/net/ocr-configuration/read-text-from-png-extract-cyrillic-text-with-aspose-ocr/)
+- [C#에서 이미지에서 텍스트 추출 – 완전한 Aspose OCR 예제](/ocr/ko/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-example/)

@@ -213,6 +213,6 @@ Page 2: Another line appears here.
 
 ## Σχετικά Μαθήματα
 
-- [αναγνώριση κειμένου εικόνας με Aspose OCR – Πλήρες Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Εξαγωγή Κειμένου από Εικόνες – Βασικά OCR με Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [Μετατροπή Εικόνας σε Κείμενο σε Java χρησιμοποιώντας Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [αναγνώριση κειμένου εικόνας με Aspose OCR – Πλήρες Java OCR Tutorial](/ocr/el/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Εξαγωγή Κειμένου από Εικόνες – Βασικά OCR με Aspose.OCR for Java](/ocr/el/java/ocr-basics/)
+- [Μετατροπή Εικόνας σε Κείμενο σε Java χρησιμοποιώντας Aspose.OCR BufferedImage](/ocr/el/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

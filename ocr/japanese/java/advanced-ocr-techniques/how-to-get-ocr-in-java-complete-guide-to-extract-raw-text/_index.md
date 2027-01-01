@@ -60,7 +60,7 @@ Aspose.OCR for Java を使用しますが、概念はスペルチェッカーの
 
 ---
 
-![Diagram illustrating the OCR workflow, showing how to get OCR raw text from an image](/images/ocr-workflow.png){: .center alt="OCR ワークフロー図 – 画像から生テキストを取得する流れ"}
+
 
 ---
 
@@ -273,6 +273,6 @@ Java で **how to get OCR** の生結果を取得する方法、**turn off spell
 
 ## Related Tutorials
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/ja/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/ja/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/ja/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

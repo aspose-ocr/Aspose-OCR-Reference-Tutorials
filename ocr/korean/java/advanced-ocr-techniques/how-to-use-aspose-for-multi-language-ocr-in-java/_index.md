@@ -277,7 +277,7 @@ Feel free to experiment, break things, and then fix them—that’s how you trul
 
 ---
 
-![Aspose OCR 사용 예시](/images/aspose-ocr-demo.png){alt="Java 코드를 보여주는 Aspose OCR 사용 예시"}
+
 
 [Aspose OCR 사용 예시](/images/aspose-ocr-demo.png)
 

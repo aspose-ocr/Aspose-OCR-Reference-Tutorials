@@ -234,6 +234,6 @@ Ready for the next challenge? Try chaining this workflow with an automated email
 
 ---
 
-![Create Excel from Image example](image.png "Create Excel from image - Aspose OCR output")
+
 
 *Image caption: The generated Excel file mirrors the original table captured in the PNG.*

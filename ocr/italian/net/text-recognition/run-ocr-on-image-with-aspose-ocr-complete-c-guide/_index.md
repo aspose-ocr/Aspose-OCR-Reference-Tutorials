@@ -107,7 +107,7 @@ Total: $1,234.56
 
 Il contenuto esatto dipenderà dall’immagine fornita, ma dovresti vedere un blocco di testo ben formattato invece di spazzatura.
 
-![Diagramma che mostra il pipeline OCR – esegui OCR su immagine, pre‑elabora, carica, riconosci](/images/ocr-pipeline.png "diagramma del pipeline OCR")
+
 
 ### Perché Ogni Passo è Importante
 

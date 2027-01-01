@@ -39,7 +39,7 @@ NuGet 패키지 설정부터 OCR 엔진을 미세 조정해 정확도를 높이�
 
 이것만 있으면 됩니다. 위 항목들을 확인했으면 바로 시작해 보세요.
 
-![OCR 워크플로우 다이어그램 – 이미지에서 텍스트를 추출하는 방법](/images/ocr-workflow.png)
+
 
 ## Step 1: Install Aspose.OCR and Add Namespaces
 

@@ -281,10 +281,10 @@ Có câu hỏi về tối ưu hiệu năng, giấy phép, hoặc tích hợp OCR
 
 ---
 
-![Ảnh chụp màn hình đầu ra console cho thấy cách sử dụng OCR trong C# để nhận dạng văn bản tiếng Trung từ ảnh JPG](ocr-chinese-demo.png "cách sử dụng OCR đầu ra console")
+
 
 ## Các hướng dẫn liên quan
 
-- [Trích xuất văn bản hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Nhận dạng văn bản hình ảnh với Aspose OCR cho nhiều ngôn ngữ](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Cách trích xuất văn bản từ hình ảnh bằng cách chuẩn bị các hình chữ nhật trong OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Trích xuất văn bản hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/vi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Nhận dạng văn bản hình ảnh với Aspose OCR cho nhiều ngôn ngữ](/ocr/vi/net/ocr-settings/working-with-different-languages/)
+- [Cách trích xuất văn bản từ hình ảnh bằng cách chuẩn bị các hình chữ nhật trong OCR](/ocr/vi/net/ocr-optimization/prepare-rectangles/)

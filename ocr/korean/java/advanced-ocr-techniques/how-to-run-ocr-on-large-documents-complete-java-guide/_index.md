@@ -146,7 +146,7 @@ Page 2: Additional text recognized on the second page.
 
 콘솔 출력은 파이프라인이 대용량 스캔 문서에서 **OCR 실행 방법**을 엔드‑투‑엔드로 수행함을 보여줍니다.  
 
-![스캔된 TIFF 이미지에서 OCR 실행 방법](/images/ocr-java-example.png "스캔된 TIFF 이미지에서 OCR 실행 방법에 대한 일러스트")  
+  
 
 [스캔된 TIFF 이미지에서 OCR 실행 방법](/images/ocr-java-example.png "스캔된 TIFF 이미지에서 OCR 실행 방법에 대한 일러스트")  
 

@@ -203,7 +203,7 @@ Vous savez maintenant **comment activer les formulaires c#**, **comment extraire
 
 Ensuite, essayez de remplacer l’image d’exemple par un PDF de facture multi‑pages, expérimentez avec `ocrEngine.Config.AutoRotate`, ou canalisez les données extraites vers une base de données. Ces extensions approfondiront votre maîtrise de **detect tables OCR** et **use OCR C#** dans des scénarios de production.
 
-![comment activer les formulaires avec OCR C#](image.png)
+
 [comment activer les formulaires avec OCR C#](image.png)
 
 ---

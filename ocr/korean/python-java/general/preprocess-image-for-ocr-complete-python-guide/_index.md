@@ -259,7 +259,7 @@ def batch_extract(folder: str):
 
 ## Visual Summary
 
-![OCR용 이미지 전처리 예시](/images/ocr_preprocess_example.png "OCR 파이프라인을 보여주는 다이어그램: 회전 보정 → 이진화 → 잡음 제거 → OCR 엔진")
+
 
 *다이어그램은 **OCR용 이미지 전처리** 워크플로우의 각 단계를 원시 스캔부터 최종 텍스트 출력까지 보여줍니다.*
 
@@ -277,6 +277,6 @@ Happy coding, and may your OCR results be ever crystal‑clear!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Calculate Skew Angle for OCR Image Preprocessing](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/ko/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Calculate Skew Angle for OCR Image Preprocessing](/ocr/ko/net/skew-angle-calculation/calculate-skew-angle/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/ko/net/ocr-settings/set-threshold-value/)

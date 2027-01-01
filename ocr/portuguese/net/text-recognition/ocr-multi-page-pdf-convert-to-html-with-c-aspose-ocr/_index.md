@@ -203,7 +203,7 @@ Agora qualquer cliente pode fazer POST de um PDF e receber um array de strings H
 
 Abaixo está um esquema do fluxo (a palavra‑chave principal aparece no texto alternativo para SEO):
 
-![diagrama de fluxo de conversão de ocr multi page pdf](/images/ocr-multi-page-pdf-flow.png "diagrama de fluxo de conversão de ocr multi page pdf")
+
 
 *O diagrama mostra: Carregar PDF → Definir saída HTML → Recognize → Salvar HTML por página.*
 

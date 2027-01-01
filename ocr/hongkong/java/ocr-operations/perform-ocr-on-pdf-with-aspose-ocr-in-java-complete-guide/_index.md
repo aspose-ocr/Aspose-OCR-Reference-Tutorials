@@ -65,7 +65,7 @@ url: /zh-hant/java/ocr-operations/perform-ocr-on-pdf-with-aspose-ocr-in-java-com
 
 不需要額外的原生二進位檔，也不需要複雜的設定檔——只要純 Java 加上一個 Maven 坐標。
 
-![perform ocr on pdf workflow diagram](images/ocr-workflow.png "perform ocr on pdf workflow")
+
 *(圖片說明：執行 PDF OCR 工作流程圖)*
 
 ## 第一步：執行 OCR on PDF – 設定 Aspose OCR
@@ -230,6 +230,6 @@ System.out.println("PDF converted to text file at " + output.toAbsolutePath());
 
 ## 相關教學
 
-- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-- [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/zh-hant/java/ocr-operations/)
+- [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/zh-hant/java/ocr-operations/recognize-pdf/)
+- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/zh-hant/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

@@ -218,6 +218,6 @@ Juntando tudo, aqui está uma classe autônoma que você pode copiar‑colar em 
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como fazer OCR de texto de imagem com idioma usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extrair texto de imagem Java com Aspose.OCR modo Detectar Áreas](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [imagem para texto java: Converter imagem para texto com Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Como fazer OCR de texto de imagem com idioma usando Aspose.OCR](/ocr/pt/java/ocr-operations/perform-ocr-language-selection/)
+- [Extrair texto de imagem Java com Aspose.OCR modo Detectar Áreas](/ocr/pt/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [imagem para texto java: Converter imagem para texto com Aspose.OCR](/ocr/pt/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

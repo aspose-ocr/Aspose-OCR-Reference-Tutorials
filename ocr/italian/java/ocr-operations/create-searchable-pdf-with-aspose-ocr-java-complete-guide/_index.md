@@ -212,6 +212,6 @@ Hai domande su **come usare OCR** in un contesto diverso, o hai bisogno di aiuto
 
 ## Tutorial correlati
 
-- [Riconoscere il testo PDF – Operazioni OCR con Aspose.OCR per Java](/ocr/english/java/ocr-operations/)
-- [Riconoscimento OCR di documenti PDF in Aspose.OCR per Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [Come eseguire OCR su PDF in .NET con Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [Riconoscere il testo PDF – Operazioni OCR con Aspose.OCR per Java](/ocr/it/java/ocr-operations/)
+- [Riconoscimento OCR di documenti PDF in Aspose.OCR per Java](/ocr/it/java/ocr-operations/recognize-pdf/)
+- [Come eseguire OCR su PDF in .NET con Aspose.OCR](/ocr/it/net/text-recognition/recognize-pdf/)

@@ -54,7 +54,7 @@ Bu öğreticide, **run OCR on JPEG** görüntüler üzerinde nasıl çalıştır
 
 Aspose ile önceden bir deneyime sahip olmanız gerekmez; sadece temel bir C# altyapısı ve Visual Studio (veya favori IDE'niz) yeterlidir. Hadi başlayalım.
 
-![OCR için Görüntü Ön İşleme örneği](preprocess-ocr.png "OCR için Görüntü Ön İşleme")
+
 
 ## Adım 1: Aspose.OCR Motorunu Kurun – OCR için Görüntü Ön İşleme
 
@@ -210,6 +210,6 @@ Filtre değerleriyle denemeler yapmaktan, farklı görüntü formatlarını dene
 
 ## İlgili Öğreticiler
 
-- [Aspose.OCR Filtreleriyle .NET için Görüntü OCR Ön İşleme](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [.NET için Aspose.OCR ile Görüntüden Metin Çıkarma – OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
-- [Aspose.OCR kullanarak dil seçimiyle C# görüntü metni çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose.OCR Filtreleriyle .NET için Görüntü OCR Ön İşleme](/ocr/tr/net/ocr-optimization/preprocessing-filters-for-image/)
+- [.NET için Aspose.OCR ile Görüntüden Metin Çıkarma – OCR Optimizasyonu](/ocr/tr/net/ocr-optimization/)
+- [Aspose.OCR kullanarak dil seçimiyle C# görüntü metni çıkarma](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)

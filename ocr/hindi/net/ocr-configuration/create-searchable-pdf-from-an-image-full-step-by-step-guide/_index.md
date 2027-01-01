@@ -74,7 +74,7 @@ url: /hi/net/ocr-configuration/create-searchable-pdf-from-an-image-full-step-by-
 
 ---
 
-![सर्चेबल PDF का उदाहरण जो इनवॉइस इमेज को छिपी हुई टेक्स्ट लेयर के साथ PDF में बदलता दिखाता है](/images/create-searchable-pdf.png)
+
 
 ## चरण 1: OCR इंजन को इनिशियलाइज़ करें – **how to ocr image**
 
@@ -230,6 +230,6 @@ namespace SearchablePdfDemo
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर करने में मदद करती हैं।
 
-- [Aspose.OCR के साथ .NET में PDF को OCR कैसे करें](/ocr/english/net/text-recognition/recognize-pdf/)
-- [इमेज को PDF में बदलें C# – मल्टीपेज OCR परिणाम सहेजें](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [इमेज को OCR कैसे करें – OCR इमेज रिकग्निशन में इमेज पर OCR लागू करें](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Aspose.OCR के साथ .NET में PDF को OCR कैसे करें](/ocr/hi/net/text-recognition/recognize-pdf/)
+- [इमेज को PDF में बदलें C# – मल्टीपेज OCR परिणाम सहेजें](/ocr/hi/net/ocr-optimization/save-multipage-result-as-document/)
+- [इमेज को OCR कैसे करें – OCR इमेज रिकग्निशन में इमेज पर OCR लागू करें](/ocr/hi/net/image-and-drawing-recognition/perform-ocr-on-image/)

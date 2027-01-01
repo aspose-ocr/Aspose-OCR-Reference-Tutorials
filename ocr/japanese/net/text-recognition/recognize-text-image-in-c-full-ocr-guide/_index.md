@@ -225,6 +225,6 @@ Happy coding, and may your scans always be crisp!
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能や代替実装アプローチを自分のプロジェクトでマスターするのに役立ちます。
 
-- [Aspose.OCR を使った言語選択付き画像テキスト抽出 C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [URL から画像を取得して OCR を実行する – Image to Text](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [OCR で矩形領域を指定して画像テキストを抽出する方法](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Aspose.OCR を使った言語選択付き画像テキスト抽出 C#](/ocr/ja/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [URL から画像を取得して OCR を実行する – Image to Text](/ocr/ja/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [OCR で矩形領域を指定して画像テキストを抽出する方法](/ocr/ja/net/ocr-optimization/prepare-rectangles/)

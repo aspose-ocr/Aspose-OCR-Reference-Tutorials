@@ -214,7 +214,7 @@ Những điều chỉnh này giúp bạn tinh chỉnh cân bằng giữa tốc �
 
 ## Tổng quan hình ảnh
 
-![How to load model from hugging face diagram](image.png)
+
 
 *Alt text:* Sơ đồ minh họa **cách tải mô hình từ Hugging Face** bằng Aspose AI và vị trí các lớp GPU được áp dụng.
 
@@ -249,6 +249,6 @@ Hãy thử ngay,
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [How to Set Aspose OCR License and Verify It in Java](/ocr/english/java/ocr-basics/set-license/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/vi/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [How to Set Aspose OCR License and Verify It in Java](/ocr/vi/java/ocr-basics/set-license/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/vi/java/ocr-operations/perform-ocr-language-selection/)

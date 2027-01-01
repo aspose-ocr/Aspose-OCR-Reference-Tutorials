@@ -153,7 +153,7 @@ The quick brown fox jumps over the lazy dog.
 
 ## ภาพรวมเชิงภาพ (ตัวเลือก)
 
-![แผนภาพการไหลของ OCR แสดงขั้นตอนการประมวลผลของ aspose ocr java example](/images/ocr-flow.png){alt="การไหลของ aspose ocr java example"}
+
 
 แผนภาพนี้แสดง pipeline สี่ขั้นตอน: การกำหนดค่า → การเริ่มต้นเครื่อง → การจดจำภาพ → ผลลัพธ์ที่แก้ไขแล้ว
 
@@ -177,6 +177,6 @@ The quick brown fox jumps over the lazy dog.
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโครงการของคุณ
 
-- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/th/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/th/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/th/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

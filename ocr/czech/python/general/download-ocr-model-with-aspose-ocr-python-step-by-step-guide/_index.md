@@ -141,7 +141,7 @@ Nyní jste úspěšně **download ocr model**, nastavili adresář a potvrdili c
 
 Níže je jednoduchý diagram, který ukazuje tok od konfigurace po připravený model.  
 
-![download ocr model diagram toku ukazující konfiguraci, automatické stažení a lokální cestu](/images/download-ocr-model-flow.png)
+
 
 ---
 

@@ -173,7 +173,7 @@ Görüntü tamamen boşsa, `ocrResult.Text` boş bir dize olur—endişe etmeyin
 
 ## Görsel Özet
 
-![Görüntüden metin çıkarma akış diyagramı](ocr_flow.png "Görüntüden metin çıkarma")
+
 
 Yukarıdaki diyagram, işlem hattını gösterir: **OCR motoru oluştur → median filtre uygula → görüntüyü OCR için yükle → OCR tanıma çalıştır → metni al**. Masanıza asabileceğiniz hızlı bir referans.
 

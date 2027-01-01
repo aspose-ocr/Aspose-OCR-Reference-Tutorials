@@ -263,6 +263,6 @@ Masz pytania dotyczące obsługi PDF‑ów, wielostronicowych TIFF‑ów lub int
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [tryb dokumentu OCR – Tryb wykrywania obszarów w rozpoznawaniu obrazu OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
-- [Wyodrębnij tekst z obrazu C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Samouczek Aspose OCR – Rozpoznawanie znaków optycznych](/ocr/english/)
+- [tryb dokumentu OCR – Tryb wykrywania obszarów w rozpoznawaniu obrazu OCR](/ocr/pl/net/text-recognition/ocr-detect-areas-mode/)
+- [Wyodrębnij tekst z obrazu C# z wyborem języka przy użyciu Aspose.OCR](/ocr/pl/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Samouczek Aspose OCR – Rozpoznawanie znaków optycznych](/ocr/pl/)

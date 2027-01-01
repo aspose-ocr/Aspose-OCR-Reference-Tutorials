@@ -180,7 +180,7 @@ JSON 片段可能如下所示：
 
 下面展示了预处理流水线的前后对比快照。注意对比度的提升以及噪声的消失。
 
-![预处理图像用于 OCR – 原始 vs 清理后](/images/ocr_preprocess_example.png){: .align-center alt="预处理图像用于 OCR 示例"}
+
 
 *如果你感兴趣：* 将 `ocrutil.preprocess` 替换为自己的 OpenCV 实现，仍然遵循相同的 **预处理图像用于 OCR** 思路——阈值化、滤波，然后送入引擎。
 
@@ -212,6 +212,6 @@ JSON 片段可能如下所示：
 
 以下教程涵盖与本指南技术密切相关的主题，帮助你在已有技巧的基础上进一步深化。每篇资源都提供完整可运行的代码示例，并配有逐步解释，帮助你掌握更多 API 功能并探索替代实现方案。
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/zh/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/zh/net/ocr-optimization/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/zh/net/ocr-settings/set-threshold-value/)

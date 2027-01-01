@@ -228,4 +228,4 @@ Cobalah kode tersebut, ganti gambar contoh dengan milik Anda, dan bereksperimen 
 
 Selamat coding, semoga petualangan ekstraksi teks Anda bebas error! 
 
-![contoh cara melakukan OCR](/images/ocr-demo.png "contoh cara melakukan OCR")
+

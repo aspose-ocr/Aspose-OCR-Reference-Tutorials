@@ -40,7 +40,7 @@ url: /ko/net/ocr-optimization/run-ocr-on-png-with-gpu-complete-c-guide/
 
 이 가이드를 마치면 **GPU 속도로 PNG에 OCR을 실행**하고 OCR 작업의 메모리 사용량을 자신 있게 제어할 수 있게 됩니다.
 
-![GPU 가속을 이용한 PNG OCR 실행을 보여주는 다이어그램](run-ocr-on-png-diagram.png "GPU 가속 PNG OCR 예시")
+
 
 ## 전제 조건
 

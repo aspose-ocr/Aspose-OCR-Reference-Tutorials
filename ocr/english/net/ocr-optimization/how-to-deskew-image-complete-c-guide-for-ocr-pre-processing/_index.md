@@ -209,4 +209,4 @@ Ready for the next challenge? Try extending the pipeline to handle multi‑page 
 
 Got questions or a tricky image that still won’t cooperate? Drop a comment below, and we’ll troubleshoot together. Happy coding! 
 
-![how to deskew image example](/images/deskew-example.png "Illustration of how to deskew image using Aspose OCR")
+

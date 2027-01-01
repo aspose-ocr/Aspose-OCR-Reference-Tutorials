@@ -173,4 +173,4 @@ Jika Anda penasaran dengan langkah logis berikutnya, coba ganti output ePub deng
 
 Ada pertanyaan tentang format gambar tertentu, atau ingin melihat contoh ePub multi‑halaman? Tinggalkan komentar, dan saya akan dengan senang hati membantu. Selamat coding, dan nikmati mengubah gambar menjadi buku!  
 
-![contoh cara OCR gambar](/images/ocr-image-to-epub.png)
+

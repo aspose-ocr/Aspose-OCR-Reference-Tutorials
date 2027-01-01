@@ -37,7 +37,7 @@ url: /th/net/text-recognition/extract-text-from-png-complete-c-batch-ocr-tutoria
 
 เท่านี้เอง หากคุณมีทั้งหมดนี้แล้ว คุณก็พร้อมเริ่มต้น
 
-![extract text from png example](image.png "extract text from png demo screenshot")
+
 
 *Image alt text: “extract text from png using C# batch OCR”*
 

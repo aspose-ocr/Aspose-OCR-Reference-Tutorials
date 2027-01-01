@@ -222,6 +222,6 @@ Další kroky? Zkuste zpracovat skutečné naskenované dokumenty, experimentujt
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak provést extrakci textu z obrázku ze streamu pomocí Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Jak použít Aspose OCR pro výsledek JSON v rozpoznávání obrazu](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Jak extrahovat text z obrázku z URL pomocí Aspose.OCR pro Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Jak provést extrakci textu z obrázku ze streamu pomocí Aspose OCR](/ocr/cs/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Jak použít Aspose OCR pro výsledek JSON v rozpoznávání obrazu](/ocr/cs/net/text-recognition/get-result-as-json/)
+- [Jak extrahovat text z obrázku z URL pomocí Aspose.OCR pro Java](/ocr/cs/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

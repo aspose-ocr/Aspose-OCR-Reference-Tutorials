@@ -265,6 +265,6 @@ Miłego kodowania i ciesz się mocą pobierania języków OCR w locie!
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak wykonać OCR w C# – Rozpoznawanie tekstu cyrylicą z Aspose](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
-- [Jak pobrać zasoby OCR i rozpoznać tekst z obrazu w C#](/ocr/english/net/text-recognition/how-to-download-ocr-resources-and-recognize-text-from-image/)
-- [Jak pobrać model Aspose.OCR i wyodrębnić tekst z PNG w C#](/ocr/english/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)
+- [Jak wykonać OCR w C# – Rozpoznawanie tekstu cyrylicą z Aspose](/ocr/pl/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
+- [Jak pobrać zasoby OCR i rozpoznać tekst z obrazu w C#](/ocr/pl/net/text-recognition/how-to-download-ocr-resources-and-recognize-text-from-image/)
+- [Jak pobrać model Aspose.OCR i wyodrębnić tekst z PNG w C#](/ocr/pl/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)

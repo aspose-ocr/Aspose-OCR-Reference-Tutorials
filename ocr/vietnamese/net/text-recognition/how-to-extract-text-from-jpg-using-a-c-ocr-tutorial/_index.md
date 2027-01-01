@@ -292,6 +292,6 @@ Bạn có thể tự do điều chỉnh mã cho dự án của mình, và chia s
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Trích xuất văn bản hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Trích xuất Văn bản từ Hình ảnh trong C# – OCR Offline với Aspose (Hướng dẫn từng bước)](/ocr/english/net/text-recognition/extract-text-from-image-in-c-offline-ocr-with-aspose-step-by/)
-- [Trích xuất Văn bản từ Hình ảnh trong C# – Hướng dẫn Aspose OCR đầy đủ](/ocr/english/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-guide/)
+- [Trích xuất văn bản hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/vi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Trích xuất Văn bản từ Hình ảnh trong C# – OCR Offline với Aspose (Hướng dẫn từng bước)](/ocr/vi/net/text-recognition/extract-text-from-image-in-c-offline-ocr-with-aspose-step-by/)
+- [Trích xuất Văn bản từ Hình ảnh trong C# – Hướng dẫn Aspose OCR đầy đủ](/ocr/vi/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-guide/)

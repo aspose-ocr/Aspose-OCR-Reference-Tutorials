@@ -141,7 +141,7 @@ Agora você baixou com sucesso **download ocr model**, definiu o diretório e co
 
 Abaixo está um diagrama simples que mostra o fluxo da configuração até um modelo pronto‑para‑uso.  
 
-![diagrama do fluxo de download do modelo ocr mostrando configuração, download automático e caminho local](/images/download-ocr-model-flow.png)
+
 
 *O texto alternativo inclui a palavra‑chave principal para SEO.*
 

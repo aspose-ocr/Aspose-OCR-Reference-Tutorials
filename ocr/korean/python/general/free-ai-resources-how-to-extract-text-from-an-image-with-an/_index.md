@@ -295,5 +295,5 @@ Hello World On 2026
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하여 밀접하게 관련된 주제를 다룹니다. 각 리소스는 완전한 코드 예시와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose.OCR for Java를 사용해 URL에서 이미지 텍스트 추출하는 방법](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [Aspose.OCR을 사용한 C# 이미지 텍스트 추출 (언어 선택 포함)](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose.OCR for Java를 사용해 URL에서 이미지 텍스트 추출하는 방법](/ocr/ko/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Aspose.OCR을 사용한 C# 이미지 텍스트 추출 (언어 선택 포함)](/ocr/ko/net/ocr-configuration/ocr-operation-with-language-selection/)

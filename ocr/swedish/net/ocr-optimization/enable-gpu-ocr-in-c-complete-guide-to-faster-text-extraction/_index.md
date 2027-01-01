@@ -297,7 +297,7 @@ Känn dig fri att experimentera, bryta saker, och sedan återvända till den hä
 
 ---
 
-![enable GPU OCR workflow diagram](workflow.png "Diagram illustrating the enable GPU OCR process from image loading to text output")
+
 
 ---
 
@@ -305,6 +305,6 @@ Känn dig fri att experimentera, bryta saker, och sedan återvända till den hä
 
 Följande handledningar täcker nära besläktade ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Extract Text from Image Using Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/sv/net/ocr-optimization/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/sv/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extract Text from Image Using Aspose.OCR .NET](/ocr/sv/net/image-and-drawing-recognition/)

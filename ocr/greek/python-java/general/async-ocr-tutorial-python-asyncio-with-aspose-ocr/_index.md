@@ -190,7 +190,7 @@ async def safe_async_ocr(image_path):
 
 ## Οπτική Επισκόπηση
 
-![Async OCR tutorial diagram](async-ocr-diagram.png){alt="Διάγραμμα ροής του tutorial Async OCR που δείχνει τον βοηθό async_ocr, το event loop και το engine Aspose OCR"}
+
 
 Το παραπάνω διάγραμμα οπτικοποιεί τη ροή: το event loop → `async_ocr` → `OcrEngine` → νήμα παρασκηνίου → αποτέλεσμα πίσω στο loop.
 
@@ -228,5 +228,5 @@ async def safe_async_ocr(image_path):
 
 ## Τι Θα Μάθεις Στη Σειρά;
 
-- [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
-- [Πώς να Κάνετε OCR Κειμένου Εικόνας με Γλώσσα Χρησιμοποιώντας Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR Tutorial – Optical Character Recognition](/ocr/el/)
+- [Πώς να Κάνετε OCR Κειμένου Εικόνας με Γλώσσα Χρησιμοποιώντας Aspose.OCR](/ocr/el/java/ocr-operations/perform-ocr-language-selection/)

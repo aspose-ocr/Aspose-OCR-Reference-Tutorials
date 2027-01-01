@@ -239,4 +239,4 @@ Nästa steg? Försök utöka pipelinen till att **extract key fields** (fakturan
 
 Lycka till med kodningen, och må dina OCR‑resultat alltid vara kristallklara! 
 
-![hur man kör OCR på en fakturabild](ocr_invoice_example.png "hur man kör OCR på faktura")
+

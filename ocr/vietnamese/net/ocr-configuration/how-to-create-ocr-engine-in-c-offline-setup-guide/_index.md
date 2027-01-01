@@ -47,7 +47,7 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 
 Đó là tất cả—không có gói NuGet nào cần kết nối internet khi chạy.
 
-![Sơ đồ luồng OCR offline – cách tạo engine OCR mà không cần gọi mạng](offline-ocr-diagram.png)
+
 
 *Văn bản thay thế hình ảnh: sơ đồ cách tạo engine OCR offline*
 

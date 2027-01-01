@@ -58,7 +58,7 @@ url: /zh/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-using-as
 
 > **先决条件:** Java 17 或更高版本、Maven，以及 Aspose.OCR for Java 许可证（免费试用可用于评估）。
 
-![在 Java 中启用 GPU 进行 OCR](/images/ocr-gpu.png){alt="在 Java 中启用 GPU 进行 OCR"}
+
 
 ## 您需要的内容
 
@@ -286,6 +286,6 @@ mvn compile exec:java -Dexec.mainClass=com.example.HelloWorldOcr
 
 以下教程涵盖与本指南紧密相关的主题，构建在本教程演示的技术之上。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在自己的项目中探索替代实现方法。
 
-- [如何在 Java 中使用 Aspose OCR 读取图像文本 – 完整指南](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
-- [如何使用 Aspose.OCR 进行带语言的图像文本 OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [在 Java 中使用 Aspose OCR 预处理图像 OCR – 提升准确性并提取文本](/ocr/english/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
+- [如何在 Java 中使用 Aspose OCR 读取图像文本 – 完整指南](/ocr/zh/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
+- [如何使用 Aspose.OCR 进行带语言的图像文本 OCR](/ocr/zh/java/ocr-operations/perform-ocr-language-selection/)
+- [在 Java 中使用 Aspose OCR 预处理图像 OCR – 提升准确性并提取文本](/ocr/zh/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)

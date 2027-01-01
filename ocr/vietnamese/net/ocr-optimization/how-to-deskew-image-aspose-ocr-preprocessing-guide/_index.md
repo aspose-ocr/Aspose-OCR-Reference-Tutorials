@@ -210,4 +210,4 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử đưa một PDF đa trang v
 
 Có câu hỏi hoặc trường hợp đặc biệt? Để lại bình luận, và chúng ta sẽ cùng giải quyết. Chúc lập trình vui vẻ!  
 
-![ví dụ cách chỉnh nghiêng ảnh](deskew-example.png "ví dụ cách chỉnh nghiêng ảnh")
+

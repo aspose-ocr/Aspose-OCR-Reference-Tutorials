@@ -43,7 +43,7 @@ Kami akan membahas contoh C# lengkap yang siap dijalankan, menjelaskan mengapa s
 
 ---
 
-![Diagram yang menunjukkan alur mengekstrak teks dari gambar menggunakan mesin GPU Aspose OCR](extract-text-from-image-aspose-ocr-gpu.png "ekstrak teks dari gambar menggunakan Aspose OCR GPU")
+
 
 ## Langkah 1: Inisialisasi Mesin Aspose OCR untuk Pemrosesan GPU
 

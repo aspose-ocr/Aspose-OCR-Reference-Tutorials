@@ -42,7 +42,7 @@ Ek bir NuGet paketi gerekmez; Aspose.OCR, ePub dışa aktarma için ihtiyacını
 
 ---
 
-![Taranmış görüntüden ePub oluşturma](/images/how-to-create-epub.png "Aspose OCR kullanarak taranmış bir görüntüden ePub oluşturma")
+
 
 ## Step 1 – Set Up the Project and Install Aspose.OCR
 

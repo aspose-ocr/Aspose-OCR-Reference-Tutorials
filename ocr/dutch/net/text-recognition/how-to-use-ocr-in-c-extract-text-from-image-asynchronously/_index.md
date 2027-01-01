@@ -199,7 +199,7 @@ Al deze uitbreidingen blijven steunen op de kernstappen die we hebben behandeld:
 
 ## Visueel overzicht
 
-![voorbeeld hoe OCR te gebruiken](/images/ocr-example.png "hoe OCR te gebruiken in C# met Aspose OCR")
+
 
 *Het diagram hierboven illustreert de stroom van het laden van een afbeelding tot het ontvangen van de herkende tekst.*
 

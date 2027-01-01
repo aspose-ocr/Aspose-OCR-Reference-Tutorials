@@ -39,7 +39,7 @@ I den här handledningen går vi igenom hur man extraherar arabisk text, konvert
 
 Det är allt. Inga extra OCR‑motorer, inga inhemska DLL‑filer, bara ett enda NuGet‑referens.
 
-![exempel på hur man OCR:ar arabiska](/images/ocr-arabic.png "skärmbild av hur man OCR:ar arabiska")
+
 
 ## Steg 1 – Installera Aspose.OCR NuGet‑paketet
 

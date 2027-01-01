@@ -78,7 +78,7 @@ By the end of this guide you’ll have a copy‑paste solution that you can adap
 
 If you’re missing any of these, grab the latest JDK from Oracle or AdoptOpenJDK and set up a simple Maven project—nothing fancy.
 
-![recognize text from images diagram](image.png){alt="이미지에서 텍스트 인식 다이어그램"}
+
 [이미지에서 텍스트 인식 다이어그램](image.png)
 
 ## Aspose OCR 라이브러리 정의

@@ -257,4 +257,4 @@ python python_ocr_tutorial.py
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Python OCR Tutorial: извлечение текста таблиц из изображений](/ocr/english/python-java/general/python-ocr-tutorial-extract-table-text-from-images/)
+- [Python OCR Tutorial: извлечение текста таблиц из изображений](/ocr/ru/python-java/general/python-ocr-tutorial-extract-table-text-from-images/)

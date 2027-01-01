@@ -206,4 +206,4 @@ Nu kan du med säkerhet **recognize Chinese text** i vilken PNG eller JPEG du ä
 
 Har du frågor om att justera OCR‑inställningarna eller hantera andra skript? Lämna en kommentar, och lycka till med kodandet! 
 
-![Run OCR on image example](image.png "Run OCR on image example")
+

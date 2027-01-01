@@ -40,7 +40,7 @@ Here's the thing—most developers reach for a synchronous library, then stare a
 
 ---
 
-![ขั้นตอนการดึงข้อความจากรูปภาพ](workflow.png){: .align-center alt="ขั้นตอนการดึงข้อความจากรูปภาพ"}
+
 
 ## ดึงข้อความจากรูปภาพ – ภาพรวม Async OCR
 

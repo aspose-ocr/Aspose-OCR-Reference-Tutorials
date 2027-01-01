@@ -39,7 +39,7 @@ Bir gider‑takip uygulaması geliştirdiğinizi ve fotoğraflanmış fişlerden
 
 Ek bir yapılandırma gerekmez; kütüphane tüm gerekli OCR modelleriyle birlikte gelir.
 
-![OCR işleme için fiş görüntüsü – how to run OCR](receipt.png)
+
 
 > *Alt metin: OCR işleme için fiş görüntüsü – how to run OCR*
 

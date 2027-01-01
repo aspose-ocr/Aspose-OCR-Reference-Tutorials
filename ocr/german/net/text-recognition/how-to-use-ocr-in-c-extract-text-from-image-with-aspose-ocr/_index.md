@@ -41,7 +41,7 @@ Wir behandeln alles, von der Einrichtung des NuGet-Pakets bis hin zur Feinabstim
 
 Das war's. Wenn Sie diese Punkte abgehakt haben, können Sie loslegen.
 
-![Diagramm, das OCR-Workflow zeigt – wie man OCR verwendet, um Text aus einem Bild zu extrahieren](/images/ocr-workflow.png)
+
 
 ## Schritt 1: Aspose.OCR installieren und Namespaces hinzufügen
 

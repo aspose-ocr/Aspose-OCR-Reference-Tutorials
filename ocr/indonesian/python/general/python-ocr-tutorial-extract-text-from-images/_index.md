@@ -46,7 +46,7 @@ Pernah bertanya-tanya bagaimana mengubah foto struk yang berantakan menjadi teks
 
 > **Pro tip:** Jika Anda sudah menggunakan virtualenv, aktifkan sekarang. Ini menjaga dependensi Anda tetap rapi dan menghindari benturan versi.
 
-![Python OCR tutorial screenshot showing recognized text](path/to/ocr_example.png "Python OCR tutorial – extracted plain text display")
+
 
 ## Langkah 1 – Instal Aspose OCR Cloud SDK
 

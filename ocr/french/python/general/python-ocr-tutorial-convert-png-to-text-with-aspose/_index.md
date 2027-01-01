@@ -257,4 +257,4 @@ Bon codage, et profitez de la transformation d’images en texte recherché et �
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Python OCR Tutorial: Extract Table Text from Images](/ocr/english/python-java/general/python-ocr-tutorial-extract-table-text-from-images/)
+- [Python OCR Tutorial: Extract Table Text from Images](/ocr/fr/python-java/general/python-ocr-tutorial-extract-table-text-from-images/)

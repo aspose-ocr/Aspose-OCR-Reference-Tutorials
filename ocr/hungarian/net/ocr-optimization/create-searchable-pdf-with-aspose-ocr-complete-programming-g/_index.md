@@ -49,7 +49,7 @@ Nem szükséges semmilyen külső függőség az Aspose OCR‑n kívül, és a
 
 ---
 
-![Minta kereshető PDF, amelyet az Aspose OCR generált – kereshető PDF példa](images/searchable-pdf-sample.png "kereshető PDF példa")
+
 
 ## 1. lépés: Kereshető PDF létrehozása – GPU engedélyezése és erőforrás útvonal beállítása  
 
@@ -196,6 +196,6 @@ Van kérdésed vagy elakadtál? Hagyj egy megjegyzést, és jó kódolást!
 
 ## Kapcsolódó oktatóanyagok
 
-- [Hogyan OCR‑elj PDF‑et .NET‑ben az Aspose.OCR használatával](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Hogyan extrahálj táblázatot képből az Aspose.OCR for .NET segítségével](/ocr/english/net/text-recognition/recognize-table/)
-- [Hogyan OCR‑elj képszöveget nyelv kiválasztásával az Aspose.OCR‑rel](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Hogyan OCR‑elj PDF‑et .NET‑ben az Aspose.OCR használatával](/ocr/hu/net/text-recognition/recognize-pdf/)
+- [Hogyan extrahálj táblázatot képből az Aspose.OCR for .NET segítségével](/ocr/hu/net/text-recognition/recognize-table/)
+- [Hogyan OCR‑elj képszöveget nyelv kiválasztásával az Aspose.OCR‑rel](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)

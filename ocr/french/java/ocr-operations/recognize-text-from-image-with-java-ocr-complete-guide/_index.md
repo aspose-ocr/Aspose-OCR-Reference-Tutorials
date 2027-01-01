@@ -209,6 +209,6 @@ Chacun de ces sujets fait écho à nos mots‑clés secondaires—**load image f
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment OCR le texte d'une image avec langue en utilisant Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [reconnaître le texte d'une image avec Aspose OCR – Tutoriel Java OCR complet](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Extraire du texte d'une image Java avec Aspose.OCR mode Détection de zones](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Comment OCR le texte d'une image avec langue en utilisant Aspose.OCR](/ocr/fr/java/ocr-operations/perform-ocr-language-selection/)
+- [reconnaître le texte d'une image avec Aspose OCR – Tutoriel Java OCR complet](/ocr/fr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Extraire du texte d'une image Java avec Aspose.OCR mode Détection de zones](/ocr/fr/java/ocr-operations/perform-ocr-detect-areas-mode/)

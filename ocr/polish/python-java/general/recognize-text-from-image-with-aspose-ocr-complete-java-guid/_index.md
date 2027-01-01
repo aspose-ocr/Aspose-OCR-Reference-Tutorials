@@ -202,6 +202,6 @@ Co dalej? Spróbuj przekazać wyodrębniony tekst do pipeline przetwarzania jęz
 
 Miłego kodowania! Jeśli napotkasz jakiekolwiek problemy, zostaw komentarz poniżej — rozwiążmy je razem. 
 
-![Zrzut ekranu wyniku OCR w konsoli – rozpoznawanie tekstu z obrazu](/images/ocr_console_result.png "przykład rozpoznawania tekstu z obrazu")
+
 
 ---

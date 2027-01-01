@@ -61,7 +61,7 @@ Dalam tutorial ini kami akan memandu Anda melalui semua yang diperlukan untuk **
 
 Tidak diperlukan pengalaman sebelumnya dengan `aocr`; hanya instalasi Python 3 yang berfungsi dan sebuah gambar yang ingin Anda baca. Mari kita mulai.
 
-![contoh memuat gambar untuk OCR](assets/load-image-ocr.png "Ilustrasi memuat gambar untuk OCR dalam Python")
+
 
 ## Prasyarat
 
@@ -240,6 +240,6 @@ Selamat coding, semoga pipeline OCR Anda selalu bebas error!
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah‑per‑Langkah](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Cara OCR Gambar – Lakukan OCR pada Gambar dalam Pengakuan Gambar OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/english/net/ocr-optimization/)
+- [Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah‑per‑Langkah](/ocr/id/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Cara OCR Gambar – Lakukan OCR pada Gambar dalam Pengakuan Gambar OCR](/ocr/id/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/id/net/ocr-optimization/)

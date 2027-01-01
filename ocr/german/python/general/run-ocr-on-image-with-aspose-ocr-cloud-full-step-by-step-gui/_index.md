@@ -145,7 +145,7 @@ Beachten Sie, wie das LLM:
 
 ## 🎨 Visueller Überblick (OCR‑Workflow auf Bild ausführen)
 
-![Run OCR on image workflow](run_ocr_on_image_workflow.png "Diagram showing the run OCR on image pipeline from model download to cleaned output")
+
 
 Das obige Diagramm fasst die gesamte Pipeline zusammen: **Hugging Face‑Modell herunterladen → LLM konfigurieren → AI initialisieren → OCR‑Engine → AI‑Post‑Processor → OCR‑Text bereinigen**.
 

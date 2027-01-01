@@ -248,4 +248,4 @@ Vyzkoušejte kód, upravte parametry filtrů podle specifik vašich dokumentů a
 
 --- 
 
-![how to deskew image example](deskew_example.png)
+

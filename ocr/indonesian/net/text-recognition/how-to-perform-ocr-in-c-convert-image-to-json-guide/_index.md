@@ -227,7 +227,7 @@ Potongan kode ini menunjukkan **extract text image c#** tanpa detail tata letakâ
 
 ---
 
-![Diagram yang menunjukkan alur kerja OCR â€“ cara melakukan OCR, mengonversi gambar ke JSON, dan mengekstrak teks gambar c#](/images/ocr-workflow.png "alur kerja cara melakukan OCR")
+
 
 *Teks alt gambar: "diagram alur kerja cara melakukan OCR yang menggambarkan mengonversi gambar ke JSON dan mengekstrak teks gambar c#"*  
 

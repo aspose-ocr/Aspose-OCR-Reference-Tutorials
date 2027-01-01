@@ -98,7 +98,7 @@ Incorporare elimina la necessità di distribuire un file di licenza separato, ri
 
 > **Suggerimento:** Apri l'*Object Browser* o esegui `Assembly.GetExecutingAssembly().GetManifestResourceNames()` in una rapida app console per elencare tutte le risorse incorporate. Questo ti aiuta a evitare errori di battitura quando successivamente **recuperi lo stream della risorsa manifest**.  
 > 
-> ![come impostare la licenza aspose in C# esempio](path/to/image.png "come impostare la licenza aspose in C# esempio")
+> 
 
 ## Come caricare la licenza incorporata a runtime
 

@@ -53,7 +53,7 @@ Jde o to, že Aspose OCR pro Java dokáže využít každý logický jádro va
 
 Pokud máte tyto základy, pojďme na to.
 
-![Extrahování textu z TIFF pomocí Aspose OCR Java – diagram paralelního zpracování](image.png "Diagram ukazující, jak paralelní OCR zpracování extrahuje text z TIFF souborů")
+
 
 ## Krok 1: Nastavte svůj projekt – nejrychlejší Aspose OCR Java příklad
 
@@ -161,6 +161,6 @@ Demo s jedním souborem je skvělé pro učení, ale v praxi často potřebujete
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční kódové příklady s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Extrahování textu z obrázků – Základy OCR s Aspose.OCR pro Java](/ocr/english/java/ocr-basics/)
-- [Extrahování textu z obrázku v Javě s Aspose.OCR Detekční oblastí](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Jak extrahovat text z obrázku z URL pomocí Aspose.OCR pro Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Extrahování textu z obrázků – Základy OCR s Aspose.OCR pro Java](/ocr/cs/java/ocr-basics/)
+- [Extrahování textu z obrázku v Javě s Aspose.OCR Detekční oblastí](/ocr/cs/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Jak extrahovat text z obrázku z URL pomocí Aspose.OCR pro Java](/ocr/cs/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

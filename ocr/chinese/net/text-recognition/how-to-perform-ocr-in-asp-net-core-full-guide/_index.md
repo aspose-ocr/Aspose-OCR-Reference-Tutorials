@@ -151,7 +151,7 @@ curl -X POST http://localhost:5000/ocr/upload \
 
 下面是一张占位截图，展示成功 OCR 请求后你将收到的 JSON 响应。
 
-![如何执行 OCR 结果 – 显示提取文本的 JSON 响应截图](/images/ocr-result.png)
+
 
 *Alt 文本:* **显示图像中提取文本的 OCR 结果截图**
 
@@ -228,6 +228,6 @@ public async Task<IActionResult> BatchUpload([FromForm] List<IFormFile> files)
 
 ## 相关教程
 
-- [如何 OCR 图像 – 在 OCR 图像识别中执行图像 OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [如何使用 Aspose 在 OCR 图像识别中从流中识别图像](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [如何在 OCR 图像识别中设置阈值](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [如何 OCR 图像 – 在 OCR 图像识别中执行图像 OCR](/ocr/zh/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [如何使用 Aspose 在 OCR 图像识别中从流中识别图像](/ocr/zh/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [如何在 OCR 图像识别中设置阈值](/ocr/zh/net/ocr-settings/set-threshold-value/)

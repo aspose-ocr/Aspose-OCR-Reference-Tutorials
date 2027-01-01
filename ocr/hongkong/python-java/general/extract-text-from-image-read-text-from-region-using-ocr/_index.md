@@ -46,7 +46,7 @@ url: /zh-hant/python-java/general/extract-text-from-image-read-text-from-region-
 
 如果你已具備上述條件，太好了——讓我們開始吧。若尚未安裝，請從 python.org 下載最新的 Python，並使用 `pip install your-ocr-lib` 安裝 OCR 套件。
 
-![從圖像提取文字範例](extract-text-from-image.png "從圖像提取文字 – 基於區域的 OCR 示範")
+
 
 *上圖說明了我們將針對的區域（紅色矩形），以**從圖像提取文字**。*
 
@@ -225,5 +225,5 @@ for name, rect in fields.items():
 
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [從圖像提取文字 – 使用 Aspose.OCR 於 .NET 的 OCR 最佳化](/ocr/english/net/ocr-optimization/)
-- [如何透過在 OCR 中準備矩形來提取圖像文字](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [從圖像提取文字 – 使用 Aspose.OCR 於 .NET 的 OCR 最佳化](/ocr/zh-hant/net/ocr-optimization/)
+- [如何透過在 OCR 中準備矩形來提取圖像文字](/ocr/zh-hant/net/ocr-optimization/prepare-rectangles/)

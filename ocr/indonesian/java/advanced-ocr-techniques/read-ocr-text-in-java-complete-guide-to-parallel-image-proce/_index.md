@@ -79,7 +79,7 @@ Pada akhir tutorial Anda akan memiliki kelas Java yang berdiri sendiri yang dapa
 
 Jika ada yang belum Anda kenal, berhenti sejenak dan dapatkan bagian yang hilang. Sisanya panduan mengasumsikan Anda sudah menyiapkannya.
 
-![Diagram membaca teks OCR yang menunjukkan alur batch dari gambar ke teks yang diekstrak](read-ocr-text-diagram.png)
+
 
 *Teks alt gambar: Diagram yang menggambarkan cara membaca teks OCR dari beberapa gambar secara paralel.*
 
@@ -306,6 +306,6 @@ Jika Anda menemui kendala, tinggalkan komentar di bawah atau periksa dokumentasi
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Extract Text Images – Dasar OCR dengan Aspose.OCR untuk Java](/ocr/english/java/ocr-basics/)
-- [Extract Text from Image Java dengan Mode Deteksi Area Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text Images – Dasar OCR dengan Aspose.OCR untuk Java](/ocr/id/java/ocr-basics/)
+- [Extract Text from Image Java dengan Mode Deteksi Area Aspose.OCR](/ocr/id/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/id/java/ocr-operations/perform-ocr-language-selection/)

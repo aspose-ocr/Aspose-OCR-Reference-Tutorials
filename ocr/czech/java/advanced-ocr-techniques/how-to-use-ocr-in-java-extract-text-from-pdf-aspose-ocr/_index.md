@@ -93,7 +93,7 @@ V tomto tutoriálu objevíte **jak použít Aspose OCR Java příklad** k převo
 
 Také se naučíte, kdy upravit počet vláken pro optimální výkon, jak zacházet s šifrovanými PDF a proč je tento přístup ideální pro převod naskenovaných PDF dokumentů do prohledávatelných archivů.
 
-![how to use OCR with Aspose OCR Java](/images/ocr-parallel.png "Illustration of parallel OCR processing in Java – how to use OCR")
+
 [how to use OCR with Aspose OCR Java](/images/ocr-parallel.png "Illustration of parallel OCR processing in Java – how to use OCR")
 
 ## Rychlé odpovědi

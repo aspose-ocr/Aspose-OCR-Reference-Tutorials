@@ -200,4 +200,4 @@ TOTAL           $8.30
 
 कोडिंग का आनंद लें, और आपकी रसीदें हमेशा पठनीय रहें!  
 
-![run OCR on image example](/images/run-ocr-on-image.png "run OCR on image – Java example")
+

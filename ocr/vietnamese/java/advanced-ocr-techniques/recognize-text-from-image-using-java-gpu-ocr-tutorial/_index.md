@@ -263,6 +263,6 @@ Nếu engine OCR không tìm thấy GPU, bạn sẽ thấy cảnh báo trong con
 
 ## Bạn nên học gì tiếp theo?
 
-- [Trích xuất văn bản từ hình ảnh – Cơ bản OCR với Aspose.OCR cho Java](/ocr/english/java/ocr-basics/)
-- [Trích xuất văn bản từ hình ảnh Java với chế độ Detect Areas của Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Cách OCR văn bản hình ảnh với ngôn ngữ sử dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Trích xuất văn bản từ hình ảnh – Cơ bản OCR với Aspose.OCR cho Java](/ocr/vi/java/ocr-basics/)
+- [Trích xuất văn bản từ hình ảnh Java với chế độ Detect Areas của Aspose.OCR](/ocr/vi/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Cách OCR văn bản hình ảnh với ngôn ngữ sử dụng Aspose.OCR](/ocr/vi/java/ocr-operations/perform-ocr-language-selection/)

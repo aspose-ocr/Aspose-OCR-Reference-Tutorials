@@ -176,4 +176,4 @@ Ready for the next challenge? Try feeding the OCR output into a searchable datab
 
 ---
 
-![how to use aspose OCR example](/images/aspose-ocr-handwriting.png "how to use aspose OCR to read handwritten notes")
+

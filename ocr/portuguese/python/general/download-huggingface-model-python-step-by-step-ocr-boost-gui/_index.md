@@ -43,7 +43,7 @@ Neste guia, vamos percorrer um exemplo prático que mostra exatamente como **dow
 
 Agora, vamos mergulhar na implementação real.
 
-![download huggingface model python workflow](image.png "download huggingface model python diagram")
+
 
 ## Etapa 1: Configurar o Motor de OCR e Escolher um Idioma  
 *(É aqui que começamos a **extract text from image python**.)*

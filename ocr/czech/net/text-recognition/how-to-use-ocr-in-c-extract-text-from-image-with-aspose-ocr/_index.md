@@ -40,7 +40,7 @@ Probereme vše od nastavení NuGet balíčku až po ladění OCR enginu pro vyš
 
 To je vše. Pokud máte tyto položky zaškrtnuté, můžete začít.
 
-![Diagram ukazující OCR workflow – jak použít OCR k extrakci textu z obrázku](/images/ocr-workflow.png)
+
 
 ## Krok 1: Nainstalujte Aspose.OCR a přidejte jmenné prostory
 

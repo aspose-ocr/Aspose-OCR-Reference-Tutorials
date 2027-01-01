@@ -222,4 +222,4 @@ lic.setLicense("Aspose.OCR.Java.lic");
 
 برمجة سعيدة، ولتكن استخراج النصوص سريعًا ودقيقًا! 
 
-![Diagram showing parallel OCR workers handling multiple PNG files](/images/batch-ocr-diagram.png){: .center alt="مخطط معالجة OCR المتوازي للملفات PNG"}
+

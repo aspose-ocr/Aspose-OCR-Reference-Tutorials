@@ -47,7 +47,7 @@ Než se ponoříme, ujistěte se, že máte:
 
 To je vše – žádné NuGet balíčky, které by během běhu kontaktovaly internet.
 
-![Diagram ukazující offline OCR tok – jak vytvořit OCR engine bez síťových volání](offline-ocr-diagram.png)
+
 
 *Text obrázku: diagram jak vytvořit OCR engine offline*
 

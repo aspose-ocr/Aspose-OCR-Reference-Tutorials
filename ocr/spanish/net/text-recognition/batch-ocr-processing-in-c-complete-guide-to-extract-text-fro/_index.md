@@ -71,7 +71,7 @@ url: /es/net/text-recognition/batch-ocr-processing-in-c-complete-guide-to-extrac
 
 Si tienes esas casillas marcadas, vamos a sumergirnos.
 
-![Diagrama que ilustra el flujo de procesamiento OCR por lotes](batch-ocr-workflow.png "Flujo de procesamiento OCR por lotes")
+
 
 ## Step 1: Install Aspose.OCR via NuGet
 
@@ -266,6 +266,6 @@ Cada uno de esos temas se basa en los mismos conceptos centrales que cubrimos, p
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Extraer Texto de Imágenes Usando la Operación OCR en Carpetas](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Cómo Procesar OCR por Lotes de Imágenes con Lista en Aspose.OCR para .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Cómo Extraer Texto de Archivos ZIP Usando Aspose.OCR para .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [Extraer Texto de Imágenes Usando la Operación OCR en Carpetas](/ocr/es/net/ocr-configuration/ocr-operation-with-folder/)
+- [Cómo Procesar OCR por Lotes de Imágenes con Lista en Aspose.OCR para .NET](/ocr/es/net/ocr-configuration/ocr-operation-with-list/)
+- [Cómo Extraer Texto de Archivos ZIP Usando Aspose.OCR para .NET](/ocr/es/net/ocr-configuration/ocr-operation-with-archive/)

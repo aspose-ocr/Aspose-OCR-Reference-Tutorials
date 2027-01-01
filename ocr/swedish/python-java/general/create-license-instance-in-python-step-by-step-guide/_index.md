@@ -228,6 +228,6 @@ Har du frågor om distribution, Docker eller hantering av flera licenser? Lägg 
 
 ## Vad bör du lära dig härnäst?
 
-- [Aspose OCR‑handledning – Optisk teckenigenkänning](/ocr/english/)
-- [Hur man ställer in licens och verifierar Aspose.OCR‑licens i Java](/ocr/english/java/ocr-basics/set-license/)
-- [Hur man OCR‑läser bildtext med språk med Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR‑handledning – Optisk teckenigenkänning](/ocr/sv/)
+- [Hur man ställer in licens och verifierar Aspose.OCR‑licens i Java](/ocr/sv/java/ocr-basics/set-license/)
+- [Hur man OCR‑läser bildtext med språk med Aspose.OCR](/ocr/sv/java/ocr-operations/perform-ocr-language-selection/)

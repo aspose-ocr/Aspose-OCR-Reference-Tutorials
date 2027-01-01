@@ -58,7 +58,7 @@ ocr_engine.recognize_handwritten = True
 
 > **เคล็ดลับ:** หากคุณประมวลผลเอกสารหลายภาษา ให้สร้าง engine แยกตามภาษา หรือสลับ `ocr_engine.language` แบบไดนามิกก่อนแต่ละครั้ง วิธีนี้ช่วยลดภาระการโหลดชุดอักขระที่ไม่ได้ใช้
 
-![Screenshot of OCR engine configuration showing how to set language](/images/ocr-set-language.png "วิธีตั้งค่าภาษาในเครื่อง OCR")
+
 
 *ข้อความแทนภาพ: “วิธีตั้งค่าภาษาในหน้าการกำหนดค่าเครื่อง OCR.”*
 

@@ -126,7 +126,7 @@ Thank you for your business!
 
 Jeśli wynik wygląda na zniekształcony, sprawdź, czy ścieżka do obrazu jest poprawna i czy opcje wstępnego przetwarzania są włączone. Często winowajcą jest subtelne obrócenie lub duży szum.
 
-![przykład wyodrębniania tekstu ze skanu](/images/ocr-example.png)
+
 
 *Alt text: zrzut ekranu pokazujący wyodrębnianie tekstu ze skanu przy użyciu Aspose OCR w C#*
 

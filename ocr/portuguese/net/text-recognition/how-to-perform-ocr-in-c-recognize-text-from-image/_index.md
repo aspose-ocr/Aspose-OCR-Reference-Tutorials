@@ -212,7 +212,7 @@ Se você estiver rodando dentro de um contêiner Docker com RAM limitada, ajuste
 
 ## Visão Geral Visual
 
-![exemplo de como realizar OCR em C#](ocr-example.png "exemplo de como realizar OCR em C#")
+
 
 *A captura de tela mostra a saída completa do console após a execução do código de exemplo.*
 

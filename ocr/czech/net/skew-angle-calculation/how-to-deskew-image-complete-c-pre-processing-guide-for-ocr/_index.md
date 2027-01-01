@@ -131,7 +131,7 @@ Thank you for your business!
 
 Pokud výstup vypadá poškozeně, zkontrolujte původní obrázek — přílišná neostrost nebo extrémní temnota mohou vyžadovat další předzpracování (např. `SharpenFilter`).
 
-![příklad jak vyrovnat obrázek](images/deskewed_example.png "jak vyrovnat obrázek – před a po zpracování")
+
 
 *Obrázek výše ukazuje původní nakloněný sken vlevo a opravenou, odšumovanou, vysokokontrastní verzi vpravo.*
 

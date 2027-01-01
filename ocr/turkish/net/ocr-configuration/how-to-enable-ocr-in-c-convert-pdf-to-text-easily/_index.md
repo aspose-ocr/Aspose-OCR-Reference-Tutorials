@@ -78,7 +78,7 @@ public class OcrDemo
 > **İpucu:** Belgeleriniz yalnızca tek bir dil içeriyorsa, bayrağı o dile sınırlayın. İşlem süresi %30’a kadar hızlanır.
 
 ### Görsel – OCR Etkinleştirme Genel Görünümü  
-![C#’ta OCR nasıl etkinleştirilir gösteren OCR motoru yapılandırma ekranının ekran görüntüsü](/images/enable-ocr-csharp.png)
+
 
 *Alt metin: Aspose.OCR kullanarak C#’ta OCR nasıl etkinleştirilir gösteren diyagram.*
 

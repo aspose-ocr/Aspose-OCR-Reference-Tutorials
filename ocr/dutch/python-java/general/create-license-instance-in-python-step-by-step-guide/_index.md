@@ -228,6 +228,6 @@ Heb je vragen over deployment, Docker, of het omgaan met meerdere licenties? Laa
 
 ## Wat moet je hierna leren?
 
-- [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
-- [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR Tutorial – Optical Character Recognition](/ocr/nl/)
+- [How to Set License and Verify Aspose.OCR License in Java](/ocr/nl/java/ocr-basics/set-license/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/nl/java/ocr-operations/perform-ocr-language-selection/)

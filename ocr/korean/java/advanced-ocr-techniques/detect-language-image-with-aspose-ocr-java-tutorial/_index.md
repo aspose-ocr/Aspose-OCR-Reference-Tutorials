@@ -148,7 +148,7 @@ A: 예, 프로덕션에서는 유효한 Aspose OCR 라이선스가 필요합니�
 
 ---
 
-![언어 감지 이미지 예시](detect-language-image.png "언어 감지 이미지 예시")
+
 [언어 감지 이미지 예시](detect-language-image.png "언어 감지 이미지 예시")
 
 **마지막 업데이트:** 2026-12-29  

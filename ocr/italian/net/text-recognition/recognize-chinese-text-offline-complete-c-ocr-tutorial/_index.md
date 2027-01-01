@@ -197,6 +197,6 @@ Se sei interessato a estrarre testo da altri formati immagine, lo stesso schema 
 
 ---
 
-![esempio riconoscimento testo cinese](/images/recognize-chinese-text.png "Screenshot che mostra l'output del riconoscimento testo cinese nella console")
+
 
 ---

@@ -47,7 +47,7 @@ Proto tento průvodce ukazuje krok za krokem, jak **extrahovat text z obrázku**
 
 ---
 
-![Diagram ukazující proces OCR na fotografii](path/to/ocr-diagram.png "Diagram ukazující proces OCR na fotografii")
+
 
 ## Jak používat OCR: Nastavení enginu
 

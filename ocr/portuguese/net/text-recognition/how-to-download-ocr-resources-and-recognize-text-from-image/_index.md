@@ -128,7 +128,7 @@ Executar o programa deve gerar algo como:
 
 Isso é a frase Hindi “Hello World” extraída da imagem — prova de que você **baixou recursos OCR**, configurou o motor e **reconheceu texto de imagem** com sucesso.
 
-![Diagrama de como baixar recursos OCR](images/ocr-download-diagram.png "Como baixar recursos OCR")
+
 
 *Texto alternativo da imagem: Como baixar recursos OCR para processamento offline.*
 

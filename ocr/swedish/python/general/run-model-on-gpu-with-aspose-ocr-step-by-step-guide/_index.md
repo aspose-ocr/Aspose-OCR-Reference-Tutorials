@@ -129,7 +129,7 @@ print(result.text)
 
 ## Visuell sammanfattning
 
-![Kör modell på GPU‑diagram](run-model-on-gpu.png "Diagram som visar modellnedladdning, GPU‑lagerallokering och inferensflöde")
+
 
 *Alt‑text:* *Kör modell på GPU‑diagram som illustrerar nedladdning av ett Hugging Face‑repo, inställning av GPU‑lager och exekvering av Qwen2.5‑modellen via Aspose OCR.*
 

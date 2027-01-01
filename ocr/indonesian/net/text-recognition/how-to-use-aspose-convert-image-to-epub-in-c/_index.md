@@ -206,4 +206,4 @@ Kami baru saja membahas **how to use Aspose** untuk **convert image to epub**, *
 
 Siap untuk tantangan berikutnya? Cobalah menambahkan deteksi bahasa OCR, atau integrasikan alur ini ke dalam API web sehingga pengguna dapat mengunggah gambar dan menerima file ePub secara langsung. Selamat coding, dan nikmati mengubah pemindaian berdebu menjadi buku digital yang ramping!
 
-![how to use aspose OCR to create an ePub file](/images/aspose-ocr-epub.png)
+

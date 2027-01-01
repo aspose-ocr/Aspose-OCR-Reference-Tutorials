@@ -225,4 +225,4 @@ Console.WriteLine("All pages saved to OcrOutput.txt");
 - **OCR 後清理**，使用正規表達式正規化日期、金額或 ID。  
 - **結合 Azure Cognitive Services**，若需要雲端 OCR 及額外功能。  
 
-有任何問題或想分享你擴充的方式，歡迎留言。祝編程愉快！   ![OCR 結果螢幕截圖顯示提取的文字](/images/ocr-result.png){.align-center alt="如何使用 OCR 示例輸出"}
+有任何問題或想分享你擴充的方式，歡迎留言。祝編程愉快！   

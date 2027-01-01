@@ -40,7 +40,7 @@ Dalam tutorial ini kami akan membahas seluruh proses: mulai dari menginstal pust
 
 Tidak diperlukan alat pihak ketiga lainnya. Pustaka ini menangani koreksi kemiringan, OCR, dan bahkan deteksi bahasa secara internal.
 
-![how to deskew image example](/images/deskew-example.png "how to deskew image using Aspose OCR")
+
 
 ## Langkah 1: Siapkan Proyek dan Instal Aspose.OCR
 

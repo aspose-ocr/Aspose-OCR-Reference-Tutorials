@@ -210,4 +210,4 @@ Bir sonraki meydan okumaya hazır mısınız? Pipeline’ı çok sayfalı PDF’
 
 Sorularınız mı var ya da hâlâ işbirliği yapmayan zor bir görüntünüz mü var? Aşağıya bir yorum bırakın, birlikte sorun giderelim. İyi kodlamalar!
 
-![görüntüyü düzeltme örneği](/images/deskew-example.png "Aspose OCR kullanarak görüntüyü nasıl düzeltileceğinin illüstrasyonu")
+

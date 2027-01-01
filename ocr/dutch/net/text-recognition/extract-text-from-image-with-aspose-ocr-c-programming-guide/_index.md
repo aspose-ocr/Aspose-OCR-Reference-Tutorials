@@ -185,4 +185,4 @@ We hebben zojuist laten zien hoe je **tekst uit afbeelding** kunt **extraheren**
 
 Probeer het op je eigen screenshots, verwissel het taal‑pakket voor Arabisch of Chinees, en zie hoe hetzelfde patroon wereldwijd werkt. Veel programmeerplezier, en moge je OCR‑resultaten altijd kristalhelder zijn! 
 
-![Extract text from image example](extract-text-from-image.png "Extract text from image example")
+

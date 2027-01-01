@@ -249,12 +249,12 @@ Wat is het volgende? Probeer de geëxtraheerde strings te voeden aan een zoekind
 
 Heb je vragen over het verwerken van versleutelde PDF's of integratie met cloud‑opslag? Laat een reactie achter hieronder—happy coding! 
 
-![Diagram dat de OCR PDF-werkstroom toont – hoe PDF OCR'en, PDF laden vanuit stream, pagina's herkennen en tekst extraheren](ocr-pdf-workflow.png "workflow diagram hoe PDF OCR'en")
+
 
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe PDF OCR'en in .NET met Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Hoe tekst uit afbeelding extraheren met Aspose.OCR voor .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Hoe tekst uit ZIP-archieven extraheren met Aspose.OCR voor .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [Hoe PDF OCR'en in .NET met Aspose.OCR](/ocr/nl/net/text-recognition/recognize-pdf/)
+- [Hoe tekst uit afbeelding extraheren met Aspose.OCR voor .NET](/ocr/nl/net/text-recognition/get-recognition-result/)
+- [Hoe tekst uit ZIP-archieven extraheren met Aspose.OCR voor .NET](/ocr/nl/net/ocr-configuration/ocr-operation-with-archive/)

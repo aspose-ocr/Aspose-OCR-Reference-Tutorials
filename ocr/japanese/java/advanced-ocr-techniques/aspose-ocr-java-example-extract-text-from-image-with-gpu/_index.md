@@ -211,6 +211,6 @@ Total          $5.85
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースは完全な動作コード例とステップバイステップの解説を含み、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [JavaでAspose.OCRライセンスを設定し検証する方法](/ocr/english/java/ocr-basics/set-license/)
-- [Aspose.OCR Detect AreasモードでJavaの画像からテキストを抽出する](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Aspose.OCR BufferedImageを使用したJavaでの画像からテキストへの変換](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [JavaでAspose.OCRライセンスを設定し検証する方法](/ocr/ja/java/ocr-basics/set-license/)
+- [Aspose.OCR Detect AreasモードでJavaの画像からテキストを抽出する](/ocr/ja/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Aspose.OCR BufferedImageを使用したJavaでの画像からテキストへの変換](/ocr/ja/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

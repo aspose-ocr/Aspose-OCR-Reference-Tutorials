@@ -182,7 +182,7 @@ java -Dfile.encoding=UTF-8 -cp "libs/*" LanguageExample
 
 ## 視覺概覽
 
-![在影像上執行 OCR 範例圖](ocr_flow.png "在影像上執行 OCR 範例圖")
+
 
 上圖說明了流程：**run OCR on image → language configuration → auto detect language OCR（可選）→ extract text from PNG**。
 

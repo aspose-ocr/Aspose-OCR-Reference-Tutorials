@@ -213,4 +213,4 @@ Bundan sonra şunları yapabilirsiniz:
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [How to Run OCR on Invoices – Extract Text from Image with Python](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
+- [How to Run OCR on Invoices – Extract Text from Image with Python](/ocr/tr/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)

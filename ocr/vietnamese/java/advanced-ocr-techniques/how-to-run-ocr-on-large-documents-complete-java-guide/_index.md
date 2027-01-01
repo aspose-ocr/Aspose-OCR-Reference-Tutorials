@@ -140,7 +140,7 @@ Page 2: Additional text recognized on the second page.
 
 The console output demonstrates that the pipeline works end‑to‑end for **how to run OCR** on a large scanned document.  
 
-![cách chạy OCR trên hình ảnh TIFF đã quét](/images/ocr-java-example.png "Minh họa cách chạy OCR trên hình ảnh TIFF đã quét")  
+  
 
 [cách chạy OCR trên hình ảnh TIFF đã quét](/images/ocr-java-example.png "Minh họa cách chạy OCR trên hình ảnh TIFF đã quét")  
 

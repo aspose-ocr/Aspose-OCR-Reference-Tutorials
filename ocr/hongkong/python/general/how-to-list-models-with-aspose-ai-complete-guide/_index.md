@@ -272,6 +272,6 @@ if __name__ == "__main__":
 
 以下教學與本指南緊密相關，提供完整的程式碼範例與逐步說明，協助你掌握更多 API 功能並在專案中探索其他實作方式。
 
-- [如何在 Aspose.OCR for .NET 中使用 List 批次處理 OCR 圖片](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [如何在 Java 中設定 Aspose OCR 授權並驗證](/ocr/english/java/ocr-basics/set-license/)
-- [如何使用 Aspose.OCR for .NET 從影像中擷取文字](/ocr/english/net/text-recognition/get-recognition-result/)
+- [如何在 Aspose.OCR for .NET 中使用 List 批次處理 OCR 圖片](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-list/)
+- [如何在 Java 中設定 Aspose OCR 授權並驗證](/ocr/zh-hant/java/ocr-basics/set-license/)
+- [如何使用 Aspose.OCR for .NET 從影像中擷取文字](/ocr/zh-hant/net/text-recognition/get-recognition-result/)

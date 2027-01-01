@@ -47,7 +47,7 @@ W tym samouczku przejdziemy przez każdy wiersz, którego potrzebujesz, aby wpro
 
 Nie wymagana jest wcześniejsza znajomość Aspose, wystarczy kompatybilne z Javą IDE i mały plik obrazu. Zaczynajmy.
 
-![Diagram przedstawiający przepływ ładowania obrazu do OCR, zastosowanie korekty pisowni i pobieranie tekstu](load-image-ocr.png "diagram ładowania obrazu do OCR")
+
 
 ## Krok 1 – Ładowanie obrazu do OCR
 
@@ -163,6 +163,6 @@ Szczęśliwego kodowania i niech wyniki OCR zawsze będą krystalicznie czyste!
 
 ## Co powinieneś nauczyć się dalej?
 
-- [Jak wykonać OCR tekstu obrazu z językiem przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Wyodrębnianie tekstu z obrazu w Javie przy użyciu trybu Detect Areas w Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Konwersja obrazu na tekst w Javie przy użyciu Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Jak wykonać OCR tekstu obrazu z językiem przy użyciu Aspose.OCR](/ocr/pl/java/ocr-operations/perform-ocr-language-selection/)
+- [Wyodrębnianie tekstu z obrazu w Javie przy użyciu trybu Detect Areas w Aspose.OCR](/ocr/pl/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Konwersja obrazu na tekst w Javie przy użyciu Aspose.OCR BufferedImage](/ocr/pl/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

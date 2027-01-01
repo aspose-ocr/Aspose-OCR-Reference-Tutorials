@@ -42,7 +42,7 @@ Dat is alles—geen zware frameworks, geen GPU‑specifieke drivers tenzij je de
 
 Laten we nu duiken in de daadwerkelijke implementatie.
 
-![download huggingface model python workflow](image.png "download huggingface model python diagram")
+
 
 ## Stap 1: Stel de OCR-engine in en kies een taal  
 *(Dit is waar we beginnen met **extract text from image python**.)*

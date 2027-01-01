@@ -34,7 +34,7 @@ Ebben a bemutatóban egy teljes, futtatható C# példán keresztül vezetünk v�
 
 ---
 
-![hogyan OCR-eljünk arab példája](/images/arabic-ocr-sample.png "hogyan OCR-eljünk arab – minta arab jel")
+
 
 *Image alt text:* **hogyan OCR-eljünk arab – minta arab jel**  
 

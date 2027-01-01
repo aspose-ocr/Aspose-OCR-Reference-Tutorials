@@ -60,7 +60,7 @@ url: /ja/net/text-recognition/extract-text-from-form-with-aspose-ocr-step-by-ste
 
 以上です。残りのチュートリアルはこの 3 つの手順が完了していることを前提とします。
 
-![extract text from form example](form-region.png "extract text from form example")
+
 
 *画像の代替テキスト: スキャンした文書上でハイライトされた領域を示す、フォームからテキストを抽出する例*
 

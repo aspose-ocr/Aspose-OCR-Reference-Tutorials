@@ -244,6 +244,6 @@ Jeśli ten przewodnik okazał się pomocny, rozważ oznaczenie gwiazdką repozyt
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Jak używać Aspose OCR do uzyskania wyniku JSON w rozpoznawaniu obrazu](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Jak wyodrębnić tekst z obrazu przy użyciu Aspose.OCR dla .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Konwersja obrazu na tekst – Wykonywanie OCR na obrazie z URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Jak używać Aspose OCR do uzyskania wyniku JSON w rozpoznawaniu obrazu](/ocr/pl/net/text-recognition/get-result-as-json/)
+- [Jak wyodrębnić tekst z obrazu przy użyciu Aspose.OCR dla .NET](/ocr/pl/net/text-recognition/get-recognition-result/)
+- [Konwersja obrazu na tekst – Wykonywanie OCR na obrazie z URL](/ocr/pl/net/ocr-optimization/perform-ocr-on-image-from-url/)

@@ -44,7 +44,7 @@ url: /ko/net/ocr-configuration/recognize-image-text-in-c-arabic-ocr-with-aspose/
 
 다른 서드파티 도구는 필요하지 않습니다; Aspose가 이미지 디코딩부터 언어 모델 관리까지 모든 것을 처리합니다.
 
-![recognize image text example](/images/recognize-image-text-arabic-receipt.png "Diagram showing recognize image text from an Arabic receipt")
+
 
 ## 단계 1: 프로젝트 설정 및 Aspose OCR 설치
 

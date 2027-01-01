@@ -73,7 +73,7 @@ W tym samouczku przeprowadzimy Cię przez dokładne kroki, aby **convert image t
 > `Install-Package Aspose.OCR`  
 > `Install-Package Aspose.Pdf`
 
-![Przykład tworzenia przeszukiwalnego PDF pokazujący obraz faktury przekształcony w PDF z ukrytą warstwą tekstu](/images/create-searchable-pdf.png)
+
 
 ## Krok 1: Inicjalizacja silnika OCR – **how to ocr image**
 
@@ -229,6 +229,6 @@ Gotowy na kolejny wyzwanie? Spróbuj dodać znaki wodne, łączyć wiele przeszu
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz krok po kroku wyjaśnienia, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Jak wykonać OCR PDF w .NET z Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Konwertuj obrazy do PDF C# – Zapisz wynik OCR wielostronicowy](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [Jak wykonać OCR obrazu – Przeprowadź OCR na obrazie w rozpoznawaniu obrazów OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Jak wykonać OCR PDF w .NET z Aspose.OCR](/ocr/pl/net/text-recognition/recognize-pdf/)
+- [Konwertuj obrazy do PDF C# – Zapisz wynik OCR wielostronicowy](/ocr/pl/net/ocr-optimization/save-multipage-result-as-document/)
+- [Jak wykonać OCR obrazu – Przeprowadź OCR na obrazie w rozpoznawaniu obrazów OCR](/ocr/pl/net/image-and-drawing-recognition/perform-ocr-on-image/)

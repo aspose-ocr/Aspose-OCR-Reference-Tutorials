@@ -144,7 +144,7 @@ Nếu đầu ra trông rối mắt, hãy kiểm tra lại rằng từ điển t�
 
 ## Tổng Quan Trực Quan
 
-![sơ đồ cách chạy OCR](ocr-workflow.png){alt="sơ đồ cách chạy OCR"}
+
 
 Sơ đồ trên minh họa luồng từ việc tải ảnh đến việc nhận được văn bản sạch, nhấn mạnh nơi bạn có thể chèn từ điển tùy chỉnh và bộ ký tự.
 

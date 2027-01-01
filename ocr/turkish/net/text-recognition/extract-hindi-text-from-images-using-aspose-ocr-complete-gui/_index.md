@@ -77,7 +77,7 @@ Bu öğreticide, *görseli metne dönüştürmek* için ihtiyacınız olan her �
 
 > **Önkoşul:** .NET 6.0 veya üzeri, temel C# bilgisi ve Hindi karakterleri içeren bir görüntü (ör. `hindi-sample.png`). Önceden OCR deneyimi gerektirmez.
 
-![extract hindi text example screenshot](image.png "Screenshot showing extracted Hindi text in console")
+
 
 ## Aspose OCR'yi Kurun ve Projenizi Ayarlayın
 
@@ -201,6 +201,6 @@ Köşe durumları veya performans ayarlamaları hakkında sorularınız mı var?
 
 Bu öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.OCR kullanarak dil seçimiyle C# görüntü metni çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose OCR ile birden çok dil için metin görüntüsü tanıma](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Aspose.OCR for .NET ile Görselden Metin Çıkarma – OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
+- [Aspose.OCR kullanarak dil seçimiyle C# görüntü metni çıkarma](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose OCR ile birden çok dil için metin görüntüsü tanıma](/ocr/tr/net/ocr-settings/working-with-different-languages/)
+- [Aspose.OCR for .NET ile Görselden Metin Çıkarma – OCR Optimizasyonu](/ocr/tr/net/ocr-optimization/)

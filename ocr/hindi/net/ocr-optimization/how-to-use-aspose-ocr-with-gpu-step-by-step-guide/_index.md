@@ -30,7 +30,7 @@ url: /hi/net/ocr-optimization/how-to-use-aspose-ocr-with-gpu-step-by-step-guide/
 
 इसे एक कॉफ़ी‑ब्रेक walkthrough की तरह समझें—कोई फालतू बात नहीं, सिर्फ वही कोड जो आप Visual Studio में कॉपी‑पेस्ट करके जादू देख सकते हैं। अंत तक आपके पास एक स्व-निहित C# कंसोल ऐप होगा जो किसी भी आधुनिक Windows मशीन पर NVIDIA या AMD GPU के साथ चल सकता है।
 
-![GPU के साथ Aspose OCR का उपयोग कैसे करें](/images/aspose-gpu-example.png)
+
 
 ## आपको क्या चाहिए
 

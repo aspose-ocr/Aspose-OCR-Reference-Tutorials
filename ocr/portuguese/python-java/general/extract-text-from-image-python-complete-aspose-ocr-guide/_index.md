@@ -209,6 +209,6 @@ A partir daqui, você pode explorar tópicos avançados como **conversão de ima
 
 Tem um caso de uso diferente ou encontrou algum problema? Deixe um comentário, compartilhe sua experiência e vamos continuar a conversa. Feliz codificação!  
 
-![Exemplo de extração de texto de imagem python](/images/extract-text-from-image-python.png "Captura de tela mostrando a saída do OCR – extração de texto de imagem python")
+
 
 ---

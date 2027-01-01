@@ -280,6 +280,6 @@ Heb je vragen, of een slimme aanpassing ontdekt? Laat een reactie achter hierond
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe licentie instellen en Aspose.OCR‑licentie verifiëren in Java](/ocr/english/java/ocr-basics/set-license/)
-- [Tekst extraheren uit afbeelding Java met Aspose.OCR Detect Areas‑modus](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Hoe de scheefhoek te berekenen in Java met Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
+- [Hoe licentie instellen en Aspose.OCR‑licentie verifiëren in Java](/ocr/nl/java/ocr-basics/set-license/)
+- [Tekst extraheren uit afbeelding Java met Aspose.OCR Detect Areas‑modus](/ocr/nl/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Hoe de scheefhoek te berekenen in Java met Aspose.OCR](/ocr/nl/java/ocr-basics/calculate-skew-angle/)

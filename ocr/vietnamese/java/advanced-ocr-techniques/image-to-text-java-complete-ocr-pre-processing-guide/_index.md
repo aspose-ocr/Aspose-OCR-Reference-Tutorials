@@ -168,7 +168,7 @@ Những điều chỉnh này làm cho **java ocr example** trở nên đa năng 
 
 Dưới đây là một sơ đồ đơn giản thể hiện luồng xử lý từ **image to text java**.
 
-![Diagram of image to text java workflow – load image, pre‑process (deskew, binarization), OCR, output text](image-to-text-java-workflow.png)
+
 
 ## Kiểm Tra Cấu Hình Của Bạn
 

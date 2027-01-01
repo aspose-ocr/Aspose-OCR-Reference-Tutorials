@@ -283,6 +283,6 @@ Om du är nyfiken på nästa steg, överväg följande förbättringar:
 
 De följande handledningarna täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i egna projekt.
 
-- [Hur man OCR‑ar bildtext med språk med Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Hur man använder OCR – avancerade tekniker med Aspose.OCR för Java](/ocr/english/java/advanced-ocr-techniques/)
+- [Hur man OCR‑ar bildtext med språk med Aspose.OCR](/ocr/sv/java/ocr-operations/perform-ocr-language-selection/)
+- [Hur man använder OCR – avancerade tekniker med Aspose.OCR för Java](/ocr/sv/java/advanced-ocr-techniques/)
 - [Förbättra OCR‑noggrannhet – Detektera områden‑läge i OCR](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)

@@ -186,6 +186,6 @@ Máte otázky ohledně okrajových případů, licencování nebo ladění výko
 
 ## Související tutoriály
 
-- [Jak provést OCR PDF v .NET s Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Převod obrázků na PDF C# – Uložit více stránek OCR výsledek](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [Jak provést OCR textu z obrázku s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Jak provést OCR PDF v .NET s Aspose.OCR](/ocr/cs/net/text-recognition/recognize-pdf/)
+- [Převod obrázků na PDF C# – Uložit více stránek OCR výsledek](/ocr/cs/net/ocr-optimization/save-multipage-result-as-document/)
+- [Jak provést OCR textu z obrázku s jazykem pomocí Aspose.OCR](/ocr/cs/java/ocr-operations/perform-ocr-language-selection/)

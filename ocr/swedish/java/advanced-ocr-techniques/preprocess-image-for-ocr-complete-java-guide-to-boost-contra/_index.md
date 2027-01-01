@@ -205,7 +205,7 @@ Om du behöver inspektera vad OCR‑motorn ser efter förbehandling kan du expor
         ImageIO.write(processed, "png", new File("processed.png"));
 ```
 
-![exempel på förbehandling av bild för OCR](/images/ocr-preprocess-example.png "förbehandling av bild för OCR – före och efter kontrastökning")
+
 [exempel på förbehandling av bild för OCR](/images/ocr-preprocess-example.png "förbehandling av bild för OCR – före och efter kontrastökning")
 
 *Bilden ovan illustrerar hur ökad kontrast och brusreducering förvandlar en suddig skanning till en ren, OCR‑klar bild.*

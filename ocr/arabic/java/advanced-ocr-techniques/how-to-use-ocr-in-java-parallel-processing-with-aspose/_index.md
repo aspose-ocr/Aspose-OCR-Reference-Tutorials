@@ -74,7 +74,7 @@ url: /ar/java/advanced-ocr-techniques/how-to-use-ocr-in-java-parallel-processing
 
 إذا كان لديك ذلك، دعنا نبدأ.
 
-![مخطط يوضح خط أنابيب OCR – كيفية استخدام OCR في Java مع المعالجة المتوازية](how-to-use-ocr-pipeline.png)
+
 
 *نص بديل للصورة: مخطط مثال على كيفية استخدام OCR*
 

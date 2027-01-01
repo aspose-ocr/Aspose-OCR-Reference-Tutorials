@@ -223,6 +223,6 @@ Got more questions or want to share a cool use case? Drop a comment below, and h
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [szöveg felismerése képen Aspose OCR-rel – Teljes Java OCR bemutató](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Szöveg kinyerése képről Java-val Aspose.OCR Detect Areas móddal](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Kép konvertálása szöveggé Java-ban Aspose.OCR BufferedImage használatával](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [szöveg felismerése képen Aspose OCR-rel – Teljes Java OCR bemutató](/ocr/hu/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Szöveg kinyerése képről Java-val Aspose.OCR Detect Areas móddal](/ocr/hu/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Kép konvertálása szöveggé Java-ban Aspose.OCR BufferedImage használatával](/ocr/hu/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

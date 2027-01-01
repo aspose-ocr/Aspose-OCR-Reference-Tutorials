@@ -211,4 +211,4 @@ Thank you for your business!
 
 Happy coding, and may your OCR always be spot‑on! 
 
-![ดึงข้อความจาก png ตัวอย่าง](/images/extract-text-from-png.png "ดึงข้อความจาก png – ตัวอย่าง Aspose OCR")
+

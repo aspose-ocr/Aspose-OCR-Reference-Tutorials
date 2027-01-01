@@ -149,7 +149,7 @@ Evaluation limit remaining: 9873
 
 ตัวเลขของคุณอาจแตกต่างกันตามเนื้อหารูปภาพและโควต้าปัจจุบันของคุณ, แต่โครงสร้างยังคงเหมือนเดิม.
 
-![how to recognize text example](ocr-screenshot.png "how to recognize text example")
+
 
 ## คำถามทั่วไป & กรณีขอบ
 

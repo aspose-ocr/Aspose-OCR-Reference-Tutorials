@@ -42,7 +42,7 @@ Részletesen kitérünk minden lépés „hogyan” és „miért” aspektusár
 
 A végére képes leszel **OCR‑t futtatni PNG‑n** GPU sebességgel, és magabiztosan kezelni az OCR feladatok memóriaigényét.
 
-![Diagram showing run OCR on PNG with GPU acceleration](run-ocr-on-png-diagram.png "run OCR on PNG example")
+
 
 ## Előfeltételek
 

@@ -210,4 +210,4 @@ Bây giờ bạn có thể tự tin **recognize Chinese text** trong bất kỳ 
 
 Có câu hỏi về việc tinh chỉnh cài đặt OCR hoặc xử lý các script khác? Hãy để lại bình luận, và chúc bạn coding vui! 
 
-![Run OCR on image example](image.png "Run OCR on image example")
+

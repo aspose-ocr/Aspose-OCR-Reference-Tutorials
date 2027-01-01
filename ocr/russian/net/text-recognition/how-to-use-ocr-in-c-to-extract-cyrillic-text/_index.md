@@ -172,6 +172,6 @@ class Program
 
 Следующие руководства охватывают близко связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как использовать AspOCR: предобработка фильтров OCR для изображений в .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Как извлечь текст OCR в C# – Полное пошаговое руководство](/ocr/english/net/text-recognition/how-to-extract-ocr-text-in-c-complete-step-by-step-guide/)
-- [Как использовать Aspose OCR для получения результата в JSON при распознавании изображений](/ocr/english/net/text-recognition/get-result-as-json/)
+- [Как использовать AspOCR: предобработка фильтров OCR для изображений в .NET](/ocr/ru/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Как извлечь текст OCR в C# – Полное пошаговое руководство](/ocr/ru/net/text-recognition/how-to-extract-ocr-text-in-c-complete-step-by-step-guide/)
+- [Как использовать Aspose OCR для получения результата в JSON при распознавании изображений](/ocr/ru/net/text-recognition/get-result-as-json/)

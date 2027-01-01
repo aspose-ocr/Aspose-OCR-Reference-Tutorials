@@ -239,6 +239,6 @@ python handwritten_ocr.py ./samples/handwritten_note.jpg
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как использовать AspOCR: Предобработка фильтров OCR для изображений в .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Как извлечь текст из изображения, подготовив прямоугольники в OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Извлечение текста из изображения C# с выбором языка с помощью Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Как использовать AspOCR: Предобработка фильтров OCR для изображений в .NET](/ocr/ru/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Как извлечь текст из изображения, подготовив прямоугольники в OCR](/ocr/ru/net/ocr-optimization/prepare-rectangles/)
+- [Извлечение текста из изображения C# с выбором языка с помощью Aspose.OCR](/ocr/ru/net/ocr-configuration/ocr-operation-with-language-selection/)

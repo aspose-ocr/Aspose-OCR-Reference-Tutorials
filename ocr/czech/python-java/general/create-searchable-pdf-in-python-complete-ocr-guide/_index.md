@@ -290,6 +290,6 @@ Probrali jsme vše, co potřebujete k **vytvoření prohledávatelných PDF** so
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Rozpoznat text PDF – OCR operace s Aspose.OCR pro Java](/ocr/english/java/ocr-operations/)
-- [Jak OCR PDF v .NET s Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Převod obrázků na PDF C# – Uložit více‑stránkový OCR výsledek](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
+- [Rozpoznat text PDF – OCR operace s Aspose.OCR pro Java](/ocr/cs/java/ocr-operations/)
+- [Jak OCR PDF v .NET s Aspose.OCR](/ocr/cs/net/text-recognition/recognize-pdf/)
+- [Převod obrázků na PDF C# – Uložit více‑stránkový OCR výsledek](/ocr/cs/net/ocr-optimization/save-multipage-result-as-document/)

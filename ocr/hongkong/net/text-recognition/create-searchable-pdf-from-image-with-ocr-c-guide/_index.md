@@ -180,4 +180,4 @@ Aspose 提供免浮水印的免費試用版。若於正式環境使用，請購�
 
 *準備好將掃描的檔案轉換為可搜尋的 PDF 了嗎？取得程式碼，指向你的圖像，讓 Aspose 處理繁重工作。祝開發愉快！*
 
-![Create searchable PDF example](/images/create-searchable-pdf.png "Illustration of a searchable PDF generated from an image")
+

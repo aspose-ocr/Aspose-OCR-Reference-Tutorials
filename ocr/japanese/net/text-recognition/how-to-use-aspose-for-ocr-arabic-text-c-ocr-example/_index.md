@@ -204,7 +204,7 @@ Aspose OCR は PDF から抽出したビットマップでも動作します。�
 
 ## ビジュアルエイド
 
-![Aspose OCR の使用例](/images/aspose-ocr-arabic.png "Aspose OCR の使用例 – C# コードスクリーンショット")
+
 
 上記のスクリーンショットは、フルサンプル実行後のコンソール出力を示しています。
 

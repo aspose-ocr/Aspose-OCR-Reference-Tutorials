@@ -117,7 +117,7 @@ Hello World
 
 画像がぼやけていると、生テキストに奇妙な文字が含まれ、スペルチェック後の行はより自然に読めるようになります。
 
-![Diagram showing the flow to recognize text from image using Aspose OCR](/images/ocr-flow.png "recognize text from image workflow")
+
 
 *Notice the alt text includes the primary keyword, helping both search crawlers and screen readers.*
 

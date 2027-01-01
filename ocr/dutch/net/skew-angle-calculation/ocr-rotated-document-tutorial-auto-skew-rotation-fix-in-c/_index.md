@@ -257,6 +257,6 @@ Heb je vragen over het verwerken van PDF's, multi‑page TIFF's, of integratie m
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende codevoorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [ocr documentmodus – Detect Areas-modus in OCR-afbeeldingsherkenning](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
-- [Afbeeldingstekst extraheren in C# met taalkeuze via Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose OCR Tutorial – Optische tekenherkenning](/ocr/english/)
+- [ocr documentmodus – Detect Areas-modus in OCR-afbeeldingsherkenning](/ocr/nl/net/text-recognition/ocr-detect-areas-mode/)
+- [Afbeeldingstekst extraheren in C# met taalkeuze via Aspose.OCR](/ocr/nl/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose OCR Tutorial – Optische tekenherkenning](/ocr/nl/)

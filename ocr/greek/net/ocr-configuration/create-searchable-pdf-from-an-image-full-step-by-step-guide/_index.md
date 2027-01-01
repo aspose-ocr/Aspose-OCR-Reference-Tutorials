@@ -76,7 +76,7 @@ url: /el/net/ocr-configuration/create-searchable-pdf-from-an-image-full-step-by-
 
 ---
 
-![Δημιουργία αναζητήσιμου PDF παράδειγμα που δείχνει μια εικόνα τιμολογίου μετατρεπόμενη σε PDF με κρυφή στρώση κειμένου](/images/create-searchable-pdf.png)
+
 
 ## Βήμα 1: Αρχικοποίηση της Μηχανής OCR – **how to ocr image**
 
@@ -232,6 +232,6 @@ namespace SearchablePdfDemo
 
 Οι παρακάτω οδηγίες καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Πώς να κάνετε OCR PDF σε .NET με Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Μετατροπή Εικόνων σε PDF C# – Αποθήκευση Πολυσελίδας Αποτελέσματος OCR](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [Πώς να κάνετε OCR Εικόνας – Εκτέλεση OCR σε Εικόνα στην Αναγνώριση Εικόνας OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Πώς να κάνετε OCR PDF σε .NET με Aspose.OCR](/ocr/el/net/text-recognition/recognize-pdf/)
+- [Μετατροπή Εικόνων σε PDF C# – Αποθήκευση Πολυσελίδας Αποτελέσματος OCR](/ocr/el/net/ocr-optimization/save-multipage-result-as-document/)
+- [Πώς να κάνετε OCR Εικόνας – Εκτέλεση OCR σε Εικόνα στην Αναγνώριση Εικόνας OCR](/ocr/el/net/image-and-drawing-recognition/perform-ocr-on-image/)

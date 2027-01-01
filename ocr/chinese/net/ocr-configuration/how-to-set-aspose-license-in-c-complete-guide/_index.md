@@ -96,7 +96,7 @@ url: /zh/net/ocr-configuration/how-to-set-aspose-license-in-c-complete-guide/
 
 > **Pro tip:** 打开 *Object Browser* 或在快速控制台应用中运行 `Assembly.GetExecutingAssembly().GetManifestResourceNames()`，列出所有嵌入的资源。这有助于在后续 **检索清单资源流** 时避免拼写错误。  
 > 
-> ![在 C# 中设置 Aspose 许可证 示例](path/to/image.png "在 C# 中设置 Aspose 许可证 示例")
+> 
 
 ## 如何在运行时加载嵌入的许可证
 

@@ -209,10 +209,10 @@ Hello World
 
 궁금한 점이 있거나 까다로운 이미지가 있다면 아래 댓글로 알려 주세요. 즐거운 코딩 되세요! 
 
-![이미지를 텍스트로 변환 java 예제 출력](image.png "이미지를 텍스트로 변환 java")
+
 
 ## 다음에 배울 내용은?
 
-- [Aspose OCR 로 이미지 텍스트 인식 – 전체 Java OCR 튜토리얼](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Aspose.OCR BufferedImage 로 Java에서 이미지에서 텍스트 변환](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [URL 로부터 이미지 텍스트 추출 – Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Aspose OCR 로 이미지 텍스트 인식 – 전체 Java OCR 튜토리얼](/ocr/ko/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Aspose.OCR BufferedImage 로 Java에서 이미지에서 텍스트 변환](/ocr/ko/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [URL 로부터 이미지 텍스트 추출 – Aspose.OCR for Java](/ocr/ko/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

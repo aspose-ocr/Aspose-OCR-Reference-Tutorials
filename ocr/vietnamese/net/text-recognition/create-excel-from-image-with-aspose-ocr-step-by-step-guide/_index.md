@@ -236,6 +236,6 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử nối quy trình này với
 
 ---
 
-![Create Excel from Image example](image.png "Create Excel from image - Aspose OCR output")
+
 
 *Chú thích hình ảnh: Tệp Excel được tạo ra phản ánh chính xác bảng gốc được chụp trong PNG.*

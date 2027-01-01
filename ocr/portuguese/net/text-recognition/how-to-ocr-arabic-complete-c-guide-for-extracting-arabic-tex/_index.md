@@ -206,7 +206,7 @@ Teste com suas próprias imagens, ajuste o DPI e experimente o processamento em 
 
 ---
 
-![Captura de tela mostrando a saída de OCR em árabe no console](/images/ocr-arabic-output.png "exemplo de como fazer OCR em árabe")
+
 
 *Texto alternativo da imagem: exemplo de saída de console de OCR em árabe*
 

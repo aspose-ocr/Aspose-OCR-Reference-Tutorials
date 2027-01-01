@@ -98,7 +98,7 @@ Vous apprendrez à :
 
 Aucune documentation externe n’est requise — il suffit de copier‑coller le code et de suivre quelques bonnes pratiques.
 
-![Diagramme de vérification de la prise en charge des langues OCR](image.png "Diagramme montrant comment vérifier la prise en charge des langues OCR dans une application console C#")
+
 [Diagramme de vérification de la prise en charge des langues OCR](image.png "Diagramme montrant comment vérifier la prise en charge des langues OCR dans une application console C#")
 
 ## Réponses rapides

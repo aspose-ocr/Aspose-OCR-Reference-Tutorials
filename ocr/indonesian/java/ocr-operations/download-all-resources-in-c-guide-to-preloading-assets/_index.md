@@ -224,6 +224,6 @@ Silakan bereksperimen dengan kode, sesuaikan dengan pipeline aset Anda sendiri, 
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
-- [How to Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
-- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
+- [How to Extract OCR – OCR Configuration](/ocr/id/net/ocr-configuration/)
+- [How to Set Threads Count to Improve OCR Accuracy in .NET](/ocr/id/net/ocr-settings/set-threads-count/)
+- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/id/net/ocr-configuration/ocr-operation-with-list/)

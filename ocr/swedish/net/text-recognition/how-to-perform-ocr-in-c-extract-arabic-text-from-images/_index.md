@@ -225,4 +225,4 @@ Prova det—byt bildsökvägen, ändra språket till urdu, eller koppla utdata t
 
 Känn dig fri att lämna en kommentar om du stöter på problem, eller dela hur du har anpassat detta mönster för dina egna projekt. Lycka till med kodandet!  
 
-![how to perform OCR example](images/ocr_flow.png "how to perform OCR example")
+

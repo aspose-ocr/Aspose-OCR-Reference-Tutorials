@@ -257,7 +257,7 @@ foreach (var file in Directory.GetFiles(@"YOUR_DIRECTORY", "*.jpg"))
 
 Попробуйте, настройте параметры и убедитесь, как легко Aspose превращает картинки в готовый к вебу контент. Если возникнут вопросы, оставляйте комментарий — приятного кодинга!  
 
-![Diagram showing OCR pipeline from image to HTML layout – how to use Aspose](/images/ocr-pipeline.png "how to use aspose")
+
 
 ---
 
@@ -265,6 +265,6 @@ foreach (var file in Directory.GetFiles(@"YOUR_DIRECTORY", "*.jpg"))
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом гайде. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/ru/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Convert Image to Text – Perform OCR on Image from URL](/ocr/ru/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [recognize text image with Aspose OCR for multiple languages](/ocr/ru/net/ocr-settings/working-with-different-languages/)

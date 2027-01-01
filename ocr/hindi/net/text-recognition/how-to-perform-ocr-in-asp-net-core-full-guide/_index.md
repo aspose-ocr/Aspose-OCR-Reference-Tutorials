@@ -153,7 +153,7 @@ curl -X POST http://localhost:5000/ocr/upload \
 
 नीचे एक प्लेसहोल्डर स्क्रीनशॉट है जो सफल OCR अनुरोध के बाद आपको मिलने वाले JSON रिस्पॉन्स को दर्शाता है।
 
-![how to perform OCR परिणाम – JSON रिस्पॉन्स का स्क्रीनशॉट जिसमें निकाला गया टेक्स्ट दिखाया गया है](/images/ocr-result.png)
+
 
 *Alt text:* **how to perform OCR result screenshot showing extracted text from image**
 
@@ -230,6 +230,6 @@ public async Task<IActionResult> BatchUpload([FromForm] List<IFormFile> files)
 
 ## संबंधित ट्यूटोरियल्स
 
-- [इमेज को OCR कैसे करें – OCR इमेज रिकग्निशन में इमेज पर OCR करें](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [OCR इमेज रिकग्निशन में स्ट्रीम से इमेज को पहचानने के लिए Aspose का उपयोग कैसे करें](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [OCR इमेज रिकग्निशन में थ्रेशहोल्ड वैल्यू कैसे सेट करें](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [इमेज को OCR कैसे करें – OCR इमेज रिकग्निशन में इमेज पर OCR करें](/ocr/hi/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [OCR इमेज रिकग्निशन में स्ट्रीम से इमेज को पहचानने के लिए Aspose का उपयोग कैसे करें](/ocr/hi/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [OCR इमेज रिकग्निशन में थ्रेशहोल्ड वैल्यू कैसे सेट करें](/ocr/hi/net/ocr-settings/set-threshold-value/)

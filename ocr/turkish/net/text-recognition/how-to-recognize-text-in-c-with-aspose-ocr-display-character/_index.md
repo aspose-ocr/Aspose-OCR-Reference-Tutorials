@@ -151,7 +151,7 @@ Evaluation limit remaining: 9873
 
 Sayılar, görsel içeriğine ve mevcut kotanıza bağlı olarak değişecektir, ancak yapı aynı kalır.
 
-![metniıma örneği](ocr-screenshot.png "metni nasıl tanıma örneği")
+
 
 ## Yaygın Sorular ve Kenar Durumları
 

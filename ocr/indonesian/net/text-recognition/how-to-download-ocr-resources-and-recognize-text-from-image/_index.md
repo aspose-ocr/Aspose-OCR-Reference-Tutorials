@@ -129,7 +129,7 @@ Menjalankan program seharusnya menghasilkan sesuatu seperti:
 
 Itu adalah frasa Hindi “Hello World” yang diekstrak dari gambar—bukti bahwa Anda telah berhasil **mengunduh sumber daya OCR**, mengonfigurasi mesin, dan **mengenali teks dari gambar**.
 
-![How to download OCR resources diagram](images/ocr-download-diagram.png "How to download OCR resources")
+
 
 *Teks alt gambar: Cara mengunduh sumber daya OCR untuk pemrosesan offline.*
 

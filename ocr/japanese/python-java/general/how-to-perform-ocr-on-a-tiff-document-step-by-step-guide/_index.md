@@ -42,7 +42,7 @@ url: /ja/python-java/general/how-to-perform-ocr-on-a-tiff-document-step-by-step-
 
 ---
 
-![TIFFドキュメントでOCRを実行する例](/images/ocr-example.png "TIFFドキュメントでOCRを実行する方法")
+
 
 *画像代替テキスト: TIFFドキュメントでOCRを実行する例 – 抽出されたテキストのプレビュー。*
 

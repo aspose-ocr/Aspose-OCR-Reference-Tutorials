@@ -244,4 +244,4 @@ Si vous êtes prêt pour l’étape suivante, essayez d’alimenter le même pip
 
 Des questions sur les cas limites, l’optimisation des performances ou la licence ? Laissez un commentaire ou contactez la communauté Aspose—bon codage !  
 
-![Exemple d'extraction de texte à partir de PNG](extract-text-png.png "Extraction de texte à partir de PNG avec Aspose OCR")
+

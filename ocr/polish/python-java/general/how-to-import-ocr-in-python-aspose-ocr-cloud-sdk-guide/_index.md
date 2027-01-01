@@ -171,6 +171,6 @@ Wszystkie te tematy naturalnie wykorzystują tę samą **Aspose OCR Cloud SDK**,
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak wykonać OCR tekstu obrazu z językiem przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Jak wyodrębnić tekst z obrazu z URL przy użyciu Aspose.OCR dla Javy](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Jak wykonać OCR tekstu obrazu z językiem przy użyciu Aspose.OCR](/ocr/pl/java/ocr-operations/perform-ocr-language-selection/)
+- [Jak wyodrębnić tekst z obrazu z URL przy użyciu Aspose.OCR dla Javy](/ocr/pl/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Wyodrębnianie tekstu z obrazu przy użyciu Aspose OCR – Przewodnik krok po kroku](/ocr/swedish/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)

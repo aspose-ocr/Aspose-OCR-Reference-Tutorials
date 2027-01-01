@@ -201,7 +201,7 @@ Uložte tento soubor jako `BatchExample.cs`, spusťte `dotnet run` a sledujte, j
 
 ## Vizuální shrnutí
 
-![extract text images example](images/ocr-batch.png){alt="extract text images example"}
+
 
 Diagram ukazuje tok: **PNG soubory → kolekce ImageStream → OcrEngine (max paralelismus) → OCR výsledky → Konzole / následné úložiště**.
 

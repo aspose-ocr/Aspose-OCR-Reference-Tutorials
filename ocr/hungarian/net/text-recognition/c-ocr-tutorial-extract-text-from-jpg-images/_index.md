@@ -38,7 +38,7 @@ Ebben az útmutatóban megmutatjuk, hogyan **ismerjünk fel szöveget jpg** fáj
 
 Ennyi. Nincs nehéz függőség, nincs külső szolgáltatás, és határozottan nincs titokzatos konfigurációs fájl.
 
-![c# OCR oktató diagram](ocr-diagram.png "c# OCR oktató diagram")
+
 
 ## 1. lépés: Az OCR csomag telepítése
 

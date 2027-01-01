@@ -48,7 +48,7 @@ url: /el/java/ocr-operations/recognize-text-from-image-with-aspose-ocr-java-comp
 
 ---
 
-![Διάγραμμα που δείχνει τη ροή εργασίας OCR – αναγνώριση κειμένου από εικόνα](ocr-pipeline.png)
+
 
 *Κείμενο alt: διάγραμμα που απεικονίζει τα βήματα για την αναγνώριση κειμένου από εικόνα χρησιμοποιώντας Aspose OCR.*
 

@@ -47,7 +47,7 @@ V tomto tutoriálu projdeme každý řádek, který potřebujete k načtení obr
 
 Předchozí zkušenost s Aspose není nutná, stačí Java‑kompatibilní IDE a malý soubor s obrázkem. Pojďme na to.
 
-![Diagram zobrazující tok načítání obrázku pro OCR, aplikaci opravy pravopisu a získání textu](load-image-ocr.png "diagram načítání obrázku pro OCR")
+
 
 ## Krok 1 – Načtení obrázku pro OCR
 
@@ -163,6 +163,6 @@ Co dál? Zkuste zaměnit `OcrLanguage.ENGLISH` za jiný jazyk, experimentujte s 
 
 ## Co byste se měli naučit dál?
 
-- [Jak OCR text z obrázku s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extrahovat text z obrázku v Javě pomocí Aspose.OCR Detekce oblastí](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Převést obrázek na text v Javě pomocí Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Jak OCR text z obrázku s jazykem pomocí Aspose.OCR](/ocr/cs/java/ocr-operations/perform-ocr-language-selection/)
+- [Extrahovat text z obrázku v Javě pomocí Aspose.OCR Detekce oblastí](/ocr/cs/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Převést obrázek na text v Javě pomocí Aspose.OCR BufferedImage](/ocr/cs/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

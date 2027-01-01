@@ -65,7 +65,7 @@ var image = Image.Load(imagePath);
 
 ファイルが実行ファイルと同じフォルダーにない場合は、パスを適宜調整してください。`Image.Load` 呼び出しは **画像テキストを変換** し、OCR エンジンが理解できる内部表現にします。
 
-![Aspose OCR の使用例](/images/aspose-ocr-korean.png "Aspose OCR を使用して韓国語テキストを認識する方法")
+
 
 *画像代替テキスト: “韓国の街頭看板を示す Aspose OCR の使用例”。*
 

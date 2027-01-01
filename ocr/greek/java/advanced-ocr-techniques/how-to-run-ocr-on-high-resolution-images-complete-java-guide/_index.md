@@ -39,7 +39,7 @@ url: /el/java/advanced-ocr-techniques/how-to-run-ocr-on-high-resolution-images-c
 
 **Προαπαιτούμενα:** Java 11+ (ή οποιοδήποτε πρόσφατο JDK), μια βιβλιοθήκη OCR που εκθέτει το `OcrEngine` (π.χ., Tesseract‑Java ή εμπορικό SDK), και ένα αρχείο TIFF που θέλετε να σαρώσετε. Δεν απαιτούνται άλλα εξωτερικά εργαλεία.
 
-![πώς να εκτελέσετε OCR σε εικόνα TIFF υψηλής ανάλυσης](ocr-highres.png)
+
 
 *Image alt text: πώς να εκτελέσετε OCR σε εικόνα TIFF υψηλής ανάλυσης*
 

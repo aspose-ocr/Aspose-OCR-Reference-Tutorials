@@ -43,7 +43,7 @@ Inga extra system‑nivåberoenden krävs; Aspose OCR‑motorn samlar allt du be
 
 ---
 
-![exempel på att utföra OCR på bild](image.png "Exempel på att utföra OCR på bild med Aspose OCR och en LLM‑post‑processor")
+
 
 *Bildtext: “perform OCR on image – Aspose OCR output before and after AI cleaning”*
 

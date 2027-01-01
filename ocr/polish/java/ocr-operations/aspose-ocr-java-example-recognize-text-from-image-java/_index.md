@@ -154,7 +154,7 @@ Rozwiązanie tych problemów na wczesnym etapie zaoszczędzi Ci godziny debugowa
 
 ## Przegląd wizualny (opcjonalnie)
 
-![Diagram przepływu OCR pokazujący kroki przetwarzania aspose ocr java example](/images/ocr-flow.png){alt="przepływ aspose ocr java example"}
+
 
 Diagram ilustruje czterostopniowy pipeline: konfiguracja → inicjalizacja silnika → rozpoznawanie obrazu → poprawiony wynik.
 
@@ -178,6 +178,6 @@ Wszystkie te tematy naturalnie rozszerzają **aspose ocr java example**, które 
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [rozpoznaj tekst z obrazu przy użyciu Aspose OCR – Pełny samouczek Java OCR](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Wyodrębnij tekst z obrazu Java przy użyciu Aspose.OCR Tryb wykrywania obszarów](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Konwertuj obraz na tekst w Javie przy użyciu Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [rozpoznaj tekst z obrazu przy użyciu Aspose OCR – Pełny samouczek Java OCR](/ocr/pl/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Wyodrębnij tekst z obrazu Java przy użyciu Aspose.OCR Tryb wykrywania obszarów](/ocr/pl/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Konwertuj obraz na tekst w Javie przy użyciu Aspose.OCR BufferedImage](/ocr/pl/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

@@ -235,4 +235,4 @@ Onthoud dat de sleutel tot soepele **auto detect language OCR** is de engine per
 
 Heb je een scenario dat hier niet wordt behandeld? Laat een reactie achter, en laten we samen het probleem oplossen. Veel plezier met coderen!  
 
-![how to perform OCR example](/images/ocr-demo.png "Screenshot showing how to perform OCR with Aspose OCR in Java")
+

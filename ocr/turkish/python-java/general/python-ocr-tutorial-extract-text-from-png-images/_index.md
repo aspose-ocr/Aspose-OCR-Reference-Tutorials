@@ -250,7 +250,7 @@ Tanıdığınız dizeyi ekranda görecek ve görüntünün yanına `sample_extra
 
 ## Görsel Genel Bakış
 
-![Python OCR tutorial – load image for OCR and extract text from PNG](/images/python-ocr-flow.png)
+
 
 *Alt metin:* *Python OCR tutorial diyagramı, OCR için görüntü yüklemeden metin PNG çıkarımına kadar olan akışı gösteriyor.*
 
@@ -270,5 +270,5 @@ Sorularınız veya çözemediğiniz bir görüntünüz varsa, aşağıya yorum b
 
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/tr/net/ocr-optimization/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/tr/java/ocr-operations/perform-ocr-language-selection/)

@@ -38,7 +38,7 @@ Vi går igenom ett komplett, färdigt exempel som visar varje steg – från att
 
 Om du saknar språkpaketen, hämta dem en gång från Aspose‑portalen, packa upp dem i en mapp som `AsposeOCRResources`, så är du klar. Inga ytterligare nedladdningar sker när du har inaktiverat den automatiska nedladdningsfunktionen.
 
-![Hur man inaktiverar OCR offline](/images/how-to-disable-ocr.png "illustration av hur man inaktiverar OCR")
+
 
 ## Steg 1 – Skapa OCR‑motorn
 

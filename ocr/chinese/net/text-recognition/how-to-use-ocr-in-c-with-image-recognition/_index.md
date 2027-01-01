@@ -176,6 +176,6 @@ class Program
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在自己的项目中探索替代实现方法。
 
-- [在 C# 中使用 Windows.Media.Ocr 识别文本图像 – 完整 OCR 指南](/ocr/english/net/text-recognition/recognize-text-image-in-c-full-ocr-guide/)
-- [如何在 C# 中使用 OCR – 异步提取图像文本](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-asynchronously/)
-- [如何在 C# 中使用 OCR – 使用 Aspose OCR 提取图像文本](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-with-aspose-ocr/)
+- [在 C# 中使用 Windows.Media.Ocr 识别文本图像 – 完整 OCR 指南](/ocr/zh/net/text-recognition/recognize-text-image-in-c-full-ocr-guide/)
+- [如何在 C# 中使用 OCR – 异步提取图像文本](/ocr/zh/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-asynchronously/)
+- [如何在 C# 中使用 OCR – 使用 Aspose OCR 提取图像文本](/ocr/zh/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-with-aspose-ocr/)

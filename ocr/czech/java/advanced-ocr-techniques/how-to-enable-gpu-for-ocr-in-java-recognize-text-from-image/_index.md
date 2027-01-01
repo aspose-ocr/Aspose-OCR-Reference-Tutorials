@@ -92,7 +92,7 @@ Potřebujete stroj s podporou GPU, knihovnu Aspose OCR pro Javu a vývojové pro
 
 > **Tip:** Na laptopech s integrovanou i diskrétní grafikou vynutíte, aby JVM používal diskrétní GPU přes ovládací panel ovladače; jinak se knihovna tiše vrátí na CPU.
 
-![příklad povolení gpu](image.png "příklad povolení gpu")
+
 [příklad povolení gpu](image.png "příklad povolení gpu")
 
 *Alt text: příklad povolení gpu ukazující úryvek kódu v Javě.*

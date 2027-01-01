@@ -100,7 +100,7 @@ Menjalankan program akan mencetak “Conversion completed.” dan Anda akan mene
 
 | Sebelum (dipindai) | Setelah (dapat dicari) |
 |--------------------|------------------------|
-| ![Contoh membuat PDF yang dapat dicari](image.png) | Tata letak visual yang sama, tetapi kini Anda dapat mengetik teks ke dalam kotak pencarian dan menemukan kecocokan secara instan. |
+|  | Tata letak visual yang sama, tetapi kini Anda dapat mengetik teks ke dalam kotak pencarian dan menemukan kecocokan secara instan. |
 
 *(Gambar di atas hanyalah placeholder; ganti dengan tangkapan layar PDF Anda sendiri jika Anda mempublikasikan tutorial ini.)*
 

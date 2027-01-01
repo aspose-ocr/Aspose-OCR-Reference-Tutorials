@@ -38,7 +38,7 @@ I den här handledningen går vi igenom ett komplett, färdigt exempel som **ext
 
 Det är allt—inga extra AI‑tjänster, inga moln‑nycklar, bara ett lokalt bibliotek som gör det tunga arbetet.
 
-![Detect Hindi text from receipt](/images/hindi_ocr_example.png "OCR‑motor som upptäcker hindi‑text i en kvittobild")
+
 *Bildtext: Upptäck hindi‑text från kvitto med Aspose.OCR i C#.*
 
 ## Steg 1: Installera Aspose.OCR‑paketet via NuGet

@@ -153,7 +153,7 @@ Total: $1,299.00
 ```
 
 > **Image Example**  
-> ![recognize text from png output](images/ocr_result.png)  
+>   
 > *Alt text:* *recognize text from png – ตัวอย่างผลลัพธ์ OCR แสดงในคอนโซล.*
 
 ---
@@ -212,5 +212,5 @@ engine.language = ocr.Language.German
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณ.
 
-- [วิธีสกัดข้อความจากภาพจากสตรีมโดยใช้ Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [แปลงภาพเป็นข้อความ – ทำ OCR บนภาพจาก URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [วิธีสกัดข้อความจากภาพจากสตรีมโดยใช้ Aspose OCR](/ocr/th/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [แปลงภาพเป็นข้อความ – ทำ OCR บนภาพจาก URL](/ocr/th/net/ocr-optimization/perform-ocr-on-image-from-url/)

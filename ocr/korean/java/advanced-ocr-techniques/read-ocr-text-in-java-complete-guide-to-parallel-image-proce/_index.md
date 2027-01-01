@@ -77,7 +77,7 @@ url: /ko/java/advanced-ocr-techniques/read-ocr-text-in-java-complete-guide-to-pa
 
 위 항목 중 익숙하지 않은 것이 있다면, 여기서 잠시 멈추고 필요한 것을 준비하세요. 나머지 가이드는 모두 준비되었다는 전제하에 진행됩니다.
 
-![다중 이미지에서 OCR 텍스트를 병렬로 읽는 과정을 보여주는 다이어그램](read-ocr-text-diagram.png)
+
 
 *이미지 대체 텍스트: 다중 이미지에서 OCR 텍스트를 병렬로 읽는 과정을 보여주는 다이어그램.*
 
@@ -304,6 +304,6 @@ public class BatchOcrDemo {
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [이미지에서 텍스트 추출 – Aspose.OCR for Java OCR 기본](/ocr/english/java/ocr-basics/)
-- [Aspose.OCR Detect Areas 모드로 Java 이미지에서 텍스트 추출](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [이미지에서 텍스트 추출 – Aspose.OCR for Java OCR 기본](/ocr/ko/java/ocr-basics/)
+- [Aspose.OCR Detect Areas 모드로 Java 이미지에서 텍스트 추출](/ocr/ko/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/ko/java/ocr-operations/perform-ocr-language-selection/)

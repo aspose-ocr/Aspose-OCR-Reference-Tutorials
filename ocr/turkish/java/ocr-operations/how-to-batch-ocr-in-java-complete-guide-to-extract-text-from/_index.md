@@ -73,7 +73,7 @@ Aspose ile ilgili önceden bir deneyim gerekmiyor—sadece temel bir Java kurulu
 
 ---
 
-![Birden fazla görüntü dosyasını toplu OCR ile işleme diyagramı](/images/batch-ocr-diagram.png "toplu ocr nasıl yapılır")
+
 
 *Görsel alt metni: toplu ocr diyagramı, birden fazla görüntü dosyasının birlikte işlendiğini gösterir.*
 

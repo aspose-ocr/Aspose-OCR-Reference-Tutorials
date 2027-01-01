@@ -146,7 +146,7 @@ class OfflineModeTutorial
 
 प्रोग्राम चलाएँ (`dotnet run` टर्मिनल से या Visual Studio में F5 दबाएँ) और कंसोल आउटपुट देखें। यदि सब कुछ सही ढंग से जुड़ा है, तो आपने **इमेज से टेक्स्ट निकाला** है बिना मशीन छोड़े।
 
-![Extract text from image using Aspose OCR offline mode](extract-text-image.png)
+
 
 *छवि वैकल्पिक पाठ: “extract text from image using Aspose OCR offline mode”*  
 

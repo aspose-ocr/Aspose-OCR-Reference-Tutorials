@@ -199,7 +199,7 @@ Salve como `Program.cs`, restaure os pacotes NuGet (`dotnet add package Aspose.O
 
 ## Resumo visual
 
-![Exemplo Aspose OCR GPU mostrando saída do console com contagem de caracteres](aspose-ocr-gpu-example.png "aspose ocr gpu")
+
 
 *O texto alternativo da imagem inclui a palavra‑chave principal para SEO.*
 

@@ -55,7 +55,7 @@ url: /zh-hant/net/ocr-optimization/how-to-deskew-image-in-c-complete-ocr-pre-pro
 
 就這樣。無需額外的原生函式庫，無需 Docker 容器——僅純粹的受管理程式碼。
 
-![說明如何校正圖像傾斜、去噪、提升對比度，然後進行 OCR 的流程圖](/images/ocr-pipeline.png "校正圖像傾斜工作流程 – OCR 前的前處理步驟")
+
 
 *圖片替代文字：“校正圖像傾斜工作流程示意 OCR 前的前處理步驟。”*
 
@@ -218,6 +218,6 @@ Console.WriteLine($"Clean confidence: {cleanConfidence:P2}");
 
 ## 相關教學
 
-- [使用 Aspose.OCR 濾鏡為 .NET 前處理影像 OCR](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [如何透過在 OCR 中準備矩形來從影像擷取文字](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [如何設定 OCR 影像辨識的閾值](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [使用 Aspose.OCR 濾鏡為 .NET 前處理影像 OCR](/ocr/zh-hant/net/ocr-optimization/preprocessing-filters-for-image/)
+- [如何透過在 OCR 中準備矩形來從影像擷取文字](/ocr/zh-hant/net/ocr-optimization/prepare-rectangles/)
+- [如何設定 OCR 影像辨識的閾值](/ocr/zh-hant/net/ocr-settings/set-threshold-value/)

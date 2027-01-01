@@ -203,4 +203,4 @@ Haben Sie weitere Szenarien, die Sie interessieren – etwa die Verarbeitung meh
 
 ---  
 
-![Screenshot der Konsolenausgabe mit erkanntem chinesischem Text](/images/recognize-chinese-text-console.png "Ausgabe der Konsole für erkannte chinesische Texte")
+

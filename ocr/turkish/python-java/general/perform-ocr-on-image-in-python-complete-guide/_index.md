@@ -191,6 +191,6 @@ Sorularınız veya işbirliği etmeyen tuhaf bir görüntünüz varsa, aşağıy
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Görüntüyü Metne Dönüştür – URL'den Görüntüde OCR Yapma](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [AspOCR Nasıl Kullanılır: .NET için Görüntü OCR Filtrelerini Ön İşleme](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Görüntüde OCR için Dikdörtgenler Hazırlayarak Metin Çıkarma](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Görüntüyü Metne Dönüştür – URL'den Görüntüde OCR Yapma](/ocr/tr/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [AspOCR Nasıl Kullanılır: .NET için Görüntü OCR Filtrelerini Ön İşleme](/ocr/tr/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Görüntüde OCR için Dikdörtgenler Hazırlayarak Metin Çıkarma](/ocr/tr/net/ocr-optimization/prepare-rectangles/)

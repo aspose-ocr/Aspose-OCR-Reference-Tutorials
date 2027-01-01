@@ -47,7 +47,7 @@ dotnet add package Aspose.OCR
 
 ---
 
-![görüntüyü eğriltmeyi düzeltme örneği](/images/deskew-example.png "görüntüyü eğriltmeyi düzeltme – işleme öncesi ve sonrası")
+
 
 *Alt metin: görüntüyü eğriltmeyi düzeltme – işleme öncesi ve sonrası*
 

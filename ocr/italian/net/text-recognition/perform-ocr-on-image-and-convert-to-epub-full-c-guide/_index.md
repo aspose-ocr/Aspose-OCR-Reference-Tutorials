@@ -50,7 +50,7 @@ In questa guida percorreremo l’intera pipeline: **caricare l’immagine per OC
 
 Se li hai già, prendi una tazza di caffè e immergiamoci.
 
-![Diagramma del flusso di lavoro che mostra come eseguire OCR su immagine, estrarre testo e generare un file EPUB](perform-ocr-on-image-workflow.png "flusso di lavoro per eseguire OCR su immagine")
+
 
 ## Passo 1: Carica Immagine per OCR
 

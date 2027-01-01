@@ -214,6 +214,6 @@ Page 2: Another line appears here.
 
 ## संबंधित ट्यूटोरियल्स
 
-- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/hi/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/hi/java/ocr-basics/)
+- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/hi/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

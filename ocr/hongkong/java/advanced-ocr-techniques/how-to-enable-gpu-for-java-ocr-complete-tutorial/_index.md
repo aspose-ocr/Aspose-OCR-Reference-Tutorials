@@ -211,7 +211,7 @@ Aspose OCR 只能接受影像串流，因此必須先將每頁 PDF 轉成影像�
 
 ## Visual Summary
 
-![如何為 Java OCR 引擎啟用 GPU](/images/gpu-ocr.png "顯示 GPU 加速 OCR 流程的圖示")
+
 
 *此圖示說明了從載入圖片 → GPU‑enabled OCR → 文字抽取的整體流程。*
 

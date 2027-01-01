@@ -38,7 +38,7 @@ We’ll walk through a complete, ready‑to‑run example that shows every step�
 
 If you’re missing the language packs, grab them from the Aspose portal once, unzip them into a folder like `AsposeOCRResources`, and you’re set. No further downloads will happen once you’ve disabled the auto‑download feature.
 
-![How to disable OCR offline](/images/how-to-disable-ocr.png "how to disable OCR illustration")
+
 
 ## Step 1 – Create the OCR Engine Instance  
 

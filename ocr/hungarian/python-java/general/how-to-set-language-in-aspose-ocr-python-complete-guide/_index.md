@@ -159,7 +159,7 @@ Ezek a tippek robusztus OCR‑csővezetéket biztosítanak, még akkor is, ha a 
 
 ## Vizuális referencia
 
-![how to set language in Aspose OCR example](image.png "Screenshot showing how to set language in Aspose OCR Python example")
+
 
 *Alt szöveg:* **hogyan állítsuk be a nyelvet** képernyőképe, amely a nyelv tulajdonság beállítását mutatja egy Python IDE‑ben.
 

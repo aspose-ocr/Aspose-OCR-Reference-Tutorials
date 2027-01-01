@@ -125,7 +125,7 @@ Thank you for your business!
 
 Pokud výstup vypadá poškozeně, zkontrolujte, že cesta k obrázku je správná a že jsou povoleny předzpracovací možnosti. Často je viní jemná rotace nebo silný šum.
 
-![extract text from scan example](/images/ocr-example.png)
+
 
 *Alt text: snímek obrazovky ukazující extrahování textu ze skenu pomocí Aspose OCR v C#*
 

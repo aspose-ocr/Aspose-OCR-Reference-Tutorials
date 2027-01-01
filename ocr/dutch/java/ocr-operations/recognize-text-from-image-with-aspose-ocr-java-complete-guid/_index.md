@@ -48,7 +48,7 @@ In deze tutorial lopen we een praktische **Aspose OCR Java example** stap voor s
 
 ---
 
-![Diagram dat OCR‑pipeline toont – tekst herkennen uit afbeelding](ocr-pipeline.png)
+
 
 *Alt‑tekst: diagram dat de stappen illustreert om tekst uit afbeelding te herkennen met Aspose OCR.*
 

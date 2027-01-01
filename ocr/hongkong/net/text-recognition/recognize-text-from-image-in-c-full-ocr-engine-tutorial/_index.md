@@ -230,6 +230,6 @@ Total: $1,234.56
 
 以下教學與本指南所示技巧緊密相關，並提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [如何使用 Aspose OCR 取得圖像辨識的 JSON 結果](/ocr/english/net/text-recognition/get-result-as-json/)
-- [使用 Aspose.OCR 以語言選擇擷取圖像文字（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [將圖像轉換為文字 – 從 URL 執行 OCR](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [如何使用 Aspose OCR 取得圖像辨識的 JSON 結果](/ocr/zh-hant/net/text-recognition/get-result-as-json/)
+- [使用 Aspose.OCR 以語言選擇擷取圖像文字（C#）](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [將圖像轉換為文字 – 從 URL 執行 OCR](/ocr/zh-hant/net/ocr-optimization/perform-ocr-on-image-from-url/)

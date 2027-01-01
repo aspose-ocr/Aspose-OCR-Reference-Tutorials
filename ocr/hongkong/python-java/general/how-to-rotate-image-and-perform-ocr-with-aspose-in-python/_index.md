@@ -68,7 +68,7 @@ rotated_image = source_image.rotate_flip(RotateFlipType.ROTATE_90_CLOCKWISE)
 > **邊緣情況：** 若不確定圖像需要 90°、180° 或 270° 旋轉，可檢查 `source_image.width` 與 `source_image.height`，或使用 `exif` 方向標籤。Aspose 的 `rotate_flip` 方法亦支援 `ROTATE_180` 與 `ROTATE_270_CLOCKWISE`。
 
 > **圖像預覽（可選）：**  
-> ![如何旋轉圖像示例](/assets/rotate-demo.png "如何旋轉圖像 – 旋轉前後比較")
+> 
 
 ---
 

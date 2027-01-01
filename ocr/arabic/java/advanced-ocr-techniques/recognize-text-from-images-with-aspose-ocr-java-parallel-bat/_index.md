@@ -313,6 +313,6 @@ public class ParallelBatchDemo {
 
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
-- [استخراج نص الصور – أساسيات OCR مع Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [كيفية OCR نص الصورة مع اللغة باستخدام Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [التعرف على نص الصورة باستخدام Aspose OCR – دليل OCR كامل لـ Java](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [استخراج نص الصور – أساسيات OCR مع Aspose.OCR for Java](/ocr/ar/java/ocr-basics/)
+- [كيفية OCR نص الصورة مع اللغة باستخدام Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-language-selection/)
+- [التعرف على نص الصورة باستخدام Aspose OCR – دليل OCR كامل لـ Java](/ocr/ar/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

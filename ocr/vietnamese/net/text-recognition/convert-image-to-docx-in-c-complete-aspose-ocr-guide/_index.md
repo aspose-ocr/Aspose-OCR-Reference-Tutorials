@@ -29,7 +29,7 @@ Cần **chuyển đổi hình ảnh sang DOCX** nhưng không biết bắt đầ
 
 > **Mẹo chuyên nghiệp:** Aspose OCR hoạt động với .NET 6, .NET Framework 4.8 và .NET Core, vì vậy bạn có thể đưa đoạn mã này vào hầu hết mọi dự án C#.
 
-![ví dụ chuyển đổi hình ảnh sang docx](image.png "ví dụ chuyển đổi hình ảnh sang docx")
+
 
 ## Những Điều Bạn Sẽ Đạt Được
 

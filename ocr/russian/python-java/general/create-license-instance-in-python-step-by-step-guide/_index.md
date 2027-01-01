@@ -228,6 +228,6 @@ Hello, Aspose OCR!
 
 ## Что стоит изучить дальше?
 
-- [Учебник Aspose OCR – Оптическое распознавание символов](/ocr/english/)
-- [Как установить лицензию и проверить лицензию Aspose.OCR в Java](/ocr/english/java/ocr-basics/set-license/)
-- [Как распознавать текст на изображении с языковой поддержкой с помощью Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Учебник Aspose OCR – Оптическое распознавание символов](/ocr/ru/)
+- [Как установить лицензию и проверить лицензию Aspose.OCR в Java](/ocr/ru/java/ocr-basics/set-license/)
+- [Как распознавать текст на изображении с языковой поддержкой с помощью Aspose.OCR](/ocr/ru/java/ocr-operations/perform-ocr-language-selection/)

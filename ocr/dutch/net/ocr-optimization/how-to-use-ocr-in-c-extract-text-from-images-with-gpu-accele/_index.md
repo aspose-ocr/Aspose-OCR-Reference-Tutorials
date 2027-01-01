@@ -45,7 +45,7 @@ We strooien ook de secundaire onderwerpen door die je misschien zoekt: **extract
 
 ---
 
-![Hoe OCR te gebruiken met GPU‑versnelling in C#](ocr-gpu.png "voorbeeld van OCR met GPU‑gebruik")
+
 
 *Afbeeldings‑alt‑tekst: illustratie van OCR met GPU‑versnelling*
 

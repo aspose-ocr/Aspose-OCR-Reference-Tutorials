@@ -225,10 +225,10 @@ This is a sample image for OCR testing.
 
 Μη διστάσετε να αφήσετε ένα σχόλιο αν αντιμετωπίσετε πρόβλημα ή ανακαλύψετε ένα έξυπνο κόλπο—καλή προγραμματιστική!
 
-![Παράδειγμα εκτέλεσης OCR](/images/ocr-example.png "Πώς να εκτελέσετε OCR σε C# – οπτική επισκόπηση")
+
 
 ## Σχετικά Μαθήματα
 
-- [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Μετατροπή Εικόνας σε Κείμενο – Εκτέλεση OCR σε Εικόνα από URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Πώς να κάνετε OCR σε Εικόνα – Εκτέλεση OCR σε Εικόνα στην Αναγνώριση Εικόνας OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/el/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Μετατροπή Εικόνας σε Κείμενο – Εκτέλεση OCR σε Εικόνα από URL](/ocr/el/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Πώς να κάνετε OCR σε Εικόνα – Εκτέλεση OCR σε Εικόνα στην Αναγνώριση Εικόνας OCR](/ocr/el/net/image-and-drawing-recognition/perform-ocr-on-image/)

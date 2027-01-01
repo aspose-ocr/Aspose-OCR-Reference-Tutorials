@@ -228,6 +228,6 @@ class PreprocessDemo
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API सुविधाओं में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [Aspose.OCR का उपयोग करके भाषा चयन के साथ C# में इमेज टेक्स्ट निकालें](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [.NET में OCR सटीकता बढ़ाने के लिए थ्रेड्स की संख्या सेट करें](/ocr/english/net/ocr-settings/set-threads-count/)
-- [OCR इमेज प्रीप्रोसेसिंग के लिए स्क्यू एंगल की गणना करें](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
+- [Aspose.OCR का उपयोग करके भाषा चयन के साथ C# में इमेज टेक्स्ट निकालें](/ocr/hi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [.NET में OCR सटीकता बढ़ाने के लिए थ्रेड्स की संख्या सेट करें](/ocr/hi/net/ocr-settings/set-threads-count/)
+- [OCR इमेज प्रीप्रोसेसिंग के लिए स्क्यू एंगल की गणना करें](/ocr/hi/net/skew-angle-calculation/calculate-skew-angle/)

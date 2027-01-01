@@ -274,5 +274,5 @@ Nyugodtan igazítsd a szkriptet a saját környezetedhez, kísérletezz további
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutató technikáira épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy további API funkciókat saját projektjeidben is könnyedén alkalmazhasd.
 
-- [list cached models – how to view cache folder and show cache directory](/ocr/english/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
-- [how to delete files in Python – clear model cache tutorial](/ocr/english/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)
+- [list cached models – how to view cache folder and show cache directory](/ocr/hu/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
+- [how to delete files in Python – clear model cache tutorial](/ocr/hu/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)

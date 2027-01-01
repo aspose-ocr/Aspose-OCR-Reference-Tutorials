@@ -243,4 +243,4 @@ Wenn Sie bereit für den nächsten Schritt sind, probieren Sie dieselbe Pipeline
 
 Haben Sie Fragen zu Randfällen, Performance‑Optimierung oder Lizenzierung? Hinterlassen Sie einen Kommentar oder kontaktieren Sie die Aspose‑Community – happy coding!  
 
-![Extract text from PNG example](extract-text-png.png "Extract text from PNG using Aspose OCR")
+

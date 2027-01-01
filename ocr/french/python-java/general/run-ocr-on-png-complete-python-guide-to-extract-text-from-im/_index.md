@@ -272,4 +272,4 @@ Ensuite, vous pourriez explorer :
 
 Essayez, ajustez les seuils de confiance, et voyez votre flux de traitement de documents devenir un jeu d’enfant. Vous avez d’autres questions ou un cas d’usage intéressant à partager ? Laissez un commentaire ci‑dessous—bon OCR !  
 
-![run OCR on PNG example](run-ocr-on-png.png "run OCR on PNG – visual example of OCR result")
+

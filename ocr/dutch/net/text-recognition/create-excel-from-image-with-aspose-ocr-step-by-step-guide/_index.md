@@ -230,6 +230,6 @@ Probeer het met een paar voorbeeld‑screenshots—bijvoorbeeld een kassabon of 
 
 Klaar voor de volgende uitdaging? Probeer deze workflow te koppelen aan een geautomatiseerde e‑mailbijlage‑processor, of experimenteer met Aspose PDF om tabellen direct uit PDF's te halen. De mogelijkheden zijn eindeloos.
 
-![Create Excel from Image example](image.png "Create Excel from image - Aspose OCR output")
+
 
 *Afbeeldingsbijschrift: Het gegenereerde Excel‑bestand weerspiegelt de oorspronkelijke tabel die in de PNG is vastgelegd.*

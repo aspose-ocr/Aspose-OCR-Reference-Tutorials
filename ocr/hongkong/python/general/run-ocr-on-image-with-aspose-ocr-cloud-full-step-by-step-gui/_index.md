@@ -156,7 +156,7 @@ This is a handwritten note. It contains mistakes, line breaks, and special chara
 
 ## 🎨 視覺概覽（在圖像上執行 OCR 工作流程）
 
-![在圖像上執行 OCR 工作流程](run_ocr_on_image_workflow.png "示意圖顯示從模型下載到清理輸出的在圖像上執行 OCR 流程")
+
 
 上圖概括了完整管線：**下載 Hugging Face 模型 → 設定 LLM → 初始化 AI → OCR 引擎 → AI 後處理器 → 清理 OCR 文字**。
 

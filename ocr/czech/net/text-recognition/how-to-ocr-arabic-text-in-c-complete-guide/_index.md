@@ -69,7 +69,7 @@ V tomto tutoriálu projdeme plně funkční příklad, který **rozpozná arabsk
 
 Žádné další OCR enginy ani externí nástroje nejsou potřeba; Aspose.OCR automaticky stáhne arabská jazyková data při prvním spuštění kódu.
 
-![Příklad OCR arabštiny](/images/how-to-ocr-arabic.png "příklad OCR arabštiny")
+
 
 *Popisek obrázku: příklad OCR arabštiny zobrazující výstup konzole s rozpoznaným arabským textem.*
 
@@ -243,6 +243,6 @@ Máte další otázky ohledně rozpoznávání textu z PNG souborů, práce s ji
 
 ## Související tutoriály
 
-- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [rozpoznat textový obrázek s Aspose OCR pro více jazyků](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Jak extrahovat text z obrázku přípravou obdélníků v OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/cs/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [rozpoznat textový obrázek s Aspose OCR pro více jazyků](/ocr/cs/net/ocr-settings/working-with-different-languages/)
+- [Jak extrahovat text z obrázku přípravou obdélníků v OCR](/ocr/cs/net/ocr-optimization/prepare-rectangles/)

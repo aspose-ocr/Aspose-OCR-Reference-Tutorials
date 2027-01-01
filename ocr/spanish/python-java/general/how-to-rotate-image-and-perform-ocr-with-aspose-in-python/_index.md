@@ -68,7 +68,7 @@ rotated_image = source_image.rotate_flip(RotateFlipType.ROTATE_90_CLOCKWISE)
 > **Caso límite:** Si no estás seguro de si la imagen necesita una rotación de 90°, 180° o 270°, puedes inspeccionar `source_image.width` vs `source_image.height` o usar etiquetas de orientación `exif`. El método `rotate_flip` de Aspose también soporta `ROTATE_180` y `ROTATE_270_CLOCKWISE`.
 
 > **Vista previa de la imagen (opcional):**  
-> ![ejemplo de cómo rotar imagen](/assets/rotate-demo.png "Cómo rotar imagen – antes y después de la rotación")
+> 
 
 ## Paso 3: Recortar la región de interés – Preprocess Image for OCR
 

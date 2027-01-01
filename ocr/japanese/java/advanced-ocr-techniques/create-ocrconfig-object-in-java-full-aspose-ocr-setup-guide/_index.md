@@ -208,12 +208,12 @@ Hello
 
 ---
 
-![JavaでOCRConfigオブジェクトを作成する方法を示すスクリーンショット](/images/create-ocrconfig-object-java.png "JavaのOCRConfigオブジェクト作成例")
+
 
 ## What Should You Learn Next?
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能をマスターしたり、代替実装アプローチを自プロジェクトで試したりするのに役立ちます。
 
-- [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [How to Set License and Verify Aspose.OCR License in Java](/ocr/ja/java/ocr-basics/set-license/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/ja/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/hongkong/java/ocr-operations/recognize-pdf/)

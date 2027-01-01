@@ -205,7 +205,7 @@ Aspose OCR puede trabajar sobre un mapa de bits extraído de un PDF. Convierte p
 
 ## Ayuda visual
 
-![ejemplo de uso de aspose OCR](/images/aspose-ocr-arabic.png "ejemplo de uso de aspose OCR – captura de pantalla del código C#")
+
 
 ## Preguntas frecuentes
 

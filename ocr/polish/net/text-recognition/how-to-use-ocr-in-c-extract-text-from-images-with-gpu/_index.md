@@ -158,7 +158,7 @@ ocrEngine.DetectOrientation = true;
 
 Poniżej znajduje się prosty diagram ilustrujący **jak używać OCR** z opcjonalnym przyspieszeniem GPU. Nie jest wymagany do działania kodu, ale pomaga zobaczyć ogólny obraz.
 
-![Diagram przedstawiający jak używać OCR z przetwarzaniem GPU](/images/ocr-gpu-flow.png)
+
 
 *Alt text:* *Diagram przedstawiający jak używać OCR z przetwarzaniem GPU, podkreślający przejście na CPU w razie potrzeby.*
 

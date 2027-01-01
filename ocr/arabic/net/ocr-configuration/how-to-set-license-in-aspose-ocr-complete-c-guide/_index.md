@@ -37,7 +37,7 @@ url: /ar/net/ocr-configuration/how-to-set-license-in-aspose-ocr-complete-c-guide
 
 لا توجد مكتبات طرف ثالث إضافية مطلوبة؛ كل شيء موجود داخل حزمة Aspose.
 
-![توضيح كيفية تعيين الترخيص](image.png "كيفية تعيين الترخيص")
+
 
 ## الخطوة 1: تثبيت حزمة Aspose.OCR NuGet
 

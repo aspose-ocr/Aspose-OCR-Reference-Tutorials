@@ -85,7 +85,7 @@ var ocrEngine = new OcrEngine
 
 > **Dica profissional:** Se você estiver lidando com fotos em baixa iluminação, adicione um `ContrastFilter` antes da binarização. Não é necessário para o nosso exemplo, mas costuma evitar algumas dores de cabeça.  
 
-![Diagrama do pipeline de OCR](ocr-pipeline.png "Diagrama do pipeline de OCR")  
+  
 
 > *Texto alternativo:* Diagrama do pipeline de OCR  
 

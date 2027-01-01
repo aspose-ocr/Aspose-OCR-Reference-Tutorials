@@ -227,6 +227,6 @@ Buon coding, e che i tuoi risultati OCR rimangano puliti e privi di filigrana!
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
-- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [How to Set License and Verify Aspose.OCR License in Java](/ocr/it/java/ocr-basics/set-license/)
+- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/it/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Beräkna snedvinkel med Aspose OCR Java – Fullständig guide](/ocr/swedish/java/)

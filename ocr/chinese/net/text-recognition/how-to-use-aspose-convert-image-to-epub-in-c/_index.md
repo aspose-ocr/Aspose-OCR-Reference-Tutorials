@@ -203,4 +203,4 @@ ePub created successfully at: C:\MyBooks\book.epub
 
 准备好迎接下一个挑战了吗？尝试加入 OCR 语言检测，或将此流程集成到 Web API，让用户上传图像并即时获取 ePub 文件。祝编码愉快，享受将尘封扫描页转化为时尚数字书籍的过程！
 
-![如何使用 aspose OCR 创建 ePub 文件](/images/aspose-ocr-epub.png)
+

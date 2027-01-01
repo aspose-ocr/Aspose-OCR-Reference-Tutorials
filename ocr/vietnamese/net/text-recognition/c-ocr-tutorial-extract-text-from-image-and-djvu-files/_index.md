@@ -241,4 +241,4 @@ Tiếp theo, bạn có thể khám phá **cách trích xuất văn bản** từ 
 
 Có câu hỏi nào thêm? Để lại bình luận, thử mã trên tài liệu của bạn, và chúc lập trình vui vẻ! 
 
-![c# OCR tutorial screenshot showing console output](/images/csharp-ocr-tutorial.png "c# OCR tutorial – console output example")
+

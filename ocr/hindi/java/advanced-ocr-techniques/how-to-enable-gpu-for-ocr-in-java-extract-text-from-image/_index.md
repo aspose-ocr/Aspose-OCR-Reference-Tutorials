@@ -259,7 +259,7 @@ A: इंजन बनाने के बाद `ocrEngine.getConfig().setRequi
 
 ---
 
-![Aspose OCR जावा कोड में GPU कैसे सक्षम करें – कैसे GPU सक्षम करें का चित्रण](gpu-ocr-diagram.png)
+
 
 [Aspose OCR जावा कोड में GPU कैसे सक्षम करें – कैसे GPU सक्षम करें का चित्रण](gpu-ocr-diagram.png)
 

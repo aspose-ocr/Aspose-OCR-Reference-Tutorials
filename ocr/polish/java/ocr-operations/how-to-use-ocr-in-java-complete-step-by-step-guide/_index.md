@@ -193,4 +193,4 @@ Gotowy na kolejny krok? Spróbuj zamienić prostokąt ROI, aby skupić się na i
 
 Masz więcej pytań dotyczących OCR, przetwarzania obrazu lub integracji z Javą? Napisz komentarz i powodzenia w kodowaniu! 
 
-![Przykład użycia OCR](/images/ocr-demo.png "how to use OCR – przykład w Javie pokazujący przetwarzanie wstępne i wynik")
+

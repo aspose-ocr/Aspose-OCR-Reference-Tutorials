@@ -248,7 +248,7 @@ Powinieneś zobaczyć wydrukowany rozpoznany ciąg oraz plik `sample_extracted.t
 
 ## Przegląd wizualny
 
-![Samouczek OCR w Pythonie – ładowanie obrazu do OCR i wyodrębnianie tekstu z PNG](/images/python-ocr-flow.png)
+
 
 *Alt text:* *Diagram samouczka OCR w Pythonie pokazujący przepływ od ładowania obrazu do OCR po wyodrębnianie tekstu PNG.*
 
@@ -266,5 +266,5 @@ Masz pytania lub trudny obraz, którego nie możesz rozgryźć? zostaw komentarz
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Wyodrębnianie tekstu z obrazu – optymalizacja OCR z Aspose.OCR dla .NET](/ocr/english/net/ocr-optimization/)
-- [Jak rozpoznawać tekst obrazu z językiem przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Wyodrębnianie tekstu z obrazu – optymalizacja OCR z Aspose.OCR dla .NET](/ocr/pl/net/ocr-optimization/)
+- [Jak rozpoznawać tekst obrazu z językiem przy użyciu Aspose.OCR](/ocr/pl/java/ocr-operations/perform-ocr-language-selection/)

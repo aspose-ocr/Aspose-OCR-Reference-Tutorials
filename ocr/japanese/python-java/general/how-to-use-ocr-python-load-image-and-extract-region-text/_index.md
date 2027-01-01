@@ -225,6 +225,6 @@ If you ran into any snags or have ideas for improvement, drop a comment below. H
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose OCR を使用した画像からテキスト抽出 – ステップバイステップガイド](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [OCR で矩形を準備して画像からテキスト抽出する方法](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [AspOCR の使用方法: .NET 用画像 OCR フィルタの前処理](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Aspose OCR を使用した画像からテキスト抽出 – ステップバイステップガイド](/ocr/ja/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [OCR で矩形を準備して画像からテキスト抽出する方法](/ocr/ja/net/ocr-optimization/prepare-rectangles/)
+- [AspOCR の使用方法: .NET 用画像 OCR フィルタの前処理](/ocr/ja/net/ocr-optimization/preprocessing-filters-for-image/)

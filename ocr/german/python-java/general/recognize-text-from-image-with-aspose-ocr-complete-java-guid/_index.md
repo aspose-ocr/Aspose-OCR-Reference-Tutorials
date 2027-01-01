@@ -223,6 +223,6 @@ Was kommt als Nächstes? Versuchen Sie, den extrahierten Text in eine Natural‑
 
 Viel Spaß beim Coden! Wenn Sie auf Probleme stoßen, hinterlassen Sie gern einen Kommentar unten – wir lösen das gemeinsam.
 
-![Screenshot des OCR‑Ergebnisses in der Konsole – Texterkennung aus Bild](/images/ocr_console_result.png "Beispiel für Texterkennung aus Bild")
+
 
 ---

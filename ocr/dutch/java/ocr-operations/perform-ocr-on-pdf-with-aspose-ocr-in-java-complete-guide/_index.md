@@ -66,7 +66,7 @@ Voordat we beginnen, zorg dat je het volgende hebt:
 
 Geen extra native binaries, geen obscure configuratiebestanden—alleen plain Java en één Maven‑coördinaat.
 
-![workflowdiagram voor OCR op pdf](images/ocr-workflow.png "workflow voor OCR op pdf")
+
 
 *(Afbeeldingsalttekst: workflowdiagram voor OCR op pdf)*
 
@@ -232,6 +232,6 @@ Happy coding, en moge je PDF's altijd doorzoekbaar zijn!
 
 ## Gerelateerde tutorials
 
-- [PDF-tekst herkennen – OCR-bewerkingen met Aspose.OCR voor Java](/ocr/english/java/ocr-operations/)
-- [OCR herkent PDF-documenten in Aspose.OCR voor Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [Hoe tekst uit een afbeelding van een URL te extraheren met Aspose.OCR voor Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [PDF-tekst herkennen – OCR-bewerkingen met Aspose.OCR voor Java](/ocr/nl/java/ocr-operations/)
+- [OCR herkent PDF-documenten in Aspose.OCR voor Java](/ocr/nl/java/ocr-operations/recognize-pdf/)
+- [Hoe tekst uit een afbeelding van een URL te extraheren met Aspose.OCR voor Java](/ocr/nl/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

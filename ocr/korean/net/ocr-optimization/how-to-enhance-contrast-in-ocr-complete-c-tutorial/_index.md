@@ -218,7 +218,7 @@ ocrEngine.LoadImage("temp.png");
 
 ## 시각적 요약
 
-![OCR 전처리에서 대비 향상 방법](/images/ocr-contrast-pipeline.png "대비를 향상하고, 노이즈를 제거하며, OCR을 위해 이미지를 준비하는 이미지 처리 파이프라인의 일러스트레이션")
+
 
 *이 다이어그램은 원시 입력 → Deskew → Denoise → Contrast Boost → Binarization → OCR 순서의 흐름을 보여줍니다.*
 

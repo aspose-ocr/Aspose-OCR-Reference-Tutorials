@@ -309,6 +309,6 @@ Lycka till med kodandet, och må din textutvinning vara snabb och prickfri!
 
 ## Vad bör du lära dig härnäst?
 
-- [Extrahera text från bilder – OCR-grunder med Aspose.OCR för Java](/ocr/english/java/ocr-basics/)
-- [Hur man OCR‑ar bildtext med språk med Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [känna igen text från bild med Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Extrahera text från bilder – OCR-grunder med Aspose.OCR för Java](/ocr/sv/java/ocr-basics/)
+- [Hur man OCR‑ar bildtext med språk med Aspose.OCR](/ocr/sv/java/ocr-operations/perform-ocr-language-selection/)
+- [känna igen text från bild med Aspose OCR – Full Java OCR Tutorial](/ocr/sv/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

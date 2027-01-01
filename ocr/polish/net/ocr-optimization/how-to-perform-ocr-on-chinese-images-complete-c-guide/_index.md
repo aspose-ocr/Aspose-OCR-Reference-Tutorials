@@ -86,7 +86,7 @@ var ocrEngine = new OcrEngine
 
 > **Pro tip:** Jeśli masz do czynienia ze zdjęciami w słabym oświetleniu, dodaj `ContrastFilter` przed binaryzacją. Nie jest to wymagane w naszym przykładzie, ale często oszczędza kilka problemów.
 
-![Jak wykonać diagram potoku OCR](ocr-pipeline.png "Jak wykonać diagram potoku OCR")  
+  
 
 > *Tekst alternatywny:* Jak wykonać diagram potoku OCR
 

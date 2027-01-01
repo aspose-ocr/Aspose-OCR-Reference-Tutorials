@@ -50,7 +50,7 @@ In deze gids lopen we de volledige pijplijn door: **afbeelding laden voor OCR**,
 
 Als je deze al hebt, pak dan een kop koffie en laten we beginnen.
 
-![Workflowdiagram dat laat zien hoe OCR op afbeelding uit te voeren, tekst te extraheren en een EPUB‑bestand te genereren](perform-ocr-on-image-workflow.png "workflow OCR op afbeelding")
+
 
 ## Stap 1: Afbeelding laden voor OCR
 

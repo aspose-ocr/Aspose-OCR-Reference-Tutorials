@@ -242,6 +242,6 @@ John Doe
 
 ## บทเรียนที่เกี่ยวข้อง
 
-- [สกัดข้อความจากรูปภาพ – พื้นฐาน OCR ด้วย Aspose.OCR สำหรับ Java](/ocr/english/java/ocr-basics/)
-- [สกัดข้อความจากภาพ Java ด้วย Aspose.OCR โหมดตรวจจับพื้นที่](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [วิธี OCR ข้อความภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [สกัดข้อความจากรูปภาพ – พื้นฐาน OCR ด้วย Aspose.OCR สำหรับ Java](/ocr/th/java/ocr-basics/)
+- [สกัดข้อความจากภาพ Java ด้วย Aspose.OCR โหมดตรวจจับพื้นที่](/ocr/th/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [วิธี OCR ข้อความภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/th/java/ocr-operations/perform-ocr-language-selection/)

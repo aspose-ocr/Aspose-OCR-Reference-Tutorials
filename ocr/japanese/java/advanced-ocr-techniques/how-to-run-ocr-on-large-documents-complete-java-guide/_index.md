@@ -148,7 +148,7 @@ Page 2: Additional text recognized on the second page.
 
 コンソール出力は、**how to run OCR** を大規模スキャン文書でエンドツーエンドに実行できることを示しています。  
 
-![スキャンした TIFF 画像で OCR を実行する方法](/images/ocr-java-example.png "スキャンした TIFF 画像で OCR を実行する方法のイラスト")  
+  
 [スキャンした TIFF 画像で OCR を実行する方法](/images/ocr-java-example.png "スキャンした TIFF 画像で OCR を実行する方法のイラスト")  
 
 *画像の alt テキストには主要キーワードが含まれており、検索エンジンと AI アシスタントの両方が視覚的コンテキストを理解しやすくなります。*  

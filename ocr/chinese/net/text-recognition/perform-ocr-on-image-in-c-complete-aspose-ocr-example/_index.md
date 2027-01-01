@@ -48,7 +48,7 @@ url: /zh/net/text-recognition/perform-ocr-on-image-in-c-complete-aspose-ocr-exam
 
 在本教程中，我们将一步步演示一个端到端的**aspose ocr example**，它加载图像、提取字符、将结果格式化为美化的 JSON，最后**save json file c#** 到磁盘。完成后，你将拥有一个可直接放入任何 .NET 项目的自包含程序。
 
-![对图像执行 OCR 示例](perform-ocr-on-image.png "显示 OCR 结果的截图 – perform ocr on image")
+
 
 ## 你将实现的目标
 
@@ -269,6 +269,6 @@ JSON saved to C:\Projects\OcrDemo\result.json
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在项目中进一步使用 API 功能并探索替代实现方式，每篇都提供完整的可运行代码示例和逐步解释。
 
-- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/zh/net/text-recognition/get-result-as-json/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/zh/net/image-and-drawing-recognition/recognize-image-from-stream/)

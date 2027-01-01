@@ -82,7 +82,7 @@ Aspose OCR prend en charge **plus de 70 langues**, dont le tamoul, et peut gé
 
 Si l’un de ces éléments vous est inconnu, les sections ci‑dessus incluent de courtes explications pour vous mettre rapidement à niveau.
 
-![image to text tutorial example](image-to-text.png)
+
 
 *Texte alternatif : “tutoriel image à texte montrant le code Aspose OCR Java”*
 

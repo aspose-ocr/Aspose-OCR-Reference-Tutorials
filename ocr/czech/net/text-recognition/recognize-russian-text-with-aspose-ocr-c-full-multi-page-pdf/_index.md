@@ -193,7 +193,7 @@ Nahraďte volání `Console.WriteLine` příkazem `File.AppendAllText("output.tx
 
 ## Ilustrační obrázek
 
-![příklad rozpoznání ruského textu](/images/recognize-russian-text.png "Snímek obrazovky ukazující výstup OCR pro ruský text")
+
 
 *Obrázek výše demonstruje výstup v konzoli, když je provedeno **rozpoznání ruského textu** na PDF s více jazyky.*
 

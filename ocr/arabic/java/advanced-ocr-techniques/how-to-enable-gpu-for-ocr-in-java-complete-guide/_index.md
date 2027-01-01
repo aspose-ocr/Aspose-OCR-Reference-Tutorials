@@ -67,7 +67,7 @@ url: /ar/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-complete
 
 هذا كل شيء. لا خدمات خارجية، لا رصيد سحابي، فقط جهازك ومجموعة برامج التشغيل المناسبة.
 
-![مخطط سير عمل GPU OCR – كيفية تمكين معالجة GPU](gpu-ocr-workflow.png)
+
 
 [مخطط سير عمل GPU OCR – كيفية تمكين معالجة GPU](gpu-ocr-workflow.png)
 

@@ -225,4 +225,4 @@ Happy coding, and may your logs always be as clear as your OCR results!
 
 ---
 
-![วิธีบันทึก ai screenshot](image.png "ตัวอย่างวิธีบันทึก ai")
+

@@ -241,7 +241,7 @@ Als de output er onduidelijk uitziet, controleer dan of de bronafbeelding niet m
 
 ## Afbeeldingsvoorbeeld (visuele hulp)
 
-![voorbeeld hoe afbeelding rechtzetten](/images/deskew-example.png)
+
 
 *De afbeelding toont een voor/na van een 12° gedraaide, ruisige scan die is rechtgezet en opgeschoond.*
 

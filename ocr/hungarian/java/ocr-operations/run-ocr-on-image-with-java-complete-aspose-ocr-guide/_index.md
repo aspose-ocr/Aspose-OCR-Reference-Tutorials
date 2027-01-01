@@ -186,7 +186,7 @@ Igen. A `RecognitionResult` tartalmazza a `getConfidence()`‑t, amely 0 és 1 k
 
 ## Vizualizált áttekintés
 
-![Run OCR on image example diagram](ocr_flow.png "Run OCR on image example diagram")
+
 
 A fenti diagram szemlélteti a folyamatot: **OCR futtatása képen → nyelvi konfiguráció → automatikus nyelvfelismerés OCR (optional) → szöveg kinyerése PNG**.
 

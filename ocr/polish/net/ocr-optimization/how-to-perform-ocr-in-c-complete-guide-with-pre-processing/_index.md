@@ -29,7 +29,7 @@ Zastanawiałeś się kiedyś **jak wykonać OCR** na rozmytym, przechylonym skan
 
 Dobre wieści? Dodając kilka inteligentnych kroków wstępnego przetwarzania — **preprocess image for OCR**, **remove noise from image**, **auto deskew image** i **boost image contrast** — możesz zamienić bałagan w czytelny tekst w kilka sekund. Poniżej znajdziesz gotowy do uruchomienia przykład w C#, który robi dokładnie to, plus wyjaśnienie każdego filtra.
 
-![how to perform OCR example](ocr-example.png "how to perform OCR example")
+
 
 ## Co się nauczysz
 

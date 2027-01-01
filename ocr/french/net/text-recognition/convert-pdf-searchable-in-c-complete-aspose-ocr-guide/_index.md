@@ -49,7 +49,7 @@ Avant de commencer, assurez‑vous de disposer de ce qui suit :
 
 Si l’un de ces éléments manque, procurez‑vous-le maintenant — sinon le code ne compilera pas.
 
-![exemple de conversion pdf interrogeable](convert-pdf-searchable.png){: .center alt="exemple de conversion pdf interrogeable"}
+
 
 ## Étape 1 : Initialiser le moteur OCR (le cœur de **convert pdf searchable**)
 

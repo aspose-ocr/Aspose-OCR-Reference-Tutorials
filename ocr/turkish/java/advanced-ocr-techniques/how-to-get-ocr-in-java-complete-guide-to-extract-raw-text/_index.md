@@ -62,7 +62,7 @@ Java için Aspose.OCR kullanacağız, ancak kavramlar spell‑corrector geçişi
 
 Ön koşullar minimaldir: Java 8+ yüklü, Maven uyumlu bir IDE (IntelliJ, Eclipse veya VS Code) ve el yazısı karakterler içeren örnek bir görüntü. Bunlardan herhangi biri eksikse, sadece Oracle'dan JDK'yı ve telefonunuzdan görüntüyü alın—hiç sorun yok.
 
-![OCR iş akışını gösteren diyagram, bir görüntüden OCR ham metin nasıl alınır](/images/ocr-workflow.png){: .center alt="OCR ham metin iş akışı"}
+
 
 ---
 
@@ -273,6 +273,6 @@ Bunları deneyin ve sorularınızı yorumlarda paylaşmaktan çekinmeyin. İyi k
 
 ## İlgili Öğreticiler
 
-- [Aspose.OCR Kullanarak Dil ile Görüntü Metnini OCR Yapma](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Aspose.OCR Detect Areas Modu ile Java'da Görüntüden Metin Çıkarma](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Aspose OCR ile Metin Görüntüsü Tanıma – Tam Java OCR Öğreticisi](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Aspose.OCR Kullanarak Dil ile Görüntü Metnini OCR Yapma](/ocr/tr/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose.OCR Detect Areas Modu ile Java'da Görüntüden Metin Çıkarma](/ocr/tr/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Aspose OCR ile Metin Görüntüsü Tanıma – Tam Java OCR Öğreticisi](/ocr/tr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

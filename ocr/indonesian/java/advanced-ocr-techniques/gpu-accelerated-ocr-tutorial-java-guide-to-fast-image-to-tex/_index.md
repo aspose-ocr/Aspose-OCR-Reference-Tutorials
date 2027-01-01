@@ -70,7 +70,7 @@ Dalam panduan ini kami akan langsung ke inti: Anda akan belajar cara **recognize
 
 **Prasyarat** – JDK terbaru (8+), Maven atau Gradle untuk manajemen dependensi, dan mesin yang mendukung GPU dengan driver yang sesuai terpasang. Tidak diperlukan perpustakaan lain; Aspose.OCR sudah menyertakan semua yang Anda butuhkan.
 
-![Diagram alur tutorial ocr dipercepat gpu](image.png "gpu accelerated ocr tutorial workflow")
+
 
 ---
 
@@ -248,6 +248,6 @@ Jika Anda menemui kendala, tinggalkan komentar di bawah atau periksa dokumentasi
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [mengakui teks gambar dengan Aspose OCR – Tutorial Java OCR Lengkap](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Mengonversi Gambar ke Teks di Java menggunakan Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [mengakui teks gambar dengan Aspose OCR – Tutorial Java OCR Lengkap](/ocr/id/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Mengonversi Gambar ke Teks di Java menggunakan Aspose.OCR BufferedImage](/ocr/id/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/id/java/ocr-operations/perform-ocr-language-selection/)

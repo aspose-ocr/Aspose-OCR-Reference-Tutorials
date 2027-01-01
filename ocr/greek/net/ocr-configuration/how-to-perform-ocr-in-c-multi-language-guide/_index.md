@@ -229,4 +229,4 @@ Hindi: नमस्ते दुनिया! यह एक परीक्ष�
 
 Καλό κώδικα, και οι περιπέτειές σας στην εξαγωγή κειμένου να είναι χωρίς σφάλματα! 
 
-![how to perform OCR example](/images/ocr-demo.png "how to perform OCR example")
+

@@ -71,7 +71,7 @@ V tomto tutoriálu projdeme plně funkční příklad v C#, který **recognize p
 
 Pokud je máte, pojďme na to.
 
-![pracovní postup OCR chráněného PDF](ocr-protected-pdf.png "pracovní postup OCR chráněného PDF")
+
 
 ## OCR chráněné PDF: Nastavení prostředí
 
@@ -277,6 +277,6 @@ Máte otázky nebo jste narazili na podivné PDF? Zanechte komentář níže a �
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak provést OCR PDF v .NET s Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Převod obrázků na PDF C# – Uložit více‑stránkový výsledek OCR](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
+- [Jak provést OCR PDF v .NET s Aspose.OCR](/ocr/cs/net/text-recognition/recognize-pdf/)
+- [Převod obrázků na PDF C# – Uložit více‑stránkový výsledek OCR](/ocr/cs/net/ocr-optimization/save-multipage-result-as-document/)
 - [Jak v .NET použít Aspose.OCR pro PDF OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)

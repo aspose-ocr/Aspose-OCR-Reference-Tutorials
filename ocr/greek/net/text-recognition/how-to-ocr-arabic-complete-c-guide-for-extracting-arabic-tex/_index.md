@@ -206,7 +206,7 @@ namespace ArabicOcrSample
 
 ---
 
-![Screenshot showing how to OCR Arabic output in console](/images/ocr-arabic-output.png "how to OCR Arabic example")
+
 
 *Image alt text: παράδειγμα εξόδου OCR αραβικού στην κονσόλα*
 

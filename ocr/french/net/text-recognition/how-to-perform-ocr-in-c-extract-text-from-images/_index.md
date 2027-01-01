@@ -236,6 +236,6 @@ Vous savez maintenant **how to perform OCR** en C# avec Aspose.OCR, de l'install
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment utiliser l'OCR en C# – Extraire du texte à partir de fichiers image](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-files/)
-- [Convertir une image en texte en C# avec Aspose OCR – Guide étape par étape](/ocr/english/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
-- [Comment effectuer l'OCR en C# – Extraire du texte et écrire du JSON](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-and-write-json/)
+- [Comment utiliser l'OCR en C# – Extraire du texte à partir de fichiers image](/ocr/fr/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-files/)
+- [Convertir une image en texte en C# avec Aspose OCR – Guide étape par étape](/ocr/fr/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
+- [Comment effectuer l'OCR en C# – Extraire du texte et écrire du JSON](/ocr/fr/net/text-recognition/how-to-perform-ocr-in-c-extract-text-and-write-json/)

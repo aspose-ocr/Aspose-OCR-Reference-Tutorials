@@ -233,4 +233,4 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử nối đầu ra OCR này v�
 
 Chúc lập trình vui vẻ, và hy vọng ảnh của bạn luôn rõ nét! 
 
-![How to use Aspose OCR example](/images/aspose-ocr-demo.png "how to use aspose OCR screenshot showing console output")
+

@@ -67,7 +67,7 @@ var image = Image.Load(imagePath);
 
 Om filen inte ligger i samma mapp som ditt körbara program, justera sökvägen därefter. Anropet `Image.Load` gör **konverterar bildtext** till en intern representation som OCR‑motorn kan förstå.
 
-![exempel på hur man använder aspose OCR](/images/aspose-ocr-korean.png "hur man använder aspose OCR för att känna igen koreansk text")
+
 
 *Bildens alt‑text: “exempel på hur man använder aspose OCR som visar en koreansk gatubild.”*
 

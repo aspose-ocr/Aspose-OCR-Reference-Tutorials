@@ -213,7 +213,7 @@ Itu seluruh program—tanpa layanan eksternal, tanpa file konfigurasi tersembuny
 
 ## Ikhtisar Visual
 
-![cara mengaktifkan gpu untuk OCR](gpu-ocr-diagram.png "Diagram yang menunjukkan alur dari pemuatan gambar ke OCR yang dipercepat GPU")
+
 
 [cara mengaktifkan gpu untuk OCR](gpu-ocr-diagram.png "Diagram yang menunjukkan alur dari pemuatan gambar ke OCR yang dipercepat GPU")
 

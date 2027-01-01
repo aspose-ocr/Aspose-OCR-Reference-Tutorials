@@ -182,7 +182,7 @@ Om du bearbetade en flersidig bok kommer konsolen att visa varje sidas rensade t
 
 Nedan är en snabb visuell översikt av arbetsflödet. Alt‑texten är avsiktligt SEO‑vänlig.
 
-![arbetsflödesdiagram för hur man OCR:ar PDF som visar motorinitiering, språkval, renderingsalternativ, igenkänning och textutdrag](/images/ocr-workflow.png)
+
 
 *Diagrammet krävs inte för att koden ska köras, men det hjälper visuella inlärare att se var varje steg passar in.*
 
@@ -204,6 +204,6 @@ Lycka till med kodandet, och må dina skannade dokument äntligen bli sökbara!
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Känn igen PDF‑text – OCR‑operationer med Aspose.OCR för Java](/ocr/english/java/ocr-operations/)
-- [Hur man OCR:ar bildtext med språk med Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Hur man OCR:ar PDF i .NET med Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [Känn igen PDF‑text – OCR‑operationer med Aspose.OCR för Java](/ocr/sv/java/ocr-operations/)
+- [Hur man OCR:ar bildtext med språk med Aspose.OCR](/ocr/sv/java/ocr-operations/perform-ocr-language-selection/)
+- [Hur man OCR:ar PDF i .NET med Aspose.OCR](/ocr/sv/net/text-recognition/recognize-pdf/)

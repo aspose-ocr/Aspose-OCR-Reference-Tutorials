@@ -243,6 +243,6 @@ Bu rehberi faydalı bulduysanız, Aspose.OCR GitHub deposunu yıldızlayın, mak
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Görüntü Tanıma’da JSON Sonucu İçin Aspose OCR Nasıl Kullanılır](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Aspose.OCR for .NET Kullanarak Görüntüden Metin Nasıl Çıkarılır](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Görüntüyü Metne Dönüştür – URL’den Görüntü Üzerinde OCR Yap](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Görüntü Tanıma’da JSON Sonucu İçin Aspose OCR Nasıl Kullanılır](/ocr/tr/net/text-recognition/get-result-as-json/)
+- [Aspose.OCR for .NET Kullanarak Görüntüden Metin Nasıl Çıkarılır](/ocr/tr/net/text-recognition/get-recognition-result/)
+- [Görüntüyü Metne Dönüştür – URL’den Görüntü Üzerinde OCR Yap](/ocr/tr/net/ocr-optimization/perform-ocr-on-image-from-url/)

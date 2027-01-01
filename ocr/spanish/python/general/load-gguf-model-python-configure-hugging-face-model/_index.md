@@ -209,6 +209,6 @@ Si ves algo similar, felicidades: has **cargado modelo gguf python** y verificad
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo establecer la licencia y verificar la licencia de Aspose.OCR en Java](/ocr/english/java/ocr-basics/set-license/)
-- [Cómo hacer OCR de texto en imágenes con idioma usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Cómo extraer texto de imágenes desde un stream usando Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Cómo establecer la licencia y verificar la licencia de Aspose.OCR en Java](/ocr/es/java/ocr-basics/set-license/)
+- [Cómo hacer OCR de texto en imágenes con idioma usando Aspose.OCR](/ocr/es/java/ocr-operations/perform-ocr-language-selection/)
+- [Cómo extraer texto de imágenes desde un stream usando Aspose OCR](/ocr/es/net/image-and-drawing-recognition/recognize-image-from-stream/)

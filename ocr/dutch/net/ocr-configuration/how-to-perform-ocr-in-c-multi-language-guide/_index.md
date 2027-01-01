@@ -228,4 +228,4 @@ Probeer de code, vervang de voorbeeld‑afbeeldingen door je eigen bestanden, en
 
 Happy coding, en moge je tekst‑extractie‑avonturen foutloos verlopen! 
 
-![voorbeeld van hoe OCR uit te voeren](/images/ocr-demo.png "voorbeeld van hoe OCR uit te voeren")
+

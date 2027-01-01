@@ -168,12 +168,12 @@ System.out.println(testEngine.recognize());
 
 使用自己的表單試跑一次，調整座標，很快就能像專業人士般自動化掃描文件的資料輸入。若有任何問題或遇到頑固的表單無法配合，歡迎在下方留言——祝編程愉快！
 
-![Java OCR ROI example – recognize text in ROI](/images/ocr-roi-example.png){alt="使用 Aspose OCR Java 在 ROI 中辨識文字"}
+
 
 ---
 
 ## 接下來該學什麼？
 
-- [如何辨識頁面矩形以進行 Aspose.OCR OCR 文字辨識](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-- [使用 Aspose.OCR 偵測區域模式從 Java 影像提取文字](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [將影像轉換為文字 – 從影像辨識文字並取得文字區域矩形](/ocr/english/java/ocr-basics/get-rectangles-with-text-areas/)
+- [如何辨識頁面矩形以進行 Aspose.OCR OCR 文字辨識](/ocr/zh-hant/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [使用 Aspose.OCR 偵測區域模式從 Java 影像提取文字](/ocr/zh-hant/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [將影像轉換為文字 – 從影像辨識文字並取得文字區域矩形](/ocr/zh-hant/java/ocr-basics/get-rectangles-with-text-areas/)

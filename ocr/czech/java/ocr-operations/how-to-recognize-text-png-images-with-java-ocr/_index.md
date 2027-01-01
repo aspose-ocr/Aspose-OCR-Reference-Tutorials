@@ -130,7 +130,7 @@ Hello World
 
 Program dělá přesně to, co popisoval původní čtyřkrokový úryvek, ale přidává zpracování chyb, flexibilitu příkazové řádky a jasné komentáře, které vysvětlují každou fázi **convert image to text** pipeline.
 
-![OCR pipeline rozpoznávající textové PNG](/images/ocr-pipeline.png "OCR pipeline, která rozpoznává textové PNG soubory")
+
 
 *Alt text:* *Diagram Java OCR pipeline, která rozpoznává textové PNG soubory.*
 
@@ -203,6 +203,6 @@ V tomto průvodci jste se naučili, jak **recognize text PNG** obrázky pomocí 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Naučte se rozpoznávat text z PNG obrázků pomocí Aspose OCR v Javě – Efektivní extrakce textu](/ocr/english/java/ocr-operations/how-to-recognize-text-from-png-images-using-aspose-ocr-in-ja/)
-- [Dávkové OCR obrázků v Javě – Rychlá extrakce textu z PNG souborů](/ocr/english/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-- [Extrahovat text z obrázku – převést PNG na text v Javě](/ocr/english/java/ocr-basics/extract-text-from-image-convert-png-to-text-in-java/)
+- [Naučte se rozpoznávat text z PNG obrázků pomocí Aspose OCR v Javě – Efektivní extrakce textu](/ocr/cs/java/ocr-operations/how-to-recognize-text-from-png-images-using-aspose-ocr-in-ja/)
+- [Dávkové OCR obrázků v Javě – Rychlá extrakce textu z PNG souborů](/ocr/cs/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
+- [Extrahovat text z obrázku – převést PNG na text v Javě](/ocr/cs/java/ocr-basics/extract-text-from-image-convert-png-to-text-in-java/)

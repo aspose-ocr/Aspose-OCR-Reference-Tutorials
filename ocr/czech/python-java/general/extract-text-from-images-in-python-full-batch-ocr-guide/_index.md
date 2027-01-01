@@ -256,5 +256,5 @@ Jste připraveni na další výzvu? Zkuste přidat krok konverze PDF na obrázek
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Extrahovat text z obrázků – základy OCR s Aspose.OCR pro Java](/ocr/english/java/ocr-basics/)
-- [Jak extrahovat text z obrázku z URL pomocí Aspose.OCR pro Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Extrahovat text z obrázků – základy OCR s Aspose.OCR pro Java](/ocr/cs/java/ocr-basics/)
+- [Jak extrahovat text z obrázku z URL pomocí Aspose.OCR pro Java](/ocr/cs/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

@@ -283,6 +283,6 @@ Daha ileri adımlarla ilgileniyorsanız, aşağıdaki iyileştirmeleri değerlen
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayalı yakın konuları kapsar. Her kaynak, adım‑adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece ek API özelliklerini ustalaşabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Aspose.OCR Kullanarak Görüntü Metnini Dil Seçimiyle OCR Yapma](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Aspose.OCR ile Java’da Gelişmiş OCR Teknikleri](/ocr/english/java/advanced-ocr-techniques/)
+- [Aspose.OCR Kullanarak Görüntü Metnini Dil Seçimiyle OCR Yapma](/ocr/tr/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose.OCR ile Java’da Gelişmiş OCR Teknikleri](/ocr/tr/java/advanced-ocr-techniques/)
 - [OCR Doğruluğunu Artır – Alanları Algıla Modu](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)

@@ -200,4 +200,4 @@ Klaar voor de volgende stap? Probeer een PDF‑pagina om te zetten naar een afbe
 
 Als je vragen hebt over prestaties, taalondersteuning of foutafhandeling, laat dan gerust een reactie achter. Veel plezier met coderen, en geniet van het omzetten van die afbeeldingen naar platte tekst!  
 
-![diagram hoe OCR te gebruiken](ocr-process.png "Diagram dat de OCR‑workflow toont van het laden van een afbeelding tot het extraheren van tekst")
+

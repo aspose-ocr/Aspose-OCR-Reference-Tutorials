@@ -228,12 +228,12 @@ public class TableOcrDemo {
 
 祝编码愉快，欢迎在下方评论区留下你的问题或成功案例！
 
-![OCR 表格示例](ocr-table-diagram.png "OCR 表格示例")
+
 
 ## 接下来你应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，构建在本教程展示的技巧之上。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何在 Aspose.OCR 中识别页面矩形用于 OCR 文本识别](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-- [使用 Aspose.OCR 检测区域模式从图像中提取文本（Java）](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [使用 Aspose OCR 识别文本图像 – 完整 Java OCR 教程](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [如何在 Aspose.OCR 中识别页面矩形用于 OCR 文本识别](/ocr/zh/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [使用 Aspose.OCR 检测区域模式从图像中提取文本（Java）](/ocr/zh/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [使用 Aspose OCR 识别文本图像 – 完整 Java OCR 教程](/ocr/zh/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

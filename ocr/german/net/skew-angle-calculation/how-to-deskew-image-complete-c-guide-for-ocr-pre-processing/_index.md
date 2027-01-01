@@ -127,7 +127,7 @@ Zum Schluss geben Sie den extrahierten Text in der Konsole aus – oder schreibe
 
 Das vollständige Programm ist jetzt ausführbar. Bauen und starten Sie es, und Sie sollten sauberen, lesbaren Text sehen, obwohl das Ausgangsbild schief und verrauscht war.
 
-![Beispiel für Bild entzerren](/images/deskew-demo.png "Demo, wie man ein Bild mit Aspose OCR entwirrt")
+
 
 *Der obige Screenshot zeigt Vorher‑ und Nachher des entzerrten Bildes und veranschaulicht die Wirkung der Vorverarbeitungspipeline.*
 

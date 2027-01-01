@@ -191,12 +191,12 @@ System.out.println(testEngine.recognize());
 
 جرّبه مع نماذجك الخاصة، عدّل الإحداثيات، وسرعان ما ستقوم بأتمتة إدخال البيانات من المستندات الممسوحة كالمحترفين. هل لديك أسئلة أو نموذج صعب لا يتعاون؟ اترك تعليقًا أدناه—برمجة سعيدة!
 
-![مثال Java OCR ROI – التعرف على النص في ROI](/images/ocr-roi-example.png){alt="التعرف على النص في ROI باستخدام Aspose OCR Java"}
+
 
 ---
 
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
-- [كيفية التعرف على مستطيلات الصفحات لتعرف النص باستخدام OCR في Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-- [استخراج النص من صورة Java باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [تحويل الصورة إلى نص – التعرف على النص من الصورة واسترجاع مستطيلات مناطق النص](/ocr/english/java/ocr-basics/get-rectangles-with-text-areas/)
+- [كيفية التعرف على مستطيلات الصفحات لتعرف النص باستخدام OCR في Aspose.OCR](/ocr/ar/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [استخراج النص من صورة Java باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [تحويل الصورة إلى نص – التعرف على النص من الصورة واسترجاع مستطيلات مناطق النص](/ocr/ar/java/ocr-basics/get-rectangles-with-text-areas/)

@@ -154,7 +154,7 @@ Als de afbeelding geen herkenbare tekens bevat, zal de string leeg zijn—er geb
 
 Hieronder staat een placeholder‑screenshot die de JSON‑respons toont die je ontvangt na een succesvolle OCR‑aanvraag.
 
-![Hoe OCR uit te voeren resultaat – screenshot van JSON‑respons met geëxtraheerde tekst](/images/ocr-result.png)
+
 
 *Alt‑tekst:* **OCR‑resultaat screenshot die geëxtraheerde tekst uit afbeelding toont**
 
@@ -231,6 +231,6 @@ Veel programmeerplezier, en moge je tekst altijd leesbaar zijn!
 
 ## Gerelateerde tutorials
 
-- [Hoe een afbeelding OCR‑en – OCR uitvoeren op afbeelding in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [Hoe Aspose te gebruiken om afbeelding van stream te herkennen in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Hoe drempelwaarde in te stellen in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Hoe een afbeelding OCR‑en – OCR uitvoeren op afbeelding in OCR Image Recognition](/ocr/nl/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Hoe Aspose te gebruiken om afbeelding van stream te herkennen in OCR Image Recognition](/ocr/nl/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Hoe drempelwaarde in te stellen in OCR Image Recognition](/ocr/nl/net/ocr-settings/set-threshold-value/)

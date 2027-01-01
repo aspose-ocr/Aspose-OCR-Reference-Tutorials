@@ -250,6 +250,6 @@ Heb je vragen over het aanpassen van herkenningsinstellingen of het integreren v
 
 ## Gerelateerde tutorials
 
-- [Hoe een tabel uit een afbeelding te extraheren met Aspose.OCR voor .NET](/ocr/english/net/text-recognition/recognize-table/)
-- [Hoe Aspose OCR te gebruiken voor JSON‑resultaat bij afbeeldingherkenning](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Afbeeldingstekst extraheren C# met taalkeuze met Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Hoe een tabel uit een afbeelding te extraheren met Aspose.OCR voor .NET](/ocr/nl/net/text-recognition/recognize-table/)
+- [Hoe Aspose OCR te gebruiken voor JSON‑resultaat bij afbeeldingherkenning](/ocr/nl/net/text-recognition/get-result-as-json/)
+- [Afbeeldingstekst extraheren C# met taalkeuze met Aspose.OCR](/ocr/nl/net/ocr-configuration/ocr-operation-with-language-selection/)

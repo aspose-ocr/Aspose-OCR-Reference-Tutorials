@@ -163,7 +163,7 @@ namespace SearchablePdfDemo
 
 保存、ビルド、実行（`dotnet run`）してください。設定が正しく行われていれば ✅ メッセージが表示され、`YOUR_DIRECTORY` に新しい検索可能な PDF が作成されます。
 
-![検索可能な PDF の作成例](/images/searchable-pdf.png "Aspose OCR を使用して画像から検索可能な PDF を作成する")
+
 
 ## よくある質問
 

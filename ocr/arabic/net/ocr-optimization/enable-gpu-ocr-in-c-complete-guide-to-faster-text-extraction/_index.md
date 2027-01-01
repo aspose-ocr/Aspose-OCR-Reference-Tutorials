@@ -277,12 +277,12 @@ Total: $1,250.00
 
 لا تتردد في التجربة، وكسر الأشياء، ثم العودة إلى هذا الدليل لتذكير سريع. برمجة سعيدة، ولتكن عمليات OCR لديك أسرع دائمًا!
 
-![مخطط تدفق تمكين GPU OCR](workflow.png "مخطط يوضح عملية تمكين GPU OCR من تحميل الصورة إلى استخراج النص")
+
 
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [استخراج النص من صورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/english/net/ocr-optimization/)
-- [استخراج نص الصورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [استخراج النص من صورة باستخدام Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
+- [استخراج النص من صورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/ar/net/ocr-optimization/)
+- [استخراج نص الصورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/ar/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [استخراج النص من صورة باستخدام Aspose.OCR .NET](/ocr/ar/net/image-and-drawing-recognition/)

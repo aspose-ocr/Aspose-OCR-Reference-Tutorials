@@ -244,6 +244,6 @@ Silakan sesuaikan kode dengan SDK spesifik Anda atau kembangkan dengan logging, 
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [daftar model pembelajaran mesin dengan Python – Panduan Cepat](/ocr/english/python/general/list-machine-learning-models-with-python-quick-guide/)
+- [daftar model pembelajaran mesin dengan Python – Panduan Cepat](/ocr/id/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [daftar model pembelajaran mesin dengan Python – Panduan Cepat](/ocr/hungarian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [daftar model pembelajaran mesin dengan Python – Panduan Cepat](/ocr/spanish/python/general/list-machine-learning-models-with-python-quick-guide/)

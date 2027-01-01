@@ -197,4 +197,4 @@ ocrEngine.Image = ImageHelper.Resize(
 
 ---
 
-![كيفية تمكين وحدة معالجة الرسومات](gpu-ocr-diagram.png "كيفية تمكين وحدة معالجة الرسومات")
+

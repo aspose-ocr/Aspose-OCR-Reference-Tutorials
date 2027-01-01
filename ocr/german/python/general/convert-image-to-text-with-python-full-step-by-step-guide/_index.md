@@ -80,7 +80,7 @@ print(ocr_result.text[:200])  # Show first 200 characters for sanity check
 
 Die Eigenschaft `ocr_result.text` enthält die rohe Zeichenkette, die aus dem Bild extrahiert wurde. In diesem Stadium werden Sie wahrscheinlich lose Satzzeichen, Zeilenumbruch‑Eigenheiten oder sogar ein paar Rechtschreibfehler bemerken – genau das Problem, das wir lösen wollen.
 
-![Bild zu Text Arbeitsablauf](image.png){alt="Diagramm des Bild‑zu‑Text‑Arbeitsablaufs"}
+
 
 ## Schritt 2: KI‑Rechtschreibprüfung einrichten (Clean OCR Text Python)
 

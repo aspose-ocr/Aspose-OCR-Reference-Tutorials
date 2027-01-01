@@ -225,6 +225,6 @@ Arabic OCR Output:
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक रिसोर्स में पूर्ण कार्यशील कोड उदाहरण और स्टेप‑बाय‑स्टेप एक्सप्लानेशन होते हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
 
-- [Aspose OCR के साथ कई भाषाओं में टेक्स्ट इमेज पहचानें](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Aspose.OCR for .NET के साथ इमेज से टेक्स्ट निकालें – OCR ऑप्टिमाइज़ेशन](/ocr/english/net/ocr-optimization/)
-- [Aspose.OCR के साथ इमेज और ड्राइंग रिकग्निशन – लाइन पहचानें](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
+- [Aspose OCR के साथ कई भाषाओं में टेक्स्ट इमेज पहचानें](/ocr/hi/net/ocr-settings/working-with-different-languages/)
+- [Aspose.OCR for .NET के साथ इमेज से टेक्स्ट निकालें – OCR ऑप्टिमाइज़ेशन](/ocr/hi/net/ocr-optimization/)
+- [Aspose.OCR के साथ इमेज और ड्राइंग रिकग्निशन – लाइन पहचानें](/ocr/hi/net/image-and-drawing-recognition/recognize-line/)

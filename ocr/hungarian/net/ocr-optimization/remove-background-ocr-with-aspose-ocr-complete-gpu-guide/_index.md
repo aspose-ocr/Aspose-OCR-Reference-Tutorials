@@ -38,7 +38,7 @@ Végigvezetünk minden lépésen: a megfelelő GPU eszköz kiválasztásától, 
 
 > **Előfeltételek** – .NET 6+ (vagy .NET Core 3.1+), Visual Studio 2022 (vagy bármely IDE), egy NVIDIA GPU CUDA‑támogatással, és egy Aspose.OCR for .NET licenc. Ha még nincs licenced, kérhetsz egy ingyenes ideiglenes kulcsot az Aspose‑tól.
 
-![háttér eltávolítása OCR példa](remove-background-ocr.png "háttér eltávolítása OCR"){: .align-center alt="háttér eltávolítása OCR"}
+
 
 ## 1. lépés: Háttér OCR eltávolítása – GPU motor inicializálása
 

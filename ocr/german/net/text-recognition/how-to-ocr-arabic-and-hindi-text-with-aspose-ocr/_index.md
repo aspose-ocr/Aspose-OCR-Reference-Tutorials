@@ -34,7 +34,7 @@ In diesem Tutorial gehen wir ein vollständiges, ausführbares C#‑Beispiel dur
 
 ---
 
-![wie man arabisch OCR Beispiel](/images/arabic-ocr-sample.png "wie man arabisch OCR – Beispiel eines arabischen Schildes")
+
 
 *Bild‑Alt‑Text:* **wie man arabisch OCR – Beispiel eines arabischen Schildes**  
 

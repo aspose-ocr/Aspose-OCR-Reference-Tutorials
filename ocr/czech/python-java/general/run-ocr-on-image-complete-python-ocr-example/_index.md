@@ -39,7 +39,7 @@ Než se pustíme dál, ujistěte se, že máte:
 
 To je vše. Žádné těžké závislosti, žádné externí služby, jen čistý Python.
 
-![run OCR on image example showing a scanned invoice](/images/run-ocr-on-image.png)
+
 
 *Alt text: příklad spuštění OCR na obrázku – skenovaná faktura je zpracovávána*
 

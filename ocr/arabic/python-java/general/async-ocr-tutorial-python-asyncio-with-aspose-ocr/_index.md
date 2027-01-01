@@ -189,7 +189,7 @@ async def safe_async_ocr(image_path):
 
 ## نظرة بصرية
 
-![مخطط دليل OCR غير المتزامن](async-ocr-diagram.png){alt="مخطط تدفق دليل OCR غير المتزامن يوضح مساعد async_ocr، حلقة الأحداث، ومحرك Aspose OCR"}
+
 
 المخطط أعلاه يوضح التدفق: حلقة الأحداث → `async_ocr` → `OcrEngine` → الخيط الخلفي → النتيجة تعود إلى الحلقة.
 
@@ -227,5 +227,5 @@ async def safe_async_ocr(image_path):
 
 ## ماذا يجب أن تتعلمه بعد ذلك؟
 
-- [دليل Aspose OCR – التعرف الضوئي على الحروف](/ocr/english/)
-- [كيفية تنفيذ OCR لنص الصورة مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [دليل Aspose OCR – التعرف الضوئي على الحروف](/ocr/ar/)
+- [كيفية تنفيذ OCR لنص الصورة مع اختيار اللغة باستخدام Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-language-selection/)

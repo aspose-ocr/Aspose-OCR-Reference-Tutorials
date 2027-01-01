@@ -124,7 +124,7 @@ Thank you for your business!
 
 Çıktı bozuk görünüyorsa, görüntü yolunun doğru olduğundan ve ön işleme seçeneklerinin etkinleştirildiğinden emin olun. Çoğu zaman ince bir döndürme ya da yoğun gürültü sorunun kaynağıdır.
 
-![extract text from scan example](/images/ocr-example.png)
+
 
 *Alt metin: Aspose OCR kullanarak C#'ta taramadan metin çıkarma gösteren ekran görüntüsü*
 

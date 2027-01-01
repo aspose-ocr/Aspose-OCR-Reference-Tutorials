@@ -166,7 +166,7 @@ ocrEngine.setLanguage(OcrLanguage.FRENCH); // or OcrLanguage.GERMAN, etc.
 
 아래는 **image to text java** 처리 흐름을 보여주는 간단한 다이어그램입니다.  
 
-![image to text java 워크플로우 다이어그램 – 이미지 로드, 전처리(디스크윙, 이진화), OCR, 텍스트 출력](image-to-text-java-workflow.png)
+
 
 ## Testing Your Setup
 

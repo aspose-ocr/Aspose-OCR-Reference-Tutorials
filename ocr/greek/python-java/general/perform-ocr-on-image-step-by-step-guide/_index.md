@@ -40,7 +40,7 @@ url: /el/python-java/general/perform-ocr-on-image-step-by-step-guide/
 
 Αν τα έχετε ήδη, τέλεια—είστε έτοιμοι. Αν όχι, κατεβάστε την Python από python.org και τρέξτε την εντολή pip· χρειάζεται μόνο ένα λεπτό.
 
-![perform OCR on image example](/images/ocr-example.png)
+
 
 *Alt text: εκτέλεση OCR σε εικόνα – δείγμα εξόδου που εμφανίζει το εξαγόμενο κείμενο.*
 

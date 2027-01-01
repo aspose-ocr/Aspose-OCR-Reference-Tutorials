@@ -257,6 +257,6 @@ Känn dig fri att lämna en kommentar om något inte fungerade som förväntat, 
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Extrahera text från bilder – OCR‑grunder med Aspose.OCR för Java](/ocr/english/java/ocr-basics/)
-- [Hur man OCR‑avläser bildtext med språk med Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Känna igen text i bild med Aspose OCR – Fullständig Java OCR‑handledning](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Extrahera text från bilder – OCR‑grunder med Aspose.OCR för Java](/ocr/sv/java/ocr-basics/)
+- [Hur man OCR‑avläser bildtext med språk med Aspose.OCR](/ocr/sv/java/ocr-operations/perform-ocr-language-selection/)
+- [Känna igen text i bild med Aspose OCR – Fullständig Java OCR‑handledning](/ocr/sv/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

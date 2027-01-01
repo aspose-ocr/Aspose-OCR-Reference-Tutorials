@@ -200,7 +200,7 @@ DOCX file created.
 
 ## ภาพรวมเชิงภาพ  
 
-![แผนภาพแสดงการป้อนภาพ → Aspose OCR engine → ผลลัพธ์ DOCX (สร้าง docx จากภาพ)](ocr-flow.png "การไหลของ OCR – สร้าง docx จากภาพ")
+
 
 ---
 

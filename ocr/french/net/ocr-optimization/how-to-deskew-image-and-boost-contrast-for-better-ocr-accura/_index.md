@@ -251,4 +251,4 @@ Bon codage, et que vos résultats OCR soient toujours d’une clarté cristallin
 
 --- 
 
-![how to deskew image example](deskew_example.png)
+

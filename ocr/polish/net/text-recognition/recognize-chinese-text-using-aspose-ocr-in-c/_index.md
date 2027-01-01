@@ -236,4 +236,4 @@ Miłego kodowania, a jeśli napotkasz problem, pamiętaj, aby dwukrotnie sprawdz
 
 --- 
 
-![Diagram przedstawiający przepływ OCR do rozpoznawania chińskiego tekstu](ocr-flow.png)
+

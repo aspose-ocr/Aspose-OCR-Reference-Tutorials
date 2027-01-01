@@ -223,12 +223,12 @@ class Program
 
 क्या आपके पास कोई जटिल छवि है जो अभी भी सहयोग नहीं कर रही? नीचे टिप्पणी छोड़ें, और हम मिलकर समस्या हल करेंगे। कोडिंग का आनंद लें!  
 
-![हस्तलेखित पाठ पहचान उदाहरण](/images/recognize-handwritten-text.png "OCR इंजन द्वारा हस्तलेखित पाठ को पहचानते हुए स्क्रीनशॉट")
+
 
 ## आगे आप क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में निपुण बनने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [छवि से टेक्स्ट निकालें – Aspose.OCR के साथ लाइन पहचानें](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-- [Aspose.OCR का उपयोग करके भाषा चयन के साथ C# में इमेज टेक्स्ट निकालें](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [OCR में आयतें तैयार करके छवि से टेक्स्ट कैसे निकालें](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [छवि से टेक्स्ट निकालें – Aspose.OCR के साथ लाइन पहचानें](/ocr/hi/net/image-and-drawing-recognition/recognize-line/)
+- [Aspose.OCR का उपयोग करके भाषा चयन के साथ C# में इमेज टेक्स्ट निकालें](/ocr/hi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [OCR में आयतें तैयार करके छवि से टेक्स्ट कैसे निकालें](/ocr/hi/net/ocr-optimization/prepare-rectangles/)

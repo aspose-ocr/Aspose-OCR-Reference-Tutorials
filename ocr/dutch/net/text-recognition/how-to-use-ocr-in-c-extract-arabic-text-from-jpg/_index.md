@@ -162,7 +162,7 @@ Als de output er rommelig uitziet, controleer dan of de afbeelding duidelijk is 
 
 Hieronder staat een eenvoudig diagram dat de stroom van afbeeldingsbestand naar geëxtraheerde tekst weergeeft.  
 
-![Hoe OCR te gebruiken stroomdiagram – afbeelding naar tekst conversie](/images/ocr-flow.png)
+
 
 *Alt‑tekst:* *Hoe OCR te gebruiken stroomdiagram dat afbeelding naar tekst conversie in C# toont.*
 

@@ -183,4 +183,4 @@ All dies baut auf dem gleichen Kernmuster auf, das wir behandelt haben: Laden, e
 
 *Bereit, Ihre gescannten Archive in durchsuchbare PDFs zu verwandeln? Nehmen Sie den Code, zeigen Sie auf Ihre Bilder und lassen Sie Aspose die schwere Arbeit erledigen. Viel Spaß beim Coden!*
 
-![Durchsuchbares PDF Beispiel](/images/create-searchable-pdf.png "Illustration eines aus einem Bild erzeugten durchsuchbaren PDFs")
+

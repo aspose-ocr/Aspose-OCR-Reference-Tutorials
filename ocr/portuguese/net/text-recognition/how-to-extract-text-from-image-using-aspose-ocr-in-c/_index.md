@@ -214,6 +214,6 @@ Seguindo os passos deste tutorial, você tem uma base sólida para qualquer proj
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como extrair texto de imagem usando Aspose.OCR para .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Extrair texto de imagem C# com seleção de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Extrair texto de imagem com Aspose OCR – Início rápido em C#](/ocr/english/net/text-recognition/extract-text-from-image-with-aspose-ocr-c-quickstart/)
+- [Como extrair texto de imagem usando Aspose.OCR para .NET](/ocr/pt/net/text-recognition/get-recognition-result/)
+- [Extrair texto de imagem C# com seleção de idioma usando Aspose.OCR](/ocr/pt/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extrair texto de imagem com Aspose OCR – Início rápido em C#](/ocr/pt/net/text-recognition/extract-text-from-image-with-aspose-ocr-c-quickstart/)

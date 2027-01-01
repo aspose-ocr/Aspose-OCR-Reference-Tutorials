@@ -187,7 +187,7 @@ Jika mesin OCR tidak menemukan teks apa pun, `ocrResult.getText()` akan mengemba
 
 Semua ekstensi ini dibangun di atas pola inti yang baru saja kami bahas: **load image for OCR**, konfigurasikan **how to set OCR**, definisikan region, jalankan mesin, dan tangani hasilnya.
 
-![Tangkapan layar menunjukkan ROI yang disorot pada formulir – contoh load image for OCR](roi-screenshot.png "contoh load image for OCR")
+
 
 *Teks alt gambar: load image for OCR – region of interest yang disorot pada formulir contoh.*
 

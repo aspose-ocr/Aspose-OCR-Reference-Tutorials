@@ -257,4 +257,4 @@ Miłego kodowania i ciesz się przekształcaniem obrazów w przeszukiwalny, edyt
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Python OCR Tutorial: Extract Table Text from Images](/ocr/english/python-java/general/python-ocr-tutorial-extract-table-text-from-images/)
+- [Python OCR Tutorial: Extract Table Text from Images](/ocr/pl/python-java/general/python-ocr-tutorial-extract-table-text-from-images/)

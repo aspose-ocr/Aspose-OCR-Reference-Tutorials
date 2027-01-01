@@ -128,7 +128,7 @@ Ha a `receipt_ru.jpg` egy olyan sort tartalmaz, mint `Сумма: 123,45 ₽`, a
 
 Ez a teljes folyamat – **képről szöveg kinyerése**, **képet szöveggé konvertálása**, **nyugta kép beolvasása**, **orosz szöveg felismerése**, és **szöveg fájlból való felismerése** – mind egy rendezett konzolalkalmazásba csomagolva.
 
-![extract text from image example](/images/ocr-receipt-example.png "Example of extracting text from image using Aspose OCR")
+
 
 ---
 

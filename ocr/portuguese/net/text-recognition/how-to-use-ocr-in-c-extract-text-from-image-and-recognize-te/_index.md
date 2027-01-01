@@ -47,7 +47,7 @@ Já se perguntou **como usar OCR** para extrair palavras de uma captura de tela,
 
 ---
 
-![Diagrama mostrando o processo de OCR em uma foto](path/to/ocr-diagram.png "Diagrama mostrando o processo de OCR em uma foto")
+
 
 ## Como usar OCR: Configurar o motor
 

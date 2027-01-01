@@ -47,7 +47,7 @@ En este tutorial recorreremos todo el proceso, desde la configuración del motor
 
 Si los tienes, vamos a sumergirnos.
 
-![Crear PDF buscable con Aspose OCR](image.png "Crear PDF buscable con Aspose OCR")
+
 
 ## Crear PDF buscable – Visión general
 

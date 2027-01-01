@@ -222,5 +222,5 @@ Base64 エンコードされたライセンス文字列から始め、デコー�
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックをカバーしています。各リソースには完全な動作コード例とステップバイステップの解説が含まれ、API の追加機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Aspose OCR を使用したストリームからの画像テキスト抽出方法](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Aspose.OCR を使用した言語選択付き画像テキスト抽出（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose OCR を使用したストリームからの画像テキスト抽出方法](/ocr/ja/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Aspose.OCR を使用した言語選択付き画像テキスト抽出（C#）](/ocr/ja/net/ocr-configuration/ocr-operation-with-language-selection/)

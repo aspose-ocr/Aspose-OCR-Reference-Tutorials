@@ -239,4 +239,4 @@ Hello World
 
 มีคำถามเพิ่มเติม? แสดงความคิดเห็น, ทดลองโค้ดกับเอกสารของคุณ, และขอให้สนุกกับการเขียนโค้ด!  
 
-![c# OCR tutorial screenshot showing console output](/images/csharp-ocr-tutorial.png "c# OCR tutorial – console output example")
+

@@ -40,7 +40,7 @@ url: /hi/net/text-recognition/how-to-run-ocr-with-aspose-ocr-in-c-complete-guide
 
 कोई अतिरिक्त कॉन्फ़िगरेशन आवश्यक नहीं है; लाइब्रेरी सभी आवश्यक OCR मॉडल के साथ आती है।
 
-![OCR प्रसंस्करण के लिए रसीद छवि – कैसे चलाएँ OCR](receipt.png)
+
 
 > *Alt text: OCR प्रसंस्करण के लिए रसीद छवि – कैसे चलाएँ OCR*
 

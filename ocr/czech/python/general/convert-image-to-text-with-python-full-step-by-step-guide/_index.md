@@ -84,7 +84,7 @@ print(ocr_result.text[:200])  # Show first 200 characters for sanity check
 
 Vlastnost `ocr_result.text` obsahuje surový řetězec extrahovaný z obrázku. V této fázi si pravděpodobně všimnete cizích interpunkčních znaků, podivných zalomení řádků nebo několika překlepů – právě to, co chceme vyřešit.
 
-![convert image to text workflow](image.png){alt="diagram pracovního postupu převodu obrázku na text"}
+
 
 ---
 

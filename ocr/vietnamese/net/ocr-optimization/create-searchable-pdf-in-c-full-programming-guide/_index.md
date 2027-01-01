@@ -49,7 +49,7 @@ Khi hoàn thành hướng dẫn này, bạn sẽ có thể:
 
 Nếu đã có những thứ trên, hãy bắt đầu.
 
-![Create searchable PDF with Aspose OCR](image.png "Create searchable PDF with Aspose OCR")
+
 
 ## Tạo PDF có thể tìm kiếm – Tổng quan
 

@@ -75,7 +75,7 @@ url: /ja/python-java/general/how-to-preprocess-images-for-ocr-complete-python-gu
 
 以下で各ステップを分解し、**なぜ重要か** を説明しながら、必要なコードを示します。
 
-![how to preprocess images for OCR example](image.png "how to preprocess images for OCR example")
+
 
 ## ステップ 1: OCR エンジンのインスタンスを作成
 
@@ -217,6 +217,6 @@ Happy coding, and may your OCR be ever accurate!
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれているので、API の追加機能習得や別実装への展開に役立ちます。
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/ja/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/ja/net/ocr-settings/set-threshold-value/)
+- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/ja/net/image-and-drawing-recognition/perform-ocr-on-image/)

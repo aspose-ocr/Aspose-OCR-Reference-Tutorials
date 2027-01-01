@@ -78,7 +78,7 @@ print(ocr_result.text[:200])  # Show first 200 characters for sanity check
 
 `ocr_result.text` 屬性包含從圖片中提取的原始字串。此時你可能會注意到雜散的標點、換行怪異，甚至少量拼寫錯誤——正是我們想要解決的問題。
 
-![convert image to text workflow](image.png){alt="將圖像轉換為文字工作流程圖"}
+
 
 ## 步驟 2：設定 AI 拼寫檢查器（Clean OCR Text Python）
 

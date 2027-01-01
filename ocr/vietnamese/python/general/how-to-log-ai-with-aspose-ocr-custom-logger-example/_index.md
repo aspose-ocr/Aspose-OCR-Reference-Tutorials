@@ -227,4 +227,4 @@ Chúc lập trình vui vẻ, và mong log của bạn luôn rõ ràng như kết
 
 ---
 
-![cách ghi log ai screenshot](image.png "ví dụ cách ghi log ai")
+

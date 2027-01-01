@@ -213,4 +213,4 @@ Bir sonraki meydan okumaya hazır mısınız? Aynı hattı çok sayfalı bir PDF
 
 Sorularınız veya tuhaf bir uç durumunuz mu var? Yorum bırakın, birlikte sorun giderelim. Kodlamanın tadını çıkarın!  
 
-![görüntüyü düzeltme örneği](deskew-example.png "görüntüyü düzeltme örneği")
+

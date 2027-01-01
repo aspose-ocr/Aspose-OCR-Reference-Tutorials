@@ -115,7 +115,7 @@ Meeting notes:
 - Review budget next week
 ```
 
-![手書きノートから認識されたテキストを示す OCR の例出力](handwriting_ocr_result.png)
+
 
 *画像の代替テキスト: 手書きノートから認識されたテキストを示す OCR の例出力*
 
@@ -214,6 +214,6 @@ if __name__ == "__main__":
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加のAPI機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [テキスト画像抽出 – Aspose.OCR for Java の OCR 基礎](/ocr/english/java/ocr-basics/)
-- [Aspose.OCR を使用した言語別画像テキスト OCR の方法](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [OCR で矩形を準備して画像からテキストを抽出する方法](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [テキスト画像抽出 – Aspose.OCR for Java の OCR 基礎](/ocr/ja/java/ocr-basics/)
+- [Aspose.OCR を使用した言語別画像テキスト OCR の方法](/ocr/ja/java/ocr-operations/perform-ocr-language-selection/)
+- [OCR で矩形を準備して画像からテキストを抽出する方法](/ocr/ja/net/ocr-optimization/prepare-rectangles/)

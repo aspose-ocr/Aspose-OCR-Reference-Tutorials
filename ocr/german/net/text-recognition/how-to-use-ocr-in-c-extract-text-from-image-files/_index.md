@@ -200,4 +200,4 @@ Bereit für den nächsten Schritt? Versuchen Sie, eine PDF‑Seite in ein Bild z
 
 Wenn Sie Fragen zu Performance, Sprachunterstützung oder Fehlerbehandlung haben, hinterlassen Sie gerne einen Kommentar unten. Viel Spaß beim Coden und beim Umwandeln Ihrer Bilder in Klartext!  
 
-![Diagramm zur Verwendung von OCR](ocr-process.png "Diagramm, das den OCR‑Workflow von Bildladen bis Textextraktion zeigt")
+

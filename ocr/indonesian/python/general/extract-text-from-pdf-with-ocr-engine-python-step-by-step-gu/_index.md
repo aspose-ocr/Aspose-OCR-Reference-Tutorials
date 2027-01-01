@@ -40,7 +40,7 @@ Pada akhir tutorial ini Anda akan memiliki skrip yang secara andal **mengekstrak
 
 ---
 
-![Diagram yang menunjukkan mesin OCR memproses PDF dan menghasilkan teks terstruktur.](images/ocr_flow.png "extract text from pdf diagram")
+
 
 *Teks alt gambar: diagram ekstrak teks dari pdf yang menggambarkan langkah‑langkah pemrosesan OCR.*
 

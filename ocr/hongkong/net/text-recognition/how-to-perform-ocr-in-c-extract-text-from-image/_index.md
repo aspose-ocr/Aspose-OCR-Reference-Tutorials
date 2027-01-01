@@ -239,4 +239,4 @@ class Program
 
 有任何問題或遇到難以辨識的圖像嗎？在下方留言，我們一起排除故障。祝開發愉快！  
 
-![如何執行 OCR 範例](images/ocr-example.png "如何執行 OCR 範例")
+

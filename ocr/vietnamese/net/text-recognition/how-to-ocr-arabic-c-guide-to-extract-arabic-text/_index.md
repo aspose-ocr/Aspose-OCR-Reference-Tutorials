@@ -193,4 +193,4 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử kết hợp điều này v�
 
 Nếu bạn gặp khó khăn hoặc có tối ưu thông minh muốn chia sẻ, hãy để lại bình luận bên dưới. Chúc lập trình vui vẻ!  
 
-![ví dụ cách OCR tiếng Ả Rập](arabic-ocr-example.png){alt="ví dụ cách OCR tiếng Ả Rập"}
+

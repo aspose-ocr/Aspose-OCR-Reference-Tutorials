@@ -237,4 +237,4 @@ A: 同じ `OcrEngine` インスタンスを再利用してください。言語�
 
 ---  
 
-![ヒンディー語認識例](images/hindi_ocr_demo.png)
+

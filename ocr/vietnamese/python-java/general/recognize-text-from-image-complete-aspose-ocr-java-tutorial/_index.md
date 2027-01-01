@@ -38,7 +38,7 @@ Tin tốt? Với Aspose OCR for Java, bạn có thể **nhận dạng văn bản
 
 Không cần thư viện gốc bổ sung, không cần khóa đám mây—chỉ cần Java thuần.
 
-![nhận dạng văn bản từ hình ảnh bằng Aspose OCR](image.png)
+
 
 *Văn bản thay thế: nhận dạng văn bản từ hình ảnh bằng Aspose OCR*
 

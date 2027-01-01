@@ -299,6 +299,6 @@ Om modellen behövde laddas ner ser du en kort loggrad som:
 
 Följande handledningar behandlar nära besläktade ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationssätt i dina egna projekt.
 
-- [Förbättra OCR‑noggrannhet med stavningskontroll i bilder](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
-- [Extrahera bildtext i C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Hur man extraherar text från bild med Aspose.OCR för .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Förbättra OCR‑noggrannhet med stavningskontroll i bilder](/ocr/sv/net/ocr-optimization/result-correction-with-spell-checking/)
+- [Extrahera bildtext i C# med språkval med Aspose.OCR](/ocr/sv/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Hur man extraherar text från bild med Aspose.OCR för .NET](/ocr/sv/net/text-recognition/get-recognition-result/)

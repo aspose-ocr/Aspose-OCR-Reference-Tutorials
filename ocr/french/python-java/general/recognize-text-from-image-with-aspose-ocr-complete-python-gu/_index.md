@@ -251,11 +251,11 @@ Nous venons de parcourir un exemple complet, de bout en bout, de comment **recon
 
 Les possibilités sont aussi vastes que les documents que vous devez numériser. Vous avez une image difficile qui refuse de coopérer ? Laissez un commentaire, et nous résoudrons le problème ensemble. Bon codage !
 
-![exemple de reconnaissance de texte à partir d'une image](/images/ocr_example.png "reconnaissance de texte à partir d'une image – sortie Aspose OCR")
+
 
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Reconnaître du texte d'image avec Aspose OCR pour plusieurs langues](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Comment définir la valeur de seuil dans la reconnaissance d'image OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Reconnaître du texte d'image avec Aspose OCR pour plusieurs langues](/ocr/fr/net/ocr-settings/working-with-different-languages/)
+- [Comment définir la valeur de seuil dans la reconnaissance d'image OCR](/ocr/fr/net/ocr-settings/set-threshold-value/)

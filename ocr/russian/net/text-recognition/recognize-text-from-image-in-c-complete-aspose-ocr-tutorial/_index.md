@@ -218,6 +218,6 @@ Ready for the next challenge? Try processing a batch of images in parallel, expe
 
 ---
 
-![recognize text from image](/images/ocr-sample.png "recognize text from image example")
+
 
 ---

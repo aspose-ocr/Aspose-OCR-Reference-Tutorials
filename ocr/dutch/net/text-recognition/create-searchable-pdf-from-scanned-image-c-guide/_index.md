@@ -42,7 +42,7 @@ Voordat we beginnen, zorg dat je het volgende hebt:
 
 Dat is alles—geen extra libraries, geen gekke configuratie. Klaar? Laten we beginnen.
 
-![Create searchable PDF example](create-searchable-pdf.png "create searchable pdf example")
+
 
 ## Stap 1 – Initialiseer de OCR‑engine (Create Searchable PDF)
 

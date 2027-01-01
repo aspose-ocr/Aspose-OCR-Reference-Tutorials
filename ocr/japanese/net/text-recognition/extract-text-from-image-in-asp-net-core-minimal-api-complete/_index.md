@@ -288,6 +288,6 @@ Got questions about handling PDFs, batch processing, or GPU tuning? Drop a comme
 
 ## 関連チュートリアル
 
-- [Aspose.OCR .NET を使用した画像からテキストを抽出](/ocr/english/net/image-and-drawing-recognition/)
-- [Aspose.OCR for .NET による画像テキスト抽出 – OCR 最適化](/ocr/english/net/ocr-optimization/)
-- [Aspose.OCR を使用した C# での画像テキスト抽出（言語選択）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose.OCR .NET を使用した画像からテキストを抽出](/ocr/ja/net/image-and-drawing-recognition/)
+- [Aspose.OCR for .NET による画像テキスト抽出 – OCR 最適化](/ocr/ja/net/ocr-optimization/)
+- [Aspose.OCR を使用した C# での画像テキスト抽出（言語選択）](/ocr/ja/net/ocr-configuration/ocr-operation-with-language-selection/)

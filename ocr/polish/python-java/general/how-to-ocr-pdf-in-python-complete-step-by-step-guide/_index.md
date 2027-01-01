@@ -184,7 +184,7 @@ Jeśli przetworzyłeś książkę wielostronicową, konsola wyświetli wyczyszcz
 
 Poniżej szybka wizualizacja przepływu pracy. Tekst alternatywny jest celowo przyjazny SEO.
 
-![jak wykonać OCR PDF diagram przepływu pokazujący inicjalizację silnika, ustawienie języka, opcje renderowania, rozpoznanie i wyodrębnianie tekstu](/images/ocr-workflow.png)
+
 
 *Diagram nie jest niezbędny do działania kodu, ale pomaga osobom uczącym się wizualnie zobaczyć, gdzie każdy krok się wpisuje.*
 
@@ -206,6 +206,6 @@ Miłego kodowania i niech Twoje zeskanowane dokumenty w końcu staną się przes
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Rozpoznawanie tekstu PDF – operacje OCR z Aspose.OCR dla Javy](/ocr/english/java/ocr-operations/)
-- [Jak wykonać OCR obrazu z wyborem języka przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Jak wykonać OCR PDF w .NET z Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [Rozpoznawanie tekstu PDF – operacje OCR z Aspose.OCR dla Javy](/ocr/pl/java/ocr-operations/)
+- [Jak wykonać OCR obrazu z wyborem języka przy użyciu Aspose.OCR](/ocr/pl/java/ocr-operations/perform-ocr-language-selection/)
+- [Jak wykonać OCR PDF w .NET z Aspose.OCR](/ocr/pl/net/text-recognition/recognize-pdf/)

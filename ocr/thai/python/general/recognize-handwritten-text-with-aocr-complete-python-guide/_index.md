@@ -262,6 +262,6 @@ A: `recognize()` คืนข้อความธรรมดา แต่ไ�
 
 ## คุณควรเรียนรู้อะไรต่อไป?
 
-- [สกัดข้อความจากภาพด้วย Aspose OCR – คู่มือขั้นตอนโดยละเอียด](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [วิธีสกัดข้อความจากภาพโดยการเตรียมสี่เหลี่ยมใน OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [สกัดข้อความจากภาพ Java ด้วย Aspose.OCR โหมด Detect Areas](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [สกัดข้อความจากภาพด้วย Aspose OCR – คู่มือขั้นตอนโดยละเอียด](/ocr/th/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [วิธีสกัดข้อความจากภาพโดยการเตรียมสี่เหลี่ยมใน OCR](/ocr/th/net/ocr-optimization/prepare-rectangles/)
+- [สกัดข้อความจากภาพ Java ด้วย Aspose.OCR โหมด Detect Areas](/ocr/th/java/ocr-operations/perform-ocr-detect-areas-mode/)

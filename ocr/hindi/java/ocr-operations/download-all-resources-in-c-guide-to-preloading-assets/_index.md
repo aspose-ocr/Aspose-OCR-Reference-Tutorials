@@ -224,6 +224,6 @@ All download operations completed.
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API सुविधाओं में निपुण हो सकें और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण कर सकें।
 
-- [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
-- [How to Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
-- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
+- [How to Extract OCR – OCR Configuration](/ocr/hi/net/ocr-configuration/)
+- [How to Set Threads Count to Improve OCR Accuracy in .NET](/ocr/hi/net/ocr-settings/set-threads-count/)
+- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/hi/net/ocr-configuration/ocr-operation-with-list/)

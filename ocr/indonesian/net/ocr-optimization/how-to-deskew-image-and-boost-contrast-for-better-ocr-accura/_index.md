@@ -250,4 +250,4 @@ Selamat coding, semoga hasil OCR Anda selalu jernih seperti kristal!
 
 --- 
 
-![how to deskew image example](deskew_example.png)
+

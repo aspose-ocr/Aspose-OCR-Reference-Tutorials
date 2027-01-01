@@ -35,7 +35,7 @@ url: /ar/java/ocr-operations/aspose-ocr-java-example-extract-text-from-a-region/
 
 هذا كل شيء. لا محركات OCR إضافية، لا ملفات تنفيذية أصلية، فقط Java صافية و Aspose.
 
-![لقطة شاشة مثال Aspose OCR Java](/images/aspose-ocr-java-example.png "مثال Aspose OCR Java يظهر استخراج المنطقة")
+
 
 ## مثال Aspose OCR Java – تهيئة محرك OCR
 

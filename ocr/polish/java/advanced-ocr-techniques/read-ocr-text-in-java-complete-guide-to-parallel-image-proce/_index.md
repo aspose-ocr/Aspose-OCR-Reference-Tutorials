@@ -80,7 +80,7 @@ Pod koniec będziesz mieć samodzielną klasę w Javie, która może **odczytać
 
 Jeśli któryś z tych elementów jest Ci nieznany, zatrzymaj się tutaj i zdobądź brakujący element. Reszta przewodnika zakłada, że masz je już gotowe.
 
-![Read OCR text diagram showing batch flow from images to extracted text](read-ocr-text-diagram.png)
+
 
 *Tekst alternatywny obrazu: Diagram ilustrujący, jak odczytać tekst OCR z wielu obrazów równolegle.*
 
@@ -307,6 +307,6 @@ Jeśli napotkasz problemy, zostaw komentarz poniżej lub sprawdź dokumentację 
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/pl/java/ocr-basics/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/pl/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/pl/java/ocr-operations/perform-ocr-language-selection/)

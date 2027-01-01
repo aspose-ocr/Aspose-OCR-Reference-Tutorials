@@ -38,7 +38,7 @@ We'll walk through installing Aspose OCR, configuring the engine for Japanese la
 
 If any of these sound unfamiliar, don’t worry—installing a NuGet package is as easy as right‑clicking your project → **Manage NuGet Packages** → search for **Aspose.OCR** and hit **Install**.  
 
-![how to ocr japanese example](/images/ocr-japanese-demo.png "how to ocr japanese demonstration")
+
 
 ## Step 1: Create the OCR Engine – the Core of **how to ocr japanese**
 

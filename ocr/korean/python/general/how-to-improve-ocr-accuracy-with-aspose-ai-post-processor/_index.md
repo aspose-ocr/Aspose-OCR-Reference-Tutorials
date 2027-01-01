@@ -293,6 +293,6 @@ if __name__ == "__main__":
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 리소스는 단계별 설명과 함께 완전한 작업 코드 예제를 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Improve OCR Accuracy with Aspose OCR & AI Post‑Processor](/ocr/english/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/)
-- [how to improve ocr with Aspose OCR & AI – Step‑by‑Step Guide](/ocr/english/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide/)
-- [Boost OCR Accuracy with Aspose OCR – Complete Python Guide](/ocr/english/python-java/general/improve-ocr-accuracy-with-aspose-ocr-complete-python-guide/)
+- [Improve OCR Accuracy with Aspose OCR & AI Post‑Processor](/ocr/ko/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/)
+- [how to improve ocr with Aspose OCR & AI – Step‑by‑Step Guide](/ocr/ko/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide/)
+- [Boost OCR Accuracy with Aspose OCR – Complete Python Guide](/ocr/ko/python-java/general/improve-ocr-accuracy-with-aspose-ocr-complete-python-guide/)

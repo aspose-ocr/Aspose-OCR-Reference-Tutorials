@@ -207,11 +207,11 @@ Kami telah membahas contoh lengkap yang siap produksi tentang cara **perform OCR
 
 Jalankan skrip, sesuaikan ambang, dan saksikan dokumen Anda menjadi dapat dicari dalam hitungan menit. Ada pertanyaan atau formulir sulit yang tidak mau bekerja? Tinggalkan komentar di bawah, dan mari kita selesaikan bersama. Selamat coding! 
 
-![Perform OCR on image example](example.png "Perform OCR on image")
+
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menggunakan AspOCR: Filter Pra‑proses Gambar OCR untuk .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Cara Menggunakan AspOCR: Filter Pra‑proses Gambar OCR untuk .NET](/ocr/id/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/id/net/ocr-configuration/ocr-operation-with-language-selection/)

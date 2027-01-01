@@ -39,7 +39,7 @@ W tym samouczku przeprowadzimy Cię przez gotową do uruchomienia aplikację kon
 
 To wszystko. Jeśli już masz te elementy, możesz zaczynać.
 
-![przykład wyodrębniania tekstu z png](image.png "zrzut ekranu demonstracji wyodrębniania tekstu z png")
+
 
 *Tekst alternatywny obrazu: “wyodrębnianie tekstu z png przy użyciu C# batch OCR”*
 

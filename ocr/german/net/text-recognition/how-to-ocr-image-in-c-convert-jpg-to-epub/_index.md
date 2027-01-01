@@ -175,4 +175,4 @@ Wenn Sie neugierig auf den nächsten logischen Schritt sind, probieren Sie, die 
 
 Haben Sie Fragen zu einem bestimmten Bildformat oder möchten Sie ein Mehrseiten‑ePub‑Beispiel sehen? Hinterlassen Sie einen Kommentar, und ich helfe Ihnen gerne weiter. Viel Spaß beim Coden und beim Verwandeln von Bildern in Bücher!  
 
-![how to OCR image example](/images/ocr-image-to-epub.png)
+

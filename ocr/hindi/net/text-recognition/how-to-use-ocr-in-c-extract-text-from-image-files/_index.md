@@ -195,4 +195,4 @@ class Program
 
 यदि आपके पास परफ़ॉर्मेंस, भाषा सपोर्ट, या एरर हैंडलिंग के बारे में प्रश्न हैं, तो नीचे कमेंट करें। कोडिंग का आनंद लें, और उन तस्वीरों को साधारण टेक्स्ट में बदलने का मज़ा लें!  
 
-![how to use OCR diagram](ocr-process.png "Diagram showing the OCR workflow from image loading to text extraction")
+

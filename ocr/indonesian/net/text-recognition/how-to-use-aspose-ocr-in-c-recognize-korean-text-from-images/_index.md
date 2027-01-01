@@ -68,7 +68,7 @@ var image = Image.Load(imagePath);
 
 Jika file tidak berada di folder yang sama dengan executable Anda, sesuaikan pathnya. Pemanggilan `Image.Load` melakukan **mengonversi teks gambar** menjadi representasi internal yang dapat dipahami mesin OCR.
 
-![contoh penggunaan aspose OCR](/images/aspose-ocr-korean.png "cara menggunakan aspose OCR untuk mengenali teks Korea")
+
 
 *Teks alt gambar: “contoh penggunaan aspose OCR yang menampilkan tanda jalan Korea.”*
 

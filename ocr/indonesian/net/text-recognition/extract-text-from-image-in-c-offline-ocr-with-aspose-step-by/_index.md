@@ -222,7 +222,7 @@ Setiap ekstensi ini dibangun di atas pola inti yang baru saja kami bahas: unduh 
 
 Berikut diagram alur sederhana yang merangkum pipeline OCR offline.  
 
-![Extract text from image flow diagram showing download → configure → load image → recognize → output](/images/ocr-flow.png)
+
 
 *Teks alt gambar:* *Ekstrak teks dari gambar – ilustrasi pipeline OCR offline.*
 

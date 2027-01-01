@@ -72,7 +72,7 @@ Dalam tutorial ini kami akan membahas solusi praktis yang tidak hanya menunjukka
 
 Itu saja. Tanpa kerangka kerja berat, tanpa layanan eksternal, hanya Java biasa dan Aspose.
 
-![how to enable OCR example](/images/ocr-example.png "Illustration showing how to enable OCR in Java")  
+  
 [how to enable OCR example](/images/ocr-example.png "Illustration showing how to enable OCR in Java")
 
 ## Kelas AsposeOCR

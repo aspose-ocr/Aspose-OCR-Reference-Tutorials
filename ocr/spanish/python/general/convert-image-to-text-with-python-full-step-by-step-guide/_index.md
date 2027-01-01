@@ -85,7 +85,7 @@ print(ocr_result.text[:200])  # Show first 200 characters for sanity check
 
 La propiedad `ocr_result.text` contiene la cadena cruda extraída de la foto. En esta etapa probablemente notarás puntuación errante, peculiaridades de saltos de línea o incluso algunas palabras mal escritas—exactamente el problema que queremos resolver.
 
-![convert image to text workflow](image.png){alt="diagrama del flujo de convertir imagen a texto"}
+
 
 ---
 

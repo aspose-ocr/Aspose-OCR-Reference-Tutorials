@@ -202,6 +202,6 @@ Hai domande su come gestire PDF multi‑pagina o regolare le soglie di confidenz
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Estrai testo immagine C# con selezione della lingua usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [riconoscere testo immagine con Aspose OCR per più lingue](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Come estrarre testo da immagine usando Aspose.OCR per .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Estrai testo immagine C# con selezione della lingua usando Aspose.OCR](/ocr/it/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [riconoscere testo immagine con Aspose OCR per più lingue](/ocr/it/net/ocr-settings/working-with-different-languages/)
+- [Come estrarre testo da immagine usando Aspose.OCR per .NET](/ocr/it/net/text-recognition/get-recognition-result/)

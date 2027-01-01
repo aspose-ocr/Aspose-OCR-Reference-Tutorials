@@ -211,4 +211,4 @@ Jste připraveni na další krok? Vyzkoušejte nahradit PNG naskenovanou účten
 
 Šťastné programování a ať je vaše OCR vždy na jedničku! 
 
-![Extrahování textu z png příklad](/images/extract-text-from-png.png "extrahování textu z png – Aspose OCR demo")
+

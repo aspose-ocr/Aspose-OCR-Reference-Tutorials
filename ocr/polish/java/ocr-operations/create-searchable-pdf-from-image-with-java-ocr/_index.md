@@ -106,7 +106,7 @@ W tle biblioteka tworzy niewidzialną warstwę tekstową, która jest wyrównana
 ```
 
 Uruchom program, a następnie otwórz `french_invoice_searchable.pdf`. Spróbuj wyszukać słowo, które na pewno występuje na fakturze (np. „Total”). Jeśli podświetlenie trafi w odpowiednie miejsce, udało Ci się **create searchable pdf**.  
-![Przykład tworzenia przeszukiwalnego PDF](example.png)<!-- alt text includes primary keyword -->
+<!-- alt text includes primary keyword -->
 
 ### Oczekiwany wynik
 

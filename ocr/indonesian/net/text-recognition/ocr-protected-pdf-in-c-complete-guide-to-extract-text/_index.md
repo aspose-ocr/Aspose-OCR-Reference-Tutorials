@@ -71,7 +71,7 @@ Dalam tutorial ini kami akan membahas contoh C# yang sepenuhnya berfungsi yang *
 
 Jika Anda sudah memiliki itu, mari kita mulai.
 
-![alur kerja ocr pdf yang dilindungi](ocr-protected-pdf.png "alur kerja ocr pdf yang dilindungi")
+
 
 ## OCR PDF yang Dilindungi: Menyiapkan Lingkungan
 
@@ -277,6 +277,6 @@ Ada pertanyaan atau menemukan PDF yang aneh? Tinggalkan komentar di bawah, dan s
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara OCR PDF di .NET dengan Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Mengonversi Gambar ke PDF C# – Simpan Hasil OCR Multi‑halaman](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
+- [Cara OCR PDF di .NET dengan Aspose.OCR](/ocr/id/net/text-recognition/recognize-pdf/)
+- [Mengonversi Gambar ke PDF C# – Simpan Hasil OCR Multi‑halaman](/ocr/id/net/ocr-optimization/save-multipage-result-as-document/)
 - [Cara melakukan PDF OCR di .NET menggunakan Aspose.OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)

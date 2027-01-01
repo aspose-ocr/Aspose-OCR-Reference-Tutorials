@@ -233,7 +233,7 @@ Semua ini hanya satu pemanggilan metode saja, berkat API fluida Aspose.
 
 ---
 
-![contoh membuat pdf yang dapat dicari](image.png "contoh membuat pdf yang dapat dicari")
+
 
 *Ilustrasi menunjukkan PNG yang diubah menjadi PDF yang dapat dicari dan terkompresi dengan satu baris kode Java.*
 
@@ -251,6 +251,6 @@ Selamat coding, semoga PDF Anda selalu dapat dicari dan ringan!
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Mengenali Teks PDF – Operasi OCR dengan Aspose.OCR untuk Java](/ocr/english/java/ocr-operations/)
-- [OCR Mengenali Dokumen PDF dalam Aspose.OCR untuk Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [Cara OCR PDF di .NET dengan Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [Mengenali Teks PDF – Operasi OCR dengan Aspose.OCR untuk Java](/ocr/id/java/ocr-operations/)
+- [OCR Mengenali Dokumen PDF dalam Aspose.OCR untuk Java](/ocr/id/java/ocr-operations/recognize-pdf/)
+- [Cara OCR PDF di .NET dengan Aspose.OCR](/ocr/id/net/text-recognition/recognize-pdf/)

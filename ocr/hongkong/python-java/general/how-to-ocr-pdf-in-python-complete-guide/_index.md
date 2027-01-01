@@ -72,7 +72,7 @@ engine = ocr.OcrEngine()
 
 > **專業提示：** 初始化引擎的成本很低，但如果你打算一次批次處理數十個 PDF，請重複使用相同的 `engine` 物件以節省記憶體。
 
-![Diagram of the OCR pipeline illustrating how to OCR PDF](/images/ocr-pdf-workflow.png "How to OCR PDF workflow")
+
 
 ## 第二步 – 選擇正確的語言（Run OCR on PDF）
 
@@ -197,6 +197,6 @@ for pdf_path in pdf_folder.glob("*.pdf"):
 
 以下教學涵蓋與本指南密切相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在專案中探索其他實作方式。
 
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-- [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/zh-hant/net/text-recognition/recognize-pdf/)
+- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/zh-hant/java/ocr-operations/)
+- [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/zh-hant/net/ocr-optimization/save-multipage-result-as-document/)

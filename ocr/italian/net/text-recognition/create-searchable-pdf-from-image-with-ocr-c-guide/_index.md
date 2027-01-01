@@ -183,4 +183,4 @@ Tutti questi si basano sullo stesso schema di base che abbiamo coperto: carica, 
 
 *Pronto a trasformare i tuoi archivi scannerizzati in PDF ricercabili? Prendi il codice, puntalo verso le tue immagini, e lascia che Aspose faccia il lavoro pesante. Buona programmazione!*
 
-![Esempio di PDF ricercabile](/images/create-searchable-pdf.png "Illustrazione di un PDF ricercabile generato da un'immagine")
+

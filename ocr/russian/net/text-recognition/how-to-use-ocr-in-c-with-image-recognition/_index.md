@@ -179,6 +179,6 @@ class Program
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Use Windows.Media.Ocr to recognize text image in C# – Full OCR Guide](/ocr/english/net/text-recognition/recognize-text-image-in-c-full-ocr-guide/)
-- [How to Use OCR in C# – Extract Text from Image Asynchronously](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-asynchronously/)
-- [How to Use OCR in C# – Extract Text from Image with Aspose OCR](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-with-aspose-ocr/)
+- [Use Windows.Media.Ocr to recognize text image in C# – Full OCR Guide](/ocr/ru/net/text-recognition/recognize-text-image-in-c-full-ocr-guide/)
+- [How to Use OCR in C# – Extract Text from Image Asynchronously](/ocr/ru/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-asynchronously/)
+- [How to Use OCR in C# – Extract Text from Image with Aspose OCR](/ocr/ru/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-with-aspose-ocr/)

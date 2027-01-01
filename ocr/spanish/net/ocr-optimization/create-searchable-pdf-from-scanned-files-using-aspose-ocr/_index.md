@@ -226,4 +226,4 @@ Acabamos de cubrir **cómo usar OCR** con Aspose para **crear PDF buscable** a p
 
 No dudes en dejar un comentario si encuentras algún obstáculo o descubres un ajuste ingenioso. ¡Feliz codificación y que disfrutes de esos PDFs instantáneamente buscables!
 
-![Crear diagrama de flujo de PDF buscable que muestra motor OCR → configuración de idioma → opciones de guardado PDF → salida PDF buscable](create-searchable-pdf-flow.png)
+

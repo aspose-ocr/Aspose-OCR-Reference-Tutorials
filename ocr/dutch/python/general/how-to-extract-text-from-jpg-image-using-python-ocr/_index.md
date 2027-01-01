@@ -210,4 +210,4 @@ Veel plezier met coderen, en geniet van het omzetten van afbeeldingen naar doorz
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe OCR op Facturen uit te voeren – Tekst uit Afbeelding extraheren met Python](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
+- [Hoe OCR op Facturen uit te voeren – Tekst uit Afbeelding extraheren met Python](/ocr/nl/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)

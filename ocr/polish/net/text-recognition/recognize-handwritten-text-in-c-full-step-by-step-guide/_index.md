@@ -230,12 +230,12 @@ Masz trudny obraz, który wciąż nie współpracuje? Dodaj komentarz poniżej, 
 
 ---
 
-![przykład rozpoznawania odręcznego tekstu](/images/recognize-handwritten-text.png "Zrzut ekranu pokazujący silnik OCR rozpoznający odręczny tekst")
+
 
 ## Co warto nauczyć się dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Wyodrębnianie tekstu z obrazu — rozpoznawanie linii przy użyciu Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-- [Wyodrębnianie tekstu z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Jak wyodrębnić tekst z obrazu przygotowując prostokąty w OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Wyodrębnianie tekstu z obrazu — rozpoznawanie linii przy użyciu Aspose.OCR](/ocr/pl/net/image-and-drawing-recognition/recognize-line/)
+- [Wyodrębnianie tekstu z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/pl/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Jak wyodrębnić tekst z obrazu przygotowując prostokąty w OCR](/ocr/pl/net/ocr-optimization/prepare-rectangles/)

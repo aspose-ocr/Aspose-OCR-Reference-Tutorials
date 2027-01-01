@@ -43,7 +43,7 @@ Sebelum memulai, pastikan Anda memiliki:
 
 Itu saja—tidak ada yang lain. Mari kita mulai.
 
-![Contoh Cara Menggunakan Aspose OCR](/images/how-to-use-aspose-ocr.png "contoh cara menggunakan aspose OCR")
+
 
 ## Langkah 1: Instal Paket NuGet Aspose.OCR
 

@@ -142,7 +142,7 @@ using (var ocrEngine = new Aspose.Ocr.OcrEngine())
 
 عند فتح `result.pdf` في أي عارض PDF، ستظهر الصورة الأصلية وستتمكن من تحديد النص السيريلي المُعترف به. بحث سريع عن كلمة موجودة في الصورة المصدر يجب أن يبرز الموقع المقابل في PDF.
 
-![OCR conversion result](/images/ocr-conversion.png){alt="لقطة شاشة تُظهر تحويل OCR من صورة إلى PDF باستخدام Aspose OCR في C#"}
+
 
 ## مثال كامل قابل للتنفيذ
 
@@ -228,6 +228,6 @@ namespace ImageToPdfOcrDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [استخراج نص الصورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [كيفية تنفيذ OCR في C# – استخراج النص من الصورة باستخدام Aspose OCR](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
-- [كيفية استخراج النص من الصورة باستخدام Aspose.OCR لـ .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [استخراج نص الصورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/ar/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [كيفية تنفيذ OCR في C# – استخراج النص من الصورة باستخدام Aspose OCR](/ocr/ar/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
+- [كيفية استخراج النص من الصورة باستخدام Aspose.OCR لـ .NET](/ocr/ar/net/text-recognition/get-recognition-result/)

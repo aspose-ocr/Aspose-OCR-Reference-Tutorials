@@ -252,4 +252,4 @@ Klaar voor de volgende uitdaging? Probeer het standaard Aspose‑model te vervan
 
 Heb je vragen of een slimme tip? Laat een reactie achter, deel je ervaring, en laten we de OCR‑community laten bruisen. Happy coding! 
 
-![Diagram showing how to free ocr resources after processing](image.png)
+

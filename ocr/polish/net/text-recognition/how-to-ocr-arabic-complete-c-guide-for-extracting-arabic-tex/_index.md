@@ -207,7 +207,7 @@ Wypróbuj to na własnych obrazach, eksperymentuj z DPI i przetwarzaniem wsadowy
 
 ---
 
-![Screenshot showing how to OCR Arabic output in console](/images/ocr-arabic-output.png "przykład OCR arabskiego w konsoli")
+
 
 *Tekst alternatywny obrazu: przykład wyjścia OCR arabskiego w konsoli*
 

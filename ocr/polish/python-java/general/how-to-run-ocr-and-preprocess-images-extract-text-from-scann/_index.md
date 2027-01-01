@@ -44,7 +44,7 @@ Na koniec będziesz mieć samodzielny skrypt, który możesz uruchomić na dowol
 
 Jeśli używasz prawdziwej biblioteki OCR, takiej jak `pytesseract`, możesz zamienić `OcrEngine` na odpowiednią klasę — wszystko inne pozostaje bez zmian.
 
-![](how-to-run-ocr-example.png "przykład uruchamiania OCR pokazujący zeskanowany formularz i wyodrębniony tekst")
+
 
 *Alt text: jak uruchomić OCR na zeskanowanym dokumencie i wyświetlić wyodrębniony tekst.*
 

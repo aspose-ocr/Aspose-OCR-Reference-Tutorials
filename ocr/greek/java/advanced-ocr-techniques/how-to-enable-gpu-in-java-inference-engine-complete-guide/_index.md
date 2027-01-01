@@ -203,6 +203,6 @@ engine.initialize();
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κυριαρχήσετε σε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην δική σας υλοποίηση.
 
-- [Πώς να Χρησιμοποιήσετε OCR - Προχωρημένες Τεχνικές με Aspose.OCR για Java](/ocr/english/java/advanced-ocr-techniques/)
-- [Πώς να εξάγετε κείμενο από εικόνα μέσω URL χρησιμοποιώντας Aspose.OCR για Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [Πώς να κάνετε OCR Κειμένου Εικόνας με Γλώσσα Χρησιμοποιώντας Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Πώς να Χρησιμοποιήσετε OCR - Προχωρημένες Τεχνικές με Aspose.OCR για Java](/ocr/el/java/advanced-ocr-techniques/)
+- [Πώς να εξάγετε κείμενο από εικόνα μέσω URL χρησιμοποιώντας Aspose.OCR για Java](/ocr/el/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Πώς να κάνετε OCR Κειμένου Εικόνας με Γλώσσα Χρησιμοποιώντας Aspose.OCR](/ocr/el/java/ocr-operations/perform-ocr-language-selection/)

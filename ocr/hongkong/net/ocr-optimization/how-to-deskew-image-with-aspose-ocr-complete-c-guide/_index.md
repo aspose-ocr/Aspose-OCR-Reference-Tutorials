@@ -201,4 +201,4 @@ class DeskewOcrDemo
 
 對特定檔案類型有疑問，或需要微調 `ContrastBoost` 參數？歡迎在下方留言，或前往 Aspose 論壇討論。祝開發順利，讓你的 OCR 永遠精準無誤！  
 
-![圖示說明左側為原始傾斜圖像，右側為校正且清理後的結果](deskew-diagram.png "圖示說明左側為原始傾斜圖像，右側為校正且清理後的結果 – how to deskew image example")
+

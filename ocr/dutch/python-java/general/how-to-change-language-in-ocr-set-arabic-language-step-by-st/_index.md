@@ -270,6 +270,6 @@ Volgende stappen? Probeer ondersteuning voor meer talen toe te voegen, experimen
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe afbeeldingstekst met taal te OCR'en met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Afbeeldingstekst extraheren in C# met taalkeuze met Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Hoe OCR te extraheren – OCR-configuratie](/ocr/english/net/ocr-configuration/)
+- [Hoe afbeeldingstekst met taal te OCR'en met Aspose.OCR](/ocr/nl/java/ocr-operations/perform-ocr-language-selection/)
+- [Afbeeldingstekst extraheren in C# met taalkeuze met Aspose.OCR](/ocr/nl/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Hoe OCR te extraheren – OCR-configuratie](/ocr/nl/net/ocr-configuration/)

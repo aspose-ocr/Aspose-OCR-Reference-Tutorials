@@ -230,4 +230,4 @@ Aspose.OCR يمكنه قراءة صفحات PDF كصور، لكنك ستحتاج
 
 --- 
 
-![how to deskew image example](/images/deskew-example.png "how to deskew image")
+

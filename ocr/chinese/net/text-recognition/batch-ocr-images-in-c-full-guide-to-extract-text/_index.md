@@ -156,4 +156,4 @@ A: 准确率取决于图像质量、字体和语言。为获得最佳效果，�
 
 祝编码愉快，愿你的 OCR 批处理无错误！  
 
-![Diagram of batch OCR images process](batch-ocr-images-diagram.png "Batch OCR images workflow")
+

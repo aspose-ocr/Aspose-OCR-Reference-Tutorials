@@ -62,7 +62,7 @@ Ebben az útmutatóban lépésről‑lépésre bemutatunk egy gyakorlati megold�
 
 Ha már megvannak ezek, nagyszerű – merüljünk el.
 
-![Create searchable PDF example](image-create-searchable-pdf.png){alt="Kereshető PDF létrehozása Aspose OCR használatával C#-ban"}
+
 
 ## Kereshető PDF létrehozása – Lépésről‑lépésre áttekintés
 
@@ -266,6 +266,6 @@ Próbáld ki, finomítsd a nyelvi listát, és nézd, ahogy a PDF‑jeid azonnal
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Képszöveg kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Képszöveg kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Hogyan OCR‑eljük a PDF‑et .NET‑ben az Aspose.OCR‑rel](/ocr/hindi/net/text-recognition/recognize-pdf/)
 - [Hogyan használjuk az Aspose.OCR‑t PDF OCR‑hez .NET‑ben](/ocr/hongkong/net/text-recognition/recognize-pdf/)

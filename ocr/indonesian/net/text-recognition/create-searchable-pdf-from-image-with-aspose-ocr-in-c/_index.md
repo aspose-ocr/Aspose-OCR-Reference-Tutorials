@@ -166,7 +166,7 @@ namespace SearchablePdfDemo
 
 Simpan, bangun, dan jalankan (`dotnet run`). Jika semuanya sudah diatur dengan benar, Anda akan melihat pesan ✅ dan PDF yang dapat dicari baru berada di `YOUR_DIRECTORY`.
 
-![Contoh PDF yang dapat dicari](/images/searchable-pdf.png "Buat PDF yang dapat dicari dari gambar menggunakan Aspose OCR")
+
 
 ## Pertanyaan yang Sering Diajukan
 

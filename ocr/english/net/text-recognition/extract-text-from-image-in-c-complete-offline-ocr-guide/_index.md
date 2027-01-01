@@ -120,7 +120,7 @@ This is an English line.
 
 If you see garbled characters, double‑check that the Cyrillic language pack is correctly placed in the resources folder and that the image isn’t too blurry.
 
-![extract text from image example](extract_text_image.png "extract text from image")
+
 
 *Image alt text: extract text from image – OCR result showing English and Cyrillic lines.*
 

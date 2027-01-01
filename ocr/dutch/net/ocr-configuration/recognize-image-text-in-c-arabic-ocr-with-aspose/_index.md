@@ -46,7 +46,7 @@ We behandelen alles waar je je over zou kunnen afvragen: waarom je het Arabisch 
 
 Er zijn geen andere tools van derden nodig; Aspose regelt alles van beelddecodering tot beheer van taalmodellen.
 
-![voorbeeld afbeeldingstekst herkennen](/images/recognize-image-text-arabic-receipt.png "Diagram dat afbeeldingstekst herkennen van een Arabische bon toont")
+
 
 ## Stap 1: Het project opzetten en Aspose OCR installeren
 

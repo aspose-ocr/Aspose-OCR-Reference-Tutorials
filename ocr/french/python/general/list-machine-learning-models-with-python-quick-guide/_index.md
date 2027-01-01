@@ -167,7 +167,7 @@ Ce n’est pas aussi lisible que la version en plusieurs étapes, mais cela mont
 
 ## Illustration
 
-![list machine learning models diagram showing import → query → output flow](image.png "Diagram of the model‑listing process")
+
 
 *Texte alternatif* : « diagramme listant les modèles d’apprentissage automatique illustrant les étapes importation, requête et sortie »
 

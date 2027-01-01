@@ -98,7 +98,7 @@ ocrEngine.Filters.Add(new ContrastBoostFilter { Level = 1.5 });
 Si incrustas una imagen, asegúrate de que el texto alternativo contenga la palabra clave principal:
 
 ```markdown
-![c# ocr tutorial preprocessing example](/images/ocr-preprocess.png)
+
 ```
 
 ## Paso 4: Reconocer texto de la imagen – el momento de la verdad

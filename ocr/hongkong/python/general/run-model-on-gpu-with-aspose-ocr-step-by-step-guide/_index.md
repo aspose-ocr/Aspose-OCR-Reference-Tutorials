@@ -127,7 +127,7 @@ print(result.text)
 
 ## 視覺化摘要
 
-![在 GPU 上執行模型圖示](run-model-on-gpu.png "示意圖：模型下載、GPU 層分配與推論流程")
+
 
 *Alt text:* *在 GPU 上執行模型圖示，說明從 Hugging Face 下載 repo、設定 GPU 層數，並透過 Aspose OCR 執行 Qwen2.5 模型的流程。*
 

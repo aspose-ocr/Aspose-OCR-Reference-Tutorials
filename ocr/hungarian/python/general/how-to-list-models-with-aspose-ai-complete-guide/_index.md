@@ -275,6 +275,6 @@ if __name__ == "__main__":
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [How to Set Aspose OCR License and Verify It in Java](/ocr/english/java/ocr-basics/set-license/)
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/hu/net/ocr-configuration/ocr-operation-with-list/)
+- [How to Set Aspose OCR License and Verify It in Java](/ocr/hu/java/ocr-basics/set-license/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/hu/net/text-recognition/get-recognition-result/)

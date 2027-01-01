@@ -322,6 +322,6 @@ Chúng tôi vừa **run OCR on image** bằng Python, kiểm tra confidence tổ
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách đặt giá trị ngưỡng trong nhận dạng OCR hình ảnh](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [Cách sử dụng Aspose OCR để nhận kết quả JSON trong nhận dạng hình ảnh](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Trích xuất văn bản từ hình ảnh – Tối ưu hóa OCR với Aspose.OCR cho .NET](/ocr/english/net/ocr-optimization/)
+- [Cách đặt giá trị ngưỡng trong nhận dạng OCR hình ảnh](/ocr/vi/net/ocr-settings/set-threshold-value/)
+- [Cách sử dụng Aspose OCR để nhận kết quả JSON trong nhận dạng hình ảnh](/ocr/vi/net/text-recognition/get-result-as-json/)
+- [Trích xuất văn bản từ hình ảnh – Tối ưu hóa OCR với Aspose.OCR cho .NET](/ocr/vi/net/ocr-optimization/)

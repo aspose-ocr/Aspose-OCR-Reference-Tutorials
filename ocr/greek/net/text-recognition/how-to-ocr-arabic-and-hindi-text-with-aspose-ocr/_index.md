@@ -34,7 +34,7 @@ url: /el/net/text-recognition/how-to-ocr-arabic-and-hindi-text-with-aspose-ocr/
 
 ---
 
-![παράδειγμα ocr αραβικού](/images/arabic-ocr-sample.png "ocr αραβικού – δείγμα αραβικής πινακίδας")
+
 
 *Image alt text:* **ocr αραβικού – δείγμα αραβικής πινακίδας**  
 

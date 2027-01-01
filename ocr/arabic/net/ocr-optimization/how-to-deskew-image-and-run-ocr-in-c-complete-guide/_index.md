@@ -40,7 +40,7 @@ url: /ar/net/ocr-optimization/how-to-deskew-image-and-run-ocr-in-c-complete-guid
 
 ---
 
-![مثال على تصحيح انحراف الصورة](/images/deskew-example.png "كيفية تصحيح انحراف الصورة")
+
 
 *الصورة أعلاه تُظهر مستندًا ممسوحًا قبل وبعد تصحيح الانحراف.*
 

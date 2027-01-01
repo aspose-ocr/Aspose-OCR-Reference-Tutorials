@@ -39,7 +39,7 @@ Ebben az útmutatóban megmutatjuk, hogyan **konvertálj kézírásos képfájlo
 
 Ennyi. Nincs külső szolgáltatás, nincs API‑kulcs, csak egy helyi motor, amely **képen történő OCR**‑t tud végezni.
 
-![képen történő OCR képernyőképe](example.png)
+
 
 *Alt szöveg: képen történő OCR képernyőképe, amely egy kódszerkesztőben lévő OCR‑szkriptet mutat.*
 

@@ -62,7 +62,7 @@ Avant de plonger dans le code, assurons-nous que l'environnement est prêt. Les 
 
 C'est tout. Le reste du tutoriel part du principe que ces trois étapes sont terminées.
 
-![exemple d'extraction de texte d'un formulaire](form-region.png "exemple d'extraction de texte d'un formulaire")
+
 
 *Texte alternatif de l'image : exemple d'extraction de texte d'un formulaire montrant une région mise en évidence sur un document numérisé.*
 

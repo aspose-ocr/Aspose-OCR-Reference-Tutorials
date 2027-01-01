@@ -228,12 +228,12 @@ Känn dig fri att justera förbehandlingsflaggorna, byta OCR‑leverantör, elle
 
 Har du en knepig bild som fortfarande inte samarbetar? Lämna en kommentar nedan så felsöker vi tillsammans. Lycka till med kodandet!
 
-![exempel på att känna igen handskriven text](/images/recognize-handwritten-text.png "Skärmbild som visar OCR‑motorn känna igen handskriven text")
+
 
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Extrahera text från bild – Känn igen rad med Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-- [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Hur man extraherar text från bild genom att förbereda rektanglar i OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Extrahera text från bild – Känn igen rad med Aspose.OCR](/ocr/sv/net/image-and-drawing-recognition/recognize-line/)
+- [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/sv/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Hur man extraherar text från bild genom att förbereda rektanglar i OCR](/ocr/sv/net/ocr-optimization/prepare-rectangles/)

@@ -77,7 +77,7 @@ PNGファイルから**extract text from PNG**を迅速かつ確実に行いた�
 
 これらが揃っていない場合は、OracleまたはAdoptOpenJDKから最新のJDKを取得し、シンプルなMavenプロジェクトを設定してください—特別なことは必要ありません。
 
-![画像からテキストを認識する図](image.png){alt="画像からテキストを認識する図"}
+
 [画像からテキストを認識する図](image.png)
 
 ## Aspose OCR ライブラリの定義

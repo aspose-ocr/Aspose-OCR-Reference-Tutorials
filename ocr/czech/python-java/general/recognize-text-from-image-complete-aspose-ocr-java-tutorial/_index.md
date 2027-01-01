@@ -40,7 +40,7 @@ Dobrá zpráva? S Aspose OCR pro Java můžete **rozpoznat text z obrázku** bě
 
 ---
 
-![recognize text from image using Aspose OCR](image.png)
+
 
 *Alt text: rozpoznat text z obrázku pomocí Aspose OCR*
 

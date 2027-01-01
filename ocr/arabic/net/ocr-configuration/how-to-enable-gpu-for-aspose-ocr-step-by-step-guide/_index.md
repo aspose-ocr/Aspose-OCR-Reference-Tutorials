@@ -118,7 +118,7 @@ var ocrEngine = new OcrEngine
 
 ### نظرة بصرية  
 
-![مخطط يوضح كيف يقوم محرك OCR بتحميل العمل إلى GPU عندما يتم تعيين “how to enable gpu”](/images/enable-gpu-diagram.png){: .center .responsive alt="كيفية تمكين gpu"}
+
 
 [مخطط يوضح كيف يقوم محرك OCR بتحميل العمل إلى GPU عندما يتم تعيين “how to enable gpu”](/images/enable-gpu-diagram.png)
 

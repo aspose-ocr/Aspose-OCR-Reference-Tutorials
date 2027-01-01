@@ -226,4 +226,4 @@ Co dál? Vyzkoušejte:
 
 Neváhejte zanechat komentář, pokud narazíte na problém nebo objevíte chytrý tip. Šťastné kódování a užívejte si okamžitě prohledávatelná PDF! 
 
-![Vytvoření prohledávatelného PDF diagram ukazující OCR engine → jazyková konfigurace → možnosti uložení PDF → výstup prohledávatelného PDF](create-searchable-pdf-flow.png)
+

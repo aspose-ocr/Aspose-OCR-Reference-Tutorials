@@ -153,7 +153,7 @@ The quick brown fox jumps over the lazy dog.
 
 ## نظرة بصرية (اختياري)
 
-![مخطط تدفق OCR يوضح خطوات معالجة مثال aspose ocr java example](/images/ocr-flow.png){alt="تدفق مثال aspose ocr java"}
+
 
 الرسم البياني يوضح خط الأنابيب المكوّن من أربع خطوات: التكوين → تهيئة المحرك → التعرف على الصورة → الإخراج المصحح.
 
@@ -179,6 +179,6 @@ The quick brown fox jumps over the lazy dog.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك الخاصة.
 
-- [التعرف على نص الصورة باستخدام Aspose OCR – دليل OCR كامل للـ Java](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [استخراج النص من صورة Java باستخدام Aspose.OCR وضع اكتشاف المناطق](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [تحويل الصورة إلى نص في Java باستخدام Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [التعرف على نص الصورة باستخدام Aspose OCR – دليل OCR كامل للـ Java](/ocr/ar/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [استخراج النص من صورة Java باستخدام Aspose.OCR وضع اكتشاف المناطق](/ocr/ar/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [تحويل الصورة إلى نص في Java باستخدام Aspose.OCR BufferedImage](/ocr/ar/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

@@ -133,7 +133,7 @@ else:
 
 Poniżej znajduje się obraz zastępczy ilustrujący przepływ pracy — od sfotografowanej notatki do czystego tekstu.
 
-![jak używać OCR na obrazie notatki odręcznej](/images/handwritten_ocr_flow.png "jak używać OCR na obrazie notatki odręcznej")
+
 
 ## Pełny, gotowy do uruchomienia skrypt
 

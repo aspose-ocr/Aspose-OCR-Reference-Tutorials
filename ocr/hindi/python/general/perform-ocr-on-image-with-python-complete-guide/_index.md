@@ -42,7 +42,7 @@ url: /hi/python/general/perform-ocr-on-image-with-python-complete-guide/
 
 कोई अतिरिक्त सिस्टम‑लेवल डिपेंडेंसीज़ आवश्यक नहीं हैं; Aspose OCR इंजन सब कुछ बंडल करता है जो आपको चाहिए।
 
-![perform OCR on image example](image.png "Example of performing OCR on image with Aspose OCR and an LLM post‑processor")
+
 
 *Image alt text: “perform OCR on image – Aspose OCR आउटपुट AI सफ़ाई से पहले और बाद में”*
 

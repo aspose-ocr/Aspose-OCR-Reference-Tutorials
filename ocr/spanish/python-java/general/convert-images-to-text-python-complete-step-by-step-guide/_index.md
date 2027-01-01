@@ -247,5 +247,5 @@ Desde aquí podrías:
 
 ## ¿Qué deberías aprender a continuación?
 
-- [Extraer texto de imágenes usando la operación OCR en carpetas](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Extraer texto de imagen en C# con selección de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extraer texto de imágenes usando la operación OCR en carpetas](/ocr/es/net/ocr-configuration/ocr-operation-with-folder/)
+- [Extraer texto de imagen en C# con selección de idioma usando Aspose.OCR](/ocr/es/net/ocr-configuration/ocr-operation-with-language-selection/)

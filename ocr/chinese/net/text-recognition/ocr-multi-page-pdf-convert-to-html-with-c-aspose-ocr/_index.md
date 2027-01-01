@@ -199,7 +199,7 @@ public class OcrController : ControllerBase
 
 ## 可视化概览
 
-![ocr multi page pdf conversion flow diagram](/images/ocr-multi-page-pdf-flow.png "ocr multi page pdf conversion flow")
+
 
 *该图示显示：加载 PDF → 设置 HTML 输出 → 识别 → 保存每页 HTML。*
 

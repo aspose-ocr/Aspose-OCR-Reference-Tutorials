@@ -40,7 +40,7 @@ Prima di immergerci, assicurati di avere:
 
 Non è necessaria alcuna configurazione aggiuntiva; la libreria include tutti i modelli OCR necessari.
 
-![Immagine della ricevuta per l'elaborazione OCR – come eseguire OCR](receipt.png)
+
 
 > *Testo alternativo: Immagine della ricevuta per l'elaborazione OCR – come eseguire OCR*
 

@@ -321,6 +321,6 @@ Eso es todo—ahora tienes una base sólida
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Extraer texto de imagen con Aspose OCR – Guía paso a paso](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Extraer texto de imágenes usando operación OCR en carpetas](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Cómo procesar OCR por lotes de imágenes con lista en Aspose.OCR para .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
+- [Extraer texto de imagen con Aspose OCR – Guía paso a paso](/ocr/es/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Extraer texto de imágenes usando operación OCR en carpetas](/ocr/es/net/ocr-configuration/ocr-operation-with-folder/)
+- [Cómo procesar OCR por lotes de imágenes con lista en Aspose.OCR para .NET](/ocr/es/net/ocr-configuration/ocr-operation-with-list/)

@@ -29,7 +29,7 @@ url: /tr/net/text-recognition/convert-image-to-docx-in-c-complete-aspose-ocr-gui
 
 > **Pro tip:** Aspose OCR, .NET 6, .NET Framework 4.8 ve .NET Core ile çalışır, bu yüzden bu kodu neredeyse her C# projesine ekleyebilirsiniz.
 
-![görüntüyü docx'e dönüştürme örneği](image.png "görüntüyü docx'e dönüştürme örneği")
+
 
 ## Ne Başaracaksınız
 

@@ -253,6 +253,6 @@ Có ảnh khó mà vẫn không hợp? Hãy để lại bình luận hoặc mở
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, mở rộng các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Sử Dụng AspOCR: Bộ Lọc Tiền Xử Lý Ảnh OCR cho .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Cách Trích Xuất Văn Bản từ Ảnh Bằng Cách Chuẩn Bị Hình Chữ Nhật trong OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Trích Xuất Văn Bản Ảnh C# với Lựa Chọn Ngôn Ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Cách Sử Dụng AspOCR: Bộ Lọc Tiền Xử Lý Ảnh OCR cho .NET](/ocr/vi/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Cách Trích Xuất Văn Bản từ Ảnh Bằng Cách Chuẩn Bị Hình Chữ Nhật trong OCR](/ocr/vi/net/ocr-optimization/prepare-rectangles/)
+- [Trích Xuất Văn Bản Ảnh C# với Lựa Chọn Ngôn Ngữ bằng Aspose.OCR](/ocr/vi/net/ocr-configuration/ocr-operation-with-language-selection/)

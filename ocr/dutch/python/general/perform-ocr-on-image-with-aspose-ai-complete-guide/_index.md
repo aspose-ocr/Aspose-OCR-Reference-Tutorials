@@ -63,7 +63,7 @@ In deze tutorial lopen we de volledige pipeline door: een afbeelding laden, OCR 
 
 Ervaring met Aspose is niet vereist—alleen een werkende Python 3‑omgeving en een afbeelding naar keuze. Laten we beginnen.
 
-![Voorbeeld van OCR uitvoeren op afbeelding](image.png "Diagram dat OCR-pijplijn toont – OCR uitvoeren op afbeelding")
+
 
 ## Stap 1 – Initialise de OCR‑engine en laad je afbeelding
 
@@ -234,5 +234,5 @@ Voel je vrij om te experimenteren—verwissel de afbeelding, pas de post‑proce
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Aspose OCR te gebruiken voor JSON‑resultaat bij beeldherkenning](/ocr/english/net/text-recognition/get-result-as-json/)
-- [tekstherkenning afbeelding met Aspose OCR voor meerdere talen](/ocr/english/net/ocr-settings/working-with-different-languages/)
+- [Hoe Aspose OCR te gebruiken voor JSON‑resultaat bij beeldherkenning](/ocr/nl/net/text-recognition/get-result-as-json/)
+- [tekstherkenning afbeelding met Aspose OCR voor meerdere talen](/ocr/nl/net/ocr-settings/working-with-different-languages/)

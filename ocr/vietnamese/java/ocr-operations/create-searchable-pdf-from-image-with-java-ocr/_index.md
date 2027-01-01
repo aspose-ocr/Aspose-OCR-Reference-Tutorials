@@ -107,7 +107,7 @@ Bên trong, thư viện tạo một lớp văn bản vô hình khớp với hìn
 
 Chạy chương trình, sau đó mở `french_invoice_searchable.pdf`. Thử tìm kiếm một từ mà bạn biết có trong hoá đơn (ví dụ, “Total”). Nếu đánh dấu xuất hiện đúng chỗ, bạn đã **create searchable pdf** thành công.  
 
-![Ví dụ tạo PDF có thể tìm kiếm](example.png)<!-- alt text includes primary keyword -->
+<!-- alt text includes primary keyword -->
 
 ### Đầu ra mong đợi
 

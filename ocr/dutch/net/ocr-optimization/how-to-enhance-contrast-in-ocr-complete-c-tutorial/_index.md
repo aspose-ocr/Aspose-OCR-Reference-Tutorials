@@ -219,7 +219,7 @@ Each `OcrEngine` instance is independent, so you can spin up multiple engines on
 
 ## Visuele Samenvatting
 
-![hoe contrast te verbeteren in OCR preprocessing](/images/ocr-contrast-pipeline.png "Illustratie van de image‑processing pipeline die contrast verbetert, ruis verwijdert, en de afbeelding voorbereidt voor OCR")
+
 
 *The diagram shows the flow from raw input → deskew → denoise → contrast boost → binarization → OCR.*
 

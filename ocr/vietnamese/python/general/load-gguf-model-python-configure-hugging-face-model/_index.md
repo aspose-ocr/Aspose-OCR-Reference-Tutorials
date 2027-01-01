@@ -209,6 +209,6 @@ Nếu bạn thấy kết quả tương tự, chúc mừng — bạn đã thành 
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Đặt Giấy Phép và Xác Minh Giấy Phép Aspose.OCR trong Java](/ocr/english/java/ocr-basics/set-license/)
-- [Cách OCR Văn Bản Hình Ảnh với Ngôn Ngữ Sử Dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Cách Trích Xuất Văn Bản Hình Ảnh Từ Stream Sử Dụng Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Cách Đặt Giấy Phép và Xác Minh Giấy Phép Aspose.OCR trong Java](/ocr/vi/java/ocr-basics/set-license/)
+- [Cách OCR Văn Bản Hình Ảnh với Ngôn Ngữ Sử Dụng Aspose.OCR](/ocr/vi/java/ocr-operations/perform-ocr-language-selection/)
+- [Cách Trích Xuất Văn Bản Hình Ảnh Từ Stream Sử Dụng Aspose OCR](/ocr/vi/net/image-and-drawing-recognition/recognize-image-from-stream/)

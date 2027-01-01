@@ -39,7 +39,7 @@ url: /hi/net/ocr-configuration/how-to-disable-ocr-in-c-offline-aspose-ocr-guide/
 
 यदि आपके पास भाषा पैक्स नहीं हैं, तो Aspose पोर्टल से एक बार डाउनलोड करके उन्हें `AsposeOCRResources` जैसे फ़ोल्डर में अनज़िप कर लें, और आप तैयार हैं। एक बार जब आप ऑटो‑डाउनलोड फीचर को डिसेबल कर देते हैं, तो आगे कोई डाउनलोड नहीं होगा।
 
-![ऑफ़लाइन OCR को कैसे डिसेबल करें](/images/how-to-disable-ocr.png "OCR को डिसेबल करने का चित्रण")
+
 
 ## चरण 1 – OCR इंजन इंस्टेंस बनाएं  
 

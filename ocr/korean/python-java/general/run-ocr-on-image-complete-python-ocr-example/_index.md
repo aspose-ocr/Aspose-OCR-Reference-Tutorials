@@ -38,7 +38,7 @@ url: /ko/python-java/general/run-ocr-on-image-complete-python-ocr-example/
 
 그것만 있으면 됩니다. 무거운 의존성도 없고, 외부 서비스도 필요 없으며, 순수 Python만으로 가능합니다.
 
-![run OCR on image example – scanned invoice being processed](/images/run-ocr-on-image.png)
+
 
 *Alt text: run OCR on image 예제 – 스캔된 인보이스가 처리되는 모습*
 

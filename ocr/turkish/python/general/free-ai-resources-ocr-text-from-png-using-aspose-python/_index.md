@@ -41,7 +41,7 @@ Gerekli paketler, adım adım kod, her parçanın neden önemli olduğu ve resmi
 
 ---
 
-![Ücretsiz AI kaynakları illüstrasyonu, bir dizüstü bilgisayarın PNG görüntüsü işlediğini gösteriyor](/images/free-ai-resources.png "Ücretsiz AI kaynakları")
+
 
 ## Ücretsiz AI Kaynakları: Aspose OCR Python Kullanımı
 

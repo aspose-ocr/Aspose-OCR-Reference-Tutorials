@@ -211,4 +211,4 @@ Uruchom kod, zamień przykładowe obrazy na własne i eksperymentuj z dodatkowym
 
 Szczęśliwego kodowania i niech Twoje przygody z wyodrębnianiem tekstu będą wolne od błędów! 
 
-![how to perform OCR example](/images/ocr-demo.png "how to perform OCR example")
+

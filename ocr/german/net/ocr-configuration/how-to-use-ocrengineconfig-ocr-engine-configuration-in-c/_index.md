@@ -219,6 +219,6 @@ Bei Problemen schauen Sie noch einmal in den oben genannten Troubleshooting‑Ab
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Features meistern und alternative Implementierungsansätze in Ihren Projekten erkunden können.
 
-- [Wie man OCR extrahiert – OCR‑Konfiguration](/ocr/english/net/ocr-configuration/)
-- [Bildtext in C# extrahieren mit Sprachauswahl mittels Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Wie man den Schwellenwert in der OCR‑Bilderkennung setzt](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Wie man OCR extrahiert – OCR‑Konfiguration](/ocr/de/net/ocr-configuration/)
+- [Bildtext in C# extrahieren mit Sprachauswahl mittels Aspose.OCR](/ocr/de/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Wie man den Schwellenwert in der OCR‑Bilderkennung setzt](/ocr/de/net/ocr-settings/set-threshold-value/)

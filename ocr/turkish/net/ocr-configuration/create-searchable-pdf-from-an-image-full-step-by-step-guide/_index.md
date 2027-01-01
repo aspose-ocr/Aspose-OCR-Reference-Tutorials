@@ -75,7 +75,7 @@ Bu öğreticide **görüntüyü PDF’ye dönüştürme**, OCR çalıştırma, g
 
 ---
 
-![Arama yapılabilir PDF örneği, fatura görüntüsünün gizli metin katmanı ile PDF’ye dönüştürülmüş hali](/images/create-searchable-pdf.png)
+
 
 ## Adım 1: OCR Motorunu Başlatma – **how to ocr image**
 
@@ -231,6 +231,6 @@ Bir sonraki zorluğa hazır mısınız? Su işaretleri eklemeyi, birden çok ara
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/tr/net/text-recognition/recognize-pdf/)
+- [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/tr/net/ocr-optimization/save-multipage-result-as-document/)
+- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/tr/net/image-and-drawing-recognition/perform-ocr-on-image/)

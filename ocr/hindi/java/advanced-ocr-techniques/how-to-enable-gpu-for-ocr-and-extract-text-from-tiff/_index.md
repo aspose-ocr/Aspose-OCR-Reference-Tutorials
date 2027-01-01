@@ -75,7 +75,7 @@ url: /hi/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-and-extract-text
 
 Maven नहीं है? बस JAR को अपने क्लासपाथ में डाल दें।
 
-![GPU सक्षम करने का ट्यूटोरियल](gpu-ocr.png)
+
 
 [GPU सक्षम करने का ट्यूटोरियल](gpu-ocr.png)
 

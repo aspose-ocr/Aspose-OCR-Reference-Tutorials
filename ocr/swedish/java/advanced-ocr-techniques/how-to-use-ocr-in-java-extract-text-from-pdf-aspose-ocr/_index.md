@@ -93,7 +93,7 @@ I den här handledningen kommer du att upptäcka **hur du använder ett Aspose O
 
 Du kommer också att lära dig när du ska justera trådräkningar för optimal prestanda, hur du hanterar krypterade PDF-filer och varför detta tillvägagångssätt är idealiskt för att konvertera skannade PDF-dokument till sökbara arkiv.
 
-![how to use OCR with Aspose OCR Java](/images/ocr-parallel.png "Illustration of parallel OCR processing in Java – how to use OCR")
+
 [how to use OCR with Aspose OCR Java](/images/ocr-parallel.png "Illustration of parallel OCR processing in Java – how to use OCR")
 
 ## Snabba svar

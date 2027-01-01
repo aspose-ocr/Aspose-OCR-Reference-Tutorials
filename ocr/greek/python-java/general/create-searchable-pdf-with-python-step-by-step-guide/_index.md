@@ -223,10 +223,10 @@ pdf_save_options.compression = "None"
 
 Έχετε περισσότερες ερωτήσεις σχετικά με το **how to run OCR** σε άλλες γλώσσες ή πλαίσια; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική!
 
-![Διάγραμμα που δείχνει τη ροή από σαρωμένη εικόνα → μηχανή OCR → αναζητήσιμο PDF (create searchable pdf)](searchable-pdf-flow.png "Create searchable pdf flow diagram")
+
 
 ## Τι Θα Πρέπει Να Μάθετε Στη Σειρά;
 
-- [Πώς να κάνετε OCR PDF σε .NET με Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Μετατροπή Εικόνων σε PDF C# – Αποθήκευση Αποτελέσματος OCR Πολλαπλών Σελίδων](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [Πώς να κάνετε OCR Κειμένου Εικόνας με Γλώσσα Χρησιμοποιώντας Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Πώς να κάνετε OCR PDF σε .NET με Aspose.OCR](/ocr/el/net/text-recognition/recognize-pdf/)
+- [Μετατροπή Εικόνων σε PDF C# – Αποθήκευση Αποτελέσματος OCR Πολλαπλών Σελίδων](/ocr/el/net/ocr-optimization/save-multipage-result-as-document/)
+- [Πώς να κάνετε OCR Κειμένου Εικόνας με Γλώσσα Χρησιμοποιώντας Aspose.OCR](/ocr/el/java/ocr-operations/perform-ocr-language-selection/)

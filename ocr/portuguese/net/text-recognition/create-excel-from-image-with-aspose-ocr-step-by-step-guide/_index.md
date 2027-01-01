@@ -236,6 +236,6 @@ Pronto para o próximo desafio? Experimente encadear esse fluxo com um processad
 
 ---
 
-![Create Excel from Image example](image.png "Create Excel from image - Aspose OCR output")
+
 
 *Legenda da imagem: O arquivo Excel gerado reflete a tabela original capturada no PNG.*

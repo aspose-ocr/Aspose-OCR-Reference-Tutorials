@@ -193,4 +193,4 @@ Sẵn sàng cho bước tiếp theo? Hãy thử thay đổi hình chữ nhật R
 
 Có thêm câu hỏi nào về OCR, tiền xử lý hình ảnh, hoặc tích hợp Java không? Hãy để lại bình luận, và chúc bạn lập trình vui vẻ! 
 
-![Ví dụ cách sử dụng OCR](/images/ocr-demo.png "cách sử dụng OCR – Ví dụ Java hiển thị tiền xử lý và kết quả")
+

@@ -208,4 +208,4 @@ Teraz możesz pewnie **rozpoznawać chiński tekst** w dowolnym PNG lub JPEG, kt
 
 Masz pytania dotyczące dostosowywania ustawień OCR lub obsługi innych skryptów? Zostaw komentarz i powodzenia w kodowaniu! 
 
-![Przykład uruchomienia OCR na obrazie](image.png "Przykład uruchomienia OCR na obrazie")
+

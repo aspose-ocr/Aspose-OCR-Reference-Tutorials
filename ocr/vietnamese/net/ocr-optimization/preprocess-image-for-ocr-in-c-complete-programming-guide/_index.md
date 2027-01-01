@@ -307,7 +307,7 @@ Bây giờ bất kỳ phần nào của hệ thống—web API, dịch vụ nề
 
 ## Tổng quan hình ảnh (Image)
 
-![Sơ đồ mô tả pipeline tiền xử lý hình ảnh cho OCR: đầu vào → ngưỡng nhị phân → giảm nhiễu → engine OCR → văn bản đầu ra](preprocess-ocr-pipeline.png "pipeline tiền xử lý hình ảnh cho OCR")
+
 
 *Alt text:* *minh họa pipeline tiền xử lý hình ảnh cho OCR*
 
@@ -332,6 +332,6 @@ Nếu bạn làm theo các bước trên, bạn sẽ thấy độ chính xác ca
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách sử dụng AspOCR: Bộ lọc OCR tiền xử lý hình ảnh cho .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Cách đặt giá trị ngưỡng trong nhận dạng ảnh OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [Cách trích xuất văn bản từ ảnh bằng Aspose.OCR cho .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Cách sử dụng AspOCR: Bộ lọc OCR tiền xử lý hình ảnh cho .NET](/ocr/vi/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Cách đặt giá trị ngưỡng trong nhận dạng ảnh OCR](/ocr/vi/net/ocr-settings/set-threshold-value/)
+- [Cách trích xuất văn bản từ ảnh bằng Aspose.OCR cho .NET](/ocr/vi/net/text-recognition/get-recognition-result/)

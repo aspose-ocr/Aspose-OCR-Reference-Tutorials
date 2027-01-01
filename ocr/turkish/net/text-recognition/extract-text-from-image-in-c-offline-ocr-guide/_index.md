@@ -147,7 +147,7 @@ class OfflineModeTutorial
 
 Programı çalıştırın (`dotnet run` terminalden ya da Visual Studio’da F5 tuşuna basarak) ve konsol çıktısını izleyin. Her şey doğru bağlandıysa, **görüntüden metin çıkarma** işlemini makinenizden hiç çıkmadan gerçekleştirmiş olacaksınız.
 
-![Aspose OCR çevrim dışı modunu kullanarak görüntüden metin çıkarma](extract-text-image.png)
+
 
 *Görsel alt metni: “Aspose OCR çevrim dışı modunu kullanarak görüntüden metin çıkarma”*  
 

@@ -225,6 +225,6 @@ Kodlamaktan keyif alın, ve OCR sonuçlarınız temiz ve filigransız kalmaya de
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Java’da Aspose.OCR Lisansını Ayarlama ve Doğrulama](/ocr/english/java/ocr-basics/set-license/)
-- [Java için Aspose.OCR kullanarak URL’den görüntüden metin çıkarma](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Java’da Aspose.OCR Lisansını Ayarlama ve Doğrulama](/ocr/tr/java/ocr-basics/set-license/)
+- [Java için Aspose.OCR kullanarak URL’den görüntüden metin çıkarma](/ocr/tr/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Aspose OCR Java ile Eğim Açısını Hesaplama – Tam Kılavuz](/ocr/swedish/java/)

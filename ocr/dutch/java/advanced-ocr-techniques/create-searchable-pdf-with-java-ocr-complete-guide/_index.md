@@ -231,6 +231,6 @@ Heb je vragen over prestatie‑optimalisatie, licenties, of het integreren van d
 
 ## Gerelateerde tutorials
 
-- [PDF-tekst herkennen – OCR-bewerkingen met Aspose.OCR voor Java](/ocr/english/java/ocr-operations/)
-- [OCR herkent PDF-documenten in Aspose.OCR voor Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [Hoe PDF te OCR'en in .NET met Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [PDF-tekst herkennen – OCR-bewerkingen met Aspose.OCR voor Java](/ocr/nl/java/ocr-operations/)
+- [OCR herkent PDF-documenten in Aspose.OCR voor Java](/ocr/nl/java/ocr-operations/recognize-pdf/)
+- [Hoe PDF te OCR'en in .NET met Aspose.OCR](/ocr/nl/net/text-recognition/recognize-pdf/)

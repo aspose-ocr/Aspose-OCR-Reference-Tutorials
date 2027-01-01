@@ -46,7 +46,7 @@ Ez a **python ocr tutorial** végigvezet minden lépésen – a kép betöltés�
 
 > **Pro tip:** Ha már használsz virtualenv-et, aktiváld most. Ez rendezetten tartja a függőségeket és elkerüli a verzióütközéseket.
 
-![Python OCR tutorial képernyőkép a felismert szöveggel](path/to/ocr_example.png "Python OCR tutorial – kinyert egyszerű szöveg megjelenítése")
+
 
 ## 1. lépés – Az Aspose OCR Cloud SDK telepítése
 

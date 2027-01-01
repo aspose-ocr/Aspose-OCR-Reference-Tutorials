@@ -39,7 +39,7 @@ In diesem Leitfaden zeigen wir Ihnen, wie Sie **convert handwritten image** Date
 
 Das war's. Keine externen Dienste, keine API‑Schlüssel, nur eine lokale Engine, die **perform OCR on image** Daten verarbeiten kann.
 
-![perform OCR on image screenshot](example.png)
+
 
 *Alt-Text: perform OCR on image screenshot showing code editor with OCR script.*
 

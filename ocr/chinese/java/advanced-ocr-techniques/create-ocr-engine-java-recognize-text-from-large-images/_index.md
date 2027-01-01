@@ -75,7 +75,7 @@ Aspose.OCR 支持 **50+ 图像格式**，能够在不将整个文件加载到内
 
 > **专业提示：** 将 TIFF 文件放在源代码同目录下，或使用绝对路径引用；引擎会在内部处理分块，无需您手动拆分图像。
 
-![Create OCR Engine Java workflow](ocr-workflow.png){alt="Create OCR Engine Java workflow diagram"}  
+  
 [Create OCR Engine Java workflow](ocr-workflow.png)
 
 ## 如何在 Java 中从 TIFF 提取文本？

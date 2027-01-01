@@ -42,7 +42,7 @@ In questa guida percorreremo l’intero processo—caricare un’immagine scansi
 
 Nessun hardware speciale, nessun servizio esterno e nessun file di configurazione segreto. Solo qualche riferimento NuGet e sei pronto.
 
-![Esempio di PDF ricercabile](/images/create-searchable-pdf.png "Crea PDF ricercabile da un TIFF scansionato usando Aspose OCR")
+
 
 ## Passo 1 – Carica l'Immagine Scansionata (Parola chiave principale in azione)
 

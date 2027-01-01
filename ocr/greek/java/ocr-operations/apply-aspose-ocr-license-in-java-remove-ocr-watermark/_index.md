@@ -229,7 +229,7 @@ public class LicenseIntegrationTest {
 
 Αν σας αρέσει να βλέπετε τα πράγματα γραφικά, εδώ είναι ένα γρήγορο σχήμα της ροής:
 
-![Apply Aspose OCR License in Java](apply-aspose-ocr-license.png "Apply Aspose OCR License in Java")
+
 
 *Alt text: Εφαρμογή άδειας Aspose OCR σε Java – διάγραμμα που δείχνει τη φόρτωση της άδειας και την επεξεργασία OCR χωρίς υδατογράφημα.*
 
@@ -249,6 +249,6 @@ public class LicenseIntegrationTest {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να ορίσετε άδεια και να επαληθεύσετε την άδεια Aspose.OCR σε Java](/ocr/english/java/ocr-basics/set-license/)
-- [Αναγνώριση κειμένου σε εικόνα με Aspose OCR – Πλήρης οδηγός Java OCR](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Υπολογισμός γωνίας κλίσης με Aspose OCR Java – Πλήρης οδηγός](/ocr/english/java/)
+- [Πώς να ορίσετε άδεια και να επαληθεύσετε την άδεια Aspose.OCR σε Java](/ocr/el/java/ocr-basics/set-license/)
+- [Αναγνώριση κειμένου σε εικόνα με Aspose OCR – Πλήρης οδηγός Java OCR](/ocr/el/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Υπολογισμός γωνίας κλίσης με Aspose OCR Java – Πλήρης οδηγός](/ocr/el/java/)

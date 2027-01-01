@@ -207,12 +207,12 @@ Thank you for your business!
 
 문제가 발생하면 아래에 댓글을 남기거나 Aspose 공식 Java 문서를 확인해 최신 API 변경 사항을 확인하세요. 즐거운 코딩 되시고, 스캔이 언제나 수평을 유지하길 바랍니다! 
 
-![Diagram illustrating automatic deskew of a tilted image before OCR extraction – auto deskew image process](auto-deskew-diagram.png "auto deskew image workflow")
+
 
 ## What Should You Learn Next?
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하여 밀접하게 관련된 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Aspose.OCR을 사용한 Java에서 기울기 각도 계산 방법](/ocr/english/java/ocr-basics/calculate-skew-angle/)
-- [Aspose OCR로 이미지 텍스트 인식 – 전체 Java OCR 튜토리얼](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Aspose.OCR Detect Areas Mode로 Java에서 이미지 텍스트 추출](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Aspose.OCR을 사용한 Java에서 기울기 각도 계산 방법](/ocr/ko/java/ocr-basics/calculate-skew-angle/)
+- [Aspose OCR로 이미지 텍스트 인식 – 전체 Java OCR 튜토리얼](/ocr/ko/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Aspose.OCR Detect Areas Mode로 Java에서 이미지 텍스트 추출](/ocr/ko/java/ocr-operations/perform-ocr-detect-areas-mode/)

@@ -37,7 +37,7 @@ url: /ko/python/general/how-to-recognize-images-automate-an-image-recognition-pi
 
 > **전제 조건:** Python 3.8+, 함수와 루프에 대한 기본적인 이해, 그리고 처리하려는 이미지 파일(또는 경로) 몇 개. 핵심 예제에는 외부 라이브러리가 필요 없지만, 실제 AI SDK를 연결할 수 있는 위치는 언급할 것입니다.
 
-![배치 처리 파이프라인에서 이미지 인식 방법에 대한 다이어그램](pipeline.png "이미지 인식 방법 다이어그램")
+
 
 ## 단계 1: 이미지 배치하기 – 이미지를 효율적으로 배치하는 방법
 

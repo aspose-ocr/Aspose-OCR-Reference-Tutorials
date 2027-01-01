@@ -213,6 +213,6 @@ OCR が特定のレシートレイアウトでうまく認識できない場合�
 
 ## 関連チュートリアル
 
-- [Aspose.OCR を使用した言語選択付き画像テキスト抽出 C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose.OCR for .NET による OCR 最適化 – 画像からテキスト抽出](/ocr/english/net/ocr-optimization/)
-- [OCR で矩形領域を準備して画像からテキストを抽出する方法](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Aspose.OCR を使用した言語選択付き画像テキスト抽出 C#](/ocr/ja/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose.OCR for .NET による OCR 最適化 – 画像からテキスト抽出](/ocr/ja/net/ocr-optimization/)
+- [OCR で矩形領域を準備して画像からテキストを抽出する方法](/ocr/ja/net/ocr-optimization/prepare-rectangles/)

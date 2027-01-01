@@ -219,7 +219,7 @@ mvn compile exec:java -Dexec.mainClass=SpellCorrectExample
 
 ## ملخص بصري
 
-![Perform OCR on image example](/images/ocr-example.png){alt="تنفيذ OCR على الصورة – قبل وبعد تصحيح الإملاء"}
+
 
 توضح لقطة الشاشة PNG ضوضائية على اليسار والنص النظيف بعد تصحيح الإملاء على اليمين.
 

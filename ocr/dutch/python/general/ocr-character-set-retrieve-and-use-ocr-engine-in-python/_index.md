@@ -163,7 +163,7 @@ def plot_character_grid(chars, title="OCR Character Set"):
 plot_character_grid(latin_chars, title="Latin OCR Character Set")
 ```
 
-> **Image alt text:** ![OCR‑tekenreeks diagram](ocr_character_set.png){alt="Overzicht van OCR‑tekenreeks"}
+> **Image alt text:** 
 
 Het diagram is niet vereist voor de kernoplossing, maar het toont hoe je de **use OCR engine** metadata kunt gebruiken buiten eenvoudige afdrukken.
 
@@ -215,6 +215,6 @@ Alles samengevoegd, hier is een enkel script dat je kunt kopiëren‑plakken en 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Aspose OCR Tutorial – Optische tekenherkenning](/ocr/english/)
-- [OCR‑nabewerking – Haal tekenkeuzes op](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [Hoe drempelwaarde in te stellen bij OCR‑beeldherkenning](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Aspose OCR Tutorial – Optische tekenherkenning](/ocr/nl/)
+- [OCR‑nabewerking – Haal tekenkeuzes op](/ocr/nl/net/text-recognition/get-choices-for-recognized-characters/)
+- [Hoe drempelwaarde in te stellen bij OCR‑beeldherkenning](/ocr/nl/net/ocr-settings/set-threshold-value/)

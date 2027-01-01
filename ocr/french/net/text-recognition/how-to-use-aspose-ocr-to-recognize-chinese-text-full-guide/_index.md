@@ -42,7 +42,7 @@ Vous vous êtes déjà demandé **comment utiliser Aspose** pour des tâches OCR
 
 C’est tout—rien d’autre. Commençons.
 
-![How to Use Aspose OCR example](/images/how-to-use-aspose-ocr.png "how to use aspose OCR example")
+
 
 ## Étape 1 : Installer le package NuGet Aspose.OCR
 

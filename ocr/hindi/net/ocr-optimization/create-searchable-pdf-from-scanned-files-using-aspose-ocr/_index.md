@@ -226,4 +226,4 @@ A: Call `ocrEngine.ExtractText();` after loading the PDF. This returns a plain�
 
 यदि आप किसी समस्या में फँसे या कोई चतुर ट्रिक खोजी, तो कमेंट छोड़ें। Happy coding, और उन तुरंत खोज योग्य PDFs का आनंद लें! 
 
-![Create searchable PDF flowchart showing OCR engine → language config → PDF save options → searchable PDF output](create-searchable-pdf-flow.png)
+

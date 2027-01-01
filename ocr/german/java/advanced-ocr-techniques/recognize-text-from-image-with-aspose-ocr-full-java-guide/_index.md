@@ -212,7 +212,7 @@ Von hier aus können Sie Folgendes erkunden:
 
 Probieren Sie die Schritte aus, experimentieren Sie mit den Konfigurationsoptionen, und Sie werden schnell sehen, wie viel Zeit Sie im Vergleich zum Eigenbau einer OCR‑Pipeline sparen. Viel Spaß beim Coden!
 
-![Diagramm, das den OCR‑Workflow zur Textextraktion aus einem Bild zeigt](/images/ocr-workflow.png "Workflow zur Texterkennung aus Bild")
+
 
 ---
 

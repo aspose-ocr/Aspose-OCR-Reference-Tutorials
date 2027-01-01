@@ -278,6 +278,6 @@ print("After first line  :", cleaned_struct["
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Создать пользовательский OCR пост‑процессор на Python с Aspose AI](/ocr/english/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/)
-- [Очистить OCR‑текст с помощью пользовательского OCR пост‑процессора — Полное руководство на Python](/ocr/english/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/)
-- [Как улучшить точность OCR с помощью пост‑процессора Aspose AI](/ocr/english/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/)
+- [Создать пользовательский OCR пост‑процессор на Python с Aspose AI](/ocr/ru/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/)
+- [Очистить OCR‑текст с помощью пользовательского OCR пост‑процессора — Полное руководство на Python](/ocr/ru/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/)
+- [Как улучшить точность OCR с помощью пост‑процессора Aspose AI](/ocr/ru/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/)

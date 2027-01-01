@@ -212,4 +212,4 @@ Klaar voor de volgende stap? Probeer de PNG te vervangen door een gescande bon, 
 
 Veel plezier met coderen, en moge je OCR altijd perfect zijn! 
 
-![Extract text from png example](/images/extract-text-from-png.png "extract text from png – Aspose OCR demo")
+

@@ -241,4 +241,4 @@ receipt-202.png: Thank you for your purchase!   Order #12345   Amount: $89.99...
 
 มีคำถามเกี่ยวกับกรณีขอบ, การปรับประสิทธิภาพ, หรือการให้สิทธิ์ใช้งาน? แสดงความคิดเห็นหรือทักคอมมูนิตี้ของ Aspose — โค้ดให้สนุก!  
 
-![Extract text from PNG example](extract-text-png.png "Extract text from PNG using Aspose OCR")
+

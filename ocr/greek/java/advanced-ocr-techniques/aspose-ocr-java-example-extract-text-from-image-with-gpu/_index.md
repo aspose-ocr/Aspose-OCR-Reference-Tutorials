@@ -197,6 +197,6 @@ Total          $5.85
 
 Οι παρακάτω εκπαιδευτικές οδηγίες καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Ορίσετε Άδεια και να Επαληθεύσετε την Άδεια Aspose.OCR σε Java](/ocr/english/java/ocr-basics/set-license/)
-- [Εξαγωγή Κειμένου από Εικόνα Java με Λειτουργία Ανίχνευσης Περιοχών Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Μετατροπή Εικόνας σε Κείμενο σε Java χρησιμοποιώντας Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Πώς να Ορίσετε Άδεια και να Επαληθεύσετε την Άδεια Aspose.OCR σε Java](/ocr/el/java/ocr-basics/set-license/)
+- [Εξαγωγή Κειμένου από Εικόνα Java με Λειτουργία Ανίχνευσης Περιοχών Aspose.OCR](/ocr/el/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Μετατροπή Εικόνας σε Κείμενο σε Java χρησιμοποιώντας Aspose.OCR BufferedImage](/ocr/el/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

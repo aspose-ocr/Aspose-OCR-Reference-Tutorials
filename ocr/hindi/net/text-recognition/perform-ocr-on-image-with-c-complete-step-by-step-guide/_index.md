@@ -227,6 +227,6 @@ engine.Save("output.docx", new WordSaveOptions { PreserveLayout = true });
 
 ## संबंधित ट्यूटोरियल
 
-- [Aspose.OCR का उपयोग करके भाषा चयन के साथ इमेज टेक्स्ट निकालें C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [OCR में रेक्टैंगल तैयार करके इमेज से टेक्स्ट निकालने का तरीका](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [इमेज से टेक्स्ट निकालें – Aspose.OCR के साथ लाइन पहचानें](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
+- [Aspose.OCR का उपयोग करके भाषा चयन के साथ इमेज टेक्स्ट निकालें C#](/ocr/hi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [OCR में रेक्टैंगल तैयार करके इमेज से टेक्स्ट निकालने का तरीका](/ocr/hi/net/ocr-optimization/prepare-rectangles/)
+- [इमेज से टेक्स्ट निकालें – Aspose.OCR के साथ लाइन पहचानें](/ocr/hi/net/image-and-drawing-recognition/recognize-line/)

@@ -181,4 +181,4 @@ Aspose एक मुफ्त ट्रायल देता है जिस�
 
 *क्या आप अपने स्कैन किए गए आर्काइव को सर्चेबल PDF में बदलने के लिए तैयार हैं? कोड लें, इसे अपनी इमेजेज़ पर पॉइंट करें, और Aspose को भारी काम करने दें। कोडिंग का आनंद लें!*
 
-![Create searchable PDF example](/images/create-searchable-pdf.png "Illustration of a searchable PDF generated from an image")
+

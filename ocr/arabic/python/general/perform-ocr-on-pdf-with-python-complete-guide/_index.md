@@ -282,6 +282,6 @@ A: بالطبع. استبدل استدعاءات `aocr` بـ `pytesseract.image_
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية OCR ملفات PDF في .NET باستخدام Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [كيفية استخراج نص الصورة من تدفق باستخدام Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [كيفية استخراج النص من صورة عبر URL باستخدام Aspose.OCR للـ Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [كيفية OCR ملفات PDF في .NET باستخدام Aspose.OCR](/ocr/ar/net/text-recognition/recognize-pdf/)
+- [كيفية استخراج نص الصورة من تدفق باستخدام Aspose OCR](/ocr/ar/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [كيفية استخراج النص من صورة عبر URL باستخدام Aspose.OCR للـ Java](/ocr/ar/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

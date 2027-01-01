@@ -223,4 +223,4 @@ def file_logger(message: str):
 
 ---
 
-![how to log ai screenshot](image.png "how to log ai example")
+

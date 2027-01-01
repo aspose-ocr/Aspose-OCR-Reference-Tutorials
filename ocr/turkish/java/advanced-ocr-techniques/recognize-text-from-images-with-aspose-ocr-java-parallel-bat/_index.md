@@ -315,6 +315,6 @@ Kodlamaktan keyif alın, metin çıkarımınız hızlı ve kusursuz olsun!
 
 ## Bir Sonraki Öğrenmeniz Gerekenler
 
-- [Metin Görüntülerini Çıkarma – Aspose.OCR for Java ile OCR Temelleri](/ocr/english/java/ocr-basics/)
-- [Aspose.OCR Kullanarak Dil Seçimiyle Görüntü Metni OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Aspose OCR ile Metin Görüntüsü Tanıma – Tam Java OCR Öğreticisi](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Metin Görüntülerini Çıkarma – Aspose.OCR for Java ile OCR Temelleri](/ocr/tr/java/ocr-basics/)
+- [Aspose.OCR Kullanarak Dil Seçimiyle Görüntü Metni OCR](/ocr/tr/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR ile Metin Görüntüsü Tanıma – Tam Java OCR Öğreticisi](/ocr/tr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

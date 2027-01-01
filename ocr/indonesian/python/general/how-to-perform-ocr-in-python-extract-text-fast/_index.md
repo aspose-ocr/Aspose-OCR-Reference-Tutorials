@@ -167,7 +167,7 @@ except ocr.OcrError as e:
 
 Di bawah ini adalah tangkapan layar contoh faktur yang kami gunakan dalam demo. Perhatikan kemiringan ringan—tepat apa yang diperbaiki oleh `auto_skew`.
 
-![cara melakukan OCR pada gambar faktur](/images/ocr-example.png)
+
 
 *Alt text:* cara melakukan OCR pada gambar faktur yang menunjukkan koreksi kemiringan otomatis.
 

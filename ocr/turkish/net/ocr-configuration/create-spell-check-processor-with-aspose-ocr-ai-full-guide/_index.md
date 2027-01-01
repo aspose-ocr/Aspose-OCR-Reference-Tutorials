@@ -300,6 +300,6 @@ Modelin indirilmesi gerekiyorsa, aşağıdaki gibi kısa bir log satırı görü
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Görüntülerde Yazım Denetimi ile OCR Doğruluğunu Artırma](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
-- [Aspose.OCR Kullanarak Dil Seçimiyle Görüntü Metni Çıkarma (C#)](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose.OCR ile .NET için Görüntüden Metin Çıkarma](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Görüntülerde Yazım Denetimi ile OCR Doğruluğunu Artırma](/ocr/tr/net/ocr-optimization/result-correction-with-spell-checking/)
+- [Aspose.OCR Kullanarak Dil Seçimiyle Görüntü Metni Çıkarma (C#)](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose.OCR ile .NET için Görüntüden Metin Çıkarma](/ocr/tr/net/text-recognition/get-recognition-result/)

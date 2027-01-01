@@ -193,4 +193,4 @@ Redo för nästa steg? Prova att byta ut ROI‑rektangeln för att fokusera på 
 
 Har du fler frågor om OCR, bildförbehandling eller Java‑integration? Lämna en kommentar, och lycka till med kodandet! 
 
-![How to use OCR example](/images/ocr-demo.png "how to use OCR – Java example showing preprocessing and result")
+

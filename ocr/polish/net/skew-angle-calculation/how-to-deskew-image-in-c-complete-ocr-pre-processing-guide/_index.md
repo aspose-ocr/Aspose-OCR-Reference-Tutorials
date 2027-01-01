@@ -242,7 +242,7 @@ Jeśli wynik wygląda na zniekształcony, sprawdź, czy obraz źródłowy nie je
 
 ## Przykład obrazu (pomoc wizualna)
 
-![how to deskew image example](/images/deskew-example.png)
+
 
 *Obraz pokazuje przed/po 12° obróconym, zaszumionym skanie, który został prostowany i wyczyszczony.*
 

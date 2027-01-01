@@ -210,4 +210,4 @@ Ora puoi riconoscere con sicurezza il **testo cinese** in qualsiasi PNG o JPEG t
 
 Hai domande su come affinare le impostazioni OCR o gestire altri script? Lascia un commento, e buona programmazione! 
 
-![Run OCR on image example](image.png "Run OCR on image example")
+

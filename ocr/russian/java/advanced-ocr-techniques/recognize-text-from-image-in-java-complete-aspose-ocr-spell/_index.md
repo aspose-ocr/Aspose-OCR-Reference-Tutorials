@@ -270,6 +270,6 @@ Total: $12.99
 
 Следующие руководства охватывают близкие темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [распознавание текста с изображения с Aspose OCR – Полный учебник по Java OCR](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Как выполнять OCR текста изображения с выбором языка, используя Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Как извлечь текст из изображения по URL с помощью Aspose.OCR для Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [распознавание текста с изображения с Aspose OCR – Полный учебник по Java OCR](/ocr/ru/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Как выполнять OCR текста изображения с выбором языка, используя Aspose.OCR](/ocr/ru/java/ocr-operations/perform-ocr-language-selection/)
+- [Как извлечь текст из изображения по URL с помощью Aspose.OCR для Java](/ocr/ru/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

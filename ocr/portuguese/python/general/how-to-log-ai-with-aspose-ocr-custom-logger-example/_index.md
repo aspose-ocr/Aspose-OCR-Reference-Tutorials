@@ -205,4 +205,4 @@ Se você está pronto para avançar, experimente substituir o logger baseado em 
 
 Feliz codificação, e que seus logs sejam sempre tão claros quanto os resultados do seu OCR!
 
-![captura de tela de como registrar IA](image.png "exemplo de como registrar IA")
+

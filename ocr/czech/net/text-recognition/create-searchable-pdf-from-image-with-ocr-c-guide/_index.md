@@ -183,4 +183,4 @@ Všechny tyto možnosti staví na stejném základním vzoru, který jsme probí
 
 *Připraveni převést své naskenované archivy na prohledávatelná PDF? Vezměte kód, nasměrujte jej na své obrázky a nechte Aspose udělat těžkou práci. Šťastné programování!*
 
-![Příklad vytvoření prohledávatelného PDF](/images/create-searchable-pdf.png "Ilustrace prohledávatelného PDF vygenerovaného z obrázku")
+

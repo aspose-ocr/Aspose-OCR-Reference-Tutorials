@@ -147,7 +147,7 @@ LLM'nin şu şekilde çalıştığını fark edin:
 
 ## 🎨 Görsel Genel Bakış (Görüntüde OCR Çalıştırma İş Akışı)
 
-![Görüntüde OCR Çalıştırma iş akışı](run_ocr_on_image_workflow.png "Model indirilmesinden temizlenmiş çıktıya kadar görüntüde OCR çalıştırma sürecini gösteren diyagram")
+
 
 Yukarıdaki diyagram, tam iş akışını özetliyor: **Hugging Face modelini indir → LLM'yi yapılandır → AI'yi başlat → OCR motoru → AI post‑işlemci → temiz OCR metni**.
 

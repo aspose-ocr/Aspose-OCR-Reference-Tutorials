@@ -178,6 +178,6 @@ Happy coding, and may your images always be legible!
 
 以下のチュートリアルは、本ガイドで示したテクニックを基に、さらに関連するトピックを深掘りします。各リソースには、ステップバイステップの解説と完全動作コード例が含まれており、API の追加機能や代替実装アプローチを自分のプロジェクトで試すのに役立ちます。
 
-- [Aspose.OCR を使用した言語選択付き C# で画像テキストを抽出](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [複数言語対応の Aspose OCR で画像テキストを認識](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [画像 URL から OCR を実行 – 画像をテキストに変換](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Aspose.OCR を使用した言語選択付き C# で画像テキストを抽出](/ocr/ja/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [複数言語対応の Aspose OCR で画像テキストを認識](/ocr/ja/net/ocr-settings/working-with-different-languages/)
+- [画像 URL から OCR を実行 – 画像をテキストに変換](/ocr/ja/net/ocr-optimization/perform-ocr-on-image-from-url/)

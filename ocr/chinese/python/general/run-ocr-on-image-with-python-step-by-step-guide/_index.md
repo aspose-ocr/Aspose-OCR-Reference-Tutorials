@@ -239,4 +239,4 @@ if __name__ == "__main__":
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方法。
 
-- [提取图像文本 – 使用 Aspose.OCR for .NET 进行 OCR 优化](/ocr/english/net/ocr-optimization/)
+- [提取图像文本 – 使用 Aspose.OCR for .NET 进行 OCR 优化](/ocr/zh/net/ocr-optimization/)

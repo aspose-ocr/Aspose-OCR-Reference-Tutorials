@@ -242,4 +242,4 @@ Nästa steg kan du utforska **hur man extraherar text** från PDF‑filer, integ
 
 Har du fler frågor? Lämna en kommentar, prova koden på dina egna dokument, och lycka till med kodandet! 
 
-![c# OCR‑handledning skärmbild som visar konsoloutput](/images/csharp-ocr-tutorial.png "c# OCR‑handledning – exempel på konsoloutput")
+

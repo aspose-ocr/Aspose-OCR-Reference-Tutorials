@@ -73,7 +73,7 @@ Aspose OCR 支持 **50 多种输入格式**（包括 PDF、TIFF、JPEG、PNG、B
 
 如果您已准备好，让我们开始吧。
 
-![展示 OCR 流程图 – 如何在 Java 中使用并行处理进行 OCR](how-to-use-ocr-pipeline.png)
+
 
 *图片替代文字：如何使用 OCR 示例图*
 

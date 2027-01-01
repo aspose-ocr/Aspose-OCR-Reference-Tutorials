@@ -69,7 +69,7 @@ public class AsposeOcrDemo {
 
 > **Miért fontos:** A `setImage` hívás a **load image OCR** szíve. Érvényes kép nélkül a motornak nincs mit felismert, és egy üres karakterláncot vagy kivételt kapsz.
 
-![aspose ocr java example loading image](image.png){alt="aspose ocr java példa kép betöltése"}
+
 
 ## 2. lépés: Helyesírási javítás engedélyezése az OCR hibák javításához
 
@@ -163,6 +163,6 @@ Nyugodtan írj egy megjegyzést, ha elakadsz vagy ötleteid vannak további fejl
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan állíts be licencet és ellenőrizd az Aspose.OCR licencet Java-ban](/ocr/english/java/ocr-basics/set-license/)
-- [Hogyan OCR-elj képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Aspose OCR Java példa – Sorok felismerése képeken](/ocr/english/java/advanced-ocr-techniques/recognize-lines/)
+- [Hogyan állíts be licencet és ellenőrizd az Aspose.OCR licencet Java-ban](/ocr/hu/java/ocr-basics/set-license/)
+- [Hogyan OCR-elj képszöveget nyelvvel az Aspose.OCR használatával](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR Java példa – Sorok felismerése képeken](/ocr/hu/java/advanced-ocr-techniques/recognize-lines/)

@@ -252,6 +252,6 @@ Viel Spaß beim Coden und mögen Ihre Vertrauenswerte stets hoch bleiben!
 
 ## Was sollten Sie als Nächstes lernen?
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Get OCR Character Choices for Recognized Characters in Image Recognition](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/de/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Get OCR Character Choices for Recognized Characters in Image Recognition](/ocr/de/net/text-recognition/get-choices-for-recognized-characters/)
+- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/de/net/text-recognition/get-result-as-json/)

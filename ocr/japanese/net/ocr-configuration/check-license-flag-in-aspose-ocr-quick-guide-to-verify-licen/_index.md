@@ -220,4 +220,4 @@ Press any key to exit...
 
 何か問題があればコメントで教えてください。コーディングを楽しんで、OCR が常にフルライセンスで動作しますように！
 
-![ライセンスフラグのスクリーンショット](/images/check-license-flag.png "Aspose OCR コンソール出力でのライセンスフラグ")
+

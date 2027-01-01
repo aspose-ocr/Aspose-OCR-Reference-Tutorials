@@ -188,7 +188,7 @@ async def safe_async_ocr(image_path):
 
 ## Визуальный обзор
 
-![Async OCR tutorial diagram](async-ocr-diagram.png){alt="Схема потока async OCR tutorial, показывающая вспомогательную функцию async_ocr, цикл событий и движок Aspose OCR"}
+
 
 Диаграмма выше визуализирует поток: цикл событий → `async_ocr` → `OcrEngine` → фоновый поток → результат возвращается в цикл.
 
@@ -226,5 +226,5 @@ async def safe_async_ocr(image_path):
 
 ## Что изучать дальше?
 
-- [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
-- [Как распознать текст на изображении с учётом языка, используя Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR Tutorial – Optical Character Recognition](/ocr/ru/)
+- [Как распознать текст на изображении с учётом языка, используя Aspose.OCR](/ocr/ru/java/ocr-operations/perform-ocr-language-selection/)

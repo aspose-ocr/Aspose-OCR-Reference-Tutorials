@@ -40,7 +40,7 @@ Wir gehen ein komplettes, sofort ausführbares Beispiel durch, das jeden Schritt
 
 Falls Ihnen die Sprachpakete fehlen, holen Sie sie einmalig vom Aspose‑Portal, entpacken Sie sie in einen Ordner wie `AsposeOCRResources` und Sie sind fertig. Sobald Sie die Auto‑Download‑Funktion deaktiviert haben, erfolgen keine weiteren Downloads mehr.
 
-![Wie man OCR offline deaktiviert](/images/how-to-disable-ocr.png "Illustration zum Deaktivieren von OCR")
+
 
 ## Schritt 1 – OCR‑Engine‑Instanz erstellen  
 

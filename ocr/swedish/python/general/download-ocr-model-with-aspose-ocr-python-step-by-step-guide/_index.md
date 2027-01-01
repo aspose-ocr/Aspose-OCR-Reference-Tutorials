@@ -141,7 +141,7 @@ Nu har du framgångsrikt **download ocr model**, satt katalogen och bekräftat s
 
 Nedan är ett enkelt diagram som visar flödet från konfiguration till en färdig‑att‑använda modell.  
 
-![diagram över nedladdning av ocr-modell som visar konfiguration, automatisk nedladdning och lokal sökväg](/images/download-ocr-model-flow.png)
+
 
 *Alt‑texten innehåller huvudnyckelordet för SEO.*
 

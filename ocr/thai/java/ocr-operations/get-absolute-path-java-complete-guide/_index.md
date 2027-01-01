@@ -248,6 +248,6 @@ Verified: directory exists.
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโครงการของคุณ
 
-- [วิธีตั้งค่าใบอนุญาต Aspose OCR และตรวจสอบใน Java](/ocr/english/java/ocr-basics/set-license/)
-- [วิธีทำ OCR เอกสาร PDF ด้วย Aspose.OCR สำหรับ Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [วิธีดึงข้อความจากภาพจาก URL ด้วย Aspose.OCR สำหรับ Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [วิธีตั้งค่าใบอนุญาต Aspose OCR และตรวจสอบใน Java](/ocr/th/java/ocr-basics/set-license/)
+- [วิธีทำ OCR เอกสาร PDF ด้วย Aspose.OCR สำหรับ Java](/ocr/th/java/ocr-operations/recognize-pdf/)
+- [วิธีดึงข้อความจากภาพจาก URL ด้วย Aspose.OCR สำหรับ Java](/ocr/th/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

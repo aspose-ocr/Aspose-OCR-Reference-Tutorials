@@ -160,7 +160,7 @@ Proffstips: omslut anropet `set_license` med ett eget `try/except`‑block om du
 
 ## Visuell sammanfattning
 
-![how to set license in Aspose OCR example](/images/aspose-ocr-license.png "how to set license in Aspose OCR example")
+
 
 *Skärmdumpen visar skriptet som skriver ut “License OK” efter en lyckad aktivering.*
 

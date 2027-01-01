@@ -39,7 +39,7 @@ Dalam tutorial ini kami akan menjelaskan solusi tunggal, end‑to‑end yang **d
 
 Tidak ada dependensi tingkat sistem tambahan yang diperlukan; mesin Aspose OCR menyertakan semua yang Anda butuhkan.
 
-![contoh melakukan OCR pada gambar](image.png "Contoh melakukan OCR pada gambar dengan Aspose OCR dan post‑processor LLM")
+
 
 *Image alt text: “perform OCR on image – Output Aspose OCR sebelum dan sesudah pembersihan AI”*
 

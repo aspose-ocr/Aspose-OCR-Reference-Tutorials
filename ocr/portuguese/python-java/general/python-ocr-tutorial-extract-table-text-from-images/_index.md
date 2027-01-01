@@ -45,7 +45,7 @@ Neste guia, percorreremos um cenário do mundo real: ler uma tabela de uma image
 
 Se você tem isso, vamos mergulhar — sem enrolação, apenas código acionável.
 
-![exemplo de tutorial python ocr da região da tabela](table_region_example.png){alt="exemplo de tutorial python ocr mostrando a região da tabela"}
+
 
 ## Etapa 1: Instalar e Importar Aspose OCR
 

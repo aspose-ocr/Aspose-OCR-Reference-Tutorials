@@ -94,7 +94,7 @@ Trong hướng dẫn này chúng tôi sẽ đi qua một ví dụ hoàn chỉnh,
 
 Dưới đây là phần cốt lõi của tutorial—phân tích từng bước mã bạn sẽ cần. Mỗi phần giải thích **what** chúng ta đang làm *và* **why** chúng ta làm, để bạn có thể tinh chỉnh pipeline sau này mà không phải đoán mò.
 
-![preprocess image for OCR example](ocr-preprocess.png){alt="ví dụ tiền xử lý hình ảnh cho OCR"}
+
 
 ### Bước 1 – Khởi tạo OCR Engine và tải hình ảnh nguồn của bạn
 
@@ -238,5 +238,5 @@ Hãy thử, điều chỉnh độ mạnh của các filter, và quan sát tỉ l
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách sử dụng AspOCR: Bộ lọc Tiền xử lý Hình ảnh OCR cho .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Trích xuất Văn bản từ Hình ảnh – Tối ưu OCR với Aspose.OCR cho .NET](/ocr/english/net/ocr-optimization/)
+- [Cách sử dụng AspOCR: Bộ lọc Tiền xử lý Hình ảnh OCR cho .NET](/ocr/vi/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Trích xuất Văn bản từ Hình ảnh – Tối ưu OCR với Aspose.OCR cho .NET](/ocr/vi/net/ocr-optimization/)

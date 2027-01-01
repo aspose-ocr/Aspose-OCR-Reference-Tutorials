@@ -238,4 +238,4 @@ Klaar voor de volgende uitdaging? Probeer een **taaldetectie**‑stap toe te voe
 
 Veel plezier met coderen, en moge je afbeeldingen altijd perfect recht zijn!
 
-![Illustratie van een gecorrigeerd document na het rechtzetten](deskewed_example.png "hoe een afbeelding rechtzetten")
+

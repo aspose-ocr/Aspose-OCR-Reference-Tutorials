@@ -203,7 +203,7 @@ class ConvertImageToText
 
 以下はコンソール出力を示すプレースホルダー画像です。**
 
-![convert image to text example – console showing Arabic OCR result](convert-image-to-text-example.png)
+
 
 ---
 

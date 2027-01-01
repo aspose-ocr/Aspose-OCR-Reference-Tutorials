@@ -133,7 +133,7 @@ This is a sample image containing text.
 
 Output tersebut membuktikan bahwa kita telah berhasil **convert image to text**. Konsol kini menampilkan karakter tepat yang dideteksi oleh OCR engine, memungkinkan Anda memproses, menyimpan, atau menganalisisnya lebih lanjut.
 
-![Convert image to text console output](convert-image-to-text.png){alt="Output konsol mengonversi gambar ke teks yang menampilkan teks yang dikenali dari gambar contoh"}
+
 
 ## Menangani Kasus Edge Umum
 
@@ -254,6 +254,6 @@ Selanjutnya
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Mengekstrak Teks dari Gambar Menggunakan Aspose.OCR untuk .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Cara Melakukan Ekstraksi Teks Gambar dari Stream Menggunakan Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Cara Mengekstrak Teks dari Gambar Menggunakan Aspose.OCR untuk .NET](/ocr/id/net/text-recognition/get-recognition-result/)
+- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/id/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Cara Melakukan Ekstraksi Teks Gambar dari Stream Menggunakan Aspose OCR](/ocr/id/net/image-and-drawing-recognition/recognize-image-from-stream/)

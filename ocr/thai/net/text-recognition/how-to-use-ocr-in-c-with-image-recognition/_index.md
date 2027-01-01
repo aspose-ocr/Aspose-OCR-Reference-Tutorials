@@ -176,6 +176,6 @@ class Program
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบต่าง ๆ ในโครงการของคุณ
 
-- [ใช้ Windows.Media.Ocr เพื่อจดจำภาพข้อความใน C# – คู่มือ OCR เต็มรูปแบบ](/ocr/english/net/text-recognition/recognize-text-image-in-c-full-ocr-guide/)
-- [วิธีใช้ OCR ใน C# – ดึงข้อความจากภาพแบบอะซิงโครนัส](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-asynchronously/)
-- [วิธีใช้ OCR ใน C# – ดึงข้อความจากภาพด้วย Aspose OCR](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-with-aspose-ocr/)
+- [ใช้ Windows.Media.Ocr เพื่อจดจำภาพข้อความใน C# – คู่มือ OCR เต็มรูปแบบ](/ocr/th/net/text-recognition/recognize-text-image-in-c-full-ocr-guide/)
+- [วิธีใช้ OCR ใน C# – ดึงข้อความจากภาพแบบอะซิงโครนัส](/ocr/th/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-asynchronously/)
+- [วิธีใช้ OCR ใน C# – ดึงข้อความจากภาพด้วย Aspose OCR](/ocr/th/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-with-aspose-ocr/)

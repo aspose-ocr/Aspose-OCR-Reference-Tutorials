@@ -198,4 +198,4 @@ class Program
 
 หากคุณมีคำถามเกี่ยวกับประสิทธิภาพ, การสนับสนุนภาษา, หรือการจัดการข้อผิดพลาด อย่าลังเลที่จะคอมเมนต์ด้านล่าง ขอให้สนุกกับการเขียนโค้ดและแปลงรูปภาพเป็นข้อความ!  
 
-![how to use OCR diagram](ocr-process.png "Diagram showing the OCR workflow from image loading to text extraction")
+

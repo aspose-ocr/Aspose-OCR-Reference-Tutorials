@@ -238,6 +238,6 @@ Haben Sie weitere Fragen zu GPU‑accelerated OCR oder benötigen Hilfe beim Anp
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Text aus Bildern extrahieren – OCR‑Grundlagen mit Aspose.OCR für Java](/ocr/english/java/ocr-basics/)
-- [Bild zu Text konvertieren in Java mit Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [Wie man Bildtext mit Sprache mittels Aspose.OCR OCR‑durchführt](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Text aus Bildern extrahieren – OCR‑Grundlagen mit Aspose.OCR für Java](/ocr/de/java/ocr-basics/)
+- [Bild zu Text konvertieren in Java mit Aspose.OCR BufferedImage](/ocr/de/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Wie man Bildtext mit Sprache mittels Aspose.OCR OCR‑durchführt](/ocr/de/java/ocr-operations/perform-ocr-language-selection/)

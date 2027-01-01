@@ -43,7 +43,7 @@ V tomto průvodci projdeme reálným scénářem: čtení tabulky z obrázku, ex
 
 Pokud to máte, pojďme se ponořit—žádné zbytečnosti, jen praktický kód.
 
-![python ocr tutorial example of table region](table_region_example.png){alt="příklad python ocr tutorial ukazující oblast tabulky"}
+
 
 ## Krok 1: Instalace a import Aspose OCR
 

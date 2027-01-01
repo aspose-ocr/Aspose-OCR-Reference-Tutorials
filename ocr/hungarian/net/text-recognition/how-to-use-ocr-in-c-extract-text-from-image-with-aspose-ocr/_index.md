@@ -41,7 +41,7 @@ Mindent lefedünk a NuGet csomag beállításától a OCR motor finomhangolásá
 
 Ennyi. Ha ezeket kipipáltad, készen állsz a belevágásra.
 
-![Diagram az OCR munkafolyamatáról – hogyan használjuk az OCR-t szöveg kinyerésére egy képből](/images/ocr-workflow.png)
+
 
 ## 1. lépés: Aspose.OCR telepítése és névterek hozzáadása
 

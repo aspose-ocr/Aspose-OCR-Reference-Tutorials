@@ -223,4 +223,4 @@ Was kommt als Nächstes? Versuchen Sie, diese Prüfung in eine größere OCR‑P
 
 Wenn Sie auf Probleme stoßen, hinterlassen Sie unten einen Kommentar. Viel Spaß beim Programmieren und möge Ihre OCR‑Nutzung stets vollständig lizenziert sein!
 
-![Lizenz-Flagge prüfen Screenshot](/images/check-license-flag.png "Lizenz-Flagge prüfen in Aspose OCR Konsolenausgabe")
+

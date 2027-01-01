@@ -270,6 +270,6 @@ namespace ReceiptOcrDemo
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装を試したりするのに役立ちます。
 
-- [画像からテキスト抽出 – Aspose.OCR for .NET の OCR 最適化](/ocr/english/net/ocr-optimization/)
-- [AspOCR の使用方法: .NET 用画像 OCR フィルタの前処理](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [言語選択付き C# で画像テキスト抽出 – Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [画像からテキスト抽出 – Aspose.OCR for .NET の OCR 最適化](/ocr/ja/net/ocr-optimization/)
+- [AspOCR の使用方法: .NET 用画像 OCR フィルタの前処理](/ocr/ja/net/ocr-optimization/preprocessing-filters-for-image/)
+- [言語選択付き C# で画像テキスト抽出 – Aspose.OCR](/ocr/ja/net/ocr-configuration/ocr-operation-with-language-selection/)

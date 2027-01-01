@@ -226,6 +226,6 @@ Klidně experimentujte: zaměňte `Language.Spanish` za vícejazyčný dokument,
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Nastavit počet vláken pro zlepšení přesnosti OCR v .NET](/ocr/english/net/ocr-settings/set-threads-count/)
-- [Vypočítat úhel zkosení pro předzpracování OCR obrázku](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
+- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/cs/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Nastavit počet vláken pro zlepšení přesnosti OCR v .NET](/ocr/cs/net/ocr-settings/set-threads-count/)
+- [Vypočítat úhel zkosení pro předzpracování OCR obrázku](/ocr/cs/net/skew-angle-calculation/calculate-skew-angle/)

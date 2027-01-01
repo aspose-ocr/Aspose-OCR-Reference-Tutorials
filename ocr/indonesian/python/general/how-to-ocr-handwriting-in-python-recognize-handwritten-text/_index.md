@@ -119,7 +119,7 @@ Meeting notes:
 - Review budget next week
 ```
 
-![contoh output ocr tulisan tangan yang menunjukkan teks yang dikenali dari catatan tulisan tangan](handwriting_ocr_result.png)
+
 
 *Image alt text: contoh output ocr tulisan tangan yang menunjukkan teks yang dikenali dari catatan tulisan tangan.*
 
@@ -218,6 +218,6 @@ Sekarang Anda telah mempelajari **cara OCR tulisan tangan**, pertimbangkan ekste
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Ekstrak Gambar Teks – Dasar OCR dengan Aspose.OCR untuk Java](/ocr/english/java/ocr-basics/)
-- [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Cara Mengekstrak Teks dari Gambar dengan Menyiapkan Persegi Panjang dalam OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Ekstrak Gambar Teks – Dasar OCR dengan Aspose.OCR untuk Java](/ocr/id/java/ocr-basics/)
+- [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/id/java/ocr-operations/perform-ocr-language-selection/)
+- [Cara Mengekstrak Teks dari Gambar dengan Menyiapkan Persegi Panjang dalam OCR](/ocr/id/net/ocr-optimization/prepare-rectangles/)

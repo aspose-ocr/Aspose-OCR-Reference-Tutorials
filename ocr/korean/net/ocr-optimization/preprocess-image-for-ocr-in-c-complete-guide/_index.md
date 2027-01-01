@@ -125,7 +125,7 @@ class PreprocessDemo
 
 필터를 적용하는 것과 효과를 눈으로 확인하는 것은 별개입니다. 아래는 간단한 전·후 비교 예시입니다(테스트 시 직접 캡처한 스크린샷으로 교체하세요).
 
-![Diagram of preprocess image for OCR pipeline](image.png){alt="Diagram of preprocess image for OCR pipeline"}
+
 
 왼쪽은 원본의 잡음이 많은 스캔이며, 오른쪽은 **enhance image contrast**, **remove noise from scanned image**, 그리고 디스큐가 적용된 후 모습입니다. 문자들이 선명하고 분리된 것을 확인할 수 있습니다—OCR 엔진이 필요로 하는 바로 그 상태입니다.
 
@@ -169,6 +169,6 @@ The quick brown fox jumps over the lazy dog.
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 관련 주제를 심도 있게 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하므로 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/ko/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/ko/net/ocr-optimization/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/ko/net/text-recognition/get-recognition-result/)

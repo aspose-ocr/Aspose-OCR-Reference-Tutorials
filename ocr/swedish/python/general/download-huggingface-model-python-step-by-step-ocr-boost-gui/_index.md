@@ -42,7 +42,7 @@ Det är allt—inga tunga ramverk, inga GPU‑specifika drivrutiner om du inte v
 
 Nu, låt oss dyka ner i den faktiska implementeringen.
 
-![download huggingface model python arbetsflöde](image.png "download huggingface model python diagram")
+
 
 ## Steg 1: Ställ in OCR‑motorn och välj ett språk  
 *(Det här är där vi börjar **extract text from image python**.)*

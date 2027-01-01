@@ -58,7 +58,7 @@ url: /th/python/general/run-model-on-cpu-reduce-gpu-memory-usage-with-aspose-ai/
 
 หากคุณขาดส่วนใดส่วนหนึ่ง ให้ติดตั้ง SDK ก่อน; ส่วนต่อไปของบทเรียนสมมติว่าการ import ทำงานได้
 
-![Diagram illustrating how to run model on cpu instead of gpu](run-model-on-cpu-diagram.png)
+
 
 ## ขั้นตอนที่ 1: แนบ Spell‑Check Post‑Processor (ไม่ต้องตั้งค่าพิเศษ)
 
@@ -199,6 +199,6 @@ def switch_to_gpu(layers=12):
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณเอง
 
-- [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR Tutorial – Optical Character Recognition](/ocr/th/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/th/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/th/java/ocr-operations/perform-ocr-language-selection/)

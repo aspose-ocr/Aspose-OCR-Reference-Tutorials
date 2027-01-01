@@ -111,7 +111,7 @@ whisper‑large‑audio – 1580 MB – last used 2025-09-30 22:41:02
 
 Αν προτιμάτε μια γρήγορη οπτική ένδειξη, το παρακάτω διάγραμμα απεικονίζει τη ροή από την αρχικοποίηση του client μέχρι την τελική εμφάνιση.  
 
-![Diagram showing how to display info from AsposeAI client](/images/how-to-display-info.png "how to display info diagram")
+
 
 *Alt text*: **how to display info** – σχήμα της αρχικοποίησης του AsposeAI client, της λίστας μοντέλων και της εμφάνισης πληροφοριών.
 

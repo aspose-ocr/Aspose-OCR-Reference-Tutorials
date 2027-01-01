@@ -224,6 +224,6 @@ public class SimpleOcr {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικούς θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Προεπεξεργασία εικόνας OCR σε Java με Aspose OCR – Βελτιώστε την ακρίβεια & εξάγετε κείμενο](/ocr/english/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-- [Πώς να χρησιμοποιήσετε OCR σε Java – Αναγνωρίστε κείμενο από εικόνα γρήγορα](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-recognize-text-from-image-quickly/)
-- [Αναγνώριση κειμένου από εικόνα με Aspose OCR – Πλήρης οδηγός Java](/ocr/english/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/)
+- [Προεπεξεργασία εικόνας OCR σε Java με Aspose OCR – Βελτιώστε την ακρίβεια & εξάγετε κείμενο](/ocr/el/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
+- [Πώς να χρησιμοποιήσετε OCR σε Java – Αναγνωρίστε κείμενο από εικόνα γρήγορα](/ocr/el/java/ocr-operations/how-to-use-ocr-in-java-recognize-text-from-image-quickly/)
+- [Αναγνώριση κειμένου από εικόνα με Aspose OCR – Πλήρης οδηγός Java](/ocr/el/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/)

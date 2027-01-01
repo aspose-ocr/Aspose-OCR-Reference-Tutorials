@@ -277,12 +277,12 @@ Sonra, bu temeli genişletmeyi düşünün:
 
 Deney yapmaktan, şeyleri kırmaktan çekinmeyin ve ardından hızlı bir hatırlatma için bu kılavuza geri dönün. Kodlamaktan keyif alın ve OCR işlemlerinizin her zaman daha hızlı olmasını dileriz!
 
-![GPU OCR etkinleştirme iş akışı diyagramı](workflow.png "Görüntü yüklemeden metin çıktısına kadar enable GPU OCR sürecini gösteren diyagram")
+
 
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Görüntüden Metin Çıkarma – Aspose.OCR for .NET ile OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
-- [Aspose.OCR kullanarak dil seçimiyle C# görüntü metni çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose.OCR .NET ile Görüntüden Metin Çıkarma](/ocr/english/net/image-and-drawing-recognition/)
+- [Görüntüden Metin Çıkarma – Aspose.OCR for .NET ile OCR Optimizasyonu](/ocr/tr/net/ocr-optimization/)
+- [Aspose.OCR kullanarak dil seçimiyle C# görüntü metni çıkarma](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose.OCR .NET ile Görüntüden Metin Çıkarma](/ocr/tr/net/image-and-drawing-recognition/)

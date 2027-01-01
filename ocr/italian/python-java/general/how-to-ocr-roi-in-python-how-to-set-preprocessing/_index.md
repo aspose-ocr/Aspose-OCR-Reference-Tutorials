@@ -44,7 +44,7 @@ Se hai già tutto questo, ottimo—passiamo subito al codice.
 
 ---
 
-![How to OCR ROI diagram](ocr-roi.png "How to OCR ROI example")
+
 
 *Testo alternativo: diagramma di come fare OCR ROI che mostra le caselle ROI su un’immagine di fattura*
 

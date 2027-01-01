@@ -211,4 +211,4 @@ Bereit für die nächste Herausforderung? Versuchen Sie, die OCR‑Ausgabe an ei
 
 Viel Spaß beim Programmieren und möge Ihre Bilder immer kristallklar sein! 
 
-![Beispiel für die Verwendung von Aspose OCR](/images/aspose-ocr-demo.png "Screenshot der Verwendung von Aspose OCR, der die Konsolenausgabe zeigt")
+

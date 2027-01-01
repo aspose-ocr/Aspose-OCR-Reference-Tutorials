@@ -203,4 +203,4 @@ Tem mais cenários que você tem curiosidade — como lidar com PDFs de várias 
 
 ---  
 
-![Screenshot of console output showing recognized Chinese text](/images/recognize-chinese-text-console.png "recognize chinese text console output")
+

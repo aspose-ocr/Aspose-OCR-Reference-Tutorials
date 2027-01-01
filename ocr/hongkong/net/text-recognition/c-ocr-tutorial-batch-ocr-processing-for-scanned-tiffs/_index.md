@@ -36,7 +36,7 @@ url: /zh-hant/net/text-recognition/c-ocr-tutorial-batch-ocr-processing-for-scann
 
 不需要額外的函式庫，只要你已有的 OCR SDK，且程式碼可直接在 .NET 6+ 上執行。準備好了嗎？讓我們動手實作。
 
-![Diagram of OCR pipeline for batch processing of a multi‑page TIFF](/images/ocr-pipeline.png "c# OCR 教學圖示：批次處理多頁 TIFF 的 OCR 流程")
+
 
 *Image alt text: c# OCR 教學圖示，顯示批次處理 TIFF 檔案的 OCR 流程。*
 

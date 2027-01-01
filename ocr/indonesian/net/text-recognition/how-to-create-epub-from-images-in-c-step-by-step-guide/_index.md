@@ -42,7 +42,7 @@ Tidak ada paket NuGet tambahan yang diperlukan; Aspose.OCR sudah menyertakan sem
 
 ---
 
-![Cara membuat ePub dari gambar yang dipindai](/images/how-to-create-epub.png "Cara membuat ePub dari gambar yang dipindai menggunakan Aspose OCR")
+
 
 ## Langkah 1 – Siapkan Proyek dan Instal Aspose.OCR
 

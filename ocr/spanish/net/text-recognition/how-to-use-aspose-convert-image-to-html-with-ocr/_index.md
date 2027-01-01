@@ -254,7 +254,7 @@ Desde aquí podrías:
 
 Pruébalo, ajusta la configuración y observa cómo Aspose convierte fácilmente las imágenes en contenido listo para la web. Si encuentras algún problema, deja un comentario—¡feliz codificación!
 
-![Diagrama que muestra la canalización OCR de imagen a diseño HTML – cómo usar Aspose](/images/ocr-pipeline.png "cómo usar aspose")
+
 
 ---
 
@@ -262,6 +262,6 @@ Pruébalo, ajusta la configuración y observa cómo Aspose convierte fácilmente
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Extraer texto de imagen C# con selección de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Convertir imagen a texto – Realizar OCR en una imagen desde URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Reconocer texto en imagen con Aspose OCR para varios idiomas](/ocr/english/net/ocr-settings/working-with-different-languages/)
+- [Extraer texto de imagen C# con selección de idioma usando Aspose.OCR](/ocr/es/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Convertir imagen a texto – Realizar OCR en una imagen desde URL](/ocr/es/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Reconocer texto en imagen con Aspose OCR para varios idiomas](/ocr/es/net/ocr-settings/working-with-different-languages/)

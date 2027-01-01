@@ -251,7 +251,7 @@ Artık **notları metne dönüştürmek** için tam, uçtan uca bir çözümün�
 
 Örneği istediğiniz gibi değiştirin, kendi sözlüklerinizi ekleyin ve deneyimlerinizi yorumlarda paylaşın. Kodlamanın tadını çıkarın!
 
-![El yazısı notlar için düzeltilmiş OCR çıktısını gösteren ekran görüntüsü](/images/ocr_handwritten_notes_result.png "ocr el yazısı notları çıktısı")
+
 
 ---
 

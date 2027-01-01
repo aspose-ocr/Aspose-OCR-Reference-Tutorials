@@ -202,7 +202,7 @@ class BatchExample
 
 ## Визуальное резюме
 
-![пример извлечения текстовых изображений](images/ocr-batch.png){alt="пример извлечения текстовых изображений"}
+
 
 Диаграмма показывает поток: **PNG‑файлы → коллекция ImageStream → OcrEngine (max parallelism) → OCR‑результаты → Консоль / downstream‑хранилище**.
 

@@ -148,7 +148,7 @@ Page 2: Additional text recognized on the second page.
 
 De console‑output toont aan dat de pijplijn end‑to‑end werkt voor **hoe OCR uit te voeren** op een groot gescand document.  
 
-![hoe OCR uit te voeren op een gescande TIFF‑afbeelding](/images/ocr-java-example.png "Illustratie van hoe OCR uit te voeren op een gescande TIFF‑afbeelding")  
+  
 
 [hoe OCR uit te voeren op een gescande TIFF‑afbeelding](/images/ocr-java-example.png "Illustratie van hoe OCR uit te voeren op een gescande TIFF‑afbeelding")  
 

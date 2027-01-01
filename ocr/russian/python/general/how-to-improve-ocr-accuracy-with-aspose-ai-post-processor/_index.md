@@ -295,6 +295,6 @@ if __name__ == "__main__":
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Улучшить точность OCR с помощью Aspose OCR & AI пост‑процессора](/ocr/english/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/)
-- [Как улучшить OCR с помощью Aspose OCR & AI – пошаговое руководство](/ocr/english/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide/)
-- [Повысить точность OCR с помощью Aspose OCR – полное руководство по Python](/ocr/english/python-java/general/improve-ocr-accuracy-with-aspose-ocr-complete-python-guide/)
+- [Улучшить точность OCR с помощью Aspose OCR & AI пост‑процессора](/ocr/ru/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/)
+- [Как улучшить OCR с помощью Aspose OCR & AI – пошаговое руководство](/ocr/ru/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide/)
+- [Повысить точность OCR с помощью Aspose OCR – полное руководство по Python](/ocr/ru/python-java/general/improve-ocr-accuracy-with-aspose-ocr-complete-python-guide/)

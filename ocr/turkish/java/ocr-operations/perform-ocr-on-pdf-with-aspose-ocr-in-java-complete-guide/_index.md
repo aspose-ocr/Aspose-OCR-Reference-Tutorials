@@ -65,7 +65,7 @@ Bu öğreticide, Aspose OCR Java kütüphanesini kullanarak **extract text from 
 
 Ek yerel ikili dosyalar, gizli yapılandırma dosyaları yok—sadece saf Java ve tek bir Maven koordinatı.
 
-![PDF üzerinde OCR akış diyagramı](images/ocr-workflow.png "PDF üzerinde OCR akışı")
+
 
 *(Görsel alt metni: PDF üzerinde OCR akış diyagramı)*
 
@@ -231,6 +231,6 @@ Kodlamaktan keyif alın ve PDF'lerinizin her zaman aranabilir olmasını dileriz
 
 ## İlgili Öğreticiler
 
-- [PDF Metnini Tanıma – Aspose.OCR for Java ile OCR İşlemleri](/ocr/english/java/ocr-operations/)
-- [Aspose.OCR for Java'da PDF Belgelerini OCR ile Tanıma](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [Aspose.OCR for Java kullanarak URL'den görüntüdeki metni nasıl çıkarılır](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [PDF Metnini Tanıma – Aspose.OCR for Java ile OCR İşlemleri](/ocr/tr/java/ocr-operations/)
+- [Aspose.OCR for Java'da PDF Belgelerini OCR ile Tanıma](/ocr/tr/java/ocr-operations/recognize-pdf/)
+- [Aspose.OCR for Java kullanarak URL'den görüntüdeki metni nasıl çıkarılır](/ocr/tr/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

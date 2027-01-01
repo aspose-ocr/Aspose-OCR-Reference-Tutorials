@@ -209,7 +209,7 @@ Zeker. Stel `MaxDegreeOfParallelism` in op `1` of `2`. De batch duurt langer, ma
 
 Als je een snel diagram wilt, stel je dit stroomdiagram voor:
 
-![Create searchable pdf workflow – shows input folder → preprocessing → OCR → searchable PDF output](/images/ocr-workflow.png)
+
 
 *Afbeeldings‑alt‑tekst:* **Create searchable pdf workflow diagram** – toont batch OCR‑verwerking, conversie en deskew‑stappen.
 

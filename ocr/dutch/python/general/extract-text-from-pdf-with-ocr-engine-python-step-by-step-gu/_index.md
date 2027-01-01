@@ -40,7 +40,7 @@ Aan het einde van deze tutorial heb je een script dat betrouwbaar **tekst uit PD
 
 ---
 
-![Diagram dat de OCR-engine toont die een PDF verwerkt en gestructureerde tekst output.](images/ocr_flow.png "tekst uit pdf diagram")
+
 
 *Afbeeldingsalttekst: tekst uit pdf diagram dat OCR-verwerkingsstappen illustreert.*
 

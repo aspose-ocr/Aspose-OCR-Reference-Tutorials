@@ -63,7 +63,7 @@ url: /ko/net/ocr-optimization/aspose-ocr-gpu-recognize-text-image-from-tiff-with
 
 ---
 
-![Aspose OCR GPU processing diagram showing CPU fallback](/images/aspose-ocr-gpu-diagram.png){: .align-center alt="aspose ocr gpu"}
+
 
 ## 단계 1: GPU 가속 활성화 (선택 사항)
 
@@ -238,6 +238,6 @@ GPU 가속은 고해상도·다중 페이지 TIFF에서 가장 큰 효과를 발
 
 ## 관련 튜토리얼
 
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Extract Text from Image – Recognize Line with Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/ko/net/ocr-optimization/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/ko/net/ocr-optimization/prepare-rectangles/)
+- [Extract Text from Image – Recognize Line with Aspose.OCR](/ocr/ko/net/image-and-drawing-recognition/recognize-line/)

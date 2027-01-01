@@ -39,7 +39,7 @@ url: /ar/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-with-a
 
 هذا كل شيء. إذا كان لديك هذه المتطلبات، فأنت جاهز للبدء.
 
-![مخطط يوضح سير عمل OCR – كيفية استخدام OCR لاستخراج النص من صورة](/images/ocr-workflow.png)
+
 
 ## الخطوة 1: تثبيت Aspose.OCR وإضافة المساحات الاسمية
 

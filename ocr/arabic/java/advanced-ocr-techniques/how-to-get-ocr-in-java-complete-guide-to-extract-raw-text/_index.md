@@ -61,7 +61,7 @@ url: /ar/java/advanced-ocr-techniques/how-to-get-ocr-in-java-complete-guide-to-e
 
 المتطلبات الأساسية قليلة: Java 8+ مثبت، بيئة تطوير متوافقة مع Maven (IntelliJ، Eclipse، أو VS Code)، وصورة نموذجية تحتوي على أحرف مكتوبة يدويًا. إذا كان أي منها غير متوفر، فقط احصل على JDK من Oracle والصورة من هاتفك—لا مشكلة.
 
-![مخطط يوضح سير عمل OCR، يظهر كيف تحصل على النص الخام من صورة](/images/ocr-workflow.png){: .center alt="سير عمل كيفية الحصول على النص الخام من OCR"}
+
 
 ---
 
@@ -268,6 +268,6 @@ mvn compile exec:java -Dexec.mainClass=SpellCorrectDemo
 
 ## دروس ذات صلة
 
-- [كيفية OCR نص الصورة مع اللغة باستخدام Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [استخراج النص من صورة جافا باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [التعرف على نص الصورة باستخدام Aspose OCR – دليل OCR كامل لجافا](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [كيفية OCR نص الصورة مع اللغة باستخدام Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-language-selection/)
+- [استخراج النص من صورة جافا باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [التعرف على نص الصورة باستخدام Aspose OCR – دليل OCR كامل لجافا](/ocr/ar/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

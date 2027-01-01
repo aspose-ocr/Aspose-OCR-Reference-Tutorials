@@ -241,4 +241,4 @@ Vyzkoušejte to na svých PDF, upravte seznam stránek a uvidíte, jak rychle m�
 
 ---
 
-![jak OCR PDF](/images/how-to-ocr-pdf.png "jak OCR PDF – příklad Aspose OCR")
+

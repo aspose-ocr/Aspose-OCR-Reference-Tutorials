@@ -212,4 +212,4 @@ Bereit für den nächsten Schritt? Tauschen Sie das PNG gegen einen gescannten B
 
 Viel Spaß beim Coden, und möge Ihre OCR immer punktgenau sein! 
 
-![Text aus PNG extrahieren Beispiel](/images/extract-text-from-png.png "Text aus PNG – Aspose OCR Demo")
+

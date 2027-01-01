@@ -210,6 +210,6 @@ Ahora sabes cómo **convertir JPG a texto** en C# usando Aspose OCR. El tutorial
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo realizar OCR en C# – Extraer texto de una imagen usando Aspose OCR](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-with-aspose/)
-- [Convertir imagen a texto en C# con Aspose OCR – Guía paso a paso](/ocr/english/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
-- [Extraer texto de imagen en C# con selección de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Cómo realizar OCR en C# – Extraer texto de una imagen usando Aspose OCR](/ocr/es/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-with-aspose/)
+- [Convertir imagen a texto en C# con Aspose OCR – Guía paso a paso](/ocr/es/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
+- [Extraer texto de imagen en C# con selección de idioma usando Aspose.OCR](/ocr/es/net/ocr-configuration/ocr-operation-with-language-selection/)

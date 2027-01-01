@@ -38,7 +38,7 @@ Mindent lefedünk, amire szükséged lesz: a szükséges könyvtárat, hogyan á
 
 Ennyi. Nincs nehéz függőség, nincs külső szolgáltatás, csak tiszta Python.
 
-![run OCR on image példa, amely egy beolvasott számlát mutat](/images/run-ocr-on-image.png)
+
 
 *Alt text: run OCR on image példa – beolvasott számla feldolgozása*
 

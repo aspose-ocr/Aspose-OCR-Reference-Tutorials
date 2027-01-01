@@ -278,6 +278,6 @@ public class SimpleOcr {
 
 以下教學與本指南緊密相關，能幫助你進一步掌握 API 功能，並探索在專案中使用的其他實作方式：
 
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [image to text java: Convert Image to Text with Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/zh-hant/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/zh-hant/java/ocr-operations/perform-ocr-language-selection/)
+- [image to text java: Convert Image to Text with Aspose.OCR](/ocr/zh-hant/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

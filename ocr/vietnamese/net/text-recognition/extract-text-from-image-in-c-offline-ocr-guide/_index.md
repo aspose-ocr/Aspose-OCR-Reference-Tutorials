@@ -147,7 +147,7 @@ class OfflineModeTutorial
 
 Chạy chương trình (`dotnet run` từ terminal hoặc nhấn F5 trong Visual Studio) và quan sát đầu ra console. Nếu mọi thứ được cấu hình đúng, bạn vừa **trích xuất văn bản từ hình ảnh** mà không bao giờ rời khỏi máy của mình.
 
-![trích xuất văn bản từ hình ảnh bằng chế độ offline của Aspose OCR](extract-text-image.png)
+
 
 *Văn bản thay thế ảnh: “trích xuất văn bản từ hình ảnh bằng chế độ offline của Aspose OCR”*  
 

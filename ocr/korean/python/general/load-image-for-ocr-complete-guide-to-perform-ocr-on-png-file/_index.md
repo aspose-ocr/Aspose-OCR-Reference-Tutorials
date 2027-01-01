@@ -59,7 +59,7 @@ Ever needed to **load image for OCR** but weren’t sure how to hook up proper d
 
 `aocr`에 대한 사전 경험은 필요하지 않습니다; Python 3이 설치되어 있고 읽고 싶은 이미지가 있으면 됩니다. 시작해봅시다.
 
-![OCR용 이미지 로드 예시](assets/load-image-ocr.png "Python에서 OCR용 이미지를 로드하는 예시")
+
 
 ## 사전 요구 사항
 
@@ -238,6 +238,6 @@ if __name__ == "__main__":
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/ko/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/ko/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/ko/net/ocr-optimization/)

@@ -127,7 +127,7 @@ Na koniec wypisz wyodrębniony tekst w konsoli — albo zapisz go do pliku, bazy
 
 Pełny program jest już gotowy do uruchomienia. Zbuduj i uruchom go, a zobaczysz czysty, czytelny tekst, mimo że źródłowy obraz był przechylony i zaszumiony.
 
-![przykład jak prostować obraz](/images/deskew-demo.png "Demo jak prostować obraz przy użyciu Aspose OCR")
+
 
 *Powyższy zrzut ekranu pokazuje przed‑ i po‑obróbkę prostowanego obrazu, ilustrując wpływ pipeline’u wstępnego przetwarzania.*
 

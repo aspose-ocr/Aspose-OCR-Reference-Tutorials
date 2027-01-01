@@ -44,7 +44,7 @@ dotnet add package Aspose.OCR
 
 Hepsi bu—ekstra DLL yok, yerel bağımlılık yok.
 
-![Visual Studio'da Aspose.OCR referansını gösteren ekran görüntüsü](/images/how-to-download-ocr-russian.png "Visual Studio'da Russian için OCR dil paketinin nasıl indirileceği")
+
 
 *Görsel alt metni: “Visual Studio'da Russian için OCR dil paketinin nasıl indirileceği”*
 

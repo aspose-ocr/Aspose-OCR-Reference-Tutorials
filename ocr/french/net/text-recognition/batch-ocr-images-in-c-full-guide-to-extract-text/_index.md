@@ -160,4 +160,4 @@ Prochaines étapes ? Essayez d'ajouter une interface simple avec WinForms ou W
 
 Bon codage, et que vos lots OCR soient sans erreur !  
 
-![Diagram of batch OCR images process](batch-ocr-images-diagram.png "Batch OCR images workflow")
+

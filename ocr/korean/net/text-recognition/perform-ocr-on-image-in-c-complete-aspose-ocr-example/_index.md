@@ -50,7 +50,7 @@ C# 콘솔 앱에서 **이미지에 OCR을 수행**하고 텍스트를 추출해 
 
 이 튜토리얼에서는 이미지를 로드하고, 문자를 추출하고, 결과를 예쁘게 포맷된 JSON으로 변환한 뒤 **save json file c#** 로 디스크에 저장하는 **aspose ocr example**을 단계별로 살펴보겠습니다. 끝까지 따라오시면 어떤 .NET 프로젝트에도 바로 넣어 사용할 수 있는 독립 실행형 프로그램을 얻게 됩니다.
 
-![Perform OCR on image example](perform-ocr-on-image.png "Screenshot showing OCR result – perform ocr on image")
+
 
 ## 달성할 내용
 
@@ -271,6 +271,6 @@ JSON saved to C:\Projects\OcrDemo\result.json
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 추가적인 API 기능을 마스터하고 다양한 구현 방식을 탐색할 수 있도록 돕습니다.
 
-- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/ko/net/text-recognition/get-result-as-json/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/ko/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/ko/net/image-and-drawing-recognition/recognize-image-from-stream/)

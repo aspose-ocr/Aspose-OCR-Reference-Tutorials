@@ -40,7 +40,7 @@ Het punt is—de meeste ontwikkelaars grijpen naar een synchronische bibliotheek
 
 > **Prerequisite**: Python 3.8+ en een Aspose OCR Cloud licentiebestand (`Aspose.OCR.Java.lic`). Er zijn geen andere third‑party pakketten vereist.
 
-![workflow voor tekst uit afbeelding extraheren](workflow.png){: .align-center alt="workflow voor tekst uit afbeelding extraheren"}
+
 
 ## Tekst uit afbeelding extraheren – Async OCR overzicht
 

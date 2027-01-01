@@ -171,6 +171,6 @@ You now know **how to use OCR** in C# to **extract Cyrillic text**, **preprocess
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [AspOCR Nasıl Kullanılır: .NET için Görüntü OCR Filtrelerini Ön İşleme](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [C#’ta OCR Metni Nasıl Çıkarılır – Tam Adım Adım Kılavuz](/ocr/english/net/text-recognition/how-to-extract-ocr-text-in-c-complete-step-by-step-guide/)
-- [Aspose OCR JSON Sonucu Görüntü Tanıma İçin Nasıl Kullanılır](/ocr/english/net/text-recognition/get-result-as-json/)
+- [AspOCR Nasıl Kullanılır: .NET için Görüntü OCR Filtrelerini Ön İşleme](/ocr/tr/net/ocr-optimization/preprocessing-filters-for-image/)
+- [C#’ta OCR Metni Nasıl Çıkarılır – Tam Adım Adım Kılavuz](/ocr/tr/net/text-recognition/how-to-extract-ocr-text-in-c-complete-step-by-step-guide/)
+- [Aspose OCR JSON Sonucu Görüntü Tanıma İçin Nasıl Kullanılır](/ocr/tr/net/text-recognition/get-result-as-json/)

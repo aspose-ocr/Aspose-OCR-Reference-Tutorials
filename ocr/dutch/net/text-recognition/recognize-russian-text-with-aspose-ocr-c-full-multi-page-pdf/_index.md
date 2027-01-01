@@ -177,7 +177,7 @@ Vervang de `Console.WriteLine`‑aanroepen door `File.AppendAllText("output.txt"
 
 ## Afbeeldingsillustratie
 
-![voorbeeld van Russische tekst herkennen](/images/recognize-russian-text.png "Screenshot die OCR-output voor Russische tekst toont")
+
 
 *De bovenstaande afbeelding toont de console‑output wanneer **Russische tekst herkennen** wordt uitgevoerd op een PDF met gemengde talen.*
 

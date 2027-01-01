@@ -43,7 +43,7 @@ In deze tutorial lopen we alles door wat je moet weten: van het installeren van 
 
 Geen externe services, geen cloud‑sleutels — alleen lokale code die in seconden draait.
 
-![voorbeeld van OCR uitvoeren](/images/ocr-example.png "hoe OCR uit te voeren op een TIFF‑document")
+
 
 *Afbeeldings‑alt‑tekst: hoe OCR uit te voeren op een TIFF‑document – voorbeeld van geëxtraheerde tekst.*
 

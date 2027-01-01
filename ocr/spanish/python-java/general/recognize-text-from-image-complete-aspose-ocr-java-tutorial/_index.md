@@ -40,7 +40,7 @@ Sin bibliotecas nativas adicionales, sin claves de nube—solo Java puro.
 
 ---
 
-![reconocer texto de imagen usando Aspose OCR](image.png)
+
 
 *Texto alternativo: reconocer texto de imagen usando Aspose OCR*
 

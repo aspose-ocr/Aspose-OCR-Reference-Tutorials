@@ -166,7 +166,7 @@ These tweaks make the **java ocr example** versatile enough for multi‑language
 
 Below is a simple diagram that shows the flow from **image to text java** processing.  
 
-![Diagram of image to text java workflow – load image, pre‑process (deskew, binarization), OCR, output text](image-to-text-java-workflow.png)
+
 
 ## Testing Your Setup
 

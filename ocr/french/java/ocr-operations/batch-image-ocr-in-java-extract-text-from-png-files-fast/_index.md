@@ -223,4 +223,4 @@ Prêt pour l’étape suivante ? Essayez de changer la langue en français, ex
 
 Bon codage, et que votre extraction de texte soit rapide et précise ! 
 
-![Diagram showing parallel OCR workers handling multiple PNG files](/images/batch-ocr-diagram.png){: .center alt="Batch image OCR processing diagram"}
+

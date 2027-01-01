@@ -205,6 +205,6 @@ Des questions ou un problème rencontré ? Laissez un commentaire ci‑dessous
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Reconnaître le texte PDF – Opérations OCR avec Aspose.OCR pour Java](/ocr/english/java/ocr-operations/)
-- [Reconnaissance OCR de documents PDF dans Aspose.OCR pour Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [Convertir des images en PDF C# – Enregistrer le résultat OCR multipage](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
+- [Reconnaître le texte PDF – Opérations OCR avec Aspose.OCR pour Java](/ocr/fr/java/ocr-operations/)
+- [Reconnaissance OCR de documents PDF dans Aspose.OCR pour Java](/ocr/fr/java/ocr-operations/recognize-pdf/)
+- [Convertir des images en PDF C# – Enregistrer le résultat OCR multipage](/ocr/fr/net/ocr-optimization/save-multipage-result-as-document/)

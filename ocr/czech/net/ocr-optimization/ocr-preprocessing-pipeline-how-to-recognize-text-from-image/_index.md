@@ -214,4 +214,4 @@ Jste připraveni na další krok? Zkuste zpracovat dávku souborů pomocí pipel
 
 ---
 
-![Diagram ocr preprocessing pipeline zobrazující kroky: načíst obrázek → inteligentní narovnání → redukce šumu → OCR → výstup textu](ocr-preprocessing-pipeline.png "diagram ocr preprocessing pipeline")
+

@@ -71,7 +71,7 @@ Bu öğreticide, IronOCR kütüphanesini kullanarak **recognize pdf text**, **co
 
 Eğer bunlara sahipseniz, başlayalım.
 
-![ocr protected pdf workflow](ocr-protected-pdf.png "ocr protected pdf workflow")
+
 
 ## OCR Korumalı PDF: Ortamı Kurma
 
@@ -277,6 +277,6 @@ Sorularınız mı var ya da garip bir PDF ile mi karşılaştınız? Aşağıya 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.OCR ile .NET'te PDF OCR Nasıl Yapılır](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Görüntüleri PDF'e Dönüştür C# – Çok Sayfalı OCR Sonucunu Kaydet](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
+- [Aspose.OCR ile .NET'te PDF OCR Nasıl Yapılır](/ocr/tr/net/text-recognition/recognize-pdf/)
+- [Görüntüleri PDF'e Dönüştür C# – Çok Sayfalı OCR Sonucunu Kaydet](/ocr/tr/net/ocr-optimization/save-multipage-result-as-document/)
 - [Aspose.OCR kullanarak .NET'te PDF OCR Nasıl Yapılır (Çince)](/ocr/hongkong/net/text-recognition/recognize-pdf/)

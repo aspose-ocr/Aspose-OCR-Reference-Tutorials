@@ -173,7 +173,7 @@ Si la imagen está completamente en blanco, `ocrResult.Text` será una cadena va
 
 ## Visión general visual
 
-![Extract text from image flow diagram](ocr_flow.png "Extract text from image")
+
 
 El diagrama anterior ilustra la canalización: **crear motor OCR → aplicar filtro mediano → cargar imagen para OCR → ejecutar reconocimiento OCR → obtener texto**. Es una referencia rápida que puedes colocar en tu escritorio.
 

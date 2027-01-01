@@ -48,7 +48,7 @@ url: /th/net/text-recognition/how-to-create-searchable-pdf-from-jpg-step-by-step
 
 ต่อไปเราจะอธิบายแต่ละขั้นตอน, บอกเหตุผลว่า *ทำไม* ถึงสำคัญ, และแสดงโค้ดที่ต้องใช้อย่างแม่นยำ.
 
-![แผนภาพแสดงกระบวนการ: JPG → OCR engine → searchable PDF](/images/create-searchable-pdf-flow.png "แผนภาพแสดงวิธีสร้าง searchable PDF จาก JPG ด้วย OCR")
+
 
 *ข้อความแทน: แผนภาพแสดงวิธีสร้าง searchable PDF จาก JPG ด้วย OCR.*
 

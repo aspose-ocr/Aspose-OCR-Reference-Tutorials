@@ -122,7 +122,7 @@ La maggior parte dei documenti scansionati sono PDF multipagina, quindi dobbiamo
 
 Il file risultante (`combined_searchable.pdf`) contiene testo selezionabile e ricercabile sotto ogni immagine della pagina—esattamente ciò di cui hai bisogno per **creare PDF ricercabile** da fonti scansionate.
 
-![Esempio di creazione PDF ricercabile](/images/create-searchable-pdf.png "esempio di creazione pdf ricercabile")
+
 
 *Testo alternativo dell'immagine: esempio di creazione pdf ricercabile che mostra un PDF combinato con testo ricercabile.*
 

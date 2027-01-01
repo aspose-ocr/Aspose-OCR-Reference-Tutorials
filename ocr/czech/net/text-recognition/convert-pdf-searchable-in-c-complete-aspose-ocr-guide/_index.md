@@ -49,7 +49,7 @@ Než se ponoříme, ujistěte se, že máte následující:
 
 Pokud některý z nich chybí, pořiďte si ho nyní – jinak se kód nepřeloží.
 
-![convert pdf searchable example](convert-pdf-searchable.png){: .center alt="convert pdf searchable example"}
+
 
 ## Krok 1: Inicializace OCR enginu (srdce **convert pdf searchable**)
 

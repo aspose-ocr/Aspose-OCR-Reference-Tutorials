@@ -113,7 +113,7 @@ Aspose にはオンデマンドで取得できる言語パックが同梱され�
 
 これが待ち望んでいた **convert image to text** の瞬間です。
 
-![c# OCR tutorial – sample output of recognized text](/images/ocr-sample-output.png)
+
 
 *Alt text: JPEG 画像から抽出されたテキストを示す c# OCR tutorial*.
 

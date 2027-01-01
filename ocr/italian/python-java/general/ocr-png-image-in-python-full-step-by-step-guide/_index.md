@@ -305,5 +305,5 @@ Abbiamo preso uno snippet semplice e lo abbiamo trasformato in un flusso di lavo
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come Impostare il Valore di Soglia nel Riconoscimento OCR di Immagini](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [Riconosci testo immagine con Aspose OCR per più lingue](/ocr/english/net/ocr-settings/working-with-different-languages/)
+- [Come Impostare il Valore di Soglia nel Riconoscimento OCR di Immagini](/ocr/it/net/ocr-settings/set-threshold-value/)
+- [Riconosci testo immagine con Aspose OCR per più lingue](/ocr/it/net/ocr-settings/working-with-different-languages/)

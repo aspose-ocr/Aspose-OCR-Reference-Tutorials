@@ -174,6 +174,6 @@ class Program
 
 以下のチュートリアルは本ガイドで示した手法を基にした、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説とともに完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [C# で Windows.Media.Ocr を使用してテキスト画像を認識する – 完全 OCR ガイド](/ocr/english/net/text-recognition/recognize-text-image-in-c-full-ocr-guide/)
-- [C# で OCR を使用する方法 – 画像からテキストを非同期で抽出](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-asynchronously/)
-- [C# で OCR を使用する方法 – Aspose OCR で画像からテキストを抽出](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-with-aspose-ocr/)
+- [C# で Windows.Media.Ocr を使用してテキスト画像を認識する – 完全 OCR ガイド](/ocr/ja/net/text-recognition/recognize-text-image-in-c-full-ocr-guide/)
+- [C# で OCR を使用する方法 – 画像からテキストを非同期で抽出](/ocr/ja/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-asynchronously/)
+- [C# で OCR を使用する方法 – Aspose OCR で画像からテキストを抽出](/ocr/ja/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-with-aspose-ocr/)

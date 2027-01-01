@@ -194,6 +194,6 @@ Lycka till med kodandet, och må dina OCR‑pipelines alltid vara träffsäkra!
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man OCR‑läser bildtext med språk med Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extrahera text från bilder med Aspose.OCR – Tillåtna tecken](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
-- [Hur man extraherar text från bild via URL med Aspose.OCR för Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Hur man OCR‑läser bildtext med språk med Aspose.OCR](/ocr/sv/java/ocr-operations/perform-ocr-language-selection/)
+- [Extrahera text från bilder med Aspose.OCR – Tillåtna tecken](/ocr/sv/java/advanced-ocr-techniques/specify-allowed-characters/)
+- [Hur man extraherar text från bild via URL med Aspose.OCR för Java](/ocr/sv/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

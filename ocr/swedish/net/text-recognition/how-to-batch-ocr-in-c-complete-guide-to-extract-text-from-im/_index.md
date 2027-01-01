@@ -109,7 +109,7 @@ YOUR_DIRECTORY/doc3.tif: Shipping Manifest – Batch 07 – Items:
 
 Kodsnutten ovan skriver ut en kort förhandsgranskning, vilket är praktiskt när du har dussintals filer och bara vill verifiera att OCR faktiskt plockar upp text.
 
-![how to batch OCR preview](/images/batch-ocr-preview.png "Illustration of how to batch OCR results in console")
+
 
 > **Kantfall:** Om `result.Text` är tomt, triggas återuppringningen ändå. Du kanske vill logga en varning eller flytta filen till en “needs‑review”-mapp. Detta säkerställer att du inte tyst förlorar data under **batch‑textutdragning**.
 

@@ -146,7 +146,7 @@ public class ThaiOcrDemo {
 }
 ```
 
-![이미지에서 OCR 실행 예시](image.png "이미지에서 OCR 실행 예시 – PNG에서 태국어 텍스트를 추출하는 Java 코드")
+
 
 ## 5단계: 일반적인 변형 및 예외 상황
 

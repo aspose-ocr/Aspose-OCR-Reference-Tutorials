@@ -290,6 +290,6 @@ Pokud narazíte na problémy – například se obrázek nenačte nebo se tabu
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl ovládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Extrahovat text z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
-- [Zlepšení přesnosti OCR pomocí kontroly pravopisu v obrázcích](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
-- [Zlepšení přesnosti OCR – režim detekce oblastí v OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
+- [Extrahovat text z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/cs/net/ocr-optimization/)
+- [Zlepšení přesnosti OCR pomocí kontroly pravopisu v obrázcích](/ocr/cs/net/ocr-optimization/result-correction-with-spell-checking/)
+- [Zlepšení přesnosti OCR – režim detekce oblastí v OCR](/ocr/cs/net/text-recognition/ocr-detect-areas-mode/)

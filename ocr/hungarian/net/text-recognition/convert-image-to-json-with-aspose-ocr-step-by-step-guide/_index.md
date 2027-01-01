@@ -51,7 +51,7 @@ Ez minden – nincs extra szolgáltatás, nincs külső API‑kulcs. Kész? Mer�
 
 ## Kép konvertálása JSON-re az Aspose OCR-rel
 
-![convert image to json example](image.png "convert image to json example")
+
 
 Below is a **complete, self‑contained program** that does everything from engine creation to file writing. Each block is annotated so you can see *why* we do what we do.
 

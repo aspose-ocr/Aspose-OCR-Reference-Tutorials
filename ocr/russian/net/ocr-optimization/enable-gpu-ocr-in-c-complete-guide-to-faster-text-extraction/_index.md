@@ -297,7 +297,7 @@ A: Запускайте несколько экземпляров `OcrEngine`, �
 
 ---
 
-![схема процесса включения GPU OCR](workflow.png "Диаграмма, иллюстрирующая процесс enable GPU OCR от загрузки изображения до вывода текста")
+
 
 ---
 
@@ -305,6 +305,6 @@ A: Запускайте несколько экземпляров `OcrEngine`, �
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Extract Text from Image Using Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/ru/net/ocr-optimization/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/ru/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extract Text from Image Using Aspose.OCR .NET](/ocr/ru/net/image-and-drawing-recognition/)

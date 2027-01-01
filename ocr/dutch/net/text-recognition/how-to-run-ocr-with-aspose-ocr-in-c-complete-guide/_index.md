@@ -40,7 +40,7 @@ Stel je voor dat je een uitgaven‑tracking app bouwt en je moet regelitems hale
 
 Er is geen extra configuratie nodig; de bibliotheek wordt geleverd met alle benodigde OCR‑modellen.
 
-![Bonafbeelding voor OCR-verwerking – hoe OCR uit te voeren](receipt.png)
+
 
 > *Alt‑tekst: Bonafbeelding voor OCR-verwerking – hoe OCR uit te voeren*
 

@@ -41,7 +41,7 @@ Ayrıca aradığınız ikincil konuları da serpiştireceğiz: **görüntüden m
 
 > **Önkoşul:** .NET 6+ (veya .NET Framework 4.7.2) ve uyumlu bir GPU. GPU’nuz yoksa kod sorunsuz bir şekilde CPU moduna geri dönecektir.
 
-![C#'ta GPU hızlandırmalı OCR kullanımı](ocr-gpu.png "GPU kullanımını gösteren OCR örneği")
+
 
 *Image alt text: GPU hızlandırmalı OCR illüstrasyonu*
 

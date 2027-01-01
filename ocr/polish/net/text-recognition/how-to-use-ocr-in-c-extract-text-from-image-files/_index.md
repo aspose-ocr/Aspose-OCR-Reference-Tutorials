@@ -200,4 +200,4 @@ Gotowy na kolejny krok? Spróbuj przetworzyć stronę PDF przekonwertowaną na o
 
 Jeśli masz pytania dotyczące wydajności, wsparcia językowego lub obsługi błędów, zostaw komentarz poniżej. Miłego kodowania i przyjemności z zamieniania obrazów w czysty tekst!  
 
-![diagram jak używać OCR](ocr-process.png "Diagram przedstawiający przepływ pracy OCR od ładowania obrazu do wyodrębniania tekstu")
+

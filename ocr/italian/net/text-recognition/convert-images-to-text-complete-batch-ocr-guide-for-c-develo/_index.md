@@ -180,7 +180,7 @@ Ora la tua applicazione **processa le immagini con OCR** in tempo reale, trasfor
 
 ## Riepilogo Visivo
 
-![esempio di conversione immagini in testo](/images/convert-images-to-text.png "diagramma del flusso di lavoro di conversione immagini in testo")
+
 
 *Il diagramma sopra visualizza il flusso end‑to‑end: immagini in ingresso → batch OCR → file di testo semplice.*
 

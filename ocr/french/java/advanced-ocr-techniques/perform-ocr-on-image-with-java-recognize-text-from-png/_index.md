@@ -217,7 +217,7 @@ Vous devriez voir le **texte corrigé** affiché, confirmant que vous avez réus
 
 ## Résumé visuel
 
-![Perform OCR on image example](/images/ocr-example.png){alt="effectuer OCR sur image – avant et après correction orthographique"}
+
 
 Le screenshot illustre un PNG bruyant à gauche et le résultat propre, corrigé orthographiquement, à droite.
 

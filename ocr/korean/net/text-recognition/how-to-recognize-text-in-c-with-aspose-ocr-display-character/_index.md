@@ -149,7 +149,7 @@ Evaluation limit remaining: 9873
 
 이미지 내용과 현재 할당량에 따라 숫자는 다르겠지만 구조는 동일합니다.
 
-![텍스트 인식 예시](ocr-screenshot.png "텍스트 인식 예시")
+
 
 ## 일반 질문 및 엣지 케이스
 

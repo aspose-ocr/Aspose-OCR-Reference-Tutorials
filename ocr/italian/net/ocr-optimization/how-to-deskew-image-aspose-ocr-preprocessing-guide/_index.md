@@ -213,4 +213,4 @@ Pronto per la prossima sfida? Prova a inviare un PDF multi‑pagina nella stessa
 
 Hai domande o un caso limite strano? Lascia un commento e risolviamo insieme. Buon coding!  
 
-![how to deskew image example](deskew-example.png "how to deskew image example")
+

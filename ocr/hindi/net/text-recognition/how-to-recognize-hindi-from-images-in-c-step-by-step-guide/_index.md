@@ -242,4 +242,4 @@ If you found this guide helpful, give it a star, share it with a teammate, or di
 
 ---  
 
-![हिंदी पहचान का उदाहरण](images/hindi_ocr_demo.png)
+

@@ -181,4 +181,4 @@ Przeszliśmy przez przejrzysty, kompleksowy **podstawowy przykład OCR**, który
 
 Masz pytania dotyczące przypadków brzegowych, pakietów językowych lub optymalizacji wydajności? zostaw komentarz poniżej i szczęśliwego kodowania! 
 
-![how to ocr python example](/images/ocr-python-example.png "Screenshot of how to ocr python script output")
+

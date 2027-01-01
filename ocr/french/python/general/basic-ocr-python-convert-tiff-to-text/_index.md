@@ -84,7 +84,7 @@ Date: 2024-07-15
 
 Remarquez les *zéros* avant les lettres ? C’est un artefact OCR classique que nous corrigerons plus tard.
 
-![flux de travail basic ocr python](/images/ocr-workflow.png "basic ocr python workflow diagram")
+
 
 ---
 

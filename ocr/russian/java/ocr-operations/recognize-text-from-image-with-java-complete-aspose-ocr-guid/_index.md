@@ -74,7 +74,7 @@ url: /ru/java/ocr-operations/recognize-text-from-image-with-java-complete-aspose
 
 Если вы хотите быстро начать, просто скачайте JAR с сайта Aspose и добавьте его в classpath.
 
-![Диаграмма рабочего процесса распознавания текста с изображения и извлечения технического содержания](ocr-workflow.png){alt="диаграмма рабочего процесса распознавания текста с изображения"}
+
 
 ## Шаг 1: Инициализация движка Aspose OCR
 
@@ -198,6 +198,6 @@ Files.write(Paths.get("output.json"), json.getBytes(StandardCharsets.UTF_8));
 
 ## Связанные учебники
 
-- [распознавание текста с изображения с Aspose OCR – Полный учебник Java OCR](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Извлечение текста из изображения Java с Aspose.OCR в режиме Detect Areas](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Как распознать текст на изображении с языковой поддержкой с помощью Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [распознавание текста с изображения с Aspose OCR – Полный учебник Java OCR](/ocr/ru/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Извлечение текста из изображения Java с Aspose.OCR в режиме Detect Areas](/ocr/ru/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Как распознать текст на изображении с языковой поддержкой с помощью Aspose.OCR](/ocr/ru/java/ocr-operations/perform-ocr-language-selection/)

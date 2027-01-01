@@ -41,7 +41,7 @@ Také přidáme sekundární témata, která možná hledáte: **extract text im
 
 > **Požadavek:** .NET 6+ (nebo .NET Framework 4.7.2) a kompatibilní GPU. Pokud nemáte GPU, kód se elegantně přepne do režimu CPU.
 
-![Jak používat OCR ilustrace s GPU akcelerací](ocr-gpu.png "příklad použití OCR ukazující využití GPU")
+
 
 *Popisek obrázku: jak používat OCR ilustraci s GPU akcelerací*
 

@@ -222,4 +222,4 @@ Siap untuk langkah selanjutnya? Coba ganti bahasa ke Prancis, bereksperimen deng
 
 Selamat coding, semoga ekstraksi teks Anda cepat dan akurat! 
 
-![Diagram showing parallel OCR workers handling multiple PNG files](/images/batch-ocr-diagram.png){: .center alt="Diagram pemrosesan OCR gambar batch"}
+

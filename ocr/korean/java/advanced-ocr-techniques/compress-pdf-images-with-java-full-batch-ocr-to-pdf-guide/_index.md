@@ -284,6 +284,6 @@ Got questions or want to share your own tweaks? Drop a comment below, and happy 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [PDF 텍스트 인식 – Aspose.OCR for Java OCR 작업](/ocr/english/java/ocr-operations/)
-- [텍스트 이미지 인식 with Aspose OCR – 전체 Java OCR 튜토리얼](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Java에서 Aspose.OCR BufferedImage를 사용해 이미지 텍스트 변환](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [PDF 텍스트 인식 – Aspose.OCR for Java OCR 작업](/ocr/ko/java/ocr-operations/)
+- [텍스트 이미지 인식 with Aspose OCR – 전체 Java OCR 튜토리얼](/ocr/ko/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Java에서 Aspose.OCR BufferedImage를 사용해 이미지 텍스트 변환](/ocr/ko/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

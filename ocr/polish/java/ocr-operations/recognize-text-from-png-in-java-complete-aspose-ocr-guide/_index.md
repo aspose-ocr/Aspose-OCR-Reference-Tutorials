@@ -217,6 +217,6 @@ Następnie możesz zbadać:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [rozpoznawanie obrazu tekstowego z Aspose OCR – Pełny samouczek Java OCR](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [obraz na tekst java: konwersja obrazu na tekst z Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [Wyodrębnianie tekstu z obrazu Java z Aspose.OCR w trybie wykrywania obszarów](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [rozpoznawanie obrazu tekstowego z Aspose OCR – Pełny samouczek Java OCR](/ocr/pl/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [obraz na tekst java: konwersja obrazu na tekst z Aspose.OCR](/ocr/pl/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Wyodrębnianie tekstu z obrazu Java z Aspose.OCR w trybie wykrywania obszarów](/ocr/pl/java/ocr-operations/perform-ocr-detect-areas-mode/)

@@ -114,7 +114,7 @@ class DeskewExample
 ```
 
 > **Contoh gambar**  
-> ![contoh cara mengoreksi kemiringan gambar](/images/deskew-example.png "contoh cara mengoreksi kemiringan gambar")
+> 
 
 ### Mengapa Filter Deskew Diletakkan Pertama?
 
@@ -275,6 +275,6 @@ Cobalah pada kumpulan dokumen Anda sendiri, sesuaikan parameter filter, dan saks
 
 Tutorial berikut mencakup topik terkait yang memperluas teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/id/net/ocr-optimization/preprocessing-filters-for-image/)
+- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/id/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/id/net/ocr-settings/set-threshold-value/)

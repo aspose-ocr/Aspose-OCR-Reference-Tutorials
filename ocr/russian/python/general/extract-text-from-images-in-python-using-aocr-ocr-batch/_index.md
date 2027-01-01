@@ -321,6 +321,6 @@ python batch_ocr.py
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом гайде. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Извлечение текста из изображения с помощью Aspose OCR – пошаговое руководство](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Извлечение текста из изображений с использованием OCR‑операции по папкам](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Как пакетно выполнять OCR изображений со списком в Aspose.OCR для .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
+- [Извлечение текста из изображения с помощью Aspose OCR – пошаговое руководство](/ocr/ru/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Извлечение текста из изображений с использованием OCR‑операции по папкам](/ocr/ru/net/ocr-configuration/ocr-operation-with-folder/)
+- [Как пакетно выполнять OCR изображений со списком в Aspose.OCR для .NET](/ocr/ru/net/ocr-configuration/ocr-operation-with-list/)

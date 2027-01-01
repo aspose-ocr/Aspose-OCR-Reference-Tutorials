@@ -46,7 +46,7 @@ Wir decken alles ab, was Sie sich fragen könnten: warum Sie die arabische Sprac
 
 Es werden keine weiteren Drittanbieter‑Tools benötigt; Aspose übernimmt alles von der Bilddekodierung bis zur Verwaltung der Sprachmodelle.
 
-![Beispiel für Bildtext-Erkennung](/images/recognize-image-text-arabic-receipt.png "Diagramm, das die Erkennung von Bildtext aus einer arabischen Quittung zeigt")
+
 
 ## Schritt 1: Projekt einrichten und Aspose OCR installieren
 

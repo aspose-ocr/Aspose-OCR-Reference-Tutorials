@@ -235,6 +235,6 @@ if __name__ == "__main__":
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 숙달하고 자체 프로젝트에서 대체 구현 방식을 탐색하는 데 도움을 줍니다.
 
-- [Aspose OCR로 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [OCR에서 사각형을 준비하여 이미지에서 텍스트 추출하는 방법](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [이미지에서 텍스트 추출 – Aspose.OCR for .NET을 활용한 OCR 최적화](/ocr/english/net/ocr-optimization/)
+- [Aspose OCR로 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/ko/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [OCR에서 사각형을 준비하여 이미지에서 텍스트 추출하는 방법](/ocr/ko/net/ocr-optimization/prepare-rectangles/)
+- [이미지에서 텍스트 추출 – Aspose.OCR for .NET을 활용한 OCR 최적화](/ocr/ko/net/ocr-optimization/)

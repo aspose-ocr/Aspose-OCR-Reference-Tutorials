@@ -40,7 +40,7 @@ Vi går igenom varje steg – från att ladda bilden, till att köra **ocr image
 
 Proffstips: Båda Aspose‑biblioteken kräver en licens för produktionsbruk, men de levereras med en 30‑dagars gratis provperiod som är perfekt för inlärning.
 
-![konvertera bild till epub arbetsflödesdiagram](image.png "konvertera bild till epub arbetsflödesdiagram")
+
 
 ## Steg 1 – Konvertera bild till ePub: Ladda och OCR:a JPG‑en
 

@@ -352,6 +352,6 @@ Chúng tôi vừa cho bạn thấy cách
 
 ## Bạn nên học gì tiếp theo?
 
-- [Cách trích xuất bảng từ hình ảnh bằng Aspose.OCR cho .NET](/ocr/english/net/text-recognition/recognize-table/)
-- [Trích xuất Văn bản từ Hình ảnh – Tối ưu hoá OCR với Aspose.OCR cho .NET](/ocr/english/net/ocr-optimization/)
-- [Cách trích xuất Văn bản từ Hình ảnh bằng cách Chuẩn bị Các Hình chữ nhật trong OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Cách trích xuất bảng từ hình ảnh bằng Aspose.OCR cho .NET](/ocr/vi/net/text-recognition/recognize-table/)
+- [Trích xuất Văn bản từ Hình ảnh – Tối ưu hoá OCR với Aspose.OCR cho .NET](/ocr/vi/net/ocr-optimization/)
+- [Cách trích xuất Văn bản từ Hình ảnh bằng cách Chuẩn bị Các Hình chữ nhật trong OCR](/ocr/vi/net/ocr-optimization/prepare-rectangles/)

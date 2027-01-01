@@ -72,7 +72,7 @@ Tidak diperlukan pengalaman sebelumnya dengan Aspose; cukup dengan setup Java da
 
 Jika Anda lebih suka memulai cepat, cukup unduh JAR dari situs web Aspose dan tambahkan ke classpath Anda.
 
-![Diagram yang menunjukkan alur kerja OCR yang mengenali teks dari gambar dan mengekstrak konten teknis](ocr-workflow.png){alt="diagram alur kerja OCR yang mengenali teks dari gambar"}
+
 
 ## Langkah 1: Inisialisasi Aspose OCR Engine
 
@@ -196,6 +196,6 @@ Silakan tinggalkan komentar jika Anda menemukan kendala, atau bagikan bagaimana 
 
 ## Tutorial Terkait
 
-- [mengenali teks gambar dengan Aspose OCR – Tutorial Lengkap Java OCR](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Ekstrak Teks dari Gambar Java dengan Aspose.OCR Mode Deteksi Area](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [mengenali teks gambar dengan Aspose OCR – Tutorial Lengkap Java OCR](/ocr/id/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Ekstrak Teks dari Gambar Java dengan Aspose.OCR Mode Deteksi Area](/ocr/id/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/id/java/ocr-operations/perform-ocr-language-selection/)

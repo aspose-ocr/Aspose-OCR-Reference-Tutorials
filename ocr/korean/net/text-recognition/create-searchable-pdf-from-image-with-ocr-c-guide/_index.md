@@ -177,4 +177,4 @@ using (var file = new FileStream("output.pdf", FileMode.Create))
 
 *스캔한 아카이브를 검색 가능한 PDF로 변환할 준비가 되셨나요? 코드를 가져가 이미지에 지정하고 Aspose가 무거운 작업을 수행하도록 하세요. 즐거운 코딩 되세요!*
 
-![검색 가능한 PDF 생성 예시](/images/create-searchable-pdf.png "이미지에서 생성된 검색 가능한 PDF 일러스트레이션")
+

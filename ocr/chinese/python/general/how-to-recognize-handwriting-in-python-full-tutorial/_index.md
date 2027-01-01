@@ -36,7 +36,7 @@ url: /zh/python/general/how-to-recognize-handwriting-in-python-full-tutorial/
 
 如果这些都已准备好，下面开始吧。
 
-![How to recognize handwriting example](/images/handwritten-sample.jpg "How to recognize handwriting example")
+
 
 *(Alt text: “how to recognize handwriting example showing a scanned handwritten note”)*
 

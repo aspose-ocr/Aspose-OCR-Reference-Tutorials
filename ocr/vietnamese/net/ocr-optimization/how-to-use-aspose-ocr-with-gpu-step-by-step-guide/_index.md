@@ -30,7 +30,7 @@ Bạn đã bao giờ cần xử lý một đống hoá đơn đã quét nhanh ch
 
 Hãy nghĩ đây như một hướng dẫn nhanh trong lúc nghỉ cà phê—không có phần thừa, chỉ có những đoạn bạn có thể sao chép‑dán vào Visual Studio và xem phép màu diễn ra. Khi kết thúc, bạn sẽ có một ứng dụng console C# độc lập chạy trên bất kỳ máy Windows hiện đại nào có GPU NVIDIA hoặc AMD.
 
-![how to use aspose OCR with GPU](/images/aspose-gpu-example.png)
+
 
 ## Những Điều Cần Chuẩn Bị
 

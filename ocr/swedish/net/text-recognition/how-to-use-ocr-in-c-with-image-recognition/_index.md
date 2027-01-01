@@ -179,6 +179,6 @@ Känn dig fri att anpassa koden till ditt specifika användningsfall, och lycka 
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Använd Windows.Media.Ocr för att känna igen textbild i C# – Fullständig OCR‑guide](/ocr/english/net/text-recognition/recognize-text-image-in-c-full-ocr-guide/)
-- [Hur man använder OCR i C# – Extrahera text från bild asynkront](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-asynchronously/)
-- [Hur man använder OCR i C# – Extrahera text från bild med Aspose OCR](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-with-aspose-ocr/)
+- [Använd Windows.Media.Ocr för att känna igen textbild i C# – Fullständig OCR‑guide](/ocr/sv/net/text-recognition/recognize-text-image-in-c-full-ocr-guide/)
+- [Hur man använder OCR i C# – Extrahera text från bild asynkront](/ocr/sv/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-asynchronously/)
+- [Hur man använder OCR i C# – Extrahera text från bild med Aspose OCR](/ocr/sv/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-with-aspose-ocr/)

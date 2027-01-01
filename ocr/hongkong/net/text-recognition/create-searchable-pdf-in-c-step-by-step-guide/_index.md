@@ -44,7 +44,7 @@ url: /zh-hant/net/text-recognition/create-searchable-pdf-in-c-step-by-step-guide
 
 ---
 
-![建立可搜尋 PDF 範例](/images/create-searchable-pdf.png "使用 Aspose OCR 從掃描的 TIFF 建立可搜尋 PDF")
+
 
 ---
 

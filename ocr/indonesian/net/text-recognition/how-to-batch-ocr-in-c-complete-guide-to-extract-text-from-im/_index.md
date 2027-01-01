@@ -109,7 +109,7 @@ YOUR_DIRECTORY/doc3.tif: Shipping Manifest – Batch 07 – Items:
 
 Potongan kode di atas mencetak pratinjau singkat, yang berguna ketika Anda memiliki puluhan file dan hanya ingin memverifikasi bahwa OCR memang mengambil teks.
 
-![pratinjau batch OCR](/images/batch-ocr-preview.png "Ilustrasi hasil batch OCR di konsol")
+
 
 > **Kasus tepi:** Jika `result.Text` kosong, callback tetap dipanggil. Anda mungkin ingin mencatat peringatan atau memindahkan file ke folder “needs‑review”. Ini memastikan Anda tidak kehilangan data secara diam‑diam selama **ekstraksi teks batch**.
 

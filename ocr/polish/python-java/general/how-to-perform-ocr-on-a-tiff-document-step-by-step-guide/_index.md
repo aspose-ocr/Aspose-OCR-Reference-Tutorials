@@ -45,7 +45,7 @@ Bez zewnętrznych usług, bez kluczy chmurowych — tylko lokalny kod, który dz
 
 ---
 
-![przykład wykonania OCR](/images/ocr-example.png "jak wykonać OCR na dokumencie TIFF")
+
 
 *Tekst alternatywny obrazu: jak wykonać OCR na dokumencie TIFF – podgląd wyodrębnionego tekstu.*
 

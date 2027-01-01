@@ -278,6 +278,6 @@ namespace OcrVersionDemo
 
 以下教程围绕本指南中演示的技术，提供更深入的案例和替代实现方式，每篇都包含完整可运行的代码示例和逐步说明，帮助你掌握更多 API 功能。
 
-- [如何使用 Aspose.OCR for .NET 获取 OCR 结果](/ocr/english/net/text-recognition/get-recognition-result/)
-- [使用 Aspose.OCR 在 C# 中提取图像文字并选择语言](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [如何在 Aspose.OCR for .NET 中使用 List 批量 OCR 图像](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
+- [如何使用 Aspose.OCR for .NET 获取 OCR 结果](/ocr/zh/net/text-recognition/get-recognition-result/)
+- [使用 Aspose.OCR 在 C# 中提取图像文字并选择语言](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [如何在 Aspose.OCR for .NET 中使用 List 批量 OCR 图像](/ocr/zh/net/ocr-configuration/ocr-operation-with-list/)

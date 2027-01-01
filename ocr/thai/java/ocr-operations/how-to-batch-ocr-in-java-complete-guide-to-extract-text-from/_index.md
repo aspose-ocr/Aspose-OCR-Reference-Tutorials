@@ -72,7 +72,7 @@ Aspose OCR เป็นไลบรารี Java ที่จดจำข้อ
 
 ---
 
-![Diagram illustrating how to batch OCR multiple image files](/images/batch-ocr-diagram.png "how to batch ocr")
+
 
 *Image alt text: how to batch ocr diagram showing multiple image files processed together.*
 

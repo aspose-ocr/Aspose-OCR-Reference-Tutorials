@@ -293,6 +293,6 @@ En este tutorial aprendiste cómo **mejorar la precisión del OCR** al alimentar
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Mejorar la precisión del OCR con Aspose OCR y AI Post‑Processor](/ocr/english/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/)
-- [Cómo mejorar el OCR con Aspose OCR y AI – Guía paso a paso](/ocr/english/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide/)
-- [Aumentar la precisión del OCR con Aspose OCR – Guía completa de Python](/ocr/english/python-java/general/improve-ocr-accuracy-with-aspose-ocr-complete-python-guide/)
+- [Mejorar la precisión del OCR con Aspose OCR y AI Post‑Processor](/ocr/es/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/)
+- [Cómo mejorar el OCR con Aspose OCR y AI – Guía paso a paso](/ocr/es/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide/)
+- [Aumentar la precisión del OCR con Aspose OCR – Guía completa de Python](/ocr/es/python-java/general/improve-ocr-accuracy-with-aspose-ocr-complete-python-guide/)

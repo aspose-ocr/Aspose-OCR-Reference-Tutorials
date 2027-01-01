@@ -120,7 +120,7 @@ var ocrEngine = new OcrEngine
 
 ### Vizuális áttekintés  
 
-![Diagram, amely bemutatja, hogyan terheli le az OCR motor a munkát a GPU-ra, amikor a „hogyan engedélyezzük a GPU-t” be van állítva](/images/enable-gpu-diagram.png){: .center .responsive alt="hogyan engedélyezzük a GPU-t"}
+
 
 [Diagram, amely bemutatja, hogyan terheli le az OCR motor a munkát a GPU-ra, amikor a „hogyan engedélyezzük a GPU-t” be van állítva](/images/enable-gpu-diagram.png)
 

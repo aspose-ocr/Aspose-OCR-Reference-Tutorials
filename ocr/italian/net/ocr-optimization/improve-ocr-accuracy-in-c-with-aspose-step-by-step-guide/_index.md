@@ -139,7 +139,7 @@ Se il risultato contiene simboli estranei, ricontrolla di aver abilitato la ling
 
 Se preferisci un diagramma rapido del flusso, vedi l'immagine qui sotto.
 
-![Diagramma del flusso per migliorare l'accuratezza OCR](/images/ocr-accuracy-flow.png "Diagramma che mostra i passaggi per migliorare l'accuratezza OCR")
+
 
 ## Suggerimenti avanzati per ulteriormente **migliorare l'accuratezza OCR**
 

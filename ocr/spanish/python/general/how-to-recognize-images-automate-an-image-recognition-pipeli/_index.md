@@ -41,7 +41,7 @@ En este tutorial recorreremos un ejemplo completo y ejecutable que muestra **có
 
 > **Requisitos previos:** Python 3.8+, familiaridad básica con funciones y bucles, y un puñado de archivos de imagen (o rutas) que quieras procesar. No se requieren bibliotecas externas para el ejemplo central, pero mencionaremos dónde podrías conectar SDKs de IA reales.
 
-![Diagrama de cómo reconocer imágenes en una canalización de procesamiento por lotes](pipeline.png "Diagrama de cómo reconocer imágenes")
+
 
 ## Paso 1: Agrupa tus imágenes – Cómo agrupar imágenes eficientemente
 

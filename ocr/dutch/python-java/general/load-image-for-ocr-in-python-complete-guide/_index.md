@@ -247,6 +247,6 @@ Heb je vragen over een specifiek afbeeldingstype, of wil je weten hoe je PDF's d
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Tekst Extracten uit Afbeelding met Aspose OCR – Stapsgewijze Gids](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Tekst Extracten uit Afbeelding – OCR‑optimalisatie met Aspose.OCR voor .NET](/ocr/english/net/ocr-optimization/)
-- [Hoe OCR op Afbeelding – OCR uitvoeren op Afbeelding in OCR‑Afbeeldingsherkenning](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Tekst Extracten uit Afbeelding met Aspose OCR – Stapsgewijze Gids](/ocr/nl/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Tekst Extracten uit Afbeelding – OCR‑optimalisatie met Aspose.OCR voor .NET](/ocr/nl/net/ocr-optimization/)
+- [Hoe OCR op Afbeelding – OCR uitvoeren op Afbeelding in OCR‑Afbeeldingsherkenning](/ocr/nl/net/image-and-drawing-recognition/perform-ocr-on-image/)

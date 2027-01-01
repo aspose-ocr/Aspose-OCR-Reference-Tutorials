@@ -77,7 +77,7 @@ url: /zh-hant/java/advanced-ocr-techniques/extract-text-from-scanned-image-in-ja
 
 ---
 
-![extract text from scanned image example](example.png "Screenshot showing extracted text from a scanned TIFF image")
+
 
 ## 前置條件
 
@@ -253,6 +253,6 @@ System.out.println("Text saved to output.txt");
 
 以下教學與本指南所示技術緊密相關，提供完整可執行的程式碼範例與逐步說明，助你掌握更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [如何使用 Aspose.OCR for Java 識別 TIFF](/ocr/english/java/ocr-operations/recognize-tiff/)
-- [提取文字圖像 – Aspose.OCR for Java OCR 基礎](/ocr/english/java/ocr-basics/)
-- [使用 Aspose.OCR 偵測區域模式的 Java 圖像文字提取](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [如何使用 Aspose.OCR for Java 識別 TIFF](/ocr/zh-hant/java/ocr-operations/recognize-tiff/)
+- [提取文字圖像 – Aspose.OCR for Java OCR 基礎](/ocr/zh-hant/java/ocr-basics/)
+- [使用 Aspose.OCR 偵測區域模式的 Java 圖像文字提取](/ocr/zh-hant/java/ocr-operations/perform-ocr-detect-areas-mode/)

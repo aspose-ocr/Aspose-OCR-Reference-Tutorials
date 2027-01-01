@@ -205,4 +205,4 @@ Pronto per la prossima sfida? Prova a concatenare più immagini per creare un fl
 
 Hai domande su un tipo di file specifico o hai bisogno di aiuto per regolare il valore `ContrastBoost`? Lascia un commento qui sotto o visita i forum di Aspose. Buona programmazione, e che il tuo OCR sia sempre impeccabile!  
 
-![Diagramma che mostra l'immagine originale inclinata a sinistra e il risultato corretto e pulito a destra](deskew-diagram.png "Diagramma che mostra l'immagine originale inclinata e il risultato corretto – esempio di come correggere l'inclinazione dell'immagine")
+

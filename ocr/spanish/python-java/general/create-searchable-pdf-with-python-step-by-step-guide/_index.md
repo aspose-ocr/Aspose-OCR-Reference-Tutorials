@@ -223,10 +223,10 @@ Ahora sabes cómo **crear PDF buscables** a partir de imágenes escaneadas usand
 
 ¿Tienes más preguntas sobre **how to run OCR** en otros lenguajes o frameworks? Deja un comentario abajo, ¡y feliz codificación! 
 
-![Diagrama que muestra el flujo desde imagen escaneada → motor OCR → PDF buscable (create searchable pdf)](searchable-pdf-flow.png "Diagrama del flujo de crear PDF buscable")
+
 
 ## ¿Qué deberías aprender a continuación?
 
-- [Cómo hacer OCR de PDF en .NET con Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Convertir imágenes a PDF C# – Guardar resultado OCR multipágina](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [Cómo hacer OCR de texto en imágenes con idioma usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Cómo hacer OCR de PDF en .NET con Aspose.OCR](/ocr/es/net/text-recognition/recognize-pdf/)
+- [Convertir imágenes a PDF C# – Guardar resultado OCR multipágina](/ocr/es/net/ocr-optimization/save-multipage-result-as-document/)
+- [Cómo hacer OCR de texto en imágenes con idioma usando Aspose.OCR](/ocr/es/java/ocr-operations/perform-ocr-language-selection/)

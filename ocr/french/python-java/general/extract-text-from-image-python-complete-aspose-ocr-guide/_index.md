@@ -196,6 +196,6 @@ Nous venons de présenter une méthode concise et prête pour la production afin
 
 Vous avez un autre cas d'utilisation ou vous êtes tombé sur un problème ? Laissez un commentaire, partagez votre expérience, et continuons la conversation. Bon codage !  
 
-![Exemple d'extraction de texte d'une image Python](/images/extract-text-from-image-python.png "Capture d'écran montrant la sortie OCR – extract text from image python")
+
 
 ---

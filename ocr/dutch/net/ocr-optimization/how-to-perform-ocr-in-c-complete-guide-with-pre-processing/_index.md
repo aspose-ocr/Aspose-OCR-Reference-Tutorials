@@ -30,7 +30,7 @@ Heb je je ooit afgevraagd **hoe je OCR kunt uitvoeren** op een onscherpe, scheve
 
 Het goede nieuws? Door een paar slimme pre‑processing stappen toe te voegen—**preprocess image for OCR**, **remove noise from image**, **auto deskew image**, en **boost image contrast**—kun je een rommelige afbeelding in enkele seconden omzetten naar leesbare tekst. Hieronder vind je een kant‑klaar C#‑voorbeeld dat precies dat doet, plus de reden achter elk filter.
 
-![voorbeeld van OCR uitvoeren](ocr-example.png "voorbeeld van OCR uitvoeren")
+
 
 ## Wat je zult leren
 

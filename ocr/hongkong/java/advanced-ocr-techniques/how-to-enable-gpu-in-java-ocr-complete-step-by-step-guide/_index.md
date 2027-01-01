@@ -235,6 +235,6 @@ for (String path : imagePaths) {
 
 以下教學與本指南的技巧緊密相關，提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [提取文字圖像 – 使用 Aspose.OCR for Java 的 OCR 基礎](/ocr/english/java/ocr-basics/)
-- [在 Java 中使用 Aspose.OCR BufferedImage 將圖像轉換為文字](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [使用 Aspose.OCR 以語言 OCR 圖像文字](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [提取文字圖像 – 使用 Aspose.OCR for Java 的 OCR 基礎](/ocr/zh-hant/java/ocr-basics/)
+- [在 Java 中使用 Aspose.OCR BufferedImage 將圖像轉換為文字](/ocr/zh-hant/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [使用 Aspose.OCR 以語言 OCR 圖像文字](/ocr/zh-hant/java/ocr-operations/perform-ocr-language-selection/)

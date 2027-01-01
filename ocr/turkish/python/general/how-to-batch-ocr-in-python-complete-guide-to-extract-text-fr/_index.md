@@ -193,5 +193,5 @@ C: Kesinlikle. Önce her PDF sayfasını bir görüntüye dönüştürün (ör. 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Klasörlerde OCR İşlemi Kullanarak Görsellerden Metin Çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Aspose.OCR for .NET ile ZIP Arşivlerinden Metin Çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [Klasörlerde OCR İşlemi Kullanarak Görsellerden Metin Çıkarma](/ocr/tr/net/ocr-configuration/ocr-operation-with-folder/)
+- [Aspose.OCR for .NET ile ZIP Arşivlerinden Metin Çıkarma](/ocr/tr/net/ocr-configuration/ocr-operation-with-archive/)

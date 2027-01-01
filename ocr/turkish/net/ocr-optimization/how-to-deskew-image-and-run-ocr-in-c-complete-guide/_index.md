@@ -41,7 +41,7 @@ Tüm bunlar, yazı zamanı itibarıyla en son Aspose.OCR .NET NuGet paketi (
 
 ---
 
-![Görüntüyü eğriltmeyi düzeltme örneği](/images/deskew-example.png "görüntüyü eğriltmeyi düzeltme")
+
 
 *Yukarıdaki görüntü, taranmış bir belgenin eğriltme öncesi ve sonrası halini gösterir.*
 

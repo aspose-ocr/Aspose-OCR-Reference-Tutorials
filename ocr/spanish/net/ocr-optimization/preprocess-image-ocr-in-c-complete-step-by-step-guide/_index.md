@@ -240,4 +240,4 @@ Pruébalo con varias fotos, juega con el radio del filtro y observa cómo la pre
 
 ¡Feliz codificación, y que tu OCR siempre lea limpio! 
 
-![ejemplo de preprocesamiento de OCR de imagen](/images/preprocess-image-ocr.png "preprocess image OCR – before and after processing")
+

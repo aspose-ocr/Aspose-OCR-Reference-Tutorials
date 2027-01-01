@@ -245,5 +245,5 @@ Hai domande su impostazioni di lingua, pre‑processing delle immagini o distrib
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come Eseguire OCR Batch su Immagini con Lista in Aspose.OCR per .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Estrarre Testo da Immagine – Ottimizzazione OCR con Aspose.OCR per .NET](/ocr/english/net/ocr-optimization/)
+- [Come Eseguire OCR Batch su Immagini con Lista in Aspose.OCR per .NET](/ocr/it/net/ocr-configuration/ocr-operation-with-list/)
+- [Estrarre Testo da Immagine – Ottimizzazione OCR con Aspose.OCR per .NET](/ocr/it/net/ocr-optimization/)

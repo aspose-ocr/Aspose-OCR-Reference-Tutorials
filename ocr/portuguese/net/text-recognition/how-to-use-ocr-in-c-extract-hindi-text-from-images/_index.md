@@ -38,7 +38,7 @@ Neste tutorial vamos percorrer um exemplo completo, pronto‑para‑executar, qu
 
 É isso — sem serviços de IA adicionais, sem chaves de nuvem, apenas uma biblioteca local que faz o trabalho pesado.
 
-![Detectar texto em Hindi de recibo](/images/hindi_ocr_example.png "Motor OCR detectando texto em Hindi em uma imagem de recibo")
+
 
 *Texto alternativo da imagem: Detectar texto em Hindi de recibo usando Aspose.OCR em C#.*
 

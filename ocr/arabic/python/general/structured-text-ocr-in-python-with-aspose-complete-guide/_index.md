@@ -234,7 +234,7 @@ for ent in doc.ents:
 
 ---
 
-![مخطط خط أنابيب OCR المهيكل – يظهر تحميل الصورة OCR، ما قبل المعالجة، محرك OCR، ما بعد المعالجة بالذكاء الاصطناعي، والإخراج](/images/structured_ocr_pipeline.png "structured text ocr pipeline")
+
 
 *نص بديل الصورة: توضيح مخطط خط أنابيب OCR المهيكل*
 
@@ -250,5 +250,5 @@ for ent in doc.ents:
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم استعراضها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية استخدام Aspose OCR للحصول على نتيجة JSON في التعرف على الصور](/ocr/english/net/text-recognition/get-result-as-json/)
-- [كيفية التعرف على نص الصورة باستخدام اللغة عبر Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [كيفية استخدام Aspose OCR للحصول على نتيجة JSON في التعرف على الصور](/ocr/ar/net/text-recognition/get-result-as-json/)
+- [كيفية التعرف على نص الصورة باستخدام اللغة عبر Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-language-selection/)

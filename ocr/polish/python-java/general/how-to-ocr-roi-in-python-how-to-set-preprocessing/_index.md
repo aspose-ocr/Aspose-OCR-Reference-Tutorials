@@ -42,7 +42,7 @@ Po zakończeniu tego przewodnika będziesz mieć gotowy do uruchomienia skrypt, 
 
 Jeśli już to masz, świetnie — przejdźmy od razu do kodu.
 
-![How to OCR ROI diagram](ocr-roi.png "How to OCR ROI example")
+
 
 *Alt text: diagram pokazujący ROI na obrazie faktury*
 

@@ -38,7 +38,7 @@ url: /th/net/ocr-configuration/how-to-disable-ocr-in-c-offline-aspose-ocr-guide/
 
 หากคุณไม่มีแพ็คภาษา, ให้ดาวน์โหลดจากพอร์ทัลของ Aspose ครั้งเดียว, แตกไฟล์ลงในโฟลเดอร์เช่น `AsposeOCRResources`, แล้วคุณก็พร้อมใช้งานแล้ว การดาวน์โหลดเพิ่มเติมจะไม่เกิดขึ้นเมื่อคุณได้ปิดคุณสมบัติ auto‑download แล้ว
 
-![วิธีปิดการทำงานของ OCR แบบออฟไลน์](/images/how-to-disable-ocr.png "ภาพอธิบายการปิดการทำงานของ OCR")
+
 
 ## ขั้นตอนที่ 1 – สร้างอินสแตนซ์ของ OCR Engine  
 

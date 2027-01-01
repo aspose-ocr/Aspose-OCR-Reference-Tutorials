@@ -277,6 +277,6 @@ Ahora sabes **cómo obtener los caracteres compatibles con OCR** usando la bibli
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Especificar caracteres permitidos OCR – Usando Aspose.OCR para .NET](/ocr/english/net/ocr-settings/specify-allowed-characters/)
-- [Cómo OCR texto de imagen con idioma usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Post‑procesamiento OCR – Obtener opciones de caracteres](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
+- [Especificar caracteres permitidos OCR – Usando Aspose.OCR para .NET](/ocr/es/net/ocr-settings/specify-allowed-characters/)
+- [Cómo OCR texto de imagen con idioma usando Aspose.OCR](/ocr/es/java/ocr-operations/perform-ocr-language-selection/)
+- [Post‑procesamiento OCR – Obtener opciones de caracteres](/ocr/es/net/text-recognition/get-choices-for-recognized-characters/)

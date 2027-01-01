@@ -89,7 +89,7 @@ Aspose OCR 支持 **70+ languages**，并且当图像包含混合文字时可�
 
 下面是完整的可直接运行的程序。
 
-![混合语言 PNG 的自动语言检测](/images/mixed-eng-rus.png "自动语言检测示例")
+
 
 ## 如何添加 java ocr maven 依赖？
 Maven 依赖是一段简短的 XML 代码片段，用于告诉 Maven 下载哪个库。  

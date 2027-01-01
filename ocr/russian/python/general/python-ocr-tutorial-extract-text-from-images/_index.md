@@ -46,7 +46,7 @@ url: /ru/python/general/python-ocr-tutorial-extract-text-from-images/
 
 > **Pro tip:** Если вы уже используете virtualenv, активируйте его сейчас. Это поможет поддерживать зависимости в порядке и избежать конфликтов версий.
 
-![Python OCR tutorial screenshot showing recognized text](path/to/ocr_example.png "Python OCR tutorial – отображение извлечённого чистого текста")
+
 
 ## Шаг 1 – Установите Aspose OCR Cloud SDK
 

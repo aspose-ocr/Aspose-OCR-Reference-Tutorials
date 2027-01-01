@@ -173,7 +173,7 @@ Se a imagem estiver completamente em branco, `ocrResult.Text` será uma string v
 
 ## Visão Visual
 
-![Diagrama de fluxo de extração de texto de imagem](ocr_flow.png "Extração de texto de imagem")
+
 
 O diagrama acima ilustra o pipeline: **criar OCR engine → aplicar filtro mediano → carregar imagem para OCR → executar reconhecimento OCR → obter texto**. É uma referência rápida que você pode fixar na sua mesa.
 

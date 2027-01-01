@@ -49,7 +49,7 @@ Neste tutorial vamos percorrer um exemplo completo e executável que mostra como
 
 Se você já tem tudo isso, ótimo — vamos começar. Caso contrário, obtenha a versão mais recente do Python em python.org e instale o pacote OCR via `pip install your-ocr-lib`.
 
-![Exemplo de extração de texto de imagem](extract-text-from-image.png "Extrair texto de imagem – demonstração de OCR baseada em região")
+
 
 *A imagem acima ilustra a região (retângulo vermelho) que vamos focar para **extrair texto de imagem**.*
 
@@ -248,5 +248,5 @@ Sinta‑se à vontade para experimentar
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Extrair Texto de Imagem – Otimização de OCR com Aspose.OCR para .NET](/ocr/english/net/ocr-optimization/)
-- [Como Extrair Texto de Imagem Preparando Retângulos no OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Extrair Texto de Imagem – Otimização de OCR com Aspose.OCR para .NET](/ocr/pt/net/ocr-optimization/)
+- [Como Extrair Texto de Imagem Preparando Retângulos no OCR](/ocr/pt/net/ocr-optimization/prepare-rectangles/)

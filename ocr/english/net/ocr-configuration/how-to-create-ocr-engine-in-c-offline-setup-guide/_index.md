@@ -47,7 +47,7 @@ Before we dive in, make sure you have:
 
 That’s it—no NuGet packages that hit the internet at runtime.
 
-![Diagram showing offline OCR flow – how to create OCR engine without network calls](offline-ocr-diagram.png)
+
 
 *Image alt text: how to create OCR engine offline diagram*
 

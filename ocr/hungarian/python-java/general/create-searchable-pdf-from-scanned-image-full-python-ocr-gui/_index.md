@@ -268,6 +268,6 @@ Látnod kell egy
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy további API‑funkciókat saját projektjeidben is könnyedén alkalmazhass, illetve alternatív megvalósítási módokat fedezhess fel.
 
-- [Hogyan OCR‑zz PDF‑et .NET‑ben az Aspose.OCR‑val](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Képek PDF‑vé konvertálása C# – Többoldalas OCR eredmény mentése](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
+- [Hogyan OCR‑zz PDF‑et .NET‑ben az Aspose.OCR‑val](/ocr/hu/net/text-recognition/recognize-pdf/)
+- [Képek PDF‑vé konvertálása C# – Többoldalas OCR eredmény mentése](/ocr/hu/net/ocr-optimization/save-multipage-result-as-document/)
 - [OCR PDF dokumentumok felismerése Aspose.OCR‑val Java‑ban](/ocr/hongkong/java/ocr-operations/recognize-pdf/)

@@ -117,7 +117,7 @@ var ocrEngine = new OcrEngine
 
 ### ビジュアル概要  
 
-![「GPU を有効にする」設定時に OCR エンジンが作業を GPU にオフロードする様子を示す図](/images/enable-gpu-diagram.png){: .center .responsive alt="GPU を有効にする"}
+
 
 [「GPU を有効にする」設定時に OCR エンジンが作業を GPU にオフロードする様子を示す図](/images/enable-gpu-diagram.png)
 

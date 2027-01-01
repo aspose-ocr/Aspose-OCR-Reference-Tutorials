@@ -261,6 +261,6 @@ Bạn cứ tự nhiên chia sẻ kinh nghiệm hoặc đặt câu hỏi tiếp t
 
 Các hướng dẫn sau đây bao quát các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Nhận dạng văn bản PDF – Các thao tác OCR với Aspose.OCR cho Java](/ocr/english/java/ocr-operations/)
-- [OCR nhận dạng tài liệu PDF trong Aspose.OCR cho Java](/ocr/english/java/ocr-operations/recognize-pdf/)
+- [Nhận dạng văn bản PDF – Các thao tác OCR với Aspose.OCR cho Java](/ocr/vi/java/ocr-operations/)
+- [OCR nhận dạng tài liệu PDF trong Aspose.OCR cho Java](/ocr/vi/java/ocr-operations/recognize-pdf/)
 - [Reconocimiento OCR de documentos PDF en Aspose.OCR para Java](/ocr/spanish/java/ocr-operations/recognize-pdf/)

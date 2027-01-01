@@ -167,7 +167,7 @@ Er ist nicht so lesbar wie die mehrstufige Version, zeigt aber, dass **Modelle m
 
 ## Bildliche Darstellung
 
-![list machine learning models diagram showing import → query → output flow](image.png "Diagram of the model‑listing process")
+
 
 *Alt‑Text*: “Diagramm zum Auflisten von Machine‑Learning‑Modellen, das Import, Abfrage und Ausgabe‑Schritte illustriert”
 

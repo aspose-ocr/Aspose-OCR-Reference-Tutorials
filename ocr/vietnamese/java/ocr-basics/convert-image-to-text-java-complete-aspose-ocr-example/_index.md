@@ -211,10 +211,10 @@ Hãy tự tin thử nghiệm: dùng các ngôn ngữ khác nhau, đưa PDF vào 
 
 Có câu hỏi hoặc gặp ảnh khó xử lý? Hãy để lại bình luận bên dưới, chúc bạn lập trình vui vẻ! 
 
-![kết quả ví dụ chuyển đổi hình ảnh thành văn bản java](image.png "chuyển đổi hình ảnh thành văn bản java")
+
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-- [Nhận dạng văn bản trong ảnh với Aspose OCR – Hướng Dẫn Toàn Diện Java OCR](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Chuyển Đổi Hình Ảnh Thành Văn Bản trong Java bằng Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [Cách trích xuất văn bản từ ảnh từ URL bằng Aspose.OCR cho Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Nhận dạng văn bản trong ảnh với Aspose OCR – Hướng Dẫn Toàn Diện Java OCR](/ocr/vi/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Chuyển Đổi Hình Ảnh Thành Văn Bản trong Java bằng Aspose.OCR BufferedImage](/ocr/vi/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Cách trích xuất văn bản từ ảnh từ URL bằng Aspose.OCR cho Java](/ocr/vi/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

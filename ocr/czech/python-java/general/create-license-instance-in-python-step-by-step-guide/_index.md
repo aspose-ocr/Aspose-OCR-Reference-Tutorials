@@ -228,6 +228,6 @@ Máte otázky ohledně nasazení, Dockeru nebo správy více licencí? Zanechte 
 
 ## Co byste se měli naučit dál?
 
-- [Aspose OCR tutoriál – optické rozpoznávání znaků](/ocr/english/)
-- [Jak nastavit licenci a ověřit Aspose.OCR licenci v Javě](/ocr/english/java/ocr-basics/set-license/)
-- [Jak provést OCR textu z obrázku s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR tutoriál – optické rozpoznávání znaků](/ocr/cs/)
+- [Jak nastavit licenci a ověřit Aspose.OCR licenci v Javě](/ocr/cs/java/ocr-basics/set-license/)
+- [Jak provést OCR textu z obrázku s jazykem pomocí Aspose.OCR](/ocr/cs/java/ocr-operations/perform-ocr-language-selection/)

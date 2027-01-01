@@ -192,4 +192,4 @@ Hemos cubierto **how to use OCR** en Java de principio a fin: crear el motor, co
 
 ¿Tienes más preguntas sobre OCR, preprocesamiento de imágenes o integración con Java? Deja un comentario, ¡y feliz codificación! 
 
-![Ejemplo de cómo usar OCR](/images/ocr-demo.png "cómo usar OCR – ejemplo Java mostrando preprocesamiento y resultado")
+

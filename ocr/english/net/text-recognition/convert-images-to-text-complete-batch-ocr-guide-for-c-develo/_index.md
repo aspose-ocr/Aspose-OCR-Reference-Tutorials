@@ -177,7 +177,7 @@ Now your application **processes images OCR** in real time, turning every new pi
 
 ## Visual Summary
 
-![convert images to text example](/images/convert-images-to-text.png "convert images to text workflow diagram")
+
 
 *The diagram above visualizes the end‑to‑end flow: incoming images → batch OCR → plain‑text files.*
 

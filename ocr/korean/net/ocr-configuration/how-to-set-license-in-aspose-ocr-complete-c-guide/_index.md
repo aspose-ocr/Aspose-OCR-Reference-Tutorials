@@ -37,7 +37,7 @@ OCR 작업을 실행했는데 “Evaluation version” 배너가 나타난 적 �
 
 추가 서드파티 라이브러리는 필요하지 않습니다; 모든 것이 Aspose 패키지 안에 포함되어 있습니다.
 
-![How to set license illustration](image.png "How to set license")
+
 
 ## 단계 1: Aspose.OCR NuGet 패키지 설치
 

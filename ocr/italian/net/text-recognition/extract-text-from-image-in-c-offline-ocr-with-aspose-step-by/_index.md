@@ -222,7 +222,7 @@ Ognuna di queste estensioni si basa sullo stesso schema di base che abbiamo appe
 
 Di seguito trovi un semplice diagramma di flusso che riassume la pipeline OCR offline.  
 
-![Diagramma di flusso per estrarre testo da immagine che mostra download → configurazione → caricamento immagine → riconoscimento → output](/images/ocr-flow.png)
+
 
 *Testo alternativo immagine:* *Estrarre testo da immagine – illustrazione della pipeline OCR offline.*
 

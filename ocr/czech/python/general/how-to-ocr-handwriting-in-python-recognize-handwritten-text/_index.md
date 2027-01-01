@@ -119,7 +119,7 @@ Meeting notes:
 - Review budget next week
 ```
 
-![příklad výstupu OCR rukopisu](handwriting_ocr_result.png)
+
 
 *Alt text obrázku: příklad výstupu OCR rukopisu zobrazující rozpoznaný text z ručně psané poznámky.*
 
@@ -218,6 +218,6 @@ Nyní, když jste se naučili **jak provést OCR rukopisu**, zvažte tyto rozš�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Extrahování textu z obrázků – Základy OCR s Aspose.OCR pro Java](/ocr/english/java/ocr-basics/)
-- [Jak provést OCR textu na obrázku s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Jak extrahovat text z obrázku přípravou obdélníků v OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Extrahování textu z obrázků – Základy OCR s Aspose.OCR pro Java](/ocr/cs/java/ocr-basics/)
+- [Jak provést OCR textu na obrázku s jazykem pomocí Aspose.OCR](/ocr/cs/java/ocr-operations/perform-ocr-language-selection/)
+- [Jak extrahovat text z obrázku přípravou obdélníků v OCR](/ocr/cs/net/ocr-optimization/prepare-rectangles/)

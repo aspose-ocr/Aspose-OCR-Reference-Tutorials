@@ -38,7 +38,7 @@ We gebruiken de Aspose.OCR‑bibliotheek omdat deze per‑symbool vertrouwen dir
 
 Dat is alles. Als je die onderdelen hebt, kun je van start.
 
-![Voorbeeld van OCR uitvoeren](ocr-example.png "Hoe OCR uit te voeren in C#")
+
 
 *Afbeeldings‑alt‑tekst: illustratie van OCR uitvoeren die een C# console‑app toont die een PNG verwerkt.*
 

@@ -175,7 +175,7 @@ if __name__ == "__main__":
 
 Das Ausführen dieses Skripts gibt die extrahierten Zeichen in der Konsole aus und schreibt sie in `result.txt`. Das ist das komplette **python ocr tutorial**, das Sie in jedes Projekt einbinden können.
 
-![Python OCR tutorial result showing extracted text](/images/python-ocr-result.png "Python OCR tutorial screenshot")
+
 
 *Das obige Bild visualisiert die Konsolenausgabe, nachdem das Skript ein Beispiel‑PNG verarbeitet hat.*
 

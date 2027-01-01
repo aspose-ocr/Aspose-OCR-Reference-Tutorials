@@ -50,7 +50,7 @@ The process can be boiled down to three logical steps:
 
 Below we’ll unpack each step, explain *why* it matters, and show the exact code you need.
 
-![Диаграмма, иллюстрирующая поток: JPG → OCR‑движок → searchable PDF](/images/create-searchable-pdf-flow.png "Диаграмма, показывающая, как создать searchable PDF из JPG с помощью OCR")
+
 
 *Alt text: Диаграмма, показывающая, как создать searchable PDF из JPG с помощью OCR.*
 

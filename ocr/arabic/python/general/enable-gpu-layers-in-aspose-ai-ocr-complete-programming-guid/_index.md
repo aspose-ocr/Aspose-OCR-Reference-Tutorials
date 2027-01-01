@@ -235,5 +235,5 @@ print("AI‑enhanced OCR:", ai_result.text)
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لتساعدك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تحسين دقة OCR باستخدام التدقيق الإملائي في الصور](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
-- [تحسين دقة OCR – وضع اكتشاف المناطق في OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
+- [تحسين دقة OCR باستخدام التدقيق الإملائي في الصور](/ocr/ar/net/ocr-optimization/result-correction-with-spell-checking/)
+- [تحسين دقة OCR – وضع اكتشاف المناطق في OCR](/ocr/ar/net/text-recognition/ocr-detect-areas-mode/)

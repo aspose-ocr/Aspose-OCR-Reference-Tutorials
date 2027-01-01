@@ -232,7 +232,7 @@ Aspose OCR for Python を使った **structured text OCR** の全工程を網�
 
 ---
 
-![Diagram of Structured OCR Pipeline – showing load image OCR, preprocessing, OCR engine, AI post‑processing, and output](/images/structured_ocr_pipeline.png "structured text ocr pipeline")
+
 
 *画像代替テキスト: 構造化テキストOCRパイプラインの図 – 画像のロード、前処理、OCRエンジン、AIポストプロセッシング、出力を示す*
 
@@ -248,5 +248,5 @@ Aspose OCR for Python を使った **structured text OCR** の全工程を網�
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能や代替実装アプローチを自分のプロジェクトで試すのに役立ちます。
 
-- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/ja/net/text-recognition/get-result-as-json/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/ja/java/ocr-operations/perform-ocr-language-selection/)

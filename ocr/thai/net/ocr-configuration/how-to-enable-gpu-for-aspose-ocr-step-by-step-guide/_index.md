@@ -117,7 +117,7 @@ var ocrEngine = new OcrEngine
 
 ### ภาพรวมเชิงภาพ  
 
-![แผนภาพแสดงวิธีที่เครื่องมือ OCR โอนงานไปยัง GPU เมื่อกำหนด “วิธีเปิดใช้งาน gpu”](/images/enable-gpu-diagram.png){: .center .responsive alt="วิธีเปิดใช้งาน gpu"}
+
 
 [แผนภาพแสดงวิธีที่เครื่องมือ OCR โอนงานไปยัง GPU เมื่อกำหนด “วิธีเปิดใช้งาน gpu”](/images/enable-gpu-diagram.png)
 

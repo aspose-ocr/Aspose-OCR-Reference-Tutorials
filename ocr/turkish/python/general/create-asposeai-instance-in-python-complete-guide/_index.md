@@ -219,6 +219,6 @@ Bu konular, basit bir betikten tam teşekküllü bir AI‑güçlü arka uç hizm
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve onları genişleten konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
+- [How to Extract OCR – OCR Configuration](/ocr/tr/net/ocr-configuration/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extract Text from Images Using OCR Operation on Folders](/ocr/tr/net/ocr-configuration/ocr-operation-with-folder/)

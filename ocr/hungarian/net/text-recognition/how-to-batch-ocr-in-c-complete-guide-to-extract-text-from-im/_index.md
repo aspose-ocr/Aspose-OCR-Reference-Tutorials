@@ -111,7 +111,7 @@ YOUR_DIRECTORY/doc3.tif: Shipping Manifest – Batch 07 – Items:
 
 A fenti kódrészlet egy rövid előnézetet nyomtat, ami hasznos, ha tucatnyi fájlod van, és csak ellenőrizni szeretnéd, hogy az OCR valóban fel is ismeri a szöveget.
 
-![hogyan néz ki a kötegelt OCR előnézet](/images/batch-ocr-preview.png "Illusztráció a kötegelt OCR eredmények konzolban történő megjelenítéséről")
+
 
 > **Edge case:** Ha a `result.Text` üres, a visszahívás még mindig lefut. Lehet, hogy szeretnél egy figyelmeztetést naplózni vagy a fájlt egy „needs‑review” mappába áthelyezni. Ez biztosítja, hogy ne veszíts el adatokat csendben a **batch text extraction** során.
 

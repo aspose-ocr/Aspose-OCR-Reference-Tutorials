@@ -195,6 +195,6 @@ Ahora dispones de un script completo y ejecutable que **configura la ruta del mo
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extract Text from Images Using Aspose.OCR – Allowed Characters](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
-- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/es/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text from Images Using Aspose.OCR – Allowed Characters](/ocr/es/java/advanced-ocr-techniques/specify-allowed-characters/)
+- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/es/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

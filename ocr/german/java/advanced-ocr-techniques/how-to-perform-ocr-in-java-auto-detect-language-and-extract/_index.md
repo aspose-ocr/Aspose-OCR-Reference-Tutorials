@@ -215,4 +215,4 @@ Denken Sie daran, dass der Schlüssel zu einer reibungslosen **auto detect langu
 
 Haben Sie ein Szenario, das hier nicht behandelt wird? Hinterlassen Sie einen Kommentar, und wir lösen das gemeinsam. Viel Spaß beim Programmieren!  
 
-![Beispiel für OCR durchführen](/images/ocr-demo.png "Screenshot, der zeigt, wie man OCR mit Aspose OCR in Java durchführt")
+

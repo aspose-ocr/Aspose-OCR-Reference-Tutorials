@@ -40,7 +40,7 @@ Nous parcourrons chaque étape — du chargement de l’image, à l’exécu
 
 Astuce : les deux bibliothèques Aspose nécessitent une licence pour une utilisation en production, mais elles sont livrées avec un essai gratuit de 30 jours, idéal pour l’apprentissage.
 
-![convert image to epub workflow diagram](image.png "convert image to epub workflow diagram")
+
 
 ## Étape 1 – Convert Image to ePub : charger et OCR le JPG
 

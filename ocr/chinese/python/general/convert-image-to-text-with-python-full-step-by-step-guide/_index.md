@@ -82,7 +82,7 @@ print(ocr_result.text[:200])  # Show first 200 characters for sanity check
 
 `ocr_result.text` 属性包含从图片中提取的原始字符串。在此阶段，您可能会注意到杂散的标点、换行怪异，甚至一些拼写错误——正是我们要解决的问题。
 
-![将图像转换为文本工作流](image.png){alt="将图像转换为文本工作流图"}
+
 
 ---
 

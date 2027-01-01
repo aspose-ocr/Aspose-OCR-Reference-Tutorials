@@ -216,4 +216,4 @@ Aspose.OCR의 `Apply`는 전체 비트맵에 적용되지만, 먼저 이미지�
 
 코딩 즐겁게 하시고, OCR이 언제나 깨끗하게 읽히길 바랍니다! 
 
-![이미지 OCR 전처리 예시](/images/preprocess-image-ocr.png "이미지 OCR 전처리 – 전후 비교")
+

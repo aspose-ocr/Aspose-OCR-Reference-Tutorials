@@ -211,10 +211,10 @@ Most bemutattuk, hogyan **convert image to text java** egy tiszta, termék‑ké
 
 Van kérdésed vagy elakadtál egy nehéz képnél? Írj kommentet alább, és jó kódolást!
 
-![convert image to text java example output](image.png "convert image to text java")
+
 
 ## What Should You Learn Next?
 
-- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/hu/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/hu/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/hu/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

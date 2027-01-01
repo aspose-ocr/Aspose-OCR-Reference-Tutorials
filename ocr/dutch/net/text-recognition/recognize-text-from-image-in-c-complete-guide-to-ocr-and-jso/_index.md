@@ -285,4 +285,4 @@ Volgende stappen? Probeer de JSON te voeden aan een front‑end dat de begrenzin
 
 Heb je meer vragen over OCR, Aspose of JSON‑verwerking? Laat een reactie achter hieronder, en happy coding! 
 
-![Voorbeeld van bonafbeelding voor tekst uit afbeelding herkennen](receipt.jpg "Voorbeeld van bonafbeelding")
+

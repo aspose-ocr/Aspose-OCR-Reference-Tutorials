@@ -248,6 +248,6 @@ Lycka till med kodningen, och må dina konfidenspoäng alltid vara höga!
 
 ## Vad bör du lära dig härnäst?
 
-- [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Hur man får OCR‑teckenval för igenkända tecken i bildigenkänning](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [Hur man använder Aspose OCR för JSON‑resultat i bildigenkänning](/ocr/english/net/text-recognition/get-result-as-json/)
+- [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/sv/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Hur man får OCR‑teckenval för igenkända tecken i bildigenkänning](/ocr/sv/net/text-recognition/get-choices-for-recognized-characters/)
+- [Hur man använder Aspose OCR för JSON‑resultat i bildigenkänning](/ocr/sv/net/text-recognition/get-result-as-json/)

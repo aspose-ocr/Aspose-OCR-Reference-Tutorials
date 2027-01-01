@@ -114,7 +114,7 @@ class DeskewExample
 ```
 
 > **مثال على الصورة**  
-> ![مثال على تصحيح ميل الصورة](/images/deskew-example.png "مثال على تصحيح ميل الصورة")
+> 
 
 ### لماذا نضع مرشح تصحيح الميل أولًا؟
 
@@ -275,6 +275,6 @@ Total: $1,250.00
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/ar/net/ocr-optimization/preprocessing-filters-for-image/)
+- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/ar/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/ar/net/ocr-settings/set-threshold-value/)

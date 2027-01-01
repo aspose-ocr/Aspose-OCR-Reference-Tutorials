@@ -223,4 +223,4 @@ namespace HindiOcrDemo
 
 ---  
 
-![how to recognize hindi example](images/hindi_ocr_demo.png)
+

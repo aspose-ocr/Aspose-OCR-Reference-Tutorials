@@ -40,7 +40,7 @@ pip install aocr
 
 Chỉ vậy thôi. Không có khung công tác nặng, không có dịch vụ bên ngoài, chỉ Python thuần.
 
-![Kết quả OCR độ tin cậy cao – cách trích xuất OCR từ biên lai](/images/ocr-high-confidence.png)
+
 
 *Văn bản thay thế hình ảnh: cách trích xuất OCR từ biên lai bằng Python OCR*
 

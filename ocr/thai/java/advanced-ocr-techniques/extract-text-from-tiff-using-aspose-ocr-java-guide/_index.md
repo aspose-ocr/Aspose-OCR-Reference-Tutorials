@@ -51,7 +51,7 @@ url: /th/java/advanced-ocr-techniques/extract-text-from-tiff-using-aspose-ocr-ja
 
 หากคุณมีพื้นฐานเหล่านี้ครบแล้ว, มาเริ่มกันเลย.
 
-![สกัดข้อความจากไฟล์ tiff ด้วย Aspose OCR Java – แผนภาพการประมวลผลแบบขนาน](image.png "แผนภาพแสดงการประมวลผล OCR แบบขนานที่สกัดข้อความจากไฟล์ tiff")
+
 
 ## ขั้นตอนที่ 1: ตั้งค่าโปรเจกต์ของคุณ – ตัวอย่าง Aspose OCR Java ที่เร็วที่สุด
 
@@ -159,6 +159,6 @@ ocrEngine.setEnableStreaming(true);
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโครงการของคุณ
 
-- [สกัดข้อความจากรูปภาพ – พื้นฐาน OCR ด้วย Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [สกัดข้อความจากรูปภาพ Java ด้วยโหมด Detect Areas ของ Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [วิธีสกัดข้อความจากรูปภาพจาก URL ด้วย Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [สกัดข้อความจากรูปภาพ – พื้นฐาน OCR ด้วย Aspose.OCR for Java](/ocr/th/java/ocr-basics/)
+- [สกัดข้อความจากรูปภาพ Java ด้วยโหมด Detect Areas ของ Aspose.OCR](/ocr/th/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [วิธีสกัดข้อความจากรูปภาพจาก URL ด้วย Aspose.OCR for Java](/ocr/th/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

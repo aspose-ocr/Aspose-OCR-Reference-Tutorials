@@ -39,7 +39,7 @@ Trong hướng dẫn này, chúng ta sẽ đi qua toàn bộ quy trình: từ c�
 
 > **Mẹo chuyên nghiệp:** Nếu bạn đang trên một máy mới, chạy `dotnet restore` sau khi thêm gói để đảm bảo tất cả các phụ thuộc được tải xuống đúng cách.
 
-![recognize Chinese text example](/images/ocr-chinese.png "Ví dụ về việc nhận dạng văn bản tiếng Trung từ một JPEG bằng Aspose.OCR")
+
 
 *Văn bản thay thế hình ảnh: “nhận dạng văn bản tiếng Trung từ một JPEG bằng Aspose.OCR”*
 

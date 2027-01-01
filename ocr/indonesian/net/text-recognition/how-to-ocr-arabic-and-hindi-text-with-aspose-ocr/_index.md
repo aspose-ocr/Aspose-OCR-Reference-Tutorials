@@ -32,7 +32,7 @@ Dalam tutorial ini kami akan membahas contoh C# lengkap yang dapat dijalankan ya
 
 > **Pro tip:** Jika Anda belum pernah menggunakan Aspose OCR sebelumnya, instal paket NuGet `Aspose.OCR` terlebih dahulu. Ini adalah operasi satu‑klik di Visual Studio, dan paket ini akan mengunduh semua binary native yang Anda perlukan untuk pengenalan berbasis CPU.
 
-![contoh cara ocr arabic](/images/arabic-ocr-sample.png "cara ocr arabic – contoh tanda Arab")
+
 
 *Image alt text:* **how to ocr arabic – sample Arabic sign**  
 

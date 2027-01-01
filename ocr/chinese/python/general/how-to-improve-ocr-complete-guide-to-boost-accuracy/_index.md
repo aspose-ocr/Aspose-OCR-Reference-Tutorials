@@ -61,7 +61,7 @@ url: /zh/python/general/how-to-improve-ocr-complete-guide-to-boost-accuracy/
 
 **先决条件** – 需要 Python 3.8+、一个 OCR 库（如 `pytesseract`）以及拼写检查包（如 `pyspellchecker`）。如果你已经准备好这些，下面开始吧。
 
-![OCR 工作流示意图，展示原始文本、拼写检查器和最终输出](/images/ocr-workflow.png){.center width=600px alt="展示 OCR 工作流及错误纠正后处理的示意图"}
+
 
 ## 步骤 1：运行 OCR 并提取文本
 
@@ -303,5 +303,5 @@ if __name__ == "__main__":
 
 以下教程涵盖与本指南紧密相关的主题，帮助你在已有技术基础上进一步深入。每个资源都提供完整可运行的代码示例，并配有逐步解释，帮助你掌握更多 API 功能并在自己的项目中探索替代实现方案。
 
-- [使用 Aspose.OCR for .NET 优化 OCR](/ocr/english/net/ocr-optimization/)
+- [使用 Aspose.OCR for .NET 优化 OCR](/ocr/zh/net/ocr-optimization/)
 - [提升 OCR 准确率 – 检测区域模式](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)

@@ -38,7 +38,7 @@ Kami akan membahas semuanya mulai dari menginstal perpustakaan hingga menyesuaik
 - Sebuah **gambar tulisan tangan** (JPEG/PNG) yang ingin Anda proses  
 - Opsional: lingkungan virtual untuk menjaga ketergantungan tetap rapi  
 
-![Contoh cara mengenali tulisan tangan](/images/handwritten-sample.jpg "Contoh cara mengenali tulisan tangan")
+
 
 *(Teks alt: “contoh cara mengenali tulisan tangan menampilkan catatan tulisan tangan yang dipindai”)*
 

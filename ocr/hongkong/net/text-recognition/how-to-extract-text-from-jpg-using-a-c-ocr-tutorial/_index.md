@@ -289,6 +289,6 @@ class Program
 
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎。每個資源皆提供完整可運作的程式碼範例與逐步說明，協助您精通更多 API 功能，並在專案中探索其他實作方式。
 
-- [使用 Aspose.OCR 於 C# 進行語言選擇的影像文字提取](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [在 C# 中從影像提取文字 – 使用 Aspose 的離線 OCR（逐步指南）](/ocr/english/net/text-recognition/extract-text-from-image-in-c-offline-ocr-with-aspose-step-by/)
-- [在 C# 中從影像提取文字 – 完整 Aspose OCR 指南](/ocr/english/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-guide/)
+- [使用 Aspose.OCR 於 C# 進行語言選擇的影像文字提取](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [在 C# 中從影像提取文字 – 使用 Aspose 的離線 OCR（逐步指南）](/ocr/zh-hant/net/text-recognition/extract-text-from-image-in-c-offline-ocr-with-aspose-step-by/)
+- [在 C# 中從影像提取文字 – 完整 Aspose OCR 指南](/ocr/zh-hant/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-guide/)

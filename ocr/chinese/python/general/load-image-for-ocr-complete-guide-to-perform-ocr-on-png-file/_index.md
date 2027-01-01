@@ -57,7 +57,7 @@ url: /zh/python/general/load-image-for-ocr-complete-guide-to-perform-ocr-on-png-
 
 不需要事先了解 `aocr`；只要有可用的 Python 3 环境和一张想要读取的图片即可。让我们开始吧。
 
-![load image for OCR example](assets/load-image-ocr.png "Illustration of loading an image for OCR in Python")
+
 
 ## 前置条件
 
@@ -236,6 +236,6 @@ if __name__ == "__main__":
 
 以下教程涵盖与本指南紧密相关的主题，帮助你在已有技术之上进一步扩展。每篇资源都提供完整可运行的代码示例，并配有逐步解释，助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [使用 Aspose OCR 从图像中提取文本 – 步骤指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [如何对图像进行 OCR – 在 OCR 图像识别中执行 OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [从图像中提取文本 – 使用 Aspose.OCR for .NET 进行 OCR 优化](/ocr/english/net/ocr-optimization/)
+- [使用 Aspose OCR 从图像中提取文本 – 步骤指南](/ocr/zh/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [如何对图像进行 OCR – 在 OCR 图像识别中执行 OCR](/ocr/zh/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [从图像中提取文本 – 使用 Aspose.OCR for .NET 进行 OCR 优化](/ocr/zh/net/ocr-optimization/)

@@ -190,7 +190,7 @@ foreach (var path in images)
 
 Všechny tyto rozšíření stále používají stejný základní vzor: načíst licenci, vytvořit engine, předat obrázek a přečíst text.
 
-![Screenshot of console showing recognized text from image](/images/ocr-result.png "recognize text from image result screenshot")
+
 
 ## Závěr
 

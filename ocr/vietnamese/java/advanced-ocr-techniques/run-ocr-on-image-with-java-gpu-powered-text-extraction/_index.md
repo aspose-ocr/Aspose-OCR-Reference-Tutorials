@@ -201,4 +201,4 @@ Bước tiếp theo? Hãy thử tắt cờ GPU để so sánh hiệu năng, th�
 
 Chúc lập trình vui vẻ, và hy vọng các biên lai của bạn luôn đọc được!  
 
-![ví dụ chạy OCR trên hình ảnh](/images/run-ocr-on-image.png "ví dụ chạy OCR trên hình ảnh – Java")
+

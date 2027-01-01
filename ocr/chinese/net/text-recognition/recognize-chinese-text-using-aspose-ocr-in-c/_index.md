@@ -248,4 +248,4 @@ Parallel.ForEach(imageFiles, file =>
 
 ---
 
-![展示 OCR 流程以识别中文文本的图示](ocr-flow.png)
+

@@ -205,7 +205,7 @@ Ha a kép éles és a betűtípus illeszkedik az OCR modellhez, majdnem tökéle
 | Helytelen tájolás | A kép 90°‑kal el van forgatva | Állítsd be `ocr_engine.auto_rotate = True` |
 | Lassú teljesítmény | Nagy kép (>5 MP) | Méretezés `aocr.Image.resize(width=1024)` használatával a felismerés előtt |
 
-![OCR végrehajtása képen példa](ocr_example.png "OCR végrehajtása képen példa")
+
 
 *Alt szöveg: “OCR végrehajtása képen példa, amely Python kódot mutat a cirill szöveg kinyeréséről egy útlevél beolvasásból.”*
 
@@ -232,6 +232,6 @@ Boldog kódolást, és legyenek mindig olvashatóak a képeid!
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra építenek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd a további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeidben.
 
-- [Kép szövegének kinyerése Aspose OCR‑rel – Lépésről‑lépésre útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Kép konvertálása szöveggé – OCR végrehajtása képen URL‑ről](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Kép szövegének kinyerése Aspose OCR‑rel – Lépésről‑lépésre útmutató](/ocr/hu/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Kép konvertálása szöveggé – OCR végrehajtása képen URL‑ről](/ocr/hu/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)

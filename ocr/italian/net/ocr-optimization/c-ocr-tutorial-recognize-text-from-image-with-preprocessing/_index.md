@@ -96,7 +96,7 @@ ocrEngine.Filters.Add(new ContrastBoostFilter { Level = 1.5 });
 Se includi un'immagine, assicurati che il testo alt contenga la parola chiave principale:
 
 ```markdown
-![c# ocr tutorial preprocessing example](/images/ocr-preprocess.png)
+
 ```
 
 ## Passo 4: Riconoscere il testo da un'immagine – il momento della verità

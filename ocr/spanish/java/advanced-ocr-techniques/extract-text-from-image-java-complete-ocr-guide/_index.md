@@ -202,7 +202,7 @@ Pruébalo con diferentes idiomas, intenta el procesamiento por lotes o intégral
 
 ---
 
-![ejemplo de extraer texto de imagen java](/images/ocr-sample.png "ejemplo de extraer texto de imagen java")  
+  
 [ejemplo de extraer texto de imagen java](/images/ocr-sample.png "ejemplo de extraer texto de imagen java")
 
 *¡Feliz codificación! Si encontraste algún problema, no dudes en dejar un comentario abajo.*

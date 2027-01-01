@@ -167,7 +167,7 @@ namespace SearchablePdfDemo
 
 Kaydedin, derleyin ve çalıştırın (`dotnet run`). Her şey doğru kurulduysa ✅ mesajını görecek ve `YOUR_DIRECTORY` içinde yepyeni bir aranabilir PDF bulacaksınız.
 
-![Aranabilir PDF örneği](/images/searchable-pdf.png "Aspose OCR ile görüntüden aranabilir PDF oluşturma")
+
 
 ## Sık Sorulan Sorular
 

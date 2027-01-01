@@ -205,7 +205,7 @@ Jeśli potrzebujesz sprawdzić, co silnik OCR widzi po przetworzeniu wstępnym, 
         ImageIO.write(processed, "png", new File("processed.png"));
 ```
 
-![przykład przetwarzania obrazu pod OCR](/images/ocr-preprocess-example.png "przetwarzanie obrazu pod OCR – przed i po zwiększeniu kontrastu")
+
 [przykład przetwarzania obrazu pod OCR](/images/ocr-preprocess-example.png "przetwarzanie obrazu pod OCR – przed i po zwiększeniu kontrastu")
 
 *Powyższy obraz ilustruje, jak zwiększenie kontrastu i odszumianie przekształcają rozmyty skan w czysty, gotowy do OCR obraz.*

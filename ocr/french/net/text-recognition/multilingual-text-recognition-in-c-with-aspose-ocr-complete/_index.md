@@ -220,4 +220,4 @@ Et après ? Essayez de changer le masque de langue pour inclure des packs supp
 
 Bon codage, et que vos résultats OCR soient toujours d’une clarté cristalline !
 
-![Diagramme montrant le flux de reconnaissance de texte multilingue – charger l'image, définir les langues, exécuter l'OCR, obtenir le texte](/images/multilingual-ocr-flow.png "Diagramme du flux de reconnaissance de texte multilingue")
+

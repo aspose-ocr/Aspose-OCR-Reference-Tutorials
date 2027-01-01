@@ -248,6 +248,6 @@ Lycka till med kodningen!
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man ställer in Aspose OCR‑licens och verifierar den i Java](/ocr/english/java/ocr-basics/set-license/)
-- [Hur man OCR‑läser PDF‑dokument med Aspose.OCR för Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [Hur man extraherar text från bild via URL med Aspose.OCR för Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Hur man ställer in Aspose OCR‑licens och verifierar den i Java](/ocr/sv/java/ocr-basics/set-license/)
+- [Hur man OCR‑läser PDF‑dokument med Aspose.OCR för Java](/ocr/sv/java/ocr-operations/recognize-pdf/)
+- [Hur man extraherar text från bild via URL med Aspose.OCR för Java](/ocr/sv/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

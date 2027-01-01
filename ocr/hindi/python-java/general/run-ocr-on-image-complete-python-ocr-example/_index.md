@@ -37,7 +37,7 @@ url: /hi/python-java/general/run-ocr-on-image-complete-python-ocr-example/
 
 बस इतना ही। कोई भारी डिपेंडेंसी नहीं, कोई बाहरी सेवा नहीं, सिर्फ़ शुद्ध Python।
 
-![run OCR on image example showing a scanned invoice](/images/run-ocr-on-image.png)
+
 
 *Alt text: run OCR on image example – स्कैन किया गया इनवॉइस प्रोसेस हो रहा है*
 

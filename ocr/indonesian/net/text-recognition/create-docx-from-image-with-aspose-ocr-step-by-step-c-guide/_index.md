@@ -186,7 +186,7 @@ Setiap hal ini dibangun di atas konsep inti yang sama yang telah kami bahas, jad
 
 Di bawah ini adalah diagram sederhana alur data.
 
-![Diagram showing image input → Aspose OCR engine → DOCX output (create docx from image)](ocr-flow.png "OCR flow – create docx from image")
+
 
 ## Kesimpulan  
 

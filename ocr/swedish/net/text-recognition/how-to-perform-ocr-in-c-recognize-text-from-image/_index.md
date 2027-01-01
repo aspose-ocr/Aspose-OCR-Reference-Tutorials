@@ -212,7 +212,7 @@ Om du kör i en Docker‑container med begränsat RAM, sätt `ocrEngine.MaxMemor
 
 ## Visuell översikt
 
-![exempel på hur man utför OCR i C#](ocr-example.png "exempel på hur man utför OCR i C#")
+
 
 *Skärmbilden visar den kompletta konsolutskriften efter att ha kört exempelprogrammet.*
 

@@ -192,6 +192,6 @@ with open("extracted.txt", "w", encoding="utf-8") as f:
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [استخراج النص من الصورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [تحويل الصورة إلى نص – تنفيذ OCR على صورة من URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [استخراج النص من الصورة – تحسين OCR باستخدام Aspose OCR لـ .NET](/ocr/english/net/ocr-optimization/)
+- [استخراج النص من الصورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/ar/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [تحويل الصورة إلى نص – تنفيذ OCR على صورة من URL](/ocr/ar/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [استخراج النص من الصورة – تحسين OCR باستخدام Aspose OCR لـ .NET](/ocr/ar/net/ocr-optimization/)

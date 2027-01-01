@@ -252,4 +252,4 @@ Feliz codificação, e se encontrar algum obstáculo, lembre‑se de conferir no
 
 --- 
 
-![Diagrama mostrando fluxo OCR para reconhecer texto chinês](ocr-flow.png)
+

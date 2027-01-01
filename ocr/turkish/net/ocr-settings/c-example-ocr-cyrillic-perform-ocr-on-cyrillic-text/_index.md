@@ -196,6 +196,6 @@ Farklı görüntü kaliteleri ve dil paketleriyle deney yaparak doğruluğu kend
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [C#'ta OCR Nasıl Yapılır – Aspose ile Cyrillic Metin Tanıma](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
-- [png'den metin oku – Aspose OCR ile Cyrillic metin çıkar](/ocr/english/net/ocr-configuration/read-text-from-png-extract-cyrillic-text-with-aspose-ocr/)
-- [C#'ta Görüntüden Metin Çıkarma – Tam Aspose OCR Örneği](/ocr/english/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-example/)
+- [C#'ta OCR Nasıl Yapılır – Aspose ile Cyrillic Metin Tanıma](/ocr/tr/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
+- [png'den metin oku – Aspose OCR ile Cyrillic metin çıkar](/ocr/tr/net/ocr-configuration/read-text-from-png-extract-cyrillic-text-with-aspose-ocr/)
+- [C#'ta Görüntüden Metin Çıkarma – Tam Aspose OCR Örneği](/ocr/tr/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-example/)

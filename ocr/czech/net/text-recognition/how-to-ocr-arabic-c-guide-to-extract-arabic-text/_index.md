@@ -194,4 +194,4 @@ Jste připraveni na další výzvu? Zkuste kombinovat tento postup s **extrahov�
 
 Pokud narazíte na problém nebo máte chytrou optimalizaci, podělte se v komentáři níže. Šťastné kódování!  
 
-![how to ocr arabic example](arabic-ocr-example.png){alt="příklad OCR arabštiny"}
+

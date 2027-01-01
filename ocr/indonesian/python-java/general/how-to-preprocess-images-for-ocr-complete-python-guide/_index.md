@@ -78,7 +78,7 @@ Dalam tutorial ini kami akan menelusuri contoh praktis yang menunjukkan **bagaim
 
 Di bawah ini kami memecah setiap langkah, menjelaskan **mengapa** itu penting, dan menampilkan kode tepat yang Anda perlukan.
 
-![contoh cara memproses gambar untuk OCR](image.png "contoh cara memproses gambar untuk OCR")
+
 
 ## Langkah 1: Buat Instance Mesin OCR
 
@@ -220,6 +220,6 @@ Selamat coding, semoga OCR Anda selalu akurat!
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Cara Mengatur Nilai Ambang pada Pengenalan Gambar OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [Cara OCR Gambar – Lakukan OCR pada Gambar dalam Pengenalan Gambar OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/id/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Cara Mengatur Nilai Ambang pada Pengenalan Gambar OCR](/ocr/id/net/ocr-settings/set-threshold-value/)
+- [Cara OCR Gambar – Lakukan OCR pada Gambar dalam Pengenalan Gambar OCR](/ocr/id/net/image-and-drawing-recognition/perform-ocr-on-image/)

@@ -169,7 +169,7 @@ def ocr_folder(folder_path: str, output_folder: str):
 
 Poniżej znajduje się mały zrzut ekranu wyniku w konsoli.
 
-![przykład rozpoznawania tekstu png](path/to/console_screenshot.png "Wynik w konsoli po uruchomieniu skryptu OCR – rozpoznawanie tekstu png")
+
 
 ---
 

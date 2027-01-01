@@ -215,7 +215,7 @@ Penyesuaian ini memungkinkan Anda menyeimbangkan kecepatan dan konsumsi memori s
 
 ## Gambaran Visual
 
-![How to load model from hugging face diagram](image.png)
+
 
 *Alt text:* Diagram yang menggambarkan **bagaimana cara memuat model dari Hugging Face** menggunakan Aspose AI dan di mana lapisan GPU diterapkan.
 
@@ -250,6 +250,6 @@ Coba jalankan,
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah‑per‑Langkah](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Cara Mengatur Lisensi Aspose OCR dan Memverifikasinya di Java](/ocr/english/java/ocr-basics/set-license/)
-- [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah‑per‑Langkah](/ocr/id/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Cara Mengatur Lisensi Aspose OCR dan Memverifikasinya di Java](/ocr/id/java/ocr-basics/set-license/)
+- [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/id/java/ocr-operations/perform-ocr-language-selection/)

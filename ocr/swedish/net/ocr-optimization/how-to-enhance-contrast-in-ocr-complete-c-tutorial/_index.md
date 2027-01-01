@@ -218,7 +218,7 @@ Varje `OcrEngine`‑instans är oberoende, så du kan starta flera motorer på o
 
 ## Visuell sammanfattning
 
-![hur man förbättrar kontrast i OCR-förbehandling](/images/ocr-contrast-pipeline.png "Illustration av bildbehandlingspipeline som förbättrar kontrast, tar bort brus och förbereder bilden för OCR")
+
 
 *Diagrammet visar flödet från rå indata → deskew → denoise → contrast boost → binarization → OCR.*
 

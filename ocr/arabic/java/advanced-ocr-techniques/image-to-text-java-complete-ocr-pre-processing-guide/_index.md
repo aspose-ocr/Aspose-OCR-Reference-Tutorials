@@ -167,7 +167,7 @@ ocrEngine.setLanguage(OcrLanguage.FRENCH); // or OcrLanguage.GERMAN, etc.
 
 فيما يلي مخطط بسيط يوضح تدفق عملية **image to text java**.  
 
-![Diagram of image to text java workflow – load image, pre‑process (deskew, binarization), OCR, output text](image-to-text-java-workflow.png)
+
 
 *(نص alt يحتوي على الكلمة المفتاحية الأساسية، لتلبية متطلبات SEO.)*
 

@@ -258,6 +258,6 @@ Ahora sabes **cómo descargar hugging face model**, conectar un post‑processor
 
 ## ¿Qué deberías aprender después?
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [How to Get OCR Results with Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/es/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [How to Get OCR Results with Aspose.OCR for .NET](/ocr/es/net/text-recognition/get-recognition-result/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/es/net/text-recognition/recognize-pdf/)

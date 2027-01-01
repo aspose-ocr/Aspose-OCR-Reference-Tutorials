@@ -47,7 +47,7 @@ Wenn Sie sich fragen, *warum überhaupt eine durchsuchbare PDF*, denken Sie dara
 
 ---
 
-![Create searchable pdf example](image.png "Screenshot showing a searchable PDF created with Aspose OCR")
+
 
 ## Schritt 1 – Aspose OCR für .NET installieren  
 

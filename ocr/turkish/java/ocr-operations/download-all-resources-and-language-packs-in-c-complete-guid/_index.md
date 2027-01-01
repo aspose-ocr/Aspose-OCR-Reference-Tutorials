@@ -264,6 +264,6 @@ Program **download all resources**, **how to bulk**…
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan içeriklerdir. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri sunar; böylece ek API özelliklerini ustalaşabilir ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Aspose ile C#’ta OCR Dil Modeli İndirme – Tam Rehber](/ocr/english/net/ocr-configuration/download-ocr-language-model-in-c-with-aspose-full-guide/)
-- [C#’ta OCR Dil Desteğini Kontrol Etme – Tam Rehber](/ocr/english/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/)
-- [Aspose.OCR ile Dil Seçimi Kullanarak Görüntü Metni Çıkarma – C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose ile C#’ta OCR Dil Modeli İndirme – Tam Rehber](/ocr/tr/net/ocr-configuration/download-ocr-language-model-in-c-with-aspose-full-guide/)
+- [C#’ta OCR Dil Desteğini Kontrol Etme – Tam Rehber](/ocr/tr/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/)
+- [Aspose.OCR ile Dil Seçimi Kullanarak Görüntü Metni Çıkarma – C#](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)

@@ -62,7 +62,7 @@ Kromě OCR SDK nejsou potřeba žádné externí knihovny, ale budete potřebova
 
 ---
 
-![Diagram ukazující kroky ke zlepšení přesnosti OCR v Pythonu](image.png "Pracovní postup ke zlepšení přesnosti OCR")
+
 
 *Alt text: diagram pracovního postupu ke zlepšení přesnosti OCR, ilustrující kroky předzpracování a rozpoznání.*
 
@@ -243,5 +243,5 @@ Máte otázky ohledně konkrétního typu obrázku nebo chcete vědět, jak to i
 
 ## Co byste se měli naučit dál?
 
-- [Extrahovat text z obrázku – Optimalizace OCR s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
-- [Jak extrahovat text z obrázku přípravou obdélníků v OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Extrahovat text z obrázku – Optimalizace OCR s Aspose.OCR pro .NET](/ocr/cs/net/ocr-optimization/)
+- [Jak extrahovat text z obrázku přípravou obdélníků v OCR](/ocr/cs/net/ocr-optimization/prepare-rectangles/)

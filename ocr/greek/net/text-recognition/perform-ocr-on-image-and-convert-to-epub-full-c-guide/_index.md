@@ -49,7 +49,7 @@ url: /el/net/text-recognition/perform-ocr-on-image-and-convert-to-epub-full-c-gu
 
 Αν τα έχετε ήδη, πάρτε ένα φλιτζάνι καφέ και ας ξεκινήσουμε.
 
-![Διάγραμμα ροής που δείχνει πώς να εκτελέσετε OCR σε εικόνα, να εξαγάγετε κείμενο και να δημιουργήσετε αρχείο EPUB](perform-ocr-on-image-workflow.png "εκτέλεση OCR σε εικόνα workflow")
+
 
 ## Βήμα 1: Φόρτωση Εικόνας για OCR
 

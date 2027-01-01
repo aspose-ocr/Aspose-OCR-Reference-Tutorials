@@ -74,7 +74,7 @@ engine = ocr.OcrEngine()
 
 > **نصيحة احترافية:** تهيئة المحرك رخيصة، ولكن إذا كنت تخطط لمعالجة عشرات ملفات PDF دفعة واحدة، أعد استخدام كائن `engine` نفسه لتوفير الذاكرة.
 
-![مخطط تدفق OCR يوضح كيفية التعرف الضوئي على PDF](/images/ocr-pdf-workflow.png "سير عمل التعرف الضوئي على PDF")
+
 
 ## الخطوة 2 – اختيار اللغة الصحيحة (Run OCR on PDF)
 
@@ -197,6 +197,6 @@ for pdf_path in pdf_folder.glob("*.pdf"):
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية التعرف الضوئي على PDF في .NET باستخدام Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [التعرف على نص PDF – عمليات OCR مع Aspose.OCR للـ Java](/ocr/english/java/ocr-operations/)
-- [تحويل الصور إلى PDF C# – حفظ نتيجة OCR متعددة الصفحات](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
+- [كيفية التعرف الضوئي على PDF في .NET باستخدام Aspose.OCR](/ocr/ar/net/text-recognition/recognize-pdf/)
+- [التعرف على نص PDF – عمليات OCR مع Aspose.OCR للـ Java](/ocr/ar/java/ocr-operations/)
+- [تحويل الصور إلى PDF C# – حفظ نتيجة OCR متعددة الصفحات](/ocr/ar/net/ocr-optimization/save-multipage-result-as-document/)

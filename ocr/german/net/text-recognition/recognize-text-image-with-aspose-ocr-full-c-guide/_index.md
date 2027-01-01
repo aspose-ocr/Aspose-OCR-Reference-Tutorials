@@ -38,7 +38,7 @@ Haben Sie jemals **Text aus Bild erkennen** müssen, waren sich aber nicht siche
 
 Die gute Nachricht? Mit Aspose OCR können Sie **Text aus Bild erkennen** in wenigen Zeilen, dann sofort **Bild zu ePub konvertieren**, eine **Bild‑zu‑txt‑OCR**‑Datei speichern und sogar **OCR‑Excel**‑Tabellen für nachgelagerte Analysen exportieren. Lassen Sie uns direkt zu einer funktionierenden Lösung springen.
 
-![Beispiel für Text aus Bild erkennen](ocr_flow.png "Beispiel für Text aus Bild erkennen")
+
 
 ## Was Sie benötigen
 
@@ -204,6 +204,6 @@ Fühlen Sie sich frei zu experimentieren: probieren Sie verschiedene Bildformate
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Text aus Bild mit Aspose.OCR für .NET extrahiert](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Bildtext in C# mit Sprachauswahl mittels Aspose.OCR extrahieren](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Bild zu Text konvertieren – OCR auf Bild von URL ausführen](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Wie man Text aus Bild mit Aspose.OCR für .NET extrahiert](/ocr/de/net/text-recognition/get-recognition-result/)
+- [Bildtext in C# mit Sprachauswahl mittels Aspose.OCR extrahieren](/ocr/de/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Bild zu Text konvertieren – OCR auf Bild von URL ausführen](/ocr/de/net/ocr-optimization/perform-ocr-on-image-from-url/)

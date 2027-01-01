@@ -224,6 +224,6 @@ Feel free to adapt the code for other image formats, add error handling, or inte
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [C#에서 이미지 텍스트 추출 – 완전한 Aspose OCR 가이드](/ocr/english/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-guide/)
-- [Aspose.OCR을 사용한 언어 선택으로 C# 이미지 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose OCR을 사용한 스트림에서 이미지 텍스트 추출 방법](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [C#에서 이미지 텍스트 추출 – 완전한 Aspose OCR 가이드](/ocr/ko/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-guide/)
+- [Aspose.OCR을 사용한 언어 선택으로 C# 이미지 텍스트 추출](/ocr/ko/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose OCR을 사용한 스트림에서 이미지 텍스트 추출 방법](/ocr/ko/net/image-and-drawing-recognition/recognize-image-from-stream/)

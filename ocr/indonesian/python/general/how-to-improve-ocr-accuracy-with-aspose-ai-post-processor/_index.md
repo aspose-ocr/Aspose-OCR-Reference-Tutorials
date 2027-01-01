@@ -294,6 +294,6 @@ Dalam tutorial ini Anda belajar cara **meningkatkan akurasi OCR** dengan memasuk
 
 Tutorial berikut mencakup topik terkait erat yang membangun pada teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Meningkatkan Akurasi OCR dengan Aspose OCR & AI Post‑Processor](/ocr/english/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/)
-- [cara meningkatkan ocr dengan Aspose OCR & AI – Panduan Langkah‑per‑Langkah](/ocr/english/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide/)
-- [Meningkatkan Akurasi OCR dengan Aspose OCR – Panduan Python Lengkap](/ocr/english/python-java/general/improve-ocr-accuracy-with-aspose-ocr-complete-python-guide/)
+- [Meningkatkan Akurasi OCR dengan Aspose OCR & AI Post‑Processor](/ocr/id/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/)
+- [cara meningkatkan ocr dengan Aspose OCR & AI – Panduan Langkah‑per‑Langkah](/ocr/id/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide/)
+- [Meningkatkan Akurasi OCR dengan Aspose OCR – Panduan Python Lengkap](/ocr/id/python-java/general/improve-ocr-accuracy-with-aspose-ocr-complete-python-guide/)

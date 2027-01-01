@@ -38,7 +38,7 @@ url: /th/net/text-recognition/c-ocr-tutorial-batch-ocr-processing-for-scanned-ti
 
 ไม่จำเป็นต้องใช้ไลบรารีภายนอกเพิ่มเติมนอกจาก OCR SDK ที่คุณมีอยู่แล้ว, และโค้ดทำงานบน .NET 6+ ทันที. พร้อมหรือยัง? มาเริ่มกันเลย.
 
-![แผนผังกระบวนการ OCR สำหรับการประมวลผลแบบเป็นชุดของไฟล์ TIFF หลายหน้า](/images/ocr-pipeline.png "แผนผัง c# OCR tutorial")
+
 
 *ข้อความแทนภาพ: แผนผัง c# OCR tutorial แสดงการประมวลผล OCR แบบเป็นชุดของไฟล์ TIFF.*
 

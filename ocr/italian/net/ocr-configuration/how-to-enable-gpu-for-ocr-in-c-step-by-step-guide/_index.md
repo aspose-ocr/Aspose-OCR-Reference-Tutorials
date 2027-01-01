@@ -196,4 +196,4 @@ Buona programmazione, e goditi la potenza extra che l'accelerazione GPU porta ai
 
 ---
 
-![how to enable gpu illustration](gpu-ocr-diagram.png "how to enable gpu illustration")
+

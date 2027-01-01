@@ -106,7 +106,7 @@ A háttérben a könyvtár egy láthatatlan szövegréteget hoz létre, amely az
 ```
 
 Futtasd a programot, majd nyisd meg a `french_invoice_searchable.pdf`‑t. Próbálj meg keresni egy olyan szót, amely biztosan szerepel a számlán (pl. „Total”). Ha a kiemelés a megfelelő helyen jelenik meg, sikeresen **create searchable pdf**‑t hoztál létre.  
-![Create searchable PDF example](example.png)<!-- alt text includes primary keyword -->
+<!-- alt text includes primary keyword -->
 
 ### Várható kimenet
 

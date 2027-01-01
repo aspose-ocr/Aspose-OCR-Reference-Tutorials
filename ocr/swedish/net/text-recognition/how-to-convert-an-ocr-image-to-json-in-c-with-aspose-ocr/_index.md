@@ -269,6 +269,6 @@ Känn dig fri att experimentera med olika språk, bildformat och utdataalternati
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig behärska ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [känna igen text från bild i C# – Komplett guide till OCR och JSON](/ocr/english/net/text-recognition/recognize-text-from-image-in-c-complete-guide-to-ocr-and-jso/)
-- [Konvertera bild till text i C# med Aspose OCR – Steg‑för‑steg‑guide](/ocr/english/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
-- [Hur man extraherar text från bild med Aspose.OCR för .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [känna igen text från bild i C# – Komplett guide till OCR och JSON](/ocr/sv/net/text-recognition/recognize-text-from-image-in-c-complete-guide-to-ocr-and-jso/)
+- [Konvertera bild till text i C# med Aspose OCR – Steg‑för‑steg‑guide](/ocr/sv/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
+- [Hur man extraherar text från bild med Aspose.OCR för .NET](/ocr/sv/net/text-recognition/get-recognition-result/)

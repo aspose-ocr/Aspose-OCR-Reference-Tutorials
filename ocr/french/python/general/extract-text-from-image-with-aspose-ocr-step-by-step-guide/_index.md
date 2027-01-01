@@ -197,7 +197,7 @@ R : Oui. Utilisez `ai_processor.set_custom_dictionary(["Invoice", "VAT", "Subt
 
 ---
 
-![Exemple d'extraction de texte d'image](extract_text_image.png "Extraire du texte d’une image avec Aspose OCR")
+
 
 ---
 

@@ -296,6 +296,6 @@ This is an example
 
 以下教程涵盖与本指南密切相关的主题，基于本指南展示的技术进行扩展。每篇资源都包含完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能并在自己的项目中探索替代实现方案。
 
-- [通过图像拼写检查提升 OCR 准确度](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
-- [使用 Aspose.OCR 的语言选择提取图像文本（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [使用 Aspose.OCR for .NET 提取图像文本的方法](/ocr/english/net/text-recognition/get-recognition-result/)
+- [通过图像拼写检查提升 OCR 准确度](/ocr/zh/net/ocr-optimization/result-correction-with-spell-checking/)
+- [使用 Aspose.OCR 的语言选择提取图像文本（C#）](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [使用 Aspose.OCR for .NET 提取图像文本的方法](/ocr/zh/net/text-recognition/get-recognition-result/)

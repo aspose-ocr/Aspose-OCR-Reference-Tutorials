@@ -191,12 +191,12 @@ public class SpellCorrectDemo {
 
 코드를 실행해 보고, 다양한 이미지를 실험해 보며 맞춤법 교정 엔진이 놀라운 결과를 보여주도록 하세요. 질문이 있거나 협조하지 않는 까다로운 이미지가 있나요? 아래에 댓글을 남겨 주세요—행복한 코딩 되세요!  
 
-![Screenshot of OCR output in console – aspose ocr java tutorial](/images/ocr-console-output.png "aspose ocr java tutorial output")
+
 
 ## 다음에 배워야 할 내용은?
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 완전한 동작 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
-- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [How to Set License and Verify Aspose.OCR License in Java](/ocr/ko/java/ocr-basics/set-license/)
+- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/ko/java/ocr-basics/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/ko/java/ocr-operations/perform-ocr-detect-areas-mode/)

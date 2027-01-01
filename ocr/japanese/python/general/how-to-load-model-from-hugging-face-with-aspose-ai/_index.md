@@ -213,7 +213,7 @@ Model response:
 
 ## ビジュアル概要
 
-![How to load model from hugging face diagram](image.png)
+
 
 *Alt text:* Aspose AIを使用して **how to load model from Hugging Face** を行う流れと、GPUレイヤーが適用される位置を示す図。
 
@@ -248,6 +248,6 @@ A: エンジンを再初期化しない限り変更できません。`ai.shutdow
 
 以下のチュートリアルは、本ガイドで示した手法に基づく関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、API機能の習得や独自プロジェクトでの代替実装アプローチの探索に役立ちます。
 
-- [Aspose OCRで画像からテキストを抽出 – ステップバイステップガイド](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Aspose OCRライセンスの設定とJavaでの検証方法](/ocr/english/java/ocr-basics/set-license/)
-- [Aspose.OCRを使用した言語別画像テキストOCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCRで画像からテキストを抽出 – ステップバイステップガイド](/ocr/ja/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Aspose OCRライセンスの設定とJavaでの検証方法](/ocr/ja/java/ocr-basics/set-license/)
+- [Aspose.OCRを使用した言語別画像テキストOCR](/ocr/ja/java/ocr-operations/perform-ocr-language-selection/)

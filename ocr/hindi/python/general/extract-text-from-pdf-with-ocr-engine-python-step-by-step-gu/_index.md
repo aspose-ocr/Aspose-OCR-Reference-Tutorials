@@ -40,7 +40,7 @@ url: /hi/python/general/extract-text-from-pdf-with-ocr-engine-python-step-by-ste
 
 ---
 
-![OCR इंजन द्वारा PDF प्रोसेसिंग और संरचित टेक्स्ट आउटपुट दिखाता आरेख।](images/ocr_flow.png "PDF से टेक्स्ट निकालने का आरेख")
+
 
 *Image alt text: OCR प्रोसेसिंग चरणों को दर्शाता PDF से टेक्स्ट निकालने का आरेख।*
 

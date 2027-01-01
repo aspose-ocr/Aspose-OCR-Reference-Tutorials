@@ -175,7 +175,7 @@ if __name__ == "__main__":
 
 Bu betiği çalıştırmak, çıkarılan karakterleri konsola yazdırır ve `result.txt` dosyasına yazar. Bu, herhangi bir projeye ekleyebileceğiniz tam **python ocr tutorial**dır.
 
-![Python OCR öğretici sonucunda çıkarılan metin](/images/python-ocr-result.png "Python OCR öğretici ekran görüntüsü")
+
 
 *Yukarıdaki görüntü, betik bir örnek PNG'yi işledikten sonra konsol çıktısını görselleştirir.*
 

@@ -196,6 +196,6 @@ Als je geïnteresseerd bent in het extraheren van tekst uit andere afbeelding‑
 
 ---
 
-![Chinese‑tekst herkennen voorbeeld](/images/recognize-chinese-text.png "Schermafbeelding die de uitvoer van Chinese‑tekstherkenning in de console toont")
+
 
 ---

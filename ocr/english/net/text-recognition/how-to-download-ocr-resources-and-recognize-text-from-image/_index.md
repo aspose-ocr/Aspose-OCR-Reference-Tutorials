@@ -126,7 +126,7 @@ Running the program should output something like:
 
 That’s the Hindi phrase “Hello World” extracted from the image—proof that you’ve successfully **downloaded OCR** resources, configured the engine, and **recognized text from image**.
 
-![How to download OCR resources diagram](images/ocr-download-diagram.png "How to download OCR resources")
+
 
 *Image alt text: How to download OCR resources for offline processing.*
 

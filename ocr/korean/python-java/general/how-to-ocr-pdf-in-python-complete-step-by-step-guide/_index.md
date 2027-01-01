@@ -183,7 +183,7 @@ In the beginning God created the heavens and the earth. Now the earth was formle
 
 아래는 워크플로우를 한눈에 보여주는 간단한 시각 자료입니다. 대체 텍스트는 SEO 친화적으로 작성되었습니다.
 
-![how to ocr pdf workflow diagram showing engine initialization, language setting, rendering options, recognition, and text extraction](/images/ocr-workflow.png)
+
 
 *다이어그램 자체가 코드 실행에 필수적인 것은 아니지만, 시각 학습자에게 각 단계가 어디에 해당하는지 이해시키는 데 도움이 됩니다.*
 
@@ -205,6 +205,6 @@ Python에서 **PDF에 OCR을 수행**하는 전체 과정을 다뤘습니다: OC
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/ko/java/ocr-operations/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/ko/java/ocr-operations/perform-ocr-language-selection/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/ko/net/text-recognition/recognize-pdf/)

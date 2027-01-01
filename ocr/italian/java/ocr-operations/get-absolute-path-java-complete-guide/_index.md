@@ -251,6 +251,6 @@ Buon coding!
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come impostare la licenza Aspose OCR e verificarla in Java](/ocr/english/java/ocr-basics/set-license/)
-- [Come eseguire l'OCR di documenti PDF con Aspose.OCR per Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [Come estrarre testo da un'immagine da URL usando Aspose.OCR per Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Come impostare la licenza Aspose OCR e verificarla in Java](/ocr/it/java/ocr-basics/set-license/)
+- [Come eseguire l'OCR di documenti PDF con Aspose.OCR per Java](/ocr/it/java/ocr-operations/recognize-pdf/)
+- [Come estrarre testo da un'immagine da URL usando Aspose.OCR per Java](/ocr/it/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

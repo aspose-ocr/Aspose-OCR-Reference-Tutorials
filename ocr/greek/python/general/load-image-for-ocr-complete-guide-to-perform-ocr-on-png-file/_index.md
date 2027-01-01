@@ -61,7 +61,7 @@ url: /el/python/general/load-image-for-ocr-complete-guide-to-perform-ocr-on-png-
 
 Δεν απαιτείται προγενέστερη εμπειρία με το `aocr`; αρκεί μια λειτουργική εγκατάσταση Python 3 και μια εικόνα που θέλεις να διαβάσεις. Ας ξεκινήσουμε.
 
-![load image for OCR example](assets/load-image-ocr.png "Εικονογράφηση της φόρτωσης μιας εικόνας για OCR σε Python")
+
 
 ## Προαπαιτούμενα
 
@@ -240,6 +240,6 @@ if __name__ == "__main__":
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κυριαρχήσεις επιπλέον δυνατότητες του API και να εξερευνήσεις εναλλακτικές προσεγγίσεις στα δικά σου έργα.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/el/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/el/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/el/net/ocr-optimization/)

@@ -143,7 +143,7 @@ dotnet run
 
 Eğer görüntüye benzer Korece karakterler görürseniz, tebrikler—Aspose.OCR ile **OCR nasıl kullanılır** konusunda uzmanlaştınız!
 
-![how to use OCR example diagram](image.png)
+
 
 *Image alt text: OCR kullanım örneği diyagramı, görüntünün yüklenmesinden tanınan metnin yazdırılmasına kadar olan akışı gösterir.*
 

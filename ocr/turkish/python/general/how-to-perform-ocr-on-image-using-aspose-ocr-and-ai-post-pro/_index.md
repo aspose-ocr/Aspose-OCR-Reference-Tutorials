@@ -221,5 +221,5 @@ Artık **görüntü dosyaları üzerinde OCR gerçekleştirmek**, **görüntüy�
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Aspose.OCR ile Dil Seçimi Yaparak Görüntü Metnini OCR'lamak](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [C#'ta OCR Nasıl Yapılır – Aspose OCR Kullanarak Görüntüden Metin Çıkarma](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
+- [Aspose.OCR ile Dil Seçimi Yaparak Görüntü Metnini OCR'lamak](/ocr/tr/java/ocr-operations/perform-ocr-language-selection/)
+- [C#'ta OCR Nasıl Yapılır – Aspose OCR Kullanarak Görüntüden Metin Çıkarma](/ocr/tr/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)

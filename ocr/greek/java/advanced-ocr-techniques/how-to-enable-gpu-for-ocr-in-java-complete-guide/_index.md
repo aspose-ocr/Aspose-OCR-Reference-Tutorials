@@ -69,7 +69,7 @@ url: /el/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-complete
 
 Αυτό είναι όλο. Χωρίς εξωτερικές υπηρεσίες, χωρίς πιστώσεις cloud, μόνο το μηχάνημά σας και το σωστό σύνολο οδηγών.
 
-![Ροή εργασίας GPU OCR – πώς να ενεργοποιήσετε την επεξεργασία GPU](gpu-ocr-workflow.png)
+
 
 [Ροή εργασίας GPU OCR – πώς να ενεργοποιήσετε την επεξεργασία GPU](gpu-ocr-workflow.png)
 

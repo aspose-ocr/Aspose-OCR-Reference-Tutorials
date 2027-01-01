@@ -102,7 +102,7 @@ Pokud obrázek obsahuje francouzské části, uvidíte `FRENCH` jako detekovaný
 
 ## Příklad obrázku (Alt Text pro SEO)
 
-![jak detekovat jazyk v OCR obrázku se smíšeným jazykem](mixed_lang_invoice.png)
+
 
 *Následující snímek obrazovky ukazuje ukázkovou fakturu obsahující jak anglický, tak francouzský text, ilustrující, jak OCR engine může **detect language** a extrahovat obsah v jednom kroku.*
 

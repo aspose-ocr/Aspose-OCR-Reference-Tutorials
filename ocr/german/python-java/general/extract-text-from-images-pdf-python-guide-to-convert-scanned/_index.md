@@ -201,5 +201,5 @@ Haben Sie eine Variante, die Sie teilen möchten – vielleicht OCR für handges
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Text aus Bildern mit OCR‑Operation in Ordnern extrahieren](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Text aus Bildern mit Aspose.OCR extrahieren – Erlaubte Zeichen](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
+- [Text aus Bildern mit OCR‑Operation in Ordnern extrahieren](/ocr/de/net/ocr-configuration/ocr-operation-with-folder/)
+- [Text aus Bildern mit Aspose.OCR extrahieren – Erlaubte Zeichen](/ocr/de/java/advanced-ocr-techniques/specify-allowed-characters/)

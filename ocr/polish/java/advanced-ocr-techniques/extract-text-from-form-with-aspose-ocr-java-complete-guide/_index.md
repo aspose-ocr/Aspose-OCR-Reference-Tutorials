@@ -226,6 +226,6 @@ Co dalej? Spróbuj rozszerzyć ROI, aby objąć wiele pól, eksperymentuj z ró�
 
 ## Powiązane samouczki
 
-- [Wyodrębnianie tekstu z obrazów – Podstawy OCR z Aspose.OCR dla Java](/ocr/english/java/ocr-basics/)
-- [Wyodrębnianie tekstu z obrazu Java z trybem wykrywania obszarów Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Jak OCR-ować tekst obrazu z językiem przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Wyodrębnianie tekstu z obrazów – Podstawy OCR z Aspose.OCR dla Java](/ocr/pl/java/ocr-basics/)
+- [Wyodrębnianie tekstu z obrazu Java z trybem wykrywania obszarów Aspose.OCR](/ocr/pl/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Jak OCR-ować tekst obrazu z językiem przy użyciu Aspose.OCR](/ocr/pl/java/ocr-operations/perform-ocr-language-selection/)

@@ -243,4 +243,4 @@ Dále můžete zkoumat **jak extrahovat text** z PDF, integrovat OCR krok do web
 
 Máte další otázky? Zanechte komentář, vyzkoušejte kód na svých dokumentech a šťastné programování! 
 
-![c# OCR tutoriál – snímek konzole](/images/csharp-ocr-tutorial.png "c# OCR tutoriál – příklad výstupu v konzoli")
+

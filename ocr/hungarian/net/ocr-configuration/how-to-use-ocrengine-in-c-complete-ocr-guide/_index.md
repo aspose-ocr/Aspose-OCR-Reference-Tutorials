@@ -310,6 +310,6 @@ Van egy ötleted, ami érdekel – például kézírásos jegyzetek kezelése va
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépés‑ről‑lépésre magyarázatokkal, hogy mesteri szintre emeld az API funkciókat, és alternatív megvalósítási megközelítéseket fedezz fel saját projektjeidben.
 
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
-- [How to Perform OCR on Archive Images with Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/hu/net/text-recognition/recognize-pdf/)
+- [How to Extract OCR – OCR Configuration](/ocr/hu/net/ocr-configuration/)
+- [How to Perform OCR on Archive Images with Aspose.OCR for .NET](/ocr/hu/net/ocr-configuration/ocr-operation-with-archive/)

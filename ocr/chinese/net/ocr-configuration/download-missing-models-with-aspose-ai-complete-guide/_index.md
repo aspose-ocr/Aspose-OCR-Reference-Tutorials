@@ -253,6 +253,6 @@ class Program
 
 以下教程涵盖与本指南紧密相关的主题，帮助您在项目中进一步掌握 API 功能并探索替代实现方式。
 
-- [OCR 后处理 – 获取字符候选](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [使用 Aspose.OCR 进行语言选择的图像文字 OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [使用 Aspose.OCR 进行 .NET OCR 计算](/ocr/english/net/)
+- [OCR 后处理 – 获取字符候选](/ocr/zh/net/text-recognition/get-choices-for-recognized-characters/)
+- [使用 Aspose.OCR 进行语言选择的图像文字 OCR](/ocr/zh/java/ocr-operations/perform-ocr-language-selection/)
+- [使用 Aspose.OCR 进行 .NET OCR 计算](/ocr/zh/net/)

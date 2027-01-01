@@ -73,7 +73,7 @@ Bu rehberde, **png dosyalarından metin tanıma** yapmanın yanı sıra **GPU ka
 
 Harici hizmetler yok, gizli sihir yok—sadece `.py` dosyasına yapıştırıp çalıştırabileceğiniz saf Python kodu.
 
-![Diagram of recognize text from png workflow](workflow.png){alt="png'den metin tanıma iş akışı diyagramı"}
+
 
 ## Ön Koşullar
 
@@ -303,6 +303,6 @@ Bu rehberde **png dosyalarından metin tanıma** işlemini Aspose OCR ve Aspose 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan kaynaklardır. Her biri, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/tr/net/ocr-configuration/ocr-operation-with-list/)
+- [Extract Text from Images Using OCR Operation on Folders](/ocr/tr/net/ocr-configuration/ocr-operation-with-folder/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/tr/java/ocr-operations/perform-ocr-language-selection/)

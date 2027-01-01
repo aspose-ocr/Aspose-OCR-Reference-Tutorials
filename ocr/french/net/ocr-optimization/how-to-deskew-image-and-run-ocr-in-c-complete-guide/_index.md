@@ -44,7 +44,7 @@ Tout cela fonctionne avec le dernier package NuGet Aspose.OCR .NET (v23.11 au 
 
 ---
 
-![Exemple de redressement d'image](/images/deskew-example.png "comment redresser une image")
+
 
 *L'image ci‑dessus montre un document scanné avant et après le redressement.*
 

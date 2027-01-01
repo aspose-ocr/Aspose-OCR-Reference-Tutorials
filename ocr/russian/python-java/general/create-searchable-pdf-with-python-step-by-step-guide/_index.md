@@ -223,10 +223,10 @@ pdf_save_options.compression = "None"
 
 Есть дополнительные вопросы о **how to run OCR** в других языках или фреймворках? Оставьте комментарий ниже, и удачной разработки! 
 
-![Диаграмма, показывающая поток от отсканированного изображения → OCR‑движка → поискового PDF (create searchable pdf)](searchable-pdf-flow.png "Диаграмма потока создания поискового pdf")
+
 
 ## Что стоит изучить дальше?
 
-- [Как выполнять OCR PDF в .NET с Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Конвертировать изображения в PDF C# – Сохранить многостраничный результат OCR](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [Как выполнять OCR текста изображения с указанием языка с помощью Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Как выполнять OCR PDF в .NET с Aspose.OCR](/ocr/ru/net/text-recognition/recognize-pdf/)
+- [Конвертировать изображения в PDF C# – Сохранить многостраничный результат OCR](/ocr/ru/net/ocr-optimization/save-multipage-result-as-document/)
+- [Как выполнять OCR текста изображения с указанием языка с помощью Aspose.OCR](/ocr/ru/java/ocr-operations/perform-ocr-language-selection/)

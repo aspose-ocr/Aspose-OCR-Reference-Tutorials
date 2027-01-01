@@ -213,6 +213,6 @@ Selamat coding, dan nikmati mengubah gambar menjadi teks yang dapat dicari!
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Mengenali Teks dari Gambar dengan Aspose OCR – Panduan Java Lengkap](/ocr/english/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/)
-- [OCR Gambar Batch di Java – Ekstrak Teks dari File PNG dengan Cepat](/ocr/english/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-- [mengenali gambar teks menggunakan Aspose OCR GPU – Java](/ocr/english/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)
+- [Mengenali Teks dari Gambar dengan Aspose OCR – Panduan Java Lengkap](/ocr/id/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/)
+- [OCR Gambar Batch di Java – Ekstrak Teks dari File PNG dengan Cepat](/ocr/id/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
+- [mengenali gambar teks menggunakan Aspose OCR GPU – Java](/ocr/id/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)

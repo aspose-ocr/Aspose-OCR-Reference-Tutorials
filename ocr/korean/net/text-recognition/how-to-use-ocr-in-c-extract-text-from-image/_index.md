@@ -142,7 +142,7 @@ dotnet run
 
 이미지와 유사한 한글이 보이면 축하합니다—Aspose.OCR로 **how to use OCR**을 마스터한 것입니다!
 
-![how to use OCR 예제 다이어그램](image.png)
+
 
 *이미지 대체 텍스트: 이미지 로드에서 인식된 텍스트 출력까지의 흐름을 보여주는 how to use OCR 예제 다이어그램.*
 

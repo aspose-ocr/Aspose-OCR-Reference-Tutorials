@@ -224,12 +224,12 @@ Acabamos de completar una guía concisa pero **how to ocr table** que muestra c�
 
 ¡Feliz codificación, y siéntete libre de dejar tus preguntas o historias de éxito en los comentarios abajo! 
 
-![how to ocr table example](ocr-table-diagram.png "how to ocr table example")
+
 
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo reconocer rectángulos de página para reconocimiento de texto OCR en Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-- [Extraer texto de una imagen Java con Aspose.OCR modo Detectar áreas](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Reconocer imagen de texto con Aspose OCR – Tutorial completo de OCR en Java](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Cómo reconocer rectángulos de página para reconocimiento de texto OCR en Aspose.OCR](/ocr/es/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [Extraer texto de una imagen Java con Aspose.OCR modo Detectar áreas](/ocr/es/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Reconocer imagen de texto con Aspose OCR – Tutorial completo de OCR en Java](/ocr/es/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

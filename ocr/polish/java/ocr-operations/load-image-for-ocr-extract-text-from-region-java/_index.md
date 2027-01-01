@@ -207,7 +207,7 @@ public class RoiOcr {
 
 Zapisz plik Java, uruchom `mvn compile exec:java -Dexec.mainClass=RoiOcr`, i powinieneś zobaczyć wyodrębnioną wartość wypisaną w konsoli.
 
-![Diagram pokazujący, jak wczytać obraz do OCR i zdefiniować region](/images/ocr-region-diagram.png "przykład wczytywania obrazu do OCR")
+
 
 *Powyższa ilustracja wizualizuje prostokąt (120, 340, 560, 80) na przykładowym formularzu.*
 
@@ -228,6 +228,6 @@ Zapisz plik Java, uruchom `mvn compile exec:java -Dexec.mainClass=RoiOcr`, i pow
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Wyodrębnianie tekstu z obrazów – podstawy OCR z Aspose.OCR dla Java](/ocr/english/java/ocr-basics/)
-- [Wyodrębnianie tekstu z obrazu w Javie przy użyciu trybu wykrywania obszarów Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Jak OCR-ować tekst obrazu z językiem przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Wyodrębnianie tekstu z obrazów – podstawy OCR z Aspose.OCR dla Java](/ocr/pl/java/ocr-basics/)
+- [Wyodrębnianie tekstu z obrazu w Javie przy użyciu trybu wykrywania obszarów Aspose.OCR](/ocr/pl/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Jak OCR-ować tekst obrazu z językiem przy użyciu Aspose.OCR](/ocr/pl/java/ocr-operations/perform-ocr-language-selection/)

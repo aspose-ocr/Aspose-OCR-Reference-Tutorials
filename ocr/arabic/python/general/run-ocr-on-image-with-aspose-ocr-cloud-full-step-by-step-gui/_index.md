@@ -157,7 +157,7 @@ This is a handwritten note. It contains mistakes, line breaks, and special chara
 
 ## 🎨 نظرة بصرية (سير عمل تشغيل OCR على الصورة)
 
-![Run OCR on image workflow](run_ocr_on_image_workflow.png "Diagram showing the run OCR on image pipeline from model download to cleaned output")
+
 
 تلخّص الصورة أعلاه الخطوات الكاملة: **تنزيل نموذج Hugging Face → تكوين الـLLM → تهيئة AI → محرك OCR → معالج ما بعد‑الـAI → تنظيف نص OCR**.
 

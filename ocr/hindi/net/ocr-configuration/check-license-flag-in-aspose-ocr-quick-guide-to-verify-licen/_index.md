@@ -222,4 +222,4 @@ Press any key to exit...
 
 यदि आपको कोई समस्या आती है, तो नीचे कमेंट छोड़ें। हैप्पी कोडिंग, और आपका OCR हमेशा पूरी तरह लाइसेंस्ड रहे! 
 
-![check license flag screenshot](/images/check-license-flag.png "check license flag in Aspose OCR console output")
+

@@ -187,6 +187,6 @@ Các mở rộng này dựa trên cùng các khái niệm cốt lõi đã đư�
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ, hoạt động với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Ví dụ OCR Java – Tải hình ảnh và nhận dạng văn bản với Aspose](/ocr/english/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/)
-- [OCR Hình ảnh Hàng loạt trong Java – Trích xuất văn bản từ tệp PNG nhanh](/ocr/english/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-- [Trích xuất văn bản từ hình ảnh java bằng Aspose OCR – hướng dẫn](/ocr/english/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)
+- [Ví dụ OCR Java – Tải hình ảnh và nhận dạng văn bản với Aspose](/ocr/vi/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/)
+- [OCR Hình ảnh Hàng loạt trong Java – Trích xuất văn bản từ tệp PNG nhanh](/ocr/vi/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
+- [Trích xuất văn bản từ hình ảnh java bằng Aspose OCR – hướng dẫn](/ocr/vi/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)

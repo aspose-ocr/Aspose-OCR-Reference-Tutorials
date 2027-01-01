@@ -130,7 +130,7 @@ This is a sample image containing text.
 
 هذا الإخراج يثبت أننا نجحنا في **تحويل الصورة إلى نص**. الآن تعرض وحدة التحكم الأحرف الدقيقة التي اكتشفها محرك OCR، مما يتيح لك معالجتها أو تخزينها أو تحليلها لاحقًا.
 
-![Convert image to text console output](convert-image-to-text.png){alt="إخراج وحدة التحكم لتحويل الصورة إلى نص يُظهر النص المُتعرف عليه من صورة نموذجية"}
+
 
 ## معالجة الحالات الشائعة
 
@@ -251,6 +251,6 @@ class CompleteImageToText
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/ar/net/text-recognition/get-recognition-result/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/ar/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/ar/net/image-and-drawing-recognition/recognize-image-from-stream/)

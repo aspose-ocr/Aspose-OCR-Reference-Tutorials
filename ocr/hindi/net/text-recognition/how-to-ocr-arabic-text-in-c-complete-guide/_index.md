@@ -69,7 +69,7 @@ url: /hi/net/text-recognition/how-to-ocr-arabic-text-in-c-complete-guide/
 
 कोई अतिरिक्त OCR इंजन या बाहरी टूल की जरूरत नहीं; Aspose.OCR पहली बार कोड चलाने पर Arabic भाषा डेटा को स्वचालित रूप से डाउनलोड कर लेता है।
 
-![How to OCR Arabic example](/images/how-to-ocr-arabic.png "how to OCR Arabic example")
+
 *Image alt text: Arabic OCR उदाहरण जिसमें पहचाने गए Arabic टेक्स्ट का कंसोल आउटपुट दिखाया गया है।*
 
 ## Step 1: Create a New Console Project
@@ -244,6 +244,6 @@ PNG फ़ाइलों से टेक्स्ट पहचानने, �
 
 ## Related Tutorials
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/hi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [recognize text image with Aspose OCR for multiple languages](/ocr/hi/net/ocr-settings/working-with-different-languages/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/hi/net/ocr-optimization/prepare-rectangles/)

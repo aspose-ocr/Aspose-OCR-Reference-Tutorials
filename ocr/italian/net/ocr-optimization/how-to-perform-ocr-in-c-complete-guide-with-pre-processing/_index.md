@@ -30,7 +30,7 @@ Ti sei mai chiesto **come eseguire OCR** su una scansione sfocata e inclinata se
 
 La buona notizia? Aggiungendo alcuni passaggi intelligenti di pre‑elaborazione—**preprocess image for OCR**, **remove noise from image**, **auto deskew image**, e **boost image contrast**—puoi trasformare un caos in testo leggibile in pochi secondi. Di seguito troverai un esempio C# pronto all'uso che fa esattamente questo, più la motivazione dietro ogni filtro.
 
-![esempio di come eseguire OCR](ocr-example.png "esempio di come eseguire OCR")
+
 
 ## Cosa imparerai
 

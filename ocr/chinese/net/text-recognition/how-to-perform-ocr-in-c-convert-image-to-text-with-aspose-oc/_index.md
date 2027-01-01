@@ -224,10 +224,10 @@ This is a sample image for OCR testing.
 
 如果遇到问题或发现巧妙技巧，欢迎留言交流——祝编码愉快！
 
-![How to perform OCR example](/images/ocr-example.png "How to perform OCR in C# – visual overview")
+
 
 ## 相关教程
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Convert Image to Text – Perform OCR on Image from URL](/ocr/zh/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/zh/net/image-and-drawing-recognition/perform-ocr-on-image/)

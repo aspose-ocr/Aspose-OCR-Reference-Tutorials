@@ -212,10 +212,10 @@ Hello World
 
 Есть вопросы или столкнулись с проблемным изображением? Оставьте комментарий ниже, и удачной разработки!
 
-![пример вывода convert image to text java](image.png "пример вывода convert image to text java")
+
 
 ## What Should You Learn Next?
 
-- [распознать текст на изображении с Aspose OCR – Полный Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Преобразовать изображение в текст в Java с использованием Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [Как извлечь текст из изображения по URL с помощью Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [распознать текст на изображении с Aspose OCR – Полный Java OCR Tutorial](/ocr/ru/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Преобразовать изображение в текст в Java с использованием Aspose.OCR BufferedImage](/ocr/ru/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Как извлечь текст из изображения по URL с помощью Aspose.OCR for Java](/ocr/ru/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

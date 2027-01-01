@@ -200,7 +200,7 @@ class BatchExample
 
 ## ملخص بصري
 
-![extract text images example](images/ocr-batch.png){alt="مثال استخراج النص من الصور"}
+
 
 المخطط يوضح التدفق: **ملفات PNG → مجموعة ImageStream → OcrEngine (الحد الأقصى للتوازي) → نتائج OCR → وحدة التحكم / تخزين لاحق**.
 

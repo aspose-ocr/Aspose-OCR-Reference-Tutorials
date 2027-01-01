@@ -188,4 +188,4 @@ Agora você pode **converter imagem em PDF**, **reconhecer texto da imagem**, e 
 
 Tem dúvidas sobre casos extremos, licenciamento ou ajuste de desempenho? Deixe um comentário abaixo, e feliz codificação! 
 
-![Diagrama ilustrando o pipeline de OCR – criar PDF pesquisável](/images/ocr-pipeline.png "Diagrama de PDF pesquisável")
+

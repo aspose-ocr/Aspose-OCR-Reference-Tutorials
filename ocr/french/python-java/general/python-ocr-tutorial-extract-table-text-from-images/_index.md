@@ -45,7 +45,7 @@ Dans ce guide, nous parcourrons un scénario réel : lire un tableau à partir
 
 Si vous avez tout cela, plongeons‑y—pas de blabla, juste du code concret.
 
-![exemple de tutoriel OCR python de la région du tableau](table_region_example.png){alt="exemple de tutoriel OCR python montrant la région du tableau"}
+
 
 ## Étape 1 : Installer et importer Aspose OCR
 

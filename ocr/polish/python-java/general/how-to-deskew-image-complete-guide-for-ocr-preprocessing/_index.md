@@ -50,7 +50,7 @@ W tym samouczku przeprowadzimy Cię przez praktyczny, kompleksowy przykład, kt�
 
 Jeśli masz to wszystko, zanurzmy się.
 
-![how to deskew image example](deskew_before_after.png){alt="jak wyrównać obraz – przed i po korekcji"}
+
 
 ## Krok 1: Konfiguracja silnika OCR – Jak wyrównać obraz przy użyciu Pythona
 
@@ -213,6 +213,6 @@ Co dalej w Twojej podróży z OCR? Spróbuj eksperymentować z:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i eksplorować alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak używać AspOCR: Filtry przetwarzania obrazu OCR dla .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Wyodrębnij tekst z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Jak wykonać OCR obrazu – Przeprowadź OCR na obrazie w rozpoznawaniu obrazów OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Jak używać AspOCR: Filtry przetwarzania obrazu OCR dla .NET](/ocr/pl/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Wyodrębnij tekst z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/pl/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Jak wykonać OCR obrazu – Przeprowadź OCR na obrazie w rozpoznawaniu obrazów OCR](/ocr/pl/net/image-and-drawing-recognition/perform-ocr-on-image/)

@@ -212,4 +212,4 @@ Pronto per la prossima sfida? Prova a estendere la pipeline per gestire PDF mult
 
 Hai domande o un’immagine difficile che ancora non collabora? Lascia un commento qui sotto, e risolveremo il problema insieme. Buon coding! 
 
-![esempio di come correggere l'inclinazione dell'immagine](/images/deskew-example.png "Illustrazione di come correggere l'inclinazione dell'immagine usando Aspose OCR")
+

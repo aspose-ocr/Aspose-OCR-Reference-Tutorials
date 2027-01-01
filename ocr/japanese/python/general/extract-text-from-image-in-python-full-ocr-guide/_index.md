@@ -74,7 +74,7 @@ OCR の事前知識は不要です。基本的な Python 環境と画像ファ�
 
 ---
 
-![Diagram showing the flow of extracting text from image using Python OCR](extract-text-from-image-python-ocr.png){alt="Python OCRを使用した画像からテキスト抽出のフロー"}
+
 
 ## 画像からテキスト抽出 – ステップバイステップ Python OCR
 
@@ -248,6 +248,6 @@ python receipt_ocr.py
 
 以下のチュートリアルは、本ガイドで示した手法を応用した、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全に動作するコード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Aspose OCR を使用した画像からテキスト抽出 – ステップバイステップガイド](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [画像からテキスト抽出 – Aspose.OCR for .NET による OCR 最適化](/ocr/english/net/ocr-optimization/)
-- [Aspose.OCR for .NET を使用して画像からテーブルを抽出する方法](/ocr/english/net/text-recognition/recognize-table/)
+- [Aspose OCR を使用した画像からテキスト抽出 – ステップバイステップガイド](/ocr/ja/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [画像からテキスト抽出 – Aspose.OCR for .NET による OCR 最適化](/ocr/ja/net/ocr-optimization/)
+- [Aspose.OCR for .NET を使用して画像からテーブルを抽出する方法](/ocr/ja/net/text-recognition/recognize-table/)

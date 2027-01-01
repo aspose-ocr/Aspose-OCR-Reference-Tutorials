@@ -165,7 +165,7 @@ Pendekatan hybrid ini memastikan aplikasi Anda tidak pernah crash karena lisensi
 
 ## Ilustrasi Gambar
 
-![Diagram yang menunjukkan bagaimana aplikasi Java menghubungi server lisensi untuk mengambil file .lic dan kemudian menjalankan OCR tanpa watermark – alur remove evaluation watermark](/images/remove-evaluation-watermark-diagram.png)
+
 
 *Alt text:* *diagram remove evaluation watermark yang menggambarkan pengambilan lisensi berbasis server untuk Aspose OCR Java.*
 

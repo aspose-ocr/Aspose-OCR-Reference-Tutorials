@@ -210,7 +210,7 @@ Készen állsz a következő szintre? Próbálj meg egy képköteget feldolgozni
 
 Ha bármilyen akadályba ütközöl, vagy ötleted van a fejlesztésre, hagyj egy megjegyzést – jó kódolást!  
 
-![hogyan engedélyezzük a GPU‑t az OCR motorban](/images/ocr-gpu-setup.png "Diagram a GPU‑val ellátott OCR csővezetékről – hogyan engedélyezzük a GPU‑t")
+
 
 ---
 
@@ -218,6 +218,6 @@ Ha bármilyen akadályba ütközöl, vagy ötleted van a fejlesztésre, hagyj eg
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit, és alternatív megvalósítási megközelítéseket is felfedezhess a saját projektjeidben.
 
-- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [How to Use Aspose to Recognize Image from Stream in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/hu/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [How to Use Aspose to Recognize Image from Stream in OCR Image Recognition](/ocr/hu/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/hu/net/ocr-settings/set-threshold-value/)

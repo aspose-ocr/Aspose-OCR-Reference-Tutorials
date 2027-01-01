@@ -226,6 +226,6 @@ public class CloudLicenseDemo {
 
 निम्नलिखित ट्यूटोरियल्स निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोचेज़ को एक्सप्लोर करने में मदद करेंगे।
 
-- [Java में लाइसेंस सेट करने और Aspose.OCR लाइसेंस सत्यापित करने का तरीका](/ocr/english/java/ocr-basics/set-license/)
-- [Java के लिए Aspose.OCR का उपयोग करके URL से इमेज से टेक्स्ट निकालने का तरीका](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Java में लाइसेंस सेट करने और Aspose.OCR लाइसेंस सत्यापित करने का तरीका](/ocr/hi/java/ocr-basics/set-license/)
+- [Java के लिए Aspose.OCR का उपयोग करके URL से इमेज से टेक्स्ट निकालने का तरीका](/ocr/hi/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Aspose OCR Java के साथ झुकी हुई रेखा की गणना – पूर्ण गाइड](/ocr/swedish/java/)

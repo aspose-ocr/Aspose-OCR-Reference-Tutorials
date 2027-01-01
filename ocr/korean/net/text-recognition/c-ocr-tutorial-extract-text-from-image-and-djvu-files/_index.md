@@ -241,4 +241,4 @@ Hello World
 
 추가 질문이 있나요? 댓글을 남기고, 직접 문서에 코드를 적용해 보세요. 즐거운 코딩 되세요! 
 
-![c# OCR tutorial screenshot showing console output](/images/csharp-ocr-tutorial.png "c# OCR tutorial – console output example")
+

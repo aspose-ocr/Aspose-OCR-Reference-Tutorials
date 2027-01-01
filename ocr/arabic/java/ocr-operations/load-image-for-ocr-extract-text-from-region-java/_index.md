@@ -204,7 +204,7 @@ public class RoiOcr {
 
 احفظ ملف Java، شغّل `mvn compile exec:java -Dexec.mainClass=RoiOcr`، ويجب أن ترى القيمة المستخرجة مطبوعة في وحدة التحكم.
 
-![مخطط يوضح كيفية تحميل صورة للتعرف الضوئي على الأحرف وتحديد منطقة](/images/ocr-region-diagram.png "مثال تحميل صورة للتعرف الضوئي على الأحرف")
+
 
 *التوضيح أعلاه يُظهر المستطيل (120, 340, 560, 80) فوق نموذج عينة.*
 
@@ -225,6 +225,6 @@ public class RoiOcr {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة وعملية مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [استخراج نص من الصور – أساسيات OCR مع Aspose.OCR للـ Java](/ocr/english/java/ocr-basics/)
-- [استخراج نص من صورة Java باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [كيفية OCR نص الصورة مع اللغة باستخدام Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [استخراج نص من الصور – أساسيات OCR مع Aspose.OCR للـ Java](/ocr/ar/java/ocr-basics/)
+- [استخراج نص من صورة Java باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [كيفية OCR نص الصورة مع اللغة باستخدام Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-language-selection/)

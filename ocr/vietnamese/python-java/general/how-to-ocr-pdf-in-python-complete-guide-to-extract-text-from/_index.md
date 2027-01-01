@@ -250,12 +250,12 @@ Tiếp theo? Hãy thử đưa các chuỗi đã trích xuất vào một chỉ m
 
 Có câu hỏi về việc xử lý PDF được mã hoá hoặc tích hợp với lưu trữ đám mây? Hãy để lại bình luận bên dưới—chúc bạn lập trình vui!
 
-![Sơ đồ mô tả quy trình OCR PDF – cách OCR PDF, tải PDF từ luồng, nhận dạng các trang và trích xuất văn bản](ocr-pdf-workflow.png "sơ đồ quy trình OCR PDF")
+
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách OCR PDF trong .NET với Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Cách Trích Xuất Văn Bản từ Hình Ảnh Sử Dụng Aspose.OCR cho .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Cách Trích Xuất Văn Bản từ Các Tệp ZIP Sử Dụng Aspose.OCR cho .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [Cách OCR PDF trong .NET với Aspose.OCR](/ocr/vi/net/text-recognition/recognize-pdf/)
+- [Cách Trích Xuất Văn Bản từ Hình Ảnh Sử Dụng Aspose.OCR cho .NET](/ocr/vi/net/text-recognition/get-recognition-result/)
+- [Cách Trích Xuất Văn Bản từ Các Tệp ZIP Sử Dụng Aspose.OCR cho .NET](/ocr/vi/net/ocr-configuration/ocr-operation-with-archive/)

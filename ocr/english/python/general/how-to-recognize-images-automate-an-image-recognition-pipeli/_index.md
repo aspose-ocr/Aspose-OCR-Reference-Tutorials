@@ -37,7 +37,7 @@ In this tutorial we’ll walk through a complete, runnable example that shows **
 
 > **Prerequisites:** Python 3.8+, basic familiarity with functions and loops, and a handful of image files (or paths) you want to process. No external libraries are required for the core example, but we’ll mention where you could plug in real AI SDKs.
 
-![Diagram of how to recognize images in a batch processing pipeline](pipeline.png "How to recognize images diagram")
+
 
 ## Step 1: Batch Your Images – How to Batch Images Efficiently
 

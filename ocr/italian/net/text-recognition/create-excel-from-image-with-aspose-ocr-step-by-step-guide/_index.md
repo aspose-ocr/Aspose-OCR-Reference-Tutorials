@@ -234,6 +234,6 @@ Provalo con qualche screenshot di esempio—magari una ricevuta di vendita o un 
 
 Pronto per la prossima sfida? Prova a concatenare questo flusso di lavoro con un processore automatico di allegati email, o sperimenta con Aspose PDF per estrarre tabelle direttamente dai PDF. Il cielo è il limite.
 
-![Create Excel from Image example](image.png "Create Excel from image - Aspose OCR output")
+
 
 *Didascalia immagine: Il file Excel generato rispecchia la tabella originale catturata nel PNG.*

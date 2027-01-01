@@ -140,7 +140,7 @@ Page 2: Additional text recognized on the second page.
 
 L'output della console dimostra che la pipeline funziona end‑to‑end per **how to run OCR** su un grande documento scansionato.  
 
-![come eseguire OCR su un'immagine TIFF scansionata](/images/ocr-java-example.png "Illustrazione di come eseguire OCR su un'immagine TIFF scansionata")  
+  
 [come eseguire OCR su un'immagine TIFF scansionata](/images/ocr-java-example.png "Illustrazione di come eseguire OCR su un'immagine TIFF scansionata")  
 
 *Il testo alternativo dell'immagine include la parola chiave principale, aiutando sia i motori di ricerca sia gli assistenti AI a comprendere il contesto visivo.*  

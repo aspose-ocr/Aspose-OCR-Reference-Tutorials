@@ -297,7 +297,7 @@ Sinta-se à vontade para experimentar, quebrar coisas e depois voltar a este gui
 
 ---
 
-![habilitar fluxo de trabalho OCR com GPU](workflow.png "Diagrama ilustrando o processo de habilitar OCR com GPU, desde o carregamento da imagem até a saída de texto")
+
 
 ---
 
@@ -305,6 +305,6 @@ Sinta-se à vontade para experimentar, quebrar coisas e depois voltar a este gui
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que expandem as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Extrair Texto de Imagem – Otimização de OCR com Aspose.OCR para .NET](/ocr/english/net/ocr-optimization/)
-- [Extrair texto de imagem C# com seleção de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Extrair Texto de Imagem Usando Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
+- [Extrair Texto de Imagem – Otimização de OCR com Aspose.OCR para .NET](/ocr/pt/net/ocr-optimization/)
+- [Extrair texto de imagem C# com seleção de idioma usando Aspose.OCR](/ocr/pt/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extrair Texto de Imagem Usando Aspose.OCR .NET](/ocr/pt/net/image-and-drawing-recognition/)

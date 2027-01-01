@@ -62,7 +62,7 @@ url: /hi/net/text-recognition/convert-tiff-to-text-in-c-complete-batch-ocr-guide
 
 बस इतना ही। कोई बाहरी सेवाएँ नहीं, कोई API कुंजी नहीं, सिर्फ शुद्ध C# और Aspose।
 
-![एक TIFF फ़ाइल को प्रोसेस किया जा रहा है और परिणामी टेक्स्ट फ़ाइल का स्क्रीनशॉट](/images/ocr-result.png "OCR परिणाम दिखा रहा है कि TIFF को टेक्स्ट आउटपुट में बदला गया")
+
 
 *(Alt text: स्क्रीन पर दिखाए गए परिवर्तित TIFF से टेक्स्ट आउटपुट का स्क्रीनशॉट)*
 
@@ -189,6 +189,6 @@ Aspose.OCR कई भाषाओं का समर्थन करता ह�
 
 ## संबंधित ट्यूटोरियल
 
-- [फ़ोल्डर्स पर OCR ऑपरेशन का उपयोग करके इमेज से टेक्स्ट निकालें](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [इमेज से टेक्स्ट निकालें – .NET के लिए Aspose.OCR के साथ OCR ऑप्टिमाइज़ेशन](/ocr/english/net/ocr-optimization/)
-- [Aspose.OCR का उपयोग करके भाषा चयन के साथ इमेज टेक्स्ट निकालें C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [फ़ोल्डर्स पर OCR ऑपरेशन का उपयोग करके इमेज से टेक्स्ट निकालें](/ocr/hi/net/ocr-configuration/ocr-operation-with-folder/)
+- [इमेज से टेक्स्ट निकालें – .NET के लिए Aspose.OCR के साथ OCR ऑप्टिमाइज़ेशन](/ocr/hi/net/ocr-optimization/)
+- [Aspose.OCR का उपयोग करके भाषा चयन के साथ इमेज टेक्स्ट निकालें C#](/ocr/hi/net/ocr-configuration/ocr-operation-with-language-selection/)

@@ -245,6 +245,6 @@ using (OcrEngine engine = new OcrEngine())
 
 ## Vad bör du lära dig härnäst?
 
-- [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [igenkänna text bild med Aspose OCR för flera språk](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Extrahera text från bild – OCR‑optimering med Aspose.OCR för .NET](/ocr/english/net/ocr-optimization/)
+- [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/sv/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [igenkänna text bild med Aspose OCR för flera språk](/ocr/sv/net/ocr-settings/working-with-different-languages/)
+- [Extrahera text från bild – OCR‑optimering med Aspose.OCR för .NET](/ocr/sv/net/ocr-optimization/)

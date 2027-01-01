@@ -223,7 +223,7 @@ Nếu kết quả xuất ra bị rối, hãy kiểm tra lại rằng ảnh ngu�
 
 ## Ví dụ hình ảnh (Hỗ trợ trực quan)
 
-![how to deskew image example](/images/deskew-example.png)
+
 
 *Hình ảnh cho thấy trước và sau của một bản quét bị quay 12°, nhiễu, đã được chỉnh nghiêng và làm sạch.*
 

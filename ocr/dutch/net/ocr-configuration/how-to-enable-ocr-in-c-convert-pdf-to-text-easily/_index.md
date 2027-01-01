@@ -78,7 +78,7 @@ public class OcrDemo
 > **Pro tip:** Als je weet dat je documenten slechts één taal bevatten, beperk dan de vlag naar die taal. Dat versnelt de verwerking tot wel 30 %.
 
 ### Afbeelding – Visueel overzicht van het inschakelen van OCR  
-![Schermafbeelding van OCR‑engineconfiguratie die laat zien hoe OCR in C# in te schakelen](/images/enable-ocr-csharp.png)
+
 
 *Alt‑tekst: Diagram dat illustreert hoe OCR in C# in te schakelen met Aspose.OCR.*
 

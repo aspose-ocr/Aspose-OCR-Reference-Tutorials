@@ -149,7 +149,7 @@ Evaluation limit remaining: 9873
 
 Dina siffror kommer att skilja sig beroende på bildens innehåll och din nuvarande kvot, men strukturen förblir densamma.
 
-![exempel på hur man känner igen text](ocr-screenshot.png "exempel på hur man känner igen text")
+
 
 ## Vanliga frågor & kantfall
 

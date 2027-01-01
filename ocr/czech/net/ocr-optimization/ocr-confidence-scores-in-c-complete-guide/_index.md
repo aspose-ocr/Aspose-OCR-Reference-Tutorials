@@ -252,6 +252,6 @@ Co dál? Zkuste vizualizovat bounding boxes na původní účence pomocí `Syste
 
 ## Co byste se měli naučit dál?
 
-- [Extrahování textu z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Jak získat možnosti znaků OCR pro rozpoznané znaky v rozpoznávání obrazu](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [Jak použít Aspose OCR pro JSON výsledek v rozpoznávání obrazu](/ocr/english/net/text-recognition/get-result-as-json/)
+- [Extrahování textu z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/cs/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Jak získat možnosti znaků OCR pro rozpoznané znaky v rozpoznávání obrazu](/ocr/cs/net/text-recognition/get-choices-for-recognized-characters/)
+- [Jak použít Aspose OCR pro JSON výsledek v rozpoznávání obrazu](/ocr/cs/net/text-recognition/get-result-as-json/)

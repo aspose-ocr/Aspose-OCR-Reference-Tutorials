@@ -231,7 +231,7 @@ public class LicenseIntegrationTest {
 
 إذا كنت تفضّل رؤية الأمور بصورة رسومية، إليك مخطط سريع لتدفق العملية:
 
-![تطبيق ترخيص Aspose OCR في Java](apply-aspose-ocr-license.png "تطبيق ترخيص Aspose OCR في Java")
+
 
 *نص بديل: تطبيق ترخيص Aspose OCR في Java – مخطط يوضح تحميل الترخيص ثم معالجة OCR بدون علامة مائية.*
 
@@ -251,6 +251,6 @@ public class LicenseIntegrationTest {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك الخاصة.
 
-- [كيفية تعيين الترخيص والتحقق من ترخيص Aspose.OCR في Java](/ocr/english/java/ocr-basics/set-license/)
-- [التعرف على نص الصورة باستخدام Aspose OCR – دليل Java OCR كامل](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [حساب زاوية الانحراف باستخدام Aspose OCR Java – دليل كامل](/ocr/english/java/)
+- [كيفية تعيين الترخيص والتحقق من ترخيص Aspose.OCR في Java](/ocr/ar/java/ocr-basics/set-license/)
+- [التعرف على نص الصورة باستخدام Aspose OCR – دليل Java OCR كامل](/ocr/ar/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [حساب زاوية الانحراف باستخدام Aspose OCR Java – دليل كامل](/ocr/ar/java/)

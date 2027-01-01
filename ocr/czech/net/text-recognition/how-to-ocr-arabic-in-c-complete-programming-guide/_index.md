@@ -39,7 +39,7 @@ V tomto tutoriálu vás provedeme extrahováním arabského textu, převodem obr
 
 To je vše. Žádné další OCR enginy, žádné nativní DLL, jen jediný odkaz na NuGet.
 
-![how to ocr arabic example](/images/ocr-arabic.png "how to ocr arabic screenshot")
+
 
 ## Krok 1 – Instalace NuGet balíčku Aspose.OCR
 

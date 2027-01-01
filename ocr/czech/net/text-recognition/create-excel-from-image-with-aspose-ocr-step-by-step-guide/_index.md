@@ -234,6 +234,6 @@ Vyzkoušejte to s několika ukázkovými snímky — například prodejní �
 
 Jste připraveni na další výzvu? Zkuste propojit tento workflow s automatickým zpracováním e‑mailových příloh, nebo experimentujte s Aspose PDF pro získání tabulek přímo z PDF. Možnosti jsou neomezené.
 
-![Příklad vytvoření Excelu z obrázku](image.png "Vytvoření Excelu z obrázku - výstup Aspose OCR")
+
 
 *Popisek obrázku: Vygenerovaný Excel soubor zrcadlí původní tabulku zachycenou v PNG.*

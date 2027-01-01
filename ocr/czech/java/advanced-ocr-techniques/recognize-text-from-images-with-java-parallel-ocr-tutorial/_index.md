@@ -78,7 +78,7 @@ Na konci tohoto průvodce budete mít řešení připravené ke kopírování a 
 
 Pokud vám něco z toho chybí, stáhněte si nejnovější JDK od Oracle nebo AdoptOpenJDK a nastavte jednoduchý Maven projekt – nic složitého.
 
-![diagram rozpoznávání textu z obrázků](image.png){alt="diagram rozpoznávání textu z obrázků"}
+
 [diagram rozpoznávání textu z obrázků](image.png)
 
 ## Definice knihovny Aspose OCR

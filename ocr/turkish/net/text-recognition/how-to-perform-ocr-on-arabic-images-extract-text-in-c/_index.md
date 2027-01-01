@@ -40,7 +40,7 @@ Bu öğreticide, JPEG'ten **Arapça metin çıkaran**, **görüntü metnini okum
 
 Hepsi bu. Ağır SDK'lar, bulut anahtarları yok, sadece birkaç satır C#.
 
-![Arapça işaret üzerinde OCR nasıl yapılır](/images/arabic_sign.jpg)
+
 
 *Görsel alt metni: Arapça işaret üzerinde OCR nasıl yapılır*
 

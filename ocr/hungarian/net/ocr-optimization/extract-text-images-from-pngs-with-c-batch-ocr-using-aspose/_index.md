@@ -199,7 +199,7 @@ Mentsd el `BatchExample.cs`‑ként, futtasd `dotnet run`‑nal, és nézd, ahog
 
 ## Vizuális összefoglaló
 
-![extract text images example](images/ocr-batch.png){alt="extract text images example"}
+
 
 A diagram a folyamatot mutatja: **PNG fájlok → ImageStream gyűjtemény → OcrEngine (max párhuzamosság) → OCR eredmények → Konzol / downstream tárolás**.
 

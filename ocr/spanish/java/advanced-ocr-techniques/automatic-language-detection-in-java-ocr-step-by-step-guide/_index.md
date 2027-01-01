@@ -92,7 +92,7 @@ Aspose OCR soporta **más de 70 idiomas** y puede cambiar automáticamente ent
 
 A continuación tienes el programa completo listo para ejecutar.
 
-![Detección automática de idioma en un PNG multilingüe](/images/mixed-eng-rus.png "ejemplo de detección automática de idioma")
+
 
 ## ¿Cómo añadir la dependencia java ocr maven?
 La dependencia Maven es un pequeño fragmento XML que indica a Maven qué biblioteca descargar.  

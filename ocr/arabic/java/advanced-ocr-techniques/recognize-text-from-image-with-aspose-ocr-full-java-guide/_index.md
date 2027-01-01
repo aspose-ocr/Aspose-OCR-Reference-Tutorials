@@ -211,7 +211,7 @@ Files.write(Paths.get("output.txt"), correctedText.getBytes(StandardCharsets.UTF
 
 جرّب الخطوات، واختبر خيارات التكوين، وسترى سريعًا مقدار الوقت الذي ستوفره مقارنةً ببناء خط أنابيب OCR من الصفر. برمجة سعيدة!
 
-![مخطط يوضح سير عمل OCR لاستخراج النص من الصورة](/images/ocr-workflow.png "التعرف على النص من صورة workflow")
+
 
 ---
 

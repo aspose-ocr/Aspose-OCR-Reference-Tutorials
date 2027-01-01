@@ -208,7 +208,7 @@ for file, txt in batch_results.items():
 
 إذا رغبت في رؤية ناتج OCR مُطَبَّقًا على الصورة الأصلية، توفر العديد من المكتبات أداة `draw_boxes`. أدناه صورة بديلة—استبدل `handwritten_ocr_result.png` بلقطتك التي تم توليدها.
 
-![Handwritten OCR result showing bounding boxes around recognized words – convert handwritten note to text](/images/handwritten_ocr_result.png)
+
 
 ## الأسئلة المتكررة
 
@@ -251,6 +251,6 @@ for file, txt in batch_results.items():
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/ar/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Convert Image to Text – Perform OCR on Image from URL](/ocr/ar/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-language-selection/)

@@ -58,7 +58,7 @@ url: /hi/python/general/run-model-on-cpu-reduce-gpu-memory-usage-with-aspose-ai/
 
 यदि इनमें से कोई भी चीज़ आपके पास नहीं है, तो पहले SDK इंस्टॉल कर लें; बाकी ट्यूटोरियल इस बात मानता है कि इम्पोर्ट काम कर रहा है।
 
-![CPU पर मॉडल चलाने का आरेख, GPU के बजाय](run-model-on-cpu-diagram.png)
+
 
 ## चरण 1: Spell‑Check पोस्ट‑प्रोसेसर जोड़ें (कोई कस्टम सेटिंग्स नहीं)
 
@@ -199,6 +199,6 @@ def switch_to_gpu(layers=12):
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
 
-- [Aspose OCR ट्यूटोरियल – ऑप्टिकल कैरेक्टर रिकग्निशन](/ocr/english/)
-- [Aspose OCR के साथ इमेज से टेक्स्ट निकालें – स्टेप‑बाय‑स्टेप गाइड](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट OCR कैसे करें](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR ट्यूटोरियल – ऑप्टिकल कैरेक्टर रिकग्निशन](/ocr/hi/)
+- [Aspose OCR के साथ इमेज से टेक्स्ट निकालें – स्टेप‑बाय‑स्टेप गाइड](/ocr/hi/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट OCR कैसे करें](/ocr/hi/java/ocr-operations/perform-ocr-language-selection/)

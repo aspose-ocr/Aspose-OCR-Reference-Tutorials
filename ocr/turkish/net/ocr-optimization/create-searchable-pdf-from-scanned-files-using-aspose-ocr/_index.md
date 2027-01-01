@@ -225,4 +225,4 @@ Sıradaki adım? Şunları deneyin:
 
 Herhangi bir sorunla karşılaşırsanız veya akıllı bir ayar keşfettiyseniz yorum bırakın. İyi kodlamalar ve anında aranabilir PDF'lerin tadını çıkarın!
 
-![Create searchable PDF flowchart showing OCR engine → language config → PDF save options → searchable PDF output](create-searchable-pdf-flow.png)
+

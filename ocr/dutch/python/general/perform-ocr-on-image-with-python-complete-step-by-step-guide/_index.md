@@ -207,7 +207,7 @@ If the image is crisp and the font matches the OCR model, you’ll get near‑pe
 
 ---
 
-![perform OCR op afbeelding voorbeeld](ocr_example.png "perform OCR op afbeelding voorbeeld")
+
 
 *Alt‑tekst: “perform OCR on image voorbeeld dat Python‑code toont die Cyrillische tekst uit een paspoortscan extraheert.”*
 
@@ -234,6 +234,6 @@ Happy coding, and may your images always be legible!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Tekst extraheren uit afbeelding met Aspose OCR – Stapsgewijze gids](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Afbeelding omzetten naar tekst – OCR uitvoeren op afbeelding vanaf URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Afbeeldingstekst extraheren C# met taalkeuze via Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Tekst extraheren uit afbeelding met Aspose OCR – Stapsgewijze gids](/ocr/nl/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Afbeelding omzetten naar tekst – OCR uitvoeren op afbeelding vanaf URL](/ocr/nl/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Afbeeldingstekst extraheren C# met taalkeuze via Aspose.OCR](/ocr/nl/net/ocr-configuration/ocr-operation-with-language-selection/)

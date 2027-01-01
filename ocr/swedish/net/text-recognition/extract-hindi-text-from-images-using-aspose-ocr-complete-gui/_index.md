@@ -77,7 +77,7 @@ I den här handledningen går vi igenom allt du behöver för att *konvertera bi
 
 > **Förutsättning:** .NET 6.0 eller senare, grundläggande kunskaper i C#, och en bild som innehåller hindi-tecken (t.ex. `hindi-sample.png`). Ingen tidigare OCR-erfarenhet krävs.
 
-![extract hindi text example screenshot](image.png "Screenshot showing extracted Hindi text in console")
+
 
 ## Installera Aspose OCR och konfigurera ditt projekt
 
@@ -201,6 +201,6 @@ Har du frågor om edge‑cases eller prestandaoptimering? lämna en kommentar ne
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/sv/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [recognize text image with Aspose OCR for multiple languages](/ocr/sv/net/ocr-settings/working-with-different-languages/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/sv/net/ocr-optimization/)

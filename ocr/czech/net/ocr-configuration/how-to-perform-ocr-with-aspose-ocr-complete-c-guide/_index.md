@@ -59,7 +59,7 @@ V tomto tutoriálu uvidíte přesně **jak provést OCR** pomocí knihovny Aspos
 
 ---
 
-![Diagram zobrazující, jak provést OCR pomocí Aspose.OCR v C#](ocr-flow.png "jak provést OCR")
+
 
 ## Co se naučíte
 
@@ -237,6 +237,6 @@ Klidně upravte příklad, přidejte logování chyb nebo jej zabalte do znovupo
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/cs/net/text-recognition/get-result-as-json/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/cs/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/cs/net/text-recognition/get-recognition-result/)

@@ -209,6 +209,6 @@ Desde aquí puedes explorar temas avanzados como **conversión de imagen a texto
 
 ¿Tienes otro caso de uso o encontraste un problema? Deja un comentario, comparte tu experiencia y sigamos la conversación. ¡Feliz codificación!  
 
-![Ejemplo de extracción de texto de una imagen con python](/images/extract-text-from-image-python.png "Captura de pantalla que muestra la salida del OCR – extract text from image python")
+
 
 ---

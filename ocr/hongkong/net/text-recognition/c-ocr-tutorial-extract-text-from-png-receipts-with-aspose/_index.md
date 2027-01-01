@@ -67,7 +67,7 @@ url: /zh-hant/net/text-recognition/c-ocr-tutorial-extract-text-from-png-receipts
 
 如果你已備妥，讓我們開始吧。
 
-![c# OCR tutorial screenshot](ocr-demo.png "c# OCR tutorial result showing JSON output")
+
 
 ## c# OCR 教學 – 設定 Aspose OCR 引擎
 
@@ -204,6 +204,6 @@ Console.WriteLine(jsonResult);
 
 ## 相關教學
 
-- [使用 Aspose.OCR 進行語言選擇的 C# 影像文字提取](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [從影像提取文字 – 使用 Aspose.OCR 於 .NET 的 OCR 最佳化](/ocr/english/net/ocr-optimization/)
-- [如何使用 OCR - 在未偵測文字區域的情況下辨識影像](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
+- [使用 Aspose.OCR 進行語言選擇的 C# 影像文字提取](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [從影像提取文字 – 使用 Aspose.OCR 於 .NET 的 OCR 最佳化](/ocr/zh-hant/net/ocr-optimization/)
+- [如何使用 OCR - 在未偵測文字區域的情況下辨識影像](/ocr/zh-hant/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)

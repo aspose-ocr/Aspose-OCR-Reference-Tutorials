@@ -105,7 +105,7 @@ Total: $1,234.56
 
 The exact content will depend on the image you feed in, but you should see a nicely formatted block of text instead of gibberish.
 
-![Diagram showing the OCR pipeline – run OCR on image, preprocess, load, recognize](/images/ocr-pipeline.png "run OCR on image pipeline diagram")
+
 
 ### Why Each Step Is Important
 

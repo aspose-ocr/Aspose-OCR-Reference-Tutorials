@@ -224,7 +224,7 @@ Powinieneś zobaczyć poprawiony wielojęzyczny tekst wypisany w konsoli.
 - **Custom dictionaries:** Jeśli Twoja domena używa specjalistycznej terminologii (medycznej, prawnej), wczytaj własną listę słów do `ocrEngine.getSpellCorrector().addUserDictionary(...)`.  
 - **Parallelism:** `ForkJoinPool` w Javie może uruchamiać wiele zadań OCR równocześnie, ale zwróć uwagę na zużycie pamięci, ponieważ każdy silnik przechowuje bufory obrazu.
 
-![Poprawa dokładności OCR przykład](/images/ocr-example.png){alt="Zrzut ekranu poprawy dokładności OCR pokazujący poprawiony tekst wielojęzyczny"}
+
 
 ## Podsumowanie
 

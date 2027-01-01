@@ -106,7 +106,7 @@ Arka planda, kütüphane orijinal görüntüyle hizalanan görünmez bir metin k
 ```
 
 Programı çalıştırın, ardından `french_invoice_searchable.pdf` dosyasını açın. Faturada bulunduğundan emin olduğunuz bir kelimeyi (ör. “Total”) aramayı deneyin. Vurgulama doğru yere geliyorsa, **create searchable pdf** işlemini başarıyla tamamlamışsınız.  
-![Create searchable PDF example](example.png)<!-- alt text includes primary keyword -->
+<!-- alt text includes primary keyword -->
 
 ### Beklenen çıktı
 

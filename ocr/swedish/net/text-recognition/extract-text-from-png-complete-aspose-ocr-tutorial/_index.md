@@ -211,4 +211,4 @@ Redo för nästa steg? Prova att byta PNG mot ett skannat kvitto, lägg till fle
 
 Happy coding, and may your OCR always be spot‑on!  
 
-![Exempel på extraherad text från png](/images/extract-text-from-png.png "extrahera text från png – Aspose OCR‑demo")
+

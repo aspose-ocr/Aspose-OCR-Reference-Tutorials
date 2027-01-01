@@ -47,7 +47,7 @@ In deze tutorial lopen we stap voor stap door elke regel die je nodig hebt om ee
 
 Ervaring met Aspose is niet vereist, alleen een Java‑compatibele IDE en een klein afbeeldingsbestand. Laten we beginnen.
 
-![Diagram dat de stroom van het laden van een afbeelding voor OCR, het toepassen van spellingscorrectie en het ophalen van tekst toont](load-image-ocr.png "diagram afbeelding laden voor OCR")
+
 
 ## Stap 1 – Afbeelding laden voor OCR
 
@@ -163,6 +163,6 @@ Veel programmeerplezier, en moge je OCR‑resultaten altijd kristalhelder zijn!
 
 ## Wat moet je hierna leren?
 
-- [Hoe OCR‑tekst uit een afbeelding met taal te halen met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Tekst extraheren uit afbeelding Java met Aspose.OCR Detect Areas‑modus](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Afbeelding omzetten naar tekst in Java met Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Hoe OCR‑tekst uit een afbeelding met taal te halen met Aspose.OCR](/ocr/nl/java/ocr-operations/perform-ocr-language-selection/)
+- [Tekst extraheren uit afbeelding Java met Aspose.OCR Detect Areas‑modus](/ocr/nl/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Afbeelding omzetten naar tekst in Java met Aspose.OCR BufferedImage](/ocr/nl/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

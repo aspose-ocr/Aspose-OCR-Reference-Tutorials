@@ -223,6 +223,6 @@ Boldog kódolást, és legyen az OCR eredményed kristálytiszta!
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan végezzünk képszöveg‑kivonást stream‑ből az Aspose OCR használatával](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Hogyan használjuk az Aspose OCR‑t JSON eredményhez képfelismerésben](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Hogyan vonjunk ki szöveget egy URL‑ről származó képből az Aspose.OCR for Java használatával](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Hogyan végezzünk képszöveg‑kivonást stream‑ből az Aspose OCR használatával](/ocr/hu/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Hogyan használjuk az Aspose OCR‑t JSON eredményhez képfelismerésben](/ocr/hu/net/text-recognition/get-result-as-json/)
+- [Hogyan vonjunk ki szöveget egy URL‑ről származó képből az Aspose.OCR for Java használatával](/ocr/hu/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

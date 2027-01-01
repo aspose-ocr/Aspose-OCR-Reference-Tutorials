@@ -205,4 +205,4 @@ Chúng tôi vừa trình bày **cách sử dụng Aspose** để **chuyển đ�
 
 Sẵn sàng cho thử thách tiếp theo? Hãy thử thêm tính năng phát hiện ngôn ngữ OCR, hoặc tích hợp quy trình này vào một API web để người dùng có thể tải lên hình ảnh và nhận tệp ePub ngay lập tức. Chúc lập trình vui vẻ, và tận hưởng việc biến những bản quét cũ kỹ thành những cuốn sách kỹ thuật số hiện đại! 
 
-![how to use aspose OCR to create an ePub file](/images/aspose-ocr-epub.png)
+

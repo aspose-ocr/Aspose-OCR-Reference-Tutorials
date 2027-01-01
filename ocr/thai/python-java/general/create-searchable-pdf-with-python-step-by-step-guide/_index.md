@@ -221,10 +221,10 @@ pdf_save_options.compression = "None"
 
 มีคำถามเพิ่มเติมเกี่ยวกับ **how to run OCR** ในภาษา หรือเฟรมเวิร์กอื่น ๆ หรือไม่? แสดงความคิดเห็นด้านล่าง แล้วขอให้เขียนโค้ดอย่างสนุกสนาน!
 
-![Diagram showing the flow from scanned image → OCR engine → searchable PDF (create searchable pdf)](searchable-pdf-flow.png "ไดอะแกรมการไหลของการสร้าง PDF ที่สามารถค้นหาได้")
+
 
 ## คุณควรเรียนรู้อะไรต่อไป?
 
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/th/net/text-recognition/recognize-pdf/)
+- [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/th/net/ocr-optimization/save-multipage-result-as-document/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/th/java/ocr-operations/perform-ocr-language-selection/)

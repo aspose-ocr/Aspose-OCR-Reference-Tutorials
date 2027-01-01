@@ -204,4 +204,4 @@ Készen állsz a következő kihívásra? Próbáld meg több képet láncolni, 
 
 Van kérdésed egy konkrét fájltípussal kapcsolatban, vagy segítségre van szükséged a `ContrastBoost` érték finomhangolásához? Hagyj kommentet alább, vagy lépj be az Aspose fórumokra. Boldog kódolást, és legyen az OCR‑d mindig pontos!  
 
-![Diagram, amely bal oldalon az eredeti ferde képet, jobb oldalon a korrigált, megtisztított eredményt mutatja](deskew-diagram.png "Diagram, amely az eredeti ferde képet és a korrigált eredményt mutatja – hogyan korrigáljuk a kép dőlését példa")
+

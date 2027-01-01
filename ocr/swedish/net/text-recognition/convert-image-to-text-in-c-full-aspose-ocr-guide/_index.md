@@ -133,7 +133,7 @@ This is a sample image containing text.
 
 Detta resultat visar att vi framgångsrikt **konverterade bild till text**. Konsolen visar nu exakt de tecken som OCR‑motorn identifierade, så att du kan bearbeta, lagra eller analysera dem vidare.
 
-![Convert image to text console output](convert-image-to-text.png){alt="Konsolutdata som visar konverterad text från ett exempel på en bild"}
+
 
 ## Hantera vanliga kantfall
 
@@ -254,6 +254,6 @@ Nästa
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/sv/net/text-recognition/get-recognition-result/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/sv/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/sv/net/image-and-drawing-recognition/recognize-image-from-stream/)

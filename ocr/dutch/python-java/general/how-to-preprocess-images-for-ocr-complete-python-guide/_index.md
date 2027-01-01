@@ -78,7 +78,7 @@ In deze tutorial lopen we een praktisch voorbeeld door dat laat zien **hoe je af
 
 Hieronder splitsen we elke stap uit, leggen **waarom** het belangrijk is, en tonen de exacte code die je nodig hebt.
 
-![voorbeeld van hoe afbeeldingen voor OCR voor te bewerken](image.png "voorbeeld van hoe afbeeldingen voor OCR voor te bewerken")
+
 
 ## Stap 1: Maak een OCR‑engine‑instantie
 
@@ -220,6 +220,6 @@ Happy coding, en moge je OCR altijd accuraat zijn!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/nl/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/nl/net/ocr-settings/set-threshold-value/)
+- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/nl/net/image-and-drawing-recognition/perform-ocr-on-image/)

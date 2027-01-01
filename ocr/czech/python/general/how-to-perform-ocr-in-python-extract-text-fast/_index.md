@@ -167,7 +167,7 @@ except ocr.OcrError as e:
 
 Níže je snímek obrazovky ukázkové faktury, kterou jsme použili v demonstraci. Všimněte si mírného náklonu – přesně to `auto_skew` opravuje.
 
-![how to perform OCR on an invoice](/images/ocr-example.png)
+
 
 *Alt text:* jak provádět OCR na obrázku faktury s automatickou korekcí zkosení.
 

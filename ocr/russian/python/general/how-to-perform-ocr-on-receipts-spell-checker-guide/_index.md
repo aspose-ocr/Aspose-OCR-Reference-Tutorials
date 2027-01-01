@@ -69,7 +69,7 @@ url: /ru/python/general/how-to-perform-ocr-on-receipts-spell-checker-guide/
 
 Если всё это у вас есть, давайте приступать — без лишних слов, только рабочее решение, которое можно скопировать‑вставить.
 
-![пример диаграммы выполнения OCR](ocr_flow.png)
+
 
 ## Как выполнять OCR на чеках – Обзор
 
@@ -238,5 +238,5 @@ Thank you for shopping!
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Извлечение текста из изображения C# с выбором языка с помощью Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Как использовать AspOCR: предобработка изображений и OCR‑фильтры для .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Извлечение текста из изображения C# с выбором языка с помощью Aspose.OCR](/ocr/ru/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Как использовать AspOCR: предобработка изображений и OCR‑фильтры для .NET](/ocr/ru/net/ocr-optimization/preprocessing-filters-for-image/)

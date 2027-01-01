@@ -43,7 +43,7 @@ url: /el/python/general/perform-ocr-on-image-with-python-complete-guide/
 
 ---
 
-![παράδειγμα εκτέλεσης OCR σε εικόνα](image.png "Παράδειγμα εκτέλεσης OCR σε εικόνα με Aspose OCR και έναν επεξεργαστή LLM")
+
 
 *Image alt text: “εκτέλεση OCR σε εικόνα – Έξοδος Aspose OCR πριν και μετά τον καθαρισμό AI”*
 

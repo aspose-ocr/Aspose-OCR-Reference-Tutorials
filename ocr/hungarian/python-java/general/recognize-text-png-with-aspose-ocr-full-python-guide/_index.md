@@ -171,7 +171,7 @@ A kötegelt feldolgozás gyakori valós helyzet, amikor **extract text from imag
 
 Az alábbiakban egy apró képernyőfotó látható a konzolkimenetről.
 
-![recognize text png példa](path/to/console_screenshot.png "Konzolkimenet az OCR szkript futtatása után – recognize text png")
+
 
 ---
 

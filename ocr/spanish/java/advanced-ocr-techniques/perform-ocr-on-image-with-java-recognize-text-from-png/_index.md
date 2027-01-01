@@ -218,7 +218,7 @@ Deberías ver el **texto corregido** impreso, confirmando que has realizado con 
 
 ## Resumen Visual
 
-![Perform OCR on image example](/images/ocr-example.png){alt="realizar OCR en imagen – antes y después de la corrección ortográfica"}
+
 
 La captura muestra un PNG ruidoso a la izquierda y la salida limpia, corregida ortográficamente, a la derecha.
 

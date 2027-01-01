@@ -194,6 +194,6 @@ ai.free_resources()
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
 
-- [Aspose.OCR का उपयोग करके भाषा के साथ इमेज़ टेक्स्ट OCR कैसे करें](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Aspose.OCR से इमेज़ से टेक्स्ट एक्सट्रैक्ट करें – अनुमति वाले कैरेक्टर्स](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
-- [Java के लिए Aspose.OCR का उपयोग करके URL से इमेज़ से टेक्स्ट कैसे एक्सट्रैक्ट करें](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Aspose.OCR का उपयोग करके भाषा के साथ इमेज़ टेक्स्ट OCR कैसे करें](/ocr/hi/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose.OCR से इमेज़ से टेक्स्ट एक्सट्रैक्ट करें – अनुमति वाले कैरेक्टर्स](/ocr/hi/java/advanced-ocr-techniques/specify-allowed-characters/)
+- [Java के लिए Aspose.OCR का उपयोग करके URL से इमेज़ से टेक्स्ट कैसे एक्सट्रैक्ट करें](/ocr/hi/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

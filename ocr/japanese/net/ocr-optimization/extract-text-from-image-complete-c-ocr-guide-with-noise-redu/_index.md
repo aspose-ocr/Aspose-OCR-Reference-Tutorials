@@ -243,4 +243,4 @@ Aspose.OCR は各ページを個別に処理できます。`PdfDocument.Pages` �
 
 質問や奇妙なエッジケースを見つけたらコメントを残してください。ワークフローの微調整を喜んでお手伝いします。コーディングを楽しんで、OCR が常にクリアになることを願っています！
 
-![Diagram showing the OCR preprocessing pipeline – extract text from image after noise reduction, adaptive threshold, and deskew](extract-text-from-image-ocr-pipeline.png)
+

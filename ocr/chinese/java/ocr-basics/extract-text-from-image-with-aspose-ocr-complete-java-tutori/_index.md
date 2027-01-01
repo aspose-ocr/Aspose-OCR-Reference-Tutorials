@@ -271,6 +271,6 @@ ocrEngine.setLanguage(detected);
 
 ## 接下来你可以学习什么？
 
-- [使用 Aspose.OCR 检测区域模式的 Java 图像文本提取](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [使用 Aspose.OCR 按语言进行图像文本 OCR 的方法](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [使用 Aspose.OCR BufferedImage 将图像转换为 Java 文本](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [使用 Aspose.OCR 检测区域模式的 Java 图像文本提取](/ocr/zh/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [使用 Aspose.OCR 按语言进行图像文本 OCR 的方法](/ocr/zh/java/ocr-operations/perform-ocr-language-selection/)
+- [使用 Aspose.OCR BufferedImage 将图像转换为 Java 文本](/ocr/zh/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

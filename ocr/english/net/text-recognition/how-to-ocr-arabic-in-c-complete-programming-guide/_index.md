@@ -39,7 +39,7 @@ In this tutorial we’ll walk through extracting arabic text, converting image t
 
 That’s it. No extra OCR engines, no native DLLs, just a single NuGet reference.
 
-![how to ocr arabic example](/images/ocr-arabic.png "how to ocr arabic screenshot")
+
 
 ## Step 1 – Install the Aspose.OCR NuGet Package
 

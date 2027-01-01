@@ -157,7 +157,7 @@ Observe como o LLM:
 
 ## 🎨 Visão Geral Visual (Fluxo de Execução de OCR em Imagem)
 
-![Run OCR on image workflow](run_ocr_on_image_workflow.png "Diagram showing the run OCR on image pipeline from model download to cleaned output")
+
 
 O diagrama acima resume o pipeline completo: **download do modelo Hugging Face → configurar LLM → inicializar IA → motor OCR → pós‑processador de IA → texto OCR limpo**.
 

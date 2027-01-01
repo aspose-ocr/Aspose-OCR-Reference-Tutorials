@@ -59,7 +59,7 @@ url: /hi/net/ocr-configuration/how-to-perform-ocr-with-aspose-ocr-complete-c-gui
 
 ---
 
-![Diagram illustrating how to perform OCR with Aspose.OCR in C#](ocr-flow.png "how to perform OCR")
+
 
 ## आप क्या सीखेंगे
 
@@ -229,6 +229,6 @@ JSON फ़ाइल खोलें और आप निकाले गए ट
 
 निम्नलिखित ट्यूटोरियल्स उन संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और स्टेप‑बाय‑स्टेप व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में माहिर होने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर करने में मदद करती हैं।
 
-- [Aspose OCR को इमेज रिकग्निशन में JSON परिणाम के लिए कैसे उपयोग करें](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Aspose.OCR का उपयोग करके भाषा चयन के साथ C# में इमेज टेक्स्ट निकालें](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose.OCR for .NET का उपयोग करके इमेज से टेक्स्ट कैसे निकालें](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Aspose OCR को इमेज रिकग्निशन में JSON परिणाम के लिए कैसे उपयोग करें](/ocr/hi/net/text-recognition/get-result-as-json/)
+- [Aspose.OCR का उपयोग करके भाषा चयन के साथ C# में इमेज टेक्स्ट निकालें](/ocr/hi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose.OCR for .NET का उपयोग करके इमेज से टेक्स्ट कैसे निकालें](/ocr/hi/net/text-recognition/get-recognition-result/)

@@ -252,4 +252,4 @@ Buon coding, e se incontri un intoppo, ricorda di ricontrollare che il language 
 
 --- 
 
-![Diagram showing OCR flow to recognize chinese text](ocr-flow.png)
+

@@ -95,7 +95,7 @@ Dalam panduan ini kami akan menelusuri contoh lengkap end‑to‑end yang **ex
 
 Berikut adalah inti tutorial—penjabaran langkah‑demi‑langkah kode yang Anda perlukan. Setiap bagian menjelaskan **apa** yang kami lakukan *dan* **mengapa** kami melakukannya, sehingga Anda dapat menyesuaikan pipeline nanti tanpa menebak‑tebak.
 
-![contoh preprocess gambar untuk OCR](ocr-preprocess.png){alt="preprocess image for OCR"}
+
 
 ### Langkah 1 – Inisialisasi OCR Engine dan Muat Gambar Sumber Anda
 
@@ -245,5 +245,5 @@ Cobalah, sesuaikan kekuatan filter, dan saksikan tingkat pengenalan Anda meningk
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/id/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/id/net/ocr-optimization/)

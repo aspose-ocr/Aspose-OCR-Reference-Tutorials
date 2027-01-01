@@ -222,10 +222,10 @@ This is a sample image for OCR testing.
 
 質問や便利なテクニックがあればぜひコメントで共有してください—ハッピーコーディング！
 
-![OCR 実行例](/images/ocr-example.png "C# で OCR を実行する – ビジュアル概要")
+
 
 ## 関連チュートリアル
 
-- [Aspose.OCR を使用した言語選択付き C# 画像テキスト抽出](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [画像をテキストに変換 – URL から画像に OCR を実行](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [画像を OCR する方法 – OCR 画像認識で画像に OCR を実行](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Aspose.OCR を使用した言語選択付き C# 画像テキスト抽出](/ocr/ja/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [画像をテキストに変換 – URL から画像に OCR を実行](/ocr/ja/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [画像を OCR する方法 – OCR 画像認識で画像に OCR を実行](/ocr/ja/net/image-and-drawing-recognition/perform-ocr-on-image/)

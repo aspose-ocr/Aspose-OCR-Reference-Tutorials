@@ -249,6 +249,6 @@ if __name__ == "__main__":
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फ़ीचर में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का अन्वेषण कर सकें।
 
-- [इमेज से टेक्स्ट निकालें Aspose OCR के साथ – स्टेप‑बाय‑स्टेप गाइड](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [OCR इमेज रिकग्निशन में थ्रेशहोल्ड वैल्यू सेट कैसे करें](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [इमेज को टेक्स्ट में बदलें – URL से इमेज पर OCR करें](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [इमेज से टेक्स्ट निकालें Aspose OCR के साथ – स्टेप‑बाय‑स्टेप गाइड](/ocr/hi/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [OCR इमेज रिकग्निशन में थ्रेशहोल्ड वैल्यू सेट कैसे करें](/ocr/hi/net/ocr-settings/set-threshold-value/)
+- [इमेज को टेक्स्ट में बदलें – URL से इमेज पर OCR करें](/ocr/hi/net/ocr-optimization/perform-ocr-on-image-from-url/)

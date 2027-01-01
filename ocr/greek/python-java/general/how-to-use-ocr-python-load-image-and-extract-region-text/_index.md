@@ -217,6 +217,6 @@ A: Μετατρέψτε πρώτα κάθε σελίδα σε εικόνα (χρ
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Εξαγωγή Κειμένου από Εικόνα με Aspose OCR – Οδηγός Βήμα‑βήμα](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Πώς να Εξάγετε Κείμενο από Εικόνα Προετοιμάζοντας Ορθογώνια σε OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Πώς να Χρησιμοποιήσετε AspOCR: Προεπεξεργασία Φίλτρων OCR Εικόνας για .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Εξαγωγή Κειμένου από Εικόνα με Aspose OCR – Οδηγός Βήμα‑βήμα](/ocr/el/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Πώς να Εξάγετε Κείμενο από Εικόνα Προετοιμάζοντας Ορθογώνια σε OCR](/ocr/el/net/ocr-optimization/prepare-rectangles/)
+- [Πώς να Χρησιμοποιήσετε AspOCR: Προεπεξεργασία Φίλτρων OCR Εικόνας για .NET](/ocr/el/net/ocr-optimization/preprocessing-filters-for-image/)

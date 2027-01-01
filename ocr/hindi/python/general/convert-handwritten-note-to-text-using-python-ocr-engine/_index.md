@@ -205,7 +205,7 @@ for file, txt in batch_results.items():
 
 यदि आप OCR आउटपुट को मूल इमेज पर ओवरले देखना पसंद करते हैं, तो कई लाइब्रेरी `draw_boxes` यूटिलिटी प्रदान करती हैं। नीचे एक प्लेसहोल्डर इमेज टैग है—`handwritten_ocr_result.png` को अपने जेनरेटेड स्क्रीनशॉट से बदलें।
 
-![हाथ से लिखे OCR परिणाम जिसमें पहचाने गए शब्दों के चारों ओर बाउंडिंग बॉक्स दिखाए गए हैं – हाथ से लिखे नोट को टेक्स्ट में बदलें](/images/handwritten_ocr_result.png)
+
 
 *Alt text में SEO के लिए मुख्य कीवर्ड शामिल है।*
 
@@ -250,6 +250,6 @@ A: `pytesseract` प्रिंटेड टेक्स्ट में उत
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर करने में मदद करेंगे।
 
-- [Aspose OCR के साथ इमेज से टेक्स्ट निकालें – चरण‑दर‑चरण गाइड](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [इमेज को टेक्स्ट में बदलें – URL से इमेज पर OCR करें](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट को OCR कैसे करें](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR के साथ इमेज से टेक्स्ट निकालें – चरण‑दर‑चरण गाइड](/ocr/hi/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [इमेज को टेक्स्ट में बदलें – URL से इमेज पर OCR करें](/ocr/hi/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट को OCR कैसे करें](/ocr/hi/java/ocr-operations/perform-ocr-language-selection/)

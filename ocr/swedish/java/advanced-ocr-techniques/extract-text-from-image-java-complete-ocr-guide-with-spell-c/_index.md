@@ -105,7 +105,7 @@ Innan vi dyker ner, se till att du har:
 
 Det är allt. Inga extra ramverk, inga tunga inhemska beroenden.
 
-![Extract text from image Java example](extract-text-from-image-java.png "extract text from image java example")
+
 
 Se exempelbilden: [Extract text from image Java example](extract-text-from-image-java.png "extract text from image java example")
 

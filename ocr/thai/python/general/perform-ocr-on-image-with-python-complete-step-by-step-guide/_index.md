@@ -201,7 +201,7 @@ Extracted text: ПАСПОРТ РФ № 1234567890 ИМЯ ФАМИЛИЯ ДАТ�
 | Wrong orientation | Image rotated 90° | Set `ocr_engine.auto_rotate = True` |
 | Slow performance | Large image ( >5 MP ) | Resize with `aocr.Image.resize(width=1024)` before recognition |
 
-![ตัวอย่างการทำ OCR บนรูปภาพ](ocr_example.png "ตัวอย่างการทำ OCR บนรูปภาพ")
+
 
 *ข้อความแทน: “ตัวอย่างการทำ OCR บนรูปภาพแสดงโค้ด Python ที่ดึงข้อความ Cyrillic จากการสแกนพาสปอร์ต.”*
 
@@ -228,6 +228,6 @@ Happy coding, and may your images always be legible!
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานแบบอื่นในโปรเจกต์ของคุณ
 
-- [สกัดข้อความจากภาพด้วย Aspose OCR – คู่มือขั้นตอนเต็ม](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [แปลงภาพเป็นข้อความ – ทำ OCR บนภาพจาก URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [สกัดข้อความจากภาพด้วย C# พร้อมการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [สกัดข้อความจากภาพด้วย Aspose OCR – คู่มือขั้นตอนเต็ม](/ocr/th/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [แปลงภาพเป็นข้อความ – ทำ OCR บนภาพจาก URL](/ocr/th/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [สกัดข้อความจากภาพด้วย C# พร้อมการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/th/net/ocr-configuration/ocr-operation-with-language-selection/)

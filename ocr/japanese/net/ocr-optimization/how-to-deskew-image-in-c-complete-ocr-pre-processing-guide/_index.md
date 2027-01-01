@@ -55,7 +55,7 @@ OCRエンジンに渡す前に画像ファイルの**画像の傾きを補正す
 
 以上です。追加のネイティブライブラリや Docker コンテナは不要で、純粋なマネージドコードだけです。
 
-![画像の傾きを補正し、ノイズ除去、コントラスト強化、OCRを行うフロー図](/images/ocr-pipeline.png "画像の傾きを補正するワークフロー – OCR前の前処理ステップ")
+
 
 *画像の代替テキスト: “画像の傾きを補正するワークフローは OCR の前処理ステップを示しています。”*
 
@@ -218,6 +218,6 @@ Console.WriteLine($"Clean confidence: {cleanConfidence:P2}");
 
 ## 関連チュートリアル
 
-- [Aspose.OCR フィルタで .NET の画像 OCR を前処理する](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [OCR で矩形を準備して画像からテキストを抽出する方法](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [OCR 画像認識で閾値を設定する方法](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Aspose.OCR フィルタで .NET の画像 OCR を前処理する](/ocr/ja/net/ocr-optimization/preprocessing-filters-for-image/)
+- [OCR で矩形を準備して画像からテキストを抽出する方法](/ocr/ja/net/ocr-optimization/prepare-rectangles/)
+- [OCR 画像認識で閾値を設定する方法](/ocr/ja/net/ocr-settings/set-threshold-value/)

@@ -229,6 +229,6 @@ Boldog kódolást, és legyenek mindig olvashatóak a képeid!
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen cikkben bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépés‑ről‑lépésre magyarázatokkal, hogy további API‑funkciókat saját projektjeidben is könnyedén elsajátíthasd.
 
-- [Képszöveg kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [szöveg felismerése képről több nyelven az Aspose OCR-rel](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Képszöveg kinyerése – OCR optimalizálás Aspose.OCR-rel .NET‑hez](/ocr/english/net/ocr-optimization/)
+- [Képszöveg kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [szöveg felismerése képről több nyelven az Aspose OCR-rel](/ocr/hu/net/ocr-settings/working-with-different-languages/)
+- [Képszöveg kinyerése – OCR optimalizálás Aspose.OCR-rel .NET‑hez](/ocr/hu/net/ocr-optimization/)

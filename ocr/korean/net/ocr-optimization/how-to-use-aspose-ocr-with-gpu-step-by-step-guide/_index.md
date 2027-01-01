@@ -29,7 +29,7 @@ url: /ko/net/ocr-optimization/how-to-use-aspose-ocr-with-gpu-step-by-step-guide/
 
 커피 브레이크 정도의 짧은 walkthrough—불필요한 내용 없이 바로 Visual Studio에 복사‑붙여넣기 할 수 있는 코드만 제공합니다. 끝까지 따라오면 NVIDIA 또는 AMD GPU가 장착된 최신 Windows 머신 어디서든 실행 가능한 독립형 C# 콘솔 앱을 얻게 됩니다.
 
-![how to use aspose OCR with GPU](/images/aspose-gpu-example.png)
+
 
 ## 필요 사항
 

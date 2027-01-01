@@ -129,7 +129,7 @@ print(result.text)
 
 ## Ringkasan Visual
 
-![Run model on GPU diagram](run-model-on-gpu.png "Diagram showing model download, GPU layer allocation, and inference flow")
+
 
 *Alt text:* *run model on GPU diagram illustrating the download of a Hugging Face repo, setting of GPU layers, and execution of the Qwen2.5 model via Aspose OCR.*
 

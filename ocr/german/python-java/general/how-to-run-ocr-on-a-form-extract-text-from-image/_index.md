@@ -39,7 +39,7 @@ Hier ist die Sache: Aspose OCR for Java macht die gesamte Pipeline fast schmer
 
 Vorkenntnisse mit Aspose sind nicht erforderlich, nur eine grundlegende Java‑Entwicklungsumgebung (JDK 11+ und eine IDE Ihrer Wahl). Lassen Sie uns beginnen.
 
-![Beispiel für OCR‑Ausführung](/images/ocr-demo.png){alt="Beispiel für OCR auf einem gescannten Formular"}
+
 
 ## Schritt 1: OCR‑Engine initialisieren – **wie man ocr ausführt**
 

@@ -200,6 +200,6 @@ if __name__ == "__main__":
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานแบบต่าง ๆ ในโครงการของคุณเอง
 
-- [ปรับปรุงความแม่นยำ OCR ด้วยการตรวจสอบการสะกดในรูปภาพ](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
-- [OCR Post Processing – รับตัวเลือกอักขระ](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [วิธีใช้ AspOCR: ตัวกรอง OCR ก่อนประมวลผลภาพสำหรับ .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [ปรับปรุงความแม่นยำ OCR ด้วยการตรวจสอบการสะกดในรูปภาพ](/ocr/th/net/ocr-optimization/result-correction-with-spell-checking/)
+- [OCR Post Processing – รับตัวเลือกอักขระ](/ocr/th/net/text-recognition/get-choices-for-recognized-characters/)
+- [วิธีใช้ AspOCR: ตัวกรอง OCR ก่อนประมวลผลภาพสำหรับ .NET](/ocr/th/net/ocr-optimization/preprocessing-filters-for-image/)

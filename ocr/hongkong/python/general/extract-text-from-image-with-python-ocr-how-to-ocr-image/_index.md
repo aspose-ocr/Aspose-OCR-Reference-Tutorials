@@ -280,6 +280,6 @@ A: 當然可以。將 `main` 函式包在 `Path(folder).glob("*.png")` 的迴圈
 
 ## 接下來該學什麼？
 
-- [使用 Aspose OCR 從圖像提取文字 – 步驟指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [使用 Aspose.OCR 以語言選擇提取圖像文字（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [從圖像提取文字 – 使用 Aspose.OCR 進行 .NET OCR 最佳化](/ocr/english/net/ocr-optimization/)
+- [使用 Aspose OCR 從圖像提取文字 – 步驟指南](/ocr/zh-hant/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [使用 Aspose.OCR 以語言選擇提取圖像文字（C#）](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [從圖像提取文字 – 使用 Aspose.OCR 進行 .NET OCR 最佳化](/ocr/zh-hant/net/ocr-optimization/)

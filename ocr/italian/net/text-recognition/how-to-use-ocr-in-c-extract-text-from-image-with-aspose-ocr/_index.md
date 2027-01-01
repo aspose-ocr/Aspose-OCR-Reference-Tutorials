@@ -41,7 +41,7 @@ Copriremo tutto, dall'installazione del pacchetto NuGet alla messa a punto del m
 
 È tutto. Se hai spuntato queste caselle, sei pronto per iniziare.
 
-![Diagramma che mostra il flusso di lavoro OCR – come usare OCR per estrarre testo da un'immagine](/images/ocr-workflow.png)
+
 
 ## Passo 1: Installa Aspose.OCR e aggiungi i namespace
 

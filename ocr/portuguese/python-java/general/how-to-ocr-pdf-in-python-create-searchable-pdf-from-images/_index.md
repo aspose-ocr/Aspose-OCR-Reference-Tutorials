@@ -277,6 +277,6 @@ Experimente com suas próprias notas fiscais, recibos ou contratos escaneados. S
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como fazer OCR em PDF em .NET com Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Reconhecer Texto em PDF – Operações de OCR com Aspose.OCR para Java](/ocr/english/java/ocr-operations/)
-- [Converter Imagens para PDF C# – Salvar Resultado OCR de Múltiplas Páginas](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
+- [Como fazer OCR em PDF em .NET com Aspose.OCR](/ocr/pt/net/text-recognition/recognize-pdf/)
+- [Reconhecer Texto em PDF – Operações de OCR com Aspose.OCR para Java](/ocr/pt/java/ocr-operations/)
+- [Converter Imagens para PDF C# – Salvar Resultado OCR de Múltiplas Páginas](/ocr/pt/net/ocr-optimization/save-multipage-result-as-document/)

@@ -65,7 +65,7 @@ url: /ar/java/ocr-basics/how-to-perform-ocr-in-java-complete-guide-to-extract-te
 
 بنهاية الدرس ستحصل على برنامج Java مستقل يمكنك إدراجه في أي مشروع وتشغيله فورًا.
 
-![how to perform OCR example](ocr-example.png "how to perform OCR in Java illustration")
+
 
 ## الخطوة 1 – تثبيت واستيراد مكتبة OCR (ocr in java)
 
@@ -230,6 +230,6 @@ for (File img : new File("batchFolder").listFiles()) {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/ar/java/ocr-basics/)
+- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/ar/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-language-selection/)

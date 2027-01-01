@@ -179,4 +179,4 @@ Total elapsed time: 842 ms
 
 Έχετε ερωτήσεις σχετικά με το **Aspose OCR async** ή χρειάζεστε βοήθεια για να προσαρμόσετε τον κώδικα στο συγκεκριμένο σας case; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική διασκέδαση!
 
-![Screenshot of console output showing async OCR completed and text length](/images/async-ocr-output.png "async OCR console result")
+

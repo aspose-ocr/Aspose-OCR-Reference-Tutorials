@@ -41,7 +41,7 @@ Bu rehberde, SDK'yı kurmaktan OCR sonucunu görüntülemeye kadar tüm süreci 
 
 > **Pro ipucu:** Yeni bir makinede paketi ekledikten sonra tüm bağımlılıkların doğru indirilmesini sağlamak için `dotnet restore` komutunu çalıştırın.
 
-![Çince metin tanıma örneği](/images/ocr-chinese.png "JPG'den Çince metin tanıma örneği")
+
 
 *Görsel alt metni: “Aspose.OCR kullanarak JPEG'den Çince metin tanıma”*
 

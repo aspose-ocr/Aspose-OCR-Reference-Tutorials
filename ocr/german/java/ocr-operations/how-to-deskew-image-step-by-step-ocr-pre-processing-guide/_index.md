@@ -120,7 +120,7 @@ Falls die Ausgabe noch verzerrte Zeichen enthält, prüfen Sie:
 
 Unten sehen Sie eine kleine Vorschau eines rotierten, verrauschten Belegs. Beachten Sie die Neigung – unser Code wird sie für Sie begradigen.
 
-![how to deskew image example](deskew-demo.png "how to deskew image")
+
 
 *Alt‑Text: how to deskew image – Vorher und Nachher der Verarbeitung.*
 

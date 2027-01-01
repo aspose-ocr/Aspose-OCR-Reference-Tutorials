@@ -224,6 +224,6 @@ Wat is het volgende? Probeer de ROI uit te breiden om meerdere velden te vangen,
 
 ## Gerelateerde tutorials
 
-- [Afbeeldingen tekst extraheren – OCR‑basis met Aspose.OCR voor Java](/ocr/english/java/ocr-basics/)
-- [Tekst uit afbeelding Java extraheren met Aspose.OCR Detect Areas‑modus](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Hoe afbeeldingstekst OCR‑en met taal met behulp van Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Afbeeldingen tekst extraheren – OCR‑basis met Aspose.OCR voor Java](/ocr/nl/java/ocr-basics/)
+- [Tekst uit afbeelding Java extraheren met Aspose.OCR Detect Areas‑modus](/ocr/nl/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Hoe afbeeldingstekst OCR‑en met taal met behulp van Aspose.OCR](/ocr/nl/java/ocr-operations/perform-ocr-language-selection/)

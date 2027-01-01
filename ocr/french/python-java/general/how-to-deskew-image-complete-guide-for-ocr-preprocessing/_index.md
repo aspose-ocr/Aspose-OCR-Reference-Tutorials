@@ -52,7 +52,7 @@ Dans ce tutoriel, nous allons parcourir un exemple pratique, de bout en bout, qu
 
 Si vous avez tout cela, plongeons‑y.
 
-![how to deskew image example](deskew_before_after.png){alt="comment redresser une image – avant et après correction"}
+
 
 ## Étape 1 : Configurer le moteur OCR – Comment redresser une image avec Python
 
@@ -213,6 +213,6 @@ Feel free to drop a comment if you hit a snag, or share your own tweaks for hand
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Comment utiliser AspOCR : filtres de prétraitement d'image OCR pour .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Extraire le texte d'une image C# avec sélection de langue en utilisant Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Comment faire de l'OCR sur une image – Effectuer l'OCR sur une image dans la reconnaissance d'images OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Comment utiliser AspOCR : filtres de prétraitement d'image OCR pour .NET](/ocr/fr/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Extraire le texte d'une image C# avec sélection de langue en utilisant Aspose.OCR](/ocr/fr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Comment faire de l'OCR sur une image – Effectuer l'OCR sur une image dans la reconnaissance d'images OCR](/ocr/fr/net/image-and-drawing-recognition/perform-ocr-on-image/)

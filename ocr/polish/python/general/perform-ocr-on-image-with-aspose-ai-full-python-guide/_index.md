@@ -82,7 +82,7 @@ Brak zewnętrznych usług, brak kluczy API — tylko kilka linii Pythona i moc A
 
 Teraz, gdy podstawa jest gotowa, zanurzmy się w kod.
 
-![perform OCR on image example](image.png)
+
 
 ## przeprowadź OCR na obrazie – Krok 1: Inicjalizacja silnika OCR i załadowanie obrazu
 
@@ -264,5 +264,5 @@ Powinieneś zobaczyć surowe i oczyszczone wyniki wydrukowane w konsoli.
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/pl/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Convert Image to Text – Perform OCR on Image from URL](/ocr/pl/net/ocr-optimization/perform-ocr-on-image-from-url/)

@@ -31,7 +31,7 @@ Volt már szükséged arra, hogy egy csomó beolvasott számlát villámgyorsan 
 
 Gondolj rá úgy, mint egy kávészünetes áttekintésre – semmi felesleges, csak a másolható‑beilleszthető részek a Visual Studio‑ba, hogy láthasd a varázslatot. A végére egy önálló C# konzolos alkalmazásod lesz, ami bármely modern Windows gépen fut, NVIDIA vagy AMD GPU-val.
 
-![hogyan használjuk az Aspose OCR-t GPU-val](/images/aspose-gpu-example.png)
+
 
 ## Amire szükséged lesz
 

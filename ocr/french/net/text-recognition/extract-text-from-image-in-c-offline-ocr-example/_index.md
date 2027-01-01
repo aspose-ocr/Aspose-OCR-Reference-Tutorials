@@ -41,7 +41,7 @@ Aucune expérience préalable avec Aspose n'est requise ; un SDK .NET 6 (ou 
 
 ---
 
-![Extraire du texte d'une image avec Aspose OCR sur une photo de passeport](/images/ocr-passport.jpg "extraire du texte d'une image")
+
 
 ## Étape 1 : Configurer le projet pour extraire du texte d'une image
 

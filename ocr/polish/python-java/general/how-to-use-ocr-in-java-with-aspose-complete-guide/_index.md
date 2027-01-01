@@ -239,12 +239,12 @@ Wypróbuj go na własnych zdjęciach — może zeskanowanym kontrakcie lub zrzuc
 
 Masz pytania lub chcesz podzielić się wynikami? zostaw komentarz poniżej lub napisz do mnie na GitHubie. Szczęśliwego kodowania!
 
-![Przykład użycia OCR w Javie](/images/ocr-java-example.png "Jak używać OCR w Javie – zrzut ekranu demo Aspose")
+
 
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak wykonać OCR tekstu obrazu z językiem przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Wyodrębnij tekst z obrazu w Javie przy użyciu Aspose.OCR w trybie wykrywania obszarów](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Jak używać OCR – zaawansowane techniki z Aspose.OCR dla Javy](/ocr/english/java/advanced-ocr-techniques/)
+- [Jak wykonać OCR tekstu obrazu z językiem przy użyciu Aspose.OCR](/ocr/pl/java/ocr-operations/perform-ocr-language-selection/)
+- [Wyodrębnij tekst z obrazu w Javie przy użyciu Aspose.OCR w trybie wykrywania obszarów](/ocr/pl/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Jak używać OCR – zaawansowane techniki z Aspose.OCR dla Javy](/ocr/pl/java/advanced-ocr-techniques/)

@@ -278,6 +278,6 @@ Cobremos tudo o que você precisa para **create searchable PDF** usando uma bibl
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Reconhecer Texto PDF – Operações OCR com Aspose.OCR para Java](/ocr/english/java/ocr-operations/)
-- [Como fazer OCR de PDF em .NET com Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Converter Imagens em PDF C# – Salvar Resultado OCR de Múltiplas Páginas](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
+- [Reconhecer Texto PDF – Operações OCR com Aspose.OCR para Java](/ocr/pt/java/ocr-operations/)
+- [Como fazer OCR de PDF em .NET com Aspose.OCR](/ocr/pt/net/text-recognition/recognize-pdf/)
+- [Converter Imagens em PDF C# – Salvar Resultado OCR de Múltiplas Páginas](/ocr/pt/net/ocr-optimization/save-multipage-result-as-document/)

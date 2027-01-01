@@ -47,7 +47,7 @@ url: /el/net/text-recognition/how-to-batch-ocr-jpeg-images-in-c-complete-guide/
 
 Αν λείπει κάποιο από αυτά, κάντε παύση τώρα και εγκαταστήστε το· το υπόλοιπο του οδηγού υποθέτει ότι είναι ήδη στη θέση τους.
 
-![How to batch OCR example](/images/how-to-batch-ocr.png "how to batch ocr diagram")
+
 
 ## Βήμα 1: Εγκατάσταση του Πακέτου NuGet Aspose.OCR
 

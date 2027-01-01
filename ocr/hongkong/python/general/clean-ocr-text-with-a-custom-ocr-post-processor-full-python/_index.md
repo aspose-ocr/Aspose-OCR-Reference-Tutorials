@@ -253,5 +253,5 @@ print("Structured JSON:", structured_result.text)
 
 以下教學與本指南的技術緊密相關，能幫助您進一步掌握 API 功能並探索其他實作方式：
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [How to Recognize Page Rectangles for OCR Text Recognition in Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/zh-hant/java/ocr-operations/perform-ocr-language-selection/)
+- [How to Recognize Page Rectangles for OCR Text Recognition in Aspose.OCR](/ocr/zh-hant/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)

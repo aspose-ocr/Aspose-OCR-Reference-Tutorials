@@ -228,6 +228,6 @@ Herhangi bir sorunla karşılaştıysanız ya da geliştirme öneriniz varsa, a�
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın konuları ele alır. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Görüntüden Metin Çıkarma – Aspose OCR ile Adım‑Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [OCR’da Dikdörtgen Hazırlayarak Görüntüden Metin Çıkarma](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [AspOCR Kullanımı: .NET için Görüntü OCR Filtrelerini Ön‑İşleme](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Görüntüden Metin Çıkarma – Aspose OCR ile Adım‑Adım Kılavuz](/ocr/tr/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [OCR’da Dikdörtgen Hazırlayarak Görüntüden Metin Çıkarma](/ocr/tr/net/ocr-optimization/prepare-rectangles/)
+- [AspOCR Kullanımı: .NET için Görüntü OCR Filtrelerini Ön‑İşleme](/ocr/tr/net/ocr-optimization/preprocessing-filters-for-image/)

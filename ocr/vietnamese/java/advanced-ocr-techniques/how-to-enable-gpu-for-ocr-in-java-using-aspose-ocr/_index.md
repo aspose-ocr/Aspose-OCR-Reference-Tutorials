@@ -62,7 +62,7 @@ Khi kết thúc tutorial này, bạn sẽ có một chương trình hoàn chỉn
 
 ---
 
-![How to enable GPU for OCR in Java](/images/ocr-gpu.png){alt="Cách bật GPU cho OCR trong Java"}
+
 
 ## Những gì bạn sẽ cần
 
@@ -308,6 +308,6 @@ Bạn có thể tùy chỉnh mã cho xử lý hàng loạt, tích hợp vào d�
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm ví dụ mã đầy đủ với giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Đọc Văn Bản từ Hình Ảnh trong Java Sử Dụng Aspose OCR – Hướng Dẫn Đầy Đủ](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
-- [Cách OCR Văn Bản Hình Ảnh với Ngôn Ngữ Sử Dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Tiền Xử Lý Ảnh OCR trong Java với Aspose OCR – Tăng Độ Chính Xác & Trích Xuất Văn Bản](/ocr/english/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
+- [Cách Đọc Văn Bản từ Hình Ảnh trong Java Sử Dụng Aspose OCR – Hướng Dẫn Đầy Đủ](/ocr/vi/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
+- [Cách OCR Văn Bản Hình Ảnh với Ngôn Ngữ Sử Dụng Aspose.OCR](/ocr/vi/java/ocr-operations/perform-ocr-language-selection/)
+- [Tiền Xử Lý Ảnh OCR trong Java với Aspose OCR – Tăng Độ Chính Xác & Trích Xuất Văn Bản](/ocr/vi/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)

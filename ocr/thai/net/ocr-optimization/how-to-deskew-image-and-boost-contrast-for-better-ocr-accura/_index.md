@@ -248,4 +248,4 @@ foreach (var region in ocrResult.Regions)
 
 --- 
 
-![ตัวอย่างวิธีแก้ไขการเอียงของภาพ](deskew_example.png)
+

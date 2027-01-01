@@ -272,6 +272,6 @@ Vyzkoušejte to, upravte nastavení a nechte OCR engine udělat těžkou práci 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s krok‑za‑krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak OCR text z obrázku s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Jak extrahovat text z obrázku z URL pomocí Aspose.OCR pro Javu](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [rozpoznat textový obrázek s Aspose OCR – Kompletní Java OCR tutoriál](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Jak OCR text z obrázku s jazykem pomocí Aspose.OCR](/ocr/cs/java/ocr-operations/perform-ocr-language-selection/)
+- [Jak extrahovat text z obrázku z URL pomocí Aspose.OCR pro Javu](/ocr/cs/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [rozpoznat textový obrázek s Aspose OCR – Kompletní Java OCR tutoriál](/ocr/cs/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

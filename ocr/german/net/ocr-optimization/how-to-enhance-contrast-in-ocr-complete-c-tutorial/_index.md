@@ -220,7 +220,7 @@ Jede `OcrEngine`‑Instanz ist unabhängig, sodass Sie mehrere Engines in versch
 
 ## Visuelle Zusammenfassung
 
-![wie man den Kontrast in OCR‑Vorverarbeitung verbessert](/images/ocr-contrast-pipeline.png "Illustration der Bildverarbeitungspipeline, die den Kontrast erhöht, Rauschen entfernt und das Bild für OCR vorbereitet")
+
 
 *Das Diagramm zeigt den Ablauf von Rohdaten → Deskew → Denoise → Contrast Boost → Binarisierung → OCR.*
 

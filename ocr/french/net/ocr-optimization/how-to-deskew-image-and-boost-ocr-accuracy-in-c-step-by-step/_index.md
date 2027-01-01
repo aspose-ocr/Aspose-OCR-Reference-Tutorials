@@ -39,7 +39,7 @@ Si vous avez déjà pointé la caméra de votre téléphone sur un reçu, un pan
 
 Aucun outil tiers sophistiqué n’est requis — seulement la bibliothèque Aspose.OCR et un peu de connaissance en C#.
 
-![Exemple de redressement d'image](/images/deskew-demo.png "Comment redresser une image – original vs corrigé")
+
 
 ---
 

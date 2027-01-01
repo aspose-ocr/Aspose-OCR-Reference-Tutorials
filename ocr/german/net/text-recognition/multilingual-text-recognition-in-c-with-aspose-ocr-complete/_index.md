@@ -240,4 +240,4 @@ Viel Spaß beim Coden und mögen Ihre OCR‑Ergebnisse stets kristallklar sein!
 
 ---
 
-![Diagramm, das den Ablauf der multilingualen Texterkennung zeigt – Bild laden, Sprachen setzen, OCR ausführen, Text erhalten](/images/multilingual-ocr-flow.png "Diagramm zum Ablauf der multilingualen Texterkennung")
+

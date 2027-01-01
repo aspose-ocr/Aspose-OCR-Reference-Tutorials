@@ -39,7 +39,7 @@ En este tutorial caminaremos a través de una aplicación de consola lista‑par
 
 Eso es todo. Si ya tienes eso, estás listo para comenzar.
 
-![extraer texto de png ejemplo](image.png "captura de pantalla de demostración de extracción de texto de png")
+
 
 *Texto alternativo de la imagen: “extraer texto de png usando OCR por lotes en C#”*
 

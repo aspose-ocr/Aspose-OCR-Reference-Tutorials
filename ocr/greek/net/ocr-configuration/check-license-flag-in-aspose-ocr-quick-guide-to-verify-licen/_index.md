@@ -223,4 +223,4 @@ Press any key to exit...
 
 Αν αντιμετωπίσατε κάποιο πρόβλημα, αφήστε ένα σχόλιο παρακάτω. Καλό κώδικα, και εύχομαι οι επεξεργασίες OCR σας να παραμείνουν πλήρως αδειοδοτημένες! 
 
-![check license flag screenshot](/images/check-license-flag.png "check license flag in Aspose OCR console output")
+

@@ -202,4 +202,4 @@ Ahora sabes **cómo ejecutar OCR en imagen** archivos en Java, desde cargar la f
 
 ¡Feliz codificación, y que tus recibos siempre sean legibles!  
 
-![ejemplo de ejecutar OCR en imagen](/images/run-ocr-on-image.png "ejecutar OCR en imagen – ejemplo Java")
+

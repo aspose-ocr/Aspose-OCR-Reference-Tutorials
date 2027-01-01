@@ -38,7 +38,7 @@ W tym samouczku przeprowadzimy Cię przez kompletny, gotowy do uruchomienia przy
 
 Bez zewnętrznych usług, bez ukrytych plików konfiguracyjnych — po prostu czysty kod C#, który możesz skompilować i uruchomić już dziś.
 
-![Diagram illustrating how to batch ocr processing flow](/images/how-to-batch-ocr-flow.png "how to batch ocr flow diagram")
+
 
 ## Krok 1: Zainstaluj Aspose.OCR i skonfiguruj projekt
 

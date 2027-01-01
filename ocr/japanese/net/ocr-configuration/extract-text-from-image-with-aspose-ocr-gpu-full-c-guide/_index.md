@@ -37,7 +37,7 @@ url: /ja/net/ocr-configuration/extract-text-from-image-with-aspose-ocr-gpu-full-
 
 > **Pro tip:** GPU が使用されているか不安な場合は、OCR 実行中に GPU アクティビティモニタ（例: NVIDIA‑SMI）を確認してください。設定した上限に合わせたメモリ使用量のスパイクが見えるはずです。
 
-![Aspose OCR GPU エンジンを使用した画像からテキスト抽出のフローを示す図](extract-text-from-image-aspose-ocr-gpu.png "Aspose OCR GPU を使用した画像からテキスト抽出")
+
 
 ## ステップ 1: GPU 処理用に Aspose OCR エンジンを初期化する
 

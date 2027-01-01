@@ -243,4 +243,4 @@ Nếu bạn thấy hướng dẫn này hữu ích, hãy cho nó một ngôi sao,
 
 ---  
 
-![how to recognize hindi example](images/hindi_ocr_demo.png)
+

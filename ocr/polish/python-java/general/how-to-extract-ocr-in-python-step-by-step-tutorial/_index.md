@@ -42,7 +42,7 @@ pip install aocr
 
 To wszystko. Bez ciężkich frameworków, bez zewnętrznych usług, tylko czysty Python.
 
-![Wynik OCR o wysokim poziomie pewności – jak wyodrębnić OCR z paragonu](/images/ocr-high-confidence.png)
+
 
 *Tekst alternatywny obrazu: jak wyodrębnić OCR z paragonu przy użyciu Python OCR*
 

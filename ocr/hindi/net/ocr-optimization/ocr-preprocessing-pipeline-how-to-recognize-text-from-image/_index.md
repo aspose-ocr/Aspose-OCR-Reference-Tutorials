@@ -216,4 +216,4 @@ Happy coding, and may your OCR results be ever accurate! 🚀
 
 ---
 
-![OCR प्री‑प्रोसेसिंग पाइपलाइन का आरेख, जिसमें चरण दिखाए गए हैं: इमेज लोड → स्मार्ट डेस्क्यू → शोर हटाना → OCR → आउटपुट टेक्स्ट](ocr-preprocessing-pipeline.png "ocr preprocessing pipeline diagram")
+

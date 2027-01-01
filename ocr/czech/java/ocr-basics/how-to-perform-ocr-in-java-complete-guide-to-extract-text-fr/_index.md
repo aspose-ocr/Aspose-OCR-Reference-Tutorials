@@ -65,7 +65,7 @@ Optické rozpoznávání znaků (OCR) je technologie, která převádí obrázky
 
 Na konci budete mít samostatný Java program, který můžete vložit do libovolného projektu a spustit okamžitě.
 
-![příklad provádění OCR](ocr-example.png "ilustrace jak provádět OCR v Javě")
+
 
 ## Krok 1 – Instalace a import OCR knihovny (ocr in java)
 
@@ -232,6 +232,6 @@ Tento úryvek ukazuje, jak snadné je škálovat od jednoho JPG k celé složce 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohly zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Extrahovat text z obrázků – Základy OCR s Aspose.OCR pro Java](/ocr/english/java/ocr-basics/)
-- [Převést obrázek na text v Javě pomocí Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [Jak provádět OCR textu obrázku s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Extrahovat text z obrázků – Základy OCR s Aspose.OCR pro Java](/ocr/cs/java/ocr-basics/)
+- [Převést obrázek na text v Javě pomocí Aspose.OCR BufferedImage](/ocr/cs/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Jak provádět OCR textu obrázku s jazykem pomocí Aspose.OCR](/ocr/cs/java/ocr-operations/perform-ocr-language-selection/)

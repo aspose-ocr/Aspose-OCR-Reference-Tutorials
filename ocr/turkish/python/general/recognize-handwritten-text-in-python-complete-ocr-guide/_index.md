@@ -235,6 +235,6 @@ Kendi defter fotoğraflarınızla deneyin, ön işleme adımlarını ayarlayın 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın konuları ele alır. Her kaynak, ek API özelliklerini öğrenmeniz ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose OCR ile Görselden Metin Çıkarma – Adım‑Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Görseli URL'den OCR Yap – Performans İpuçları](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [OCR'da Dikdörtgenler Hazırlayarak Görselden Metin Çıkarma](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Aspose OCR ile Görselden Metin Çıkarma – Adım‑Adım Kılavuz](/ocr/tr/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Görseli URL'den OCR Yap – Performans İpuçları](/ocr/tr/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [OCR'da Dikdörtgenler Hazırlayarak Görselden Metin Çıkarma](/ocr/tr/net/ocr-optimization/prepare-rectangles/)

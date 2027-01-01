@@ -37,7 +37,7 @@ url: /zh-hant/python-java/general/recognize-text-from-image-complete-aspose-ocr-
 
 ---
 
-![recognize text from image using Aspose OCR](image.png)
+
 
 *Alt text: 使用 Aspose OCR 從圖像辨識文字*
 

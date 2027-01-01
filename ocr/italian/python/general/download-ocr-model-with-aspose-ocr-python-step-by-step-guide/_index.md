@@ -141,7 +141,7 @@ Ora hai scaricato con successo **download ocr model**, impostato la directory e 
 
 Below is a simple diagram that shows the flow from configuration to a ready‑to‑use model.  
 
-![diagramma del flusso download ocr model che mostra configurazione, download automatico e percorso locale](/images/download-ocr-model-flow.png)
+
 
 ---
 

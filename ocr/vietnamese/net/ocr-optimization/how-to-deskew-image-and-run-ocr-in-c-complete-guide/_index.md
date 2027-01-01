@@ -43,7 +43,7 @@ Tất cả đều hoạt động với gói NuGet Aspose.OCR .NET mới nhất
 
 ---
 
-![Ví dụ cách cân chỉnh ảnh](/images/deskew-example.png "cách cân chỉnh ảnh")
+
 
 *Hình ảnh trên hiển thị một tài liệu đã quét trước và sau khi cân chỉnh.*
 

@@ -215,7 +215,7 @@ Dit alles past in één enkel, zelfstandig script dat je in elk Python‑project
 
 Als je benieuwd bent naar **how to OCR image** bestanden in bulk, overweeg dan een lus over een map en voeg elk JSON‑resultaat toe aan een master‑bestand. Hetzelfde patroon werkt voor PDF’s — converteer eerst elke pagina naar een afbeelding.
 
-![Diagram van gestructureerde OCR-pijplijn – toont load image OCR, preprocessing, OCR-engine, AI post‑processing en output](/images/structured_ocr_pipeline.png "gestructureerde tekst ocr pipeline")
+
 
 *Afbeeldings‑alt‑tekst: illustratie van gestructureerde tekst OCR-pijplijn*  
 
@@ -229,5 +229,5 @@ Als je een probleem tegenkomt, laat dan een reactie achter of raadpleeg de offic
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Aspose OCR te gebruiken voor JSON‑resultaat bij beeldherkenning](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Hoe OCR‑afbeeldingstekst met taal te gebruiken met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Hoe Aspose OCR te gebruiken voor JSON‑resultaat bij beeldherkenning](/ocr/nl/net/text-recognition/get-result-as-json/)
+- [Hoe OCR‑afbeeldingstekst met taal te gebruiken met Aspose.OCR](/ocr/nl/java/ocr-operations/perform-ocr-language-selection/)

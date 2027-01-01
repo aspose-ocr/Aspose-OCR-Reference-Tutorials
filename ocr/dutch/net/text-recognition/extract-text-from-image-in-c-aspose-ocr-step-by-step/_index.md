@@ -237,4 +237,4 @@ Dat is het volledige recept om elke ondersteunde afbeelding—incl. DJVU—om te
 
 Voel je vrij om te experimenteren met verschillende afbeeldingsformaten, pre‑processing instellingen aan te passen, of deze code te combineren met andere Aspose‑bibliotheken. Als je tegen een probleem aanloopt, laat dan een reactie achter—veel plezier met coderen!
 
-![extract text from image example](/images/ocr-example.png)
+

@@ -40,7 +40,7 @@ Na konci tohoto tutoriálu budete mít skript, který spolehlivě **extrahuje te
 
 ---
 
-![Diagram ukazující zpracování PDF OCR engine a výstup strukturovaného textu.](images/ocr_flow.png "diagram extrahování textu z pdf")
+
 
 *Text obrázku: diagram extrahování textu z pdf ilustrující kroky zpracování OCR.*
 

@@ -187,7 +187,7 @@ Jeśli silnik OCR nie znajdzie żadnego tekstu, `ocrResult.getText()` zwróci pu
 
 Wszystkie te rozszerzenia opierają się na podstawowym wzorcu, który właśnie omówiliśmy: **load image for OCR**, skonfiguruj **how to set OCR**, zdefiniuj region, uruchom silnik i obsłuż wynik.
 
-![Screenshot showing ROI highlighted on a form – load image for OCR example](roi-screenshot.png "load image for OCR example")
+
 
 *Tekst alternatywny obrazu: load image for OCR – podświetlony region zainteresowania na przykładowym formularzu.*
 

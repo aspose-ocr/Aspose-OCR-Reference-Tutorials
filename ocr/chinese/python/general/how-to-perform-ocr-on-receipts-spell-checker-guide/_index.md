@@ -67,7 +67,7 @@ In this tutorial we’ll walk through the entire pipeline: loading the receipt i
 
 如果你已经满足上述条件，下面开始——不废话，直接给出可复制粘贴的可运行方案。
 
-![如何执行 OCR 示例图](ocr_flow.png)
+
 
 ## 如何对收据进行 OCR – 概览
 
@@ -236,5 +236,5 @@ Happy coding, and may your receipts always be readable!
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在项目中进一步扩展功能。每篇资源都提供完整可运行的代码示例以及逐步解释，帮助你掌握更多 API 特性并探索替代实现方式。
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/zh/net/ocr-optimization/preprocessing-filters-for-image/)

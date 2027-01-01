@@ -60,7 +60,7 @@ url: /zh/net/text-recognition/convert-tiff-to-text-in-c-complete-batch-ocr-guide
 
 就这些。无需外部服务、无需 API 密钥，纯 C# 加 Aspose 即可。
 
-![Screenshot of a TIFF file being processed and the resulting text file](/images/ocr-result.png "OCR result showing converted TIFF to text output")
+
 
 *(Alt text: Screenshot showing converted TIFF to text output on screen)*
 
@@ -187,6 +187,6 @@ Aspose.OCR 支持数十种语言。如果你的扫描件是多语言的，只需
 
 ## 相关教程
 
-- [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extract Text from Images Using OCR Operation on Folders](/ocr/zh/net/ocr-configuration/ocr-operation-with-folder/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/zh/net/ocr-optimization/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)

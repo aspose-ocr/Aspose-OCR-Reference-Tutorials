@@ -207,12 +207,12 @@ Prova det med dina egna foton, justera förtroendetaket, och se deskew‑vinkeln
 
 Om du stöter på problem, lämna en kommentar nedan eller kolla Asposes officiella Java‑dokumentation för de senaste API‑uppdateringarna. Lycka till med kodandet, och må dina skanningar alltid vara raka! 
 
-![Diagram illustrating automatic deskew of a tilted image before OCR extraction – auto deskew image process](auto-deskew-diagram.png "auto deskew image workflow")
+
 
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man beräknar snedvinkel i Java med Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
-- [Känn igen text i bild med Aspose OCR – Fullständig Java OCR‑handledning](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Extrahera text från bild i Java med Aspose.OCR Detektera områden‑läge](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Hur man beräknar snedvinkel i Java med Aspose.OCR](/ocr/sv/java/ocr-basics/calculate-skew-angle/)
+- [Känn igen text i bild med Aspose OCR – Fullständig Java OCR‑handledning](/ocr/sv/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Extrahera text från bild i Java med Aspose.OCR Detektera områden‑läge](/ocr/sv/java/ocr-operations/perform-ocr-detect-areas-mode/)

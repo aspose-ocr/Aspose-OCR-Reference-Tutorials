@@ -146,7 +146,7 @@ if __name__ == "__main__":
 
 Nếu bạn bỏ comment phần PDF, bạn sẽ còn có `article_searchable.pdf`, có thể mở bằng bất kỳ trình xem PDF nào và dùng hộp tìm **Ctrl + F** để nhanh chóng tìm từ khóa.
 
-![Ví dụ kết quả chạy OCR trên ảnh](example.png "Chạy OCR trên ảnh – kết quả hOCR và PDF")
+
 
 ## Cách Trích Xuất Văn Bản từ PNG Bằng OcrEngine
 

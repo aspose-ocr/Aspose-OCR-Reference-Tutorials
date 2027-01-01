@@ -38,7 +38,7 @@ Utilizzeremo la libreria Aspose.OCR perché fornisce la confidenza per simbolo s
 
 È tutto. Se hai questi componenti, sei pronto per partire.
 
-![Esempio di come eseguire OCR](ocr-example.png "Come eseguire OCR in C#")
+
 
 *Testo alternativo dell'immagine: illustrazione di come eseguire OCR che mostra un'app console C# che elabora un PNG.*
 

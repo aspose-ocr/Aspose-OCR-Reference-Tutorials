@@ -228,6 +228,6 @@ Ada pertanyaan tentang deployment, Docker, atau menangani banyak lisensi? Tingga
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-- [Tutorial Aspose OCR – Pengenalan Karakter Optik](/ocr/english/)
-- [Cara Mengatur Lisensi dan Memverifikasi Lisensi Aspose.OCR di Java](/ocr/english/java/ocr-basics/set-license/)
-- [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Tutorial Aspose OCR – Pengenalan Karakter Optik](/ocr/id/)
+- [Cara Mengatur Lisensi dan Memverifikasi Lisensi Aspose.OCR di Java](/ocr/id/java/ocr-basics/set-license/)
+- [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/id/java/ocr-operations/perform-ocr-language-selection/)

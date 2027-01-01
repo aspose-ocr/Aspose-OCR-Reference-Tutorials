@@ -216,4 +216,4 @@ Nous avons parcouru un **tutoriel Aspose OCR C#** complet qui montre exactement 
 
 Essayez-le sur vos propres PDF, ajustez la liste des pages, et voyez à quelle vitesse vous pouvez transformer des scans illisibles en texte consultable. Bon codage !
 
-![how to ocr pdf](/images/how-to-ocr-pdf.png "how to OCR PDF – Aspose OCR example")
+

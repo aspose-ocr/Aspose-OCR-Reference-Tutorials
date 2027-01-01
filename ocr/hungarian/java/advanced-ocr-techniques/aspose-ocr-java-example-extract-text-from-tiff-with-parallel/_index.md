@@ -231,6 +231,6 @@ Próbáld ki, állítsd be a paramétereket, és hagyd, hogy az OCR motor végez
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépés‑ről‑lépésre magyarázatokkal, hogy segítsenek az API további funkcióinak elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeidben.
 
-- [Képek szövegének kinyerése – OCR alapok Aspose.OCR for Java-val](/ocr/english/java/ocr-basics/)
-- [Hogyan ismerjünk fel TIFF‑et Aspose.OCR for Java-val](/ocr/english/java/ocr-operations/recognize-tiff/)
-- [Hogyan használjuk az OCR‑t – Haladó technikák Aspose.OCR for Java-val](/ocr/english/java/advanced-ocr-techniques/)
+- [Képek szövegének kinyerése – OCR alapok Aspose.OCR for Java-val](/ocr/hu/java/ocr-basics/)
+- [Hogyan ismerjünk fel TIFF‑et Aspose.OCR for Java-val](/ocr/hu/java/ocr-operations/recognize-tiff/)
+- [Hogyan használjuk az OCR‑t – Haladó technikák Aspose.OCR for Java-val](/ocr/hu/java/advanced-ocr-techniques/)

@@ -205,7 +205,7 @@ Nếu bạn cần kiểm tra những gì engine OCR thấy sau khi tiền xử l
         ImageIO.write(processed, "png", new File("processed.png"));
 ```
 
-![ví dụ tiền xử lý hình ảnh cho OCR](/images/ocr-preprocess-example.png "tiền xử lý hình ảnh cho OCR – trước và sau khi tăng độ tương phản")
+
 [ví dụ tiền xử lý hình ảnh cho OCR](/images/ocr-preprocess-example.png "tiền xử lý hình ảnh cho OCR – trước và sau khi tăng độ tương phản")
 
 *Hình ảnh trên minh họa cách tăng độ tương phản và giảm nhiễu biến một bản quét mờ thành một bức ảnh sạch, sẵn sàng cho OCR.*

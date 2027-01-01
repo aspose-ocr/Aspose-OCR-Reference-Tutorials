@@ -227,4 +227,4 @@ Console.WriteLine("All pages saved to OcrOutput.txt");
 - **ทำความสะอาดผลลัพธ์หลัง OCR** ด้วย regular expressions เพื่อทำให้วันที่, จำนวนเงิน, หรือรหัสต่าง ๆ มีรูปแบบเดียวกัน  
 - **รวมกับ Azure Cognitive Services** หากต้องการ OCR บนคลาวด์พร้อมฟีเจอร์เพิ่มเติม  
 
-หากคุณเจอปัญหาใด ๆ หรืออยากแชร์วิธีที่ขยายจากกระบวนการพื้นฐานนี้, อย่าลังเลที่จะคอมเมนต์. Happy coding!   (Image: ![OCR result screenshot showing extracted text](/images/ocr-result.png){.align-center alt="how to use OCR example output"} )
+หากคุณเจอปัญหาใด ๆ หรืออยากแชร์วิธีที่ขยายจากกระบวนการพื้นฐานนี้, อย่าลังเลที่จะคอมเมนต์. Happy coding!   (Image:  )

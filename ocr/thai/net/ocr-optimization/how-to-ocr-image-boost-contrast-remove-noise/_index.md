@@ -37,7 +37,7 @@ url: /th/net/ocr-optimization/how-to-ocr-image-boost-contrast-remove-noise/
 
 เท่านี้เอง ถ้าคุณมีทั้งหมดนี้ เราก็พร้อมจะกระโดดเข้าสู่โค้ดได้เลย
 
-![วิธีทำ OCR รูปภาพ ตัวอย่าง](/images/ocr-demo.png){alt="วิธีทำ OCR รูปภาพ ตัวอย่าง"}
+
 
 ## ขั้นตอนที่ 1: เริ่มต้น OCR Engine – วิธีทำ OCR รูปภาพอย่างถูกต้อง  
 

@@ -110,7 +110,7 @@ Miután a motor készen áll, szükségünk van egy képre, amelyet betáplálha
 ```
 
 > **Képes példa**  
-> ![Sample PNG containing Cyrillic text used to recognize text from image](cyrillic_sample.png)
+> 
 
 Az `OcrImage.FromFile` metódus támogatja a PNG, JPEG, BMP és néhány egyéb formátumot. Ha valaha `Stream`-mel kell dolgoznod (pl. egy web API-ból), van egy túlterhelés, amely `Stream` objektumokat is elfogad.
 
@@ -237,6 +237,6 @@ Ha ez az útmutató segített megoldani a problémádat, adj neki egy ⭐‑t, o
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [szöveg felismerése képről több nyelven az Aspose OCR-rel](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Szöveg kinyerése képről – OCR optimalizálás Aspose.OCR-rel .NET‑hez](/ocr/english/net/ocr-optimization/)
+- [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [szöveg felismerése képről több nyelven az Aspose OCR-rel](/ocr/hu/net/ocr-settings/working-with-different-languages/)
+- [Szöveg kinyerése képről – OCR optimalizálás Aspose.OCR-rel .NET‑hez](/ocr/hu/net/ocr-optimization/)

@@ -293,6 +293,6 @@ I den här handledningen lärde du dig hur man **förbättrar OCR‑noggrannhet*
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Förbättra OCR‑noggrannhet med Aspose OCR & AI‑post‑processor](/ocr/english/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/)
-- [hur man förbättrar OCR med Aspose OCR & AI – Steg‑för‑steg‑guide](/ocr/english/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide/)
-- [Öka OCR‑noggrannhet med Aspose OCR – Komplett Python‑guide](/ocr/english/python-java/general/improve-ocr-accuracy-with-aspose-ocr-complete-python-guide/)
+- [Förbättra OCR‑noggrannhet med Aspose OCR & AI‑post‑processor](/ocr/sv/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/)
+- [hur man förbättrar OCR med Aspose OCR & AI – Steg‑för‑steg‑guide](/ocr/sv/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide/)
+- [Öka OCR‑noggrannhet med Aspose OCR – Komplett Python‑guide](/ocr/sv/python-java/general/improve-ocr-accuracy-with-aspose-ocr-complete-python-guide/)

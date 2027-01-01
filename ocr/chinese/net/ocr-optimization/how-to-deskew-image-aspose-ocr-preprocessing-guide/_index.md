@@ -209,4 +209,4 @@ class PreprocessDemo
 
 有疑问或遇到奇怪的边缘案例？留下评论，让我们一起排查。祝编码愉快！  
 
-![how to deskew image example](deskew-example.png "how to deskew image example")
+

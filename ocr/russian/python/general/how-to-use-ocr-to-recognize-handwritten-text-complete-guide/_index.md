@@ -134,7 +134,7 @@ else:
 
 Ниже размещено заполнитель‑изображение, иллюстрирующее рабочий процесс — от сфотографированной заметки до чистого текста. alt‑текст содержит основной ключевой запрос, делая изображение SEO‑дружественным.
 
-![how to use OCR on a handwritten note image](/images/handwritten_ocr_flow.png "how to use OCR on a handwritten note image")
+
 
 ## Полный, готовый к запуску скрипт
 

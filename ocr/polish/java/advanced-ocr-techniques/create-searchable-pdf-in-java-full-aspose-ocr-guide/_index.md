@@ -261,6 +261,6 @@ Co dalej? Spróbuj eksperymentować z osadzaniem własnych czcionek, dodawaniem 
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i zbadać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Rozpoznawanie tekstu PDF – operacje OCR z Aspose.OCR dla Java](/ocr/english/java/ocr-operations/)
-- [Rozpoznawanie dokumentów PDF w Aspose.OCR dla Java](/ocr/english/java/ocr-operations/recognize-pdf/)
+- [Rozpoznawanie tekstu PDF – operacje OCR z Aspose.OCR dla Java](/ocr/pl/java/ocr-operations/)
+- [Rozpoznawanie dokumentów PDF w Aspose.OCR dla Java](/ocr/pl/java/ocr-operations/recognize-pdf/)
 - [Rozpoznawanie OCR dokumentów PDF w Aspose.OCR dla Java](/ocr/spanish/java/ocr-operations/recognize-pdf/)

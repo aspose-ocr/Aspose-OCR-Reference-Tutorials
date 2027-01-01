@@ -255,4 +255,4 @@ python python_ocr_tutorial.py
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 확장하고, 추가 API 기능을 마스터하며, 프로젝트에 적용할 수 있는 다양한 구현 방식을 제공합니다.
 
-- [Python OCR Tutorial: Extract Table Text from Images](/ocr/english/python-java/general/python-ocr-tutorial-extract-table-text-from-images/)
+- [Python OCR Tutorial: Extract Table Text from Images](/ocr/ko/python-java/general/python-ocr-tutorial-extract-table-text-from-images/)

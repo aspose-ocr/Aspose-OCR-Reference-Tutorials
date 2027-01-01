@@ -205,6 +205,6 @@ Ha elfelejtesz fájlt küldeni, a következőt kapod:
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan végezzünk képszöveg‑kivonást folyamatról Aspose OCR használatával](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Szöveg kinyerése képről – OCR optimalizálás Aspose.OCR-rel .NET‑hez](/ocr/english/net/ocr-optimization/)
-- [Képszöveg kinyerése C#‑ban nyelvválasztással Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Hogyan végezzünk képszöveg‑kivonást folyamatról Aspose OCR használatával](/ocr/hu/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Szöveg kinyerése képről – OCR optimalizálás Aspose.OCR-rel .NET‑hez](/ocr/hu/net/ocr-optimization/)
+- [Képszöveg kinyerése C#‑ban nyelvválasztással Aspose.OCR használatával](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)

@@ -190,7 +190,7 @@ foreach (var path in images)
 
 Todas essas extensões ainda seguem o mesmo padrão central: carregar uma licença, criar um motor, fornecer uma imagem e ler o texto.
 
-![Screenshot of console showing recognized text from image](/images/ocr-result.png "recognize text from image result screenshot")
+
 
 ## Conclusão  
 

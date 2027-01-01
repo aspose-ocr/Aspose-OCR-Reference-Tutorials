@@ -155,7 +155,7 @@ Se vedi i codici esatti che hai aggiunto al dizionario, hai padroneggiato con su
 
 ## Riferimento visivo
 
-![come impostare la lingua in Aspose OCR esempio](image.png "Screenshot che mostra come impostare la lingua in Aspose OCR Python")
+
 
 *Testo alternativo:* **come impostare la lingua** screenshot che illustra l'assegnazione della proprietà language in un IDE Python.
 

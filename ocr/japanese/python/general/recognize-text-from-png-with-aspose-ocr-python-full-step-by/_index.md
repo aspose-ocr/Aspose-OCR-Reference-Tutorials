@@ -271,6 +271,6 @@ You now have a robust, end‑to‑end method to **recognize text from png** usin
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose OCR を使用した画像からテキスト抽出 – ステップバイステップガイド](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Aspose.OCR で言語指定して画像テキストを OCR する方法](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Aspose.OCR for Java を使用して URL から画像テキストを抽出する方法](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Aspose OCR を使用した画像からテキスト抽出 – ステップバイステップガイド](/ocr/ja/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Aspose.OCR で言語指定して画像テキストを OCR する方法](/ocr/ja/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose.OCR for Java を使用して URL から画像テキストを抽出する方法](/ocr/ja/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

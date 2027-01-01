@@ -226,6 +226,6 @@ Har du frågor eller ett coolt användningsfall? lämna en kommentar nedanför, 
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [igenkänna text bild med Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Hur man beräknar snedvinkel i Java med Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
-- [Extrahera text från bild i Java med Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [igenkänna text bild med Aspose OCR – Full Java OCR Tutorial](/ocr/sv/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Hur man beräknar snedvinkel i Java med Aspose.OCR](/ocr/sv/java/ocr-basics/calculate-skew-angle/)
+- [Extrahera text från bild i Java med Aspose.OCR Detect Areas Mode](/ocr/sv/java/ocr-operations/perform-ocr-detect-areas-mode/)

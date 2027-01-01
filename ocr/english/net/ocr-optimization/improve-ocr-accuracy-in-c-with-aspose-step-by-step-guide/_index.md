@@ -139,7 +139,7 @@ If the result contains stray symbols, double‑check that you’ve enabled the c
 
 If you prefer a quick diagram of the flow, see the image below.
 
-![Improve OCR accuracy flow diagram](/images/ocr-accuracy-flow.png "Diagram showing steps to improve OCR accuracy")
+
 
 ## Advanced Tips to Further **Improve OCR Accuracy**
 

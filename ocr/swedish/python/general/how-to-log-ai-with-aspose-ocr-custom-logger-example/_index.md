@@ -211,4 +211,4 @@ Lycklig kodning, och må dina loggar alltid vara lika tydliga som dina OCR‑res
 
 ---
 
-![how to log ai screenshot](image.png "how to log ai example")
+

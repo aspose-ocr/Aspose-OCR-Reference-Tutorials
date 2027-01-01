@@ -58,7 +58,7 @@ url: /th/java/advanced-ocr-techniques/extract-text-from-encrypted-pdf-in-java-co
 
 หากคุณมีสิ่งเหล่านี้แล้ว ดีมาก—มาเริ่มกันเลย
 
-![extract text from encrypted pdf Java example](image.png)  
+  
 *Alt text: ตัวอย่างการดึงข้อความจาก PDF ที่เข้ารหัสใน Java แสดงโค้ดและผลลัพธ์*
 
 ## ขั้นตอนที่ 1: ใบอนุญาต Aspose OCR ของคุณ  
@@ -223,6 +223,6 @@ Net Profit: $1,111,111
 
 ## คุณควรเรียนรู้อะไรต่อไป?
 
-- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/th/java/ocr-operations/)
+- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/th/java/ocr-basics/)
+- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/th/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

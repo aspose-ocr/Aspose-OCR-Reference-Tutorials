@@ -75,7 +75,7 @@ En este tutorial recorreremos los pasos exactos para **convertir imagen a PDF**,
 
 ---
 
-![Ejemplo de PDF buscable que muestra una imagen de factura convertida en un PDF con capa de texto oculta](/images/create-searchable-pdf.png)
+
 
 ## Paso 1: Inicializar el motor OCR – **how to ocr image**
 
@@ -231,6 +231,6 @@ Ahora puedes automatizar el procesamiento de facturas, archivar contratos o crea
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Convertir imágenes a PDF C# – Guardar resultado OCR multipágina](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [Cómo hacer OCR a imagen – Realizar OCR en imagen en reconocimiento de imágenes OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/es/net/text-recognition/recognize-pdf/)
+- [Convertir imágenes a PDF C# – Guardar resultado OCR multipágina](/ocr/es/net/ocr-optimization/save-multipage-result-as-document/)
+- [Cómo hacer OCR a imagen – Realizar OCR en imagen en reconocimiento de imágenes OCR](/ocr/es/net/image-and-drawing-recognition/perform-ocr-on-image/)

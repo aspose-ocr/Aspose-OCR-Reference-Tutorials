@@ -172,7 +172,7 @@ if __name__ == "__main__":
 
 執行此腳本會在主控台列印擷取的字元，並寫入 `result.txt`。這就是你可以直接套用於任何專案的 **python ocr tutorial**。
 
-![Python OCR 教學結果顯示擷取文字](/images/python-ocr-result.png "Python OCR 教學截圖")
+
 
 *上圖示範腳本處理範例 PNG 後，於主控台顯示的輸出畫面。*
 

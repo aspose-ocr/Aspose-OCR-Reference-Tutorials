@@ -85,7 +85,7 @@ Nejsou potřeba žádné externí knihovny – stačí čistý Java 8+ a troch
 
 Pokud máte vše zaškrtnuté, můžete začít.
 
-![Use all CPU cores diagram](cpu-cores.png){alt="Použít všechna CPU jádra v Javě"}
+
 
 ## Krok 1: Přístup ke konfiguraci engine
 
@@ -253,6 +253,6 @@ Vyzkoušejte ukázku, upravte čísla a sledujte, jak se vaše aplikace posune o
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, která vám pomohou zvládnout další API funkce a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak používat OCR – Pokročilé techniky s Aspose.OCR pro Java](/ocr/english/java/advanced-ocr-techniques/)
-- [Jak nastavit počet vláken pro zlepšení přesnosti OCR v .NET](/ocr/english/net/ocr-settings/set-threads-count/)
-- [Rozpoznat text z obrázku pomocí Aspose OCR – Kompletní Java OCR tutoriál](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Jak používat OCR – Pokročilé techniky s Aspose.OCR pro Java](/ocr/cs/java/advanced-ocr-techniques/)
+- [Jak nastavit počet vláken pro zlepšení přesnosti OCR v .NET](/ocr/cs/net/ocr-settings/set-threads-count/)
+- [Rozpoznat text z obrázku pomocí Aspose OCR – Kompletní Java OCR tutoriál](/ocr/cs/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

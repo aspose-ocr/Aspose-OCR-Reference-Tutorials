@@ -255,4 +255,4 @@ model_cfg = AsposeAIModelConfig(
 
 祝编码愉快，愿你的 OCR 结果始终清晰如水！
 
-![在发票图像上运行 OCR 的示例](ocr_invoice_example.png "在发票上运行 OCR")
+

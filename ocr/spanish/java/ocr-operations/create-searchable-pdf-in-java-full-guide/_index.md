@@ -230,7 +230,7 @@ Ahora que sabes **cómo comprimir imágenes pdf** y **convertir png a pdf con OC
 
 Todo esto está a solo una llamada de método, gracias a la API fluida de Aspose.
 
-![ejemplo de crear pdf buscable](image.png "ejemplo de crear pdf buscable")
+
 
 *La ilustración muestra un PNG convirtiéndose en un PDF buscable y comprimido con una sola línea de código Java.*
 
@@ -248,6 +248,6 @@ Pruébalo, ajusta la configuración de compresión y deja que la biblioteca haga
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-- [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/es/java/ocr-operations/)
+- [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/es/java/ocr-operations/recognize-pdf/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/es/net/text-recognition/recognize-pdf/)

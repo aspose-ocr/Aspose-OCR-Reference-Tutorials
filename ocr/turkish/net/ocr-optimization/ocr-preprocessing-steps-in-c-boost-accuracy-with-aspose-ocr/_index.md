@@ -227,6 +227,6 @@ Denemekten çekinmeyin: çok dilli bir belge için `Language.Spanish`'i değişt
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Dil seçimiyle C#'ta görüntü metni çıkarma Aspose.OCR kullanarak](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [.NET'te OCR Doğruluğunu Artırmak için İş Parçacığı Sayısını Ayarlama](/ocr/english/net/ocr-settings/set-threads-count/)
-- [OCR Görüntü Ön İşleme için Eğiklik Açısını Hesaplama](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
+- [Dil seçimiyle C#'ta görüntü metni çıkarma Aspose.OCR kullanarak](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [.NET'te OCR Doğruluğunu Artırmak için İş Parçacığı Sayısını Ayarlama](/ocr/tr/net/ocr-settings/set-threads-count/)
+- [OCR Görüntü Ön İşleme için Eğiklik Açısını Hesaplama](/ocr/tr/net/skew-angle-calculation/calculate-skew-angle/)

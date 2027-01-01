@@ -39,7 +39,7 @@ url: /zh-hant/python/general/perform-ocr-on-image-with-python-complete-guide/
 
 不需要額外的系統層級相依性；Aspose OCR 引擎已捆綁所有必要的元件。
 
-![對圖像執行 OCR 範例](image.png "使用 Aspose OCR 與 LLM 後處理器執行 OCR 的範例")
+
 
 *圖片說明文字：“對圖像執行 OCR – Aspose OCR 在 AI 清理前後的輸出”*
 

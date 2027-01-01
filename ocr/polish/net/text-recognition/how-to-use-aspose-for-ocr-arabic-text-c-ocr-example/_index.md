@@ -207,7 +207,7 @@ Aspose OCR może działać na bitmapie wyodrębnionej z PDF. Najpierw skonwertuj
 
 ## Pomoc wizualna
 
-![przykład użycia aspose OCR](/images/aspose-ocr-arabic.png "przykład użycia aspose OCR – zrzut ekranu kodu C#")
+
 
 Zrzut ekranu powyżej pokazuje wyjście konsoli po uruchomieniu pełnego przykładu.
 

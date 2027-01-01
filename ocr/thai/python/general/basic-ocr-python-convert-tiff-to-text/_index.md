@@ -82,7 +82,7 @@ Date: 2024-07-15
 
 สังเกต *ศูนย์* ก่อนตัวอักษรหรือไม่? นั่นคือ artefact ของ OCR ที่เราจะทำความสะอาดในภายหลัง
 
-![ขั้นตอนการทำ basic ocr python](/images/ocr-workflow.png "basic ocr python workflow diagram")
+
 
 ---
 

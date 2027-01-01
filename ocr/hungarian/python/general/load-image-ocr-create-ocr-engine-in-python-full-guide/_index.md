@@ -224,7 +224,7 @@ Ha a kép hiányzik, a szkript elegánsan jelzi a problémát ahelyett, hogy ös
 
 ## Vizuális áttekintés
 
-![Kép OCR diagram, amely bemutatja a motor létrehozását, a hibakezelést és a szöveg kinyerését](load_image_ocr_diagram.png "Kép OCR munkafolyamat")
+
 
 *Alt szöveg: Kép OCR diagram, amely ábrázolja a motor létrehozását, a kép betöltését, a hibakezelést és a szöveg kinyerését.*
 

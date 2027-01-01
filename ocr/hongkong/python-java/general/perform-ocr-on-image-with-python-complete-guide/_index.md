@@ -207,11 +207,11 @@ if __name__ == "__main__":
 
 試著執行腳本、微調門檻，讓你的文件在數分鐘內變得可搜尋。若有任何問題或遇到棘手的表格，歡迎在下方留言，我們一起排除故障。祝程式寫得開心！
 
-![Perform OCR on image example](example.png "對影像執行 OCR 範例")
+
 
 ## 接下來該學什麼？
 
 以下教學與本指南所示技巧密切相關，提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [如何使用 AspOCR：.NET 影像前處理 OCR 濾鏡](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [使用 Aspose.OCR 以語言選擇從 C# 影像提取文字](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [如何使用 AspOCR：.NET 影像前處理 OCR 濾鏡](/ocr/zh-hant/net/ocr-optimization/preprocessing-filters-for-image/)
+- [使用 Aspose.OCR 以語言選擇從 C# 影像提取文字](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)

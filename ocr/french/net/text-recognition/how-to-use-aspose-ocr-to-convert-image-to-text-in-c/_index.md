@@ -233,4 +233,4 @@ Prêt pour le prochain défi ? Essayez d'enchaîner la sortie OCR à un index 
 
 Bon codage, et que vos images soient toujours d'une clarté cristalline ! 
 
-![Exemple d'utilisation d'Aspose OCR](/images/aspose-ocr-demo.png "capture d'écran de how to use aspose OCR montrant la sortie console")
+

@@ -67,7 +67,7 @@ url: /el/net/text-recognition/how-to-use-aspose-ocr-in-c-full-guide/
 
 Αυτό είναι όλο. Αν έχετε αυτά τα στοιχεία, μπορούμε να ξεκινήσουμε τον κώδικα αμέσως.
 
-![πώς να χρησιμοποιήσετε το aspose OCR παράδειγμα](ocr-example.png "Εικονογράφηση του πώς να χρησιμοποιήσετε το aspose OCR για την επεξεργασία αρχείων PNG")
+
 
 ## Βήμα 1: Δημιουργία του Project και Εγκατάσταση του Aspose.OCR
 
@@ -281,6 +281,6 @@ catch (Exception ex)
 
 ## Σχετικά Tutorials
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/el/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extract Text from Images Using OCR Operation on Folders](/ocr/el/net/ocr-configuration/ocr-operation-with-folder/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/el/net/ocr-optimization/)

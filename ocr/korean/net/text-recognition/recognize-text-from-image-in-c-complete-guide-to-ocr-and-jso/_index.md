@@ -284,4 +284,4 @@ namespace ReceiptOcrDemo
 
 OCR, Aspose, JSON 처리에 대해 더 궁금한 점이 있나요? 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요! 
 
-![Receipt image example for recognize text from image](receipt.jpg "Receipt image example")
+

@@ -205,7 +205,7 @@ Lưu tệp, chạy `dotnet run`, và xem console xuất ra câu tiếng Nga đư
 
 ## Tóm tắt bằng Hình ảnh
 
-![cách sử dụng OCR trong C# console output hiển thị văn bản tiếng Nga đã trích xuất](ocr_console_output.png "cách sử dụng OCR trong C# – mẫu kết quả")
+
 
 *Hình trên minh họa cửa sổ console sau khi chương trình kết thúc, xác nhận rằng chúng ta đã **đọc văn bản từ PNG** và **chuyển đổi hình ảnh thành văn bản** thành công.*
 

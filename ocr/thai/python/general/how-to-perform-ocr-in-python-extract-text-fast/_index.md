@@ -165,7 +165,7 @@ except ocr.OcrError as e:
 
 ด้านล่างเป็นภาพหน้าจอของใบแจ้งหนี้ตัวอย่างที่เราใช้ในสาธิต สังเกตการเอียงเล็กน้อย—สิ่งที่ `auto_skew` แก้ไข
 
-![how to perform OCR on an invoice](/images/ocr-example.png)
+
 
 *Alt text:* วิธีทำ OCR บนภาพใบแจ้งหนี้ที่แสดงการแก้ไขการเอียงอัตโนมัติ.
 

@@ -206,7 +206,7 @@ Give it a spin with different languages, try batch processing, or hook it into a
 
 ---
 
-![extract text from image java example](/images/ocr-sample.png "extract text from image java")  
+  
 [extract text from image java example](/images/ocr-sample.png "extract text from image java")
 
 *Happy coding! If you ran into any hiccups, feel free to drop a comment below.*

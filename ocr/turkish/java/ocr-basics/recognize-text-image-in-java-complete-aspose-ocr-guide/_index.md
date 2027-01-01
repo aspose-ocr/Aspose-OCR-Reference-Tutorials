@@ -281,6 +281,6 @@ Derleyin ve çalıştırın –
 
 Aşağıdaki tutoriallar, bu rehberde gösterilen tekniklere dayalı olarak ilgili konuları kapsar. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri sunar ve ek API özelliklerini ustalaşmanıza ve projelerinizde alternatif uygulama yaklaşımları keşfetmenize yardımcı olur.
 
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [image to text java: Convert Image to Text with Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/tr/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/tr/java/ocr-operations/perform-ocr-language-selection/)
+- [image to text java: Convert Image to Text with Aspose.OCR](/ocr/tr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

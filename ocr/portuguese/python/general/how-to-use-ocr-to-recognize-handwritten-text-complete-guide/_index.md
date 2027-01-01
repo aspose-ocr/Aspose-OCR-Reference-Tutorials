@@ -133,7 +133,7 @@ else:
 
 Abaixo está uma imagem de espaço reservado que ilustra o fluxo de trabalho — de uma nota fotografada ao texto limpo. O texto alternativo contém a palavra‑chave principal, tornando a imagem amigável ao SEO.
 
-![como usar OCR em uma imagem de nota manuscrita](/images/handwritten_ocr_flow.png "como usar OCR em uma imagem de nota manuscrita")
+
 
 ## Script Completo e Executável
 

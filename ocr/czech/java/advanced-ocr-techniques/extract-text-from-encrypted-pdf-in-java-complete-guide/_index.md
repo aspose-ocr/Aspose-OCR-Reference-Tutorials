@@ -59,7 +59,7 @@ V tomto tutoriálu uvidíte přesně, jak **převést PDF na text v Javě**, pom
 
 Pokud už máte všechny tyto součásti, skvělé – pojďme na to.
 
-![příklad extrahování textu ze šifrovaného PDF v Javě](image.png)  
+  
 *Alt text: příklad extrahování textu ze šifrovaného PDF v Javě zobrazující úryvek kódu a výstup*
 
 ## Krok 1: Aplikujte svou licenci Aspose OCR  
@@ -224,6 +224,6 @@ Pokud vás zajímají další způsoby, jak **převést PDF na text v Javě**, p
 
 ## Co byste se měli naučit dál?
 
-- [Rozpoznat text PDF – OCR operace s Aspose.OCR pro Java](/ocr/english/java/ocr-operations/)
-- [Extrahovat textové obrázky – Základy OCR s Aspose.OCR pro Java](/ocr/english/java/ocr-basics/)
-- [Jak extrahovat text z obrázku z URL pomocí Aspose.OCR pro Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Rozpoznat text PDF – OCR operace s Aspose.OCR pro Java](/ocr/cs/java/ocr-operations/)
+- [Extrahovat textové obrázky – Základy OCR s Aspose.OCR pro Java](/ocr/cs/java/ocr-basics/)
+- [Jak extrahovat text z obrázku z URL pomocí Aspose.OCR pro Java](/ocr/cs/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

@@ -286,4 +286,4 @@ Langkah selanjutnya? Cobalah mengirim JSON ke front‑end yang menggambar kotak 
 
 Ada pertanyaan lebih lanjut tentang OCR, Aspose, atau penanganan JSON? Tinggalkan komentar di bawah, dan selamat coding! 
 
-![Contoh gambar struk untuk mengenali teks dari gambar](receipt.jpg "Contoh gambar struk")
+

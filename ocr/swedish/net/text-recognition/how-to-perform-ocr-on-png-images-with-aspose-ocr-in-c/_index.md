@@ -306,6 +306,6 @@ I den här handledningen har du lärt dig **hur man utför OCR** på PNG‑filer
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man laddar ner Aspose.OCR‑modell och extraherar text från PNG i C#](/ocr/english/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)
-- [Hur man utför OCR i C# – känna igen kyrillisk text med Aspose](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
-- [Hur man batch‑OCR i C# – snabbt sätt att extrahera text från PNG‑filer](/ocr/english/net/ocr-optimization/how-to-batch-ocr-in-c-fast-way-to-extract-text-png-files/)
+- [Hur man laddar ner Aspose.OCR‑modell och extraherar text från PNG i C#](/ocr/sv/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)
+- [Hur man utför OCR i C# – känna igen kyrillisk text med Aspose](/ocr/sv/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
+- [Hur man batch‑OCR i C# – snabbt sätt att extrahera text från PNG‑filer](/ocr/sv/net/ocr-optimization/how-to-batch-ocr-in-c-fast-way-to-extract-text-png-files/)

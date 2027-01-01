@@ -225,4 +225,4 @@ Siap untuk tantangan berikutnya? Coba tambahkan langkah **deteksi bahasa**, atau
 
 Selamat coding, semoga gambar Anda selalu lurus sempurna! 
 
-![Ilustrasi dokumen yang telah diperbaiki setelah deskewing](deskewed_example.png "cara mengoreksi kemiringan gambar")
+

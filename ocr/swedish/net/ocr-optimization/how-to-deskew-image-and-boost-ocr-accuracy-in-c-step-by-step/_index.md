@@ -37,7 +37,7 @@ Om du någonsin har pekat en telefonkamera mot ett kvitto, en skylt eller ett in
 
 Inga avancerade tredjepartsverktyg krävs—bara Aspose.OCR‑biblioteket och lite C#‑kunskap.
 
-![Exempel på hur man räta upp bild](/images/deskew-demo.png "Hur man räta upp bild – original vs korrigerad")
+
 
 ---
 

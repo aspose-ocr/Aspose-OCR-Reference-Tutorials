@@ -208,4 +208,4 @@ Ahora puedes reconocer texto chino con confianza en cualquier PNG o JPEG que le 
 
 ¿Tienes preguntas sobre ajustar la configuración del OCR o manejar otros alfabetos? ¡Deja un comentario y feliz codificación! 
 
-![Ejemplo de ejecutar OCR en imagen](image.png "Ejemplo de ejecutar OCR en imagen")
+

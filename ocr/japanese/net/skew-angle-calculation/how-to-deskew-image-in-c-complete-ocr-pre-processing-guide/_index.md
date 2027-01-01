@@ -237,7 +237,7 @@ and the OCR engine has correctly read them.
 
 ## Image Example (Visual Aid)
 
-![画像の傾きを補正する例](/images/deskew-example.png)
+
 
 *この画像は 12° 回転し、ノイズが入ったスキャンを **deskew** と **clean** したビフォー/アフターを示しています。*
 

@@ -294,6 +294,6 @@ python pretty_json_demo.py
 
 以下教學與本指南的技巧密切相關，能幫助你進一步掌握 API 功能並探索其他實作方式：
 
-- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
+- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/zh-hant/net/text-recognition/get-result-as-json/)
 - [Cómo usar Aspose OCR para obtener resultados JSON en reconocimiento de imágenes](/ocr/spanish/net/text-recognition/get-result-as-json/)
 - [Wie man Aspose OCR für JSON‑Ergebnisse bei der Bilderkennung verwendet](/ocr/german/net/text-recognition/get-result-as-json/)

@@ -178,4 +178,4 @@ Provalo con le tue scansioni rumorose—regola i parametri dei filtri, magari ag
 
 Buon coding, e che il tuo OCR sia sempre cristallino!
 
-![preprocess image OCR example](/images/ocr-preprocess-example.png "Illustration of preprocessing steps for OCR")
+

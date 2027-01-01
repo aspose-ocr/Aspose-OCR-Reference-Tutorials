@@ -241,7 +241,7 @@ You should see the corrected multilingual text printed to the console.
 
 ---
 
-![Improve OCR accuracy example](/images/ocr-example.png){alt="Improve OCR accuracy screenshot showing corrected multilingual text"}
+
 
 ---
 

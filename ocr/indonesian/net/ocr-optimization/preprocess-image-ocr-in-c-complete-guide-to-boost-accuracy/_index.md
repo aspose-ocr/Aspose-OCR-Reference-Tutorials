@@ -177,4 +177,4 @@ Cobalah dengan pemindaian berisik Anda—sesuaikan parameter filter, mungkin tam
 
 Selamat coding, semoga OCR Anda selalu jernih!
 
-![preprocess image OCR example](/images/ocr-preprocess-example.png "Illustration of preprocessing steps for OCR")
+

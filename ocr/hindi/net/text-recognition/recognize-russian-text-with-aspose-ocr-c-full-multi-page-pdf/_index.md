@@ -193,7 +193,7 @@ ocrEngine.Settings.Language = lang;
 
 ## Image Illustration
 
-![रूसी टेक्स्ट पहचानने का उदाहरण](/images/recognize-russian-text.png "रूसी टेक्स्ट के OCR आउटपुट का स्क्रीनशॉट")
+
 
 *ऊपर की छवि दिखाती है कि **रूसी टेक्स्ट पहचानने** के दौरान मिश्रित‑भाषा PDF में कंसोल आउटपुट कैसा दिखता है।*
 

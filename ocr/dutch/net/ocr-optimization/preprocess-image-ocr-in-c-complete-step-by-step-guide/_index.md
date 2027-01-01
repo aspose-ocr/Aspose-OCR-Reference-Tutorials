@@ -242,4 +242,4 @@ Probeer het met een paar verschillende foto’s, speel met de filterradius, en z
 
 Veel programmeerplezier, en moge je OCR altijd schoon lezen! 
 
-![voorbeeld van preprocess image OCR](/images/preprocess-image-ocr.png "preprocess image OCR – voor en na verwerking")
+

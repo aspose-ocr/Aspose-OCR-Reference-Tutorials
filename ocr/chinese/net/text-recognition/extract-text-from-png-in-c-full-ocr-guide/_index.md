@@ -240,4 +240,4 @@ receipt-202.png: Thank you for your purchase!   Order #12345   Amount: $89.99...
 
 对边缘情况、性能调优或授权有疑问？欢迎留言或在 Aspose 社区提问——祝编码愉快！
 
-![提取 PNG 文本示例](extract-text-png.png "使用 Aspose OCR 提取 PNG 文本")
+

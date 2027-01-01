@@ -203,7 +203,7 @@ Nếu hình ảnh rõ nét và phông chữ phù hợp với mô hình OCR, bạ
 | Hướng sai | Hình ảnh bị quay 90° | Đặt `ocr_engine.auto_rotate = True` |
 | Hiệu năng chậm | Hình ảnh lớn ( >5 MP ) | Thay đổi kích thước với `aocr.Image.resize(width=1024)` trước khi nhận dạng |
 
-![ví dụ thực hiện OCR trên hình ảnh](ocr_example.png "ví dụ thực hiện OCR trên hình ảnh")
+
 
 *Alt text: “ví dụ thực hiện OCR trên hình ảnh hiển thị mã Python trích xuất văn bản Cyrillic từ ảnh quét hộ chiếu.”*
 
@@ -228,6 +228,6 @@ Chúc lập trình vui vẻ, và hy vọng hình ảnh của bạn luôn dễ đ
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/vi/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Convert Image to Text – Perform OCR on Image from URL](/ocr/vi/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/vi/net/ocr-configuration/ocr-operation-with-language-selection/)

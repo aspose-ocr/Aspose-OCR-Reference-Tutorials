@@ -266,6 +266,6 @@ Viel Spaß beim Coden und möge Ihre OCR‑Pipeline stets scharf bleiben!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man OCR‑Ergebnisse mit Aspose.OCR für .NET erhält](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Bildtext in C# mit Sprachauswahl extrahieren mithilfe von Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Wie man OCR‑Bilder stapelweise mit einer Liste in Aspose.OCR für .NET verarbeitet](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
+- [Wie man OCR‑Ergebnisse mit Aspose.OCR für .NET erhält](/ocr/de/net/text-recognition/get-recognition-result/)
+- [Bildtext in C# mit Sprachauswahl extrahieren mithilfe von Aspose.OCR](/ocr/de/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Wie man OCR‑Bilder stapelweise mit einer Liste in Aspose.OCR für .NET verarbeitet](/ocr/de/net/ocr-configuration/ocr-operation-with-list/)

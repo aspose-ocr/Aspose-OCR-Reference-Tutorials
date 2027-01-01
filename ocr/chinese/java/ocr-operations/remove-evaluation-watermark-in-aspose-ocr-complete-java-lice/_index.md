@@ -161,7 +161,7 @@ try {
 
 ## 图片示例
 
-![Diagram showing how the Java app contacts the licensing server to fetch the .lic file and then runs OCR without a watermark – remove evaluation watermark flow](/images/remove-evaluation-watermark-diagram.png)
+
 
 *Alt text:* *删除评估水印示意图，展示 Aspose OCR Java 通过服务器获取许可证后进行无水印 OCR 的流程。*
 

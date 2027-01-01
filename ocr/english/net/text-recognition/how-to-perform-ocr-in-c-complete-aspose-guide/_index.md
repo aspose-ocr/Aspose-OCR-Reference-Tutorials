@@ -35,7 +35,7 @@ In this tutorial we’ll walk through a self‑contained example that shows you 
 
 If those sound familiar, great – let’s dive in.
 
-![how to perform OCR example](image.png){alt="how to perform OCR"}
+
 
 ## How to Perform OCR with Aspose.OCR in C#
 

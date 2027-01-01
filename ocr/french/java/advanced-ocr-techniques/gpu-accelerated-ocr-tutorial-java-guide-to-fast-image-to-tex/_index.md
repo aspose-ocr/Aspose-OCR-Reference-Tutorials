@@ -71,7 +71,7 @@ Dans ce guide, nous irons droit au but : vous apprendrez comment **recognize tex
 
 **Prerequisites** – un JDK récent (8+), Maven ou Gradle pour la gestion des dépendances, et une machine compatible GPU avec les pilotes appropriés installés. Aucune autre bibliothèque n'est requise ; Aspose.OCR regroupe tout ce dont vous avez besoin.
 
-![Diagramme du flux de travail du tutoriel OCR accéléré par GPU](image.png "flux de travail du tutoriel OCR accéléré par GPU")
+
 
 ---
 
@@ -235,6 +235,6 @@ Si vous rencontrez un problème, laissez un commentaire ci‑dessous ou consulte
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [reconnaître le texte d'image avec Aspose OCR – Tutoriel complet OCR Java](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Convertir une image en texte en Java avec Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [Comment OCR le texte d'une image avec la langue en utilisant Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [reconnaître le texte d'image avec Aspose OCR – Tutoriel complet OCR Java](/ocr/fr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Convertir une image en texte en Java avec Aspose.OCR BufferedImage](/ocr/fr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Comment OCR le texte d'une image avec la langue en utilisant Aspose.OCR](/ocr/fr/java/ocr-operations/perform-ocr-language-selection/)

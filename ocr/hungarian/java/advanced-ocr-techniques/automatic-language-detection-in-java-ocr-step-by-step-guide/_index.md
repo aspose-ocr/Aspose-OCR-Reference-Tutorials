@@ -94,7 +94,7 @@ Az Aspose OCR **70+ nyelvet** támogat, és automatikusan átvált közöttük
 
 Az alábbiakban a teljes, azonnal futtatható program látható.
 
-![Automatikus nyelvfelismerés vegyes nyelvű PNG-n](/images/mixed-eng-rus.png "automatikus nyelvfelismerés példa")
+
 
 ## Hogyan adjuk hozzá a java ocr maven dependency‑t?
 A Maven függőség egy rövid XML‑részlet, amely megmondja a Mavennek, melyik könyvtárat töltse le.  

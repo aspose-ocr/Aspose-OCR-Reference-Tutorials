@@ -179,4 +179,4 @@ Your scanned document’s text appears here, line by line.
 
 有关于边缘案例、语言包或性能调优的问题吗？在下方留言吧，祝编码愉快！
 
-![如何使用 OCR Python 示例](/images/ocr-python-example.png "how to ocr python 脚本输出的截图")
+

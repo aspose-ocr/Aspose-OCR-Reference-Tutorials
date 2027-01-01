@@ -117,7 +117,7 @@ Aspose는 필요에 따라 언어 팩을 다운로드합니다. 엔진에 기대
 
 바로 여러분이 기다리던 **convert image to text** 순간입니다.
 
-![c# OCR tutorial – sample output of recognized text](/images/ocr-sample-output.png)
+
 
 *Alt text: c# OCR tutorial showing extracted text from a JPEG image.*
 

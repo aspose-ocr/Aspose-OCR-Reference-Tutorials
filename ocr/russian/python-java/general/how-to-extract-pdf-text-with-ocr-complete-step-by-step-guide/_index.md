@@ -211,6 +211,6 @@ python extract_pdf_ocr.py
 
 ---
 
-![how to extract pdf example](images/ocr_flowchart.png){alt="как извлечь pdf рабочий процесс диаграмма"}
+
 
 ---

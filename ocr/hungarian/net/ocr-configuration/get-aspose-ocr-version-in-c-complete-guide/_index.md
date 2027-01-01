@@ -274,6 +274,6 @@ Kellemes kódolást, és legyenek a OCR csővezetékek mindig élesek!
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan kapjunk OCR eredményeket az Aspose.OCR .NET-hez](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Képszöveg kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Hogyan batch‑eljünk OCR képeket listával az Aspose.OCR .NET-ben](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
+- [Hogyan kapjunk OCR eredményeket az Aspose.OCR .NET-hez](/ocr/hu/net/text-recognition/get-recognition-result/)
+- [Képszöveg kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Hogyan batch‑eljünk OCR képeket listával az Aspose.OCR .NET-ben](/ocr/hu/net/ocr-configuration/ocr-operation-with-list/)

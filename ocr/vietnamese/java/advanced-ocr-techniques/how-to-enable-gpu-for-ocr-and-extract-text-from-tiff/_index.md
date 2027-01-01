@@ -76,7 +76,7 @@ Tải ảnh của bạn, bật GPU và gọi `recognize` — đó là tất cả
 
 Không dùng Maven? Chỉ cần đặt JAR vào classpath của bạn.
 
-![Hướng dẫn bật GPU](gpu-ocr.png)
+
 
 [Hướng dẫn bật GPU](gpu-ocr.png)
 

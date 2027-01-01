@@ -182,7 +182,7 @@ Un frammento del JSON potrebbe apparire così:
 
 Di seguito trovi un'istantanea prima‑e‑dopo della pipeline di preprocessing. Nota come il contrasto aumenta e il rumore scompare.
 
-![Preprocess image for OCR – original vs cleaned](/images/ocr_preprocess_example.png){: .align-center alt="preprocess image for OCR example"}
+
 
 *Se sei curioso:* Sostituisci `ocrutil.preprocess` con la tua routine OpenCV e seguirai comunque la stessa filosofia **preprocess image for OCR**—soglia, filtro, poi invio.
 
@@ -214,6 +214,6 @@ Buon coding, e che i tuoi risultati OCR siano sempre nitidi!
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Estrai Testo da Immagine con Aspose OCR – Guida Passo‑Passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Estrai Testo da Immagine – Ottimizzazione OCR con Aspose.OCR per .NET](/ocr/english/net/ocr-optimization/)
-- [Come Impostare il Valore di Soglia nel Riconoscimento Immagine OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Estrai Testo da Immagine con Aspose OCR – Guida Passo‑Passo](/ocr/it/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Estrai Testo da Immagine – Ottimizzazione OCR con Aspose.OCR per .NET](/ocr/it/net/ocr-optimization/)
+- [Come Impostare il Valore di Soglia nel Riconoscimento Immagine OCR](/ocr/it/net/ocr-settings/set-threshold-value/)

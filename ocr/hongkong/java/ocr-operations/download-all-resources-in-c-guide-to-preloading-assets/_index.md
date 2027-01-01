@@ -220,6 +220,6 @@ All download operations completed.
 
 以下教學與本指南緊密相關，能在此基礎上延伸技術，並提供完整可執行的範例與逐步說明，協助您熟悉更多 API 功能與替代實作方式。
 
-- [如何擷取 OCR – OCR 設定](/ocr/english/net/ocr-configuration/)
-- [如何設定執行緒數量以提升 .NET 中的 OCR 準確度](/ocr/english/net/ocr-settings/set-threads-count/)
-- [如何使用 List 在 Aspose.OCR for .NET 中批次 OCR 圖片](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
+- [如何擷取 OCR – OCR 設定](/ocr/zh-hant/net/ocr-configuration/)
+- [如何設定執行緒數量以提升 .NET 中的 OCR 準確度](/ocr/zh-hant/net/ocr-settings/set-threads-count/)
+- [如何使用 List 在 Aspose.OCR for .NET 中批次 OCR 圖片](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-list/)

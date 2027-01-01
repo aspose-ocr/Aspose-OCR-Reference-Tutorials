@@ -222,6 +222,6 @@ import java.io.File;
 
 ขอให้เขียนโค้ดอย่างสนุก! หากเจออุปสรรคใด ๆ, อย่าลังเลที่จะคอมเมนต์ด้านล่าง—มาช่วยกันแก้ไขกันเถอะ. 
 
-![ภาพหน้าจอของผลลัพธ์ OCR ในคอนโซล – recognize text from image](/images/ocr_console_result.png "ตัวอย่าง recognize text from image")
+
 
 ---

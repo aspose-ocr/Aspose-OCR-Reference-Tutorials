@@ -280,6 +280,6 @@ A: Chắc chắn. Thay thế các lời gọi `aocr` bằng `pytesseract.image_t
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, hoạt động với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/vi/net/text-recognition/recognize-pdf/)
+- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/vi/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/vi/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

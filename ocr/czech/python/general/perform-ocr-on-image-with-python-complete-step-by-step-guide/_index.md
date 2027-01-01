@@ -189,7 +189,7 @@ Pokud je obrázek ostrý a písmo odpovídá OCR modelu, získáte téměř doko
 | Špatná orientace | Obrázek otočený o 90° | Nastavte `ocr_engine.auto_rotate = True` |
 | Pomalejší výkon | Velký obrázek ( >5 MP ) | Změňte velikost pomocí `aocr.Image.resize(width=1024)` před rozpoznáním |
 
-![příklad provedení OCR na obrázku](ocr_example.png "příklad provedení OCR na obrázku")
+
 
 *Alt text: “příklad provedení OCR na obrázku ukazující Python kód, který extrahuje cyrilický text ze skenu pasu.”*
 
@@ -212,6 +212,6 @@ Neváhejte experimentovat—přepněte jazyk na „latin“ pro anglické pasy, 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Extrahovat text z obrázku pomocí Aspose OCR – Krok‑za‑krokem průvodce](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Převést obrázek na text – Provést OCR na obrázku z URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extrahovat text z obrázku pomocí Aspose OCR – Krok‑za‑krokem průvodce](/ocr/cs/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Převést obrázek na text – Provést OCR na obrázku z URL](/ocr/cs/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/cs/net/ocr-configuration/ocr-operation-with-language-selection/)

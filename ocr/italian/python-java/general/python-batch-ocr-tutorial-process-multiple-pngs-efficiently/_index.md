@@ -229,7 +229,7 @@ Lo script è pronto per essere inserito in qualsiasi pipeline, che tu stia elabo
 
 Hai domande? Sentiti libero di commentare qui sotto, e buona programmazione!
 
-![Diagramma del flusso di lavoro del python batch ocr tutorial che elabora più file PNG in parallelo](/images/python-batch-ocr-workflow.png){.center width=600 alt="flusso di lavoro python batch ocr tutorial"}
+
 
 ---
 
@@ -237,6 +237,6 @@ Hai domande? Sentiti libero di commentare qui sotto, e buona programmazione!
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Tutorial Aspose OCR – Riconoscimento Ottico dei Caratteri](/ocr/english/)
-- [Come eseguire OCR batch di immagini con List in Aspose.OCR per .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Estrai testo da immagine C# con selezione della lingua usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Tutorial Aspose OCR – Riconoscimento Ottico dei Caratteri](/ocr/it/)
+- [Come eseguire OCR batch di immagini con List in Aspose.OCR per .NET](/ocr/it/net/ocr-configuration/ocr-operation-with-list/)
+- [Estrai testo da immagine C# con selezione della lingua usando Aspose.OCR](/ocr/it/net/ocr-configuration/ocr-operation-with-language-selection/)

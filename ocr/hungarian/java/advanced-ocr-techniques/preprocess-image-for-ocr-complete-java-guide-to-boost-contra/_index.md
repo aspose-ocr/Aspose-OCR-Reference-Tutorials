@@ -206,7 +206,7 @@ Ha szeretnéd ellenőrizni, hogy a OCR motor mit lát az előfeldolgozás után,
         ImageIO.write(processed, "png", new File("processed.png"));
 ```
 
-![preprocess image for OCR example](/images/ocr-preprocess-example.png "preprocess image for OCR – before and after contrast boost")
+
 [preprocess image for OCR example](/images/ocr-preprocess-example.png "preprocess image for OCR – before and after contrast boost")
 
 *Az előző kép azt mutatja, hogyan változtatja meg a kontraszt növelése és a zajszűrés egy homályos szkennt egy tiszta, OCR‑kész képpé.*

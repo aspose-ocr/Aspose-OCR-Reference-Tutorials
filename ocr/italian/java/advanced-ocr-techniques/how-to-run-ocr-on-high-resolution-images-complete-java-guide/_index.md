@@ -39,7 +39,7 @@ In questo tutorial vedremo come caricare un'immagine ad alta risoluzione, attiva
 
 **Prerequisiti:** Java 11+ (o qualsiasi JDK recente), una libreria OCR che esponga `OcrEngine` (ad esempio Tesseract‑Java o un SDK commerciale), e un file TIFF che desideri scansionare. Non sono richiesti altri strumenti esterni.
 
-![how to run OCR on high resolution TIFF image](ocr-highres.png)
+
 
 *Image alt text: how to run OCR on high resolution TIFF image*
 

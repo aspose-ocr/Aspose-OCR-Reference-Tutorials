@@ -251,7 +251,7 @@ Nyní máte kompletní řešení end‑to‑end pro **převod poznámek na text*
 
 Neváhejte upravit příklad, přidat vlastní slovníky a sdílet své zkušenosti v komentářích. Šťastné kódování!
 
-![Snímek obrazovky ukazující opravený výstup OCR pro ručně psané poznámky](/images/ocr_handwritten_notes_result.png "výstup OCR ručně psaných poznámek")
+
 
 ---
 

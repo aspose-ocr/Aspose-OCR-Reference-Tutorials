@@ -48,7 +48,7 @@ In diesem Tutorial gehen wir jede Zeile durch, die Sie benötigen, um ein Bild m
 
 Vorkenntnisse mit Aspose sind nicht nötig, nur eine Java‑kompatible IDE und eine kleine Bilddatei. Los geht's.
 
-![Diagramm, das den Ablauf des Ladens eines Bildes für OCR, das Anwenden der Rechtschreibkorrektur und das Abrufen des Textes zeigt](load-image-ocr.png "Diagramm zum Laden eines Bildes für OCR")
+
 
 ## Schritt 1 – Bild für OCR laden
 
@@ -164,6 +164,6 @@ Viel Spaß beim Coden, und mögen Ihre OCR‑Ergebnisse stets kristallklar sein!
 
 ## Was sollten Sie als Nächstes lernen?
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/de/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/de/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/de/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

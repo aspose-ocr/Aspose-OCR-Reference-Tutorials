@@ -63,7 +63,7 @@ url: /zh/java/ocr-basics/how-to-perform-ocr-in-java-complete-guide-to-extract-te
 
 完成后，你将拥有一个可直接放入任何项目并立即运行的独立 Java 程序。
 
-![how to perform OCR example](ocr-example.png "Java 中执行 OCR 的示意图")
+
 
 ## 第一步 – 安装并导入 OCR 库（ocr in java）
 
@@ -230,6 +230,6 @@ for (File img : new File("batchFolder").listFiles()) {
 
 以下教程涵盖与本指南紧密相关的主题，帮助你在已有技术基础上进一步提升。每篇资源都提供完整可运行的代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/zh/java/ocr-basics/)
+- [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/zh/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/zh/java/ocr-operations/perform-ocr-language-selection/)

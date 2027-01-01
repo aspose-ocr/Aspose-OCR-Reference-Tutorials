@@ -40,7 +40,7 @@ Wir führen Sie durch jeden Schritt – vom Laden des Bildes über das Ausführe
 
 Profi‑Tipp: Beide Aspose‑Bibliotheken benötigen für den Produktionseinsatz eine Lizenz, aber sie werden mit einer 30‑tägigen kostenlosen Testversion geliefert, die ideal zum Lernen ist.
 
-![Diagramm des Workflows Bild in ePub konvertieren](image.png "Diagramm des Workflows Bild in ePub konvertieren")
+
 
 ## Schritt 1 – Bild in ePub konvertieren: JPG laden und OCR ausführen
 

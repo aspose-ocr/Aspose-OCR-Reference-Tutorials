@@ -231,7 +231,7 @@ Exécuter ce test vous donne la certitude que votre pipeline de déploiement n�
 
 Si vous aimez voir les choses graphiquement, voici un schéma rapide du flux :
 
-![Appliquer la licence Aspose OCR en Java](apply-aspose-ocr-license.png "Appliquer la licence Aspose OCR en Java")
+
 
 *Texte alternatif : Appliquer la licence Aspose OCR en Java – diagramme montrant le chargement de la licence puis le traitement OCR sans filigrane.*
 
@@ -251,6 +251,6 @@ Vous pouvez maintenant intégrer Aspose OCR dans n’importe quel projet Java, s
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment définir la licence et vérifier la licence Aspose.OCR en Java](/ocr/english/java/ocr-basics/set-license/)
-- [Reconnaître du texte sur une image avec Aspose OCR – Tutoriel complet Java](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Calculer l’angle d’inclinaison avec Aspose OCR Java – Guide complet](/ocr/english/java/)
+- [Comment définir la licence et vérifier la licence Aspose.OCR en Java](/ocr/fr/java/ocr-basics/set-license/)
+- [Reconnaître du texte sur une image avec Aspose OCR – Tutoriel complet Java](/ocr/fr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Calculer l’angle d’inclinaison avec Aspose OCR Java – Guide complet](/ocr/fr/java/)

@@ -187,7 +187,7 @@ if __name__ == "__main__":
 
 ## Visual Summary
 
-![how to recognize handwriting example output](/images/handwriting_ocr_output.png)
+
 
 *Alt metin:* karışık el yazısı görüntüsünden çıkarılan metni gösteren el yazısı tanıma örnek çıktısı.
 
@@ -205,6 +205,6 @@ Bir sonraki meydan okumaya hazır mısınız? Çıktıyı doğal dil işleyicisi
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Resimden Metin Çıkarma – Aspose OCR ile Adım‑Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Aspose OCR Kullanarak Akıştan Görüntü Metni Çıkarma](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Resimden Metin Çıkarma – .NET için Aspose.OCR ile OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
+- [Resimden Metin Çıkarma – Aspose OCR ile Adım‑Adım Kılavuz](/ocr/tr/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Aspose OCR Kullanarak Akıştan Görüntü Metni Çıkarma](/ocr/tr/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Resimden Metin Çıkarma – .NET için Aspose.OCR ile OCR Optimizasyonu](/ocr/tr/net/ocr-optimization/)

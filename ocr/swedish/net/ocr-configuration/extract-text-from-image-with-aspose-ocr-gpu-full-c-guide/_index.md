@@ -41,7 +41,7 @@ Vi går igenom ett komplett, färdigt‑att‑köra C#‑exempel, förklarar var
 
 ---
 
-![Diagram som visar flödet för att extrahera text från bild med Aspose OCR GPU-motorn](extract-text-from-image-aspose-ocr-gpu.png "extrahera text från bild med Aspose OCR GPU")
+
 
 ## Steg 1: Initiera Aspose OCR‑motorn för GPU‑bearbetning
 

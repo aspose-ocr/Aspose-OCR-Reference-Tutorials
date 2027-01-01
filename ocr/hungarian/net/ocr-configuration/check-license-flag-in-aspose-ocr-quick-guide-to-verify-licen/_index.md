@@ -224,4 +224,4 @@ Mi a következő? Próbáld meg beépíteni ezt az ellenőrzést egy nagyobb OCR
 
 Ha bármilyen problémába ütköztél, hagyj egy megjegyzést alább. Boldog kódolást, és legyen az OCR futtatásod mindig teljesen licencelt!
 
-![check license flag screenshot](/images/check-license-flag.png "check license flag in Aspose OCR console output")
+

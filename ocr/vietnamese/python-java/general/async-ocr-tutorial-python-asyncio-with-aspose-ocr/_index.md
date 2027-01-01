@@ -190,7 +190,7 @@ Bây giờ `batch_ocr()` có thể gọi `safe_async_ocr` thay thế, đảm b�
 
 ## Tổng Quan Hình Ảnh
 
-![Hướng dẫn OCR bất đồng bộ diagram](async-ocr-diagram.png){alt="Lưu đồ hướng dẫn OCR bất đồng bộ hiển thị helper async_ocr, vòng lặp sự kiện và engine Aspose OCR"}
+
 
 Sơ đồ trên minh họa luồng: vòng lặp sự kiện → `async_ocr` → `OcrEngine` → thread nền → kết quả trả lại vòng lặp.
 
@@ -228,5 +228,5 @@ Chúc lập trình vui vẻ, và chúc việc trích xuất văn bản của b�
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-- [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR Tutorial – Optical Character Recognition](/ocr/vi/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/vi/java/ocr-operations/perform-ocr-language-selection/)

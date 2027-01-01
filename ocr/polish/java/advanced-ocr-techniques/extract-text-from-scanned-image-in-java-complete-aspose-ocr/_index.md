@@ -79,7 +79,7 @@ Dobre wieści: z Aspose OCR for Java możesz **rozpoznawać tekst z plików tiff
 
 Po zakończeniu będziesz w stanie **wyodrębnić tekst ze zeskanowanego obrazu** w sposób niezawodny oraz zrozumiesz, dlaczego dostosowanie liczby wątków ma znaczenie, gdy *rozpoznajesz tekst z tiff* w środowisku produkcyjnym.
 
-![przykład wyodrębniania tekstu ze zeskanowanego obrazu](example.png "Zrzut ekranu pokazujący wyodrębniony tekst ze zeskanowanego obrazu TIFF")
+
 
 ## Wymagania wstępne
 
@@ -255,6 +255,6 @@ Miłego kodowania i nie wahaj się zostawić komentarza, jeśli napotkasz proble
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak rozpoznawać tiff przy użyciu Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-tiff/)
-- [Wyodrębnianie tekstu z obrazów – Podstawy OCR z Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [Wyodrębnianie tekstu z obrazu Java przy użyciu trybu wykrywania obszarów Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Jak rozpoznawać tiff przy użyciu Aspose.OCR for Java](/ocr/pl/java/ocr-operations/recognize-tiff/)
+- [Wyodrębnianie tekstu z obrazów – Podstawy OCR z Aspose.OCR for Java](/ocr/pl/java/ocr-basics/)
+- [Wyodrębnianie tekstu z obrazu Java przy użyciu trybu wykrywania obszarów Aspose.OCR](/ocr/pl/java/ocr-operations/perform-ocr-detect-areas-mode/)

@@ -222,4 +222,4 @@ Co dál? Zkuste integrovat tuto kontrolu do většího OCR pipeline, třeba pře
 
 Pokud narazíte na jakékoli potíže, zanechte komentář níže. Šťastné programování a ať jsou vaše OCR běhy vždy plně licencované! 
 
-![screenshot kontroly příznaku licence](/images/check-license-flag.png "kontrola příznaku licence v konzolovém výstupu Aspose OCR")
+

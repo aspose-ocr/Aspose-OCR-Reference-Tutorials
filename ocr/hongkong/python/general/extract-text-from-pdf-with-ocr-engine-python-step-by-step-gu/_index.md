@@ -38,7 +38,7 @@ url: /zh-hant/python/general/extract-text-from-pdf-with-ocr-engine-python-step-b
 
 ---
 
-![顯示 OCR 引擎處理 PDF 並輸出結構化文字的圖示](images/ocr_flow.png "從 PDF 提取文字圖示")
+
 
 *圖片說明：從 PDF 提取文字圖示說明 OCR 處理步驟。*
 

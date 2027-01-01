@@ -28,7 +28,7 @@ Bạn đã bao giờ tự hỏi **cách thực hiện OCR** trên một bản sc
 
 Tin tốt? Bằng cách thêm một vài bước tiền xử lý thông minh—**preprocess image for OCR**, **remove noise from image**, **auto deskew image**, và **boost image contrast**—bạn có thể biến một mớ hỗn độn thành văn bản có thể đọc được trong vài giây. Dưới đây là một ví dụ C# sẵn sàng chạy, thực hiện đúng những việc trên, cùng với lý do cho mỗi bộ lọc.
 
-![cách thực hiện OCR ví dụ](ocr-example.png "cách thực hiện OCR ví dụ")
+
 
 ## Những Điều Bạn Sẽ Học
 

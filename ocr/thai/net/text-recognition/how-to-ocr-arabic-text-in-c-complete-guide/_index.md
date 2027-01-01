@@ -67,7 +67,7 @@ url: /th/net/text-recognition/how-to-ocr-arabic-text-in-c-complete-guide/
 
 ไม่มีเครื่องมือ OCR เพิ่มเติมหรือเครื่องมือภายนอกที่จำเป็น; Aspose.OCR จะดาวน์โหลดข้อมูลภาษาอารบิกโดยอัตโนมัติในครั้งแรกที่คุณรันโค้ด
 
-![วิธีทำ OCR ภาษาอารบิก ตัวอย่าง](/images/how-to-ocr-arabic.png "วิธีทำ OCR ภาษาอารบิก ตัวอย่าง")
+
 
 *ข้อความอธิบายภาพ: วิธีทำ OCR ภาษาอารบิก ตัวอย่างแสดงผลลัพธ์บนคอนโซลของข้อความอารบิกที่ถูกจดจำ*
 
@@ -243,6 +243,6 @@ engine.Configuration.Language = Language.Arabic | Language.English;
 
 ## บทแนะนำที่เกี่ยวข้อง
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/th/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [recognize text image with Aspose OCR for multiple languages](/ocr/th/net/ocr-settings/working-with-different-languages/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/th/net/ocr-optimization/prepare-rectangles/)

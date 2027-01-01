@@ -198,4 +198,4 @@ TOTAL           $8.30
 
 祝開發順利，願你的收據永遠清晰可讀！  
 
-![執行影像 OCR 範例](/images/run-ocr-on-image.png "執行影像 OCR – Java 範例")
+

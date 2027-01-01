@@ -200,4 +200,4 @@ Sẵn sàng cho bước tiếp theo? Hãy thử chuyển một trang PDF sang �
 
 Nếu bạn có câu hỏi về hiệu suất, hỗ trợ ngôn ngữ, hoặc xử lý lỗi, cứ để lại bình luận bên dưới. Chúc lập trình vui vẻ, và tận hưởng việc biến những bức ảnh thành văn bản thuần!  
 
-![how to use OCR diagram](ocr-process.png "Diagram showing the OCR workflow from image loading to text extraction")
+

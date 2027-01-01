@@ -124,7 +124,7 @@ class OfflineOcrDemo
 
 这就是从图像中提取的印地语短句 “Hello World”——证明你已经成功 **下载 OCR** 资源、配置引擎并 **从图像中识别文字**。
 
-![如何下载 OCR 资源示意图](images/ocr-download-diagram.png "如何下载 OCR 资源")
+
 
 *图片替代文字：离线处理的 OCR 资源下载示意图。*
 

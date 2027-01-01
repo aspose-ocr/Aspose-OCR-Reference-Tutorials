@@ -180,7 +180,7 @@ Một đoạn trích của JSON có thể trông như sau:
 
 Dưới đây là ảnh chụp trước‑và‑sau của pipeline tiền xử lý. Hãy chú ý cách độ tương phản tăng lên và nhiễu biến mất.
 
-![Tiền xử lý hình ảnh cho OCR – gốc vs đã làm sạch](/images/ocr_preprocess_example.png){: .align-center alt="ví dụ preprocess image for OCR"}
+
 
 *Nếu bạn tò mò:* Thay thế `ocrutil.preprocess` bằng quy trình OpenCV của riêng bạn và bạn vẫn sẽ tuân theo cùng một triết lý **preprocess image for OCR**—ngưỡng, lọc, rồi đưa vào.
 
@@ -212,6 +212,6 @@ Chúc lập trình vui vẻ, và hy vọng kết quả OCR của bạn luôn s�
 
 Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Trích xuất Văn bản từ Hình ảnh với Aspose OCR – Hướng dẫn Từng bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Trích xuất Văn bản từ Hình ảnh – Tối ưu hóa OCR với Aspose.OCR cho .NET](/ocr/english/net/ocr-optimization/)
-- [Cách Đặt Giá trị Ngưỡng trong Nhận dạng Hình ảnh OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Trích xuất Văn bản từ Hình ảnh với Aspose OCR – Hướng dẫn Từng bước](/ocr/vi/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Trích xuất Văn bản từ Hình ảnh – Tối ưu hóa OCR với Aspose.OCR cho .NET](/ocr/vi/net/ocr-optimization/)
+- [Cách Đặt Giá trị Ngưỡng trong Nhận dạng Hình ảnh OCR](/ocr/vi/net/ocr-settings/set-threshold-value/)

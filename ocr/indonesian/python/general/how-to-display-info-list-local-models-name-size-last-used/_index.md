@@ -108,7 +108,7 @@ whisper‑large‑audio – 1580 MB – last used 2025-09-30 22:41:02
 
 Jika Anda lebih suka petunjuk visual cepat, diagram di bawah ini menggambarkan alur dari inisialisasi klien hingga tampilan akhir.  
 
-![Diagram yang menunjukkan cara menampilkan info dari klien AsposeAI](/images/how-to-display-info.png "diagram cara menampilkan info")
+
 
 *Teks alternatif*: **cara menampilkan info** – skematik inisialisasi klien AsposeAI, daftar model, dan penampilan info.
 

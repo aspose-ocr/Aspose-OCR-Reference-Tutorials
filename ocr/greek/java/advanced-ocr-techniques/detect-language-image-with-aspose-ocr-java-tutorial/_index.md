@@ -150,7 +150,7 @@ url: /el/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java
 
 ---
 
-![detect language image example](detect-language-image.png "detect language image example")
+
 [detect language image example](detect-language-image.png "detect language image example")
 
 **Τελευταία ενημέρωση:** 2026-12-29  

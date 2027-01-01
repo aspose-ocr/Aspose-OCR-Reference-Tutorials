@@ -44,7 +44,7 @@ Ha már megvannak ezek, nagyszerű – ugorjunk egyenesen a kódra.
 
 ---
 
-![Hogyan OCR-eljünk ROI diagram](ocr-roi.png "Hogyan OCR-eljünk ROI példa")
+
 
 *Alt szöveg: Hogyan OCR-eljünk ROI diagram, amely ROI dobozokat mutat egy számla képen*
 

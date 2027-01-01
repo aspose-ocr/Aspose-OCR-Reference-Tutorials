@@ -46,7 +46,7 @@ Trong hướng dẫn này, chúng tôi sẽ đi qua một **ví dụ Aspose OCR 
 
 ---
 
-![Sơ đồ quy trình OCR – nhận dạng văn bản từ hình ảnh](ocr-pipeline.png)
+
 
 *Alt text: sơ đồ minh họa các bước nhận dạng văn bản từ hình ảnh bằng Aspose OCR.*
 

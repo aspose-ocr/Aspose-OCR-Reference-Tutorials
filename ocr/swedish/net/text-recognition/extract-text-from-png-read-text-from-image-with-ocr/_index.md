@@ -228,7 +228,7 @@ namespace ReceiptOcrDemo
 
 Spara, kör `dotnet run`, och du kommer att se kvittots innehåll skrivet i konsolen.
 
-![extrahera text från png‑exempel](receipt.png "extrahera text från png‑exempel")
+
 
 *Bilden ovan visar ett exempel‑kvitto i PNG‑format som koden kan bearbeta.*
 

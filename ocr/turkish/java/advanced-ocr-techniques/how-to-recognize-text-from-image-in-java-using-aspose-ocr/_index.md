@@ -224,6 +224,6 @@ Farklı görüntü kaliteleri, dil paketleri ve donanım ayarlarıyla denemeler 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Java'da Aspose OCR ile Görüntü OCR'yi Ön‑İşleme – Doğruluğu Artırma ve Metin Çıkarma](/ocr/english/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-- [Java'da OCR Nasıl Kullanılır – Görüntüden Metni Hızlıca Tanıma](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-recognize-text-from-image-quickly/)
-- [Aspose OCR ile Görüntüden Metin Tanıma – Tam Java Kılavuzu](/ocr/english/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/)
+- [Java'da Aspose OCR ile Görüntü OCR'yi Ön‑İşleme – Doğruluğu Artırma ve Metin Çıkarma](/ocr/tr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
+- [Java'da OCR Nasıl Kullanılır – Görüntüden Metni Hızlıca Tanıma](/ocr/tr/java/ocr-operations/how-to-use-ocr-in-java-recognize-text-from-image-quickly/)
+- [Aspose OCR ile Görüntüden Metin Tanıma – Tam Java Kılavuzu](/ocr/tr/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/)

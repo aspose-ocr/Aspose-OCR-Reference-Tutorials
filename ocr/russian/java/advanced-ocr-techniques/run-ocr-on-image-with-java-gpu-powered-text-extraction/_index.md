@@ -203,4 +203,4 @@ TOTAL           $8.30
 
 Счастливого кодинга, и пусть ваши чеки всегда читаются!  
 
-![run OCR on image example](/images/run-ocr-on-image.png "run OCR on image – Java example")
+

@@ -188,12 +188,12 @@ System.out.println(testEngine.recognize());
 
 自分のフォームで試してみて、座標を調整すれば、スキャンした書類からのデータ入力をプロ並みに自動化できます。質問や、うまく動かない特殊なフォームがあればコメントで教えてください—Happy coding!
 
-![Java OCR ROI の例 – ROI のテキスト認識](/images/ocr-roi-example.png){alt="Aspose OCR Java を使用した ROI のテキスト認識"}
+
 
 ---
 
 ## 次に学ぶべきことは？
 
-- [Aspose.OCR で OCR テキスト認識用ページ矩形を認識する方法](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-- [Aspose.OCR Detect Areas Mode を使用した Java での画像からテキスト抽出](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [画像をテキストに変換 – 画像からテキストを認識しテキスト領域矩形を取得する](/ocr/english/java/ocr-basics/get-rectangles-with-text-areas/)
+- [Aspose.OCR で OCR テキスト認識用ページ矩形を認識する方法](/ocr/ja/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [Aspose.OCR Detect Areas Mode を使用した Java での画像からテキスト抽出](/ocr/ja/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [画像をテキストに変換 – 画像からテキストを認識しテキスト領域矩形を取得する](/ocr/ja/java/ocr-basics/get-rectangles-with-text-areas/)

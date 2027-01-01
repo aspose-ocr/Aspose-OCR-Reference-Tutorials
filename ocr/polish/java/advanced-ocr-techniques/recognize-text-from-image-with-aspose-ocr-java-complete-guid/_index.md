@@ -66,7 +66,7 @@ W tym samouczku przeprowadzimy Cię przez praktyczny przykład, który dokładni
 
 > **Wymagania wstępne** – Java 8 lub nowsza, podstawowe środowisko Maven/Gradle oraz obraz (JPEG, PNG, BMP), który chcesz zeskanować. Wcześniejsze doświadczenie z OCR nie jest wymagane.
 
-![przykład rozpoznawania tekstu z obrazu](/images/ocr-example.png "Przykład rozpoznawania tekstu z obrazu przy użyciu Aspose OCR")
+
 
 ## Rozpoznawanie tekstu z obrazu – Pełny przykład w Javie
 
@@ -238,6 +238,6 @@ Masz pytania lub ciekawy przypadek użycia do podzielenia się? zostaw komentarz
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak rozpoznawać tekst obrazu z językiem przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Wyodrębnianie tekstu z obrazu w Javie przy użyciu Aspose.OCR w trybie wykrywania obszarów](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Konwertowanie obrazu na tekst w Javie przy użyciu Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Jak rozpoznawać tekst obrazu z językiem przy użyciu Aspose.OCR](/ocr/pl/java/ocr-operations/perform-ocr-language-selection/)
+- [Wyodrębnianie tekstu z obrazu w Javie przy użyciu Aspose.OCR w trybie wykrywania obszarów](/ocr/pl/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Konwertowanie obrazu na tekst w Javie przy użyciu Aspose.OCR BufferedImage](/ocr/pl/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

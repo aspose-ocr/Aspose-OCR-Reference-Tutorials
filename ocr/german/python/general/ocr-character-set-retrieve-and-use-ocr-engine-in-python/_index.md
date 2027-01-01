@@ -164,7 +164,7 @@ def plot_character_grid(chars, title="OCR Character Set"):
 plot_character_grid(latin_chars, title="Latin OCR Character Set")
 ```
 
-> **Bild‑Alt‑Text:** ![OCR‑Zeichensatz‑Diagramm](ocr_character_set.png){alt="Übersicht des OCR‑Zeichensatzes"}
+> **Bild‑Alt‑Text:** 
 
 Das Diagramm ist für die Kernlösung nicht erforderlich, demonstriert aber, wie Sie **use OCR engine**‑Metadaten über reines Ausdrucken hinaus nutzen können.
 
@@ -243,6 +243,6 @@ def plot_character_grid(chars, title="OCR Character Set"):
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Aspose OCR Tutorial – Optische Zeichenerkennung](/ocr/english/)
-- [OCR‑Nachbearbeitung – Zeichenoptionen abrufen](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [Wie man den Schwellenwert in der OCR‑Bilderkennung festlegt](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Aspose OCR Tutorial – Optische Zeichenerkennung](/ocr/de/)
+- [OCR‑Nachbearbeitung – Zeichenoptionen abrufen](/ocr/de/net/text-recognition/get-choices-for-recognized-characters/)
+- [Wie man den Schwellenwert in der OCR‑Bilderkennung festlegt](/ocr/de/net/ocr-settings/set-threshold-value/)

@@ -141,7 +141,7 @@ Wenn das Ergebnis fremde Symbole enthält, prüfen Sie nochmals, ob Sie die rich
 
 Wenn Sie ein schnelles Diagramm des Ablaufs bevorzugen, sehen Sie sich das Bild unten an. Der Alt‑Text enthält unser Haupt‑Keyword und erfüllt die SEO‑Anforderungen.
 
-![Improve OCR accuracy flow diagram](/images/ocr-accuracy-flow.png "Diagram showing steps to improve OCR accuracy")
+
 
 ## Erweiterte Tipps zur weiteren **Improve OCR Accuracy**
 

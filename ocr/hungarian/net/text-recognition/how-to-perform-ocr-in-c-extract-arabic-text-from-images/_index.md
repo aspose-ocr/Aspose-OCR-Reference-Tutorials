@@ -208,4 +208,4 @@ Próbáld ki – cseréld le a képfájlt, változtasd meg a nyelvet urdura, vag
 
 Nyugodtan hagyj megjegyzést, ha elakadsz, vagy oszd meg, hogyan alkalmaztad ezt a mintát a saját projektjeidben. Boldog kódolást!  
 
-![OCR végrehajtásának példája](images/ocr_flow.png "OCR végrehajtásának példája")
+

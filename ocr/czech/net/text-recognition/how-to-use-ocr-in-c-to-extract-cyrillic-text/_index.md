@@ -169,6 +169,6 @@ Nyní víte **how to use OCR** v C# k **extract Cyrillic text**, **preprocess im
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak použít AspOCR: Filtry pro předzpracování obrázku OCR pro .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Jak extrahovat OCR text v C# – Kompletní krok‑za‑krokem průvodce](/ocr/english/net/text-recognition/how-to-extract-ocr-text-in-c-complete-step-by-step-guide/)
-- [Jak použít Aspose OCR pro JSON výsledek v rozpoznávání obrazu](/ocr/english/net/text-recognition/get-result-as-json/)
+- [Jak použít AspOCR: Filtry pro předzpracování obrázku OCR pro .NET](/ocr/cs/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Jak extrahovat OCR text v C# – Kompletní krok‑za‑krokem průvodce](/ocr/cs/net/text-recognition/how-to-extract-ocr-text-in-c-complete-step-by-step-guide/)
+- [Jak použít Aspose OCR pro JSON výsledek v rozpoznávání obrazu](/ocr/cs/net/text-recognition/get-result-as-json/)

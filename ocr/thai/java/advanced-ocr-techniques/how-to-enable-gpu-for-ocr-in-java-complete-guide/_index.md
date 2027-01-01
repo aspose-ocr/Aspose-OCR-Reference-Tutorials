@@ -67,7 +67,7 @@ url: /th/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-complete
 
 เท่านี้เอง ไม่ต้องใช้บริการภายนอก ไม่ต้องเครดิตคลาวด์ แค่เครื่องของคุณและสแตกไดรเวอร์ที่ถูกต้อง
 
-![GPU OCR workflow – วิธีเปิดใช้งานการประมวลผล GPU](gpu-ocr-workflow.png)
+
 
 [GPU OCR workflow – วิธีเปิดใช้งานการประมวลผล GPU](gpu-ocr-workflow.png)
 

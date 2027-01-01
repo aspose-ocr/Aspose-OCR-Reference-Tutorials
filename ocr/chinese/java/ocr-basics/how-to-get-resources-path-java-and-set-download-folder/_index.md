@@ -171,6 +171,6 @@ public class Downloader {
 
 以下教程涵盖与本指南技术密切相关的主题，帮助你在项目中进一步掌握 API 功能并探索替代实现方案，每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [如何在 Java 中设置 Aspose OCR 许可证并进行验证](/ocr/english/java/ocr-basics/set-license/)
-- [如何使用 Aspose OCR 在 Java 中读取图像文本 – 完整指南](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
-- [如何在 Java 中启用 OCR – 步骤指南](/ocr/english/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/)
+- [如何在 Java 中设置 Aspose OCR 许可证并进行验证](/ocr/zh/java/ocr-basics/set-license/)
+- [如何使用 Aspose OCR 在 Java 中读取图像文本 – 完整指南](/ocr/zh/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
+- [如何在 Java 中启用 OCR – 步骤指南](/ocr/zh/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/)

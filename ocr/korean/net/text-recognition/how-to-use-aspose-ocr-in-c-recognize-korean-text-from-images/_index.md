@@ -66,7 +66,7 @@ var image = Image.Load(imagePath);
 
 파일이 실행 파일과 같은 폴더에 없으면 경로를 적절히 조정하세요. `Image.Load` 호출은 **이미지 텍스트 변환**을 수행하여 OCR 엔진이 이해할 수 있는 내부 표현으로 변환합니다.
 
-![Aspose OCR 사용 예시](/images/aspose-ocr-korean.png "Aspose OCR을 사용해 한국어 텍스트를 인식하는 방법")
+
 
 *이미지 대체 텍스트: “한국 거리 표지판을 보여주는 Aspose OCR 사용 예시.”*
 

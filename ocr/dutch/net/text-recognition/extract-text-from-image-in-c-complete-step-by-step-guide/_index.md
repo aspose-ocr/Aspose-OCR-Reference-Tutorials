@@ -128,7 +128,7 @@ Als `receipt_ru.jpg` een regel bevat zoals `Сумма: 123,45 ₽`, zie je:
 
 Dat is de volledige pijplijn—**tekst uit afbeelding extraheren**, **afbeelding naar tekst converteren**, **kassabon‑afbeelding lezen**, **Russische tekst herkennen**, en **tekst uit bestand herkennen**—alles samengevoegd in een nette console‑app.
 
-![voorbeeld van tekst uit afbeelding extraheren](/images/ocr-receipt-example.png "Voorbeeld van tekst uit afbeelding extraheren met Aspose OCR")
+
 
 ---
 

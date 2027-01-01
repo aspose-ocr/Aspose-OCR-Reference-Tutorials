@@ -214,6 +214,6 @@ Des questions ou des astuces de performance à partager ? Laissez un commentai
 
 ## Tutoriels associés
 
-- [reconnaître le texte d’une image avec Aspose OCR – Tutoriel complet OCR Java](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Extraire le texte des images – Notions de base OCR avec Aspose.OCR pour Java](/ocr/english/java/ocr-basics/)
-- [Convertir une image en texte en Java avec Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [reconnaître le texte d’une image avec Aspose OCR – Tutoriel complet OCR Java](/ocr/fr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Extraire le texte des images – Notions de base OCR avec Aspose.OCR pour Java](/ocr/fr/java/ocr-basics/)
+- [Convertir une image en texte en Java avec Aspose.OCR BufferedImage](/ocr/fr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

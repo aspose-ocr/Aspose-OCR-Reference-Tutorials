@@ -266,6 +266,6 @@ Boldog kódolást, és élvezd a valós‑időben történő OCR nyelvletöltés
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív implementációs megközelítéseket a saját projektjeidben.
 
-- [Hogyan végezzünk OCR-t C#‑ban – Cirill szöveg felismerése Aspose‑szal](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
-- [Hogyan töltsünk le OCR erőforrásokat és ismerjünk fel szöveget képből C#‑ban](/ocr/english/net/text-recognition/how-to-download-ocr-resources-and-recognize-text-from-image/)
-- [Hogyan töltsünk le Aspose.OCR modellt és nyerjünk ki szöveget PNG‑ből C#‑ban](/ocr/english/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)
+- [Hogyan végezzünk OCR-t C#‑ban – Cirill szöveg felismerése Aspose‑szal](/ocr/hu/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
+- [Hogyan töltsünk le OCR erőforrásokat és ismerjünk fel szöveget képből C#‑ban](/ocr/hu/net/text-recognition/how-to-download-ocr-resources-and-recognize-text-from-image/)
+- [Hogyan töltsünk le Aspose.OCR modellt és nyerjünk ki szöveget PNG‑ből C#‑ban](/ocr/hu/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)

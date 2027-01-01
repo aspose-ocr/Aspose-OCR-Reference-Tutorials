@@ -201,6 +201,6 @@ Od sem můžete experimentovat s různými jazykovými modely, obohatit post‑p
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s krok‑za‑krokem vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [jak spustit OCR s Aspose AI – krok‑za‑krokem průvodce](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
-- [Jak opravit výsledky OCR pomocí Aspose OCR a Hugging Face – krok‑za‑krokem](/ocr/english/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
-- [Jak uvolnit OCR prostředky v Pythonu – krok‑za‑krokem průvodce](/ocr/english/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/)
+- [jak spustit OCR s Aspose AI – krok‑za‑krokem průvodce](/ocr/cs/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
+- [Jak opravit výsledky OCR pomocí Aspose OCR a Hugging Face – krok‑za‑krokem](/ocr/cs/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
+- [Jak uvolnit OCR prostředky v Pythonu – krok‑za‑krokem průvodce](/ocr/cs/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/)

@@ -184,7 +184,7 @@ Wenn Sie ein mehrseitiges Buch verarbeitet haben, zeigt die Konsole den bereinig
 
 Unten sehen Sie eine schnelle Visualisierung des Workflows. Der Alt‑Text ist bewusst SEO‑freundlich.
 
-![how to ocr pdf workflow diagram showing engine initialization, language setting, rendering options, recognition, and text extraction](/images/ocr-workflow.png)
+
 
 *Das Diagramm ist nicht erforderlich, damit der Code läuft, hilft aber visuellen Lernenden zu verstehen, wo jeder Schritt einzuordnen ist.*
 
@@ -206,6 +206,6 @@ Viel Spaß beim Coden, und mögen Ihre gescannten Dokumente endlich durchsuchbar
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält komplette, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Features zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/de/java/ocr-operations/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/de/java/ocr-operations/perform-ocr-language-selection/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/de/net/text-recognition/recognize-pdf/)

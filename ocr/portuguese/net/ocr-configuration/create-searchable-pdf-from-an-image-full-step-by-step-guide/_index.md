@@ -75,7 +75,7 @@ Neste tutorial vamos percorrer passo a passo as etapas exatas para **converter i
 
 ---
 
-![Exemplo de criação de PDF pesquisável mostrando uma imagem de fatura transformada em PDF com camada de texto oculta](/images/create-searchable-pdf.png)
+
 
 ## Etapa 1: Inicializar o motor de OCR – **como fazer OCR em imagem**
 
@@ -231,6 +231,6 @@ Pronto para o próximo desafio? Experimente adicionar marcas d'água, mesclar v�
 
 Os tutoriais abaixo abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/pt/net/text-recognition/recognize-pdf/)
+- [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/pt/net/ocr-optimization/save-multipage-result-as-document/)
+- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/pt/net/image-and-drawing-recognition/perform-ocr-on-image/)

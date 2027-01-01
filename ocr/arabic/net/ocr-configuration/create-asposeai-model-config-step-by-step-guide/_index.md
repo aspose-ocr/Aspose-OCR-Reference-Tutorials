@@ -289,6 +289,6 @@ The quick brown fox jumps over the lazy dog.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم عرضها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [كيفية استخراج OCR – إعداد OCR](/ocr/english/net/ocr-configuration/)
-- [كيفية ضبط قيمة العتبة في التعرف على صور OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [كيفية استخدام AspOCR: فلاتر تحسين صورة OCR لـ .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [كيفية استخراج OCR – إعداد OCR](/ocr/ar/net/ocr-configuration/)
+- [كيفية ضبط قيمة العتبة في التعرف على صور OCR](/ocr/ar/net/ocr-settings/set-threshold-value/)
+- [كيفية استخدام AspOCR: فلاتر تحسين صورة OCR لـ .NET](/ocr/ar/net/ocr-optimization/preprocessing-filters-for-image/)

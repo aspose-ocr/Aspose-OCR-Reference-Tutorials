@@ -69,7 +69,7 @@ Będziesz potrzebował następujących elementów przed rozpoczęciem:
 
 To wszystko. Brak zewnętrznych usług, brak kredytów chmurowych, tylko Twój komputer i odpowiedni stos sterowników.
 
-![Przepływ pracy GPU OCR – jak włączyć przetwarzanie GPU](gpu-ocr-workflow.png)
+
 
 [Przepływ pracy GPU OCR – jak włączyć przetwarzanie GPU](gpu-ocr-workflow.png)
 

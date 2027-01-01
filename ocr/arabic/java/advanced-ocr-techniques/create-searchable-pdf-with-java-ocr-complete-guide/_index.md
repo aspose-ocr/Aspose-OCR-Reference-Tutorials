@@ -232,6 +232,6 @@ mvn compile exec:java -Dexec.mainClass="com.example.ocr.QuickDemo"
 
 ## دروس ذات صلة
 
-- [التعرف على نص PDF – عمليات OCR مع Aspose.OCR للـ Java](/ocr/english/java/ocr-operations/)
-- [OCR للتعرف على مستندات PDF في Aspose.OCR للـ Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [كيفية OCR PDF في .NET باستخدام Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [التعرف على نص PDF – عمليات OCR مع Aspose.OCR للـ Java](/ocr/ar/java/ocr-operations/)
+- [OCR للتعرف على مستندات PDF في Aspose.OCR للـ Java](/ocr/ar/java/ocr-operations/recognize-pdf/)
+- [كيفية OCR PDF في .NET باستخدام Aspose.OCR](/ocr/ar/net/text-recognition/recognize-pdf/)

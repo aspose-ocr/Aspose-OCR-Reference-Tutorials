@@ -39,7 +39,7 @@ Föreställ dig att du bygger en app för utgiftsspårning och behöver hämta r
 
 Ingen ytterligare konfiguration krävs; biblioteket levereras med alla nödvändiga OCR-modeller.
 
-![Kvitto bild för OCR‑behandling – hur man kör OCR](receipt.png)
+
 
 > *Alt text: Kvitto bild för OCR‑behandling – hur man kör OCR*
 

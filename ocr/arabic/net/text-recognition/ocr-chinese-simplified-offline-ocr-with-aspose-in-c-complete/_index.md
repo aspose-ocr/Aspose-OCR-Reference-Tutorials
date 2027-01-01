@@ -78,7 +78,7 @@ url: /ar/net/text-recognition/ocr-chinese-simplified-offline-ocr-with-aspose-in-
 
 > **المتطلبات المسبقة** – تحتاج إلى .NET 6+ (أو .NET Framework 4.7.2+)، Visual Studio 2022 (أو أي بيئة تطوير تفضلها)، ورخصة NuGet صالحة لـ Aspose.OCR. لا يلزم اتصال بالإنترنت بعد تحميل حزم اللغات مرة واحدة.
 
-![مثال ocr chinese simplified](ocr-chinese-simplified.png "عرض ocr chinese simplified غير متصل")
+
 
 ## الخطوة 1: تثبيت Aspose.OCR وتنزيل حزم اللغات
 
@@ -275,6 +275,6 @@ class OfflineOcrDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/ar/java/ocr-operations/perform-ocr-language-selection/)
+- [recognize text image with Aspose OCR for multiple languages](/ocr/ar/net/ocr-settings/working-with-different-languages/)
+- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/ar/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

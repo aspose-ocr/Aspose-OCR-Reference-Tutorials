@@ -212,12 +212,12 @@ class Program
 
 هل لديك صورة صعبة لا تتعاون؟ اترك تعليقًا أدناه وسنحل المشكلة معًا. برمجة سعيدة!  
 
-![recognize handwritten text example](/images/recognize-handwritten-text.png "لقطة شاشة تُظهر محرك OCR يتعرف على النص المكتوب بخط اليد")
+
 
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [استخراج النص من الصورة – التعرف على السطر باستخدام Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-- [استخراج نص صورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [كيفية استخراج النص من الصورة عبر إعداد المستطيلات في OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [استخراج النص من الصورة – التعرف على السطر باستخدام Aspose.OCR](/ocr/ar/net/image-and-drawing-recognition/recognize-line/)
+- [استخراج نص صورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/ar/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [كيفية استخراج النص من الصورة عبر إعداد المستطيلات في OCR](/ocr/ar/net/ocr-optimization/prepare-rectangles/)

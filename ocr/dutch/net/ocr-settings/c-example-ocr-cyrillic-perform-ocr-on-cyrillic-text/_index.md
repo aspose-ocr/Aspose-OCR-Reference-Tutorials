@@ -195,6 +195,6 @@ Experimenteer met verschillende afbeeldingskwaliteiten en taalpakketten om de na
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe OCR uit te voeren in C# – Cyrillische tekst herkennen met Aspose](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
-- [tekst lezen van png – Cyrillische tekst extraheren met Aspose OCR](/ocr/english/net/ocr-configuration/read-text-from-png-extract-cyrillic-text-with-aspose-ocr/)
-- [Tekst extraheren uit afbeelding in C# – Volledig Aspose OCR‑voorbeeld](/ocr/english/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-example/)
+- [Hoe OCR uit te voeren in C# – Cyrillische tekst herkennen met Aspose](/ocr/nl/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
+- [tekst lezen van png – Cyrillische tekst extraheren met Aspose OCR](/ocr/nl/net/ocr-configuration/read-text-from-png-extract-cyrillic-text-with-aspose-ocr/)
+- [Tekst extraheren uit afbeelding in C# – Volledig Aspose OCR‑voorbeeld](/ocr/nl/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-example/)

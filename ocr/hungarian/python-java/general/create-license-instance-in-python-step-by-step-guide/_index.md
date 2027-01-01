@@ -228,6 +228,6 @@ Kérdésed van a telepítéssel, Dockerrel vagy több licenc kezelésével kapcs
 
 ## Mit érdemes még tanulnod?
 
-- [Aspose OCR Bemutató – Optikai Karakterfelismerés](/ocr/english/)
-- [Hogyan állíts be licencet és ellenőrizd az Aspose.OCR licencet Java-ban](/ocr/english/java/ocr-basics/set-license/)
-- [Hogyan OCR-ozz képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR Bemutató – Optikai Karakterfelismerés](/ocr/hu/)
+- [Hogyan állíts be licencet és ellenőrizd az Aspose.OCR licencet Java-ban](/ocr/hu/java/ocr-basics/set-license/)
+- [Hogyan OCR-ozz képszöveget nyelvvel az Aspose.OCR használatával](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)

@@ -45,7 +45,7 @@ Kami juga akan menyelipkan topik sekunder yang mungkin Anda cari: **extract text
 
 ---
 
-![How to use OCR with GPU acceleration in C#](ocr-gpu.png "how to use OCR example showing GPU usage")
+
 
 *Image alt text: how to use OCR illustration with GPU acceleration*
 

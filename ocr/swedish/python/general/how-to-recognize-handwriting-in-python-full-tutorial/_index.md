@@ -39,7 +39,7 @@ Vi täcker allt från att installera biblioteket till att justera förtroendesgr
 
 Om du har dessa saker redo, låt oss dyka in.
 
-![Exempel på hur man känner igen handskrift](/images/handwritten-sample.jpg "Exempel på hur man känner igen handskrift")
+
 
 *(Alt‑text: “exempel på hur man känner igen handskrift som visar en skannad handskriven anteckning”)*
 

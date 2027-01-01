@@ -95,7 +95,7 @@ Inbäddning tar bort behovet av att skicka en separat licensfil, minskar risken 
 
 > **Pro tip:** Öppna *Object Browser* eller kör `Assembly.GetExecutingAssembly().GetManifestResourceNames()` i en snabb konsolapp för att lista alla inbäddade resurser. Detta hjälper dig att undvika stavfel när du senare **retrieve manifest resource stream**.  
 > 
-> ![how to set aspose license in C# example](path/to/image.png "how to set aspose license in C# example")
+> 
 
 ## Hur du laddar den inbäddade licensen vid körning
 

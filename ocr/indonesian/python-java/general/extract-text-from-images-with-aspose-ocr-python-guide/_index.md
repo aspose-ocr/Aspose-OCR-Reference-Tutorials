@@ -43,7 +43,7 @@ Pada akhir tutorial, Anda akan memiliki skrip yang dapat **mengekstrak teks dari
 
 ---
 
-![Contoh ekstrak teks dari gambar](/images/ocr-extract-text.png "ekstrak teks dari gambar")
+
 
 *Image alt text: “ekstrak teks dari gambar menggunakan Aspose OCR di Python”*
 

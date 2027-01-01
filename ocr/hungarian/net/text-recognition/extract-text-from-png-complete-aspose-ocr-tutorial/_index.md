@@ -213,4 +213,4 @@ Készen állsz a következő lépésre? Próbáld ki a PNG‑t egy beolvasott bi
 
 Boldog kódolást, és legyen az OCR mindig pontos!
 
-![Extract text from png example](/images/extract-text-from-png.png "extract text from png – Aspose OCR demo")
+

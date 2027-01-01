@@ -243,4 +243,4 @@ Hello World
 
 Έχετε περισσότερες ερωτήσεις; Αφήστε ένα σχόλιο, δοκιμάστε τον κώδικα στα δικά σας έγγραφα, και καλή προγραμματιστική! 
 
-![c# OCR tutorial screenshot showing console output](/images/csharp-ocr-tutorial.png "c# OCR tutorial – παράδειγμα εξόδου κονσόλας")
+

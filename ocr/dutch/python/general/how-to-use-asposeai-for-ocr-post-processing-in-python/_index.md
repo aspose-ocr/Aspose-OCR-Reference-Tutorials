@@ -203,6 +203,6 @@ Veel programmeerplezier!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementaties in je eigen projecten te verkennen.
 
-- [hoe OCR uit te voeren met Aspose AI – Stapsgewijze gids](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
-- [Hoe OCR‑resultaten te corrigeren met Aspose OCR en Hugging Face – Stapsgewijs](/ocr/english/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
-- [Hoe OCR‑resources vrij te geven in Python – Stapsgewijze gids](/ocr/english/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/)
+- [hoe OCR uit te voeren met Aspose AI – Stapsgewijze gids](/ocr/nl/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
+- [Hoe OCR‑resultaten te corrigeren met Aspose OCR en Hugging Face – Stapsgewijs](/ocr/nl/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
+- [Hoe OCR‑resources vrij te geven in Python – Stapsgewijze gids](/ocr/nl/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/)

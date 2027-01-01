@@ -39,7 +39,7 @@ V tomto tutoriálu projdeme celý proces: od instalace knihovny, povolení autom
 
 Žádné další nástroje třetích stran nejsou potřeba. Knihovna interně provádí narovnání, OCR a dokonce i detekci jazyka.
 
-![jak narovnat obrázek příklad](/images/deskew-example.png "jak narovnat obrázek pomocí Aspose OCR")
+
 
 ## Krok 1: Nastavení projektu a instalace Aspose.OCR
 

@@ -211,5 +211,5 @@ Tiếp theo, khám phá các chủ đề liên quan như tiền xử lý ảnh *
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ, kèm giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to perform OCR on image using Aspose OCR and AI post‑processor in Python](/ocr/english/python/general/how-to-perform-ocr-on-image-using-aspose-ocr-and-ai-post-pro/)
-- [How to Set Language in Aspose OCR with Python – Full Guide](/ocr/english/python-java/general/how-to-set-language-in-aspose-ocr-with-python-full-guide/)
+- [How to perform OCR on image using Aspose OCR and AI post‑processor in Python](/ocr/vi/python/general/how-to-perform-ocr-on-image-using-aspose-ocr-and-ai-post-pro/)
+- [How to Set Language in Aspose OCR with Python – Full Guide](/ocr/vi/python-java/general/how-to-set-language-in-aspose-ocr-with-python-full-guide/)

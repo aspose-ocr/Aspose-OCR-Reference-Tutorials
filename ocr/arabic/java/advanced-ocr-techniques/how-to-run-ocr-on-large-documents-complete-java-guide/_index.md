@@ -146,7 +146,7 @@ Page 2: Additional text recognized on the second page.
 
 يظهر إخراج وحدة التحكم أن خط الأنابيب يعمل من البداية إلى النهاية لـ **how to run OCR** على مستند ممسوح ضوئيًا كبير.  
 
-![كيفية تشغيل OCR على صورة TIFF ممسوحة](/images/ocr-java-example.png "توضيح لكيفية تشغيل OCR على صورة TIFF ممسوحة")  
+  
 
 [كيفية تشغيل OCR على صورة TIFF ممسوحة](/images/ocr-java-example.png "توضيح لكيفية تشغيل OCR على صورة TIFF ممسوحة")  
 

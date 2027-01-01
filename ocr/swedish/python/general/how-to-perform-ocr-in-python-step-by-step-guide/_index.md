@@ -70,7 +70,7 @@ image_path = "YOUR_DIRECTORY/multilingual.png"  # replace with your actual path
 engine.load_image(image_path)
 ```
 
-> ![exempel på hur man utför OCR](/images/ocr-example.png "hur man utför OCR på en flerspråkig bild")
+> 
 
 **Varför detta är viktigt:**  
 `load_image`‑anropet läser pixeldata till minnet och förbereder den för OCR‑algoritmen. Om bilden är stor kan motorn automatiskt skala ner den; du kan finjustera detta senare med `engine.set_max_resolution(3000)` för högupplösta skanningar.

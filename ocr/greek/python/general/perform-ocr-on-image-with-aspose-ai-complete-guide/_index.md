@@ -63,7 +63,7 @@ url: /el/python/general/perform-ocr-on-image-with-aspose-ai-complete-guide/
 
 Δεν απαιτείται προηγούμενη εμπειρία με το Aspose — απλώς ένα λειτουργικό περιβάλλον Python 3 και μια εικόνα της επιλογής σας. Ας ξεκινήσουμε.
 
-![Παράδειγμα διεξαγωγής OCR σε εικόνα](image.png "Διάγραμμα που δείχνει τη ροή OCR – perform OCR on image")
+
 
 ## Βήμα 1 – Αρχικοποίηση της Μηχανής OCR και Φόρτωση της Εικόνας Σας
 
@@ -234,5 +234,5 @@ ai.free_resources()
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Χρησιμοποιήσετε το Aspose OCR για Αποτέλεσμα JSON στην Αναγνώριση Εικόνας](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Αναγνώριση κειμένου εικόνας με Aspose OCR για πολλαπλές γλώσσες](/ocr/english/net/ocr-settings/working-with-different-languages/)
+- [Πώς να Χρησιμοποιήσετε το Aspose OCR για Αποτέλεσμα JSON στην Αναγνώριση Εικόνας](/ocr/el/net/text-recognition/get-result-as-json/)
+- [Αναγνώριση κειμένου εικόνας με Aspose OCR για πολλαπλές γλώσσες](/ocr/el/net/ocr-settings/working-with-different-languages/)

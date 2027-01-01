@@ -289,10 +289,10 @@ Onthoud dat de sleutel tot betrouwbare OCR goed bronmateriaal is: duidelijke let
 
 Heb je vragen of een lastig beeld dat niet meewerkt? Laat een reactie achter hieronder, en happy coding!  
 
-![ocr russian text example](ocr-russian-example.png){alt="ocr russisch tekst voorbeeld"}
+
 
 ## Gerelateerde tutorials
 
-- [Afbeeldingstekst extraheren in C# met taalkeuze via Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [tekstafbeelding herkennen met Aspose OCR voor meerdere talen](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Tekst uit afbeelding extraheren met Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
+- [Afbeeldingstekst extraheren in C# met taalkeuze via Aspose.OCR](/ocr/nl/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [tekstafbeelding herkennen met Aspose OCR voor meerdere talen](/ocr/nl/net/ocr-settings/working-with-different-languages/)
+- [Tekst uit afbeelding extraheren met Aspose.OCR .NET](/ocr/nl/net/image-and-drawing-recognition/)

@@ -212,7 +212,7 @@ Vous disposez maintenant d'un flux de travail complet, de bout en bout, pour **e
 
 Essayez les étapes, expérimentez les options de configuration, et vous verrez rapidement le temps que vous économisez par rapport à la construction d'un pipeline OCR à partir de zéro. Bon codage !
 
-![Diagram showing OCR workflow to extract text from image](/images/ocr-workflow.png "recognize text from image workflow")
+
 
 ---
 

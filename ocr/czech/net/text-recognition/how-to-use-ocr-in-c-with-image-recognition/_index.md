@@ -176,6 +176,6 @@ Neváhejte upravit kód podle svého konkrétního případu použití a šťast
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Použít Windows.Media.Ocr k rozpoznání textového obrázku v C# – Kompletní OCR průvodce](/ocr/english/net/text-recognition/recognize-text-image-in-c-full-ocr-guide/)
-- [Jak používat OCR v C# – Asynchronní extrakce textu z obrázku](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-asynchronously/)
-- [Jak používat OCR v C# – Extrakce textu z obrázku s Aspose OCR](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-with-aspose-ocr/)
+- [Použít Windows.Media.Ocr k rozpoznání textového obrázku v C# – Kompletní OCR průvodce](/ocr/cs/net/text-recognition/recognize-text-image-in-c-full-ocr-guide/)
+- [Jak používat OCR v C# – Asynchronní extrakce textu z obrázku](/ocr/cs/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-asynchronously/)
+- [Jak používat OCR v C# – Extrakce textu z obrázku s Aspose OCR](/ocr/cs/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-with-aspose-ocr/)

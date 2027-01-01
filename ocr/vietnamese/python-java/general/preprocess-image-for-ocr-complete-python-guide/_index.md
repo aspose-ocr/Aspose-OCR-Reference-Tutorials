@@ -257,7 +257,7 @@ def batch_extract(folder: str):
 
 ## Tóm tắt bằng hình ảnh
 
-![ví dụ tiền xử lý ảnh cho OCR](/images/ocr_preprocess_example.png "Sơ đồ mô tả pipeline tiền xử lý ảnh cho OCR: deskew → binarize → denoise → OCR engine")
+
 
 *Sơ đồ minh họa mỗi giai đoạn của quy trình **preprocess image for OCR**, từ bản quét thô đến đầu ra văn bản cuối cùng.*
 
@@ -275,6 +275,6 @@ Chúc lập trình vui vẻ, và hy vọng kết quả OCR của bạn luôn tro
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có ví dụ mã hoàn chỉnh, hoạt động, kèm theo giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Trích xuất văn bản từ ảnh bằng Aspose OCR – Hướng dẫn từng bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Tính góc nghiêng cho tiền xử lý ảnh OCR](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
-- [Cách đặt giá trị ngưỡng trong nhận dạng ảnh OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Trích xuất văn bản từ ảnh bằng Aspose OCR – Hướng dẫn từng bước](/ocr/vi/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Tính góc nghiêng cho tiền xử lý ảnh OCR](/ocr/vi/net/skew-angle-calculation/calculate-skew-angle/)
+- [Cách đặt giá trị ngưỡng trong nhận dạng ảnh OCR](/ocr/vi/net/ocr-settings/set-threshold-value/)

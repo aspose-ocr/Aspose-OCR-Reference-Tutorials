@@ -243,4 +243,4 @@ Se sei pronto per il passo successivo, prova a far passare JPEG o TIFF nella ste
 
 Hai domande su casi limite, ottimizzazione delle prestazioni o licenze? Lascia un commento o contatta la community di Aspose—buon coding!
 
-![Extract text from PNG example](extract-text-png.png "Extract text from PNG using Aspose OCR")
+

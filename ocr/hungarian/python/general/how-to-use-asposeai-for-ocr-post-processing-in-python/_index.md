@@ -204,6 +204,6 @@ Boldog kódolást!
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [how to run OCR with Aspose AI – Step‑by‑Step Guide](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
-- [How to Correct OCR Results with Aspose OCR and Hugging Face – Step‑by‑Step](/ocr/english/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
-- [How to Free OCR Resources in Python – Step‑by‑Step Guide](/ocr/english/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/)
+- [how to run OCR with Aspose AI – Step‑by‑Step Guide](/ocr/hu/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
+- [How to Correct OCR Results with Aspose OCR and Hugging Face – Step‑by‑Step](/ocr/hu/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
+- [How to Free OCR Resources in Python – Step‑by‑Step Guide](/ocr/hu/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/)

@@ -271,6 +271,6 @@ Có câu hỏi, hoặc phát hiện một mẹo thông minh? Để lại bình l
 
 Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Đặt License và Xác Minh License Aspose.OCR trong Java](/ocr/english/java/ocr-basics/set-license/)
-- [Trích Xuất Văn Bản từ Hình Ảnh Java với Chế Độ Phát Hiện Vùng của Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Cách Tính Góc Nghiêng trong Java bằng Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
+- [Cách Đặt License và Xác Minh License Aspose.OCR trong Java](/ocr/vi/java/ocr-basics/set-license/)
+- [Trích Xuất Văn Bản từ Hình Ảnh Java với Chế Độ Phát Hiện Vùng của Aspose.OCR](/ocr/vi/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Cách Tính Góc Nghiêng trong Java bằng Aspose.OCR](/ocr/vi/java/ocr-basics/calculate-skew-angle/)

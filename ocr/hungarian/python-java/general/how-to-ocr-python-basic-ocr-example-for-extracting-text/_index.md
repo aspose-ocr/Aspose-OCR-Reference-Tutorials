@@ -180,4 +180,4 @@ Nyugodtan kísérletezz – cseréld le az OCR backendet, finomítsd az előfeld
 
 Van kérdésed a szélsőséges esetekről, nyelvi csomagokról vagy a teljesítményhangolásról? Hagyj egy megjegyzést alább, és jó kódolást!
 
-![hogyan OCR Python példája](/images/ocr-python-example.png "Képernyőkép a how to ocr python szkript kimenetéről")
+

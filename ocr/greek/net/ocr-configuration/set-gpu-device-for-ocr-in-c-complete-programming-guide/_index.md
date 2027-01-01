@@ -231,4 +231,4 @@ class GpuDemo
 
 Μη διστάσετε να αφήσετε σχόλιο αν αντιμετωπίσετε δυσκολίες, και καλή προγραμματιστική διασκέδαση!
 
-![Diagram showing how to set GPU device for OCR processing](set-gpu-device.png "set GPU device")
+

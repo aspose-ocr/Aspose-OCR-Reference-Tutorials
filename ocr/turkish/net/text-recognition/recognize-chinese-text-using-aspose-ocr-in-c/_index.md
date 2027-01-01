@@ -249,4 +249,4 @@ Sonraki adımda, **görüntüden metin çıkarma** PDF'leri, çoklu dil algılam
 
 Kodlamaktan keyif alın, ve bir sorunla karşılaşırsanız, Çince dil paketinin gerçekten yüklü olduğunu iki kez kontrol etmeyi unutmayın. Çevrim dışı **çince metin tanıma**'ya ilk denemenizde en yaygın sorun budur.
 
-![OCR akışını gösteren diyagram (çince metin tanıma)](ocr-flow.png)
+

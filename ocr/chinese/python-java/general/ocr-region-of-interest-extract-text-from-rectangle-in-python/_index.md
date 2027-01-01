@@ -220,6 +220,6 @@ Amount: 1,245.67
 
 ## 接下来你应该学习什么？
 
-- [通过在 OCR 中准备矩形来提取图像文本](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [使用 Aspose.OCR 检测区域模式在 Java 中提取图像文本](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [提取图像文本 – 使用 Aspose.OCR for .NET 进行 OCR 优化](/ocr/english/net/ocr-optimization/)
+- [通过在 OCR 中准备矩形来提取图像文本](/ocr/zh/net/ocr-optimization/prepare-rectangles/)
+- [使用 Aspose.OCR 检测区域模式在 Java 中提取图像文本](/ocr/zh/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [提取图像文本 – 使用 Aspose.OCR for .NET 进行 OCR 优化](/ocr/zh/net/ocr-optimization/)

@@ -70,7 +70,7 @@ In this tutorial we’ll walk through the exact steps to **convert image to PDF*
 
 ---
 
-![Create searchable PDF example showing an invoice image turned into a PDF with hidden text layer](/images/create-searchable-pdf.png)
+
 
 ## Step 1: Initialize the OCR Engine – **how to ocr image**
 

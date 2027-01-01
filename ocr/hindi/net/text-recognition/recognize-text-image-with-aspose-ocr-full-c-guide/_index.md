@@ -38,7 +38,7 @@ url: /hi/net/text-recognition/recognize-text-image-with-aspose-ocr-full-c-guide/
 
 अच्छी खबर? Aspose OCR के साथ आप कुछ ही लाइनों में **टेक्स्ट इमेज पहचान** कर सकते हैं, फिर तुरंत **इमेज को ePub में बदल** सकते हैं, एक **इमेज को txt OCR** फ़ाइल में सहेज सकते हैं, और यहाँ तक कि **OCR Excel** स्प्रेडशीट्स को निर्यात कर सकते हैं। चलिए सीधे एक कार्यशील समाधान की ओर बढ़ते हैं।
 
-![पाठ छवि पहचान उदाहरण](ocr_flow.png "पाठ छवि पहचान उदाहरण")
+
 
 ## आपको क्या चाहिए
 
@@ -204,6 +204,6 @@ class ExportDemo
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करेंगे।
 
-- [Aspose.OCR for .NET का उपयोग करके इमेज से टेक्स्ट निकालना कैसे करें](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Aspose.OCR के साथ भाषा चयन के साथ इमेज टेक्स्ट निकालें C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [इमेज को टेक्स्ट में बदलें – URL से इमेज पर OCR करें](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Aspose.OCR for .NET का उपयोग करके इमेज से टेक्स्ट निकालना कैसे करें](/ocr/hi/net/text-recognition/get-recognition-result/)
+- [Aspose.OCR के साथ भाषा चयन के साथ इमेज टेक्स्ट निकालें C#](/ocr/hi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [इमेज को टेक्स्ट में बदलें – URL से इमेज पर OCR करें](/ocr/hi/net/ocr-optimization/perform-ocr-on-image-from-url/)

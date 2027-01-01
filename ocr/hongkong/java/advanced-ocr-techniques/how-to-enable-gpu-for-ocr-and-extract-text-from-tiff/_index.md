@@ -72,7 +72,7 @@ url: /zh-hant/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-and-extract
 
 沒有 Maven？只需將 JAR 放入 classpath 即可。
 
-![如何在 Java 中啟用 GPU 進行 OCR 教學](gpu-ocr.png)
+
 
 [如何在 Java 中啟用 GPU 教學](gpu-ocr.png)
 

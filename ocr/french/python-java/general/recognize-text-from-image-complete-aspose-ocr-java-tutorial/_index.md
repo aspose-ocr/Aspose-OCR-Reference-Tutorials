@@ -40,7 +40,7 @@ Aucune bibliothèque native supplémentaire, aucune clé cloud—juste du Java p
 
 ---
 
-![recognize text from image using Aspose OCR](image.png)
+
 
 *Alt text: recognize text from image using Aspose OCR*
 

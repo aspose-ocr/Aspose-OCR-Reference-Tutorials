@@ -39,7 +39,7 @@ Den goda nyheten? Med Aspose OCR för Python kan du **konvertera text från skan
 
 När du är klar har du ett återanvändbart skript som kan **extrahera text från bilder** på begäran—perfekt för att automatisera datainmatning, indexera dokument eller mata nerströms‑NLP‑pipelines.
 
-![Exempel på extrahering av text från bilder](/images/ocr-extract-text.png "extrahera text från bilder")
+
 
 *Bildens alt‑text: “extrahera text från bilder med Aspose OCR i Python”*
 

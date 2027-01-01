@@ -200,4 +200,4 @@ Pronto para o próximo passo? Experimente alimentar uma página PDF convertida e
 
 Se tiver dúvidas sobre performance, suporte a idiomas ou tratamento de erros, sinta‑se à vontade para deixar um comentário abaixo. Boa codificação e aproveite para transformar essas imagens em texto puro!  
 
-![how to use OCR diagram](ocr-process.png "Diagram showing the OCR workflow from image loading to text extraction")
+

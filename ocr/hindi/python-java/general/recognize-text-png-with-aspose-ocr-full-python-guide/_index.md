@@ -171,7 +171,7 @@ def ocr_folder(folder_path: str, output_folder: str):
 
 नीचे कंसोल आउटपुट की एक छोटी स्क्रीनशॉट है। alt टेक्स्ट में मुख्य कीवर्ड शामिल है, जिससे SEO आवश्यकता पूरी होती है।
 
-![recognize text png example](path/to/console_screenshot.png "Console output after running the OCR script – recognize text png")
+
 
 ---
 

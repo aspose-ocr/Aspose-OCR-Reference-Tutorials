@@ -227,4 +227,4 @@ Give it a spin with your own documents, experiment with different languages, and
 - **Post‑OCR cleanup** using regular expressions to normalize dates, amounts, or IDs.  
 - **Integrate with Azure Cognitive Services** if you need cloud‑based OCR with additional features.  
 
-Feel free to drop a comment if you hit any snags, or share how you’ve extended this basic flow. Happy coding!   (Image: ![OCR result screenshot showing extracted text](/images/ocr-result.png){.align-center alt="how to use OCR example output"} )
+Feel free to drop a comment if you hit any snags, or share how you’ve extended this basic flow. Happy coding!   (Image:  )

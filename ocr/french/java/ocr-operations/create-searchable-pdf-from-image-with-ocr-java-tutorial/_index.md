@@ -188,4 +188,4 @@ Vous pouvez maintenant **convertir une image en PDF**, **reconnaître du texte �
 
 Des questions sur les cas limites, la licence ou l’optimisation des performances ? Laissez un commentaire ci‑dessous, et bon codage ! 
 
-![Diagramme illustrant le pipeline OCR – créer un PDF consultable](/images/ocr-pipeline.png "Diagramme de création d’un PDF consultable")
+

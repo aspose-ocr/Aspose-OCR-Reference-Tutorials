@@ -200,4 +200,4 @@ Redo för nästa steg? Prova att mata in en PDF‑sida konverterad till bild, ex
 
 Om du har frågor om prestanda, språkstöd eller felhantering, lämna gärna en kommentar nedan. Lycka till med kodandet, och njut av att förvandla bilder till ren text!  
 
-![how to use OCR diagram](ocr-process.png "Diagram som visar OCR‑arbetsflödet från bildladdning till textutvinning")
+

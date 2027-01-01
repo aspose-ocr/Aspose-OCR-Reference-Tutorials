@@ -169,7 +169,7 @@ except ocr.OcrError as e:
 
 Dưới đây là ảnh chụp màn hình của mẫu hoá đơn chúng tôi dùng trong bản demo. Lưu ý độ nghiêng nhẹ—đó chính là thứ mà `auto_skew` sửa chữa.
 
-![cách thực hiện OCR trên một hoá đơn](/images/ocr-example.png)
+
 
 *Alt text:* cách thực hiện OCR trên hình ảnh hoá đơn, hiển thị việc tự động chỉnh độ nghiêng.
 

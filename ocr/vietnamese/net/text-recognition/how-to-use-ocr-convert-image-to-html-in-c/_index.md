@@ -40,7 +40,7 @@ Nếu bạn tò mò về **trích xuất văn bản từ hình ảnh** cho các 
 
 ---
 
-![Sơ đồ minh họa cách sử dụng OCR để chuyển hình ảnh sang HTML](/images/ocr-process.png){alt="Sơ đồ minh họa cách sử dụng OCR để chuyển hình ảnh sang HTML"}
+
 
 ## Bước 1: Thiết Lập Dự Án và Thêm Thư Viện OCR
 

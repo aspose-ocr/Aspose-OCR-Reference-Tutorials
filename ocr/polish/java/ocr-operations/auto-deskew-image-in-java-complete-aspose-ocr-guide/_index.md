@@ -193,12 +193,12 @@ Wypróbuj go na własnych zdjęciach, dostosuj próg pewności i obserwuj, jak k
 
 Jeśli napotkasz problemy, zostaw komentarz poniżej lub sprawdź oficjalną dokumentację Java Aspose pod kątem najnowszych zmian API. Szczęśliwego kodowania i niech Twoje skany zawsze będą wypoziomowane! 
 
-![Diagram ilustrujący automatyczne prostowanie nachylonego obrazu przed wyodrębnianiem OCR – proces auto deskew image](auto-deskew-diagram.png "przepływ pracy auto deskew image")
+
 
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak obliczyć kąt pochylenia w Javie przy użyciu Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
-- [Rozpoznawanie tekstu na obrazie z Aspose OCR – Pełny samouczek Java OCR](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Wyodrębnianie tekstu z obrazu w Javie z Aspose.OCR w trybie wykrywania obszarów](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Jak obliczyć kąt pochylenia w Javie przy użyciu Aspose.OCR](/ocr/pl/java/ocr-basics/calculate-skew-angle/)
+- [Rozpoznawanie tekstu na obrazie z Aspose OCR – Pełny samouczek Java OCR](/ocr/pl/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Wyodrębnianie tekstu z obrazu w Javie z Aspose.OCR w trybie wykrywania obszarów](/ocr/pl/java/ocr-operations/perform-ocr-detect-areas-mode/)

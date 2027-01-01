@@ -158,7 +158,7 @@ Những mẹo này giúp pipeline OCR của bạn luôn ổn định, ngay cả 
 
 ## Tham chiếu hình ảnh
 
-![how to set language in Aspose OCR example](image.png "Screenshot showing how to set language in Aspose OCR Python example")
+
 
 *Alt text:* **cách thiết lập ngôn ngữ** screenshot minh họa việc gán thuộc tính ngôn ngữ trong IDE Python.
 

@@ -196,7 +196,7 @@ class Program
 
 ## ビジュアルサマリー
 
-![Aspose OCR GPU example showing console output with character count](aspose-ocr-gpu-example.png "aspose ocr gpu")
+
 
 ## 結論
 

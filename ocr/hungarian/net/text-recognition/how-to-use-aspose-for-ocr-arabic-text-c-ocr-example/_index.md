@@ -207,7 +207,7 @@ Az Aspose OCR képes egy PDF-ből kinyert bitmapen dolgozni. Először konvertá
 
 ## Vizuális segédlet
 
-![hogyan használjuk az aspose OCR példát](/images/aspose-ocr-arabic.png "hogyan használjuk az aspose OCR példát – C# kód képernyőkép")
+
 
 A fenti képernyőkép a teljes példa futtatása után a konzol kimenetét mutatja.
 

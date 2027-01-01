@@ -85,7 +85,7 @@ print(ocr_result.text[:200])  # Show first 200 characters for sanity check
 
 Η ιδιότητα `ocr_result.text` περιέχει τη ακατέργαστη συμβολοσειρά που εξήχθη από την εικόνα. Σε αυτό το στάδιο πιθανότατα θα παρατηρήσετε περιττά σημεία στίξης, ιδιαιτερότητες στις αλλαγές γραμμής ή ακόμη και μερικές λανθασμένες λέξεις—ακριβώς το πρόβλημα που θέλαμε να λύσουμε.
 
-![convert image to text workflow](image.png){alt="convert image to text workflow diagram"}
+
 
 ---
 

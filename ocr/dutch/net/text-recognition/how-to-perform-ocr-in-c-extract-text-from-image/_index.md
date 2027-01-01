@@ -46,7 +46,7 @@ Aan het einde van deze tutorial kun je:
 
 Als een van deze onbekend klinkt, geen zorgen. De stappen hieronder bevatten het exacte NuGet‑commando om Aspose OCR binnen te halen, en de code is volledig zelfstandig.
 
-![voorbeeld van OCR uitvoeren](/images/ocr-demo.png "voorbeeld van OCR uitvoeren in C# voorbeeld")
+
 
 ## Stap 1 – Installeer Aspose OCR en voeg namespaces toe
 

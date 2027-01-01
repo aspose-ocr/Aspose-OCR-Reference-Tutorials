@@ -39,7 +39,7 @@ Nous utiliserons la bibliothèque Aspose.OCR car elle fournit la confiance par s
 
 C’est tout. Si vous avez ces éléments, vous êtes prêt à démarrer.
 
-![Illustration de la réalisation d'OCR montrant une application console C# traitant un PNG](ocr-example.png "Comment réaliser l'OCR en C#")
+
 
 *Texte alternatif de l'image : illustration de la réalisation d'OCR montrant une application console C# traitant un PNG.*
 

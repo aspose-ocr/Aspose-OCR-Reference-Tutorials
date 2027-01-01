@@ -242,4 +242,4 @@ Provalo sui tuoi PDF, modifica la lista delle pagine e osserva quanto rapidament
 
 ---
 
-![how to ocr pdf](/images/how-to-ocr-pdf.png "how to OCR PDF – Aspose OCR example")
+

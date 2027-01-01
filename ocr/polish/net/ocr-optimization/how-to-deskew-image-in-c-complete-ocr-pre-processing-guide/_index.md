@@ -61,7 +61,7 @@ Zanim zaczniemy, upewnij się, że masz:
 
 To wszystko. Bez dodatkowych natywnych bibliotek, bez kontenerów Docker — czysty kod zarządzany.
 
-![Diagram showing how to deskew image, denoise, boost contrast, then OCR](/images/ocr-pipeline.png "How to deskew image workflow – preprocessing steps before OCR")
+
 
 *Tekst alternatywny obrazu: „Przebieg prostowania obrazu, odszumiania, zwiększania kontrastu i OCR.”*
 
@@ -224,6 +224,6 @@ Miłego kodowania i niech Twoje wyniki OCR będą krystalicznie czyste!
 
 ## Powiązane tutoriale
 
-- [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/pl/net/ocr-optimization/preprocessing-filters-for-image/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/pl/net/ocr-optimization/prepare-rectangles/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/pl/net/ocr-settings/set-threshold-value/)

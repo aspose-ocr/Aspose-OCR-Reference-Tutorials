@@ -100,7 +100,7 @@ Aspose OCR은 **50개 이상의 입력 이미지 형식**(PNG, JPEG, TIFF, BMP, 
 
 그게 전부입니다. 추가 프레임워크나 무거운 네이티브 종속성이 없습니다.
 
-![이미지에서 텍스트 추출 Java 예제](extract-text-from-image-java.png "이미지에서 텍스트 추출 Java 예제")
+
 
 예시 이미지를 확인하세요: [이미지에서 텍스트 추출 Java 예제](extract-text-from-image-java.png "이미지에서 텍스트 추출 Java 예제")
 

@@ -284,4 +284,4 @@ Next steps? Try feeding the JSON into a front‑end that draws the bounding boxe
 
 Got more questions about OCR, Aspose, or JSON handling? Drop a comment below, and happy coding! 
 
-![Receipt image example for recognize text from image](receipt.jpg "Receipt image example")
+

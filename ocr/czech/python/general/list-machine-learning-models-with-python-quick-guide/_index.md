@@ -165,7 +165,7 @@ Není tak čitelný jako vícekroková verze, ale ukazuje, že **list models wit
 
 ## Ilustrační obrázek
 
-![list machine learning models diagram showing import → query → output flow](image.png "Diagram of the model‑listing process")
+
 
 *Alt text*: “list machine learning models diagram illustrating import, query, and output steps”
 

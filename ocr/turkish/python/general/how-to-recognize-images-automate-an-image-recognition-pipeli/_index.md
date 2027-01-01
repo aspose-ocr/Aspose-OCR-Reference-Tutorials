@@ -37,7 +37,7 @@ Bu öğreticide, **görüntüleri nasıl toplu işleyebileceğinizi**, her birin
 
 > **Prerequisites:** Python 3.8+, functions ve döngüler hakkında temel bilgi ve işlemek istediğiniz birkaç görüntü dosyası (veya yolu). Çekirdek örnek için dış kütüphaneler gerekmez, ancak gerçek AI SDK'larını nerede ekleyebileceğinizi belirteceğiz.
 
-![Batch işleme hattında görüntüleri tanıma diyagramı](pipeline.png "Görüntüleri tanıma diyagramı")
+
 
 ## Adım 1: Görüntülerinizi Toplu İşleyin – Görüntüleri Verimli Bir Şekilde Nasıl Toplu İşlersiniz
 

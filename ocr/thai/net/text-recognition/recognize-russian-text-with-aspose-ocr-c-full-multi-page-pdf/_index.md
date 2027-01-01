@@ -191,7 +191,7 @@ ocrEngine.Settings.Language = lang;
 
 ## ภาพประกอบ
 
-![ตัวอย่างการจดจำข้อความรัสเซีย](/images/recognize-russian-text.png "ภาพหน้าจอแสดงผลลัพธ์ OCR สำหรับข้อความรัสเซีย")
+
 
 *ภาพด้านบนแสดงผลลัพธ์ในคอนโซลเมื่อทำ **recognize russian text** บน PDF ที่มีหลายภาษา*
 

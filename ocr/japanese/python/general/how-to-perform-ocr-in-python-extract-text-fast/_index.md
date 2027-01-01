@@ -165,7 +165,7 @@ except ocr.OcrError as e:
 
 以下はデモで使用したサンプル請求書のスクリーンショットです。わずかな傾きに注目してください—まさに `auto_skew` が修正するポイントです。
 
-![how to perform OCR on an invoice](/images/ocr-example.png)
+
 
 *Alt text:* 自動傾き補正を示す請求書画像でOCRを実行する様子
 

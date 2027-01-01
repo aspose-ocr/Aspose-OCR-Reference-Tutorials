@@ -192,12 +192,12 @@ public class SpellCorrectDemo {
 
 कोड को चलाएँ, विभिन्न इमेज के साथ प्रयोग करें, और वर्तनी‑सुधार इंजन को आपको आश्चर्यचकित करने दें। कोई प्रश्न या कठिन इमेज जो सहयोग नहीं कर रही है? नीचे टिप्पणी छोड़ें—हैप्पी कोडिंग!  
 
-![Screenshot of OCR output in console – aspose ocr java tutorial](/images/ocr-console-output.png "aspose ocr java tutorial output")
+
 
 ## आगे आप क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोचेज़ को एक्सप्लोर करने में मदद करेंगे।
 
-- [जावा में Aspose.OCR लाइसेंस सेट करने और सत्यापित करने का तरीका](/ocr/english/java/ocr-basics/set-license/)
-- [टेक्स्ट इमेज निकालें – जावा के लिए Aspose.OCR के साथ OCR बेसिक्स](/ocr/english/java/ocr-basics/)
-- [Aspose.OCR डिटेक्ट एरिया मोड के साथ जावा में इमेज से टेक्स्ट निकालें](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [जावा में Aspose.OCR लाइसेंस सेट करने और सत्यापित करने का तरीका](/ocr/hi/java/ocr-basics/set-license/)
+- [टेक्स्ट इमेज निकालें – जावा के लिए Aspose.OCR के साथ OCR बेसिक्स](/ocr/hi/java/ocr-basics/)
+- [Aspose.OCR डिटेक्ट एरिया मोड के साथ जावा में इमेज से टेक्स्ट निकालें](/ocr/hi/java/ocr-operations/perform-ocr-detect-areas-mode/)

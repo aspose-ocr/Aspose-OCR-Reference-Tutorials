@@ -282,10 +282,10 @@ JPG에 “欢迎光临” 문구가 포함되어 있다면 콘솔에 다음과 �
 
 ---
 
-![JPG 이미지에서 중국어 텍스트를 인식하기 위한 C# OCR 사용 방법을 보여주는 콘솔 출력 스크린샷](ocr-chinese-demo.png "OCR 콘솔 출력 예시")
+
 
 ## 관련 튜토리얼
 
-- [Aspose.OCR를 사용한 언어 선택으로 이미지 텍스트 추출 C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [다중 언어를 위한 Aspose OCR 이미지 텍스트 인식](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [OCR에서 사각형을 지정해 이미지 텍스트 추출하기](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Aspose.OCR를 사용한 언어 선택으로 이미지 텍스트 추출 C#](/ocr/ko/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [다중 언어를 위한 Aspose OCR 이미지 텍스트 인식](/ocr/ko/net/ocr-settings/working-with-different-languages/)
+- [OCR에서 사각형을 지정해 이미지 텍스트 추출하기](/ocr/ko/net/ocr-optimization/prepare-rectangles/)

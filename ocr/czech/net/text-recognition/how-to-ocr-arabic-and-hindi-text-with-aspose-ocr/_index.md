@@ -32,7 +32,7 @@ V tomto tutoriálu projdeme kompletním, spustitelným příkladem v C#, který 
 
 > **Pro tip:** Pokud jste ještě nikdy nepoužili Aspose OCR, nejprve nainstalujte NuGet balíček `Aspose.OCR`. Jedná se o operaci jedním kliknutím ve Visual Studiu a stáhne všechny nativní binární soubory, které potřebujete pro rozpoznávání na CPU.
 
-![jak OCR-ovat arabské – ukázka arabského nápisu](/images/arabic-ocr-sample.png "jak OCR-ovat arabské – ukázka arabského nápisu")
+
 
 *Text obrázku:* **jak OCR-ovat arabské – ukázka arabského nápisu**  
 

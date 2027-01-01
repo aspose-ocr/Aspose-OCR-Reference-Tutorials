@@ -37,7 +37,7 @@ url: /th/net/ocr-configuration/how-to-set-license-in-aspose-ocr-complete-c-guide
 
 ไม่จำเป็นต้องใช้ไลบรารีของบุคคลที่สามเพิ่มเติม; ทุกอย่างอยู่ในแพคเกจ Aspose
 
-![ภาพประกอบการตั้งค่าไลเซนส์](image.png "การตั้งค่าไลเซนส์")
+
 
 ## ขั้นตอนที่ 1: ติดตั้งแพคเกจ Aspose.OCR NuGet
 

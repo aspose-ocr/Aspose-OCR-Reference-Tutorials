@@ -35,7 +35,7 @@ url: /zh-hant/net/ocr-configuration/how-to-set-license-in-aspose-ocr-complete-c-
 
 不需要額外的第三方函式庫；所有功能皆包含於 Aspose 套件內。
 
-![設定授權說明圖](image.png "如何設定授權")
+
 
 ## 步驟 1：安裝 Aspose.OCR NuGet 套件
 

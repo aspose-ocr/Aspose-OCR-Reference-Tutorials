@@ -289,10 +289,10 @@ Rappelez‑vous, la clé d’un OCR fiable réside dans la qualité de la source
 
 Des questions ou une image récalcitrante ? Laissez un commentaire ci‑dessous, et bon codage !  
 
-![ocr russian text example](ocr-russian-example.png){alt="exemple de texte OCR russe"}
+
 
 ## Tutoriels associés
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Extract Text from Image Using Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/fr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [recognize text image with Aspose OCR for multiple languages](/ocr/fr/net/ocr-settings/working-with-different-languages/)
+- [Extract Text from Image Using Aspose.OCR .NET](/ocr/fr/net/image-and-drawing-recognition/)

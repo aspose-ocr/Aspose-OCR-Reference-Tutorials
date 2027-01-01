@@ -60,7 +60,7 @@ url: /ko/net/text-recognition/extract-text-from-form-with-aspose-ocr-step-by-ste
 
 이것으로 끝입니다. 나머지 튜토리얼은 이 세 단계가 완료되었다는 전제로 진행됩니다.
 
-![양식에서 텍스트 추출 예시](form-region.png "양식에서 텍스트 추출 예시")
+
 
 *이미지 대체 텍스트: 스캔된 문서에서 강조된 영역을 보여주는 양식에서 텍스트 추출 예시.*
 

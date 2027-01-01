@@ -35,7 +35,7 @@ url: /ja/python/general/how-to-recognize-images-automate-an-image-recognition-pi
 
 > **Prerequisites:** Python 3.8+、関数とループの基本的な知識、処理したい画像ファイル（またはパス）数点。コア例では外部ライブラリは不要ですが、実際の AI SDK を組み込む場所はコメントで示します。
 
-![バッチ処理パイプラインにおける画像認識の概要](pipeline.png "画像認識の方法図")
+
 
 ## Step 1: Batch Your Images – How to Batch Images Efficiently
 

@@ -225,4 +225,4 @@ Boldog kódolást, és legyenek a naplóid mindig olyan tiszták, mint az OCR er
 
 ---
 
-![how to log ai screenshot](image.png "how to log ai example")
+

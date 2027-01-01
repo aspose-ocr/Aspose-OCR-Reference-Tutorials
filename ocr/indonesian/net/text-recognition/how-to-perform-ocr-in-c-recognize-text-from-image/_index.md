@@ -213,7 +213,7 @@ Jika Anda menjalankan di dalam kontainer Docker dengan RAM terbatas, setel `ocrE
 
 ## Visual Overview
 
-![how to perform OCR example in C#](ocr-example.png "how to perform OCR example in C#")
+
 
 *The screenshot shows the complete console output after running the sample code.*
 

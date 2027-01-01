@@ -205,4 +205,4 @@ print(enhanced)   # Output: SMAPLE TXT
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تُبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [معالجة ما بعد OCR – الحصول على خيارات الأحرف](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
+- [معالجة ما بعد OCR – الحصول على خيارات الأحرف](/ocr/ar/net/text-recognition/get-choices-for-recognized-characters/)

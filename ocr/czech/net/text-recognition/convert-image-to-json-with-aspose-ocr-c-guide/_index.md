@@ -237,7 +237,7 @@ Nyní máte trvalý soubor, který můžete poslat dalším službám.
 
 ## Vizualizovaný souhrn
 
-![příklad převodu obrázku na json](convert-image-to-json.png "příklad převodu obrázku na json")
+
 
 *Snímek obrazovky ukazuje výstup JSON payload po spuštění dema.*
 

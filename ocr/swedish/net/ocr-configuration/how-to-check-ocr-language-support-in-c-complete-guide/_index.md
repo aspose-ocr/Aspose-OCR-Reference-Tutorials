@@ -96,7 +96,7 @@ Du kommer att lära dig att:
 
 Ingen extern dokumentation krävs – bara kopiera‑klistra kod och ett fåtal bästa‑praxis‑tips.
 
-![How to check OCR language support diagram](image.png "Diagram showing how to check OCR language support in a C# console app")
+
 [How to check OCR language support diagram](image.png "Diagram showing how to check OCR language support in a C# console app")
 
 ## Snabba svar

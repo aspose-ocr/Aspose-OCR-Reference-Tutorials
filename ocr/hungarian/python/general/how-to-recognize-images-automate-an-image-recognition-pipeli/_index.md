@@ -39,7 +39,7 @@ Ebben az útmutatóban egy teljes, futtatható példán keresztül mutatjuk be, 
 
 > **Előfeltételek:** Python 3.8+, alapvető ismeretek a függvényekről és ciklusokról, valamint néhány képfájl (vagy útvonal), amelyet fel szeretnél dolgozni. A fő példához nincs szükség külső könyvtárakra, de megemlítjük, hol lehet valós AI SDK‑kat csatlakoztatni.
 
-![Képfeldolgozó csővezeték diagramja, amely megmutatja, hogyan ismerjünk fel képeket csoportos feldolgozás során](pipeline.png "Képfelismerés diagram")
+
 
 ## 1. lépés: Csoportosítsd a képeidet – Hogyan csoportosíts képeket hatékonyan
 

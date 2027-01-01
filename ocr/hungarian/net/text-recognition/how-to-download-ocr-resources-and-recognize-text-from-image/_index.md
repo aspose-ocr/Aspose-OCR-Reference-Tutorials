@@ -129,7 +129,7 @@ A program futtatása valami ilyesmit kell, hogy kiírjon:
 
 Ez a hindi „Hello World” kifejezés, amely a képből lett kinyerve – bizonyíték arra, hogy sikeresen **letöltötted az OCR** erőforrásokat, konfiguráltad a motort, és **szöveget ismerkeztél fel képből**.
 
-![Hogyan töltsünk le OCR erőforrásokat diagram](images/ocr-download-diagram.png "Hogyan töltsünk le OCR erőforrásokat")
+
 
 *Kép alternatív szövege: Hogyan töltsünk le OCR erőforrásokat offline feldolgozáshoz.*
 

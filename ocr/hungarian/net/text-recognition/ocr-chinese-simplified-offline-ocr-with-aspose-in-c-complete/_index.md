@@ -77,7 +77,7 @@ Ebben az útmutatóban végigvezetünk egy teljesen működő C# programon, amel
 
 > **Előfeltételek** – Szükséged van .NET 6+ (vagy .NET Framework 4.7.2+), Visual Studio 2022 (vagy bármilyen kedvenc IDE) és egy érvényes Aspose.OCR NuGet licencre. Az internetkapcsolat csak a nyelvi csomagok egyszeri letöltése után nem szükséges.
 
-![ocr chinese simplified example](ocr-chinese-simplified.png "ocr chinese simplified offline demo")
+
 
 ## 1. lépés: Aspose.OCR telepítése és nyelvi csomagok letöltése
 
@@ -274,6 +274,6 @@ További kérdéseid vannak az OCR‑rel, nyelvi csomagokkal vagy a teljesítmé
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)
+- [recognize text image with Aspose OCR for multiple languages](/ocr/hu/net/ocr-settings/working-with-different-languages/)
+- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/hu/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

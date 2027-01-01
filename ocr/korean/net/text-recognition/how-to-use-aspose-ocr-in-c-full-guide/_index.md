@@ -65,7 +65,7 @@ PNG 스크린샷 여러 장에서 텍스트를 추출하는 방법이 궁금하�
 
 이것만 있으면 바로 코딩을 시작할 수 있습니다.
 
-![how to use aspose OCR example](ocr-example.png "Illustration of how to use aspose OCR to process PNG files")
+
 
 ## 1단계: 프로젝트 생성 및 Aspose.OCR 설치
 
@@ -279,6 +279,6 @@ catch (Exception ex)
 
 ## 관련 튜토리얼
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/ko/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extract Text from Images Using OCR Operation on Folders](/ocr/ko/net/ocr-configuration/ocr-operation-with-folder/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/ko/net/ocr-optimization/)

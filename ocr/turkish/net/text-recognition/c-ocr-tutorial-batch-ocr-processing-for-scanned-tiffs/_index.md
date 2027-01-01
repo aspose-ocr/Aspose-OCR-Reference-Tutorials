@@ -38,7 +38,7 @@ Sorunla başlayıp, doğrudan eksiksiz bir çözüme dalacağız ve ardından he
 
 Harici bir kütüphane gerekmiyor; sadece sahip olduğunuz OCR SDK'sı yeterli ve kod .NET 6+ üzerinde sorunsuz çalışıyor. Hazır mısınız? Hadi işe koyulalım.
 
-![Çok sayfalı TIFF'in toplu işleme için OCR boru hattı diyagramı](/images/ocr-pipeline.png "c# OCR eğitimi diyagramı")
+
 
 *Görsel alt metni: c# OCR eğitimi diyagramı, bir TIFF dosyasının toplu OCR işleme sürecini gösteriyor.*
 

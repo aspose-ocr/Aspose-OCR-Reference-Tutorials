@@ -213,6 +213,6 @@ Please remit payment within 30 days.
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานแบบอื่นในโปรเจกต์ของคุณเอง
 
-- [วิธีใช้ AspOCR: ตัวกรองการเตรียมภาพ OCR สำหรับ .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [คำนวณมุมเอียงสำหรับการเตรียมภาพ OCR](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
-- [วิธีตั้งค่าค่าธรณีใน OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [วิธีใช้ AspOCR: ตัวกรองการเตรียมภาพ OCR สำหรับ .NET](/ocr/th/net/ocr-optimization/preprocessing-filters-for-image/)
+- [คำนวณมุมเอียงสำหรับการเตรียมภาพ OCR](/ocr/th/net/skew-angle-calculation/calculate-skew-angle/)
+- [วิธีตั้งค่าค่าธรณีใน OCR Image Recognition](/ocr/th/net/ocr-settings/set-threshold-value/)

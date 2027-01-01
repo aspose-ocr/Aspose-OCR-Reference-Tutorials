@@ -264,12 +264,12 @@ Ahora puedes incrustar esta lógica en aplicaciones más grandes—ya sea un ser
 
 ¿Tienes preguntas sobre casos límite, o quieres compartir un caso de uso interesante? Deja un comentario abajo. ¡Feliz codificación y disfruta convirtiendo imágenes en texto buscable!  
 
-![cómo detectar el idioma a partir de la imagen](ocr-demo.png "Captura de pantalla que muestra cómo detectar el idioma a partir de la imagen usando Python OCR")
+
 
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Extraer texto de imagen con Aspose OCR – Guía paso a paso](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Extraer texto de imagen C# con selección de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Cómo usar AspOCR: filtros de preprocesamiento de imagen OCR para .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Extraer texto de imagen con Aspose OCR – Guía paso a paso](/ocr/es/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Extraer texto de imagen C# con selección de idioma usando Aspose.OCR](/ocr/es/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Cómo usar AspOCR: filtros de preprocesamiento de imagen OCR para .NET](/ocr/es/net/ocr-optimization/preprocessing-filters-for-image/)

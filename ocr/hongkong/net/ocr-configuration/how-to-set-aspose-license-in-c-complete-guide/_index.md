@@ -98,7 +98,7 @@ url: /zh-hant/net/ocr-configuration/how-to-set-aspose-license-in-c-complete-guid
 
 > **小技巧：** 開啟 *Object Browser* 或在快速的 console 應用程式中執行 `Assembly.GetExecutingAssembly().GetManifestResourceNames()` 以列出所有嵌入的資源。這可協助您在稍後 **retrieve manifest resource stream** 時避免拼寫錯誤。  
 > 
-> ![how to set aspose license in C# example](path/to/image.png "how to set aspose license in C# example")
+> 
 
 ## 如何在執行時載入嵌入的授權
 

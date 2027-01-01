@@ -180,4 +180,4 @@ Essayez-le avec vos propres scans bruyants—ajustez les paramètres des filtres
 
 Bon codage, et que votre OCR soit toujours d'une clarté cristalline !
 
-![exemple de prétraitement d'image OCR](/images/ocr-preprocess-example.png "Illustration des étapes de prétraitement pour l'OCR")
+

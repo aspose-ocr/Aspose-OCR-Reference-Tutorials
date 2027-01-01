@@ -214,7 +214,7 @@ That’s the whole program—no external services, no hidden configuration files
 
 ## Vizuális áttekintés
 
-![hogyan engedélyezzük a gpu-t az OCR-hez](gpu-ocr-diagram.png "Diagram, amely a képfeltöltéstől a GPU‑gyorsított OCR-ig mutatja a folyamatot")
+
 
 [hogyan engedélyezzük a gpu-t az OCR-hez](gpu-ocr-diagram.png "Diagram, amely a képfeltöltéstől a GPU‑gyorsított OCR-ig mutatja a folyamatot")
 

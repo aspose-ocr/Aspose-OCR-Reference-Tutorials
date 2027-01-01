@@ -44,7 +44,7 @@ Dalam panduan ini kami akan membahas seluruh proses—memuat gambar yang dipinda
 
 Tidak diperlukan perangkat keras khusus, tidak ada layanan eksternal, dan tidak ada file konfigurasi rahasia. Hanya beberapa referensi NuGet dan Anda siap meluncur.
 
-![Contoh PDF yang dapat dicari](/images/create-searchable-pdf.png "Buat PDF yang dapat dicari dari TIFF yang dipindai menggunakan Aspose OCR")
+
 
 ---
 

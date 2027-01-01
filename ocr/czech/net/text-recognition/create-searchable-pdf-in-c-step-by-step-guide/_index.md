@@ -46,7 +46,7 @@ V tomto průvodci projdeme celý proces – načtení skenovaného obrázku, spu
 
 ---
 
-![Příklad vytvoření prohledávatelného PDF](/images/create-searchable-pdf.png "Vytvoření prohledávatelného PDF ze skenovaného TIFF pomocí Aspose OCR")
+
 
 ---
 

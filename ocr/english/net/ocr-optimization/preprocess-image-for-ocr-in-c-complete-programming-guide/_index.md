@@ -306,7 +306,7 @@ Now any part of your system—web API, background service, or desktop UI—can s
 
 ## Visual Overview (Image)
 
-![Diagram showing the preprocess image for OCR pipeline: input → binary threshold → denoise → OCR engine → output text](preprocess-ocr-pipeline.png "preprocess image for OCR pipeline")
+
 
 *Alt text:* *preprocess image for OCR pipeline illustration*
 
@@ -331,6 +331,6 @@ If you follow the steps above, you’ll see noticeably higher accuracy on noisy 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/net/ocr-settings/set-threshold-value/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/net/text-recognition/get-recognition-result/)

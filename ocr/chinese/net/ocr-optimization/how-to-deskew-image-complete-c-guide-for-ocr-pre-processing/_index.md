@@ -207,4 +207,4 @@ Hello World!
 
 有疑问或遇到仍然不配合的顽固图像？在下方留言，我们一起排查。祝编码愉快！
 
-![如何校正图像倾斜示例](/images/deskew-example.png "Illustration of how to deskew image using Aspose OCR")
+

@@ -331,6 +331,6 @@ Wir haben Ihnen gerade gezeigt, wie man
 
 ## Was sollten Sie als Nächstes lernen?
 
-- [Wie man Tabellen aus Bild mit Aspose.OCR für .NET extrahiert](/ocr/english/net/text-recognition/recognize-table/)
-- [Text aus Bild extrahieren – OCR‑Optimierung mit Aspose.OCR für .NET](/ocr/english/net/ocr-optimization/)
-- [Wie man Text aus Bild extrahiert, indem man Rechtecke für OCR vorbereitet](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Wie man Tabellen aus Bild mit Aspose.OCR für .NET extrahiert](/ocr/de/net/text-recognition/recognize-table/)
+- [Text aus Bild extrahieren – OCR‑Optimierung mit Aspose.OCR für .NET](/ocr/de/net/ocr-optimization/)
+- [Wie man Text aus Bild extrahiert, indem man Rechtecke für OCR vorbereitet](/ocr/de/net/ocr-optimization/prepare-rectangles/)

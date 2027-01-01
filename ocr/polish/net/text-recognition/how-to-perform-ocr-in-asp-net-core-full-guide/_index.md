@@ -154,7 +154,7 @@ Jeśli obraz nie zawiera rozpoznawalnych znaków, ciąg będzie pusty — nic ni
 
 Poniżej znajduje się przykładowy zrzut ekranu, który demonstruje odpowiedź JSON, jaką otrzymasz po udanym żądaniu OCR.
 
-![How to perform OCR result – screenshot of JSON response showing extracted text](/images/ocr-result.png)
+
 
 *Alt text:* **how to perform OCR result screenshot showing extracted text from image**
 
@@ -231,6 +231,6 @@ Miłego kodowania i niech Twój tekst zawsze będzie czytelny!
 
 ## Powiązane tutoriale
 
-- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [How to Use Aspose to Recognize Image from Stream in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/pl/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [How to Use Aspose to Recognize Image from Stream in OCR Image Recognition](/ocr/pl/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/pl/net/ocr-settings/set-threshold-value/)

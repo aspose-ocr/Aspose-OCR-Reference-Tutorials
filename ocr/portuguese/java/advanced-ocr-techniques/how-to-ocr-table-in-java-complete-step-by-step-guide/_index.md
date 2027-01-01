@@ -232,12 +232,12 @@ Pronto para o próximo desafio? Experimente exportar o resultado do OCR para CSV
 
 Feliz codificação, e sinta‑se à vontade para deixar suas perguntas ou histórias de sucesso nos comentários abaixo! 
 
-![exemplo de como fazer OCR de tabela](ocr-table-diagram.png "exemplo de como fazer OCR de tabela")
+
 
 ## O que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como Reconhecer Retângulos de Página para Reconhecimento de Texto OCR em Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-- [Extrair Texto de Imagem Java com Aspose.OCR Modo Detectar Áreas](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [reconhecer imagem de texto com Aspose OCR – Tutorial Completo de OCR Java](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Como Reconhecer Retângulos de Página para Reconhecimento de Texto OCR em Aspose.OCR](/ocr/pt/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [Extrair Texto de Imagem Java com Aspose.OCR Modo Detectar Áreas](/ocr/pt/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [reconhecer imagem de texto com Aspose OCR – Tutorial Completo de OCR Java](/ocr/pt/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

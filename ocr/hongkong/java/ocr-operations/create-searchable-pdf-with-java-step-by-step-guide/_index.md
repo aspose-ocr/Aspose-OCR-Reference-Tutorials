@@ -52,7 +52,7 @@ implementation 'com.aspose:aspose-ocr:23.9'
 
 既然前置作業已完成，讓我們深入程式碼吧。
 
-![建立可搜尋 PDF 的示意圖，顯示掃描文件轉換為可搜尋文字](/images/create-searchable-pdf.png)
+
 
 *圖片說明：create searchable pdf illustration*
 

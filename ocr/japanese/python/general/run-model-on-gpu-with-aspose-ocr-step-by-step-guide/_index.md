@@ -127,7 +127,7 @@ print(result.text)
 
 ## Visual Summary
 
-![GPUでモデルを実行する図](run-model-on-gpu.png "モデルのダウンロード、GPUレイヤー割り当て、推論フローを示す図")
+
 
 *Alt text:* *GPUでモデルを実行する図は、Hugging Face リポジトリのダウンロード、GPU レイヤー設定、Aspose OCR を介した Qwen2.5 モデルの実行を示しています。*
 

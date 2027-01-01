@@ -127,7 +127,7 @@ Thank you for your business!
 
 Se a saída parecer confusa, verifique se o caminho da imagem está correto e se as opções de pré‑processamento estão habilitadas. Muitas vezes, uma rotação sutil ou muito ruído é o culpado.
 
-![exemplo de extração de texto de digitalização](/images/ocr-example.png)
+
 
 *Texto alternativo: captura de tela mostrando extração de texto de digitalização usando Aspose OCR em C#*
 

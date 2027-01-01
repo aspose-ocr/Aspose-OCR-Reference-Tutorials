@@ -117,7 +117,7 @@ var ocrEngine = new OcrEngine
 
 ### 可视化概览  
 
-![展示在设置 “如何启用 GPU” 时 OCR 引擎如何将工作卸载到 GPU 的示意图](/images/enable-gpu-diagram.png){: .center .responsive alt="如何启用 GPU"}
+
 
 [展示在设置 “如何启用 GPU” 时 OCR 引擎如何将工作卸载到 GPU 的示意图](/images/enable-gpu-diagram.png)
 

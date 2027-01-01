@@ -228,7 +228,7 @@ foreach (string file in Directory.GetFiles(folderPath, "*.jpg"))
 
 Pokud chcete v článku vizuální nápovědu, můžete vložit snímek obrazovky výstupu konzole:
 
-![c# OCR tutorial konzolový výstup zobrazující extrahovaný text](/images/ocr-console.png)
+
 
 ## Časté otázky a okrajové případy
 

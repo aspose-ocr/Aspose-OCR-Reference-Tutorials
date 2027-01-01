@@ -241,4 +241,4 @@ Aspose.OCR 可以逐页处理。遍历 `PdfDocument.Pages`，将每页转换为�
 
 有疑问或发现奇怪的边缘情况？在下方留言，我很乐意帮助你微调工作流。祝编码愉快，愿你的 OCR 永远清晰如镜！
 
-![Diagram showing the OCR preprocessing pipeline – extract text from image after noise reduction, adaptive threshold, and deskew](extract-text-from-image-ocr-pipeline.png)
+

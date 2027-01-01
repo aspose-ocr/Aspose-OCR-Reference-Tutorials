@@ -226,4 +226,4 @@ Hindi: नमस्ते दुनिया! यह एक परीक्ष�
 
 祝程式開發順利，文字擷取之旅無錯誤！ 
 
-![how to perform OCR example](/images/ocr-demo.png "how to perform OCR example")
+

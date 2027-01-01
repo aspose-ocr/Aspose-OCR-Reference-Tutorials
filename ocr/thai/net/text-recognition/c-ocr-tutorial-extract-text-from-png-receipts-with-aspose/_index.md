@@ -69,7 +69,7 @@ We'll start by installing the required NuGet package, walk through each line of 
 
 ถ้าคุณมีทั้งหมดนี้แล้ว, ไปเริ่มกันเลย.
 
-![ภาพหน้าจอ c# OCR tutorial](ocr-demo.png "ผลลัพธ์ของ c# OCR tutorial แสดง JSON output")
+
 
 ## c# OCR Tutorial – การตั้งค่า Aspose OCR Engine
 
@@ -206,6 +206,6 @@ Happy coding, and may your receipts always be readable!
 
 ## บทเรียนที่เกี่ยวข้อง
 
-- [ดึงข้อความจากภาพ C# ด้วยการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [ดึงข้อความจากภาพ – การปรับแต่ง OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-optimization/)
-- [วิธีใช้ OCR - จดจำภาพโดยไม่ต้องตรวจจับพื้นที่ข้อความ](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
+- [ดึงข้อความจากภาพ C# ด้วยการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/th/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [ดึงข้อความจากภาพ – การปรับแต่ง OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/th/net/ocr-optimization/)
+- [วิธีใช้ OCR - จดจำภาพโดยไม่ต้องตรวจจับพื้นที่ข้อความ](/ocr/th/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)

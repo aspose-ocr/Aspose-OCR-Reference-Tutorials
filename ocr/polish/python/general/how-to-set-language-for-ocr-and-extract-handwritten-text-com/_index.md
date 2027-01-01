@@ -60,7 +60,7 @@ ocr_engine.recognize_handwritten = True
 
 > **Pro tip:** Jeśli przetwarzasz dokumenty w wielu językach, utwórz osobny silnik dla każdego języka lub dynamicznie zmieniaj `ocr_engine.language` przed każdym wywołaniem. To eliminuje narzut związany z ładowaniem nieużywanych zestawów znaków.
 
-![Screenshot of OCR engine configuration showing how to set language](/images/ocr-set-language.png "How to set language on OCR engine")
+
 
 *Tekst alternatywny obrazu: „Jak ustawić język w ekranie konfiguracji silnika OCR.”*
 

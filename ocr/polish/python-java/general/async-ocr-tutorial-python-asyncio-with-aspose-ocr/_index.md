@@ -188,7 +188,7 @@ Teraz `batch_ocr()` może wywoływać `safe_async_ocr`, zapewniając, że jeden 
 
 ## Wizualny przegląd
 
-![Async OCR tutorial diagram](async-ocr-diagram.png){alt="Diagram przepływu samouczka Async OCR pokazujący pomocnika async_ocr, pętlę zdarzeń i silnik Aspose OCR"}
+
 
 Powyższy diagram wizualizuje przepływ: pętla zdarzeń → `async_ocr` → `OcrEngine` → wątek w tle → wynik z powrotem do pętli.
 
@@ -226,5 +226,5 @@ Szczęśliwego kodowania i niech Twoje wyodrębnianie tekstu będzie zawsze szyb
 
 ## Co powinieneś nauczyć się dalej?
 
-- [Samouczek Aspose OCR – rozpoznawanie znaków optycznych](/ocr/english/)
-- [Jak wykonać OCR tekstu obrazu z językiem przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Samouczek Aspose OCR – rozpoznawanie znaków optycznych](/ocr/pl/)
+- [Jak wykonać OCR tekstu obrazu z językiem przy użyciu Aspose.OCR](/ocr/pl/java/ocr-operations/perform-ocr-language-selection/)

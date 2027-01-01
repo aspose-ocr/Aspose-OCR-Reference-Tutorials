@@ -105,7 +105,7 @@ Total: $1,234.56
 
 เนื้อหาโดยละเอียดจะขึ้นอยู่กับรูปภาพที่คุณป้อน, แต่คุณควรเห็นบล็อกข้อความที่จัดรูปแบบอย่างดีแทนที่จะเป็นอักขระไร้ความหมาย
 
-![Diagram showing the OCR pipeline – run OCR on image, preprocess, load, recognize](/images/ocr-pipeline.png "run OCR on image pipeline diagram")
+
 
 ### ทำไมแต่ละขั้นตอนจึงสำคัญ
 

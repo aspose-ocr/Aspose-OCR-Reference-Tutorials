@@ -185,4 +185,4 @@ Most bemutattuk, hogyan **extract text from image** az Aspose OCR-rel, lefedve
 
 Próbáld ki a saját képernyőképeiden, cseréld ki a nyelvi csomagot arabra vagy kínaira, és lásd, hogyan működik ugyanaz a minta világszerte. Boldog kódolást, és legyen az OCR eredményed mindig kristálytiszta! 
 
-![Extract text from image example](extract-text-from-image.png "Extract text from image example")
+

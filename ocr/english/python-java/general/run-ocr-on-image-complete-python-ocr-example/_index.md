@@ -39,7 +39,7 @@ Before we dive in, make sure you have:
 
 That’s it. No heavyweight dependencies, no external services, just pure Python.
 
-![run OCR on image example showing a scanned invoice](/images/run-ocr-on-image.png)
+
 
 *Alt text: run OCR on image example – scanned invoice being processed*
 

@@ -166,7 +166,7 @@ It’s not as readable as the multi‑step version, but it demonstrates that **l
 
 ## Image illustration
 
-![list machine learning models diagram showing import → query → output flow](image.png "Diagram of the model‑listing process")
+
 
 *Alt text*: “Диаграмма процесса перечисления моделей машинного обучения, показывающая шаги импорт → запрос → вывод”
 

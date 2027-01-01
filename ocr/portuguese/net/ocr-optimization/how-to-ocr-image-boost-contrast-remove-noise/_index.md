@@ -38,7 +38,7 @@ Neste tutorial, percorreremos uma solução completa, de ponta a ponta. Ao final
 
 É isso. Se você tem esses requisitos, podemos ir direto ao código.
 
-![how to ocr image example](/images/ocr-demo.png){alt="exemplo de como fazer OCR em imagem"}
+
 
 ## Etapa 1: Inicializar o Motor OCR – como fazer OCR em imagem corretamente  
 

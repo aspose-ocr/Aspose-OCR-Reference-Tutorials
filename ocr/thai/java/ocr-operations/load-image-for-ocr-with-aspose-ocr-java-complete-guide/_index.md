@@ -47,7 +47,7 @@ Need to **load image for OCR** in a Java application? You’re not the only one 
 
 ไม่จำเป็นต้องมีประสบการณ์กับ Aspose มาก่อน, เพียงแค่ IDE ที่รองรับ Java และไฟล์ภาพขนาดเล็ก. เริ่มกันเลย.
 
-![แผนภาพแสดงกระบวนการโหลดภาพสำหรับ OCR, ใช้การแก้ไขการสะกด, และดึงข้อความ](load-image-ocr.png "แผนภาพการโหลดภาพสำหรับ OCR")
+
 
 ## ขั้นตอนที่ 1 – Load Image for OCR
 
@@ -191,6 +191,6 @@ Happy coding, and may your OCR results always be crystal clear!
 
 ## คุณควรเรียนรู้อะไรต่อไป?
 
-- [วิธี OCR ข้อความจากภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [ดึงข้อความจากภาพ Java ด้วย Aspose.OCR โหมดตรวจจับพื้นที่](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [แปลงภาพเป็นข้อความใน Java ด้วย Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [วิธี OCR ข้อความจากภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/th/java/ocr-operations/perform-ocr-language-selection/)
+- [ดึงข้อความจากภาพ Java ด้วย Aspose.OCR โหมดตรวจจับพื้นที่](/ocr/th/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [แปลงภาพเป็นข้อความใน Java ด้วย Aspose.OCR BufferedImage](/ocr/th/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

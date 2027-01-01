@@ -114,7 +114,7 @@ class DeskewExample
 ```
 
 > **Afbeeldingsvoorbeeld**  
-> ![voorbeeld van hoe een afbeelding te deskewen](/images/deskew-example.png "voorbeeld van hoe een afbeelding te deskewen")
+> 
 
 ### Waarom eerst een Deskew‑filter?
 
@@ -276,6 +276,6 @@ Probeer het op je eigen documenten, pas de filterparameters aan, en zie de OCR�
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe AspOCR te gebruiken: Afbeelding OCR-filters voorbewerken voor .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Hoe een afbeelding OCR‑en – OCR uitvoeren op afbeelding in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [Hoe drempelwaarde in OCR Image Recognition in te stellen](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Hoe AspOCR te gebruiken: Afbeelding OCR-filters voorbewerken voor .NET](/ocr/nl/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Hoe een afbeelding OCR‑en – OCR uitvoeren op afbeelding in OCR Image Recognition](/ocr/nl/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Hoe drempelwaarde in OCR Image Recognition in te stellen](/ocr/nl/net/ocr-settings/set-threshold-value/)

@@ -47,7 +47,7 @@ url: /th/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-and-re
 
 ---
 
-![แผนภาพแสดงกระบวนการ OCR บนรูปถ่าย](path/to/ocr-diagram.png "แผนภาพแสดงกระบวนการ OCR บนรูปถ่าย")
+
 
 ## วิธีใช้ OCR: ตั้งค่า Engine
 

@@ -36,7 +36,7 @@ url: /zh/python-java/general/run-ocr-on-image-complete-python-ocr-example/
 
 就这些。没有笨重的依赖，没有外部服务，纯粹的 Python。
 
-![在图像上运行 OCR 示例，展示一张已扫描的发票](/images/run-ocr-on-image.png)
+
 
 *Alt text: 在图像上运行 OCR 示例 – 正在处理的已扫描发票*
 

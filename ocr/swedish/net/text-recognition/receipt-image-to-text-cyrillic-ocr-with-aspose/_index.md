@@ -113,7 +113,7 @@ OCR completed. Extracted text:
 
 Det är **receipt image to text**‑resultatet du letade efter.
 
-![receipt image to text example](receipt-ocr-example.png "Exempel på en receipt image som konverteras till text")
+
 
 *Image alt text: receipt image to text conversion showing Cyrillic characters extracted by Aspose OCR.*
 

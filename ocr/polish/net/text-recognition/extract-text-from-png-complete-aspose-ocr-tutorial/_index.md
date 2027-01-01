@@ -213,4 +213,4 @@ Gotowy na kolejny krok? Spróbuj zamienić PNG na zeskanowany paragon, dodaj wi�
 
 Miłego kodowania i niech Twój OCR zawsze będzie precyzyjny! 
 
-![Extract text from png example](/images/extract-text-from-png.png "extract text from png – Aspose OCR demo")
+

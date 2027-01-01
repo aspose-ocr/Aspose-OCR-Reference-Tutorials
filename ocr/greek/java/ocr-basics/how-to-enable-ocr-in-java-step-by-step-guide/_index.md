@@ -74,7 +74,7 @@ url: /el/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/
 
 Αυτό είναι όλο. Χωρίς βαριές πλατφόρμες, χωρίς εξωτερικές υπηρεσίες, μόνο απλή Java και Aspose.
 
-![how to enable OCR example](/images/ocr-example.png "Illustration showing how to enable OCR in Java")  
+  
 [how to enable OCR example](/images/ocr-example.png "Illustration showing how to enable OCR in Java")
 
 ## Κλάση AsposeOCR

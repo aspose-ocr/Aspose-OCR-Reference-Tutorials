@@ -202,7 +202,7 @@ Each of these builds on the same core concepts we covered, so you won’t have t
 
 Below is a simple diagram of the data flow.
 
-![Diagram showing image input → Aspose OCR engine → DOCX output (create docx from image)](ocr-flow.png "OCR flow – create docx from image")
+
 
 ---
 

@@ -331,6 +331,6 @@ Size sadece nasıl yapılacağını gösterdik
 
 ## Sonra Ne Öğrenmelisiniz?
 
-- [Aspose.OCR for .NET kullanarak görüntüden tablo nasıl çıkarılır](/ocr/english/net/text-recognition/recognize-table/)
-- [Görüntüden Metin Çıkarma – Aspose.OCR for .NET ile OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
-- [OCR’da Dikdörtgen Hazırlayarak Görüntüden Metin Nasıl Çıkarılır](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Aspose.OCR for .NET kullanarak görüntüden tablo nasıl çıkarılır](/ocr/tr/net/text-recognition/recognize-table/)
+- [Görüntüden Metin Çıkarma – Aspose.OCR for .NET ile OCR Optimizasyonu](/ocr/tr/net/ocr-optimization/)
+- [OCR’da Dikdörtgen Hazırlayarak Görüntüden Metin Nasıl Çıkarılır](/ocr/tr/net/ocr-optimization/prepare-rectangles/)

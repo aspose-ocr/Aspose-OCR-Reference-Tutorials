@@ -50,7 +50,7 @@ url: /el/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-and-re
 
 ---
 
-![Διάγραμμα που δείχνει τη διαδικασία OCR σε μια φωτογραφία](path/to/ocr-diagram.png "Διάγραμμα που δείχνει τη διαδικασία OCR σε μια φωτογραφία")
+
 
 ## Πώς να Χρησιμοποιήσετε OCR: Ρύθμιση της Μηχανής
 

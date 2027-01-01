@@ -200,7 +200,7 @@ Speichern Sie dies als `Program.cs`, stellen Sie die NuGet‑Pakete wieder her (
 
 ## Visuelle Zusammenfassung
 
-![Aspose OCR GPU Beispiel, das die Konsolenausgabe mit Zeichenanzahl zeigt](aspose-ocr-gpu-example.png "aspose ocr gpu")
+
 
 *Der Alt‑Text des Bildes enthält das Hauptkeyword für SEO.*
 

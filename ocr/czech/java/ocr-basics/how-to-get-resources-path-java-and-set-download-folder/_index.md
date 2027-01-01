@@ -174,6 +174,6 @@ public class Downloader {
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich vlastních projektech.
 
-- [Jak nastavit licenci Aspose OCR a ověřit ji v Javě](/ocr/english/java/ocr-basics/set-license/)
-- [Jak číst text z obrázku v Javě pomocí Aspose OCR – Kompletní průvodce](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
-- [Jak povolit OCR v Javě – Průvodce krok za krokem](/ocr/english/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/)
+- [Jak nastavit licenci Aspose OCR a ověřit ji v Javě](/ocr/cs/java/ocr-basics/set-license/)
+- [Jak číst text z obrázku v Javě pomocí Aspose OCR – Kompletní průvodce](/ocr/cs/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
+- [Jak povolit OCR v Javě – Průvodce krok za krokem](/ocr/cs/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/)

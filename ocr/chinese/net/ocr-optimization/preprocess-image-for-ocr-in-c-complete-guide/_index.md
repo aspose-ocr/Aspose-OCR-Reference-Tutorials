@@ -123,7 +123,7 @@ class PreprocessDemo
 
 添加过滤器是一回事，看到效果又是另一回事。下面是一张简单的前后对比示意图（测试时请替换为您自己的截图）。
 
-![Diagram of preprocess image for OCR pipeline](image.png){alt="OCR 预处理图像管道示意图"}
+
 
 左侧显示原始的噪声扫描，右侧则展示经过 **enhance image contrast**、**remove noise from scanned image** 以及去倾斜处理后的同一图像。注意字符变得清晰且独立——正是 OCR 引擎所需要的。
 
@@ -167,6 +167,6 @@ The quick brown fox jumps over the lazy dog.
 
 以下教程涵盖与本指南技术紧密相关的主题，构建在本篇演示的技巧之上。每篇资源都提供完整可运行的代码示例和逐步解释，帮助您掌握更多 API 功能，并在自己的项目中探索替代实现方案。
 
-- [如何使用 AspOCR：针对 .NET 的图像 OCR 预处理过滤器](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [从图像提取文本 – 使用 Aspose.OCR for .NET 进行 OCR 优化](/ocr/english/net/ocr-optimization/)
-- [如何使用 Aspose.OCR for .NET 从图像提取文本](/ocr/english/net/text-recognition/get-recognition-result/)
+- [如何使用 AspOCR：针对 .NET 的图像 OCR 预处理过滤器](/ocr/zh/net/ocr-optimization/preprocessing-filters-for-image/)
+- [从图像提取文本 – 使用 Aspose.OCR for .NET 进行 OCR 优化](/ocr/zh/net/ocr-optimization/)
+- [如何使用 Aspose.OCR for .NET 从图像提取文本](/ocr/zh/net/text-recognition/get-recognition-result/)

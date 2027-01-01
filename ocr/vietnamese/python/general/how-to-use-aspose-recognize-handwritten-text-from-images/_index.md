@@ -175,4 +175,4 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử đưa đầu ra OCR vào m�
 
 ---
 
-![ví dụ cách sử dụng aspose OCR](/images/aspose-ocr-handwriting.png "cách sử dụng aspose OCR để đọc ghi chú viết tay")
+

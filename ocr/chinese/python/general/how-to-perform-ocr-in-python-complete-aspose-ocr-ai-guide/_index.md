@@ -278,6 +278,6 @@ for filename in os.listdir("invoices"):
 
 以下教程涵盖与本指南技术紧密相关的主题，每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在自己的项目中探索替代实现方案。
 
-- [使用 Aspose OCR 从图像提取文本 – 步骤指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [如何使用 AspOCR：针对 .NET 的图像 OCR 过滤器预处理](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [使用 Aspose.OCR 的语言选择在 C# 中提取图像文本](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [使用 Aspose OCR 从图像提取文本 – 步骤指南](/ocr/zh/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [如何使用 AspOCR：针对 .NET 的图像 OCR 过滤器预处理](/ocr/zh/net/ocr-optimization/preprocessing-filters-for-image/)
+- [使用 Aspose.OCR 的语言选择在 C# 中提取图像文本](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)

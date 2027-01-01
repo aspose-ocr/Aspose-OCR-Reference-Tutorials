@@ -223,10 +223,10 @@ Další kroky? Zkuste propojit tento skript s monitorovacím nástrojem, aby se 
 
 Máte další otázky ohledně **how to run OCR** v jiných jazycích nebo rámcích? Zanechte komentář níže a šťastné programování! 
 
-![Diagram showing the flow from scanned image → OCR engine → searchable PDF (create searchable pdf)](searchable-pdf-flow.png "Create searchable pdf flow diagram")
+
 
 ## Co byste se měli naučit dál?
 
-- [Jak provést OCR PDF v .NET s Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Převod obrázků do PDF C# – Uložení vícestránkového OCR výsledku](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [Jak provést OCR textu z obrázku s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Jak provést OCR PDF v .NET s Aspose.OCR](/ocr/cs/net/text-recognition/recognize-pdf/)
+- [Převod obrázků do PDF C# – Uložení vícestránkového OCR výsledku](/ocr/cs/net/ocr-optimization/save-multipage-result-as-document/)
+- [Jak provést OCR textu z obrázku s jazykem pomocí Aspose.OCR](/ocr/cs/java/ocr-operations/perform-ocr-language-selection/)

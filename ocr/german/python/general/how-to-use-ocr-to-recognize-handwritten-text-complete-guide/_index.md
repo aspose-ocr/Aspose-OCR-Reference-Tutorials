@@ -134,7 +134,7 @@ else:
 
 Unten siehst du ein Platzhalter‑Bild, das den Workflow illustriert – von einer fotografierten Notiz zu sauberem Text. Der Alt‑Text enthält das Haupt‑Keyword und macht das Bild SEO‑freundlich.
 
-![wie man OCR auf einem handschriftlichen Notizbild verwendet](/images/handwritten_ocr_flow.png "wie man OCR auf einem handschriftlichen Notizbild verwendet")
+
 
 ## Vollständiges, ausführbares Skript
 

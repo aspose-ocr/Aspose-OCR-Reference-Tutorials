@@ -159,7 +159,7 @@ Consiglio professionale: avvolgi la chiamata `set_license` in un proprio blocco 
 
 ## Riepilogo visivo
 
-![come impostare la licenza in Aspose OCR esempio](/images/aspose-ocr-license.png "come impostare la licenza in Aspose OCR esempio")
+
 
 *Lo screenshot mostra lo script che stampa “License OK” dopo un'attivazione riuscita.*
 

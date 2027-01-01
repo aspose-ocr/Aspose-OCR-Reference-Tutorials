@@ -29,7 +29,7 @@ Potřebujete **převést obrázek na DOCX**, ale nevíte, kde začít? Převod n
 
 > **Tip:** Aspose OCR funguje s .NET 6, .NET Framework 4.8 a .NET Core, takže tento kód můžete vložit prakticky do jakéhokoli C# projektu.
 
-![příklad převodu obrázku na docx](image.png "příklad převodu obrázku na docx")
+
 
 ## Co dosáhnete
 

@@ -120,7 +120,7 @@ If the output still contains garbled characters, double‑check:
 
 Below is a tiny preview of a rotated, noisy receipt. Notice the tilt—our code will straighten it for you.
 
-![how to deskew image example](deskew-demo.png "how to deskew image")
+
 
 *Alt text: how to deskew image – before and after processing.*
 

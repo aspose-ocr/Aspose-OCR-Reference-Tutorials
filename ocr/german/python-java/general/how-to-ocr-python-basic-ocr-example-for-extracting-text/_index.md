@@ -183,4 +183,4 @@ Fühlen Sie sich frei zu experimentieren – tauschen Sie das OCR‑Backend aus,
 
 Haben Sie Fragen zu Randfällen, Sprachpaketen oder Performance‑Optimierung? Hinterlassen Sie unten einen Kommentar und happy coding! 
 
-![how to ocr python Beispiel](/images/ocr-python-example.png "Screenshot des how to ocr python Skriptausgabe")
+

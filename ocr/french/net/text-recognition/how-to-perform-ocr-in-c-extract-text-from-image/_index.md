@@ -243,4 +243,4 @@ Prêt pour le prochain défi ? Essayez de changer la langue en anglais, de fou
 
 Des questions ou une image récalcitrante ? Laissez un commentaire ci‑dessous, et résolvons le problème ensemble. Bon codage !  
 
-![exemple de comment effectuer OCR](images/ocr-example.png "exemple de comment effectuer OCR")
+

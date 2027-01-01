@@ -41,7 +41,7 @@ Cobriremos tudo, desde a configuração do pacote NuGet até o ajuste do motor O
 
 É isso. Se você marcou essas caixas, está pronto para mergulhar.
 
-![Diagrama mostrando o fluxo de trabalho OCR – como usar OCR para extrair texto de uma imagem](/images/ocr-workflow.png)
+
 
 ## Etapa 1: Instalar Aspose.OCR e Adicionar Namespaces
 

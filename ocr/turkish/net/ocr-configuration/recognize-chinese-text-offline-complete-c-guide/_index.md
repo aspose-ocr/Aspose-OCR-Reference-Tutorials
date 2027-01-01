@@ -203,4 +203,4 @@ Daha fazla senaryo merak ediyorsanız—örneğin çok sayfalı PDF’ler işlem
 
 ---  
 
-![Konsol çıktısının ekran görüntüsü, tanınan Çince metni gösteriyor](/images/recognize-chinese-text-console.png "çince metin tanıma konsol çıktısı")
+

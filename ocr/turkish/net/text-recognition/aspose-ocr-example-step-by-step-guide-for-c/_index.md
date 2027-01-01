@@ -251,6 +251,6 @@ Tanıma ayarlarını nasıl ince ayarlayacağınız ya da JSON çıktısını da
 
 ## Related Tutorials
 
-- [How to extract table from image using Aspose.OCR for .NET](/ocr/english/net/text-recognition/recognize-table/)
-- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to extract table from image using Aspose.OCR for .NET](/ocr/tr/net/text-recognition/recognize-table/)
+- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/tr/net/text-recognition/get-result-as-json/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)

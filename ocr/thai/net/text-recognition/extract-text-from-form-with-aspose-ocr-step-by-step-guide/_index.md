@@ -60,7 +60,7 @@ url: /th/net/text-recognition/extract-text-from-form-with-aspose-ocr-step-by-ste
 
 เท่านี้ก็เรียบร้อยแล้ว ส่วนที่เหลือของบทเรียนถือว่าขั้นตอนทั้งสามนี้เสร็จสมบูรณ์แล้ว
 
-![extract text from form example](form-region.png "extract text from form example")
+
 
 *ข้อความอธิบายภาพ: ตัวอย่างการดึงข้อความจากฟอร์มแสดงพื้นที่ที่ไฮไลท์บนเอกสารที่สแกน*
 

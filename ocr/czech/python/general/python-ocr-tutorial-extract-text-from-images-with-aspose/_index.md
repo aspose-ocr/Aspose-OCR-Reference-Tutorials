@@ -175,7 +175,7 @@ if __name__ == "__main__":
 
 Spuštěním tohoto skriptu se vytisknou extrahované znaky do konzole a zapíšou se do `result.txt`. To je kompletní **python ocr tutorial**, který můžete vložit do jakéhokoli projektu.
 
-![Výsledek Python OCR tutoriálu zobrazující extrahovaný text](/images/python-ocr-result.png "Snímek obrazovky Python OCR tutoriálu")
+
 
 *Obrázek výše vizualizuje výstup konzole po zpracování vzorového PNG skriptem.*
 

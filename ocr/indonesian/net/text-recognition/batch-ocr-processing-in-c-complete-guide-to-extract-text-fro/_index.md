@@ -70,7 +70,7 @@ Kabar baiknya? Dengan Aspose.OCR Anda dapat *mengonversi gambar menjadi teks* da
 
 Jika semua poin di atas sudah terpenuhi, mari kita mulai.
 
-![Diagram yang menggambarkan alur pemrosesan batch OCR](batch-ocr-workflow.png "Alur pemrosesan batch OCR")
+
 
 ## Langkah 1: Instal Aspose.OCR via NuGet
 
@@ -265,6 +265,6 @@ Setiap topik tersebut dibangun di atas konsep inti yang telah kami bahas, sehing
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [Extract Text from Images Using OCR Operation on Folders](/ocr/id/net/ocr-configuration/ocr-operation-with-folder/)
+- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/id/net/ocr-configuration/ocr-operation-with-list/)
+- [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/id/net/ocr-configuration/ocr-operation-with-archive/)

@@ -55,7 +55,7 @@ url: /ja/net/ocr-configuration/how-to-perform-ocr-with-aspose-ocr-complete-c-gui
 
 このチュートリアルでは、Aspose.OCR ライブラリを使用した **OCRを実行する方法** を正確に示し、**言語の設定方法** を学び、**画像OCRのロード** の最適な方法を発見し、**PNGをJSONに変換** するすぐに実行できるスニペットを提供します。最後まで読むと、任意の .NET プロジェクトに組み込める堅牢な本番環境向けソリューションが手に入ります。
 
-![Aspose.OCR を使用した C# での OCR 実行方法を示す図](ocr-flow.png "OCR の実行方法")
+
 
 ## 学べること
 
@@ -221,6 +221,6 @@ JSON ファイルを開くと、抽出されたテキストが次の処理にす
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [画像認識で JSON 結果を取得するための Aspose OCR の使用方法](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Aspose.OCR を使用した言語選択付き C# 画像テキスト抽出](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [.NET 用 Aspose.OCR で画像からテキストを抽出する方法](/ocr/english/net/text-recognition/get-recognition-result/)
+- [画像認識で JSON 結果を取得するための Aspose OCR の使用方法](/ocr/ja/net/text-recognition/get-result-as-json/)
+- [Aspose.OCR を使用した言語選択付き C# 画像テキスト抽出](/ocr/ja/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [.NET 用 Aspose.OCR で画像からテキストを抽出する方法](/ocr/ja/net/text-recognition/get-recognition-result/)

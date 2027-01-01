@@ -200,7 +200,7 @@ Simpan ini sebagai `Program.cs`, pulihkan paket NuGet (`dotnet add package Aspos
 
 ## Ringkasan Visual
 
-![Contoh Aspose OCR GPU menampilkan output konsol dengan jumlah karakter](aspose-ocr-gpu-example.png "aspose ocr gpu")
+
 
 ## Kesimpulan
 

@@ -220,7 +220,7 @@ Cada instancia de `OcrEngine` es independiente, por lo que puedes crear varios m
 
 ## Resumen visual
 
-![cómo mejorar el contraste en el preprocesamiento OCR](/images/ocr-contrast-pipeline.png "Ilustración de la canalización de procesamiento de imágenes que mejora el contraste, elimina el ruido y prepara la imagen para OCR")
+
 
 *El diagrama muestra el flujo desde la entrada cruda → deskew → denoise → aumento de contraste → binarización → OCR.*
 

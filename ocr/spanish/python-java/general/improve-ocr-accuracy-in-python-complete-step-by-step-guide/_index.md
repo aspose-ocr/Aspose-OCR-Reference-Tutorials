@@ -62,7 +62,7 @@ No se requieren bibliotecas externas más allá del OCR SDK, pero necesitarás P
 
 ---
 
-![Diagrama que muestra los pasos para mejorar la precisión del OCR en Python](image.png "Flujo de trabajo para mejorar la precisión del OCR")
+
 
 *Texto alternativo: diagrama del flujo de trabajo para mejorar la precisión del OCR que ilustra los pasos de preprocesamiento y reconocimiento.*
 
@@ -244,5 +244,5 @@ Acabamos de recorrer una receta práctica para **mejorar la precisión del OCR**
 
 ## ¿Qué Deberías Aprender a Continuación?
 
-- [Extraer Texto de Imagen – Optimización OCR con Aspose.OCR para .NET](/ocr/english/net/ocr-optimization/)
-- [Cómo Extraer Texto de Imagen Preparando Rectángulos en OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Extraer Texto de Imagen – Optimización OCR con Aspose.OCR para .NET](/ocr/es/net/ocr-optimization/)
+- [Cómo Extraer Texto de Imagen Preparando Rectángulos en OCR](/ocr/es/net/ocr-optimization/prepare-rectangles/)

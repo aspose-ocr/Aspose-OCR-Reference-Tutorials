@@ -188,7 +188,7 @@ Nyní `batch_ocr()` může místo toho volat `safe_async_ocr`, což zajistí, ž
 
 ## Vizualizace
 
-![Diagram async OCR tutoriálu](async-ocr-diagram.png){alt="Diagram toku async OCR tutoriálu zobrazující pomocníka async_ocr, smyčku událostí a engine Aspose OCR"}
+
 
 Diagram výše vizualizuje tok: smyčka událostí → `async_ocr` → `OcrEngine` → vlákno na pozadí → výsledek zpět do smyčky.
 
@@ -226,5 +226,5 @@ Neváhejte experimentovat: zkuste zpracovávat PDF, upravit nastavení jazyka ne
 
 ## Co byste se měli naučit dál?
 
-- [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR Tutorial – Optical Character Recognition](/ocr/cs/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/cs/java/ocr-operations/perform-ocr-language-selection/)

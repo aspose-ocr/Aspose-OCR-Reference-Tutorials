@@ -203,7 +203,7 @@ Jetzt kann jeder Client ein PDF per POST senden und ein Array von HTML‑Strings
 
 Unten sehen Sie ein schematisches Diagramm des Ablaufs (das Haupt‑Keyword erscheint im Alt‑Text für SEO):
 
-![ocr multi page pdf conversion flow diagram](/images/ocr-multi-page-pdf-flow.png "ocr multi page pdf conversion flow")
+
 
 *Das Diagramm zeigt: PDF laden → HTML‑Ausgabe setzen → Recognize → HTML pro Seite speichern.*
 

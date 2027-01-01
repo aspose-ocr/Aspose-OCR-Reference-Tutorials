@@ -37,7 +37,7 @@ url: /hi/python/general/perform-ocr-on-image-convert-handwritten-image-to-text/
 
 बस इतना ही। कोई बाहरी सर्विस, कोई API की नहीं, सिर्फ एक लोकल इंजन जो **perform OCR on image** डेटा को प्रोसेस कर सके।
 
-![perform OCR on image screenshot](example.png)
+
 
 *Alt text: perform OCR on image स्क्रीनशॉट जिसमें OCR स्क्रिप्ट वाला कोड एडिटर दिख रहा है।*
 

@@ -249,7 +249,7 @@ Você deverá ver a string reconhecida impressa e um arquivo `sample_extracted.t
 
 ## Visão Geral Visual
 
-![Tutorial de OCR em Python – carregar imagem para OCR e extrair texto de PNG](/images/python-ocr-flow.png)
+
 
 *Texto alternativo:* *Diagrama do tutorial de OCR em Python mostrando o fluxo de carregar uma imagem para OCR até extrair texto PNG.*
 
@@ -269,5 +269,5 @@ Tem perguntas ou uma imagem difícil que você não consegue decifrar? Deixe um 
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Extrair Texto de Imagem – Otimização OCR com Aspose.OCR para .NET](/ocr/english/net/ocr-optimization/)
-- [Como Fazer OCR de Texto de Imagem com Idioma Usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Extrair Texto de Imagem – Otimização OCR com Aspose.OCR para .NET](/ocr/pt/net/ocr-optimization/)
+- [Como Fazer OCR de Texto de Imagem com Idioma Usando Aspose.OCR](/ocr/pt/java/ocr-operations/perform-ocr-language-selection/)

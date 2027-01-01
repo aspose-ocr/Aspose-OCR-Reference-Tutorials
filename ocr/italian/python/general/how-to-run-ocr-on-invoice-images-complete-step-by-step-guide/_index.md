@@ -258,4 +258,4 @@ Prossimi passi? Prova ad estendere il pipeline per **extract key fields** (numer
 
 Buon coding, e che i tuoi risultati OCR siano sempre cristallini! 
 
-![come eseguire OCR su un'immagine di fattura](ocr_invoice_example.png "come eseguire OCR su fattura")
+

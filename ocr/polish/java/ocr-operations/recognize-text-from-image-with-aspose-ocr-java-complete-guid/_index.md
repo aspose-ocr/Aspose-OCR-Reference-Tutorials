@@ -47,7 +47,7 @@ W tym samouczku przeprowadzimy Cię przez praktyczny **przykład Aspose OCR Java
 
 ---
 
-![Diagram ilustrujący kroki rozpoznawania tekstu z obrazu przy użyciu Aspose OCR](ocr-pipeline.png)
+
 
 *Alt text: diagram ilustrujący kroki rozpoznawania tekstu z obrazu przy użyciu Aspose OCR.*
 

@@ -213,12 +213,12 @@ Next steps? Try swapping the language to Spanish (`ocr.Language.Spanish`) or exp
 
 Got questions or run into a quirky PDF? Drop a comment, and happy coding!  
 
-![Python में OCR का उपयोग करके PDF निकालने का तरीका](image.png "Python में OCR का उपयोग करके PDF निकालने का तरीका")
+
 
 ## आगे आप क्या सीखें
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose OCR के साथ इमेज से टेक्स्ट निकालें – चरण‑दर‑चरण गाइड](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [PDF टेक्स्ट पहचानें – Aspose.OCR for Java के साथ OCR ऑपरेशन्स](/ocr/english/java/ocr-operations/)
-- [C# में इमेज टेक्स्ट निकालें भाषा चयन के साथ Aspose.OCR का उपयोग करके](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose OCR के साथ इमेज से टेक्स्ट निकालें – चरण‑दर‑चरण गाइड](/ocr/hi/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [PDF टेक्स्ट पहचानें – Aspose.OCR for Java के साथ OCR ऑपरेशन्स](/ocr/hi/java/ocr-operations/)
+- [C# में इमेज टेक्स्ट निकालें भाषा चयन के साथ Aspose.OCR का उपयोग करके](/ocr/hi/net/ocr-configuration/ocr-operation-with-language-selection/)

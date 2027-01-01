@@ -212,6 +212,6 @@ Sonraki adımlar? Varsayılan motor modunu yüksek‑doğruluk ayarına geçirin
 
 ---
 
-![how to extract pdf example](images/ocr_flowchart.png){alt="PDF nasıl çıkarılır iş akışı diyagramı"}
+
 
 ---

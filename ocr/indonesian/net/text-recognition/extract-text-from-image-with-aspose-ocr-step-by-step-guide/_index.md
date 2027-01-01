@@ -173,7 +173,7 @@ Jika gambar sepenuhnya kosong, `ocrResult.Text` akan menjadi string kosong—tid
 
 ## Gambaran Visual
 
-![Diagram alur ekstrak teks dari gambar](ocr_flow.png "Diagram alur ekstrak teks dari gambar")
+
 
 Diagram di atas menggambarkan alur kerja: **buat mesin OCR → terapkan filter median → muat gambar untuk OCR → jalankan pengenalan OCR → dapatkan teks**. Ini merupakan referensi cepat yang dapat Anda tempel di meja kerja.
 

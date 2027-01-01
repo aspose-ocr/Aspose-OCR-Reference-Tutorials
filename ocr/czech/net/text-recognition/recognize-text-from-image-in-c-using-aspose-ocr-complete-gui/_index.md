@@ -109,7 +109,7 @@ Nyní, když je engine připravený, potřebujeme obrázek, který mu předáme.
 ```
 
 > **Příklad obrázku**  
-> ![Ukázkový PNG obsahující cyrilický text použitý k rozpoznání textu z obrázku](cyrillic_sample.png)
+> 
 
 `Metoda OcrImage.FromFile` podporuje PNG, JPEG, BMP a několik dalších formátů. Pokud někdy potřebujete pracovat se `Stream` (např. z webového API), existuje přetížení, které přijímá objekty `Stream`.
 
@@ -236,6 +236,6 @@ Pokud vám tento průvodce pomohl vyřešit problém, dejte mu ⭐, sdílejte ho
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Extrahování textu z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [rozpoznání textu z obrázku s Aspose OCR pro více jazyků](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Extrahování textu z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
+- [Extrahování textu z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/cs/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [rozpoznání textu z obrázku s Aspose OCR pro více jazyků](/ocr/cs/net/ocr-settings/working-with-different-languages/)
+- [Extrahování textu z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/cs/net/ocr-optimization/)

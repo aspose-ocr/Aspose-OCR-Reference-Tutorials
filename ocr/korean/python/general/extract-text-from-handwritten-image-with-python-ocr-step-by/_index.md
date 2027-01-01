@@ -198,6 +198,6 @@ if __name__ == "__main__":
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제들을 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공해 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있도록 돕습니다.
 
-- [Aspose OCR을 사용한 이미지 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Aspose.OCR에서 OCR 텍스트 인식을 위한 페이지 사각형 준비](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-- [OCR 사용 방법 - 텍스트 영역 감지 없이 이미지 인식](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
+- [Aspose OCR을 사용한 이미지 텍스트 추출 – 단계별 가이드](/ocr/ko/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Aspose.OCR에서 OCR 텍스트 인식을 위한 페이지 사각형 준비](/ocr/ko/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [OCR 사용 방법 - 텍스트 영역 감지 없이 이미지 인식](/ocr/ko/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)

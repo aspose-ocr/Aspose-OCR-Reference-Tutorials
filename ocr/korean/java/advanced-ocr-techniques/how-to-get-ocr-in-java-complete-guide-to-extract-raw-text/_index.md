@@ -62,7 +62,7 @@ url: /ko/java/advanced-ocr-techniques/how-to-get-ocr-in-java-complete-guide-to-e
 
 ---
 
-![OCR 워크플로우를 설명하는 다이어그램, 이미지에서 OCR 원시 텍스트를 얻는 방법을 보여줍니다](/images/ocr-workflow.png){: .center alt="OCR 원시 텍스트 워크플로우"}
+
 
 ---
 
@@ -275,6 +275,6 @@ Java에서 **how to get OCR** 원시 결과를 얻는 방법, **turn off spell c
 
 ## 관련 튜토리얼
 
-- [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Aspose.OCR Detect Areas 모드로 Java 이미지에서 텍스트 추출](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Aspose OCR로 텍스트 이미지 인식 – 전체 Java OCR 튜토리얼](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/ko/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose.OCR Detect Areas 모드로 Java 이미지에서 텍스트 추출](/ocr/ko/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Aspose OCR로 텍스트 이미지 인식 – 전체 Java OCR 튜토리얼](/ocr/ko/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

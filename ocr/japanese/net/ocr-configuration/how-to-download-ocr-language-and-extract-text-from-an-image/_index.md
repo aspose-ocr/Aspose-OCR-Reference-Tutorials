@@ -261,6 +261,6 @@ A: 各 `OcrEngine` インスタンスはスレッドセーフではありませ�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [C# で OCR を実行する方法 – Aspose を使用したキリル文字の認識](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
-- [C# で OCR リソースをダウンロードし、画像からテキストを認識する方法](/ocr/english/net/text-recognition/how-to-download-ocr-resources-and-recognize-text-from-image/)
-- [C# で Aspose.OCR モデルをダウンロードし、PNG からテキストを抽出する方法](/ocr/english/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)
+- [C# で OCR を実行する方法 – Aspose を使用したキリル文字の認識](/ocr/ja/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
+- [C# で OCR リソースをダウンロードし、画像からテキストを認識する方法](/ocr/ja/net/text-recognition/how-to-download-ocr-resources-and-recognize-text-from-image/)
+- [C# で Aspose.OCR モデルをダウンロードし、PNG からテキストを抽出する方法](/ocr/ja/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)

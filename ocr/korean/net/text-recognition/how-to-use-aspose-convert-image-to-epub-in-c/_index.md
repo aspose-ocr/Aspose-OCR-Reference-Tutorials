@@ -202,4 +202,4 @@ ePub created successfully at: C:\MyBooks\book.epub
 
 다음 도전에 준비되셨나요? OCR 언어 감지를 추가하거나 이 흐름을 웹 API에 통합해 사용자가 이미지를 업로드하고 즉시 ePub 파일을 받을 수 있게 해보세요. 즐거운 코딩 되시고, 먼지 쌓인 스캔을 세련된 디지털 책으로 바꾸는 재미를 만끽하세요!
 
-![how to use aspose OCR to create an ePub file](/images/aspose-ocr-epub.png)
+

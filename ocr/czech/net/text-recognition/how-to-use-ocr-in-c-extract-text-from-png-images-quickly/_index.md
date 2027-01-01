@@ -227,4 +227,4 @@ Vyzkoušejte to s vlastními dokumenty, experimentujte s různými jazyky a mož
 - **Post‑OCR čištění** pomocí regulárních výrazů pro normalizaci dat, částek nebo ID.  
 - **Integrace s Azure Cognitive Services** pokud potřebujete cloudové OCR s dalšími funkcemi.  
 
-Neváhejte zanechat komentář, pokud narazíte na problémy, nebo se podělit, jak jste rozšířili tento základní postup. Šťastné programování!   (Image: ![OCR result screenshot showing extracted text](/images/ocr-result.png){.align-center alt="příklad výstupu OCR"} )
+Neváhejte zanechat komentář, pokud narazíte na problémy, nebo se podělit, jak jste rozšířili tento základní postup. Šťastné programování!   (Image:  )

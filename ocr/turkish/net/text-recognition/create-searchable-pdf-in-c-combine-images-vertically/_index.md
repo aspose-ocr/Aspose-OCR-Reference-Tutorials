@@ -122,7 +122,7 @@ Bu noktada **aranabilir PDF oluşturmak** için ihtiyacınız olan her şeye sah
 
 Ortaya çıkan dosya (`combined_searchable.pdf`), her sayfa görüntüsünün altında seçilebilir, aranabilir metin içerir—tarama kaynaklarından **aranabilir PDF oluşturmak** için tam olarak ihtiyacınız olan şey.
 
-![Aranabilir PDF oluşturma örneği](/images/create-searchable-pdf.png "aranabilir pdf oluşturma örneği")
+
 
 *Görsel alt metni: aranabilir metin içeren birleştirilmiş PDF'i gösteren bir örnek.*
 

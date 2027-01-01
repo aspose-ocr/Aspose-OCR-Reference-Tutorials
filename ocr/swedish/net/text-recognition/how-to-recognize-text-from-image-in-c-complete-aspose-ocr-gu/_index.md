@@ -222,12 +222,12 @@ Prova det, justera batch‑storleken och se hur din OCR‑genomströmning ökar.
 
 Har du frågor eller en knepig bild som vägrar samarbeta? Lägg en kommentar nedan, så felsöker vi tillsammans. Lycka till med kodandet!  
 
-![hur man känner igen text från bild med Aspose OCR GPU](ocr_gpu_example.png)
+
 
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man OCR‑ar bildtext med språk med Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Hur man extraherar text från bild från URL med Aspose.OCR för Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [Hur man använder Aspose OCR för JSON‑resultat i bildigenkänning](/ocr/english/net/text-recognition/get-result-as-json/)
+- [Hur man OCR‑ar bildtext med språk med Aspose.OCR](/ocr/sv/java/ocr-operations/perform-ocr-language-selection/)
+- [Hur man extraherar text från bild från URL med Aspose.OCR för Java](/ocr/sv/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Hur man använder Aspose OCR för JSON‑resultat i bildigenkänning](/ocr/sv/net/text-recognition/get-result-as-json/)

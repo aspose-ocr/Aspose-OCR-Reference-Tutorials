@@ -114,7 +114,7 @@ class DeskewExample
 ```
 
 > **Exemplo de imagem**  
-> ![exemplo de como corrigir inclinação de imagem](/images/deskew-example.png "exemplo de como corrigir inclinação de imagem")
+> 
 
 ### Por que um Filtro de Correção de Inclinação Primeiro?
 
@@ -275,6 +275,6 @@ Experimente em seu próprio conjunto de documentos, ajuste os parâmetros dos fi
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Como Usar AspOCR: Filtros de Pré‑processamento de Imagem OCR para .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Como Fazer OCR em Imagem – Executar OCR em Imagem no Reconhecimento de Imagem OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [Como Definir Valor de Limiar no Reconhecimento de Imagem OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Como Usar AspOCR: Filtros de Pré‑processamento de Imagem OCR para .NET](/ocr/pt/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Como Fazer OCR em Imagem – Executar OCR em Imagem no Reconhecimento de Imagem OCR](/ocr/pt/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Como Definir Valor de Limiar no Reconhecimento de Imagem OCR](/ocr/pt/net/ocr-settings/set-threshold-value/)

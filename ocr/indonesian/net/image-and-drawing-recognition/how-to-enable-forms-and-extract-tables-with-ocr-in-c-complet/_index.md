@@ -212,7 +212,7 @@ Anda kini tahu **how to enable forms c#**, **how to extract tables c#**, dan lan
 
 Selanjutnya, coba ganti gambar contoh dengan PDF faktur multi‑halaman, bereksperimen dengan `ocrEngine.Config.AutoRotate`, atau alirkan data yang diekstrak ke basis data. Ekstensi tersebut akan memperdalam penguasaan Anda atas **detect tables OCR** dan **use OCR C#** dalam skenario produksi.
 
-![cara mengaktifkan formulir dengan OCR C#](image.png)
+
 [cara mengaktifkan formulir dengan OCR C#](image.png)
 
 ---

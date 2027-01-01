@@ -174,6 +174,6 @@ public class Downloader {
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có mã mẫu hoạt động đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách thiết lập giấy phép Aspose OCR và xác minh trong Java](/ocr/english/java/ocr-basics/set-license/)
-- [Cách đọc văn bản từ hình ảnh trong Java bằng Aspose OCR – Hướng dẫn đầy đủ](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
-- [Cách bật OCR trong Java – Hướng dẫn từng bước](/ocr/english/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/)
+- [Cách thiết lập giấy phép Aspose OCR và xác minh trong Java](/ocr/vi/java/ocr-basics/set-license/)
+- [Cách đọc văn bản từ hình ảnh trong Java bằng Aspose OCR – Hướng dẫn đầy đủ](/ocr/vi/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
+- [Cách bật OCR trong Java – Hướng dẫn từng bước](/ocr/vi/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/)

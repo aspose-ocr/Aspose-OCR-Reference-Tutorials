@@ -203,7 +203,7 @@ class SpellCheckDemo
 
 ## Przegląd wizualny (tekst alternatywny obrazu)
 
-![Diagram przedstawiający przepływ wykonania OCR na obrazie, wyodrębniania tekstu z obrazu oraz wykrywania błędnie napisanych słów wraz z sugestiami ortograficznymi](perform-ocr-on-image-flow.png)
+
 
 *Diagram powyżej ilustruje pełny pipeline: obraz → silnik OCR → surowy tekst → sprawdzacz pisowni → sugestie.*
 
@@ -229,6 +229,6 @@ Jeśli napotkasz problemy lub masz pomysły na rozszerzenia, zostaw komentarz po
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Wyodrębnianie tekstu z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Wyodrębnianie tekstu z obrazu przy użyciu Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
-- [Optymalizacja OCR obrazu przy użyciu Aspose.OCR dla .NET](/ocr/english/net/ocr-optimization/)
+- [Wyodrębnianie tekstu z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/pl/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Wyodrębnianie tekstu z obrazu przy użyciu Aspose.OCR .NET](/ocr/pl/net/image-and-drawing-recognition/)
+- [Optymalizacja OCR obrazu przy użyciu Aspose.OCR dla .NET](/ocr/pl/net/ocr-optimization/)

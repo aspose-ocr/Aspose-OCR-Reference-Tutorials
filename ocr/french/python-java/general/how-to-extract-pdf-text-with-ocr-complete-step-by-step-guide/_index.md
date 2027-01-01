@@ -213,6 +213,6 @@ Prochaines étapes ? Essayez de remplacer le mode moteur par défaut par un r�
 
 ---
 
-![how to extract pdf example](images/ocr_flowchart.png){alt="diagramme du flux de travail d'extraction de PDF"}
+
 
 ---

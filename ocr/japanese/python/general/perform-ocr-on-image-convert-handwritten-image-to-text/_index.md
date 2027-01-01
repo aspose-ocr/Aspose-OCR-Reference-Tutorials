@@ -35,7 +35,7 @@ url: /ja/python/general/perform-ocr-on-image-convert-handwritten-image-to-text/
 
 以上です。外部サービスや API キーは不要で、ローカルエンジンだけで **perform OCR on image** データを処理できます。
 
-![perform OCR on image screenshot](example.png)
+
 
 *Alt text: OCRスクリプトが表示されたコードエディタのスクリーンショット。*
 

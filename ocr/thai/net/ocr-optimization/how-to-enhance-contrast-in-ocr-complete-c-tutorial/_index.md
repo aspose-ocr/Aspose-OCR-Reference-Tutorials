@@ -218,7 +218,7 @@ ocrEngine.LoadImage("temp.png");
 
 ## สรุปภาพรวม
 
-![วิธีเพิ่มคอนทราสต์ในกระบวนการเตรียม OCR](/images/ocr-contrast-pipeline.png "ภาพแสดง pipeline การประมวลผลภาพที่เพิ่มคอนทราสต์, ลบนอยส์, และเตรียมภาพสำหรับ OCR")
+
 
 *แผนภาพแสดงขั้นตอนจากอินพุตดิบ → deskew → denoise → contrast boost → binarization → OCR.*
 

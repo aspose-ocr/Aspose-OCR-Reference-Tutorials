@@ -109,7 +109,7 @@ class Program
 
 > **Kết quả mong đợi:** Đối với mỗi `image01.png` bạn sẽ tìm thấy một `image01.txt` chứa các ký tự đã được nhận dạng. Console sẽ liệt kê mỗi tệp khi nó được ghi.
 
-![How to batch OCR diagram](how-to-batch-ocr-diagram.png "Diagram illustrating how to batch OCR PNG images using C#")
+
 
 ---
 

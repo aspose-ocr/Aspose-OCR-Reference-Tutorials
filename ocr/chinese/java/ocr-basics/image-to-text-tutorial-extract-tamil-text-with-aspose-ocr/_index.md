@@ -77,7 +77,7 @@ Aspose OCR 支持 **70+ 语言**，包括泰米尔语，并且能够处理高达
 
 如果上述任意项目不熟悉，下面的章节提供简短说明，帮助您快速上手。
 
-![展示 Aspose OCR Java 代码的图像转文本教程示例](image-to-text.png)
+
 
 *Alt text: “展示 Aspose OCR Java 代码的图像转文本教程示例”*
 

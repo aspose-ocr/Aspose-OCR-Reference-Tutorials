@@ -38,7 +38,7 @@ url: /ru/net/ocr-configuration/how-to-set-license-in-aspose-ocr-complete-c-guide
 
 Никакие сторонние библиотеки не требуются; всё находится внутри пакета Aspose.
 
-![Иллюстрация установки лицензии](image.png "Как установить лицензию")
+
 
 ## Шаг 1: Установите NuGet‑пакет Aspose.OCR
 

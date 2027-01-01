@@ -258,6 +258,6 @@ Amharic:
 
 以下教程涵盖与本指南技术紧密相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能，并在项目中探索替代实现方案。
 
-- [如何使用 Aspose.OCR 进行带语言的图像文字 OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [使用 Aspose.OCR 检测区域模式在 Java 中提取图像文字](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [使用 Aspose.OCR BufferedImage 在 Java 中将图像转换为文本](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [如何使用 Aspose.OCR 进行带语言的图像文字 OCR](/ocr/zh/java/ocr-operations/perform-ocr-language-selection/)
+- [使用 Aspose.OCR 检测区域模式在 Java 中提取图像文字](/ocr/zh/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [使用 Aspose.OCR BufferedImage 在 Java 中将图像转换为文本](/ocr/zh/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

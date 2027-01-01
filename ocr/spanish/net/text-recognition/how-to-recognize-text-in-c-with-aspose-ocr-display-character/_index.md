@@ -151,7 +151,7 @@ Evaluation limit remaining: 9873
 
 Tus números variarán según el contenido de la imagen y tu cuota actual, pero la estructura permanecerá igual.
 
-![ejemplo de cómo reconocer texto](ocr-screenshot.png "ejemplo de cómo reconocer texto")
+
 
 ## Preguntas frecuentes y casos especiales
 

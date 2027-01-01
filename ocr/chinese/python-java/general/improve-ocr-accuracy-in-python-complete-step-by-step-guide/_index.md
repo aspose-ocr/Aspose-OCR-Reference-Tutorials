@@ -58,7 +58,7 @@ url: /zh/python-java/general/improve-ocr-accuracy-in-python-complete-step-by-ste
 
 ---
 
-![提升 Python 中 OCR 准确率的步骤示意图](image.png "提升 OCR 准确率工作流")
+
 
 *Alt text: 展示预处理和识别步骤的提升 OCR 准确率工作流示意图。*
 
@@ -240,5 +240,5 @@ if __name__ == "__main__":
 
 ## 接下来该学习什么？
 
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/zh/net/ocr-optimization/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/zh/net/ocr-optimization/prepare-rectangles/)

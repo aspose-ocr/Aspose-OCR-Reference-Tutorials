@@ -198,7 +198,7 @@ print(result)
 
 ### Visual Overview  
 
-![Diagram showing two ROI polygons on a sample image](roi_diagram.png){alt="두 개의 ROI 폴리곤이 샘플 이미지에 표시된 예시"}
+
 
 다이어그램은 두 개의 사각형(파란색 및 초록색)이 기본 이미지에 어떻게 매핑되는지 보여주며, OCR 엔진이 읽게 될 영역을 정확히 나타냅니다.
 

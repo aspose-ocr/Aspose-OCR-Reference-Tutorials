@@ -257,4 +257,4 @@ Te rozszerzenia pozwalają budować kompleksowe pipeline'y przetwarzania dokumen
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak uruchomić OCR na fakturach – wyodrębnić tekst z obrazu w Pythonie](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
+- [Jak uruchomić OCR na fakturach – wyodrębnić tekst z obrazu w Pythonie](/ocr/pl/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)

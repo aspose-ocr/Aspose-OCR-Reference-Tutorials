@@ -37,7 +37,7 @@ V tomto průvodci vám ukážeme, jak **convert handwritten image** soubory, **e
 
 To je vše. Žádné externí služby, žádné API klíče, jen lokální engine, který může **perform OCR on image** data.
 
-![snímek obrazovky perform OCR on image ukazující editor kódu s OCR skriptem](example.png)
+
 
 *Alt text: perform OCR on image screenshot showing code editor with OCR script.*
 

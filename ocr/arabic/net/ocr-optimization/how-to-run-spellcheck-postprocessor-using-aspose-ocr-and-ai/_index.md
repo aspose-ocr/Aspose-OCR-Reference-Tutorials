@@ -286,6 +286,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شاملة للكود مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء معالج تدقيق إملائي باستخدام Aspose OCR AI – دليل كامل](/ocr/english/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/)
-- [كيفية تشغيل OCR باستخدام Aspose – دليل كامل لإضافة معالج ما بعد المعالجة](/ocr/english/python/general/how-to-run-ocr-with-aspose-complete-guide-to-adding-a-postpr/)
-- [كيفية تشغيل OCR باستخدام Aspose AI – دليل خطوة بخطوة](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
+- [إنشاء معالج تدقيق إملائي باستخدام Aspose OCR AI – دليل كامل](/ocr/ar/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/)
+- [كيفية تشغيل OCR باستخدام Aspose – دليل كامل لإضافة معالج ما بعد المعالجة](/ocr/ar/python/general/how-to-run-ocr-with-aspose-complete-guide-to-adding-a-postpr/)
+- [كيفية تشغيل OCR باستخدام Aspose AI – دليل خطوة بخطوة](/ocr/ar/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)

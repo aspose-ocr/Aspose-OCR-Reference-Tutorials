@@ -30,7 +30,7 @@ Valaha is elgondolkodtál már azon, **hogyan végezzünk OCR-t** egy homályos,
 
 A jó hír? Néhány okos előfeldolgozási lépés hozzáadásával—**preprocess image for OCR**, **remove noise from image**, **auto deskew image**, és **boost image contrast**—pillanatok alatt átalakíthatod a rendetlenséget olvasható szöveggé. Az alábbiakban egy azonnal futtatható C# példát találsz, amely pontosan ezt teszi, valamint a szűrők mögötti gondolatmenetet.
 
-![how to perform OCR example](ocr-example.png "how to perform OCR example")
+
 
 ## Mit fogsz megtanulni
 

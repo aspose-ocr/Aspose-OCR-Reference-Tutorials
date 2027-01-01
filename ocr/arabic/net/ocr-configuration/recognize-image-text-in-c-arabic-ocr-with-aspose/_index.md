@@ -45,7 +45,7 @@ url: /ar/net/ocr-configuration/recognize-image-text-in-c-arabic-ocr-with-aspose/
 
 لا توجد أدوات طرف ثالث أخرى مطلوبة؛ Aspose يتولى كل شيء من فك ترميز الصورة إلى إدارة نماذج اللغة.
 
-![recognize image text example](/images/recognize-image-text-arabic-receipt.png "Diagram showing recognize image text from an Arabic receipt")
+
 
 ## الخطوة 1: إعداد المشروع وتثبيت Aspose OCR
 

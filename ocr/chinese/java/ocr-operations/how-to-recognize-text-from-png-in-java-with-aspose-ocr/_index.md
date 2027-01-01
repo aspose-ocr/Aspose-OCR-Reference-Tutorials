@@ -186,6 +186,6 @@ Hello World
 
 以下教程涵盖与本指南紧密相关的主题，基于其中演示的技术。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [Java OCR 示例 – 使用 Aspose 加载图像并识别文本](/ocr/english/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/)
-- [Java 批量图像 OCR – 快速从 PNG 文件提取文本](/ocr/english/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-- [使用 Aspose OCR 的 Java 图像文本提取指南](/ocr/english/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)
+- [Java OCR 示例 – 使用 Aspose 加载图像并识别文本](/ocr/zh/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/)
+- [Java 批量图像 OCR – 快速从 PNG 文件提取文本](/ocr/zh/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
+- [使用 Aspose OCR 的 Java 图像文本提取指南](/ocr/zh/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)

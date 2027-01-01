@@ -46,7 +46,7 @@ dotnet add package Aspose.OCR
 
 Eso es todo—sin DLLs adicionales, sin dependencias nativas.
 
-![Screenshot of Visual Studio showing the Aspose.OCR reference](/images/how-to-download-ocr-russian.png "Cómo descargar el paquete de idioma OCR para ruso en Visual Studio")
+
 
 *Texto alternativo de la imagen: “Cómo descargar el paquete de idioma OCR para ruso en Visual Studio”*
 

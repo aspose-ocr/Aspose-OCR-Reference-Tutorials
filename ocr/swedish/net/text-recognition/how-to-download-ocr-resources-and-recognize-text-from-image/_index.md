@@ -128,7 +128,7 @@ Att köra programmet bör skriva ut något liknande:
 
 Det är den Hindi‑frasen “Hello World” som extraherats från bilden—bevis på att du framgångsrikt **laddat ner OCR**‑resurser, konfigurerat motorn och **känner igen text från bild**.
 
-![Diagram för hur man laddar ner OCR‑resurser](images/ocr-download-diagram.png "Hur man laddar ner OCR‑resurser")
+
 
 *Bildens alt‑text: Hur man laddar ner OCR‑resurser för offline‑bearbetning.*
 

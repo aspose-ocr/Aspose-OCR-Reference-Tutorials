@@ -62,7 +62,7 @@ También abordaremos las mejores prácticas de **conversión de imagen a texto p
 
 Eso es todo. Sin servicios externos, sin claves API, solo puro C# y Aspose.
 
-![Captura de pantalla de un archivo TIFF siendo procesado y el archivo de texto resultante](/images/ocr-result.png "Resultado de OCR que muestra la salida del TIFF convertido a texto")
+
 
 *(Texto alternativo: Captura de pantalla que muestra la salida del TIFF convertido a texto en pantalla)*
 
@@ -189,6 +189,6 @@ Pruébala, ajusta el paralelismo y comienza a alimentar esos archivos de texto r
 
 ## Tutoriales Relacionados
 
-- [Extraer Texto de Imágenes Usando la Operación OCR en Carpetas](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Extraer Texto de Imagen – Optimización OCR con Aspose.OCR para .NET](/ocr/english/net/ocr-optimization/)
-- [Extraer texto de imagen C# con selección de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extraer Texto de Imágenes Usando la Operación OCR en Carpetas](/ocr/es/net/ocr-configuration/ocr-operation-with-folder/)
+- [Extraer Texto de Imagen – Optimización OCR con Aspose.OCR para .NET](/ocr/es/net/ocr-optimization/)
+- [Extraer texto de imagen C# con selección de idioma usando Aspose.OCR](/ocr/es/net/ocr-configuration/ocr-operation-with-language-selection/)

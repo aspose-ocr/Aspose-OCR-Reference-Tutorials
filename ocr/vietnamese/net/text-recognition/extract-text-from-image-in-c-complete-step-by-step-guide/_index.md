@@ -128,7 +128,7 @@ Nếu `receipt_ru.jpg` chứa dòng như `Сумма: 123,45 ₽`, bạn sẽ th
 
 Đó là toàn bộ quy trình—**trích xuất văn bản từ hình ảnh**, **chuyển đổi hình ảnh thành văn bản**, **đọc ảnh hoá đơn**, **nhận dạng văn bản tiếng Nga**, và **nhận dạng văn bản từ tệp**—tất cả gói gọn trong một ứng dụng console gọn gàng.
 
-![ví dụ trích xuất văn bản từ hình ảnh](/images/ocr-receipt-example.png "Ví dụ về việc trích xuất văn bản từ hình ảnh bằng Aspose OCR")
+
 
 ---
 

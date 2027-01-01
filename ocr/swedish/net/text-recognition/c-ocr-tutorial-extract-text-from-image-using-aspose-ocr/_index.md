@@ -230,7 +230,7 @@ foreach (string file in Directory.GetFiles(folderPath, "*.jpg"))
 
 Om du vill ha en visuell ledtråd i artikeln kan du bädda in en skärmdump av konsolutdata:
 
-![c# OCR-handledning konsolutdata som visar extraherad text](/images/ocr-console.png)
+
 
 *Alt‑texten innehåller huvudnyckelordet för att uppfylla SEO.*
 

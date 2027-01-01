@@ -110,7 +110,7 @@ OCR completed. Extracted text:
 
 這就是你想要的 **receipt image to text** 結果。
 
-![收據圖像轉文字範例](receipt-ocr-example.png "收據圖像轉換為文字的範例")
+
 
 *圖片說明：使用 Aspose OCR 擷取的西里爾字元，展示收據圖像轉文字的結果。*
 

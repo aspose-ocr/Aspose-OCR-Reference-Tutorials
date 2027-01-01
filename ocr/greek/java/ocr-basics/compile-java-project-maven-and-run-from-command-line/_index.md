@@ -199,6 +199,6 @@ mvn clean compile exec:java -Dexec.mainClass="com.aspose.ocr.examples.SimpleOcrD
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να χρησιμοποιήσετε OCR σε Java – Πλήρης οδηγός βήμα‑βήμα](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-complete-step-by-step-guide/)
-- [Εκτέλεση OCR σε εικόνα με Java – Πλήρης οδηγός Aspose OCR](/ocr/english/java/ocr-operations/run-ocr-on-image-with-java-complete-aspose-ocr-guide/)
-- [Πώς να εκτελέσετε OCR με Aspose OCR σε Java – Οδηγός βήμα‑βήμα](/ocr/english/java/ocr-operations/how-to-perform-ocr-with-aspose-ocr-in-java-step-by-step-guid/)
+- [Πώς να χρησιμοποιήσετε OCR σε Java – Πλήρης οδηγός βήμα‑βήμα](/ocr/el/java/ocr-operations/how-to-use-ocr-in-java-complete-step-by-step-guide/)
+- [Εκτέλεση OCR σε εικόνα με Java – Πλήρης οδηγός Aspose OCR](/ocr/el/java/ocr-operations/run-ocr-on-image-with-java-complete-aspose-ocr-guide/)
+- [Πώς να εκτελέσετε OCR με Aspose OCR σε Java – Οδηγός βήμα‑βήμα](/ocr/el/java/ocr-operations/how-to-perform-ocr-with-aspose-ocr-in-java-step-by-step-guid/)

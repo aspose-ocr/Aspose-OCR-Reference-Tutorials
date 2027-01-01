@@ -45,7 +45,7 @@ Ebben az útmutatóban egy valós példán keresztül vezetünk végig: egy táb
 
 Ha megvannak ezek, merüljünk el—nincs felesleges részlet, csak gyakorlati kód.
 
-![python ocr tutorial example of table region](table_region_example.png){alt="python ocr tutorial példa a táblázat régió megjelenítésére"}
+
 
 ## 1. lépés: Aspose OCR telepítése és importálása
 

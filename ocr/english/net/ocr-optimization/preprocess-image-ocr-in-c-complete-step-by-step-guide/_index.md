@@ -238,4 +238,4 @@ Give it a spin with a few different photos, play with the filter radius, and wat
 
 Happy coding, and may your OCR always read clean! 
 
-![preprocess image OCR example](/images/preprocess-image-ocr.png "preprocess image OCR – before and after processing")
+

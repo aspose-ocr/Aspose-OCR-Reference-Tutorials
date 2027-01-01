@@ -202,7 +202,7 @@ Bây giờ bạn đã biết **cách bật biểu mẫu c#**, **cách trích xu�
 
 Tiếp theo, hãy thử thay đổi hình mẫu bằng một PDF hoá đơn đa trang, thử nghiệm với `ocrEngine.Config.AutoRotate`, hoặc đưa dữ liệu đã trích xuất vào cơ sở dữ liệu. Những mở rộng này sẽ nâng cao khả năng của bạn trong việc **phát hiện bảng OCR** và **sử dụng OCR C#** trong các kịch bản sản xuất.
 
-![cách bật biểu mẫu với OCR C#](image.png)
+
 [cách bật biểu mẫu với OCR C#](image.png)
 
 ---

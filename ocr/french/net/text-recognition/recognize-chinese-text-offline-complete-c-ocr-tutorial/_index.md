@@ -193,6 +193,6 @@ Si vous souhaitez extraire du texte d’autres formats d’image, le même sché
 
 ---
 
-![exemple de reconnaissance de texte chinois](/images/recognize-chinese-text.png "Capture d’écran montrant la sortie de la reconnaissance de texte chinois dans la console")
+
 
 ---

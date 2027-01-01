@@ -218,6 +218,6 @@ Wat is het volgende? Probeer de geëxtraheerde tekst in een natural‑language p
 
 Veel plezier met coderen, en moge je PDF's altijd doorzoekbaar zijn! 
 
-![voorbeeld van hoe OCR te gebruiken](/images/ocr_workflow.png "hoe OCR te gebruiken")
+
 
 ---

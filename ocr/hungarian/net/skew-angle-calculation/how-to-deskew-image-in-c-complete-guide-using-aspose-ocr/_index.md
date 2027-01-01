@@ -39,7 +39,7 @@ Ebben az útmutatóban végigvezetünk a teljes folyamaton: a könyvtár telepí
 
 Nem szükséges más harmadik féltől származó eszköz. A könyvtár belül kezeli a ferde kép korrigálást, az OCR‑t és még a nyelvfelismerést is.
 
-![hogyan korrigáljunk ferde képet példa](/images/deskew-example.png "hogyan korrigáljunk ferde képet az Aspose OCR segítségével")
+
 
 ## 1. lépés: Projekt beállítása és az Aspose.OCR telepítése
 

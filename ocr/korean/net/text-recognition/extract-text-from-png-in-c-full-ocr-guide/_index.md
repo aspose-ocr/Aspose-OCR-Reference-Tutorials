@@ -242,4 +242,4 @@ receipt-202.png: Thank you for your purchase!   Order #12345   Amount: $89.99...
 
 에지 케이스, 성능 튜닝, 라이선스 관련 질문이 있으면 댓글을 남기거나 Aspose 커뮤니티에 문의하세요—행복한 코딩 되세요!  
 
-![PNG 텍스트 추출 예시](extract-text-png.png "Aspose OCR을 사용한 PNG 텍스트 추출")
+

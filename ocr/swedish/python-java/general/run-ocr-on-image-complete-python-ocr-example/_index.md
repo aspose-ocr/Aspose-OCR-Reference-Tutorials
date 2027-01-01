@@ -37,7 +37,7 @@ Vi kommer att gå igenom allt du behöver: det nödvändiga biblioteket, hur du 
 
 Det är allt. Inga tunga beroenden, inga externa tjänster, bara ren Python.
 
-![run OCR on image example showing a scanned invoice](/images/run-ocr-on-image.png)
+
 
 *Alt text: run OCR on image example – skannad faktura som bearbetas*
 

@@ -53,7 +53,7 @@ Java'da OCR için **GPU'yu nasıl etkinleştireceğinizi** öğrenmeniz gerekiyo
 
 > **Önkoşul:** Java 17 veya daha yeni, Maven ve Aspose.OCR for Java lisansı (değerlendirme için ücretsiz deneme çalışır).
 
-![Java'da OCR için GPU'yu nasıl etkinleştirirsiniz](/images/ocr-gpu.png){alt="Java'da OCR için GPU'yu nasıl etkinleştirirsiniz"}
+
 
 ## İhtiyacınız olanlar
 
@@ -281,6 +281,6 @@ Kodu toplu işleme uyarlamaktan, bir Spring Boot servisine entegre etmekten veya
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Java'da Aspose OCR Kullanarak Görüntüden Metin Okuma – Tam Kılavuz](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
-- [Aspose.OCR Kullanarak Dil ile Görüntü Metnini OCR Yapma](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Aspose OCR ile Java'da Görüntü OCR Ön İşleme – Doğruluğu Artırma & Metin Çıkarma](/ocr/english/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
+- [Java'da Aspose OCR Kullanarak Görüntüden Metin Okuma – Tam Kılavuz](/ocr/tr/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
+- [Aspose.OCR Kullanarak Dil ile Görüntü Metnini OCR Yapma](/ocr/tr/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR ile Java'da Görüntü OCR Ön İşleme – Doğruluğu Artırma & Metin Çıkarma](/ocr/tr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)

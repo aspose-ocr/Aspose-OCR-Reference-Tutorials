@@ -33,7 +33,7 @@ url: /zh/java/ocr-operations/aspose-ocr-java-example-extract-text-from-a-region/
 
 就这些。无需额外的 OCR 引擎、无需本地二进制文件，仅需纯 Java 与 Aspose。
 
-![Aspose OCR Java 示例截图](/images/aspose-ocr-java-example.png "Aspose OCR Java 示例显示区域提取")
+
 
 ## Aspose OCR Java 示例 – 初始化 OCR 引擎
 

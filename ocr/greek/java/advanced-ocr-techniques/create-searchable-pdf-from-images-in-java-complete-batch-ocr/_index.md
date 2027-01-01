@@ -217,4 +217,4 @@ mvn clean compile exec:java -Dexec.mainClass="com.example.OcrBatchTutorial"
 
 - [Αναγνώριση κειμένου PDF – Λειτουργίες OCR με Aspose.OCR για Java](/ocr/spanish/java/ocr-operations/)
 - [OCR αναγνώριση εγγράφων PDF σε Aspose.OCR για Java](/ocr/spanish/java/ocr-operations/recognize-pdf/)
-- [Αναγνώριση κειμένου PDF – Λειτουργίες OCR με Aspose.OCR για Java](/ocr/english/java/ocr-operations/)
+- [Αναγνώριση κειμένου PDF – Λειτουργίες OCR με Aspose.OCR για Java](/ocr/el/java/ocr-operations/)

@@ -152,7 +152,7 @@ img.save("annotated_output.png")
 img.show()
 ```
 
-![run OCR on image пример, показывающий ограничительные рамки](/images/ocr-bounding-boxes.png "run OCR on image – наложение ограничительных рамок")
+
 
 ---
 

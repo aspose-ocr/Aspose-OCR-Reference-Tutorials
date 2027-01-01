@@ -39,7 +39,7 @@ We’ll walk through every step—from loading the picture, to running **ocr ima
 
 Pro tip: Both Aspose libraries require a license for production use, but they ship with a 30‑day free trial that’s perfect for learning.
 
-![convert image to epub workflow diagram](image.png "convert image to epub workflow diagram")
+
 
 ## Step 1 – Convert Image to ePub: Load and OCR the JPG
 

@@ -30,7 +30,7 @@ Haben Sie sich jemals gefragt, **wie man OCR** auf einem unscharfen, schiefen Sc
 
 Die gute Nachricht? Durch das Hinzufügen einiger intelligenter Vorverarbeitungsschritte—**preprocess image for OCR**, **remove noise from image**, **auto deskew image** und **boost image contrast**—können Sie ein Durcheinander in Sekunden in lesbaren Text verwandeln. Im Folgenden erhalten Sie ein sofort ausführbares C#‑Beispiel, das genau das tut, plus die Begründung für jeden Filter.
 
-![Beispiel für OCR-Durchführung](ocr-example.png "Beispiel für OCR-Durchführung")
+
 
 ## Was Sie lernen werden
 

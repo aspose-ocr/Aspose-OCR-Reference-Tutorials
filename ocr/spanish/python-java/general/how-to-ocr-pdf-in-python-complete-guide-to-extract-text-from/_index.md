@@ -250,12 +250,12 @@ Acabamos de cubrir **cómo hacer OCR de PDF** en Python de principio a fin. Conf
 
 ¿Tienes preguntas sobre cómo manejar PDFs encriptados o integrar con almacenamiento en la nube? Deja un comentario abajo — ¡feliz codificación! 
 
-![Diagrama que muestra el flujo de trabajo OCR PDF – cómo hacer OCR de PDF, cargar PDF desde un flujo, reconocer páginas y extraer texto](ocr-pdf-workflow.png "diagrama del flujo de trabajo cómo hacer OCR de PDF")
+
 
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo hacer OCR de PDF en .NET con Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Cómo extraer texto de una imagen usando Aspose.OCR para .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Cómo extraer texto de archivos ZIP usando Aspose.OCR para .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [Cómo hacer OCR de PDF en .NET con Aspose.OCR](/ocr/es/net/text-recognition/recognize-pdf/)
+- [Cómo extraer texto de una imagen usando Aspose.OCR para .NET](/ocr/es/net/text-recognition/get-recognition-result/)
+- [Cómo extraer texto de archivos ZIP usando Aspose.OCR para .NET](/ocr/es/net/ocr-configuration/ocr-operation-with-archive/)

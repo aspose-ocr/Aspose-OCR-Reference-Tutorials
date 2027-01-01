@@ -46,7 +46,7 @@ url: /zh/net/text-recognition/how-to-batch-ocr-jpeg-images-in-c-complete-guide/
 
 如果缺少上述任意项，请先暂停并完成安装；后续内容默认这些已就绪。
 
-![批量 OCR 示例](/images/how-to-batch-ocr.png "批量 OCR 流程图")
+
 
 ## 第 1 步：安装 Aspose.OCR NuGet 包
 

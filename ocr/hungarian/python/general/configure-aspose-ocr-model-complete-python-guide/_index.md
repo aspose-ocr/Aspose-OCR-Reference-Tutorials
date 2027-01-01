@@ -178,7 +178,7 @@ Ha minden helyesen van beállítva, a konzolra kiíródik a felismert karakterek
 
 ## Vizuális áttekintés (Opcionális)
 
-![Diagram showing configure aspose ocr model workflow](image.png)
+
 
 *Az ábra bemutatja az import → konfiguráció → motor inicializálás → OCR végrehajtás folyamatát, kiemelve az automatikus letöltés lépését.*
 
@@ -226,6 +226,6 @@ Ezek a témák mind a most felépített alapra épülnek, és ugyanazt a konfigu
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy további API funkciókat saját projektjeidben is könnyedén alkalmazhasd.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/hu/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/hu/net/text-recognition/get-recognition-result/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)

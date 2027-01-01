@@ -244,4 +244,4 @@ Acabamos de **extraer texto de una imagen** usando Aspose.OCR, demostramos cómo
 
 ¿Tienes preguntas o encontraste un caso límite curioso? Deja un comentario abajo; estaré encantado de ayudarte a afinar el flujo de trabajo. ¡Feliz codificación, y que tu OCR sea siempre cristalino!
 
-![Diagrama que muestra la tubería de preprocesamiento OCR – extraer texto de imagen después de reducción de ruido, umbral adaptativo y corrección de inclinación](extract-text-from-image-ocr-pipeline.png)
+

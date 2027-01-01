@@ -198,7 +198,7 @@ print(result)
 
 ### दृश्य अवलोकन  
 
-![Diagram showing two ROI polygons on a sample image](roi_diagram.png){alt="create roi polygon उदाहरण जिसमें दो चयनित क्षेत्र दिखाए गए हैं"}
+
 
 ---  
 

@@ -209,7 +209,7 @@ string json = await reader.ReadToEndAsync();
 
 ## Οπτική Επισκόπηση
 
-![Διάγραμμα που απεικονίζει πώς να διαβάσετε ενσωματωμένο πόρο και να ορίσετε την άδεια Aspose](read-embedded-resource-diagram.png)
+
 
 *Κείμενο εναλλακτικής περιγραφής:* διάγραμμα που δείχνει την ενσωμάτωση, την ανάκτηση με GetManifestResourceStream και την εφαρμογή της άδειας Aspose.
 

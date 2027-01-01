@@ -185,7 +185,7 @@ Sim. `RecognitionResult` contém `getConfidence()` que retorna um float entre 0 
 
 ## Visão Geral Visual
 
-![Diagrama de exemplo de execução de OCR em imagem](ocr_flow.png "Diagrama de exemplo de execução de OCR em imagem")
+
 
 O diagrama acima ilustra o fluxo: **executar OCR em imagem → configuração de idioma → auto detect language OCR (opcional) → extrair texto de PNG**.
 

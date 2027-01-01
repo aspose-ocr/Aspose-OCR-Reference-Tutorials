@@ -211,7 +211,7 @@ Du vet nu **how to enable forms c#**, **how to extract tables c#**, och de exakt
 
 Prova sedan att byta ut exempelbilden mot en flersidig faktura‑PDF, experimentera med `ocrEngine.Config.AutoRotate`, eller skicka de extraherade data till en databas. Dessa tillägg kommer att fördjupa din behärskning av **detect tables OCR** och **use OCR C#** i produktionsscenarier.
 
-![hur man aktiverar formulär med OCR C#](image.png)
+
 [hur man aktiverar formulär med OCR C#](image.png)
 
 ---

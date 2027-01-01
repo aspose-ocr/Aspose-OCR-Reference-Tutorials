@@ -39,7 +39,7 @@ Neste tutorial vamos percorrer um exemplo completo e executável que mostra **co
 
 > **Pré‑requisitos:** Python 3.8+, familiaridade básica com funções e loops, e alguns arquivos de imagem (ou caminhos) que você deseja processar. Nenhuma biblioteca externa é necessária para o exemplo principal, mas mencionaremos onde você poderia integrar SDKs de IA reais.
 
-![Diagrama de como reconhecer imagens em um pipeline de processamento em lote](pipeline.png "How to recognize images diagram")
+
 
 ## Etapa 1: Agrupe Suas Imagens – Como Agrupar Imagens de Forma Eficiente
 

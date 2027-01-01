@@ -197,6 +197,6 @@ Give it a try with your own notes, tweak the preprocessing steps, and let the OC
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose OCR के साथ छवि से टेक्स्ट निकालें – चरण‑दर‑चरण गाइड](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Aspose.OCR में OCR टेक्स्ट पहचान के लिए पेज आयतों को पहचानने का तरीका](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-- [OCR का उपयोग कैसे करें - टेक्स्ट एरिया डिटेक्शन के बिना इमेज को पहचानें](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
+- [Aspose OCR के साथ छवि से टेक्स्ट निकालें – चरण‑दर‑चरण गाइड](/ocr/hi/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Aspose.OCR में OCR टेक्स्ट पहचान के लिए पेज आयतों को पहचानने का तरीका](/ocr/hi/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [OCR का उपयोग कैसे करें - टेक्स्ट एरिया डिटेक्शन के बिना इमेज को पहचानें](/ocr/hi/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)

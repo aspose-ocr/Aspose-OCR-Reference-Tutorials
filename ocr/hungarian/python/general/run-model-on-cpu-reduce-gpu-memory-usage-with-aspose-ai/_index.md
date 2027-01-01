@@ -58,7 +58,7 @@ Mindent lefedünk az első kódsortól kezdve, egészen addig, hogy ellenőrizz�
 
 Ha valamelyik hiányzik, telepítsd először az SDK-t; a további útmutató feltételezi, hogy az importálás működik.
 
-![Diagram, amely bemutatja, hogyan futtatható a modell CPU-n a GPU helyett](run-model-on-cpu-diagram.png)
+
 
 ## 1. lépés: Spell‑Check post‑processzor csatolása (nincs egyedi beállítás szükséges)
 
@@ -199,6 +199,6 @@ Got questions about a specific model architecture or need help tweaking the laye
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Aspose OCR útmutató – optikai karakterfelismerés](/ocr/english/)
-- [Szöveg kinyerése képből Aspose OCR-rel – lépésről‑lépésre útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Hogyan OCR-elj képszöveget nyelv szerint az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR útmutató – optikai karakterfelismerés](/ocr/hu/)
+- [Szöveg kinyerése képből Aspose OCR-rel – lépésről‑lépésre útmutató](/ocr/hu/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Hogyan OCR-elj képszöveget nyelv szerint az Aspose.OCR használatával](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)

@@ -57,7 +57,7 @@ Har du någonsin undrat **hur man utför OCR** på en skannad faktura utan att s
 
 I den här handledningen kommer du att se exakt **hur man utför OCR** med Aspose.OCR‑biblioteket, lära dig **hur man ställer in språk**, upptäcka det bästa sättet att **ladda bild‑OCR**, och få ett färdigt kodexempel som **konverterar PNG till JSON**. I slutet har du en solid, produktionsklar lösning som du kan lägga till i vilket .NET‑projekt som helst.
 
-![Diagram som illustrerar hur man utför OCR med Aspose.OCR i C#](ocr-flow.png "hur man utför OCR")
+
 
 ## Vad du kommer att lära dig
 
@@ -225,6 +225,6 @@ Lycka till med kodningen, och må din textutvinning vara exakt för alltid!
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man använder Aspose OCR för JSON‑resultat i bildigenkänning](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Hur man extraherar text från bild med Aspose.OCR för .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Hur man använder Aspose OCR för JSON‑resultat i bildigenkänning](/ocr/sv/net/text-recognition/get-result-as-json/)
+- [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/sv/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Hur man extraherar text från bild med Aspose.OCR för .NET](/ocr/sv/net/text-recognition/get-recognition-result/)

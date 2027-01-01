@@ -50,7 +50,7 @@ Aucune dépendance externe en dehors d’Aspose OCR n’est requise, et le cod
 
 ---
 
-![Exemple de PDF consultable généré par Aspose OCR – créer un PDF consultable](images/searchable-pdf-sample.png "exemple de création de PDF consultable")
+
 
 ## Étape 1 : Créer un PDF consultable – Activer le GPU & définir le chemin des ressources  
 
@@ -197,6 +197,6 @@ Des questions ou un problème ? Laissez un commentaire, et bon codage !
 
 ## Tutoriels associés
 
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [How to extract table from image using Aspose.OCR for .NET](/ocr/english/net/text-recognition/recognize-table/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/fr/net/text-recognition/recognize-pdf/)
+- [How to extract table from image using Aspose.OCR for .NET](/ocr/fr/net/text-recognition/recognize-table/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/fr/java/ocr-operations/perform-ocr-language-selection/)

@@ -275,7 +275,7 @@ A: Aspose OCR は Java 8 から Java 21（LTS リリース含む）まで対
 
 ---
 
-![Aspose OCR の使用例スクリーンショット](/images/aspose-ocr-demo.png){alt="Java コードを示す Aspose OCR の使用例"}
+
 
 [Aspose OCR の使用例スクリーンショット](/images/aspose-ocr-demo.png)
 

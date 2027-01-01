@@ -73,7 +73,7 @@ url: /zh-hant/python/general/extract-text-from-image-in-python-full-ocr-guide/
 
 ---
 
-![Diagram showing the flow of extracting text from image using Python OCR](extract-text-from-image-python-ocr.png){alt="extract text from image using Python OCR"}
+
 
 ## 從圖像中提取文字 – 步驟式 Python OCR
 
@@ -247,6 +247,6 @@ python receipt_ocr.py
 
 以下教學與本指南所示技術緊密相關，提供完整的程式碼範例與步驟說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [使用 Aspose OCR 從圖像提取文字 – 步驟說明指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [從圖像提取文字 – 使用 Aspose.OCR for .NET 進行 OCR 優化](/ocr/english/net/ocr-optimization/)
-- [如何使用 Aspose.OCR for .NET 從圖像提取表格](/ocr/english/net/text-recognition/recognize-table/)
+- [使用 Aspose OCR 從圖像提取文字 – 步驟說明指南](/ocr/zh-hant/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [從圖像提取文字 – 使用 Aspose.OCR for .NET 進行 OCR 優化](/ocr/zh-hant/net/ocr-optimization/)
+- [如何使用 Aspose.OCR for .NET 從圖像提取表格](/ocr/zh-hant/net/text-recognition/recognize-table/)

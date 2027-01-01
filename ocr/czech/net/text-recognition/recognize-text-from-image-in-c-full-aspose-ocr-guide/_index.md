@@ -173,4 +173,4 @@ Další kroky? Zkuste načíst JSON do vyhledávacího indexu, zkombinovat jej s
 
 Máte otázky ohledně okrajových případů nebo ladění výkonu? Zanechte komentář níže — šťastné kódování! 
 
-![ukázka rozpoznávání textu z obrázku](/images/ocr-demo.png "Diagram ukazující, jak Aspose OCR rozpoznává text z obrázku")
+

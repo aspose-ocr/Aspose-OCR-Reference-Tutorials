@@ -228,4 +228,4 @@ Probieren Sie es mit Ihren eigenen Dokumenten, experimentieren Sie mit verschied
 - **Post‑OCR‑Bereinigung** mit regulären Ausdrücken, um Daten, Beträge oder IDs zu normalisieren.  
 - **Integration mit Azure Cognitive Services**, falls Sie cloud‑basiertes OCR mit zusätzlichen Funktionen benötigen.  
 
-Fühlen Sie sich frei, einen Kommentar zu hinterlassen, wenn Sie auf Probleme stoßen, oder zu teilen, wie Sie diesen Basis‑Workflow erweitert haben. Viel Spaß beim Coden!   (Image: ![Beispielausgabe zur Verwendung von OCR](/images/ocr-result.png){.align-center alt="Beispielausgabe zur Verwendung von OCR"} )
+Fühlen Sie sich frei, einen Kommentar zu hinterlassen, wenn Sie auf Probleme stoßen, oder zu teilen, wie Sie diesen Basis‑Workflow erweitert haben. Viel Spaß beim Coden!   (Image:  )

@@ -228,7 +228,7 @@ A konzolon a javított többnyelvű szöveget kell látnod.
 - **Egyedi szótárak:** Ha a területed speciális szakkifejezéseket használ (orvosi, jogi), tölts be egy egyedi szóslistát a `ocrEngine.getSpellCorrector().addUserDictionary(...)` metódusba.  
 - **Párhuzamosság:** A Java `ForkJoinPool` képes több OCR feladatot egyszerre futtatni, de figyelj a memóriahasználatra, mivel minden motor képpufferrel rendelkezik.  
 
-![OCR pontosság javítása példa](/images/ocr-example.png){alt="OCR pontosság javításának képernyőképe, amely a javított többnyelvű szöveget mutatja"}
+
 
 ## Következtetés
 

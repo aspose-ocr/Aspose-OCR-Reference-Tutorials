@@ -248,7 +248,7 @@ public class SpellCheckDemo {
 
 歡迎自行調整範例、加入自訂字典，並在留言中分享你的使用心得。祝開發愉快！
 
-![Screenshot showing corrected OCR output for handwritten notes](/images/ocr_handwritten_notes_result.png "ocr handwritten notes output")
+
 
 ---
 

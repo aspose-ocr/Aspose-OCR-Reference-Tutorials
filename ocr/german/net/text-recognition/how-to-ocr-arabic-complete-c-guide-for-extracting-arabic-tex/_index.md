@@ -207,7 +207,7 @@ Probieren Sie es mit Ihren eigenen Bildern aus, variieren Sie die DPI und experi
 
 ---
 
-![Screenshot showing how to OCR Arabic output in console](/images/ocr-arabic-output.png "how to OCR Arabic example")
+
 
 *Bild‑Alt‑Text: Beispiel für die Konsolenausgabe von how to OCR Arabic*
 

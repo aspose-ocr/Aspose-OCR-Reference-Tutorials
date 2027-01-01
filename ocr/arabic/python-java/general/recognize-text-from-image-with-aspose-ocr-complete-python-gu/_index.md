@@ -249,11 +249,11 @@ ocr_engine.setLanguage(Language.Latin | Language.Cyrillic)
 
 الإمكانات واسعة بقدر المستندات التي تحتاج إلى رقمنتها. هل لديك صورة صعبة لا تستجيب؟ اترك تعليقًا وسنساعدك على حل المشكلة. برمجة سعيدة! 
 
-![مثال على التعرف على النص من الصورة](/images/ocr_example.png "التعرف على النص من الصورة – مخرجات Aspose OCR")
+
 
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [التعرف على نص الصورة باستخدام Aspose OCR لعدة لغات](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [كيفية ضبط قيمة العتبة في التعرف على الصورة باستخدام OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [التعرف على نص الصورة باستخدام Aspose OCR لعدة لغات](/ocr/ar/net/ocr-settings/working-with-different-languages/)
+- [كيفية ضبط قيمة العتبة في التعرف على الصورة باستخدام OCR](/ocr/ar/net/ocr-settings/set-threshold-value/)

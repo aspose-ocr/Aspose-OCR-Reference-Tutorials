@@ -39,7 +39,7 @@ Aspose OCR'yi kurma, motoru Japonca dil desteği için yapılandırma, bir gör�
 
 Eğer bunlardan biri size yabancı geliyorsa endişelenmeyin—bir NuGet paketi kurmak, projenize sağ tıklayıp → **Manage NuGet Packages** → **Aspose.OCR** aratıp **Install**'a tıklamak kadar kolay.
 
-![how to ocr japanese example](/images/ocr-japanese-demo.png "how to ocr japanese demonstration")
+
 
 ## Adım 1: OCR Motorunu Oluşturma – **how to ocr japanese**'in Çekirdeği
 

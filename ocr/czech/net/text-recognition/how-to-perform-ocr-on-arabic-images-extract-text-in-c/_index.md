@@ -40,7 +40,7 @@ V tomto tutoriálu uvidíte kompletní, spustitelné řešení, které **extrahu
 
 To je vše. Žádné těžké SDK, žádné cloudové klíče, jen pár řádků C#.
 
-![how to perform OCR on Arabic sign](/images/arabic_sign.jpg)
+
 
 *Alt text obrázku: jak provést OCR na arabském nápisu*
 

@@ -203,6 +203,6 @@ Desde aquí puedes:
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Mejorar la precisión de OCR con corrección ortográfica en imágenes](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
-- [Post procesamiento de OCR – Obtener opciones de caracteres](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [Cómo usar AspOCR: filtros de preprocesamiento de OCR de imágenes para .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Mejorar la precisión de OCR con corrección ortográfica en imágenes](/ocr/es/net/ocr-optimization/result-correction-with-spell-checking/)
+- [Post procesamiento de OCR – Obtener opciones de caracteres](/ocr/es/net/text-recognition/get-choices-for-recognized-characters/)
+- [Cómo usar AspOCR: filtros de preprocesamiento de OCR de imágenes para .NET](/ocr/es/net/ocr-optimization/preprocessing-filters-for-image/)

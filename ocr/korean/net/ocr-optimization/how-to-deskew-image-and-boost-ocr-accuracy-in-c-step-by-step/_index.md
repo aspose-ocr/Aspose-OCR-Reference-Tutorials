@@ -36,7 +36,7 @@ url: /ko/net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-in-c-st
 
 특별한 서드파티 도구는 필요 없습니다—Aspose.OCR 라이브러리와 약간의 C# 지식만 있으면 됩니다.
 
-![이미지 기울기 보정 예시](/images/deskew-demo.png "How to deskew image – original vs corrected")
+
 
 ---
 

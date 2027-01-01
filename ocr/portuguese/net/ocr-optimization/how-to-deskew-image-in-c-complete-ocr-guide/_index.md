@@ -232,4 +232,4 @@ Feliz codificação, e que seus resultados de OCR sejam cristalinos!
 
 --- 
 
-![exemplo de como endireitar imagem](/images/deskew-example.png "exemplo de como endireitar imagem")
+

@@ -84,7 +84,7 @@ var ocrEngine = new OcrEngine
 
 > **Pro tip:** 조명이 어두운 사진을 다룰 때는 이진화 전에 `ContrastFilter` 를 추가하세요. 샘플에서는 필수는 아니지만, 종종 몇 번의 골칫거리를 예방해 줍니다.
 
-![OCR 파이프라인 다이어그램](ocr-pipeline.png "OCR 파이프라인 다이어그램")  
+  
 
 > *Alt text:* OCR 파이프라인 다이어그램
 

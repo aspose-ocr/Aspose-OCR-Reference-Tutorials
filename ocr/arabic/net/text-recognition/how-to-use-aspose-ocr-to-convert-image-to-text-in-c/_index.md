@@ -232,4 +232,4 @@ namespace AsposeOcrDemo
 
 برمجة سعيدة، ولتكن صورك دائمًا واضحة كالبلور!
 
-![مثال على كيفية استخدام Aspose OCR](/images/aspose-ocr-demo.png "لقطة شاشة لكيفية استخدام Aspose OCR تُظهر ناتج الكونسول")
+

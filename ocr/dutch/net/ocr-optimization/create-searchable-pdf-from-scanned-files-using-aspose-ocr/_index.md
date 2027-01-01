@@ -220,4 +220,4 @@ Wat nu? Probeer te experimenteren met:
 
 Voel je vrij om een reactie achter te laten als je tegen een probleem aanloopt of een slimme aanpassing ontdekt. Veel plezier met coderen, en geniet van die direct doorzoekbare PDF's!
 
-![Create searchable PDF flowchart showing OCR engine → language config → PDF save options → searchable PDF output](create-searchable-pdf-flow.png)
+

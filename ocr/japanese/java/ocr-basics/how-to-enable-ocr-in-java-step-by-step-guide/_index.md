@@ -68,7 +68,7 @@ Javaプロジェクトで **OCRを有効にする方法** を、髪の毛を抜�
 
 以上です。重厚なフレームワークや外部サービスは不要、純粋なJavaとAsposeだけです。
 
-![how to enable OCR example](/images/ocr-example.png "JavaでOCRを有効にする方法を示すイラスト")
+
 [how to enable OCR example](/images/ocr-example.png "JavaでOCRを有効にする方法を示すイラスト")
 
 ## AsposeOCR クラス

@@ -46,7 +46,7 @@ V tomto tutoriálu vás provedeme praktickým **Aspose OCR Java příkladem**, k
 
 ---
 
-![Diagram showing OCR pipeline – recognize text from image](ocr-pipeline.png)
+
 
 *Alt text: diagram ilustrující kroky rozpoznání textu z obrázku pomocí Aspose OCR.*
 

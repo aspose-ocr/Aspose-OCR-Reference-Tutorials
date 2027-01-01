@@ -39,7 +39,7 @@ url: /th/net/text-recognition/extract-text-from-image-in-c-offline-ocr-example/
 
 ---
 
-![ดึงข้อความจากรูปภาพโดยใช้ Aspose OCR บนรูปพาสปอร์ต](/images/ocr-passport.jpg "ดึงข้อความจากรูปภาพ")
+
 
 ## ขั้นตอนที่ 1: ตั้งค่าโปรเจกต์เพื่อดึงข้อความจากรูปภาพ
 

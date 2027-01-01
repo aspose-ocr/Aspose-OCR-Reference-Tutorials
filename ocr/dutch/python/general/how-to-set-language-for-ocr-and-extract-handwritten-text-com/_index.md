@@ -63,7 +63,7 @@ ocr_engine.recognize_handwritten = True
 
 > **Pro tip:** Als je documenten in meerdere talen verwerkt, maak dan een aparte engine per taal of schakel dynamisch `ocr_engine.language` vóór elke aanroep. Dit voorkomt de overhead van het laden van ongebruikte tekensets.
 
-![Screenshot van OCR-engineconfiguratie die laat zien hoe je de taal instelt](/images/ocr-set-language.png "Hoe de taal in te stellen op OCR-engine")
+
 
 *Afbeeldings‑alt‑tekst: “Hoe de taal in te stellen op OCR-engineconfiguratiescherm.”*
 

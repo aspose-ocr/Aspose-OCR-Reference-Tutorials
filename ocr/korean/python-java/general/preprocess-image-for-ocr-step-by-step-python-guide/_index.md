@@ -94,7 +94,7 @@ url: /ko/python-java/general/preprocess-image-for-ocr-step-by-step-python-guide/
 
 아래는 튜토리얼의 핵심 부분—필요한 코드를 단계별로 나눈 내용입니다. 각 섹션은 **무엇을** 하는지와 **왜** 하는지를 설명하므로, 추후 파이프라인을 추측 없이 조정할 수 있습니다.
 
-![preprocess image for OCR example](ocr-preprocess.png){alt="OCR용 이미지 전처리 예시"}
+
 
 ### 단계 1 – OCR 엔진 초기화 및 원본 이미지 로드
 
@@ -238,5 +238,5 @@ A: Absolutely. The `ImagePreprocessor` is extensible—just call `add_filter` ag
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [AspOCR 사용 방법: .NET용 이미지 OCR 전처리 필터](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [이미지에서 텍스트 추출 – .NET용 Aspose.OCR OCR 최적화](/ocr/english/net/ocr-optimization/)
+- [AspOCR 사용 방법: .NET용 이미지 OCR 전처리 필터](/ocr/ko/net/ocr-optimization/preprocessing-filters-for-image/)
+- [이미지에서 텍스트 추출 – .NET용 Aspose.OCR OCR 최적화](/ocr/ko/net/ocr-optimization/)

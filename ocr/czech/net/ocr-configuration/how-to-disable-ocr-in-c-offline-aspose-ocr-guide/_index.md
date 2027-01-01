@@ -39,7 +39,7 @@ Provedeme kompletní, připravený příklad, který ukazuje každý krok – od
 
 Pokud vám chybí jazykové balíčky, stáhněte si je jednou z portálu Aspose, rozbalte do složky např. `AsposeOCRResources` a jste připraveni. Po vypnutí funkce automatického stahování se žádná další stažení nebudou provádět.
 
-![Jak zakázat OCR offline](/images/how-to-disable-ocr.png "ilustrace jak zakázat OCR")
+
 
 ## Krok 1 – Vytvoření instance OCR enginu  
 

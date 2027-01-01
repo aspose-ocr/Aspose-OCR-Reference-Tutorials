@@ -150,7 +150,7 @@ Chúc lập trình vui vẻ, và hy vọng pipeline OCR của bạn luôn chính
 
 ---
 
-![detect language image example](detect-language-image.png "detect language image example")
+
 [detect language image example](detect-language-image.png "detect language image example")
 
 **Cập nhật lần cuối:** 2026-12-29  

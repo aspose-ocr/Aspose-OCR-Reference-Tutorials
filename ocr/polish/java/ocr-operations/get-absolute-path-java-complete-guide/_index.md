@@ -248,6 +248,6 @@ Szczęśliwego kodowania!
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak ustawić licencję Aspose OCR i zweryfikować ją w Java](/ocr/english/java/ocr-basics/set-license/)
-- [Jak przeprowadzić OCR dokumentów PDF przy użyciu Aspose.OCR dla Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [Jak wyodrębnić tekst z obrazu z URL przy użyciu Aspose.OCR dla Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Jak ustawić licencję Aspose OCR i zweryfikować ją w Java](/ocr/pl/java/ocr-basics/set-license/)
+- [Jak przeprowadzić OCR dokumentów PDF przy użyciu Aspose.OCR dla Java](/ocr/pl/java/ocr-operations/recognize-pdf/)
+- [Jak wyodrębnić tekst z obrazu z URL przy użyciu Aspose.OCR dla Java](/ocr/pl/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

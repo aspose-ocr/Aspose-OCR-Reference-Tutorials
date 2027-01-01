@@ -195,7 +195,7 @@ Spusťte program pomocí `dotnet run` a uvidíte arabský text vytištěný v ko
 
 Níže je zástupný snímek obrazovky, který ilustruje výstup v konzoli. **
 
-![příklad převodu obrázku na text – konzole zobrazující výsledek OCR v arabštině](convert-image-to-text-example.png)
+
 
 ## Závěr
 

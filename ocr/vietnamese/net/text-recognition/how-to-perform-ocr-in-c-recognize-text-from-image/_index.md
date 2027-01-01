@@ -213,7 +213,7 @@ Nếu bạn chạy trong Docker container với RAM hạn chế, đặt `ocrEngi
 
 ## Tổng quan hình ảnh
 
-![cách thực hiện OCR ví dụ trong C#](ocr-example.png "cách thực hiện OCR ví dụ trong C#")
+
 
 *Ảnh chụp màn hình hiển thị đầu ra console đầy đủ sau khi chạy đoạn mã mẫu.*
 

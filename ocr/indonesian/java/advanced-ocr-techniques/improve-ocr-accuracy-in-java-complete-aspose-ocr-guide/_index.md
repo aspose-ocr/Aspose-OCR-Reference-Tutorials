@@ -242,7 +242,7 @@ Anda seharusnya melihat teks multibahasa yang telah dikoreksi tercetak di konsol
 
 ---
 
-![Improve OCR accuracy example](/images/ocr-example.png){alt="Tangkapan layar meningkatkan akurasi OCR yang menampilkan teks multibahasa yang telah dikoreksi"}
+
 
 ---
 

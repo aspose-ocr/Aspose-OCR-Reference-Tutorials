@@ -286,6 +286,6 @@ Masz pytania lub chcesz podzielić się własnymi usprawnieniami? zostaw komenta
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każde z nich zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Rozpoznawanie tekstu PDF – Operacje OCR z Aspose.OCR dla Java](/ocr/english/java/ocr-operations/)
-- [rozpoznawanie obrazu tekstowego z Aspose OCR – Pełny samouczek OCR w Javie](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Konwersja obrazu na tekst w Javie przy użyciu Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Rozpoznawanie tekstu PDF – Operacje OCR z Aspose.OCR dla Java](/ocr/pl/java/ocr-operations/)
+- [rozpoznawanie obrazu tekstowego z Aspose OCR – Pełny samouczek OCR w Javie](/ocr/pl/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Konwersja obrazu na tekst w Javie przy użyciu Aspose.OCR BufferedImage](/ocr/pl/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

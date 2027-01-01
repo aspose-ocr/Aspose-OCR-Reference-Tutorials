@@ -120,7 +120,7 @@ Se l'output contiene ancora caratteri illeggibili, ricontrolla:
 
 Di seguito trovi un piccolo anteprima di una ricevuta ruotata e rumorosa. Nota l’inclinazione—il nostro codice la raddrizzerà per te.
 
-![come correggere l'inclinazione di un'immagine – prima e dopo l'elaborazione](deskew-demo.png "come correggere l'inclinazione di un'immagine")
+
 
 *Testo alternativo: come correggere l'inclinazione di un'immagine – prima e dopo l'elaborazione.*
 

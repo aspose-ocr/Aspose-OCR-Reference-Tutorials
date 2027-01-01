@@ -217,6 +217,6 @@ Bây giờ bạn đã có một **ví dụ đầy đủ, có thể chạy** cho 
 
 Sẵn sàng cho thử thách tiếp theo? Hãy thử xử lý một loạt hình ảnh song song, thử nghiệm các gói ngôn ngữ, hoặc kết hợp đầu ra OCR với xử lý ngôn ngữ tự nhiên để tự động phân loại hoá đơn. Không có giới hạn—chúc lập trình vui!
 
-![nhận dạng văn bản từ hình ảnh](/images/ocr-sample.png "ví dụ nhận dạng văn bản từ hình ảnh")
+
 
 ---

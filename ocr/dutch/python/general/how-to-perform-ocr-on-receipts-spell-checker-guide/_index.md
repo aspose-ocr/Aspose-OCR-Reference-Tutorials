@@ -69,7 +69,7 @@ In deze tutorial lopen we de volledige pijplijn door: het laden van de bonafbeel
 
 Als je dat hebt, duiken we erin—geen poespas, alleen een werkende oplossing die je kunt copy‑pasten.
 
-![how to perform OCR example diagram](ocr_flow.png)
+
 
 ## Hoe OCR uit te voeren op bonnen – Overzicht
 
@@ -238,5 +238,5 @@ Happy coding, en moge je bonnen altijd leesbaar blijven!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑features onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/nl/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/nl/net/ocr-optimization/preprocessing-filters-for-image/)

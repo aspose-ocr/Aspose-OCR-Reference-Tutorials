@@ -160,7 +160,7 @@ Console.WriteLine($"Text saved to {Path.GetFullPath(outputPath)}");
 
 下面是控制台输出的占位截图。
 
-![Run OCR on image 示例输出](example.png "Run OCR on image – 控制台结果显示识别的印地语文本")
+
 
 ---
 

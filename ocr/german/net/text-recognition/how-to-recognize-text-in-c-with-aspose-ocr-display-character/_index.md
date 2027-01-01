@@ -150,7 +150,7 @@ Evaluation limit remaining: 9873
 
 Ihre Zahlen werden je nach Bildinhalt und aktuellem Kontingent variieren, aber die Struktur bleibt gleich.
 
-![Beispiel für die Texterkennung](ocr-screenshot.png "Beispiel für die Texterkennung")
+
 
 ## Häufige Fragen & Sonderfälle
 

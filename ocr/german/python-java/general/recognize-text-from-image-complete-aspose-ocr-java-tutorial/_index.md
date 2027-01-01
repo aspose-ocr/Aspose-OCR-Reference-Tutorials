@@ -40,7 +40,7 @@ Keine zusätzlichen nativen Bibliotheken, keine Cloud‑Schlüssel – nur reine
 
 ---
 
-![Text aus Bild erkennen mit Aspose OCR](image.png)
+
 
 *Alt-Text: Text aus Bild erkennen mit Aspose OCR*
 

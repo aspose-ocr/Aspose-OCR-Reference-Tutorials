@@ -248,6 +248,6 @@ class Program
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并在项目中探索替代实现方式。每篇资源都提供完整的可运行代码示例和逐步解释。
 
-- [使用 Aspose.OCR .NET 提取图像文本](/ocr/english/net/image-and-drawing-recognition/)
-- [使用 Aspose.OCR 进行语言选择的图像文本提取 C# 示例](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [如何使用 OCR – 在不进行文本区域检测的情况下识别图像](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
+- [使用 Aspose.OCR .NET 提取图像文本](/ocr/zh/net/image-and-drawing-recognition/)
+- [使用 Aspose.OCR 进行语言选择的图像文本提取 C# 示例](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [如何使用 OCR – 在不进行文本区域检测的情况下识别图像](/ocr/zh/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)

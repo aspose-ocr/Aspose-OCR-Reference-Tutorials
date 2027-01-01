@@ -258,4 +258,4 @@ Mi a következő lépés? Próbáld meg kiterjeszteni a folyamatot **kulcsmezők
 
 Boldog kódolást, és legyen az OCR‑eredményed mindig kristálytiszta!
 
-![hogyan futtassunk OCR-t egy számla képen](ocr_invoice_example.png "hogyan futtassunk OCR-t egy számla képen")
+

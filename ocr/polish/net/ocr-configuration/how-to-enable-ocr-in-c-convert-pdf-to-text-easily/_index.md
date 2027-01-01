@@ -78,7 +78,7 @@ public class OcrDemo
 > **Pro tip:** Jeśli wiesz, że Twoje dokumenty zawierają tylko jeden język, ogranicz flagę do tego języka. Przyspieszy to przetwarzanie nawet o 30 %.
 
 ### Obraz – Przegląd wizualny włączania OCR  
-![Zrzut ekranu konfiguracji silnika OCR pokazujący, jak włączyć OCR w C#](/images/enable-ocr-csharp.png)
+
 
 *Alt text: Diagram ilustrujący, jak włączyć OCR w C# przy użyciu Aspose.OCR.*
 

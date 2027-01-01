@@ -40,7 +40,7 @@ url: /el/net/ocr-configuration/how-to-disable-ocr-in-c-offline-aspose-ocr-guide/
 
 Αν λείπουν τα language packs, κατεβάστε τα από το portal του Aspose μία φορά, αποσυμπιέστε τα σε φάκελο όπως `AsposeOCRResources` και είστε έτοιμοι. Δεν θα γίνουν περαιτέρω λήψεις μόλις απενεργοποιήσετε τη λειτουργία αυτόματης λήψης.
 
-![Πώς να απενεργοποιήσετε το OCR offline](/images/how-to-disable-ocr.png "εικόνα που δείχνει πώς να απενεργοποιήσετε το OCR")
+
 
 ## Βήμα 1 – Δημιουργία Αντικειμένου OCR Engine  
 

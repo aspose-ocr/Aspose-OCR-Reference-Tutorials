@@ -256,4 +256,4 @@ Bu uzantılar, tamamen Python içinde kalan uçtan uca belge işleme boru hatlar
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Faturalarda OCR Nasıl Çalıştırılır – Python ile Görüntüden Metin Çıkarma](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
+- [Faturalarda OCR Nasıl Çalıştırılır – Python ile Görüntüden Metin Çıkarma](/ocr/tr/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)

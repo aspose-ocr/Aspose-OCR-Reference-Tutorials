@@ -287,10 +287,10 @@ Pamatujte, že klíčem k spolehlivému OCR jsou kvalitní zdrojové materiály:
 
 Máte otázky nebo obtížný obrázek, který nechce spolupracovat? Zanechte komentář níže a šťastné programování!  
 
-![ocr russian text example](ocr-russian-example.png){alt="příklad ruského textu OCR"}
+
 
 ## Související tutoriály
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Extract Text from Image Using Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/cs/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [recognize text image with Aspose OCR for multiple languages](/ocr/cs/net/ocr-settings/working-with-different-languages/)
+- [Extract Text from Image Using Aspose.OCR .NET](/ocr/cs/net/image-and-drawing-recognition/)

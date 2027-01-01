@@ -227,6 +227,6 @@ public class FilterPipelineDemo {
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [распознавание текста с изображения с Aspose OCR — Полное руководство по Java OCR](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Как вычислить угол наклона в Java с использованием Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
-- [Извлечение текста из изображения Java с Aspose.OCR в режиме Detect Areas](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [распознавание текста с изображения с Aspose OCR — Полное руководство по Java OCR](/ocr/ru/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Как вычислить угол наклона в Java с использованием Aspose.OCR](/ocr/ru/java/ocr-basics/calculate-skew-angle/)
+- [Извлечение текста из изображения Java с Aspose.OCR в режиме Detect Areas](/ocr/ru/java/ocr-operations/perform-ocr-detect-areas-mode/)

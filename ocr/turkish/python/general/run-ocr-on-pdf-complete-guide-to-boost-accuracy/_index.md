@@ -188,7 +188,7 @@ AI‑iyileştirilmiş sürümün sıfır‑harf karışıklıklarını (`Inv0ice
 
 Aşağıda akışı gösteren basit bir diyagram bulunuyor. Alt metin SEO için ana anahtar kelimeyi içeriyor.
 
-![PDF üzerinde OCR çalıştırma adımlarını ve AI post‑işlemcisi ile OCR doğruluğunu artırmayı gösteren diyagram](run-ocr-on-pdf-diagram.png)
+
 
 ---
 
@@ -250,6 +250,6 @@ Eğer bu adımları izlediyseniz, artık sağlam, AI‑destekli belge işleme ç
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/tr/net/text-recognition/recognize-pdf/)
 - [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)
 - [.NET에서 Aspose.OCR을 사용하여 PDF OCR하는 방법](/ocr/korean/net/text-recognition/recognize-pdf/)

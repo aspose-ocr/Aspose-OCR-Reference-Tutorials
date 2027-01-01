@@ -38,7 +38,7 @@ url: /zh/net/text-recognition/how-to-run-ocr-with-aspose-ocr-in-c-complete-guide
 
 无需额外配置；库已自带所有必需的 OCR 模型。
 
-![用于 OCR 处理的收据图像 – how to run OCR](receipt.png)
+
 
 > *Alt text: 用于 OCR 处理的收据图像 – how to run OCR*
 

@@ -197,7 +197,7 @@ Aspose OCR pracuje z strumieniami obrazów, więc najpierw musisz rasteryzować 
 
 ## Podsumowanie wizualne
 
-![jak włączyć gpu dla silnika OCR w Javie](/images/gpu-ocr.png "Diagram przedstawiający przyspieszony GPU‑pipeline OCR")
+
 
 *Diagram ilustruje przepływ od ładowania obrazu → OCR z włączonym GPU → wyodrębnianie tekstu.*
 

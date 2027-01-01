@@ -100,5 +100,5 @@ engine.load_image("YOUR_DIRECTORY/invoice.png")  # replace with your own path
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक रिसोर्स में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का अन्वेषण कर सकें।
 
-- [Java के लिए Aspose.OCR का उपयोग करके URL से इमेज का टेक्स्ट निकालें](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [Aspose.OCR के साथ भाषा चयन करके इमेज टेक्स्ट OCR करें](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Java के लिए Aspose.OCR का उपयोग करके URL से इमेज का टेक्स्ट निकालें](/ocr/hi/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Aspose.OCR के साथ भाषा चयन करके इमेज टेक्स्ट OCR करें](/ocr/hi/java/ocr-operations/perform-ocr-language-selection/)

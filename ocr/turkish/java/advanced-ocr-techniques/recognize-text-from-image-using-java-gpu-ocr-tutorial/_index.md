@@ -263,6 +263,6 @@ C: Aspose OCR, temiz 300 DPI taramalarda %95'in üzerinde doğruluk rapor eder
 
 ## Bir Sonraki Öğrenmeniz Gerekenler
 
-- [Metin Görüntülerini Çıkar – OCR Temelleri Aspose.OCR for Java ile](/ocr/english/java/ocr-basics/)
-- [Java’da Görüntüden Metin Çıkarma – Aspose.OCR Detect Areas Modu](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Dil Seçimiyle Görüntü Metni OCR’ı Nasıl Yapılır](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Metin Görüntülerini Çıkar – OCR Temelleri Aspose.OCR for Java ile](/ocr/tr/java/ocr-basics/)
+- [Java’da Görüntüden Metin Çıkarma – Aspose.OCR Detect Areas Modu](/ocr/tr/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Dil Seçimiyle Görüntü Metni OCR’ı Nasıl Yapılır](/ocr/tr/java/ocr-operations/perform-ocr-language-selection/)

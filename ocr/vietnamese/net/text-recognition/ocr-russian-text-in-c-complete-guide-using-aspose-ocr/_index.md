@@ -289,10 +289,10 @@ Hãy nhớ, yếu tố then chốt để OCR đáng tin cậy là nguồn tài l
 
 Có câu hỏi hoặc ảnh khó chịu không hợp? Để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!  
 
-![ocr russian text example](ocr-russian-example.png){alt="ví dụ văn bản OCR tiếng Nga"}
+
 
 ## Các Bài Hướng Dẫn Liên Quan
 
-- [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Nhận dạng văn bản ảnh với Aspose OCR cho nhiều ngôn ngữ](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Trích xuất Văn Bản Từ Ảnh Sử Dụng Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
+- [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/vi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Nhận dạng văn bản ảnh với Aspose OCR cho nhiều ngôn ngữ](/ocr/vi/net/ocr-settings/working-with-different-languages/)
+- [Trích xuất Văn Bản Từ Ảnh Sử Dụng Aspose.OCR .NET](/ocr/vi/net/image-and-drawing-recognition/)

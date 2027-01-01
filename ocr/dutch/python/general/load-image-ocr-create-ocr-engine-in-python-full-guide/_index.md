@@ -224,7 +224,7 @@ Als de afbeelding ontbreekt, meldt het script het probleem netjes in plaats van 
 
 ## Visual Overview
 
-![Load image OCR diagram showing engine creation, error handling, and text extraction](load_image_ocr_diagram.png "Load image OCR workflow")
+
 
 *Alt text: load image OCR diagram illustrating the steps to create OCR engine, load image, handle errors, and extract text.*
 

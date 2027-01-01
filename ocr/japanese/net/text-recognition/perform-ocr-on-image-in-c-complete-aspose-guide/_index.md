@@ -249,6 +249,6 @@ Happy coding, and may your OCR results always be crisp and accurate!
 
 以下のチュートリアルは、本ガイドで示したテクニックをベースに、さらに関連するトピックを深掘りするものです。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能習得や代替実装アプローチの探索に役立ちます。
 
-- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Extract Text from Image – Recognize Line with Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
+- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/ja/net/text-recognition/get-result-as-json/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/ja/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extract Text from Image – Recognize Line with Aspose.OCR](/ocr/ja/net/image-and-drawing-recognition/recognize-line/)

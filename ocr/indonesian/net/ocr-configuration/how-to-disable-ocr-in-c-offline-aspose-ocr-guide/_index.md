@@ -40,7 +40,7 @@ Kami akan membimbing Anda melalui contoh lengkap yang siap dijalankan yang menun
 
 Jika Anda belum memiliki paket bahasa, unduh sekali saja dari portal Aspose, ekstrak ke folder seperti `AsposeOCRResources`, dan Anda siap. Tidak ada unduhan lebih lanjut yang akan terjadi setelah Anda menonaktifkan fitur unduhan otomatis.
 
-![How to disable OCR offline](/images/how-to-disable-ocr.png "how to disable OCR illustration")
+
 
 ## Langkah 1 – Buat Instance OCR Engine  
 

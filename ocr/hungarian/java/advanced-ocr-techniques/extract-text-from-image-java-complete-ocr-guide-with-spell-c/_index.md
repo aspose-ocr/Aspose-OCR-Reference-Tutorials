@@ -105,7 +105,7 @@ Mielőtt belevágnánk, győződj meg róla, hogy rendelkezel:
 
 Ennyi. Nincs extra keretrendszer, nincs nehéz natív függőség.
 
-![Extract text from image Java example](extract-text-from-image-java.png "extract text from image java example")
+
 
 Lásd a példaképet: [Képből szöveg kinyerése Java példa](extract-text-from-image-java.png "extract text from image java example")
 

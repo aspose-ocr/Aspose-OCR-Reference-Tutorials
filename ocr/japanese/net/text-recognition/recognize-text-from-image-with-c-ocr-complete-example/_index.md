@@ -254,7 +254,7 @@ class Program
 
 ## Visual Overview
 
-![Diagram illustrating the recognize text from image pipeline: load image → configure OCR engine → run recognition → get extracted text](/images/ocr-pipeline.png)
+
 
 *Alt text:* *画像からテキストを認識するパイプラインの図*
 
@@ -281,6 +281,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得したり、プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.OCR を使用した C# の画像テキスト抽出（言語選択）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose OCR を使用したストリームからの画像テキスト抽出方法](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [画像からテキスト抽出 – .NET 用 Aspose.OCR の OCR 最適化](/ocr/english/net/ocr-optimization/)
+- [Aspose.OCR を使用した C# の画像テキスト抽出（言語選択）](/ocr/ja/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose OCR を使用したストリームからの画像テキスト抽出方法](/ocr/ja/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [画像からテキスト抽出 – .NET 用 Aspose.OCR の OCR 最適化](/ocr/ja/net/ocr-optimization/)

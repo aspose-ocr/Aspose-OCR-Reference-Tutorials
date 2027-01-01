@@ -215,4 +215,4 @@ Klaar voor de volgende stap? Probeer te experimenteren met:
 
 Voel u vrij om een reactie achter te laten als u tegen problemen aanloopt, en happy coding!
 
-![Diagram dat laat zien hoe GPU‑apparaat in te stellen voor OCR‑verwerking](set-gpu-device.png "GPU‑apparaat instellen")
+

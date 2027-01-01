@@ -258,7 +258,7 @@ Pronto para o próximo passo? Experimente alimentar a saída do OCR em um pipeli
 
 ---
 
-![Diagram showing how to enable GPU in Aspose OCR Java code – how to enable gpu](gpu-ocr-diagram.png)
+
 
 [Diagrama mostrando como habilitar GPU no código Java Aspose OCR – como habilitar gpu](gpu-ocr-diagram.png)
 

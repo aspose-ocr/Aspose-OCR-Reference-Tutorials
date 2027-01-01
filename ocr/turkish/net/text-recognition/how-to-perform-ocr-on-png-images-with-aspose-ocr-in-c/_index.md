@@ -308,6 +308,6 @@ Bu öğreticide Aspose.OCR for .NET kullanarak PNG dosyalarında **OCR nasıl ya
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [C#'ta Aspose.OCR Modelini İndirme ve PNG'den Metin Çıkarma](/ocr/english/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)
-- [C#'ta OCR Nasıl Yapılır – Aspose ile Kiril Metni Tanıma](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
-- [C#'ta Toplu OCR – PNG Dosyalarından Metin Çıkarma İçin Hızlı Yöntem](/ocr/english/net/ocr-optimization/how-to-batch-ocr-in-c-fast-way-to-extract-text-png-files/)
+- [C#'ta Aspose.OCR Modelini İndirme ve PNG'den Metin Çıkarma](/ocr/tr/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)
+- [C#'ta OCR Nasıl Yapılır – Aspose ile Kiril Metni Tanıma](/ocr/tr/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
+- [C#'ta Toplu OCR – PNG Dosyalarından Metin Çıkarma İçin Hızlı Yöntem](/ocr/tr/net/ocr-optimization/how-to-batch-ocr-in-c-fast-way-to-extract-text-png-files/)

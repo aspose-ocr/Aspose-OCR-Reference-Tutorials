@@ -52,7 +52,7 @@ Pernah bertanya-tanya bagaimana cara **preprocess image for OCR** sehingga teks 
 
 Dalam tutorial ini kami akan menelusuri contoh dunia nyata yang menunjukkan cara **run OCR on JPEG** gambar, menerapkan pipeline pemrosesan gambar khusus, dan akhirnya **extract text using Aspose**. Pada akhir tutorial Anda akan memiliki cuplikan C# siap‑tempel yang dapat Anda masukkan ke proyek .NET mana pun.
 
-![Preprocess image for OCR example](preprocess-ocr.png "Preprocess image for OCR")
+
 
 ## Apa yang Akan Anda Pelajari
 
@@ -217,6 +217,6 @@ Silakan bereksperimen dengan nilai filter, coba format gambar lain, atau gabungk
 
 ## Tutorial Terkait
 
-- [Preprocess Image OCR dengan Filter Aspose.OCR untuk .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/english/net/ocr-optimization/)
-- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Preprocess Image OCR dengan Filter Aspose.OCR untuk .NET](/ocr/id/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/id/net/ocr-optimization/)
+- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/id/net/ocr-configuration/ocr-operation-with-language-selection/)

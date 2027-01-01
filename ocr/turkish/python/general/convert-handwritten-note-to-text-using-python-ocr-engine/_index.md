@@ -208,7 +208,7 @@ Bu snippet, **görüntüden OCR ile metin çıkarma** işlemini bir klasördeki 
 
 OCR çıktısını orijinal görüntünün üzerine bindirmek isterseniz, birçok kütüphane `draw_boxes` yardımcı fonksiyonunu sunar. Aşağıdaki, bir yer tutucu resim etiketi—`handwritten_ocr_result.png` dosyasını oluşturduğunuz ekran görüntüsüyle değiştirin.
 
-![Handwritten OCR result showing bounding boxes around recognized words – convert handwritten note to text](/images/handwritten_ocr_result.png)
+
 
 *Alt metin, SEO için ana anahtar kelimeyi içerir.*
 
@@ -253,6 +253,6 @@ Daha derinlemesine içerikler için **görüntüden OCR ile metin çıkarma** ko
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan kaynaklardır. Her biri, tam çalışan kod örnekleri ve adım adım açıklamalar içerir; böylece ek API özelliklerini öğrenebilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/tr/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Convert Image to Text – Perform OCR on Image from URL](/ocr/tr/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/tr/java/ocr-operations/perform-ocr-language-selection/)

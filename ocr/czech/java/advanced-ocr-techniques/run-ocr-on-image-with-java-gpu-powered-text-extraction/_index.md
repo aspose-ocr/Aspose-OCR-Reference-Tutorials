@@ -201,4 +201,4 @@ Další kroky? Zkuste vypnout GPU flag a porovnat výkon, experimentujte s různ
 
 Happy coding, and may your receipts always be readable!  
 
-![run OCR on image example](/images/run-ocr-on-image.png "run OCR on image – Java example")
+

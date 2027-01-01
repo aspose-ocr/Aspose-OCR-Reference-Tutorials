@@ -160,7 +160,7 @@ Now you’ve not only **run OCR on image** but also created a reusable pipeline 
 
 Below is a placeholder screenshot of the console output.
 
-![Run OCR on image example output](example.png "Run OCR on image – console result showing recognized Hindi text")
+
 
 ---
 

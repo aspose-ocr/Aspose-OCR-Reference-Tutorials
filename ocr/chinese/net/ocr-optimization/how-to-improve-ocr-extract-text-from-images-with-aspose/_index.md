@@ -188,4 +188,4 @@ namespace AsposeOcrDemo
 
 ---  
 
-![如何提升 OCR 示例](/images/aspose-ocr-example.png "如何提升 OCR – 过滤前后对比")
+

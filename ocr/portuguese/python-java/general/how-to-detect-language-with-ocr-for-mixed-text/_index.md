@@ -104,7 +104,7 @@ Se a imagem contiver trechos em francês, você verá `FRENCH` como o idioma det
 
 ## Exemplo de Imagem (Texto Alternativo para SEO)
 
-![como detectar idioma em OCR de idioma misto](mixed_lang_invoice.png)
+
 
 *A captura de tela acima mostra uma fatura de exemplo contendo texto em inglês e francês, ilustrando como o motor OCR pode **detectar idioma** e extrair o conteúdo em uma única passagem.*
 

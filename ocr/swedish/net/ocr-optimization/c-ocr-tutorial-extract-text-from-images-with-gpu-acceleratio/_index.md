@@ -228,4 +228,4 @@ Lycklig kodning, och må dina OCR‑pipelines alltid vara snabba!
 
 ---
 
-![Diagram som visar flödet i ett c# ocr tutorial som laddar en TIFF, bearbetar bilden med GPU, kör OCR och skriver ut text](csharp-ocr-tutorial-diagram.png "c# ocr tutorial‑diagram – process image using GPU to extract text from tiff")
+

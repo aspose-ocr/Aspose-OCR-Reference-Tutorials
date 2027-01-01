@@ -60,7 +60,7 @@ Am Ende dieses Tutorials haben Sie ein vollständiges, ausführbares Programm, d
 
 > **Voraussetzung:** Java 17 oder höher, Maven und eine Aspose.OCR‑für‑Java‑Lizenz (die kostenlose Testversion funktioniert für Evaluierungen).
 
-![Wie man GPU für OCR in Java aktiviert](/images/ocr-gpu.png){alt="Wie man GPU für OCR in Java aktiviert"}
+
 
 ## Was Sie benötigen
 
@@ -288,6 +288,6 @@ Passen Sie den Code gern für die Stapelverarbeitung an, integrieren Sie ihn in 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [How to Read Text from an Image in Java Using Aspose OCR – Complete Guide](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Preprocess Image OCR in Java with Aspose OCR – Boost Accuracy & Extract Text](/ocr/english/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
+- [How to Read Text from an Image in Java Using Aspose OCR – Complete Guide](/ocr/de/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/de/java/ocr-operations/perform-ocr-language-selection/)
+- [Preprocess Image OCR in Java with Aspose OCR – Boost Accuracy & Extract Text](/ocr/de/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)

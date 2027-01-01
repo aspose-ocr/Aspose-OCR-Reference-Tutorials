@@ -175,4 +175,4 @@ Jeśli jesteś ciekawy kolejnego logicznego kroku, spróbuj zamienić wyjście e
 
 Masz pytania dotyczące konkretnego formatu obrazu lub chcesz zobaczyć przykład ePub wielostronicowego? Napisz komentarz, a chętnie pomogę. Miłego kodowania i przyjemności z zamieniania obrazów w książki!  
 
-![how to OCR image example](/images/ocr-image-to-epub.png)
+

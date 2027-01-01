@@ -147,7 +147,7 @@ public class ThaiOcrDemo {
 }
 ```
 
-![contoh menjalankan OCR pada gambar](image.png "contoh menjalankan OCR pada gambar – kode Java mengekstrak teks Thai dari PNG")
+
 
 ## Langkah 5: Variasi Umum & Kasus Edge
 

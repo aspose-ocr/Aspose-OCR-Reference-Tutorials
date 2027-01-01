@@ -261,6 +261,6 @@ Hemos cubierto cómo **cargar imagen para OCR** en Python, **extraer texto de la
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Extraer Texto de Imagen con Aspose OCR – Guía Paso a Paso](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Extraer Texto de Imagen – Optimización OCR con Aspose.OCR para .NET](/ocr/english/net/ocr-optimization/)
-- [Cómo Hacer OCR a una Imagen – Realizar OCR en Imagen en Reconocimiento de Imágenes OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Extraer Texto de Imagen con Aspose OCR – Guía Paso a Paso](/ocr/es/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Extraer Texto de Imagen – Optimización OCR con Aspose.OCR para .NET](/ocr/es/net/ocr-optimization/)
+- [Cómo Hacer OCR a una Imagen – Realizar OCR en Imagen en Reconocimiento de Imágenes OCR](/ocr/es/net/image-and-drawing-recognition/perform-ocr-on-image/)

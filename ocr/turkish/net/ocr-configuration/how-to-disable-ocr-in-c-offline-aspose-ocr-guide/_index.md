@@ -40,7 +40,7 @@ Motoru başlatmadan tanınan Japonca metni yazdırmaya kadar her adımı göster
 
 Dil paketleri eksikse, onları Aspose portalından bir kez indirin, `AsposeOCRResources` gibi bir klasöre çıkarın ve hazırsınız. Otomatik indirme özelliğini devre dışı bıraktıktan sonra başka indirme gerçekleşmeyecek.
 
-![OCR'ı çevrim dışı devre dışı bırakma](/images/how-to-disable-ocr.png "OCR'ı devre dışı bırakma illüstrasyonu")
+
 
 ## Adım 1 – OCR Motoru Örneğini Oluşturma  
 

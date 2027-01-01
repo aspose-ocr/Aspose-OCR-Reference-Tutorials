@@ -230,7 +230,7 @@ namespace ReceiptOcrDemo
 
 Mentsd el, futtasd a `dotnet run` parancsot, és a nyugta tartalma megjelenik a konzolon.
 
-![PNG‑ből szöveg kinyerése példa](receipt.png "PNG‑ből szöveg kinyerése példa")
+
 
 *A fenti kép egy mintanyugta PNG‑t mutat, amelyet a kód képes feldolgozni.*
 

@@ -39,7 +39,7 @@ Chúng ta sẽ đi qua việc cài đặt Aspose OCR, cấu hình engine để h
 
 Nếu bất kỳ mục nào trên nghe lạ, đừng lo — cài đặt một gói NuGet rất đơn giản: click chuột phải vào dự án → **Manage NuGet Packages** → tìm **Aspose.OCR** và nhấn **Install**.  
 
-![how to ocr japanese example](/images/ocr-japanese-demo.png "how to ocr japanese demonstration")
+
 
 ## Bước 1: Tạo OCR Engine – Cốt lõi của **cách OCR tiếng Nhật**
 

@@ -238,4 +238,4 @@ Happy coding, en moge je OCR‑pipelines altijd accuraat zijn!
 
 ---  
 
-![c# ocr tutorial diagram](image.png "Diagram dat OCR‑stroom illustreert")
+

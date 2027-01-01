@@ -209,6 +209,6 @@ Innen tovább felfedezheted a haladó témákat, mint a **image to text conversi
 
 Más felhasználási eseted van, vagy problémába ütköztél? Írj egy megjegyzést, oszd meg a tapasztalatodat, és tartsuk fenn a beszélgetést. Boldog kódolást!  
 
-![Extract text from image python example](/images/extract-text-from-image-python.png "Screenshot showing OCR output – extract text from image python")
+
 
 ---

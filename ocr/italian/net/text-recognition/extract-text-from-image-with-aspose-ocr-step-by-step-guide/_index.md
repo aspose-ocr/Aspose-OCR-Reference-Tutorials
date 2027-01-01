@@ -173,7 +173,7 @@ Se l’immagine è completamente vuota, `ocrResult.Text` sarà una stringa vuota
 
 ## Panoramica Visiva
 
-![Extract text from image flow diagram](ocr_flow.png "Extract text from image")
+
 
 Il diagramma sopra illustra la pipeline: **crea motore OCR → applica filtro mediano → carica immagine per OCR → esegui riconoscimento OCR → ottieni testo**. È un riferimento rapido che puoi appuntare sulla scrivania.
 

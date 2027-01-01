@@ -44,7 +44,7 @@ url: /zh/net/ocr-optimization/create-searchable-pdf-with-aspose-ocr-complete-pro
 
 无需除 Aspose OCR 之外的外部依赖，代码可在 .NET 6+（或 .NET Framework 4.6+）上运行。让我们开始吧。
 
-![Aspose OCR 生成的示例可搜索 PDF – 创建可搜索 PDF 示例](images/searchable-pdf-sample.png "创建可搜索 PDF 示例")
+
 
 ## 步骤 1：创建可搜索 PDF – 启用 GPU 并设置资源路径  
 
@@ -185,6 +185,6 @@ Console.WriteLine(ocrEngine.GetResultAsJson());
 
 ## 相关教程
 
-- [如何在 .NET 中使用 Aspose.OCR 对 PDF 进行 OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [如何使用 Aspose.OCR for .NET 从图像中提取表格](/ocr/english/net/text-recognition/recognize-table/)
-- [如何使用 Aspose.OCR 进行带语言的图像文本 OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [如何在 .NET 中使用 Aspose.OCR 对 PDF 进行 OCR](/ocr/zh/net/text-recognition/recognize-pdf/)
+- [如何使用 Aspose.OCR for .NET 从图像中提取表格](/ocr/zh/net/text-recognition/recognize-table/)
+- [如何使用 Aspose.OCR 进行带语言的图像文本 OCR](/ocr/zh/java/ocr-operations/perform-ocr-language-selection/)

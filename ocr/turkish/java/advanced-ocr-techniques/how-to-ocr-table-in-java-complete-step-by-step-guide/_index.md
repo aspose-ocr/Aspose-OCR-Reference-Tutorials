@@ -215,12 +215,12 @@ Bir sonraki meydan okumaya hazır mısınız? OCR sonucunu CSV'ye dışa aktarma
 
 İyi kodlamalar, ve sorularınızı ya da başarı hikayelerinizi aşağıdaki yorumlarda paylaşmaktan çekinmeyin! 
 
-![how to ocr table example](ocr-table-diagram.png "how to ocr table example")
+
 
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım‑adım açıklamalı eksiksiz çalışan kod örnekleri içerir.
 
-- [Aspose.OCR'da OCR Metin Tanıması İçin Sayfa Dikdörtgenlerini Tanıma](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-- [Aspose.OCR Detect Areas Modu ile Java'da Görüntüden Metin Çıkarma](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Aspose OCR ile Metin Görüntüsü Tanıma – Tam Java OCR Öğreticisi](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Aspose.OCR'da OCR Metin Tanıması İçin Sayfa Dikdörtgenlerini Tanıma](/ocr/tr/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [Aspose.OCR Detect Areas Modu ile Java'da Görüntüden Metin Çıkarma](/ocr/tr/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Aspose OCR ile Metin Görüntüsü Tanıma – Tam Java OCR Öğreticisi](/ocr/tr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

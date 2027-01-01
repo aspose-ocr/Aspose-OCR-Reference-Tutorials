@@ -47,7 +47,7 @@ Jika Anda bertanya‑tanya *mengapa repot dengan PDF yang dapat dicari*, anggapl
 
 ---
 
-![Create searchable pdf example](image.png "Screenshot showing a searchable PDF created with Aspose OCR")
+
 
 ## Langkah 1 – Instal Aspose OCR untuk .NET  
 

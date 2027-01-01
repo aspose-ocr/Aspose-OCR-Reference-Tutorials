@@ -39,7 +39,7 @@ Probereme vše od instalace knihovny až po ladění prahových hodnot důvěry 
 
 Pokud máte tyto položky připravené, pojďme na to.
 
-![příklad rozpoznání ručního psaní](/images/handwritten-sample.jpg "příklad rozpoznání ručního psaní")
+
 
 *(Alt text: “příklad rozpoznání ručního psaní ukazující skenovanou ručně psanou poznámku”)*
 

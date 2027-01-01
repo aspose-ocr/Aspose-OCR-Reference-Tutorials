@@ -250,6 +250,6 @@ Có bố cục khó khăn mà bạn đang gặp? Hãy để lại bình luận h
 
 Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ thuật đã trình bày trong bài viết này. Mỗi tài nguyên đều bao gồm mã nguồn đầy đủ và giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Nhận Dạng Các Hình Chữ Nhật Trang cho Nhận Diện Văn Bản OCR trong Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-- [Trích Xuất Văn Bản từ Hình Ảnh Java với Chế Độ Phát Hiện Vùng trong Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Cách OCR Văn Bản Hình Ảnh với Ngôn Ngữ Sử Dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Cách Nhận Dạng Các Hình Chữ Nhật Trang cho Nhận Diện Văn Bản OCR trong Aspose.OCR](/ocr/vi/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [Trích Xuất Văn Bản từ Hình Ảnh Java với Chế Độ Phát Hiện Vùng trong Aspose.OCR](/ocr/vi/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Cách OCR Văn Bản Hình Ảnh với Ngôn Ngữ Sử Dụng Aspose.OCR](/ocr/vi/java/ocr-operations/perform-ocr-language-selection/)

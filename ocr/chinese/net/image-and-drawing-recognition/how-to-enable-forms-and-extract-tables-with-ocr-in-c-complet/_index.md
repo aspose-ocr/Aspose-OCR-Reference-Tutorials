@@ -205,7 +205,7 @@ class Program
 
 接下来，尝试将示例图像替换为多页发票 PDF，实验 `ocrEngine.Config.AutoRotate`，或将提取的数据导入数据库。这些扩展将帮助您深入掌握 **detect tables OCR** 和 **use OCR C#** 在生产场景中的应用。
 
-![如何使用 OCR C# 启用表单](image.png)
+
 [如何使用 OCR C# 启用表单](image.png)
 
 ---

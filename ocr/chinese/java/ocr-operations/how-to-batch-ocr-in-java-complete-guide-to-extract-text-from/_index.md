@@ -71,7 +71,7 @@ Aspose OCR 是一个 Java 库，可在不依赖外部组件的情况下识别图
 
 ---
 
-![展示如何批量 OCR 多个图像文件的示意图](/images/batch-ocr-diagram.png "如何批量 OCR")
+
 
 *图片说明：展示如何批量 OCR 多个图像文件一起处理的示意图。*
 

@@ -231,4 +231,4 @@ Pronto per il passo successivo? Prova a sperimentare con:
 
 Sentiti libero di lasciare un commento se incontri difficoltà, e buona programmazione!
 
-![Diagramma che mostra come impostare il dispositivo GPU per l'elaborazione OCR](set-gpu-device.png "imposta dispositivo GPU")
+

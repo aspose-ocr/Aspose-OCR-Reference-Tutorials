@@ -69,7 +69,7 @@ url: /zh-hant/net/text-recognition/ocr-protected-pdf-in-c-complete-guide-to-extr
 
 如果你已具備上述條件，讓我們開始吧。
 
-![OCR 保護 PDF 工作流程](ocr-protected-pdf.png "OCR 保護 PDF 工作流程")
+
 
 ## OCR 保護 PDF：設定環境
 
@@ -275,6 +275,6 @@ dotnet run -- "C:\Docs\protected.pdf" "mySecret"
 
 以下教學涵蓋與本指南緊密相關的主題，並在此基礎上延伸。每篇資源皆提供完整可運作的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/zh-hant/net/text-recognition/recognize-pdf/)
+- [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/zh-hant/net/ocr-optimization/save-multipage-result-as-document/)
 - [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)

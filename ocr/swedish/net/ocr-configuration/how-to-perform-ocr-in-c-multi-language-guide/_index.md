@@ -228,4 +228,4 @@ Kör koden, ersätt exempelbilderna med dina egna och experimentera med ytterlig
 
 Lycka till med kodandet, och må dina text‑extraktionsäventyr vara felfria! 
 
-![exempel på hur man utför OCR](/images/ocr-demo.png "exempel på hur man utför OCR")
+

@@ -155,7 +155,7 @@ curl -X POST http://localhost:5000/ocr/upload \
 
 Παρακάτω είναι ένα εικονικό screenshot που δείχνει την JSON απάντηση που θα λάβετε μετά από μια επιτυχημένη αίτηση OCR.
 
-![Αποτέλεσμα εκτέλεσης OCR – screenshot της JSON απάντησης που δείχνει το εξαγόμενο κείμενο](/images/ocr-result.png)
+
 
 *Κείμενο εναλλακτικής περιγραφής:* **αποτέλεσμα εκτέλεσης OCR screenshot που δείχνει το εξαγόμενο κείμενο από την εικόνα**
 
@@ -232,6 +232,6 @@ public async Task<IActionResult> BatchUpload([FromForm] List<IFormFile> files)
 
 ## Σχετικά Μαθήματα
 
-- [Πώς να Κάνετε OCR Εικόνας – Εκτέλεση OCR σε Εικόνα στην Αναγνώριση Εικόνας OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [Πώς να Χρησιμοποιήσετε το Aspose για Αναγνώριση Εικόνας από Stream στην Αναγνώριση Εικόνας OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Πώς να Ορίσετε Τιμή Κατωφλίου στην Αναγνώριση Εικόνας OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Πώς να Κάνετε OCR Εικόνας – Εκτέλεση OCR σε Εικόνα στην Αναγνώριση Εικόνας OCR](/ocr/el/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Πώς να Χρησιμοποιήσετε το Aspose για Αναγνώριση Εικόνας από Stream στην Αναγνώριση Εικόνας OCR](/ocr/el/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Πώς να Ορίσετε Τιμή Κατωφλίου στην Αναγνώριση Εικόνας OCR](/ocr/el/net/ocr-settings/set-threshold-value/)

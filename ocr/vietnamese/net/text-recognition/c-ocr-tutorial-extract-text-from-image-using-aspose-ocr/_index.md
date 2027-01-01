@@ -231,7 +231,7 @@ foreach (string file in Directory.GetFiles(folderPath, "*.jpg"))
 
 Nếu muốn thêm hình ảnh minh hoạ trong bài, bạn có thể nhúng ảnh chụp màn hình kết quả console:
 
-![hướng dẫn c# OCR console output hiển thị văn bản đã trích xuất](/images/ocr-console.png)
+
 
 ## Câu hỏi thường gặp & Trường hợp đặc biệt
 

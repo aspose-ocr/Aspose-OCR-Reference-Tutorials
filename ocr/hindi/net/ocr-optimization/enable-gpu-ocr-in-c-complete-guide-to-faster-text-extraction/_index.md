@@ -298,7 +298,7 @@ Total: $1,250.00
 
 ---
 
-![enable GPU OCR workflow diagram](workflow.png "Diagram illustrating the enable GPU OCR process from image loading to text output")
+
 
 ---
 
@@ -306,6 +306,6 @@ Total: $1,250.00
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर करने में मदद करेंगे।
 
-- [छवि से टेक्स्ट निकालें – Aspose.OCR for .NET के साथ OCR ऑप्टिमाइज़ेशन](/ocr/english/net/ocr-optimization/)
-- [C# में इमेज टेक्स्ट निकालें भाषा चयन के साथ Aspose.OCR का उपयोग करके](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose.OCR .NET का उपयोग करके छवि से टेक्स्ट निकालें](/ocr/english/net/image-and-drawing-recognition/)
+- [छवि से टेक्स्ट निकालें – Aspose.OCR for .NET के साथ OCR ऑप्टिमाइज़ेशन](/ocr/hi/net/ocr-optimization/)
+- [C# में इमेज टेक्स्ट निकालें भाषा चयन के साथ Aspose.OCR का उपयोग करके](/ocr/hi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose.OCR .NET का उपयोग करके छवि से टेक्स्ट निकालें](/ocr/hi/net/image-and-drawing-recognition/)

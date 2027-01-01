@@ -238,4 +238,4 @@ Chúc lập trình vui vẻ, và hy vọng các pipeline OCR của bạn luôn c
 
 ---  
 
-![sơ đồ hướng dẫn c# ocr](image.png "Sơ đồ minh họa quy trình OCR")
+

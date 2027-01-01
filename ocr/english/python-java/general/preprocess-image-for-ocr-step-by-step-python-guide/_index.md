@@ -94,7 +94,7 @@ In this guide we’ll walk through a complete, end‑to‑end example that **ext
 
 Below is the heart of the tutorial—a step‑by‑step breakdown of the code you’ll need. Each section explains **what** we’re doing *and* **why** we’re doing it, so you can tweak the pipeline later without guessing.
 
-![preprocess image for OCR example](ocr-preprocess.png){alt="preprocess image for OCR"}
+
 
 ### Step 1 – Initialise the OCR Engine and Load Your Source Image
 
@@ -244,5 +244,5 @@ Give it a spin, tweak the filter strengths, and watch your recognition rates cli
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/net/ocr-optimization/)

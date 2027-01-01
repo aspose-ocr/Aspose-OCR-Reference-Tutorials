@@ -196,7 +196,7 @@ print(result)
 
 ### 視覺概覽  
 
-![示意圖：樣本影像上的兩個 ROI 多邊形](roi_diagram.png){alt="建立 ROI 多邊形範例，顯示兩個選取區域"}
+
 
 ---  
 

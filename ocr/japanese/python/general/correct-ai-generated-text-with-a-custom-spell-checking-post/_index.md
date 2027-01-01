@@ -216,4 +216,4 @@ Python で **スペルチェックテキスト** をポストプロセッサと�
 
 以下のチュートリアルは、本ガイドで示した手法に密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能を習得したり、別の実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
 
-- [Aspose.OCR を使用した言語別画像テキスト OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose.OCR を使用した言語別画像テキスト OCR](/ocr/ja/java/ocr-operations/perform-ocr-language-selection/)

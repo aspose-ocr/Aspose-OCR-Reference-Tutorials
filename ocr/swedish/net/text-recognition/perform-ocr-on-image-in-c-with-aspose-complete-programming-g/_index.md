@@ -242,6 +242,6 @@ Om du fann den här guiden hjälpsam, överväg att ge ett stjärnmärke till As
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man använder Aspose OCR för JSON‑resultat i bildigenkänning](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Hur man extraherar text från bild med Aspose.OCR för .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Konvertera bild till text – Perform OCR on Image från URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Hur man använder Aspose OCR för JSON‑resultat i bildigenkänning](/ocr/sv/net/text-recognition/get-result-as-json/)
+- [Hur man extraherar text från bild med Aspose.OCR för .NET](/ocr/sv/net/text-recognition/get-recognition-result/)
+- [Konvertera bild till text – Perform OCR on Image från URL](/ocr/sv/net/ocr-optimization/perform-ocr-on-image-from-url/)

@@ -195,4 +195,4 @@ Szczęśliwego kodowania i ciesz się dodatkową mocą, jaką przyspieszenie GPU
 
 ---
 
-![ilustracja jak włączyć gpu](gpu-ocr-diagram.png "ilustracja jak włączyć gpu")
+

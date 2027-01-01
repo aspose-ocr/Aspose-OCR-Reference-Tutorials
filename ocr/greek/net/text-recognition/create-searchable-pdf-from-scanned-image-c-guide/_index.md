@@ -42,7 +42,7 @@ url: /el/net/text-recognition/create-searchable-pdf-from-scanned-image-c-guide/
 
 Αυτό είναι όλο—χωρίς επιπλέον βιβλιοθήκες, χωρίς περίπλοκες ρυθμίσεις. Έτοιμοι; Ας ξεκινήσουμε.
 
-![Δημιουργία παραδείγματος αναζητήσιμου PDF](create-searchable-pdf.png "παράδειγμα δημιουργίας αναζητήσιμου pdf")
+
 
 ## Βήμα 1 – Αρχικοποίηση του OCR Engine (Δημιουργία Αναζητήσιμου PDF)
 

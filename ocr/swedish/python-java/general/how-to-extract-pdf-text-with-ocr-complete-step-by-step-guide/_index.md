@@ -211,6 +211,6 @@ Nästa steg? Prova att byta standard‑motormodell mot en hög‑noggrannhetsins
 
 ---
 
-![how to extract pdf example](images/ocr_flowchart.png){alt="hur man extraherar pdf arbetsflödesdiagram"}
+
 
 ---

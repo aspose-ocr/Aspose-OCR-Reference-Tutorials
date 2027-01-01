@@ -37,7 +37,7 @@ In this tutorial we’ll walk through a ready‑to‑run console app that does e
 
 That’s it. If you already have those, you’re ready to roll.
 
-![extract text from png example](image.png "extract text from png demo screenshot")
+
 
 *Image alt text: “extract text from png using C# batch OCR”*
 

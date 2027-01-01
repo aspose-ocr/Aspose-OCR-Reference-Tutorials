@@ -264,6 +264,6 @@ Happy coding, and may your subtitles always be crystal‑clear!
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、別の実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
 
-- [Aspose.OCR を使用した言語選択付き画像テキスト抽出（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose.OCR .NET を使用した画像からのテキスト抽出](/ocr/english/net/image-and-drawing-recognition/)
-- [Aspose.OCR for .NET による画像テキスト抽出の最適化](/ocr/english/net/ocr-optimization/)
+- [Aspose.OCR を使用した言語選択付き画像テキスト抽出（C#）](/ocr/ja/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose.OCR .NET を使用した画像からのテキスト抽出](/ocr/ja/net/image-and-drawing-recognition/)
+- [Aspose.OCR for .NET による画像テキスト抽出の最適化](/ocr/ja/net/ocr-optimization/)

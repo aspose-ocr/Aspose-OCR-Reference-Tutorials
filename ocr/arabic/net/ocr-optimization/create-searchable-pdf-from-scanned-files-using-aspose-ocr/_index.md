@@ -224,4 +224,4 @@ namespace SearchablePdfDemo
 
 لا تتردد في ترك تعليق إذا واجهت مشكلة أو اكتشفت تعديلًا ذكيًا. نتمنى لك برمجة سعيدة، واستمتع بملفات PDF القابلة للبحث فورًا! 
 
-![Create searchable PDF flowchart showing OCR engine → language config → PDF save options → searchable PDF output](create-searchable-pdf-flow.png)
+

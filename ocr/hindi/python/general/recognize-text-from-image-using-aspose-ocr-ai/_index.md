@@ -263,12 +263,12 @@ Thank you for your business!
 
 कोडिंग का आनंद लें, और आपके OCR परिणाम हमेशा स्पष्ट रहें!  
 
-![Screenshot of Python console showing enhanced OCR output](/images/ocr_output.png){alt="Aspose OCR का उपयोग करके छवि से टेक्स्ट पहचानने का स्क्रीनशॉट"}
+
 
 ## अगला आप क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का अन्वेषण कर सकें।
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)  
-- [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)  
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/hi/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)  
+- [Convert Image to Text – Perform OCR on Image from URL](/ocr/hi/net/ocr-optimization/perform-ocr-on-image-from-url/)  
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/hi/net/ocr-configuration/ocr-operation-with-language-selection/)

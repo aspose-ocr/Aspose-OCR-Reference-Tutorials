@@ -42,7 +42,7 @@ pip install aocr
 
 To je vše. Žádné těžkopádné frameworky, žádné externí služby, jen čistý Python.
 
-![Výsledek OCR s vysokou důvěrou – jak extrahovat OCR z účtenky](/images/ocr-high-confidence.png)
+
 
 *Alt text obrázku: jak extrahovat OCR z účtenky pomocí Python OCR*
 

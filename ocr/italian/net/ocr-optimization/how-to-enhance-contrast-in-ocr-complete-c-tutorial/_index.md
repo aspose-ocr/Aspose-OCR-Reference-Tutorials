@@ -218,7 +218,7 @@ Ogni istanza di `OcrEngine` è indipendente, quindi puoi avviare più engine su 
 
 ## Riepilogo visivo
 
-![come migliorare il contrasto nella preelaborazione OCR](/images/ocr-contrast-pipeline.png "Illustrazione della pipeline di elaborazione immagine che migliora il contrasto, rimuove il rumore e prepara l'immagine per l'OCR")
+
 
 *Il diagramma mostra il flusso da input grezzo → deskew → denoise → contrast boost → binarization → OCR.*
 

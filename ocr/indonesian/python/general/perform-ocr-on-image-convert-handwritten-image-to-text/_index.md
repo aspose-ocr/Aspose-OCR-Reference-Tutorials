@@ -39,7 +39,7 @@ Dalam panduan ini kami akan menunjukkan cara **mengonversi gambar tulisan tangan
 
 Itu saja. Tanpa layanan eksternal, tanpa kunci API, hanya mesin lokal yang dapat **melakukan OCR pada gambar**.
 
-![perform OCR on image screenshot](example.png)
+
 
 *Alt text: tangkapan layar melakukan OCR pada gambar yang menampilkan editor kode dengan skrip OCR.*
 

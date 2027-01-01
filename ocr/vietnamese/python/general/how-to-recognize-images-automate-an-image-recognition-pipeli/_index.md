@@ -37,7 +37,7 @@ Trong tutorial này, chúng ta sẽ đi qua một ví dụ đầy đủ, có th�
 
 > **Yêu cầu trước:** Python 3.8+, kiến thức cơ bản về hàm và vòng lặp, và một vài file ảnh (hoặc đường dẫn) bạn muốn xử lý. Không cần thư viện bên ngoài cho ví dụ cốt lõi, nhưng chúng tôi sẽ đề cập đến nơi bạn có thể tích hợp các SDK AI thực tế.
 
-![Sơ đồ cách nhận diện hình ảnh trong quy trình xử lý batch](pipeline.png "Sơ đồ cách nhận diện hình ảnh")
+
 
 ## Bước 1: Batch Hình Ảnh – Cách Batch Hình Ảnh Hiệu Quả
 

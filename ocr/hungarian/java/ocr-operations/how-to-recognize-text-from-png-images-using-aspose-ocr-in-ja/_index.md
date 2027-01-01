@@ -213,6 +213,6 @@ Boldog kódolást, és élvezd a képek kereshető szöveggé alakítását!
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Szöveg felismerése képről Aspose OCR-rel – Teljes Java útmutató](/ocr/english/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/)
-- [Kötegelt kép OCR Java-ban – Gyors szöveg kinyerés PNG fájlokból](/ocr/english/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-- [szöveg képről felismerése Aspose OCR GPU-val – Java](/ocr/english/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)
+- [Szöveg felismerése képről Aspose OCR-rel – Teljes Java útmutató](/ocr/hu/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/)
+- [Kötegelt kép OCR Java-ban – Gyors szöveg kinyerés PNG fájlokból](/ocr/hu/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
+- [szöveg képről felismerése Aspose OCR GPU-val – Java](/ocr/hu/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)

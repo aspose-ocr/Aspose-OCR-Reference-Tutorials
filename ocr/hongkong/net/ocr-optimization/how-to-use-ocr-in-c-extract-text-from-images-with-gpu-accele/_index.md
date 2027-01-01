@@ -39,7 +39,7 @@ url: /zh-hant/net/ocr-optimization/how-to-use-ocr-in-c-extract-text-from-images-
 
 > **先決條件：** .NET 6 以上（或 .NET Framework 4.7.2）以及相容的 GPU。若沒有 GPU，程式碼會自動回退至 CPU 模式。
 
-![How to use OCR with GPU acceleration in C#](ocr-gpu.png "how to use OCR example showing GPU usage")
+
 
 *Image alt text: 使用 GPU 加速的 OCR 示意圖*
 

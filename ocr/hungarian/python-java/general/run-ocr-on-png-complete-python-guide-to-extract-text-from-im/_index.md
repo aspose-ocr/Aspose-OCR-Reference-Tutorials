@@ -252,4 +252,4 @@ A következőket érdemes még felfedezni:
 
 Próbáld ki, állítsd be a megbízhatósági küszöböket, és nézd, ahogy a dokumentumfeldolgozási munkafolyamatod könnyedé válik. Van még kérdésed vagy egy izgalmas felhasználási eseted? Írj egy megjegyzést alább – jó OCR‑zést!  
 
-![OCR futtatása PNG példája](run-ocr-on-png.png "OCR futtatása PNG – vizuális példa az OCR eredményére")
+

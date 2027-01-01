@@ -250,7 +250,7 @@ public class SpellCheckDemo {
 
 예제를 자유롭게 수정하고, 자체 사전을 추가하며, 댓글에 경험을 공유해 주세요. 즐거운 코딩 되세요!
 
-![Screenshot showing corrected OCR output for handwritten notes](/images/ocr_handwritten_notes_result.png "ocr handwritten notes output")
+
 
 ---
 

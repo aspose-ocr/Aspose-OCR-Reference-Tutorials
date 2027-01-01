@@ -47,7 +47,7 @@ That’s why this guide shows you a step‑by‑step way to **extract text from 
 
 ---
 
-![Diagram showing OCR process on a photo](path/to/ocr-diagram.png "Diagram showing OCR process on a photo")
+
 
 ## How to Use OCR: Set Up the Engine
 

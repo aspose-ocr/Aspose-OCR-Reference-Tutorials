@@ -194,6 +194,6 @@ public class PreprocessDemo {
 
 क्या आपके पास OCR ट्रिक्स के बारे में और प्रश्न हैं या इसे बड़े एप्लिकेशन में इंटीग्रेट करने में मदद चाहिए? नीचे टिप्पणी छोड़ें, और कोडिंग का आनंद लें!  
 
-![How to improve OCR preprocessing](/images/ocr-preprocess-example.png "how to improve ocr")
+
 
 ---

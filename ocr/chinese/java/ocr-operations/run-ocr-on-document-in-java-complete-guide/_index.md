@@ -222,6 +222,6 @@ public class OcrDemo {
 
 以下教程与本指南紧密相关，基于本教程的技术进一步扩展。每篇资源都提供完整的可运行代码示例以及逐步解释，帮助你掌握更多 API 功能并探索替代实现方式。
 
-- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [How to recognize tiff with Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-tiff/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/zh/java/ocr-basics/)
+- [How to recognize tiff with Aspose.OCR for Java](/ocr/zh/java/ocr-operations/recognize-tiff/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/zh/java/ocr-operations/perform-ocr-language-selection/)

@@ -202,6 +202,6 @@ if __name__ == "__main__":
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Βελτίωση της ακρίβειας OCR με Spell Checking σε Εικόνες](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
-- [OCR Post Processing – Λήψη Επιλογών Χαρακτήρων](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [Πώς να Χρησιμοποιήσετε AspOCR: Προεπεξεργασία Φίλτρων OCR Εικόνας για .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Βελτίωση της ακρίβειας OCR με Spell Checking σε Εικόνες](/ocr/el/net/ocr-optimization/result-correction-with-spell-checking/)
+- [OCR Post Processing – Λήψη Επιλογών Χαρακτήρων](/ocr/el/net/text-recognition/get-choices-for-recognized-characters/)
+- [Πώς να Χρησιμοποιήσετε AspOCR: Προεπεξεργασία Φίλτρων OCR Εικόνας για .NET](/ocr/el/net/ocr-optimization/preprocessing-filters-for-image/)

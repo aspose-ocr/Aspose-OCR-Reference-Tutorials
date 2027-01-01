@@ -41,7 +41,7 @@ Itu saja—tanpa kerangka kerja berat, tanpa driver khusus GPU kecuali Anda ingi
 
 Sekarang, mari kita selami implementasi sebenarnya.
 
-![download huggingface model python workflow](image.png "download huggingface model python diagram")
+
 
 ## Langkah 1: Siapkan Mesin OCR dan Pilih Bahasa  
 *(Di sinilah kita mulai **extract text from image python**.)*

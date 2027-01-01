@@ -133,7 +133,7 @@ Thank you for your business!
 
 Jeśli wynik jest zniekształcony, sprawdź oryginalny obraz — nadmierne rozmycie lub skrajna ciemność mogą wymagać dodatkowego przetwarzania (np. filtru SharpenFilter).
 
-![przykład jak wyrównać obraz](images/deskewed_example.png "jak wyrównać obraz – przed i po przetworzeniu")
+
 
 *Powyższy obraz pokazuje oryginalny, pochyły skan po lewej oraz poprawioną, odszumioną i o wysokim kontraście wersję po prawej.*
 

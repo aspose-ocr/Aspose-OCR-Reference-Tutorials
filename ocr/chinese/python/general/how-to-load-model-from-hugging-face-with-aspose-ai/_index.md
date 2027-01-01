@@ -210,7 +210,7 @@ Model response:
 
 ## 可视化概览
 
-![How to load model from hugging face diagram](image.png)
+
 
 *Alt text:* 展示使用 Aspose AI **如何从 Hugging Face加载模型**以及 GPU 层的应用位置的示意图。
 
@@ -245,6 +245,6 @@ Aspose AI 目前支持 GGUF 和 ONNX 格式。对于其他格式，请先转换�
 
 以下教程涵盖与本指南紧密相关的主题，基于其中展示的技术。每个资源都提供完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方式。
 
-- [使用 Aspose OCR 从图像提取文本 – 步骤指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [如何在 Java 中设置 Aspose OCR 许可证并验证](/ocr/english/java/ocr-basics/set-license/)
-- [使用 Aspose.OCR 按语言进行图像文字 OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [使用 Aspose OCR 从图像提取文本 – 步骤指南](/ocr/zh/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [如何在 Java 中设置 Aspose OCR 许可证并验证](/ocr/zh/java/ocr-basics/set-license/)
+- [使用 Aspose.OCR 按语言进行图像文字 OCR](/ocr/zh/java/ocr-operations/perform-ocr-language-selection/)

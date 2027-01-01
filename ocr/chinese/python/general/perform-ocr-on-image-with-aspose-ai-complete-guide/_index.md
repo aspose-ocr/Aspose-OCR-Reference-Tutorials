@@ -60,7 +60,7 @@ url: /zh/python/general/perform-ocr-on-image-with-aspose-ai-complete-guide/
 
 无需任何 Aspose 经验——只要有可用的 Python 3 环境和一张你选择的图像即可。让我们开始吧。
 
-![对图像执行 OCR 示例](image.png "展示 OCR 流程的示意图 – 对图像执行 OCR")
+
 
 ## 第 1 步 – 初始化 OCR 引擎并加载图像
 
@@ -231,5 +231,5 @@ ai.free_resources()
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并探索在项目中的其他实现方式。每篇资源都提供完整的可运行代码示例和逐步解释。
 
-- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
-- [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
+- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/zh/net/text-recognition/get-result-as-json/)
+- [recognize text image with Aspose OCR for multiple languages](/ocr/zh/net/ocr-settings/working-with-different-languages/)

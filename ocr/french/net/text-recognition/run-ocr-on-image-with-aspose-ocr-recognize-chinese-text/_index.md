@@ -211,4 +211,4 @@ Vous pouvez désormais **reconnaître du texte chinois** dans n’importe quel P
 
 Des questions sur le réglage des paramètres OCR ou la prise en charge d’autres scripts ? Laissez un commentaire, et bon codage ! 
 
-![Exemple d'exécution OCR sur image](image.png "Exemple d'exécution OCR sur image")
+

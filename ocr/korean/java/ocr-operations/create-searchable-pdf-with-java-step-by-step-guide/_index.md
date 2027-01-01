@@ -53,7 +53,7 @@ implementation 'com.aspose:aspose-ocr:23.9'
 
 이제 전제 조건을 모두 마쳤으니, 코드로 들어가 보겠습니다.
 
-![검색 가능한 PDF 일러스트레이션: 스캔된 문서가 검색 가능한 텍스트로 변환되는 모습](/images/create-searchable-pdf.png)
+
 
 *이미지 대체 텍스트: 검색 가능한 PDF 일러스트레이션*
 

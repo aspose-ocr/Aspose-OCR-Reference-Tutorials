@@ -225,6 +225,6 @@ John Doe
 
 ## Связанные руководства
 
-- [Извлечение текста из изображений – Основы OCR с Aspose.OCR для Java](/ocr/english/java/ocr-basics/)
-- [Извлечение текста из изображения Java с Aspose.OCR в режиме обнаружения областей](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Как выполнять OCR текста изображения с указанием языка с помощью Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Извлечение текста из изображений – Основы OCR с Aspose.OCR для Java](/ocr/ru/java/ocr-basics/)
+- [Извлечение текста из изображения Java с Aspose.OCR в режиме обнаружения областей](/ocr/ru/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Как выполнять OCR текста изображения с указанием языка с помощью Aspose.OCR](/ocr/ru/java/ocr-operations/perform-ocr-language-selection/)

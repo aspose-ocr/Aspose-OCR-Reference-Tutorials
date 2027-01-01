@@ -40,7 +40,7 @@ In diesem Tutorial sehen Sie eine vollständige, ausführbare Lösung, die **ara
 
 Das war’s. Keine schweren SDKs, keine Cloud‑Schlüssel, nur ein paar Zeilen C#.
 
-![wie man OCR auf arabischem Schild durchführt](/images/arabic_sign.jpg)
+
 
 *Bild‑Alt‑Text: wie man OCR auf arabischem Schild durchführt*
 

@@ -261,12 +261,12 @@ AI 層が “Inv0ice” → “Invoice” を修正し、欠落していた句�
 
 Happy coding, and may your OCR results always be crystal‑clear!  
 
-![OCR出力が強化されたPythonコンソールのスクリーンショット](/images/ocr_output.png){alt="Aspose OCR を使用して画像からテキストを認識する方法を示すスクリーンショット"}
+
 
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説付きで完全に動作するコード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose OCR を使用した画像からのテキスト抽出 – 手順別ガイド](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [画像をテキストに変換 – URL から画像に対して OCR を実行](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Aspose.OCR を使用した C# での画像テキスト抽出（言語選択）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose OCR を使用した画像からのテキスト抽出 – 手順別ガイド](/ocr/ja/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [画像をテキストに変換 – URL から画像に対して OCR を実行](/ocr/ja/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Aspose.OCR を使用した C# での画像テキスト抽出（言語選択）](/ocr/ja/net/ocr-configuration/ocr-operation-with-language-selection/)

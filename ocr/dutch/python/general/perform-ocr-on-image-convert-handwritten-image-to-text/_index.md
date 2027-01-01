@@ -39,7 +39,7 @@ In deze gids laten we je zien hoe je **convert handwritten image** bestanden, **
 
 Dat is alles. Geen externe services, geen API‑sleutels, alleen een lokale engine die **perform OCR on image** gegevens kan verwerken.
 
-![perform OCR on image screenshot die code‑editor met OCR‑script toont](example.png)
+
 
 *Alt‑tekst: perform OCR on image screenshot die code‑editor met OCR‑script toont.*
 

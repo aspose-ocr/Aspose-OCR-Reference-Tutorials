@@ -205,7 +205,7 @@ public class RoiOcr {
 
 Αποθηκεύστε το αρχείο Java, τρέξτε `mvn compile exec:java -Dexec.mainClass=RoiOcr`, και θα δείτε την εξαγόμενη τιμή να εμφανίζεται στην κονσόλα.
 
-![Διάγραμμα που δείχνει πώς να φορτώσετε εικόνα για OCR και να ορίσετε μια περιοχή](/images/ocr-region-diagram.png "παράδειγμα φόρτωσης εικόνας για OCR")
+
 
 *Η παραπάνω εικονογράφηση απεικονίζει το ορθογώνιο (120, 340, 560, 80) πάνω σε ένα δείγμα φόρμας.*
 
@@ -226,6 +226,6 @@ public class RoiOcr {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Εξαγωγή κειμένου από εικόνες – Βασικά OCR με Aspose.OCR για Java](/ocr/english/java/ocr-basics/)
-- [Εξαγωγή κειμένου από εικόνα Java με λειτουργία ανίχνευσης περιοχών του Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Πώς να κάνετε OCR κείμενο εικόνας με γλώσσα χρησιμοποιώντας Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Εξαγωγή κειμένου από εικόνες – Βασικά OCR με Aspose.OCR για Java](/ocr/el/java/ocr-basics/)
+- [Εξαγωγή κειμένου από εικόνα Java με λειτουργία ανίχνευσης περιοχών του Aspose.OCR](/ocr/el/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Πώς να κάνετε OCR κείμενο εικόνας με γλώσσα χρησιμοποιώντας Aspose.OCR](/ocr/el/java/ocr-operations/perform-ocr-language-selection/)

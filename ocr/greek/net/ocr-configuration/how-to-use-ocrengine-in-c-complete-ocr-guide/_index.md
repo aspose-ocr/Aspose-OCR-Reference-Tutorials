@@ -310,6 +310,6 @@ namespace OcrEngineDemo
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Πώς να OCR PDF σε .NET με Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Πώς να Εξάγετε OCR – Ρύθμιση OCR](/ocr/english/net/ocr-configuration/)
-- [Πώς να Εκτελέσετε OCR σε Εικόνες Αρχείου με Aspose.OCR για .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [Πώς να OCR PDF σε .NET με Aspose.OCR](/ocr/el/net/text-recognition/recognize-pdf/)
+- [Πώς να Εξάγετε OCR – Ρύθμιση OCR](/ocr/el/net/ocr-configuration/)
+- [Πώς να Εκτελέσετε OCR σε Εικόνες Αρχείου με Aspose.OCR για .NET](/ocr/el/net/ocr-configuration/ocr-operation-with-archive/)

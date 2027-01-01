@@ -245,4 +245,4 @@ Pronto per il passo successivo? Prova a cambiare lingua, sperimenta filtri perso
 
 Hai domande o hai riscontrato un caso limite? Lascia un commento qui sotto; sarò felice di aiutarti a perfezionare il flusso di lavoro. Buona programmazione, e che il tuo OCR sia sempre cristallino! 
 
-![Diagramma che mostra la pipeline di pre‑elaborazione OCR – estrazione testo da immagine dopo riduzione del rumore, soglia adattiva e correzione dell'inclinazione](extract-text-from-image-ocr-pipeline.png)
+

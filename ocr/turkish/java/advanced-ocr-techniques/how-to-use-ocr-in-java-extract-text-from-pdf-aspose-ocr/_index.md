@@ -93,7 +93,7 @@ Bu öğreticide **Aspose OCR Java örneğini nasıl kullanacağınızı** keşfe
 
 İş parçacığı sayısını optimal performans için ne zaman ayarlamanız gerektiğini, şifreli PDF'lerle nasıl başa çıkacağınızı ve bu yaklaşımın taranmış PDF belgelerini aranabilir arşivlere dönüştürmek için neden ideal olduğunu da öğreneceksiniz.
 
-![Aspose OCR Java ile OCR nasıl kullanılır](/images/ocr-parallel.png "Java'da paralel OCR işleme illüstrasyonu – OCR nasıl kullanılır")
+
 [Aspose OCR Java ile OCR nasıl kullanılır](/images/ocr-parallel.png "Java'da paralel OCR işleme illüstrasyonu – OCR nasıl kullanılır")
 
 ## Hızlı cevaplar

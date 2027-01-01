@@ -95,7 +95,7 @@ url: /hi/net/ocr-configuration/how-to-set-aspose-license-in-c-complete-guide/
 
 > **Pro tip:** *Object Browser* खोलें या एक त्वरित कंसोल ऐप में `Assembly.GetExecutingAssembly().GetManifestResourceNames()` चलाएँ ताकि सभी एम्बेडेड रिसोर्स की सूची मिल सके। यह आपको बाद में **retrieve manifest resource stream** करते समय टाइपो से बचने में मदद करता है।  
 > 
-> ![how to set aspose license in C# example](path/to/image.png "how to set aspose license in C# example")
+> 
 
 ## रनटाइम पर एम्बेडेड लाइसेंस कैसे लोड करें
 लाइसेंस को सक्रिय करने के लिए, एम्बेडेड रिसोर्स स्ट्रीम को पढ़ें और इसे सीधे Aspose के `License` क्लास को पास करें। इससे फ़ाइल को डिस्क पर लिखने से बचा जाता है और यह सभी .NET runtimes पर काम करता है।

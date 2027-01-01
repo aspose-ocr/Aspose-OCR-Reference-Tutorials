@@ -251,7 +251,7 @@ Bạn giờ đã có một giải pháp toàn diện, đầu‑cuối‑đầu c
 
 Bạn có thể tự do chỉnh sửa ví dụ, thêm các từ điển của mình, và chia sẻ trải nghiệm trong phần bình luận. Chúc lập trình vui vẻ!
 
-![Screenshot showing corrected OCR output for handwritten notes](/images/ocr_handwritten_notes_result.png "ocr handwritten notes output")
+
 
 ---
 

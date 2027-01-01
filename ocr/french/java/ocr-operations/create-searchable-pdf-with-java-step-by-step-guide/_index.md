@@ -55,7 +55,7 @@ implementation 'com.aspose:aspose-ocr:23.9'
 
 Maintenant que les prérequis sont réglés, plongeons dans le code.
 
-![Illustration de création de PDF consultable montrant un document numérisé se transformant en texte consultable](/images/create-searchable-pdf.png)
+
 
 *Texte alternatif de l'image : illustration de création de PDF consultable*
 

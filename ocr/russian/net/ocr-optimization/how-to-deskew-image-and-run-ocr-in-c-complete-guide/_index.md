@@ -43,7 +43,7 @@ url: /ru/net/ocr-optimization/how-to-deskew-image-and-run-ocr-in-c-complete-guid
 
 ---
 
-![Пример выравнивания изображения](/images/deskew-example.png "как выровнять изображение")
+
 
 *На изображении выше показан сканированный документ до и после выравнивания.*
 

@@ -39,7 +39,7 @@ url: /th/net/text-recognition/how-to-perform-ocr-on-arabic-images-extract-text-i
 
 แค่นั้นเอง ไม่ต้องใช้ SDK ขนาดใหญ่ ไม่ต้องใช้คีย์คลาวด์ เพียงไม่กี่บรรทัดของ C#  
 
-![วิธีทำ OCR บนป้ายภาษาอารบิก](/images/arabic_sign.jpg)
+
 
 *ข้อความแทนภาพ: วิธีทำ OCR บนป้ายภาษาอารบิก*
 

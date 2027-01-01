@@ -37,7 +37,7 @@ Provedeme vás vším, co potřebujete: od výběru správného GPU zařízení,
 
 > **Požadavky** – .NET 6+ (nebo .NET Core 3.1+), Visual Studio 2022 (nebo jakékoli IDE), NVIDIA GPU s podporou CUDA a licence Aspose.OCR pro .NET. Pokud ještě nemáte licenci, můžete požádat o bezplatný dočasný klíč od Aspose.  
 
-![příklad odstranění pozadí OCR](remove-background-ocr.png "odstranění pozadí OCR"){: .align-center alt="odstranění pozadí OCR"}
+
 
 ## Krok 1: Odstranění pozadí OCR – Inicializace GPU enginu
 

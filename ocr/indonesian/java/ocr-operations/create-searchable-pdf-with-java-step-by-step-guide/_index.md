@@ -55,7 +55,7 @@ implementation 'com.aspose:aspose-ocr:23.9'
 
 Setelah prasyarat selesai, mari masuk ke kode.
 
-![ilustrasi membuat PDF yang dapat dicari menampilkan dokumen yang dipindai berubah menjadi teks yang dapat dicari](/images/create-searchable-pdf.png)
+
 
 *Teks alt: ilustrasi membuat PDF yang dapat dicari*
 

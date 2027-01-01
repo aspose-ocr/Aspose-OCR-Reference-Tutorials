@@ -68,7 +68,7 @@ var image = Image.Load(imagePath);
 
 Nếu tệp không nằm trong cùng thư mục với tệp thực thi của bạn, hãy điều chỉnh đường dẫn cho phù hợp. Lệnh `Image.Load` thực hiện **chuyển đổi văn bản trong hình ảnh** thành một biểu diễn nội bộ mà engine OCR có thể hiểu.
 
-![ví dụ cách sử dụng aspose OCR](/images/aspose-ocr-korean.png "cách sử dụng aspose OCR để nhận dạng văn bản Hàn Quốc")
+
 
 *Văn bản thay thế hình ảnh: “ví dụ cách sử dụng aspose OCR hiển thị một biển hiệu đường phố Hàn Quốc.”*
 

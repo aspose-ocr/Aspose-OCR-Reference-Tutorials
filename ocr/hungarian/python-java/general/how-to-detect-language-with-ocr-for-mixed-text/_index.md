@@ -106,7 +106,7 @@ Ha a kép francia részeket tartalmaz, a felismert nyelv `FRENCH` lesz, és a me
 
 ## Kép példa (Alt szöveg SEO‑hoz)
 
-![how to detect language in mixed language OCR image](mixed_lang_invoice.png)
+
 
 *Az előző képernyőkép egy mintaszámlát mutat, amely angol és francia szöveget egyaránt tartalmaz, bemutatva, hogyan tudja az OCR motor **nyelvet felismerni** és egy lépésben kinyerni a tartalmat.*
 

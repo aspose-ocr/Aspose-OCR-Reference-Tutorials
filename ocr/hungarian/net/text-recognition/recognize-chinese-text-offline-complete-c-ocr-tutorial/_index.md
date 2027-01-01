@@ -196,6 +196,6 @@ Ha más képformátumokból szeretnél szöveget kinyerni, ugyanaz a minta alkal
 
 ---
 
-![recognize chinese text example](/images/recognize-chinese-text.png "Screenshot showing recognize chinese text output in console")
+
 
 ---

@@ -199,7 +199,7 @@ Your extracted text appears here, line by line.
 
 ## Визуальное резюме
 
-![how to use OCR example](/images/ocr-example.png "how to use OCR in C# with Aspose OCR")
+
 
 *Диаграмма выше иллюстрирует поток от загрузки изображения до получения распознанного текста.*
 

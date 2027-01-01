@@ -43,7 +43,7 @@ Bonne nouvelle ! Avec Aspose OCR pour Python, vous pouvez **convertir le texte
 
 ---
 
-![Extract text from images example](/images/ocr-extract-text.png "extraire du texte à partir d'images")
+
 
 *Texte alternatif de l'image : “extraire du texte à partir d'images avec Aspose OCR en Python”*
 

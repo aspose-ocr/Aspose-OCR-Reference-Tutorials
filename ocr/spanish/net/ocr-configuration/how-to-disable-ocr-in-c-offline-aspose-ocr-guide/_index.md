@@ -40,7 +40,7 @@ Recorreremos un ejemplo completo, listo para ejecutar, que muestra cada paso: de
 
 Si te faltan los paquetes de idioma, descárgalos una vez desde el portal de Aspose, descomprímelos en una carpeta como `AsposeOCRResources` y listo. No se producirán más descargas una vez que hayas desactivado la función de descarga automática.
 
-![Cómo desactivar OCR offline](/images/how-to-disable-ocr.png "ilustración de cómo desactivar OCR")
+
 
 ## Paso 1 – Crear la instancia del motor OCR  
 

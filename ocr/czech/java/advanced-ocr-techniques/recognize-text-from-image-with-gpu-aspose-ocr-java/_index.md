@@ -115,7 +115,7 @@ System.out.println("GPU‑accelerated result:\n" + extractedText);
 
 Pokud je vše správně propojeno, uvidíte transkribovaný text okamžitě. Na skromné RTX 2060 se obrázek 3000 × 2000 px zpracuje za méně než sekundu.
 
-![rozpoznání textu z obrázku pomocí GPU Aspose OCR](/images/gpu-ocr-demo.png "Demo OCR s GPU akcelerací")
+
 
 *Alt text obrázku:* **recognize text from image** – snímek výstupu konzole po GPU OCR.
 

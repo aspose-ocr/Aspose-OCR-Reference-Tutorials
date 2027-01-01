@@ -39,7 +39,7 @@ No paid subscription, no hidden fees—just free AI resources that you control y
 
 ---
 
-![Free AI resources illustration showing a laptop processing a PNG image](/images/free-ai-resources.png "Free AI resources")
+
 
 ## Free AI Resources: Using Aspose OCR Python
 

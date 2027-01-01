@@ -115,7 +115,7 @@ Po spuštění programu byste měli vidět něco podobného:
 
 To je ten okamžik **convert image to text**, na který jste čekali.
 
-![c# OCR tutoriál – ukázkový výstup rozpoznaného textu](/images/ocr-sample-output.png)
+
 
 *Alt text: c# OCR tutoriál zobrazující extrahovaný text z JPEG obrázku.*
 

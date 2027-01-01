@@ -63,7 +63,7 @@ url: /th/net/text-recognition/how-to-use-aspose-ocr-in-c-full-guide/
 
 เท่านี้แหละ ถ้าคุณมีสิ่งเหล่านั้นแล้ว เราก็สามารถเริ่มเขียนโค้ดได้ทันที.
 
-![ตัวอย่างการใช้ aspose OCR](ocr-example.png "ภาพประกอบการใช้ aspose OCR เพื่อประมวลผลไฟล์ PNG")
+
 
 ## ขั้นตอนที่ 1: ตั้งค่าโปรเจกต์และติดตั้ง Aspose.OCR
 
@@ -277,6 +277,6 @@ catch (Exception ex)
 
 ## บทแนะนำที่เกี่ยวข้อง
 
-- [ดึงข้อความจากภาพ C# ด้วยการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [ดึงข้อความจากภาพโดยใช้การทำ OCR บนโฟลเดอร์](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [ดึงข้อความจากภาพ – การปรับแต่ง OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-optimization/)
+- [ดึงข้อความจากภาพ C# ด้วยการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/th/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [ดึงข้อความจากภาพโดยใช้การทำ OCR บนโฟลเดอร์](/ocr/th/net/ocr-configuration/ocr-operation-with-folder/)
+- [ดึงข้อความจากภาพ – การปรับแต่ง OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/th/net/ocr-optimization/)

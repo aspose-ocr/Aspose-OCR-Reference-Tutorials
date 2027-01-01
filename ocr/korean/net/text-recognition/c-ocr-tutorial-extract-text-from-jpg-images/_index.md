@@ -36,7 +36,7 @@ url: /ko/net/text-recognition/c-ocr-tutorial-extract-text-from-jpg-images/
 
 그것뿐입니다. 무거운 의존성도 없고, 외부 서비스도 없으며, 미스테리한 설정 파일도 전혀 없습니다.
 
-![c# OCR 튜토리얼 다이어그램](ocr-diagram.png "c# OCR 튜토리얼 다이어그램")
+
 
 ## 단계 1: OCR 패키지 설치
 

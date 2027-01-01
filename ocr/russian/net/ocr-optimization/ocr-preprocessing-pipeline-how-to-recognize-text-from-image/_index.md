@@ -216,4 +216,4 @@ class PreprocessExample
 
 ---
 
-![Диаграмма ocr preprocessing pipeline, показывающая шаги: загрузка изображения → умное выравнивание → снижение шума → OCR → вывод текста](ocr-preprocessing-pipeline.png "ocr preprocessing pipeline diagram")
+

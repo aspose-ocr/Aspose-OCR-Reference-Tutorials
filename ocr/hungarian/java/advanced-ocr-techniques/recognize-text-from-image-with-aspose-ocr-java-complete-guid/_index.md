@@ -67,7 +67,7 @@ Ebben az útmutatóban egy gyakorlati példán keresztül mutatjuk be, hogyan **
 
 > **Előfeltételek** – Java 8 vagy újabb, egy alap Maven/Gradle környezet, és egy kép (JPEG, PNG, BMP), amelyet be szeretnél olvasni. Korábbi OCR tapasztalat nem szükséges.
 
-![szöveg felismerése képről példa](/images/ocr-example.png "Példa a szöveg felismerésére képről az Aspose OCR használatával")
+
 
 ## Szöveg felismerése képről – Teljes Java példa
 
@@ -241,6 +241,6 @@ Van kérdésed vagy egy izgalmas felhasználási esetet szeretnél megosztani? H
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan OCR-eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Szöveg kinyerése képről Java-val az Aspose.OCR Detect Areas móddal](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Kép konvertálása szöveggé Java-ban az Aspose.OCR BufferedImage használatával](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Hogyan OCR-eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)
+- [Szöveg kinyerése képről Java-val az Aspose.OCR Detect Areas móddal](/ocr/hu/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Kép konvertálása szöveggé Java-ban az Aspose.OCR BufferedImage használatával](/ocr/hu/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

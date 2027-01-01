@@ -166,7 +166,7 @@ ocrEngine.setLanguage(OcrLanguage.FRENCH); // or OcrLanguage.GERMAN, etc.
 
 ด้านล่างเป็นแผนภาพง่าย ๆ ที่แสดงกระบวนการจาก **image to text java**  
 
-![แผนภาพการทำงาน image to text java – โหลดภาพ, เตรียมข้อมูล (deskew, binarization), OCR, ส่งออกข้อความ](image-to-text-java-workflow.png)
+
 
 ## ทดสอบการตั้งค่าของคุณ
 

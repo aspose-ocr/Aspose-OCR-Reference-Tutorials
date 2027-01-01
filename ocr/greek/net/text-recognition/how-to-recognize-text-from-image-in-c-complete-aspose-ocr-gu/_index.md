@@ -223,12 +223,12 @@ Processing time: 2.87s
 
 Έχετε ερωτήσεις ή μια δύσκολη εικόνα που δεν συνεργάζεται; Αφήστε ένα σχόλιο παρακάτω και ας το αντιμετωπίσουμε μαζί. Καλό προγραμματισμό!
 
-![πώς να αναγνωρίσετε κείμενο από εικόνα χρησιμοποιώντας Aspose OCR GPU](ocr_gpu_example.png)
+
 
 ## Τι Θα Μάθετε Στη Σύντομη Επόμενη
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να κάνετε OCR κειμένου εικόνας με γλώσσα χρησιμοποιώντας Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Πώς να εξάγετε κείμενο από εικόνα από URL χρησιμοποιώντας Aspose.OCR για Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [Πώς να χρησιμοποιήσετε Aspose OCR για JSON αποτέλεσμα στην αναγνώριση εικόνας](/ocr/english/net/text-recognition/get-result-as-json/)
+- [Πώς να κάνετε OCR κειμένου εικόνας με γλώσσα χρησιμοποιώντας Aspose.OCR](/ocr/el/java/ocr-operations/perform-ocr-language-selection/)
+- [Πώς να εξάγετε κείμενο από εικόνα από URL χρησιμοποιώντας Aspose.OCR για Java](/ocr/el/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Πώς να χρησιμοποιήσετε Aspose OCR για JSON αποτέλεσμα στην αναγνώριση εικόνας](/ocr/el/net/text-recognition/get-result-as-json/)

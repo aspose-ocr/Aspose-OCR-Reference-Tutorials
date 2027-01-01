@@ -302,6 +302,6 @@ Boldog kódolást, és legyenek alkalmazásaid mindig képesek helyesen olvasni 
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden anyag teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan OCR‑elj képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Képszöveg kinyerése – OCR alapok Aspose.OCR for Java‑val](/ocr/english/java/ocr-basics/)
-- [Hogyan használjuk az OCR‑t – Haladó technikák Aspose.OCR for Java‑val](/ocr/english/java/advanced-ocr-techniques/)
+- [Hogyan OCR‑elj képszöveget nyelvvel az Aspose.OCR használatával](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)
+- [Képszöveg kinyerése – OCR alapok Aspose.OCR for Java‑val](/ocr/hu/java/ocr-basics/)
+- [Hogyan használjuk az OCR‑t – Haladó technikák Aspose.OCR for Java‑val](/ocr/hu/java/advanced-ocr-techniques/)

@@ -233,4 +233,4 @@ Dengan bereksperimen dengan ide-ide ini, Anda akan mengubah demo OCR sederhana m
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menjalankan OCR pada Faktur – Mengekstrak Teks dari Gambar dengan Python](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
+- [Cara Menjalankan OCR pada Faktur – Mengekstrak Teks dari Gambar dengan Python](/ocr/id/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)

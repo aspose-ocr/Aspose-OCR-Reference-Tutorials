@@ -304,6 +304,6 @@ Heb je vragen of een vreemd randgeval? Laat een reactie achter hieronder, en vee
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Tekst uit afbeelding extraheren – OCR‑optimalisatie met Aspose.OCR voor .NET](/ocr/english/net/ocr-optimization/)
-- [tekstafbeelding herkennen met Aspose OCR voor meerdere talen](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Hoe drempelwaarde in te stellen bij OCR‑afbeeldingsherkenning](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Tekst uit afbeelding extraheren – OCR‑optimalisatie met Aspose.OCR voor .NET](/ocr/nl/net/ocr-optimization/)
+- [tekstafbeelding herkennen met Aspose OCR voor meerdere talen](/ocr/nl/net/ocr-settings/working-with-different-languages/)
+- [Hoe drempelwaarde in te stellen bij OCR‑afbeeldingsherkenning](/ocr/nl/net/ocr-settings/set-threshold-value/)

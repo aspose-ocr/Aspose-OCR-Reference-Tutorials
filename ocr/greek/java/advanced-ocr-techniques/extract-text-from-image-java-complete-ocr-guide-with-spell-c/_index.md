@@ -105,7 +105,7 @@ url: /el/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-
 
 Αυτό είναι όλο. Χωρίς επιπλέον frameworks, χωρίς βαριές εγγενείς εξαρτήσεις.
 
-![Εξαγωγή κειμένου από εικόνα Java παράδειγμα](extract-text-from-image-java.png "εξαγωγή κειμένου από εικόνα java παράδειγμα")
+
 
 Δείτε την εικόνα παραδείγματος: [Εξαγωγή κειμένου από εικόνα Java παράδειγμα](extract-text-from-image-java.png "εξαγωγή κειμένου από εικόνα java παράδειγμα")
 

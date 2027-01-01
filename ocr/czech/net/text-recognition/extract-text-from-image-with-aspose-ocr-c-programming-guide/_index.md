@@ -187,4 +187,4 @@ Právě jsme ukázali, jak **extrahovat text z obrázku** pomocí Aspose OCR, 
 
 Vyzkoušejte to na vlastních snímcích obrazovky, vyměňte jazykový balíček za arabštinu nebo čínštinu a uvidíte, jak stejný vzor funguje po celém světě. Šťastné programování a ať jsou vaše výsledky OCR vždy naprosto čisté! 
 
-![Příklad extrahování textu z obrázku](extract-text-from-image.png "Extract text from image example")
+

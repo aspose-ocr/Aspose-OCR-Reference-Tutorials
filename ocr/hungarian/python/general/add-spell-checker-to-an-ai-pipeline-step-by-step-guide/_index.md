@@ -202,6 +202,6 @@ Kísérletezz különböző konfigurációkkal, és oszd meg eredményeidet a k�
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [OCR pontosságának javítása helyesírás‑ellenőrzéssel képeken](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
-- [OCR post‑processzálás – karakterválasztások lekérése](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [Hogyan használjuk az AspOCR‑t: kép‑OCR szűrők előfeldolgozása .NET‑hez](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [OCR pontosságának javítása helyesírás‑ellenőrzéssel képeken](/ocr/hu/net/ocr-optimization/result-correction-with-spell-checking/)
+- [OCR post‑processzálás – karakterválasztások lekérése](/ocr/hu/net/text-recognition/get-choices-for-recognized-characters/)
+- [Hogyan használjuk az AspOCR‑t: kép‑OCR szűrők előfeldolgozása .NET‑hez](/ocr/hu/net/ocr-optimization/preprocessing-filters-for-image/)

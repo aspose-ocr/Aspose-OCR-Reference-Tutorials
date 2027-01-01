@@ -228,6 +228,6 @@ Happy coding, and may your scans always be crisp!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Estrai testo da immagine C# con selezione della lingua usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Converti immagine in testo – Esegui OCR su immagine da URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Come estrarre testo da immagine preparando rettangoli in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Estrai testo da immagine C# con selezione della lingua usando Aspose.OCR](/ocr/it/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Converti immagine in testo – Esegui OCR su immagine da URL](/ocr/it/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Come estrarre testo da immagine preparando rettangoli in OCR](/ocr/it/net/ocr-optimization/prepare-rectangles/)

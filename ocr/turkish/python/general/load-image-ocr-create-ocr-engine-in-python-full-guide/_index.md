@@ -225,7 +225,7 @@ Görüntü eksik olduğunda, betik çökmeden sorunu nazikçe raporlar—üretim
 
 ## Görsel Genel Bakış
 
-![OCR motoru oluşturma, hata yönetimi ve metin çıkarma adımlarını gösteren Görüntü OCR diyagramı](load_image_ocr_diagram.png "OCR İş Akışı")
+
 
 *Alt metin: OCR motoru oluşturma, hata yönetimi ve metin çıkarma adımlarını gösteren Görüntü OCR diyagramı.*
 

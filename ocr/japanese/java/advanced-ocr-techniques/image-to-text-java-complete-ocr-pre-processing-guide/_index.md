@@ -164,7 +164,7 @@ ocrEngine.setLanguage(OcrLanguage.FRENCH); // or OcrLanguage.GERMAN, etc.
 
 以下は、**image to text java** 処理のフローを示すシンプルな図です。  
 
-![image to text java ワークフローの図 – 画像の読み込み、前処理（デスクュー、二値化）、OCR、テキスト出力](image-to-text-java-workflow.png)
+
 
 ## セットアップのテスト
 

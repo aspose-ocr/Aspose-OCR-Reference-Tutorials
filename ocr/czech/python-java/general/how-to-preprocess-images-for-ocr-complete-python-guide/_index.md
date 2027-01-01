@@ -78,7 +78,7 @@ V tomto tutoriálu projdeme praktickým příkladem, který ukazuje **jak předz
 
 Níže rozebíráme každý krok, vysvětlujeme **proč** je důležitý a ukazujeme přesný kód, který potřebujete.
 
-![how to preprocess images for OCR example](image.png "how to preprocess images for OCR example")
+
 
 ## Krok 1: Vytvořit instanci OCR Engine
 
@@ -220,6 +220,6 @@ Vyzkoušejte skript na vlastních skenech, pohrávejte si s parametry a nechte v
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/cs/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/cs/net/ocr-settings/set-threshold-value/)
+- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/cs/net/image-and-drawing-recognition/perform-ocr-on-image/)

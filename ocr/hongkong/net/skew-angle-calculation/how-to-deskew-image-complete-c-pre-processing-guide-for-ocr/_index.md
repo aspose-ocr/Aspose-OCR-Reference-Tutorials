@@ -128,7 +128,7 @@ Thank you for your business!
 
 如果輸出雜亂，請再次檢查原始影像──過度模糊或過暗可能需要額外的前置處理（例如 `SharpenFilter`）。
 
-![如何校正影像傾斜範例](images/deskewed_example.png "如何校正影像傾斜 – 前後處理比較")
+
 
 *上圖左側為原始傾斜掃描，右側為校正、去雜訊、提升對比度後的結果。*
 

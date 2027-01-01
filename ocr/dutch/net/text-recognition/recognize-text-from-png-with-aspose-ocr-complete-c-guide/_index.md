@@ -294,6 +294,6 @@ We hebben de volledige levenscyclus van **tekst herkennen uit png** met Aspose O
 
 ## Gerelateerde tutorials
 
-- [Afbeeldingstekst extraheren C# met taalkeuze met Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Afbeeldingstekst extraheren – Regel herkennen met Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-- [Afbeeldingstekst extraheren – OCR‑optimalisatie met Aspose.OCR voor .NET](/ocr/english/net/ocr-optimization/)
+- [Afbeeldingstekst extraheren C# met taalkeuze met Aspose.OCR](/ocr/nl/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Afbeeldingstekst extraheren – Regel herkennen met Aspose.OCR](/ocr/nl/net/image-and-drawing-recognition/recognize-line/)
+- [Afbeeldingstekst extraheren – OCR‑optimalisatie met Aspose.OCR voor .NET](/ocr/nl/net/ocr-optimization/)

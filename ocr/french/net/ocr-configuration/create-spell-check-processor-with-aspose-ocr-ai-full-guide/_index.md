@@ -300,6 +300,6 @@ This is an example
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Améliorer la précision OCR avec la vérification orthographique dans les images](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
-- [Extraire le texte d'une image C# avec sélection de langue en utilisant Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Comment extraire du texte d'une image avec Aspose.OCR pour .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Améliorer la précision OCR avec la vérification orthographique dans les images](/ocr/fr/net/ocr-optimization/result-correction-with-spell-checking/)
+- [Extraire le texte d'une image C# avec sélection de langue en utilisant Aspose.OCR](/ocr/fr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Comment extraire du texte d'une image avec Aspose.OCR pour .NET](/ocr/fr/net/text-recognition/get-recognition-result/)

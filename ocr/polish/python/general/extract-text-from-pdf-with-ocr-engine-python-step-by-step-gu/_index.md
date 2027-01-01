@@ -43,7 +43,7 @@ Pod koniec tego poradnika będziesz mieć skrypt, który niezawodnie **wyodrębn
 
 ---
 
-![Diagram przedstawiający przetwarzanie PDF przez silnik OCR i generowanie tekstu strukturalnego.](images/ocr_flow.png "diagram wyodrębniania tekstu z pdf")
+
 
 *Tekst alternatywny obrazu: diagram wyodrębniania tekstu z pdf ilustrujący kroki przetwarzania OCR.*
 

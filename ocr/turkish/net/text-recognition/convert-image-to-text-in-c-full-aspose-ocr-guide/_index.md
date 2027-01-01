@@ -132,7 +132,7 @@ This is a sample image containing text.
 
 Bu çıktı, **converted image to text** işlemini başarıyla gerçekleştirdiğimizi kanıtlıyor. Konsol artık OCR motorunun tespit ettiği tam karakterleri gösteriyor, böylece bunları daha fazla işleyebilir, depolayabilir veya analiz edebilirsiniz.
 
-![Convert image to text konsol çıktısı](convert-image-to-text.png){alt="Örnek bir resimden tanınan metni gösteren convert image to text konsol çıktısı"}
+
 
 ## Yaygın Kenar Durumlarını Ele Alma
 
@@ -253,6 +253,6 @@ Sonraki
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/tr/net/text-recognition/get-recognition-result/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/tr/net/image-and-drawing-recognition/recognize-image-from-stream/)

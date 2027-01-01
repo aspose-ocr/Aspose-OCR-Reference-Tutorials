@@ -107,7 +107,7 @@ Total: $1,234.56
 
 Konten tepatnya akan bergantung pada gambar yang Anda masukkan, tetapi Anda seharusnya melihat blok teks yang terformat rapi, bukan karakter acak.
 
-![Diagram yang menunjukkan pipeline OCR – menjalankan OCR pada gambar, pra‑pemrosesan, memuat, mengenali](/images/ocr-pipeline.png "diagram pipeline menjalankan OCR pada gambar")
+
 
 ### Mengapa Setiap Langkah Penting
 

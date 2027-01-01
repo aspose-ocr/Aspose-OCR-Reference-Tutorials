@@ -144,7 +144,7 @@ dotnet run
 
 Nếu bạn thấy các ký tự tiếng Hàn giống như trong hình ảnh, chúc mừng—bạn đã thành thạo **cách sử dụng OCR** với Aspose.OCR!
 
-![sơ đồ ví dụ cách sử dụng OCR](image.png)
+
 
 *Văn bản thay thế hình ảnh: sơ đồ ví dụ cách sử dụng OCR mô tả luồng từ tải hình ảnh đến in ra văn bản đã nhận dạng.*
 

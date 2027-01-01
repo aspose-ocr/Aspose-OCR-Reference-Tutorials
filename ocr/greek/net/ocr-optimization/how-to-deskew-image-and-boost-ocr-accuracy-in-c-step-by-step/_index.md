@@ -39,7 +39,7 @@ url: /el/net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-in-c-st
 
 Δεν απαιτούνται περίπλοκα εργαλεία τρίτων—μόνο η βιβλιοθήκη Aspose.OCR και λίγη γνώση C#.
 
-![Παράδειγμα διόρθωσης κλίσης εικόνας](/images/deskew-demo.png "Διόρθωση κλίσης εικόνας – αρχική vs διορθωμένη")
+
 
 ---
 

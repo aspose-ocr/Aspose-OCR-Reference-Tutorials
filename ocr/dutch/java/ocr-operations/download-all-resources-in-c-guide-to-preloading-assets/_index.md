@@ -224,6 +224,6 @@ Voel je vrij om met de code te experimenteren, deze aan je eigen asset‑pipelin
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe OCR te extraheren – OCR‑configuratie](/ocr/english/net/ocr-configuration/)
-- [Hoe het aantal threads in te stellen om OCR‑nauwkeurigheid in .NET te verbeteren](/ocr/english/net/ocr-settings/set-threads-count/)
-- [Hoe OCR‑afbeeldingen in batch te verwerken met List in Aspose.OCR voor .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
+- [Hoe OCR te extraheren – OCR‑configuratie](/ocr/nl/net/ocr-configuration/)
+- [Hoe het aantal threads in te stellen om OCR‑nauwkeurigheid in .NET te verbeteren](/ocr/nl/net/ocr-settings/set-threads-count/)
+- [Hoe OCR‑afbeeldingen in batch te verwerken met List in Aspose.OCR voor .NET](/ocr/nl/net/ocr-configuration/ocr-operation-with-list/)

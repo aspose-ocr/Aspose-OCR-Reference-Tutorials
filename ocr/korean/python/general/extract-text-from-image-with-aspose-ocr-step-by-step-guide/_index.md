@@ -194,7 +194,7 @@ A: 네. `ai_processor.set_custom_dictionary(["Invoice", "VAT", "Subtotal"])`를 
 
 ---
 
-![이미지에서 텍스트 추출 예시](extract_text_image.png "Aspose OCR로 이미지에서 텍스트 추출")
+
 
 ---
 

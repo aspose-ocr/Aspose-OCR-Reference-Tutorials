@@ -90,7 +90,7 @@ Aspose OCR hỗ trợ **hơn 70 ngôn ngữ** và có thể tự động chuy�
 
 > **Pro tip:** Nếu bạn không có ảnh thử nghiệm, tạo một PNG chứa một cụm từ tiếng Anh ngắn bên cạnh bản dịch tiếng Nga của nó. Engine OCR chỉ quan tâm đến dữ liệu pixel, không phụ thuộc vào nguồn gốc của ảnh.
 
-![Phát hiện ngôn ngữ tự động trên PNG đa ngôn ngữ](/images/mixed-eng-rus.png "ví dụ phát hiện ngôn ngữ tự động")
+
 
 ## Cách thêm java ocr maven dependency?
 Phụ thuộc Maven là một đoạn XML ngắn cho Maven biết cần tải thư viện nào.  

@@ -111,7 +111,7 @@ whisper‑large‑audio – 1580 MB – last used 2025-09-30 22:41:02
 
 Nếu bạn thích một gợi ý nhanh bằng hình ảnh, sơ đồ dưới đây minh họa luồng từ khởi tạo client đến hiển thị cuối cùng.  
 
-![Sơ đồ minh họa cách hiển thị thông tin từ client AsposeAI](/images/how-to-display-info.png "sơ đồ cách hiển thị thông tin")
+
 
 *Alt text*: **cách hiển thị thông tin** – sơ đồ khởi tạo client AsposeAI, liệt kê mô hình, và hiển thị thông tin.
 

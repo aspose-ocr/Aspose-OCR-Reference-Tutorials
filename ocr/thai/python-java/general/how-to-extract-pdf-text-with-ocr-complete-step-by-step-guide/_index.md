@@ -211,6 +211,6 @@ python extract_pdf_ocr.py
 
 ---
 
-![ตัวอย่างการแยกข้อความจาก PDF](images/ocr_flowchart.png){alt="แผนผังการทำงานของการแยกข้อความจาก PDF"}
+
 
 ---

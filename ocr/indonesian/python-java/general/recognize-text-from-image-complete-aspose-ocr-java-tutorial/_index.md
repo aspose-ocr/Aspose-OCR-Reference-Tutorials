@@ -40,7 +40,7 @@ Tidak ada pustaka native tambahan, tidak ada kunci cloud—hanya Java murni.
 
 ---
 
-![mengenali teks dari gambar menggunakan Aspose OCR](image.png)
+
 
 *Alt text: mengenali teks dari gambar menggunakan Aspose OCR*
 

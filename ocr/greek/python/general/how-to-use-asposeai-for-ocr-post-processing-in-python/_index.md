@@ -206,6 +206,6 @@ if __name__ == "__main__":
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [πώς να τρέξετε OCR με Aspose AI – Οδηγός βήμα‑βήμα](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
-- [Πώς να διορθώσετε αποτελέσματα OCR με Aspose OCR και Hugging Face – Βήμα‑βήμα](/ocr/english/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
-- [Πώς να ελευθερώσετε πόρους OCR σε Python – Οδηγός βήμα‑βήμα](/ocr/english/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/)
+- [πώς να τρέξετε OCR με Aspose AI – Οδηγός βήμα‑βήμα](/ocr/el/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
+- [Πώς να διορθώσετε αποτελέσματα OCR με Aspose OCR και Hugging Face – Βήμα‑βήμα](/ocr/el/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
+- [Πώς να ελευθερώσετε πόρους OCR σε Python – Οδηγός βήμα‑βήμα](/ocr/el/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/)

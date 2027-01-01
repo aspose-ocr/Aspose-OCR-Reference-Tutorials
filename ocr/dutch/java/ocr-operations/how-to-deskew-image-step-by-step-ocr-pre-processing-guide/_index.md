@@ -121,7 +121,7 @@ Als de output nog steeds onleesbare tekens bevat, controleer dan:
 
 Hieronder zie je een klein voorbeeld van een geroteerde, ruisige bon. Merk de kanteling op—onze code zal deze voor je rechtzetten.
 
-![how to deskew image example](deskew-demo.png "how to deskew image")
+
 
 *Alt‑tekst: how to deskew image – before and after processing.*
 

@@ -40,7 +40,7 @@ Dans ce tutoriel, nous parcourrons un exemple complet, prêt à l'exécution, qu
 
 C’est tout — pas de services d'IA supplémentaires, pas de clés cloud, juste une bibliothèque locale qui fait le gros du travail.
 
-![Détecter le texte hindi à partir d'un reçu](/images/hindi_ocr_example.png "Moteur OCR détectant du texte hindi dans une image de reçu")
+
 
 *Texte alternatif de l'image : Détecter le texte hindi à partir d'un reçu en utilisant Aspose.OCR en C#.*
 

@@ -192,4 +192,4 @@ Herhangi bir sorunla karşılaşırsanız yorum bırakın ya da OCR'dan en iyi v
 
 ---  
 
-![how to improve OCR example](/images/aspose-ocr-example.png "OCR'ı nasıl iyileştirirsiniz – filtre uygulaması öncesi ve sonrası")
+

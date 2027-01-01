@@ -92,7 +92,7 @@ Sie benötigen eine GPU‑fähige Maschine, die Aspose OCR für Java‑Bibliothe
 
 > **Pro tip:** Auf Laptops mit sowohl integrierter als auch dedizierter Grafik, zwingen Sie die JVM, die dedizierte GPU über das Treiber‑Steuerungsfeld zu verwenden; andernfalls fällt die Bibliothek stillschweigend auf die CPU zurück.
 
-![Beispiel zum Aktivieren von GPU](image.png "Beispiel zum Aktivieren von GPU")
+
 [Beispiel zum Aktivieren von GPU](image.png "Beispiel zum Aktivieren von GPU")
 
 *Alt-Text: Beispiel zum Aktivieren von GPU, das Java‑Code‑Snippet zeigt.*

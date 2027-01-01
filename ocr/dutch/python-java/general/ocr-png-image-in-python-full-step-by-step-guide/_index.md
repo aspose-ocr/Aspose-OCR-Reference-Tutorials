@@ -322,5 +322,5 @@ We hebben een simpel fragment omgevormd tot een robuuste **ocr png image**‑wor
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementaties in je eigen projecten te verkennen.
 
-- [Hoe drempelwaarde instellen in OCR‑afbeeldingsherkenning](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [Tekst herkennen in afbeelding met Aspose OCR voor meerdere talen](/ocr/english/net/ocr-settings/working-with-different-languages/)
+- [Hoe drempelwaarde instellen in OCR‑afbeeldingsherkenning](/ocr/nl/net/ocr-settings/set-threshold-value/)
+- [Tekst herkennen in afbeelding met Aspose OCR voor meerdere talen](/ocr/nl/net/ocr-settings/working-with-different-languages/)

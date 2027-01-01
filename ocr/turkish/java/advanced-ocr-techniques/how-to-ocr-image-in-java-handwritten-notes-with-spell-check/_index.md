@@ -314,7 +314,7 @@ Got questions about a particular edge case, or want to share how you integrated 
 
 ---
 
-![el yazısı görüntüsü OCR örneği](/images/ocr-handwritten-example.png "el yazısı notların görüntüsünü OCR nasıl yapılır")
+
 
 **Son Güncelleme:** 2026-09-28  
 **Test Edilen:** Aspose OCR for Java 24.11  

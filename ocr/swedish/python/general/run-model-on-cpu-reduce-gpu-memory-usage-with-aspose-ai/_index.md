@@ -58,7 +58,7 @@ Vi täcker allt från den allra första kodraden till att validera att modellen 
 
 Om du saknar någon av dessa, installera SDK:n först; resten av handledningen förutsätter att importen fungerar.
 
-![Diagram illustrating how to run model on cpu instead of gpu](run-model-on-cpu-diagram.png)
+
 
 ## Steg 1: Fäst stavningskontroll‑post‑processorn (Inga anpassade inställningar behövs)
 
@@ -199,6 +199,6 @@ Har du frågor om en specifik modellarkitektur eller behöver hjälp med att fin
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR Tutorial – Optical Character Recognition](/ocr/sv/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/sv/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/sv/java/ocr-operations/perform-ocr-language-selection/)

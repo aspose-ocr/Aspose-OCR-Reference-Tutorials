@@ -191,4 +191,4 @@ Känn dig fri att lämna en kommentar om du stöter på problem, eller dela dina
 
 ---  
 
-![exempel på hur man förbättrar OCR](/images/aspose-ocr-example.png "hur man förbättrar OCR – före och efter filterapplikation")
+

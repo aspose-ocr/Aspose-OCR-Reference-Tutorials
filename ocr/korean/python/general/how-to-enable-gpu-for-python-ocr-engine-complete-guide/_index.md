@@ -207,7 +207,7 @@ engine.load_image(downscaled_path)
 
 ## Visual Summary
 
-![GPU OCR 활성화 방법 스크린샷](how_to_enable_gpu_ocr.png "python ocr 엔진에서 GPU 활성화 방법")
+
 
 *다이어그램은 이미지 로드 → GPU‑활성화 OCR → 텍스트 출력 흐름을 보여줍니다.*
 
@@ -236,6 +236,6 @@ engine.load_image(downscaled_path)
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 관련 주제를 심도 있게 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하므로 추가 API 기능을 마스터하고 다양한 구현 방식을 프로젝트에 적용할 수 있습니다.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/ko/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/ko/java/ocr-basics/)
+- [Convert Image to Text – Perform OCR on Image from URL](/ocr/ko/net/ocr-optimization/perform-ocr-on-image-from-url/)

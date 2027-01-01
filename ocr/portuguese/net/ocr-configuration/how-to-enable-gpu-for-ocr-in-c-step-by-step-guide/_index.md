@@ -195,4 +195,4 @@ Boa codificação e aproveite a potência extra que a aceleração por GPU traz 
 
 ---
 
-![ilustração de como habilitar gpu](gpu-ocr-diagram.png "ilustração de como habilitar gpu")
+

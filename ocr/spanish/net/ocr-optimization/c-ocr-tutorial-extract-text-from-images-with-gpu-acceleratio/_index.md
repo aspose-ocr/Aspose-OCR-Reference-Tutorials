@@ -226,4 +226,4 @@ Pruébalo con tus propios documentos, experimenta con el pre‑procesamiento, y 
 
 ---
 
-![Diagrama que muestra el flujo de un c# ocr tutorial que carga un TIFF, procesa la imagen usando GPU, ejecuta OCR y genera texto](csharp-ocr-tutorial-diagram.png "diagrama del c# ocr tutorial – process image using GPU para extraer texto de tiff")
+

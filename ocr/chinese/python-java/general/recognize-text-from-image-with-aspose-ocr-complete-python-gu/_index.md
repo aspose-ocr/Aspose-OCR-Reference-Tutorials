@@ -247,11 +247,11 @@ ocr_engine.setLanguage(Language.Latin | Language.Cyrillic)
 
 可能性与您需要数字化的文档一样广阔。遇到顽固的图像无法识别？留下评论，我们一起排查。祝编码愉快！
 
-![图像文字识别示例](/images/ocr_example.png "图像文字识别 – Aspose OCR 输出")
+
 
 ## 接下来你应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，构建在本教程演示的技巧之上。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [使用 Aspose OCR 进行多语言图像文字识别](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [如何在 OCR 图像识别中设置阈值](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [使用 Aspose OCR 进行多语言图像文字识别](/ocr/zh/net/ocr-settings/working-with-different-languages/)
+- [如何在 OCR 图像识别中设置阈值](/ocr/zh/net/ocr-settings/set-threshold-value/)

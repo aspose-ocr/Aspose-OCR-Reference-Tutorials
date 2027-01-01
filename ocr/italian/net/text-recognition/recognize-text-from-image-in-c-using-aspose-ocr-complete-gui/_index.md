@@ -111,7 +111,7 @@ Ora che il motore è pronto, ci serve un'immagine da fornire. Nella maggior part
 ```
 
 > **Esempio immagine**  
-> ![Esempio PNG contenente testo cirillico usato per riconoscere testo da immagine](cyrillic_sample.png)
+> 
 
 Il metodo `OcrImage.FromFile` supporta PNG, JPEG, BMP e una manciata di altri formati. Se mai avrai bisogno di lavorare con uno `Stream` (ad esempio da una web API), esiste un overload che accetta anche oggetti `Stream`.
 
@@ -238,6 +238,6 @@ Se questa guida ti ha aiutato a sbloccare la situazione, metti una ⭐, condivid
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑a‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Estrai testo da immagine C# con selezione della lingua usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [riconoscere testo immagine con Aspose OCR per più lingue](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Estrai testo da immagine – Ottimizzazione OCR con Aspose.OCR per .NET](/ocr/english/net/ocr-optimization/)
+- [Estrai testo da immagine C# con selezione della lingua usando Aspose.OCR](/ocr/it/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [riconoscere testo immagine con Aspose OCR per più lingue](/ocr/it/net/ocr-settings/working-with-different-languages/)
+- [Estrai testo da immagine – Ottimizzazione OCR con Aspose.OCR per .NET](/ocr/it/net/ocr-optimization/)

@@ -242,4 +242,4 @@ Jste připraveni na další krok? Zkuste stejnou pipeline použít na JPEG nebo 
 
 Máte otázky ohledně okrajových případů, ladění výkonu nebo licencování? Zanechte komentář nebo napište do komunity Aspose – šťastné kódování!  
 
-![Příklad extrakce textu z PNG](extract-text-png.png "Extrahovat text z PNG pomocí Aspose OCR")
+

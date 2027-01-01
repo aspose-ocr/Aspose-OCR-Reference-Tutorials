@@ -293,6 +293,6 @@ Voel je vrij om de code aan te passen aan je eigen projecten, en deel je resulta
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Afbeeldingstekst extraheren C# met taalkeuze met Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Tekst uit afbeelding extraheren in C# – Offline OCR met Aspose (Stap‑voor‑stap gids)](/ocr/english/net/text-recognition/extract-text-from-image-in-c-offline-ocr-with-aspose-step-by/)
-- [Tekst uit afbeelding extraheren in C# – Complete Aspose OCR‑gids](/ocr/english/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-guide/)
+- [Afbeeldingstekst extraheren C# met taalkeuze met Aspose.OCR](/ocr/nl/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Tekst uit afbeelding extraheren in C# – Offline OCR met Aspose (Stap‑voor‑stap gids)](/ocr/nl/net/text-recognition/extract-text-from-image-in-c-offline-ocr-with-aspose-step-by/)
+- [Tekst uit afbeelding extraheren in C# – Complete Aspose OCR‑gids](/ocr/nl/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-guide/)

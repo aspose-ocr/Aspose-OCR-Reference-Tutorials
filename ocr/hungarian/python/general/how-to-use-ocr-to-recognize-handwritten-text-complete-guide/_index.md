@@ -134,7 +134,7 @@ else:
 
 Az alábbi helyőrző kép szemlélteti a munkafolyamatot – egy fényképezett jegyzetből a tiszta szövegig. Az alt szöveg tartalmazza a fő kulcsszót, így a kép SEO‑barát.
 
-![hogyan használjuk az OCR-t egy kézírásos jegyzet képen](/images/handwritten_ocr_flow.png "hogyan használjuk az OCR-t egy kézírásos jegyzet képen")
+
 
 ## Teljes, futtatható szkript
 

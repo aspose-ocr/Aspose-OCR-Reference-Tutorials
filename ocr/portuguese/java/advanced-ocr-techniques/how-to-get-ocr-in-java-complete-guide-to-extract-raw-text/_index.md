@@ -64,7 +64,7 @@ Pré‑requisitos são mínimos: Java 8+ instalado, uma IDE compatível com Ma
 
 ---
 
-![Diagram illustrating the OCR workflow, showing how to get OCR raw text from an image](/images/ocr-workflow.png){: .center alt="fluxo de trabalho de como obter texto bruto de OCR"}
+
 
 ---
 
@@ -277,6 +277,6 @@ Experimente, e sinta‑se à vontade para deixar suas dúvidas nos comentários.
 
 ## Tutoriais Relacionados
 
-- [Como fazer OCR de texto em imagem com idioma usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Extrair texto de imagem Java com Aspose.OCR modo de detecção de áreas](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [reconhecer texto em imagem com Aspose OCR – Tutorial completo de OCR em Java](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Como fazer OCR de texto em imagem com idioma usando Aspose.OCR](/ocr/pt/java/ocr-operations/perform-ocr-language-selection/)
+- [Extrair texto de imagem Java com Aspose.OCR modo de detecção de áreas](/ocr/pt/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [reconhecer texto em imagem com Aspose OCR – Tutorial completo de OCR em Java](/ocr/pt/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

@@ -321,6 +321,6 @@ A: A biblioteca vem com pacotes de idiomas. Instale o módulo de idioma desejado
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Extrair Texto de Imagem com Aspose OCR – Guia Passo a Passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Extrair Texto de Imagens Usando Operação OCR em Pastas](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Como Processar OCR em Lote de Imagens com Lista no Aspose.OCR para .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
+- [Extrair Texto de Imagem com Aspose OCR – Guia Passo a Passo](/ocr/pt/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Extrair Texto de Imagens Usando Operação OCR em Pastas](/ocr/pt/net/ocr-configuration/ocr-operation-with-folder/)
+- [Como Processar OCR em Lote de Imagens com Lista no Aspose.OCR para .NET](/ocr/pt/net/ocr-configuration/ocr-operation-with-list/)

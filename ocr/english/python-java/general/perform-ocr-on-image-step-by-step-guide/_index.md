@@ -38,7 +38,7 @@ We’ll cover how to **load image for OCR**, how to **create OCR engine**, and w
 
 If you already have those, great—you’re set. If not, grab Python from python.org and run the pip command; it only takes a minute.
 
-![perform OCR on image example](/images/ocr-example.png)
+
 
 *Alt text: perform OCR on image – sample output showing extracted text.*
 

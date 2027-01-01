@@ -228,6 +228,6 @@ Heb je vragen over het verwerken van multi‑page TIFF's, of wil je weten hoe je
 
 ## Gerelateerde tutorials
 
-- [Afbeeldingstekst extraheren met C# en taalkeuze met Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Hoe tekst uit afbeelding extraheren door rechthoeken voor te bereiden in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Tekst uit afbeelding extraheren – Regel herkennen met Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
+- [Afbeeldingstekst extraheren met C# en taalkeuze met Aspose.OCR](/ocr/nl/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Hoe tekst uit afbeelding extraheren door rechthoeken voor te bereiden in OCR](/ocr/nl/net/ocr-optimization/prepare-rectangles/)
+- [Tekst uit afbeelding extraheren – Regel herkennen met Aspose.OCR](/ocr/nl/net/image-and-drawing-recognition/recognize-line/)

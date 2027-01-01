@@ -190,4 +190,4 @@ Neváhejte zanechat komentář, pokud narazíte na problém, nebo sdílet své v
 
 ---  
 
-![příklad, jak zlepšit OCR](/images/aspose-ocr-example.png "jak zlepšit OCR – před a po aplikaci filtrů")
+

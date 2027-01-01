@@ -69,7 +69,7 @@ Bu öğreticide tüm süreci adım adım inceleyeceğiz: makbuz görüntüsünü
 
 Eğer bunlara sahipseniz, hadi başlayalım—gereksiz detay yok, sadece kopyala‑yapıştır yapabileceğiniz çalışan bir çözüm.
 
-![how to perform OCR example diagram](ocr_flow.png)
+
 
 ## Makbuzlarda OCR Nasıl Yapılır – Genel Bakış
 
@@ -238,5 +238,5 @@ Sayıların doğru render edildiğine ve “Thank” kelimesinin “Thankk” ol
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Aspose.OCR Kullanarak Dil Seçimiyle Görüntü Metni Çıkarma C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [AspOCR Nasıl Kullanılır: .NET için Görüntü OCR Filtrelerini Ön İşleme](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Aspose.OCR Kullanarak Dil Seçimiyle Görüntü Metni Çıkarma C#](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [AspOCR Nasıl Kullanılır: .NET için Görüntü OCR Filtrelerini Ön İşleme](/ocr/tr/net/ocr-optimization/preprocessing-filters-for-image/)

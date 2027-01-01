@@ -181,4 +181,4 @@ Silakan bereksperimen—ganti backend OCR, sesuaikan preprocessing, atau hubungk
 
 Ada pertanyaan tentang kasus tepi, paket bahasa, atau penyetelan performa? Tinggalkan komentar di bawah, dan selamat coding!
 
-![contoh ocr python](/images/ocr-python-example.png "Tangkapan layar output skrip how to ocr python")
+

@@ -202,7 +202,7 @@ for page, result in zip(tiff_image.pages, page_results):
     page.show()   # Opens the annotated page
 ```
 
-![Python'da OCR Kullanımı – TIFF sayfası üzerinde OCR katmanı](ocr_overlay_example.png)
+
 
 *Alt metin:* Python'da OCR Kullanımı – tanınan metnin TIFF sayfası üzerindeki görsel katmanı.
 
@@ -240,6 +240,6 @@ Kendi taranmış kitaplarınız, makbuzlarınız veya arşiv görüntülerinizle
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, tam çalışan kod örnekleri ve adım adım açıklamalar içerir; böylece ek API özelliklerini öğrenebilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Aspose OCR ile Görüntüden Metin Çıkarma – Adım‑Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Aspose.OCR for Java ile tiff'ten metin çıkarma](/ocr/english/java/ocr-operations/recognize-tiff/)
-- [Aspose OCR Kullanarak Akıştan Görüntü Metni Çıkarma](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Aspose OCR ile Görüntüden Metin Çıkarma – Adım‑Adım Kılavuz](/ocr/tr/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Aspose.OCR for Java ile tiff'ten metin çıkarma](/ocr/tr/java/ocr-operations/recognize-tiff/)
+- [Aspose OCR Kullanarak Akıştan Görüntü Metni Çıkarma](/ocr/tr/net/image-and-drawing-recognition/recognize-image-from-stream/)

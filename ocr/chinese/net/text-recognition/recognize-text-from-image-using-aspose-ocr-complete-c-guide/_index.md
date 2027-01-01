@@ -240,6 +240,6 @@ engine.Language = Language.Arabic;             // For Arabic script
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并在项目中探索其他实现方式。每篇资源都提供完整的可运行代码示例和逐步解释。
 
-- [提取图像文本 C# 并选择语言使用 Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [使用 Aspose OCR 识别多语言图像文本](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [从图像提取文本 – 使用 Aspose.OCR 进行 .NET OCR 优化](/ocr/english/net/ocr-optimization/)
+- [提取图像文本 C# 并选择语言使用 Aspose.OCR](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [使用 Aspose OCR 识别多语言图像文本](/ocr/zh/net/ocr-settings/working-with-different-languages/)
+- [从图像提取文本 – 使用 Aspose.OCR 进行 .NET OCR 优化](/ocr/zh/net/ocr-optimization/)

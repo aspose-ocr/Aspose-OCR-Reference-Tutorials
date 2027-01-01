@@ -278,6 +278,6 @@ Aspose OCR 会在应用预处理流水线前自动将彩色图像转换为灰度
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在已有技巧的基础上进一步深入。每个资源都提供完整的可运行代码示例，并配有逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何在 Java 中设置许可证并验证 Aspose.OCR 许可证](/ocr/english/java/ocr-basics/set-license/)
-- [使用 Aspose.OCR 检测区域模式从图像中提取文本（Java）](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [如何使用 Aspose.OCR 计算 Java 中的倾斜角度](/ocr/english/java/ocr-basics/calculate-skew-angle/)
+- [如何在 Java 中设置许可证并验证 Aspose.OCR 许可证](/ocr/zh/java/ocr-basics/set-license/)
+- [使用 Aspose.OCR 检测区域模式从图像中提取文本（Java）](/ocr/zh/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [如何使用 Aspose.OCR 计算 Java 中的倾斜角度](/ocr/zh/java/ocr-basics/calculate-skew-angle/)

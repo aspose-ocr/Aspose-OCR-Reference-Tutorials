@@ -252,4 +252,4 @@ Viel Spaß beim Coden, und falls Sie auf ein Problem stoßen, prüfen Sie doppel
 
 --- 
 
-![Diagramm, das den OCR‑Fluss zur Erkennung chinesischen Textes zeigt](ocr-flow.png)
+

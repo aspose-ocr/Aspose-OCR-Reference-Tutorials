@@ -205,7 +205,7 @@ Run the program with `dotnet run` and you’ll see the Arabic text printed to th
 
 Below is a placeholder screenshot that illustrates the console output.
 
-![convert image to text example – console showing Arabic OCR result](convert-image-to-text-example.png)
+
 
 ---
 

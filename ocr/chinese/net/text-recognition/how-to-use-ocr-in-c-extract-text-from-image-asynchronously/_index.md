@@ -195,7 +195,7 @@ Your extracted text appears here, line by line.
 
 ## 可视化概览
 
-![如何使用 OCR 示例](/images/ocr-example.png "在 C# 中使用 Aspose OCR 的 OCR 示例")
+
 
 *上图展示了从加载图像到获取识别文本的流程。*
 

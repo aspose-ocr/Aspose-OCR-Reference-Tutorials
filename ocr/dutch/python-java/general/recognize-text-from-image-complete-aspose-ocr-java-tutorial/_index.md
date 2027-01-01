@@ -40,7 +40,7 @@ Geen extra native libraries, geen cloud‑sleutels—gewoon pure Java.
 
 ---
 
-![recognize text from image using Aspose OCR](image.png)
+
 
 *Alt text: tekst herkennen van afbeelding met Aspose OCR*
 

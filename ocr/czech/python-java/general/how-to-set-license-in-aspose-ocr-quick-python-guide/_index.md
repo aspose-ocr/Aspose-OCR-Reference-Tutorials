@@ -159,7 +159,7 @@ Tip: zabalte volání `set_license` do vlastního `try/except` bloku, pokud chce
 
 ## Vizualizovaný souhrn
 
-![how to set license in Aspose OCR example](/images/aspose-ocr-license.png "how to set license in Aspose OCR example")
+
 
 *Snímek obrazovky ukazuje, že skript po úspěšné aktivaci vypisuje „License OK“. *
 

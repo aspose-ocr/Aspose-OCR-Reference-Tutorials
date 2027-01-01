@@ -228,6 +228,6 @@ Van kérdésed a többoldalas TIFF‑ek kezelésével kapcsolatban, vagy szeretn
 
 ## Kapcsolódó útmutatók
 
-- [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Hogyan nyerjünk ki szöveget képről téglalapok előkészítésével az OCR‑ban](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Kép szövegének kinyerése – sor felismerése az Aspose.OCR‑rel](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
+- [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Hogyan nyerjünk ki szöveget képről téglalapok előkészítésével az OCR‑ban](/ocr/hu/net/ocr-optimization/prepare-rectangles/)
+- [Kép szövegének kinyerése – sor felismerése az Aspose.OCR‑rel](/ocr/hu/net/image-and-drawing-recognition/recognize-line/)

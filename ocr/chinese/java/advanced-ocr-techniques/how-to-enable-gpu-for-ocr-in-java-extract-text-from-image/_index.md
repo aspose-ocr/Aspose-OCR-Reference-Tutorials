@@ -255,7 +255,7 @@ public class BatchGpuOcr {
 
 ---
 
-![图示如何在 Aspose OCR Java 代码中启用 GPU – 如何启用 GPU](gpu-ocr-diagram.png)
+
 
 [图示如何在 Aspose OCR Java 代码中启用 GPU – 如何启用 GPU](gpu-ocr-diagram.png)
 

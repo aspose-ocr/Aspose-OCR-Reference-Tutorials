@@ -203,4 +203,4 @@ Van még olyan szituáció, ami érdekel – például többoldalas PDF‑ek kez
 
 ---  
 
-![Képernyőkép a konzol kimenetéről, amely felismerte a kínai szöveget](/images/recognize-chinese-text-console.png "recognize chinese text console output")
+

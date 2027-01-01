@@ -222,4 +222,4 @@ Co dalej? Spróbuj zintegrować to sprawdzenie z większym potokiem OCR, np. wł
 
 Jeśli napotkasz jakiekolwiek problemy, zostaw komentarz poniżej. Szczęśliwego kodowania i niech Twoje zadania OCR zawsze działają na pełnej licencji! 
 
-![check license flag screenshot](/images/check-license-flag.png "check license flag in Aspose OCR console output")
+

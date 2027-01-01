@@ -69,7 +69,7 @@ Vi börjar med att installera det nödvändiga NuGet‑paketet, går igenom varj
 
 Om du har detta, låt oss dyka ner.
 
-![c# OCR‑handledning skärmbild](ocr-demo.png "c# OCR‑handledning resultat som visar JSON‑utdata")
+
 
 ## c# OCR‑handledning – Installera Aspose OCR‑motor
 
@@ -206,6 +206,6 @@ Lycka till med kodandet, och må dina kvitton alltid vara läsbara!
 
 ## Relaterade handledningar
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [How to Use OCR - Recognize Image without Text Area Detection](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/sv/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/sv/net/ocr-optimization/)
+- [How to Use OCR - Recognize Image without Text Area Detection](/ocr/sv/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)

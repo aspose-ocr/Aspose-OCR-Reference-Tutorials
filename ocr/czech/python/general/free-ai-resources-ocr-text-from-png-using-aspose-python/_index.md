@@ -39,7 +39,7 @@ Probereme vše, co potřebujete vědět: požadované balíčky, krok‑za‑kro
 
 ---
 
-![Ilustrace bezplatných AI zdrojů zobrazující notebook zpracovávající PNG obrázek](/images/free-ai-resources.png "Bezplatné AI zdroje")
+
 
 ## Bezplatné AI zdroje: Použití Aspose OCR Python
 

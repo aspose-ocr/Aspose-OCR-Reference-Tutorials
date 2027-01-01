@@ -279,6 +279,6 @@ Total $60.50
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并在项目中探索替代实现方式，每篇都提供完整可运行的代码示例和逐步解释。
 
-- [如何使用 Aspose.OCR 进行带语言的图像文本 OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [如何使用 OCR - Aspose.OCR for Java 的高级技术](/ocr/english/java/advanced-ocr-techniques/)
+- [如何使用 Aspose.OCR 进行带语言的图像文本 OCR](/ocr/zh/java/ocr-operations/perform-ocr-language-selection/)
+- [如何使用 OCR - Aspose.OCR for Java 的高级技术](/ocr/zh/java/advanced-ocr-techniques/)
 - [提升 OCR 准确率 – OCR 中的检测区域模式](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)

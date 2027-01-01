@@ -171,7 +171,7 @@ Pemrosesan batch adalah skenario dunia nyata yang umum ketika Anda harus **menge
 
 Berikut adalah tangkapan layar kecil dari output konsol.
 
-![recognize text png example](path/to/console_screenshot.png "Console output after running the OCR script – recognize text png")
+
 
 ---
 

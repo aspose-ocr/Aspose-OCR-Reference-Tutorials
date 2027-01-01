@@ -155,7 +155,7 @@ def plot_character_grid(chars, title="OCR Character Set"):
 plot_character_grid(latin_chars, title="Latin OCR Character Set")
 ```
 
-> **Görsel alt metni:** ![OCR character set diagram](ocr_character_set.png){alt="OCR character set overview"}
+> **Görsel alt metni:** 
 
 Diagram temel çözüm için gerekli değildir, ancak **use OCR engine** meta verilerini düz yazdırmanın ötesinde nasıl kullanabileceğinizi gösterir.
 
@@ -228,6 +228,6 @@ def plot_character_grid(chars, title="OCR Character Set"):
 
 Bu öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose OCR Öğreticisi – Optik Karakter Tanıma](/ocr/english/)
-- [OCR Son İşleme – Karakter Seçeneklerini Al](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [OCR Görüntü Tanıma'da Eşik Değerini Nasıl Ayarlarsınız](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Aspose OCR Öğreticisi – Optik Karakter Tanıma](/ocr/tr/)
+- [OCR Son İşleme – Karakter Seçeneklerini Al](/ocr/tr/net/text-recognition/get-choices-for-recognized-characters/)
+- [OCR Görüntü Tanıma'da Eşik Değerini Nasıl Ayarlarsınız](/ocr/tr/net/ocr-settings/set-threshold-value/)

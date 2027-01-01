@@ -177,4 +177,4 @@ Siap untuk tantangan berikutnya? Cobalah mengalirkan output OCR ke basis data ya
 
 ---
 
-![how to use aspose OCR example](/images/aspose-ocr-handwriting.png "how to use aspose OCR to read handwritten notes")
+

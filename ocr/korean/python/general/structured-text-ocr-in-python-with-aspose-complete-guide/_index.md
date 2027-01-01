@@ -213,7 +213,7 @@ for ent in doc.ents:
 
 대량으로 **how to OCR image** 파일을 처리하고 싶다면 디렉터리를 순회하면서 각 JSON 결과를 마스터 파일에 추가하는 방식을 고려해 보세요. 같은 패턴을 PDF에도 적용할 수 있습니다—먼저 각 페이지를 이미지로 변환하면 됩니다.
 
-![구조화된 OCR 파이프라인 다이어그램 – 이미지 로드 OCR, 전처리, OCR 엔진, AI 후처리 및 출력 표시](/images/structured_ocr_pipeline.png "구조화된 텍스트 OCR 파이프라인")
+
 
 *이미지 대체 텍스트: 구조화된 텍스트 OCR 파이프라인 일러스트레이션*  
 
@@ -229,5 +229,5 @@ for ent in doc.ents:
 
 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제의 튜토리얼을 아래에서 확인할 수 있습니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 탐색하도록 돕습니다.
 
-- [이미지 인식에서 JSON 결과를 위한 Aspose OCR 사용 방법](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [이미지 인식에서 JSON 결과를 위한 Aspose OCR 사용 방법](/ocr/ko/net/text-recognition/get-result-as-json/)
+- [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/ko/java/ocr-operations/perform-ocr-language-selection/)

@@ -95,7 +95,7 @@ ocrEngine.Filters.Add(new ContrastBoostFilter { Level = 1.5 });
 如果嵌入图像，请确保 alt 文本包含主要关键词：
 
 ```markdown
-![c# ocr tutorial preprocessing example](/images/ocr-preprocess.png)
+
 ```
 
 ## 第四步：从图像中识别文本 – 真正的考验

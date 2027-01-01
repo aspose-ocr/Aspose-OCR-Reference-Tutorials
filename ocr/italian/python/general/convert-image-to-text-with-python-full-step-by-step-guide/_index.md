@@ -81,7 +81,7 @@ print(ocr_result.text[:200])  # Show first 200 characters for sanity check
 
 La proprietà `ocr_result.text` contiene la stringa grezza estratta dall'immagine. A questo punto probabilmente noterai punteggiatura estranea, strane interruzioni di riga o anche qualche parola errata—esattamente il problema che volevamo risolvere.
 
-![convert image to text workflow](image.png){alt="diagramma del flusso di conversione da immagine a testo"}
+
 
 ## Passo 2: Configura il correttore ortografico AI (Clean OCR Text Python)
 

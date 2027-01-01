@@ -181,7 +181,7 @@ Potongan JSON mungkin terlihat seperti ini:
 
 Di bawah ini adalah snapshot sebelum‑dan‑sesudah dari pipeline pra‑pemrosesan. Perhatikan bagaimana kontras meningkat dan noise menghilang.
 
-![Pra‑pemrosesan gambar untuk OCR – asli vs dibersihkan](/images/ocr_preprocess_example.png){: .align-center alt="contoh pra‑pemrosesan gambar untuk OCR"}
+
 
 *Jika Anda penasaran:* Ganti `ocrutil.preprocess` dengan rutin OpenCV Anda sendiri dan Anda tetap mengikuti filosofi **preprocess image for OCR** yang sama—threshold, filter, lalu beri ke mesin.
 
@@ -213,6 +213,6 @@ Selamat coding, semoga hasil OCR Anda selalu tajam!
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah‑per‑Langkah](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/english/net/ocr-optimization/)
-- [Cara Menetapkan Nilai Ambang pada Pengakuan Gambar OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah‑per‑Langkah](/ocr/id/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/id/net/ocr-optimization/)
+- [Cara Menetapkan Nilai Ambang pada Pengakuan Gambar OCR](/ocr/id/net/ocr-settings/set-threshold-value/)

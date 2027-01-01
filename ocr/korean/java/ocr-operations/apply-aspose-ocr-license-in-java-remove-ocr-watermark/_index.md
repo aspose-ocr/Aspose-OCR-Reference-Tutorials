@@ -229,7 +229,7 @@ public class LicenseIntegrationTest {
 
 시각적으로 흐름을 보고 싶다면 아래와 같은 간단한 다이어그램을 참고하세요:
 
-![Java에서 Aspose OCR 라이선스 적용](apply-aspose-ocr-license.png "Java에서 Aspose OCR 라이선스 적용")
+
 
 *Alt text: Java에서 Aspose OCR 라이선스 적용 – 라이선스 로드 후 워터마크 없이 OCR 처리 흐름을 보여주는 다이어그램.*
 
@@ -249,6 +249,6 @@ Java 환경에서 **Aspose OCR 라이선스를 적용**하고 모든 처리 이�
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 단계별 코드 예제와 상세 설명을 제공해 추가 API 기능을 마스터하고 다양한 구현 방식을 탐구할 수 있도록 돕습니다.
 
-- [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
-- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Calculate Skew Angle with Aspose OCR Java – Full Guide](/ocr/english/java/)
+- [How to Set License and Verify Aspose.OCR License in Java](/ocr/ko/java/ocr-basics/set-license/)
+- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/ko/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Calculate Skew Angle with Aspose OCR Java – Full Guide](/ocr/ko/java/)

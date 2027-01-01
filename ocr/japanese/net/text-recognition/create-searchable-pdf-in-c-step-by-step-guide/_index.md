@@ -41,7 +41,7 @@ url: /ja/net/text-recognition/create-searchable-pdf-in-c-step-by-step-guide/
 
 特別なハードウェアも外部サービスも、秘密の設定ファイルも不要です。NuGet 参照を数個追加すればすぐに始められます。
 
-![検索可能な PDF の例](/images/create-searchable-pdf.png "Aspose OCR を使用してスキャンした TIFF から検索可能な PDF を作成")
+
 
 ---
 

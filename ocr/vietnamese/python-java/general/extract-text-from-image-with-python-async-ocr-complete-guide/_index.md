@@ -42,7 +42,7 @@ Thực tế là—hầu hết các nhà phát triển thường dùng thư việ
 
 ---
 
-![luồng công việc trích xuất văn bản từ hình ảnh](workflow.png){: .align-center alt="luồng công việc trích xuất văn bản từ hình ảnh"}
+
 
 ## Trích xuất văn bản từ hình ảnh – Tổng quan Async OCR
 

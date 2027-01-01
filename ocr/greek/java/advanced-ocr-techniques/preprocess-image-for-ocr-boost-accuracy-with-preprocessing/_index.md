@@ -168,7 +168,7 @@ This is a sample text line for OCR testing.
 
 Παρακάτω υπάρχει ένα σχήμα του πώς η εικόνα ρέει μέσα από κάθε φίλτρο. Μπορεί να βοηθήσει στην εξήγηση της διαδικασίας σε συναδέλφους ή στην ενσωμάτωση σε τεκμηρίωση.
 
-![Διάγραμμα προεπεξεργασίας εικόνας για OCR](pipeline.png "Διάγραμμα που δείχνει τα στάδια AutoDeskew → DenoiseMedian → ContrastStretch για προεπεξεργασία εικόνας για OCR")
+
 
 *Alt text:* *Διάγραμμα προεπεξεργασίας εικόνας για OCR που απεικονίζει τα τρία φίλτρα που εφαρμόζονται πριν από την αναγνώριση.*
 
@@ -228,6 +228,6 @@ public class PreprocessDemo {
 
 ## Τι Θα Μάθετε Στη Σειρά;
 
-- [Πώς να κάνετε OCR κειμένου εικόνας με γλώσσα χρησιμοποιώντας Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Εξαγωγή Κειμένου από Εικόνα Java με Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Πώς να υπολογίσετε τη γωνία κλίσης java χρησιμοποιώντας Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
+- [Πώς να κάνετε OCR κειμένου εικόνας με γλώσσα χρησιμοποιώντας Aspose.OCR](/ocr/el/java/ocr-operations/perform-ocr-language-selection/)
+- [Εξαγωγή Κειμένου από Εικόνα Java με Aspose.OCR Detect Areas Mode](/ocr/el/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Πώς να υπολογίσετε τη γωνία κλίσης java χρησιμοποιώντας Aspose.OCR](/ocr/el/java/ocr-basics/calculate-skew-angle/)

@@ -204,6 +204,6 @@ Pokud narazíte na problém, zanechte komentář níže – šťastné OCRov
 
 ## Co byste se měli naučit dál?
 
-- [Jak extrahovat text z obrázku přípravou obdélníků v OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Extrahování textu z obrázku v Javě s Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Extrahování textu z obrázku – OCR optimalizace s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
+- [Jak extrahovat text z obrázku přípravou obdélníků v OCR](/ocr/cs/net/ocr-optimization/prepare-rectangles/)
+- [Extrahování textu z obrázku v Javě s Aspose.OCR Detect Areas Mode](/ocr/cs/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Extrahování textu z obrázku – OCR optimalizace s Aspose.OCR pro .NET](/ocr/cs/net/ocr-optimization/)

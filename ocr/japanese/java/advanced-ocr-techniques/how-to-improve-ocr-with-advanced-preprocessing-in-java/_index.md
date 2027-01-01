@@ -194,6 +194,6 @@ Java で **how to improve OCR** の完全な解答として、deskew、denoise�
 
 OCR のテクニックについてさらに質問がある、またはこれを大規模なアプリケーションに統合する際に助けが必要な場合は、下にコメントを残してください。ハッピーコーディング！
 
-![How to improve OCR preprocessing](/images/ocr-preprocess-example.png "how to improve ocr")
+
 
 ---

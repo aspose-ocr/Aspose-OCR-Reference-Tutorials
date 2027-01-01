@@ -153,7 +153,7 @@ curl -X POST http://localhost:5000/ocr/upload \
 
 아래는 성공적인 OCR 요청 후 받게 될 JSON 응답을 보여주는 자리 표시자 스크린샷입니다.
 
-![OCR 수행 결과 – 추출된 텍스트를 보여주는 JSON 응답 스크린샷](/images/ocr-result.png)
+
 
 *Alt text:* **이미지에서 추출된 텍스트를 보여주는 OCR 수행 결과 스크린샷**
 
@@ -230,6 +230,6 @@ public async Task<IActionResult> BatchUpload([FromForm] List<IFormFile> files)
 
 ## 관련 튜토리얼
 
-- [이미지 OCR 방법 – OCR 이미지 인식에서 이미지에 OCR 수행](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [스트림에서 이미지 인식을 위해 Aspose 사용 방법 – OCR 이미지 인식](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [OCR 이미지 인식에서 임계값 설정 방법](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [이미지 OCR 방법 – OCR 이미지 인식에서 이미지에 OCR 수행](/ocr/ko/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [스트림에서 이미지 인식을 위해 Aspose 사용 방법 – OCR 이미지 인식](/ocr/ko/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [OCR 이미지 인식에서 임계값 설정 방법](/ocr/ko/net/ocr-settings/set-threshold-value/)

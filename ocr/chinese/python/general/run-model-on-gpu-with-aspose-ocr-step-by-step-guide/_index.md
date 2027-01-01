@@ -127,7 +127,7 @@ print(result.text)
 
 ## 可视化概览
 
-![在 GPU 上运行模型示意图](run-model-on-gpu.png "展示模型下载、GPU 层分配和推理流程的图示")
+
 
 *Alt text:* *在 GPU 上运行模型示意图，展示模型下载、GPU 层分配和推理流程。*
 

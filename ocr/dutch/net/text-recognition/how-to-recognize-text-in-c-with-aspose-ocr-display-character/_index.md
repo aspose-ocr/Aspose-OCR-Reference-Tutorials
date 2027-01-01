@@ -151,7 +151,7 @@ Evaluation limit remaining: 9873
 
 Je cijfers zullen verschillen op basis van de inhoud van de afbeelding en je huidige quota, maar de structuur blijft hetzelfde.
 
-![voorbeeld van tekstherkenning](ocr-screenshot.png "voorbeeld van tekstherkenning")
+
 
 ## Veelgestelde vragen & randgevallen
 

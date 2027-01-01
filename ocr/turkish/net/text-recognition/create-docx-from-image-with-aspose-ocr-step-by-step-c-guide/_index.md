@@ -204,7 +204,7 @@ Bu adımlar, ele aldığımız aynı temel kavramlar üzerine inşa edildiği i�
 
 Aşağıda veri akışının basit bir diyagramı yer alıyor. Erişilebilirlik ve SEO için alt metin kasıtlı olarak ana anahtar kelimeyi içeriyor.
 
-![Diagram showing image input → Aspose OCR engine → DOCX output (create docx from image)](ocr-flow.png "OCR flow – create docx from image")
+
 
 ---
 

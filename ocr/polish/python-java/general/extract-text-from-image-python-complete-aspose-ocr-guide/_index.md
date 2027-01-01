@@ -209,6 +209,6 @@ Od tego momentu możesz zgłębiać tematy zaawansowane, takie jak **image to te
 
 Masz inny przypadek użycia lub napotkałeś problem? Dodaj komentarz, podziel się doświadczeniami i kontynuujmy dyskusję. Szczęśliwego kodowania!  
 
-![Przykład wyodrębniania tekstu z obrazu w python](/images/extract-text-from-image-python.png "Zrzut ekranu pokazujący wynik OCR – extract text from image python")
+
 
 ---

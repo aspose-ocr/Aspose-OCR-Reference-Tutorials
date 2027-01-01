@@ -198,6 +198,6 @@ Nyugodtan kísérletezz további nyelvekkel, nagyobb kötegekkel vagy utófeldol
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Képszöveg kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [szöveg felismerése képről több nyelven az Aspose OCR segítségével](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [ocr előfeldolgozási csővezeték – Hogyan ismerjünk fel szöveget képről C#‑ban](/ocr/english/net/ocr-optimization/ocr-preprocessing-pipeline-how-to-recognize-text-from-image/)
+- [Képszöveg kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [szöveg felismerése képről több nyelven az Aspose OCR segítségével](/ocr/hu/net/ocr-settings/working-with-different-languages/)
+- [ocr előfeldolgozási csővezeték – Hogyan ismerjünk fel szöveget képről C#‑ban](/ocr/hu/net/ocr-optimization/ocr-preprocessing-pipeline-how-to-recognize-text-from-image/)

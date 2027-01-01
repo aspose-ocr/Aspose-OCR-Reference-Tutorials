@@ -259,6 +259,6 @@ Ahora dispones de una receta sólida y lista para producción para **extraer tex
 
 Los tutoriales siguientes cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques alternativos en tus propios proyectos.
 
-- [Cómo hacer OCR de texto de imagen con idioma usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Convertir imagen a texto en Java usando Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [Extraer texto de imagen Java con Aspose.OCR modo de detección de áreas](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Cómo hacer OCR de texto de imagen con idioma usando Aspose.OCR](/ocr/es/java/ocr-operations/perform-ocr-language-selection/)
+- [Convertir imagen a texto en Java usando Aspose.OCR BufferedImage](/ocr/es/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Extraer texto de imagen Java con Aspose.OCR modo de detección de áreas](/ocr/es/java/ocr-operations/perform-ocr-detect-areas-mode/)

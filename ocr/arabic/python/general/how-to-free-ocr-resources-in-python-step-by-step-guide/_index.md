@@ -252,4 +252,4 @@ if __name__ == "__main__":
 
 هل لديك أسئلة أو نصيحة ذكية؟ اترك تعليقًا، شارك تجربتك، ولنستمر في تنشيط مجتمع OCR. برمجة سعيدة! 
 
-![Diagram showing how to free ocr resources after processing](image.png)
+

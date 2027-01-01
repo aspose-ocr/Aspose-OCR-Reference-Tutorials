@@ -290,6 +290,6 @@ Als je tegen problemen aanloopt — bijvoorbeeld dat de afbeelding niet laadt of
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Tekst extraheren uit afbeelding – OCR‑optimalisatie met Aspose.OCR voor .NET](/ocr/english/net/ocr-optimization/)
-- [OCR‑nauwkeurigheid verbeteren met spell‑checking in afbeeldingen](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
-- [OCR‑nauwkeurigheid verbeteren – Detect Areas‑modus in OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
+- [Tekst extraheren uit afbeelding – OCR‑optimalisatie met Aspose.OCR voor .NET](/ocr/nl/net/ocr-optimization/)
+- [OCR‑nauwkeurigheid verbeteren met spell‑checking in afbeeldingen](/ocr/nl/net/ocr-optimization/result-correction-with-spell-checking/)
+- [OCR‑nauwkeurigheid verbeteren – Detect Areas‑modus in OCR](/ocr/nl/net/text-recognition/ocr-detect-areas-mode/)

@@ -49,7 +49,7 @@ Mielőtt belevágnánk, győződj meg róla, hogy a következőkkel rendelkezel:
 
 Ennyi – nincs olyan NuGet csomag, amely futásidőben az internetet érné el.
 
-![Diagram showing offline OCR flow – how to create OCR engine without network calls](offline-ocr-diagram.png)
+
 
 *Kép alt szövege: diagram az offline OCR folyamatról – hogyan hozzunk létre OCR motort hálózati hívások nélkül*
 

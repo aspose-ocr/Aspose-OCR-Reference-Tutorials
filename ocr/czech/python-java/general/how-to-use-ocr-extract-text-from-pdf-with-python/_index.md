@@ -217,6 +217,6 @@ Co dál? Zkuste předat extrahovaný text do pipeline pro zpracování přirozen
 
 Šťastné programování a ať jsou vaše PDF vždy prohledávatelná! 
 
-![příklad jak použít OCR](/images/ocr_workflow.png "jak použít OCR")
+
 
 ---

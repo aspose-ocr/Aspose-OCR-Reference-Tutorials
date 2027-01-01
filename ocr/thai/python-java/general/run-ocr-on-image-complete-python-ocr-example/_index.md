@@ -38,7 +38,7 @@ url: /th/python-java/general/run-ocr-on-image-complete-python-ocr-example/
 
 เท่านี้แหละ ไม่มี dependency ที่หนักหน่วง, ไม่มีบริการภายนอก, เพียงแค่ Python ธรรมดา
 
-![run OCR on image example showing a scanned invoice](/images/run-ocr-on-image.png)
+
 
 *Alt text: ตัวอย่างการรัน OCR บนรูปภาพ – ใบแจ้งหนี้ที่สแกนกำลังประมวลผล*
 

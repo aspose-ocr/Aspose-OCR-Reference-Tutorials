@@ -32,7 +32,7 @@ Trong hướng dẫn này, chúng tôi sẽ đi qua một ví dụ C# đầy đ�
 
 > **Mẹo chuyên nghiệp:** Nếu bạn chưa từng sử dụng Aspose OCR, hãy cài đặt gói NuGet `Aspose.OCR` trước. Đây là một thao tác một cú nhấp trong Visual Studio, và nó sẽ tải về tất cả các binary gốc mà bạn cần cho việc nhận dạng dựa trên CPU.
 
-![cách nhận dạng OCR tiếng Ả Rập ví dụ](/images/arabic-ocr-sample.png "cách nhận dạng OCR tiếng Ả Rập – mẫu biển hiệu tiếng Ả Rập")
+
 
 *Văn bản thay thế hình ảnh:* **cách nhận dạng OCR tiếng Ả Rập – mẫu biển hiệu tiếng Ả Rập**  
 

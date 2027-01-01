@@ -261,6 +261,6 @@ Kérdésed van edge case‑ekkel, licenceléssel vagy teljesítményhangolással
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy további API‑funkciókat saját projektjeidben is elsajátíthasd és alternatív megvalósítási megközelítéseket felfedezhess.
 
-- [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Hogyan nyerjünk ki szöveget képből az Aspose.OCR for .NET segítségével](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Hogyan nyerjünk ki szöveget képből téglalapok előkészítésével az OCR‑ben](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Hogyan nyerjünk ki szöveget képből az Aspose.OCR for .NET segítségével](/ocr/hu/net/text-recognition/get-recognition-result/)
+- [Hogyan nyerjünk ki szöveget képből téglalapok előkészítésével az OCR‑ben](/ocr/hu/net/ocr-optimization/prepare-rectangles/)

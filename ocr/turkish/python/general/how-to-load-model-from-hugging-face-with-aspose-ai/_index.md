@@ -213,7 +213,7 @@ Bu ayarlamalar, hız ve bellek tüketimi arasındaki dengeyi ince ayar yapmanız
 
 ## Görsel Genel Bakış
 
-![How to load model from hugging face diagram](image.png)
+
 
 *Alt metin:* Aspose AI kullanarak **Hugging Face'den modeli nasıl yükleyeceğinizi** ve GPU katmanlarının nerede uygulandığını gösteren diyagram.
 
@@ -248,6 +248,6 @@ Deneyin,
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Aspose OCR ile Görüntüden Metin Çıkarma – Adım‑Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Aspose OCR Lisansını Ayarlama ve Java'da Doğrulama](/ocr/english/java/ocr-basics/set-license/)
-- [Aspose.OCR Kullanarak Dil Seçimiyle Görüntü Metni OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR ile Görüntüden Metin Çıkarma – Adım‑Adım Kılavuz](/ocr/tr/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Aspose OCR Lisansını Ayarlama ve Java'da Doğrulama](/ocr/tr/java/ocr-basics/set-license/)
+- [Aspose.OCR Kullanarak Dil Seçimiyle Görüntü Metni OCR](/ocr/tr/java/ocr-operations/perform-ocr-language-selection/)

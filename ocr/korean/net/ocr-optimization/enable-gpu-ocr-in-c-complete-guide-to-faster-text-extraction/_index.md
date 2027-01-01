@@ -297,7 +297,7 @@ A: 여러 `OcrEngine` 인스턴스를 생성해 각각 다른 `GpuDeviceId`(GPU�
 
 ---
 
-![enable GPU OCR workflow diagram](workflow.png "Diagram illustrating the enable GPU OCR process from image loading to text output")
+
 
 ---
 
@@ -305,6 +305,6 @@ A: 여러 `OcrEngine` 인스턴스를 생성해 각각 다른 `GpuDeviceId`(GPU�
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하여 밀접하게 연관된 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하므로 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [이미지에서 텍스트 추출 – Aspose.OCR for .NET OCR 최적화](/ocr/english/net/ocr-optimization/)
-- [Aspose.OCR을 사용한 언어 선택으로 이미지 텍스트 추출 C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose.OCR .NET을 사용한 이미지에서 텍스트 추출](/ocr/english/net/image-and-drawing-recognition/)
+- [이미지에서 텍스트 추출 – Aspose.OCR for .NET OCR 최적화](/ocr/ko/net/ocr-optimization/)
+- [Aspose.OCR을 사용한 언어 선택으로 이미지 텍스트 추출 C#](/ocr/ko/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose.OCR .NET을 사용한 이미지에서 텍스트 추출](/ocr/ko/net/image-and-drawing-recognition/)

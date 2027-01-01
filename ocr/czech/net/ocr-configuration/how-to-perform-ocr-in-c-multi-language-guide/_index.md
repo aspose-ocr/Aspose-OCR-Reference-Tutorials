@@ -228,4 +228,4 @@ Vyzkoušejte kód, nahraďte ukázkové obrázky vlastními a experimentujte s d
 
 Šťastné kódování a ať jsou vaše textové extrakce bez chyb! 
 
-![příklad provádění OCR](/images/ocr-demo.png "příklad provádění OCR")
+

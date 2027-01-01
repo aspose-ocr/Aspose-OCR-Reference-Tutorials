@@ -113,7 +113,7 @@ OCR completed. Extracted text:
 
 Dat is het **receipt image to text**‑resultaat waar je naar op zoek was.
 
-![receipt image to text example](receipt-ocr-example.png "Example of a receipt image being converted to text")
+
 
 *Afbeeldings‑alt‑tekst: receipt image to text‑conversie die Cyrillische tekens toont die door Aspose OCR zijn geëxtraheerd.*
 

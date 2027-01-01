@@ -39,7 +39,7 @@ Ebben az útmutatóban egy azonnal futtatható konzolos alkalmazáson keresztül
 
 Ennyi. Ha már megvannak ezek, készen állsz a munkára.
 
-![extract text from png example](image.png "extract text from png demo screenshot")
+
 
 *Image alt text: “extract text from png using C# batch OCR”*
 

@@ -222,10 +222,10 @@ Nästa steg? Prova att kedja detta skript med en fil‑övervakare så att varje
 
 Har du fler frågor om **how to run OCR** i andra språk eller ramverk? Lämna en kommentar nedan, och lycka till med kodandet! 
 
-![Diagram som visar flödet från skannad bild → OCR‑motor → sökbar PDF (create searchable pdf)](searchable-pdf-flow.png "Diagram för skapa sökbar pdf flöde")
+
 
 ## Vad bör du lära dig härnäst?
 
-- [Hur man OCR‑ar PDF i .NET med Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Konvertera bilder till PDF C# – Spara flersidigt OCR‑resultat](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [Hur man OCR‑ar bildtext med språk med Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Hur man OCR‑ar PDF i .NET med Aspose.OCR](/ocr/sv/net/text-recognition/recognize-pdf/)
+- [Konvertera bilder till PDF C# – Spara flersidigt OCR‑resultat](/ocr/sv/net/ocr-optimization/save-multipage-result-as-document/)
+- [Hur man OCR‑ar bildtext med språk med Aspose.OCR](/ocr/sv/java/ocr-operations/perform-ocr-language-selection/)

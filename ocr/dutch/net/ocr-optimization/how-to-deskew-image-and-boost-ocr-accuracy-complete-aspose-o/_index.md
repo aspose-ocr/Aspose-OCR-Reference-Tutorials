@@ -288,10 +288,10 @@ Probeer het, experimenteer met extra filters, en zie hoe je OCR‑resultaten spr
 
 ---
 
-![Deskewed image example](deskewed_example.png){alt="hoe afbeelding te kantelen met Aspose OCR"}
+
 
 ## Gerelateerde tutorials
 
-- [Afbeelding voor OCR voorbewerken met Aspose.OCR‑filters voor .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Hoe drempelwaarde instellen in OCR‑afbeeldingsherkenning](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [Hoe OCR‑afbeelding – OCR uitvoeren op afbeelding in OCR‑afbeeldingsherkenning](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Afbeelding voor OCR voorbewerken met Aspose.OCR‑filters voor .NET](/ocr/nl/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Hoe drempelwaarde instellen in OCR‑afbeeldingsherkenning](/ocr/nl/net/ocr-settings/set-threshold-value/)
+- [Hoe OCR‑afbeelding – OCR uitvoeren op afbeelding in OCR‑afbeeldingsherkenning](/ocr/nl/net/image-and-drawing-recognition/perform-ocr-on-image/)

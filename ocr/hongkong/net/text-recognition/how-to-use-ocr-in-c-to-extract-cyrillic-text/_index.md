@@ -167,6 +167,6 @@ class Program
 
 以下教學涵蓋與本指南密切相關的主題，並以此為基礎延伸。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [如何使用 AspOCR：為 .NET 預處理影像 OCR 濾鏡](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [如何在 C# 中提取 OCR 文字 – 完整步驟指南](/ocr/english/net/text-recognition/how-to-extract-ocr-text-in-c-complete-step-by-step-guide/)
-- [如何在影像辨識中使用 Aspose OCR 取得 JSON 結果](/ocr/english/net/text-recognition/get-result-as-json/)
+- [如何使用 AspOCR：為 .NET 預處理影像 OCR 濾鏡](/ocr/zh-hant/net/ocr-optimization/preprocessing-filters-for-image/)
+- [如何在 C# 中提取 OCR 文字 – 完整步驟指南](/ocr/zh-hant/net/text-recognition/how-to-extract-ocr-text-in-c-complete-step-by-step-guide/)
+- [如何在影像辨識中使用 Aspose OCR 取得 JSON 結果](/ocr/zh-hant/net/text-recognition/get-result-as-json/)

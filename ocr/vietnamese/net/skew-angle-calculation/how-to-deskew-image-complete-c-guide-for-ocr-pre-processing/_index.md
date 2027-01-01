@@ -125,7 +125,7 @@ Cuối cùng, in văn bản đã trích xuất ra console—hoặc ghi vào file
 
 Chương trình hoàn chỉnh giờ đã có thể chạy. Biên dịch và chạy, bạn sẽ thấy văn bản sạch, dễ đọc ngay cả khi ảnh nguồn ban đầu bị nghiêng và nhiễu.
 
-![ví dụ cách xử lý độ méo ảnh](/images/deskew-demo.png "Demo cách xử lý độ méo ảnh bằng Aspose OCR")
+
 
 *Ảnh chụp màn hình trên hiển thị trước‑và‑sau của ảnh đã được xử lý độ méo, minh họa tác động của pipeline tiền xử lý.*
 

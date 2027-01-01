@@ -45,7 +45,7 @@ In diesem Leitfaden gehen wir ein reales Szenario durch: das Lesen einer Tabelle
 
 Wenn Sie das haben, lassen Sie uns eintauchen – ohne Schnickschnack, nur umsetzbarer Code.
 
-![python ocr tutorial example of table region](table_region_example.png){alt="python ocr tutorial Beispiel, das den Tabellenbereich zeigt"}
+
 
 ## Schritt 1: Aspose OCR installieren und importieren
 

@@ -33,7 +33,7 @@ url: /th/net/text-recognition/how-to-perform-ocr-in-c-complete-aspose-guide/
 > * Aspose.OCR NuGet package (`Install-Package Aspose.OCR`)  
 > * ตัวอย่างรูปภาพ – เช่น รูปใบเสร็จที่ชื่อ `photo_receipt.jpg`  
 
-![ตัวอย่างการทำ OCR](image.png){alt="วิธีทำ OCR"}
+
 
 ## วิธีทำ OCR ด้วย Aspose.OCR ใน C#
 

@@ -70,7 +70,7 @@ W tym samouczku przejdziemy przez cały proces: wczytanie obrazu paragonu, uruch
 
 Jeśli masz to wszystko, zanurzmy się — bez zbędnych wstępów, tylko działające rozwiązanie, które możesz skopiować i wkleić.
 
-![how to perform OCR example diagram](ocr_flow.png)
+
 
 ## Jak wykonać OCR na paragonach – Przegląd
 
@@ -239,5 +239,5 @@ Miłego kodowania i niech Twoje paragony zawsze będą czytelne!
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/pl/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/pl/net/ocr-optimization/preprocessing-filters-for-image/)

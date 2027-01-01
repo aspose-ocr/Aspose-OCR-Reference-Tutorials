@@ -43,7 +43,7 @@ url: /ru/net/text-recognition/recognize-chinese-text-in-c-complete-ocr-guide/
 
 ---
 
-![пример распознавания китайского текста](/images/ocr-chinese.png "Пример распознавания китайского текста из JPG")
+
 
 *Image alt text: “распознавание китайского текста из JPEG с помощью Aspose.OCR”*
 

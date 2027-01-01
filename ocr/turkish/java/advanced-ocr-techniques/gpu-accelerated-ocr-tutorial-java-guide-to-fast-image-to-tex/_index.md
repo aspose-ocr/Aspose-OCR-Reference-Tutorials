@@ -70,7 +70,7 @@ In this guide we’ll cut straight to the chase: you’ll learn how to **recogni
 
 **Prerequisites** – güncel bir JDK (8+), bağımlılık yönetimi için Maven veya Gradle ve uygun sürücüler yüklü bir GPU‑destekli makine. Başka bir kütüphane gerekmez; Aspose.OCR ihtiyacınız olan her şeyi paketler.
 
-![gpu accelerated ocr tutorial iş akışı diyagramı](image.png "gpu accelerated ocr tutorial iş akışı diyagramı")
+
 
 ---
 
@@ -244,6 +244,6 @@ Bir sorunla karşılaşırsanız, aşağıya yorum bırakın veya daha derin yap
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose OCR ile metin görüntüsü tanıma – Tam Java OCR Öğreticisi](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Java'da Aspose.OCR BufferedImage kullanarak Görüntüyü Metne Dönüştür](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [Aspose.OCR ile Dil Kullanarak Görüntü Metnini OCR Yapma](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR ile metin görüntüsü tanıma – Tam Java OCR Öğreticisi](/ocr/tr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Java'da Aspose.OCR BufferedImage kullanarak Görüntüyü Metne Dönüştür](/ocr/tr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Aspose.OCR ile Dil Kullanarak Görüntü Metnini OCR Yapma](/ocr/tr/java/ocr-operations/perform-ocr-language-selection/)

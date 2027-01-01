@@ -192,4 +192,4 @@ OCR 准确率在低于 150 dpi 时会急剧下降。可使用图像增强库�
 
 如果遇到问题或有巧妙的优化想分享，欢迎在下方留言。祝编码愉快！  
 
-![how to ocr arabic example](arabic-ocr-example.png){alt="如何 OCR 阿拉伯语示例"}
+

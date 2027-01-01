@@ -239,4 +239,4 @@ Itulah resep lengkap untuk mengubah gambar apa pun—termasuk DJVU—menjadi tek
 
 Silakan bereksperimen dengan format gambar lain, sesuaikan pengaturan pra‑pemrosesan, atau rangkaikan kode ini dengan pustaka Aspose lainnya. Jika Anda menemui kendala, tinggalkan komentar di bawah—selamat coding!  
 
-![contoh ekstrak teks dari gambar](/images/ocr-example.png)
+

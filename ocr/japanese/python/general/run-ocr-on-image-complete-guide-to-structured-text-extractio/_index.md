@@ -148,7 +148,7 @@ img.save("annotated_output.png")
 img.show()
 ```
 
-![画像で OCR を実行した例（バウンディングボックス表示）](/images/ocr-bounding-boxes.png "画像で OCR を実行 – バウンディングボックスのオーバーレイ")
+
 
 ---
 

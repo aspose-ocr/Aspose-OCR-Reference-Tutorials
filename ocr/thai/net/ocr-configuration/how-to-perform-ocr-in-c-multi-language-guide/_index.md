@@ -228,4 +228,4 @@ Hindi: नमस्ते दुनिया! यह एक परीक्ष�
 
 ขอให้เขียนโค้ดอย่างสนุกและการสกัดข้อความของคุณปราศจากข้อผิดพลาด!
 
-![how to perform OCR example](/images/ocr-demo.png "how to perform OCR example")
+

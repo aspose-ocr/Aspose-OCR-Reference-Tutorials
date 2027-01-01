@@ -243,4 +243,4 @@ Ready for the next step? Try swapping in a different language, experiment with c
 
 Got questions, or spotted a quirky edge case? Drop a comment below; I’m happy to help you fine‑tune the workflow. Happy coding, and may your OCR always be crystal‑clear! 
 
-![Diagram showing the OCR preprocessing pipeline – extract text from image after noise reduction, adaptive threshold, and deskew](extract-text-from-image-ocr-pipeline.png)
+

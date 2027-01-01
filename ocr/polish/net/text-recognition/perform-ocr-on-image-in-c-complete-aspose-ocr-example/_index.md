@@ -50,7 +50,7 @@ Kiedykolwiek potrzebowałeś **perform OCR on image** plików z aplikacji konsol
 
 W tym tutorialu przeprowadzimy Cię przez kompletny **aspose ocr example**, który ładuje obraz, wyodrębnia znaki, formatuje wynik jako ładnie sformatowany JSON i w końcu **save json file c#** na dysk. Po zakończeniu będziesz mieć samodzielny program, który możesz wstawić do dowolnego projektu .NET.
 
-![Perform OCR on image example](perform-ocr-on-image.png "Screenshot showing OCR result – perform ocr on image")
+
 
 ## Co osiągniesz
 
@@ -269,6 +269,6 @@ Wypróbuj go, dostosuj ustawienia języka i obserwuj poprawę dokładności OCR.
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak używać Aspose OCR do wyniku JSON w rozpoznawaniu obrazu](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Wyodrębnij tekst z obrazu C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Jak wykonać wyodrębnianie tekstu z obrazu ze strumienia przy użyciu Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Jak używać Aspose OCR do wyniku JSON w rozpoznawaniu obrazu](/ocr/pl/net/text-recognition/get-result-as-json/)
+- [Wyodrębnij tekst z obrazu C# z wyborem języka przy użyciu Aspose.OCR](/ocr/pl/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Jak wykonać wyodrębnianie tekstu z obrazu ze strumienia przy użyciu Aspose OCR](/ocr/pl/net/image-and-drawing-recognition/recognize-image-from-stream/)

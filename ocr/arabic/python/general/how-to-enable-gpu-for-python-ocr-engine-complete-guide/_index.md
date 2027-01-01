@@ -207,7 +207,7 @@ engine.load_image(downscaled_path)
 
 ## ملخص بصري
 
-![لقطة شاشة لكيفية تمكين GPU OCR](how_to_enable_gpu_ocr.png "كيفية تمكين GPU لمحرك OCR في بايثون")
+
 
 *يوضح المخطط التدفق من تحميل الصورة → OCR مفعّل بالـ GPU → ناتج النص.*
 
@@ -236,6 +236,6 @@ engine.load_image(downscaled_path)
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [استخراج النص من صورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [استخراج نص الصور – أساسيات OCR مع Aspose.OCR للـ Java](/ocr/english/java/ocr-basics/)
-- [تحويل الصورة إلى نص – تنفيذ OCR على صورة من URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [استخراج النص من صورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/ar/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [استخراج نص الصور – أساسيات OCR مع Aspose.OCR للـ Java](/ocr/ar/java/ocr-basics/)
+- [تحويل الصورة إلى نص – تنفيذ OCR على صورة من URL](/ocr/ar/net/ocr-optimization/perform-ocr-on-image-from-url/)

@@ -173,4 +173,4 @@ Acabas de aprender cómo **reconocer texto de una imagen** en C# con Aspose OCR,
 
 ¿Tienes preguntas sobre casos límite o afinación de rendimiento? Deja un comentario abajo—¡feliz codificación! 
 
-![demostración de reconocimiento de texto de imagen](/images/ocr-demo.png "Diagrama que muestra cómo Aspose OCR reconoce texto de una imagen")
+

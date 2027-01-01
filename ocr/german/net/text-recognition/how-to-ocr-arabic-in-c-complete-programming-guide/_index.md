@@ -40,7 +40,7 @@ In diesem Tutorial gehen wir Schritt für Schritt durch das Extrahieren von arab
 
 Das war’s. Keine zusätzlichen OCR‑Engines, keine nativen DLLs, nur ein einziges NuGet‑Referenz.
 
-![Beispiel für arabische OCR](/images/ocr-arabic.png "Screenshot der arabischen OCR")
+
 
 ## Schritt 1 – Aspose.OCR NuGet‑Paket installieren
 

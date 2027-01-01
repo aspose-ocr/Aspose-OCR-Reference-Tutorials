@@ -200,6 +200,6 @@ Boldog kódolást, és élvezd az Aspose OCR teljes erejét vízjelek nélkül!
 
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat, és alternatív megvalósítási megközelítéseket fedezhess fel saját projektjeidben.
 
-- [Hogyan állíts be Aspose OCR licencet és ellenőrizd Java‑ban](/ocr/english/java/ocr-basics/set-license/)
-- [szöveg felismerése képen Aspose OCR‑rel – Teljes Java OCR bemutató](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Hogyan nyerj ki szöveget TIFF‑ből Aspose.OCR for Java‑val](/ocr/english/java/ocr-operations/recognize-tiff/)
+- [Hogyan állíts be Aspose OCR licencet és ellenőrizd Java‑ban](/ocr/hu/java/ocr-basics/set-license/)
+- [szöveg felismerése képen Aspose OCR‑rel – Teljes Java OCR bemutató](/ocr/hu/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Hogyan nyerj ki szöveget TIFF‑ből Aspose.OCR for Java‑val](/ocr/hu/java/ocr-operations/recognize-tiff/)

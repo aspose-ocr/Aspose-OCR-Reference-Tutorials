@@ -42,7 +42,7 @@ Ayrıca her adımın “nasıl” ve “neden” yönlerini de ele alacağız, b
 
 Bu rehberin sonunda **PNG üzerinde OCR** işlemini GPU hızıyla çalıştırabilecek ve OCR işlerinin bellek ayak izini güvenle kontrol edebileceksiniz.
 
-![GPU hızlandırmalı PNG üzerinde OCR çalıştırma diyagramı](run-ocr-on-png-diagram.png "run OCR on PNG örneği")
+
 
 ## Ön Koşullar
 

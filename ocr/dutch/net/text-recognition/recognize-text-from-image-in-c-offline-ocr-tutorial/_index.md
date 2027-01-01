@@ -112,7 +112,7 @@ This is an offline test.
 
 Als de output leeg is, controleer dan nogmaals `ResourcesPath` en zorg dat het taalmodule (bijv. `English`) aanwezig is.
 
-![tekst herkennen van afbeelding met Aspose OCR](/images/offline_ocr_demo.png "tekst herkennen van afbeelding")
+
 
 *De bovenstaande screenshot toont de console‑output na het extraheren van tekst uit png.*
 

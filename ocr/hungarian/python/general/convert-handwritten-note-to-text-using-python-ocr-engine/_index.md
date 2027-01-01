@@ -206,7 +206,7 @@ Ez a kódrészlet bemutatja, hogyan **szöveget nyerhetsz ki képből OCR segít
 
 Ha szereted látni az OCR kimenetet az eredeti képen átfedve, sok könyvtár biztosít egy `draw_boxes` segédfüggvényt. Lent egy helyőrző képcímke – cseréld le a `handwritten_ocr_result.png` fájlt a saját képernyőképedre.
 
-![Kézírásos OCR eredmény, amely a felismert szavak köré kereteket rajzol – kézírásos jegyzet konvertálása szöveggé](/images/handwritten_ocr_result.png)
+
 
 *Az alt szöveg tartalmazza a fő kulcsszót a SEO-hoz.*
 
@@ -251,6 +251,6 @@ Boldog kódolást, és legyenek a jegyzeteid azonnal kereshetők!
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Képből szöveg kinyerése Aspose OCR-rel – Lépésről‑Lépésre útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Kép konvertálása szöveggé – OCR végrehajtása URL‑ről származó képen](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Hogyan OCR‑eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Képből szöveg kinyerése Aspose OCR-rel – Lépésről‑Lépésre útmutató](/ocr/hu/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Kép konvertálása szöveggé – OCR végrehajtása URL‑ről származó képen](/ocr/hu/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Hogyan OCR‑eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)

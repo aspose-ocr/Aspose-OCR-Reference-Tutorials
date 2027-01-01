@@ -307,7 +307,7 @@ A: OCR स्टेप्स को `for (File file : folder.listFiles())` ल�
 
 ---
 
-![OCR इमेज उदाहरण](/images/ocr-handwritten-example.png "हस्तलिखित नोट्स की OCR इमेज")
+
 
 **अंतिम अपडेट:** 2026-09-28  
 **परीक्षित संस्करण:** Aspose OCR for Java 24.11  

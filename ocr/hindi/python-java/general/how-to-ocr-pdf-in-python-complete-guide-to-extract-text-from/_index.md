@@ -249,12 +249,12 @@ python ocr_pdf.py > extracted_text.txt
 
 एन्क्रिप्टेड PDFs को हैंडल करने या क्लाउड स्टोरेज के साथ इंटीग्रेट करने के बारे में प्रश्न हैं? नीचे कमेंट करें—हैप्पी कोडिंग!
 
-![OCR PDF वर्कफ़्लो दिखाने वाला आरेख – how to OCR PDF, load PDF from stream, recognize pages, and extract text](ocr-pdf-workflow.png "how to OCR PDF वर्कफ़्लो आरेख")
+
 
 ## What Should You Learn Next?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक रिसोर्स में पूर्ण कार्यशील कोड उदाहरण और स्टेप‑बाय‑स्टेप व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
 
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/hi/net/text-recognition/recognize-pdf/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/hi/net/text-recognition/get-recognition-result/)
+- [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/hi/net/ocr-configuration/ocr-operation-with-archive/)

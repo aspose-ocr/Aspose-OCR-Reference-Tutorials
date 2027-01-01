@@ -107,7 +107,7 @@ En coulisses, la bibliothèque crée une couche de texte invisible qui s’align
 
 Exécutez le programme, puis ouvrez `french_invoice_searchable.pdf`. Essayez de rechercher un mot que vous savez présent dans la facture (par ex. : “Total”). Si le surlignage se place au bon endroit, vous avez réussi à **create searchable pdf**.  
 
-![Exemple de PDF consultable](example.png)<!-- le texte alternatif inclut le mot‑clé principal -->
+<!-- le texte alternatif inclut le mot‑clé principal -->
 
 ### Résultat attendu
 

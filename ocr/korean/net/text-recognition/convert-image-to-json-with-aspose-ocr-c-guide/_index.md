@@ -254,7 +254,7 @@ System.IO.File.WriteAllText("receipt.json", ocrResult.Json);
 
 ## Visual Summary
 
-![convert image to json example](convert-image-to-json.png "convert image to json example")
+
 
 *콘솔에서 JSON 페이로드가 출력된 스크린샷입니다.*
 

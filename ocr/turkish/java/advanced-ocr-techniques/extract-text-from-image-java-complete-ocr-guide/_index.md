@@ -204,7 +204,7 @@ Give it a spin with different languages, try batch processing, or hook it into a
 
 ---
 
-![görüntüden metin çıkarma java örneği](/images/ocr-sample.png "extract text from image java")  
+  
 [görüntüden metin çıkarma java örneği](/images/ocr-sample.png "extract text from image java")
 
 *Kodlamaktan keyif alın! Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakmaktan çekinmeyin.*

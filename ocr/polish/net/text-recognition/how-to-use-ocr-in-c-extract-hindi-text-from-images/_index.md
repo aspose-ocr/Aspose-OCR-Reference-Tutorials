@@ -38,7 +38,7 @@ W tym samouczku przeprowadzimy Cię przez kompletny, gotowy do uruchomienia przy
 
 To wszystko — bez dodatkowych usług AI, bez kluczy w chmurze, tylko lokalna biblioteka, która wykonuje ciężką pracę.
 
-![Wykrywanie tekstu hindi z paragonu](/images/hindi_ocr_example.png "Silnik OCR wykrywający tekst hindi na obrazie paragonu")
+
 
 *Tekst alternatywny obrazu: Wykrywanie tekstu hindi z paragonu przy użyciu Aspose.OCR w C#.*
 

@@ -150,7 +150,7 @@ Miłego kodowania i niech Twoje potoki OCR będą zawsze dokładne!
 
 ---
 
-![detect language image example](detect-language-image.png "detect language image example")
+
 [detect language image example](detect-language-image.png "detect language image example")
 
 **Ostatnia aktualizacja:** 2026-12-29  

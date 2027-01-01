@@ -40,7 +40,7 @@ We’ll cover everything from setting up the NuGet package to tweaking the OCR e
 
 That’s it. If you’ve got those boxes checked, you’re ready to dive in.
 
-![Diagram showing OCR workflow – how to use OCR to extract text from an image](/images/ocr-workflow.png)
+
 
 ## Step 1: Install Aspose.OCR and Add Namespaces
 

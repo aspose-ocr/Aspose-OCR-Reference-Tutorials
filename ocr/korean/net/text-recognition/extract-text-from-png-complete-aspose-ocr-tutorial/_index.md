@@ -211,4 +211,4 @@ Thank you for your business!
 
 행복한 코딩 되시고, OCR이 언제나 정확하기를 바랍니다! 
 
-![Extract text from png example](/images/extract-text-from-png.png "extract text from png – Aspose OCR demo")
+

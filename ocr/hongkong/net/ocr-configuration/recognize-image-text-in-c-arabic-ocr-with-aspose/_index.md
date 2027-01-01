@@ -42,7 +42,7 @@ url: /zh-hant/net/ocr-configuration/recognize-image-text-in-c-arabic-ocr-with-as
 
 不需要其他第三方工具；Aspose 會處理從影像解碼到語言模型管理的全部工作。
 
-![辨識影像文字範例](/images/recognize-image-text-arabic-receipt.png "示意圖顯示從阿拉伯收據辨識影像文字")
+
 
 ## 步驟 1：建立專案並安裝 Aspose OCR
 

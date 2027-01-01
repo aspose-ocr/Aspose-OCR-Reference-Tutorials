@@ -72,7 +72,7 @@ Nie wymagana jest wcześniejsza znajomość Aspose — wystarczy podstawowa inst
 
 ---
 
-![Diagram ilustrujący, jak wykonać OCR wsadowe wielu plików obrazów](/images/batch-ocr-diagram.png "jak wykonać OCR wsadowe")
+
 
 *Tekst alternatywny obrazu: diagram pokazujący, jak OCR wsadowe przetwarza wiele plików obrazów jednocześnie.*
 

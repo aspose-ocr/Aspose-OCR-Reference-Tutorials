@@ -104,7 +104,7 @@ If the image contains French sections, you’ll see `FRENCH` as the detected lan
 
 ## Image Example (Alt Text for SEO)
 
-![how to detect language in mixed language OCR image](mixed_lang_invoice.png)
+
 
 *The screenshot above shows a sample invoice containing both English and French text, illustrating how the OCR engine can **detect language** and extract the content in one pass.*
 

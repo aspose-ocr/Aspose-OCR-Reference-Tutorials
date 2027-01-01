@@ -70,7 +70,7 @@ public class AsposeOcrDemo {
 
 > **Why this matters:** Volání `setImage` je jádrem **load image OCR**. Bez platného obrázku nemá engine co rozpoznávat a skončíte s prázdným řetězcem nebo výjimkou.  
 
-![aspose ocr java example načítání obrázku](image.png){alt="aspose ocr java example loading image"}
+
 
 ---
 
@@ -178,6 +178,6 @@ Neváhejte zanechat komentář, pokud narazíte na problémy nebo máte nápady 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Jak nastavit licenci a ověřit licenci Aspose.OCR v Javě](/ocr/english/java/ocr-basics/set-license/)
-- [Jak provést OCR textu na obrázku s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Aspose OCR Java příklad – Rozpoznávání řádků na obrázcích](/ocr/english/java/advanced-ocr-techniques/recognize-lines/)
+- [Jak nastavit licenci a ověřit licenci Aspose.OCR v Javě](/ocr/cs/java/ocr-basics/set-license/)
+- [Jak provést OCR textu na obrázku s jazykem pomocí Aspose.OCR](/ocr/cs/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose OCR Java příklad – Rozpoznávání řádků na obrázcích](/ocr/cs/java/advanced-ocr-techniques/recognize-lines/)

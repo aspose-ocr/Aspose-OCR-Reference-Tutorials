@@ -207,4 +207,4 @@ Agora você pode reconhecer texto chinês em qualquer PNG ou JPEG que enviar ao 
 
 Tem dúvidas sobre ajustar as configurações de OCR ou lidar com outros scripts? Deixe um comentário e feliz codificação! 
 
-![Exemplo de execução de OCR em imagem](image.png "Exemplo de execução de OCR em imagem")
+

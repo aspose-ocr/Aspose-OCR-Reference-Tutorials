@@ -207,7 +207,7 @@ class ConvertImageToText
 
 Παρακάτω υπάρχει μια εικονική λήψη οθόνης που απεικονίζει το αποτέλεσμα στην κονσόλα. Το **alt text** περιλαμβάνει τη βασική λέξη‑κλειδί για συμμόρφωση SEO.
 
-![convert image to text example – console showing Arabic OCR result](convert-image-to-text-example.png)
+
 
 ---
 

@@ -203,6 +203,6 @@ import java.io.File;
 
 祝编码愉快！如果遇到任何问题，欢迎在下方留言——我们一起排查。
 
-![控制台中 OCR 结果的截图 – 识别图像文字](/images/ocr_console_result.png "识别图像文字示例")
+
 
 ---

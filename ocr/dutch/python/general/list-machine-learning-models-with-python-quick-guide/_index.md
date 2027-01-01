@@ -167,7 +167,7 @@ Het is minder leesbaar dan de meer‑stappen‑versie, maar toont aan dat **mode
 
 ## Afbeeldingsillustratie
 
-![list machine learning models diagram showing import → query → output flow](image.png "Diagram of the model‑listing process")
+
 
 *Alt‑tekst*: “diagram dat het import‑, query‑ en output‑proces van het opsommen van machine learning‑modellen illustreert”
 

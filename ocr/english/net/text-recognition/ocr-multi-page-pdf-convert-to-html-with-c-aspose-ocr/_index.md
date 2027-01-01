@@ -199,7 +199,7 @@ Now any client can POST a PDF and receive an array of HTML strings—perfect for
 
 ## Visual Overview
 
-![ocr multi page pdf conversion flow diagram](/images/ocr-multi-page-pdf-flow.png "ocr multi page pdf conversion flow")
+
 
 *The diagram shows: Load PDF → Set HTML output → Recognize → Save per‑page HTML.*
 

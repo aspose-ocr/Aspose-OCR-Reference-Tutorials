@@ -37,7 +37,7 @@ En esta guía te mostraremos cómo **recognize text from jpg** archivos, convert
 
 Eso es todo. Sin dependencias pesadas, sin servicios externos, y definitivamente sin archivos de configuración misteriosos.
 
-![c# OCR tutorial diagram](ocr-diagram.png "c# OCR tutorial diagram")
+
 
 ## Paso 1: Instalar el paquete OCR
 

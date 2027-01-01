@@ -280,5 +280,5 @@ Máte nápad, který byste chtěli sdílet? Zanechte komentář, fork
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Převod obrázků na PDF C# – Uložit vícestránkový OCR výsledek](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-- [Jak OCR obrázek – Provést OCR na obrázku v OCR rozpoznávání obrázků](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Převod obrázků na PDF C# – Uložit vícestránkový OCR výsledek](/ocr/cs/net/ocr-optimization/save-multipage-result-as-document/)
+- [Jak OCR obrázek – Provést OCR na obrázku v OCR rozpoznávání obrázků](/ocr/cs/net/image-and-drawing-recognition/perform-ocr-on-image/)

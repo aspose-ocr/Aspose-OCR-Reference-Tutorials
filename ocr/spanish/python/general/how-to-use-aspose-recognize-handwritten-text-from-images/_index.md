@@ -177,4 +177,4 @@ Hemos cubierto todo el flujo de trabajo para **cómo usar Aspose** para **recono
 
 ---
 
-![ejemplo de cómo usar aspose OCR](/images/aspose-ocr-handwriting.png "cómo usar aspose OCR para leer notas manuscritas")
+

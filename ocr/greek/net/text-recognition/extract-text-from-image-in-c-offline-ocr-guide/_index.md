@@ -147,7 +147,7 @@ class OfflineModeTutorial
 
 Τρέξτε το πρόγραμμα (`dotnet run` από το τερματικό ή πατήστε F5 στο Visual Studio) και παρακολουθήστε την έξοδο της κονσόλας. Αν όλα είναι σωστά συνδεδεμένα, μόλις **εξάγετε κείμενο από εικόνα** χωρίς ποτέ να φύγετε από το μηχάνημά σας.
 
-![Extract text from image using Aspose OCR offline mode](extract-text-image.png)
+
 
 *Image alt text: “extract text from image using Aspose OCR offline mode”*  
 

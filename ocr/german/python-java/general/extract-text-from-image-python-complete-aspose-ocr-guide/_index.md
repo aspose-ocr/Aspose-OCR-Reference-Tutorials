@@ -195,6 +195,6 @@ Ab hier können Sie weiterführende Themen wie **image to text conversion** für
 
 Haben Sie einen anderen Anwendungsfall oder ein Problem entdeckt? Hinterlassen Sie einen Kommentar, teilen Sie Ihre Erfahrung, und lassen Sie uns die Diskussion am Laufen halten. Viel Spaß beim Coden!  
 
-![Beispiel für Textauszug aus Bild mit Python](/images/extract-text-from-image-python.png "Screenshot zeigt OCR‑Ausgabe – Text aus Bild mit Python")
+
 
 ---

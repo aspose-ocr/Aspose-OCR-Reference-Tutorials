@@ -252,6 +252,6 @@ Hãy thử những điều trên, và bạn sẽ có một nền tảng OCR vữ
 
 ## Các Tutorial Liên Quan
 
-- [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
-- [How to Get OCR Results with Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [How to Extract OCR – OCR Configuration](/ocr/vi/net/ocr-configuration/)
+- [How to Get OCR Results with Aspose.OCR for .NET](/ocr/vi/net/text-recognition/get-recognition-result/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/vi/net/text-recognition/recognize-pdf/)

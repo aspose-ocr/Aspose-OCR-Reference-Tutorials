@@ -231,5 +231,5 @@ Desde aquí podrías explorar:
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo reconocer texto de imagen python con Aspose OCR](/ocr/english/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/)
-- [Recursos de IA gratuitos: cómo extraer texto de una imagen con un motor OCR en](/ocr/english/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/)
+- [Cómo reconocer texto de imagen python con Aspose OCR](/ocr/es/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/)
+- [Recursos de IA gratuitos: cómo extraer texto de una imagen con un motor OCR en](/ocr/es/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/)

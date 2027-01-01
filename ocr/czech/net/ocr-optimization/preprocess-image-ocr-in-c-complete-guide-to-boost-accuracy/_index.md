@@ -179,4 +179,4 @@ Vyzkoušejte jej na vlastních špinavých skenech – upravte parametry filtr
 
 Šťastné programování a ať je vaše OCR vždy krystalicky čisté!
 
-![preprocess image OCR example](/images/ocr-preprocess-example.png "Illustration of preprocessing steps for OCR")
+

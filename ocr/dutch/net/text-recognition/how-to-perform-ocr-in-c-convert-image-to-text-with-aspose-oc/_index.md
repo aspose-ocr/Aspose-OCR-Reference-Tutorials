@@ -226,10 +226,10 @@ Wat nu? Probeer de engine PDF’s te voeren (door elke pagina eerst naar een afb
 
 Voel je vrij om een reactie achter te laten als je tegen een probleem aanloopt of een slimme truc ontdekt — happy coding!
 
-![Voorbeeld van OCR uitvoeren](/images/ocr-example.png "Hoe OCR uit te voeren in C# – visueel overzicht")
+
 
 ## Gerelateerde tutorials
 
-- [Afbeeldingstekst extraheren C# met taalkeuze met behulp van Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Afbeelding naar tekst converteren – OCR uitvoeren op afbeelding via URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Hoe een afbeelding OCR‑en – OCR uitvoeren op afbeelding in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Afbeeldingstekst extraheren C# met taalkeuze met behulp van Aspose.OCR](/ocr/nl/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Afbeelding naar tekst converteren – OCR uitvoeren op afbeelding via URL](/ocr/nl/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Hoe een afbeelding OCR‑en – OCR uitvoeren op afbeelding in OCR Image Recognition](/ocr/nl/net/image-and-drawing-recognition/perform-ocr-on-image/)

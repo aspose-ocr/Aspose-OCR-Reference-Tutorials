@@ -43,7 +43,7 @@ Věc je taková—většina vývojářů sáhne po synchronní knihovně a pak z
 
 ---
 
-![pracovní postup extrahování textu z obrázku](workflow.png){: .align-center alt="pracovní postup extrahování textu z obrázku"}
+
 
 ## Extrahování textu z obrázku – Přehled Async OCR
 

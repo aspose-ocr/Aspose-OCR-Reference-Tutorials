@@ -37,7 +37,7 @@ Ever tried to run an OCR job only to see a “Evaluation version” banner? That
 
 No extra third‑party libraries are required; everything lives inside the Aspose package.
 
-![How to set license illustration](image.png "How to set license")
+
 
 ## Step 1: Install the Aspose.OCR NuGet Package
 

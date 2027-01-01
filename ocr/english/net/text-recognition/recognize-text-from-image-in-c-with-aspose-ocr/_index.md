@@ -190,7 +190,7 @@ foreach (var path in images)
 
 All of those extensions still rely on the same core pattern: load a license, create an engine, feed an image, and read the text.
 
-![Screenshot of console showing recognized text from image](/images/ocr-result.png "recognize text from image result screenshot")
+
 
 ## Conclusion  
 

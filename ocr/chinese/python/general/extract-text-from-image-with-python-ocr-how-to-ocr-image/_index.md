@@ -280,6 +280,6 @@ A: 完全可以。将 `main` 函数包装在 `Path(folder).glob("*.png")` 循环
 
 ## 接下来该学习什么？
 
-- [使用 Aspose OCR 从图像提取文本 – 步骤指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [使用 Aspose.OCR 通过语言选择在 C# 中提取图像文本](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [使用 Aspose.OCR for .NET 优化图像文本提取](/ocr/english/net/ocr-optimization/)
+- [使用 Aspose OCR 从图像提取文本 – 步骤指南](/ocr/zh/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [使用 Aspose.OCR 通过语言选择在 C# 中提取图像文本](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [使用 Aspose.OCR for .NET 优化图像文本提取](/ocr/zh/net/ocr-optimization/)

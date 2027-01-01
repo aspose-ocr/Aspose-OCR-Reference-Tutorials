@@ -259,7 +259,7 @@ Sẵn sàng cho bước tiếp theo? Hãy thử đưa kết quả OCR vào một
 
 ---
 
-![Diagram illustrating how to enable GPU in Aspose OCR Java code – how to enable gpu](gpu-ocr-diagram.png)
+
 
 [Diagram illustrating how to enable GPU in Aspose OCR Java code – how to enable gpu](gpu-ocr-diagram.png)
 

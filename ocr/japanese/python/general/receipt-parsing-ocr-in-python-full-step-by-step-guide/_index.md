@@ -196,5 +196,5 @@ Python で **receipt parsing OCR** を習得しました。以下はモチベー
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを取り上げています。各リソースは、完全な動作コード例とステップバイステップの解説を含み、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [画像の OCR 方法 – OCR 画像認識で画像を OCR する](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [AspOCR の使用方法: .NET 用画像 OCR フィルタの前処理](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [画像の OCR 方法 – OCR 画像認識で画像を OCR する](/ocr/ja/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [AspOCR の使用方法: .NET 用画像 OCR フィルタの前処理](/ocr/ja/net/ocr-optimization/preprocessing-filters-for-image/)

@@ -50,7 +50,7 @@ Pas de services externes, pas de copier‑coller manuel—juste du pur C# et une
 
 Si l’un d’eux vous manque, faites une pause maintenant et installez‑le ; le reste du guide suppose qu’ils sont déjà en place.
 
-![How to batch OCR example](/images/how-to-batch-ocr.png "how to batch ocr diagram")
+
 
 ## Étape 1 : Installer le package NuGet Aspose.OCR
 

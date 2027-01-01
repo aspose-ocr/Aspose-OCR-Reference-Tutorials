@@ -122,7 +122,7 @@ Se a saída ainda contiver caracteres estranhos, verifique:
 
 Abaixo há uma pré‑visualização pequena de um recibo rotacionado e ruidoso. Observe a inclinação—nosso código o endireitará para você.
 
-![how to deskew image example](deskew-demo.png "how to deskew image")
+
 
 *Alt text: how to deskew image – before and after processing.*
 

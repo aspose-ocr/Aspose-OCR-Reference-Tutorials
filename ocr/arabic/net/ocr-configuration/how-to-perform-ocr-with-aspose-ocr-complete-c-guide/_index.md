@@ -59,7 +59,7 @@ url: /ar/net/ocr-configuration/how-to-perform-ocr-with-aspose-ocr-complete-c-gui
 
 ---
 
-![مخطط يوضح كيفية إجراء OCR باستخدام Aspose.OCR في C#](ocr-flow.png "كيفية إجراء OCR")
+
 
 ## ما ستتعلمه
 
@@ -237,6 +237,6 @@ OCR complete! JSON saved to C:\Invoices\invoice.json
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/ar/net/text-recognition/get-result-as-json/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/ar/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/ar/net/text-recognition/get-recognition-result/)

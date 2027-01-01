@@ -158,7 +158,7 @@ Všimněte si, jak LLM:
 
 ## 🎨 Vizualizace (Workflow spuštění OCR na obrázku)
 
-![Workflow spuštění OCR na obrázku](run_ocr_on_image_workflow.png "Diagram ukazující pipeline spuštění OCR na obrázku od stažení modelu po vyčištěný výstup")
+
 
 Diagram výše shrnuje celý pipeline: **stažení modelu z Hugging Face → konfigurace LLM → inicializace AI → OCR engine → AI post‑processor → clean OCR text**.
 

@@ -198,6 +198,6 @@ Masz teraz **kompletny, działający przykład**, który pokazuje, jak **rozpozn
 
 Gotowy na kolejne wyzwanie? Spróbuj przetwarzać wsadowo obrazy równolegle, eksperymentuj z pakietami językowymi lub połącz wynik OCR z przetwarzaniem języka naturalnego, aby automatycznie kategoryzować faktury. Nie ma granic — miłego kodowania!
 
-![rozpoznawanie tekstu z obrazu](/images/ocr-sample.png "przykład rozpoznawania tekstu z obrazu")
+
 
 ---

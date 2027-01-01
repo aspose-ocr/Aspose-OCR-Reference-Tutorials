@@ -73,7 +73,7 @@ Aspose OCR は **50 以上の入力フォーマット**（PDF、TIFF、JPEG、PN
 
 これらが揃ったら、さっそく始めましょう。
 
-![OCR パイプラインの図 – Javaで並列処理を使用したOCRの使い方](how-to-use-ocr-pipeline.png)
+
 
 *画像の代替テキスト: OCR の使用例図*
 

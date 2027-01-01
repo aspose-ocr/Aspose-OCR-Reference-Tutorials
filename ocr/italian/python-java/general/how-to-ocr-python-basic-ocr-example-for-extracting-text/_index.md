@@ -183,4 +183,4 @@ Sentiti libero di sperimentare—sostituisci il backend OCR, modifica il pre‑p
 
 Hai domande su casi limite, pacchetti linguistici o ottimizzazione delle prestazioni? Lascia un commento qui sotto, e buona programmazione!
 
-![esempio di come fare OCR con Python](/images/ocr-python-example.png "Screenshot dell'output dello script di OCR con Python")
+

@@ -167,7 +167,7 @@ def ocr_folder(folder_path: str, output_folder: str):
 
 ## ภาพประกอบ
 
-![ตัวอย่างการ recognize text png](path/to/console_screenshot.png "ผลลัพธ์คอนโซลหลังรันสคริปต์ OCR – recognize text png")
+
 
 ---
 

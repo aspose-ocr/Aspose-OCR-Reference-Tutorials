@@ -48,7 +48,7 @@ url: /ru/java/ocr-operations/recognize-text-from-image-with-aspose-ocr-java-comp
 
 ---
 
-![Диаграмма, показывающая конвейер OCR – распознавание текста с изображения](ocr-pipeline.png)
+
 
 *Alt text: диаграмма, иллюстрирующая шаги распознавания текста с изображения с помощью Aspose OCR.*
 

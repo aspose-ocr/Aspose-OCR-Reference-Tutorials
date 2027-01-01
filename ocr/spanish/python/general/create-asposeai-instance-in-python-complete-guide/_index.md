@@ -220,6 +220,6 @@ Cada uno de estos se basa en la base que hemos establecido aquí, permitiéndote
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo extraer OCR – Configuración OCR](/ocr/english/net/ocr-configuration/)
-- [Extraer texto de imagen en C# con selección de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Extraer texto de imágenes usando la operación OCR en carpetas](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
+- [Cómo extraer OCR – Configuración OCR](/ocr/es/net/ocr-configuration/)
+- [Extraer texto de imagen en C# con selección de idioma usando Aspose.OCR](/ocr/es/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extraer texto de imágenes usando la operación OCR en carpetas](/ocr/es/net/ocr-configuration/ocr-operation-with-folder/)

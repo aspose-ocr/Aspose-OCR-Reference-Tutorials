@@ -49,7 +49,7 @@ Bu rehberin sonunda şunları yapabilecek durumdasınız:
 
 Bu koşullara sahipseniz, başlayalım.
 
-![Aspose OCR ile aranabilir PDF oluşturma](image.png "Aspose OCR ile aranabilir PDF oluşturma")
+
 
 ## Aranabilir PDF Oluşturma – Genel Bakış
 

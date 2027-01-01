@@ -43,7 +43,7 @@ All das funktioniert mit dem neuesten Aspose.OCR .NET NuGet‑Paket (v23.11 
 
 ---
 
-![How to deskew image example](/images/deskew-example.png "how to deskew image")
+
 
 *Das obige Bild zeigt ein gescanntes Dokument vor und nach dem Entneigen.*
 

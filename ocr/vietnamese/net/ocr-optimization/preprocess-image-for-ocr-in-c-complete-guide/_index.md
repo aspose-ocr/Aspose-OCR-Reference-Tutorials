@@ -125,7 +125,7 @@ class PreprocessDemo
 
 Thêm bộ lọc là một chuyện, nhìn thấy hiệu quả là chuyện khác. Dưới đây là một minh họa đơn giản trước‑và‑sau (thay bằng ảnh chụp màn hình của bạn khi thử).
 
-![Diagram of preprocess image for OCR pipeline](image.png){alt="Diagram of preprocess image for OCR pipeline"}
+
 
 Bên trái hiển thị bản quét thô, nhiễu, trong khi bên phải là cùng một ảnh sau khi **tăng độ tương phản hình ảnh**, **loại bỏ nhiễu khỏi ảnh quét**, và deskew. Bạn sẽ thấy các ký tự trở nên sắc nét và tách biệt—đúng những gì engine OCR cần.
 
@@ -169,6 +169,6 @@ Có ảnh khó nào vẫn không hợp? Để lại bình luận, chúng tôi s�
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/vi/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/vi/net/ocr-optimization/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/vi/net/text-recognition/get-recognition-result/)

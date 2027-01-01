@@ -226,6 +226,6 @@ Passen Sie den Code gern für weitere Bildformate an, ergänzen Sie Fehlerbehand
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren Projekten erkunden können.
 
-- [Text aus Bild in C# extrahieren – Vollständiger Aspose OCR‑Leitfaden](/ocr/english/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-guide/)
-- [Bildtext in C# mit Sprachauswahl mittels Aspose.OCR extrahieren](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Wie man Texterkennung aus einem Stream mit Aspose OCR durchführt](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Text aus Bild in C# extrahieren – Vollständiger Aspose OCR‑Leitfaden](/ocr/de/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-guide/)
+- [Bildtext in C# mit Sprachauswahl mittels Aspose.OCR extrahieren](/ocr/de/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Wie man Texterkennung aus einem Stream mit Aspose OCR durchführt](/ocr/de/net/image-and-drawing-recognition/recognize-image-from-stream/)

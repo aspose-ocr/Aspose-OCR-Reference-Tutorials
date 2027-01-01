@@ -41,7 +41,7 @@ url: /ar/net/ocr-configuration/extract-text-from-image-with-aspose-ocr-gpu-full-
 
 ---
 
-![مخطط يوضح تدفق استخراج النص من الصورة باستخدام محرك Aspose OCR GPU](extract-text-from-image-aspose-ocr-gpu.png "استخراج النص من الصورة باستخدام Aspose OCR GPU")
+
 
 ## الخطوة 1: تهيئة محرك Aspose OCR للمعالجة على GPU
 

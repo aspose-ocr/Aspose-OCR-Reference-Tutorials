@@ -258,7 +258,7 @@ Ejecuta con `dotnet run`. Si todo está configurado correctamente, verás la fra
 
 ## Visión general visual
 
-![Diagrama que ilustra el flujo de reconocer texto de imagen: cargar imagen → configurar motor OCR → ejecutar reconocimiento → obtener texto extraído](/images/ocr-pipeline.png)
+
 
 *Texto alternativo:* *ilustración del flujo de reconocer texto de imagen*
 
@@ -285,6 +285,6 @@ No dudes en dejar un comentario—ya sea que estés atascado con un paquete de i
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Extraer texto de imagen C# con selección de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Cómo realizar extracción de texto de imagen desde Stream usando Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Extraer texto de imagen – Optimización OCR con Aspose.OCR para .NET](/ocr/english/net/ocr-optimization/)
+- [Extraer texto de imagen C# con selección de idioma usando Aspose.OCR](/ocr/es/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Cómo realizar extracción de texto de imagen desde Stream usando Aspose OCR](/ocr/es/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Extraer texto de imagen – Optimización OCR con Aspose.OCR para .NET](/ocr/es/net/ocr-optimization/)

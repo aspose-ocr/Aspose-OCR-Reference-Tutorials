@@ -76,7 +76,7 @@ Dalam tutorial ini kami akan menelusuri program C# yang sepenuhnya berfungsi yan
 
 > **Prerequisites** – Anda memerlukan .NET 6+ (atau .NET Framework 4.7.2+), Visual Studio 2022 (atau IDE apa pun yang Anda suka), dan lisensi NuGet Aspose.OCR yang valid. Tidak diperlukan koneksi internet setelah paket bahasa diunduh sekali.
 
-![ocr chinese simplified example](ocr-chinese-simplified.png "ocr chinese simplified offline demo")
+
 
 ## Langkah 1: Instal Aspose.OCR dan Unduh Paket Bahasa
 
@@ -273,6 +273,6 @@ Masih ada pertanyaan tentang OCR, paket bahasa, atau penyetelan performa? Tingga
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Mengenali teks gambar dengan Aspose OCR untuk banyak bahasa](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Mengenali teks gambar dengan Aspose OCR – Tutorial Java OCR Lengkap](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/id/java/ocr-operations/perform-ocr-language-selection/)
+- [Mengenali teks gambar dengan Aspose OCR untuk banyak bahasa](/ocr/id/net/ocr-settings/working-with-different-languages/)
+- [Mengenali teks gambar dengan Aspose OCR – Tutorial Java OCR Lengkap](/ocr/id/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

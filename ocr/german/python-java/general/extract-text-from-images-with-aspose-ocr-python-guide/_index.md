@@ -42,7 +42,7 @@ Am Ende haben Sie ein wiederverwendbares Skript, das **Text aus Bildern** auf Ab
 
 ---
 
-![Beispiel für das Extrahieren von Text aus Bildern](/images/ocr-extract-text.png "Text aus Bildern extrahieren")
+
 
 *Bild‑Alt‑Text: “Text aus Bildern mit Aspose OCR in Python extrahieren”*
 

@@ -150,7 +150,7 @@ img.save("annotated_output.png")
 img.show()
 ```
 
-![uruchom OCR na obrazie – przykład z bounding boxami](/images/ocr-bounding-boxes.png "uruchom OCR na obrazie – nakładka z bounding boxami")
+
 
 ---
 

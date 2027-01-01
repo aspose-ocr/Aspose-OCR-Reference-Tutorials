@@ -45,7 +45,7 @@ Am Ende haben Sie ein eigenständiges Skript, das Sie auf jeder Bilddatei ausfü
 
 Wenn Sie eine echte OCR‑Bibliothek wie `pytesseract` verwenden, können Sie `OcrEngine` durch die entsprechende Klasse ersetzen – alles andere bleibt gleich.
 
-![](how-to-run-ocr-example.png "Beispiel für OCR: Gescanntes Formular und extrahierter Text")
+
 
 *Alt‑Text: Wie man OCR auf einem gescannten Dokument ausführt und den extrahierten Text anzeigt.*
 

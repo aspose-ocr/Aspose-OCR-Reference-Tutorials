@@ -44,7 +44,7 @@ url: /hi/net/text-recognition/create-searchable-pdf-in-c-step-by-step-guide/
 
 कोई विशेष हार्डवेयर, कोई बाहरी सेवाएँ, और कोई गुप्त कॉन्फ़िगरेशन फ़ाइल नहीं चाहिए। बस कुछ NuGet रेफ़रेंसेज़ और आप तैयार हैं।
 
-![सर्चेबल PDF उदाहरण बनाएं](/images/create-searchable-pdf.png "Aspose OCR का उपयोग करके स्कैन किए गए TIFF से सर्चेबल PDF बनाएं")
+
 
 ---
 

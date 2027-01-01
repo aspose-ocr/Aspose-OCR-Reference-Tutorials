@@ -146,7 +146,7 @@ A: 是的，正式環境需使用有效的 Aspose OCR 授權；亦提供免費 3
 
 ---
 
-![偵測語言影像範例](detect-language-image.png "偵測語言影像範例")
+
 [偵測語言影像範例](detect-language-image.png "偵測語言影像範例")
 
 **最後更新：** 2026-12-29  

@@ -38,7 +38,7 @@ Dans ce tutoriel, nous parcourrons l’ensemble du processus : du chargement d
 
 Si vous êtes curieux d'**extraire du texte d'une image** pour d’autres formats plus tard, le même schéma s’applique — il suffit d’échanger le chemin du fichier et éventuellement d’ajuster le format de sortie.
 
-![Diagram illustrating how to use OCR to convert image to HTML](/images/ocr-process.png){alt="Diagramme illustrant comment utiliser l'OCR pour convertir une image en HTML"}
+
 
 ## Étape 1 : Configurer le projet et ajouter la bibliothèque OCR
 

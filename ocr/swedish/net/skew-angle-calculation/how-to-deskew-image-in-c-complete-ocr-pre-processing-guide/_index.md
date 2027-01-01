@@ -241,7 +241,7 @@ Om utskriften ser förvrängd ut, dubbelkolla att källbilden inte är roterad m
 
 ## Bildexempel (Visuell hjälp)
 
-![exempel på hur man räta upp bild](/images/deskew-example.png)
+
 
 *Bilden visar före/efter av en 12° roterad, brusig skanning som har räts upp och rengjorts.*
 

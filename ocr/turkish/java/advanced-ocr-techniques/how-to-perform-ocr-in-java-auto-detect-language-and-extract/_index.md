@@ -237,4 +237,4 @@ Unutmayın, sorunsuz **otomatik dil algılamalı OCR** için motorun her blokta 
 
 Burada ele alınmayan bir senaryonuz mu var? Yorum bırakın, birlikte sorun giderelim. Mutlu kodlamalar!  
 
-![how to perform OCR example](/images/ocr-demo.png "Aspose OCR ile Java’da OCR nasıl yapılır gösteren ekran görüntüsü")
+

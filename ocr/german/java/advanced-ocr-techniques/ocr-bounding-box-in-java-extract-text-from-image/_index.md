@@ -61,7 +61,7 @@ Falls Ihnen die Bibliothek fehlt, fügen Sie einfach diese Maven‑Abhängigkeit
 
 Jetzt legen wir los.
 
-![Beispiel für OCR Bounding Box](ocr-bounding-box.png "Beispiel für OCR Bounding Box")
+
 
 ## OCR Bounding Box: Einrichtung der Engine
 
@@ -185,6 +185,6 @@ public class OcrBoundingBoxDemo {
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Text aus Bild extrahieren in Java mit Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Textbilder extrahieren – OCR‑Grundlagen mit Aspose.OCR für Java](/ocr/english/java/ocr-basics/)
-- [Wie man Bildtext mit Sprache mittels Aspose.OCR erkennt](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Text aus Bild extrahieren in Java mit Aspose.OCR Detect Areas Mode](/ocr/de/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Textbilder extrahieren – OCR‑Grundlagen mit Aspose.OCR für Java](/ocr/de/java/ocr-basics/)
+- [Wie man Bildtext mit Sprache mittels Aspose.OCR erkennt](/ocr/de/java/ocr-operations/perform-ocr-language-selection/)

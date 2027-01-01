@@ -227,10 +227,10 @@ This is a sample image for OCR testing.
 
 यदि आप किसी समस्या में फँसे या कोई चतुर ट्रिक खोजें, तो टिप्पणी छोड़ें—हैप्पी कोडिंग!
 
-![OCR करने का उदाहरण](/images/ocr-example.png "How to perform OCR in C# – visual overview")
+
 
 ## Related Tutorials
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/hi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Convert Image to Text – Perform OCR on Image from URL](/ocr/hi/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/hi/net/image-and-drawing-recognition/perform-ocr-on-image/)

@@ -242,4 +242,4 @@ Bereit für die nächste Herausforderung? Versuchen Sie, die Sprache auf Englisc
 
 Haben Sie Fragen oder ein kniffliges Bild, das nicht mitmacht? Hinterlassen Sie unten einen Kommentar, und wir lösen das Problem gemeinsam. Viel Spaß beim Coden!  
 
-![Beispiel für OCR durchführen](images/ocr-example.png "Beispiel für OCR durchführen")
+

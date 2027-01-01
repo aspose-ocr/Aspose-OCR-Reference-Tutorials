@@ -37,7 +37,7 @@ url: /zh-hant/python/general/free-ai-resources-ocr-text-from-png-using-aspose-py
 
 ---
 
-![Free AI resources illustration showing a laptop processing a PNG image](/images/free-ai-resources.png "Free AI resources")
+
 
 ## 免費 AI 資源：使用 Aspose OCR Python
 

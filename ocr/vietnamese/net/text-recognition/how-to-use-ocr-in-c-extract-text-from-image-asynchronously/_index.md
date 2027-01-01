@@ -199,7 +199,7 @@ Tất cả các mở rộng này vẫn dựa trên các bước cốt lõi mà c
 
 ## Tóm tắt trực quan
 
-![ví dụ cách sử dụng OCR](/images/ocr-example.png "cách sử dụng OCR trong C# với Aspose OCR")
+
 
 *Biểu đồ trên minh họa luồng từ việc tải hình ảnh đến nhận được văn bản đã nhận dạng.*
 

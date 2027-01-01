@@ -159,7 +159,7 @@ SKU: SKU-001
 
 ## Οπτική Αναφορά
 
-![πώς να ορίσετε τη γλώσσα στο παράδειγμα Aspose OCR](image.png "Στιγμιότυπο οθόνης που δείχνει πώς να ορίσετε τη γλώσσα στο παράδειγμα Aspose OCR Python")
+
 
 *Alt text:* **πώς να ορίσετε τη γλώσσα** screenshot illustrating the language property assignment in a Python IDE.
 

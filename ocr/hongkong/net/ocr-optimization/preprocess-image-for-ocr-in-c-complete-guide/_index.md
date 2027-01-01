@@ -123,7 +123,7 @@ class PreprocessDemo
 
 加入濾鏡是一回事，看到效果則是另一回事。以下是一個簡單的前後對照示意圖（測試時請自行替換為你的螢幕截圖）。
 
-![Diagram of preprocess image for OCR pipeline](image.png){alt="OCR 圖像預處理流程圖"}
+
 
 左側顯示原始、雜訊較多的掃描圖，右側則是經過 **enhance image contrast**、**remove noise from scanned image** 以及去斜處理後的同一圖像。請留意字元變得清晰且獨立——正是 OCR 引擎所需要的。
 
@@ -167,6 +167,6 @@ The quick brown fox jumps over the lazy dog.
 
 以下教學涵蓋與本指南緊密相關的主題，建立在此處示範的技巧之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何使用 AspOCR：.NET 的圖像 OCR 預處理濾鏡](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [從圖像提取文字 – 使用 Aspose.OCR for .NET 進行 OCR 優化](/ocr/english/net/ocr-optimization/)
-- [如何使用 Aspose.OCR for .NET 從圖像提取文字](/ocr/english/net/text-recognition/get-recognition-result/)
+- [如何使用 AspOCR：.NET 的圖像 OCR 預處理濾鏡](/ocr/zh-hant/net/ocr-optimization/preprocessing-filters-for-image/)
+- [從圖像提取文字 – 使用 Aspose.OCR for .NET 進行 OCR 優化](/ocr/zh-hant/net/ocr-optimization/)
+- [如何使用 Aspose.OCR for .NET 從圖像提取文字](/ocr/zh-hant/net/text-recognition/get-recognition-result/)

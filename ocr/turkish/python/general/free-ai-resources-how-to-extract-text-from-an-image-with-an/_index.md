@@ -297,5 +297,5 @@ Kodlamanız keyifli olsun ve OCR pipeline'larınız her zaman doğru ve kaynak�
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Java için Aspose.OCR kullanarak URL'den Görüntü Metni Çıkarma](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [Aspose.OCR kullanarak C# ile Görüntü Metni Çıkarma ve Dil Seçimi](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Java için Aspose.OCR kullanarak URL'den Görüntü Metni Çıkarma](/ocr/tr/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Aspose.OCR kullanarak C# ile Görüntü Metni Çıkarma ve Dil Seçimi](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)

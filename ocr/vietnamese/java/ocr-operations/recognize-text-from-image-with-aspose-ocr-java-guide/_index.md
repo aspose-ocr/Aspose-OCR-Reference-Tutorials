@@ -176,6 +176,6 @@ Có câu hỏi hay gặp khó khăn? Để lại bình luận, chúc bạn lập
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ, hoạt động với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Chuyển đổi hình ảnh sang văn bản trong Java bằng Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [Trích xuất văn bản từ hình ảnh Java với Aspose.OCR Chế độ phát hiện vùng](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Cách OCR văn bản hình ảnh với ngôn ngữ sử dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Chuyển đổi hình ảnh sang văn bản trong Java bằng Aspose.OCR BufferedImage](/ocr/vi/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Trích xuất văn bản từ hình ảnh Java với Aspose.OCR Chế độ phát hiện vùng](/ocr/vi/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Cách OCR văn bản hình ảnh với ngôn ngữ sử dụng Aspose.OCR](/ocr/vi/java/ocr-operations/perform-ocr-language-selection/)

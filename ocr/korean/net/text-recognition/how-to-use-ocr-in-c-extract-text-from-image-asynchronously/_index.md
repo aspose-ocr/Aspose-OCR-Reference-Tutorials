@@ -197,7 +197,7 @@ Your extracted text appears here, line by line.
 
 ## 시각적 요약
 
-![OCR 사용 예시](/images/ocr-example.png "Aspose OCR을 사용한 C# OCR 사용 방법")
+
 
 *위 다이어그램은 이미지 로드부터 인식된 텍스트를 받는 흐름을 보여줍니다.*
 

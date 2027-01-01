@@ -43,7 +43,7 @@ dotnet add package Aspose.OCR
 
 ---
 
-![校正圖像傾斜範例](/images/deskew-example.png "校正圖像傾斜")
+
 
 *替代文字：校正圖像傾斜 – 前後處理對比*
 

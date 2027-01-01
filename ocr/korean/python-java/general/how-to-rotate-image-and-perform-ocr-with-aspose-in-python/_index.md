@@ -70,7 +70,7 @@ rotated_image = source_image.rotate_flip(RotateFlipType.ROTATE_90_CLOCKWISE)
 > **예외 상황:** 이미지가 90°, 180°, 270° 중 어느 각도로 회전해야 할지 모를 경우 `source_image.width`와 `source_image.height`를 비교하거나 `exif` 방향 태그를 확인하세요. Aspose의 `rotate_flip` 메서드는 `ROTATE_180` 및 `ROTATE_270_CLOCKWISE`도 지원합니다.
 
 > **이미지 미리보기 (선택):**  
-> ![이미지 회전 예시](/assets/rotate-demo.png "이미지 회전 – 회전 전후 비교")
+> 
 
 ---
 

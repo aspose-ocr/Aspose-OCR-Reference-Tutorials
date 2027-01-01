@@ -224,6 +224,6 @@ class PreprocessDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [استخراج نص الصورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [تحديد عدد الخيوط لتحسين دقة OCR في .NET](/ocr/english/net/ocr-settings/set-threads-count/)
-- [حساب زاوية الميل لمعالجة صورة OCR مسبقًا](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
+- [استخراج نص الصورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/ar/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [تحديد عدد الخيوط لتحسين دقة OCR في .NET](/ocr/ar/net/ocr-settings/set-threads-count/)
+- [حساب زاوية الميل لمعالجة صورة OCR مسبقًا](/ocr/ar/net/skew-angle-calculation/calculate-skew-angle/)

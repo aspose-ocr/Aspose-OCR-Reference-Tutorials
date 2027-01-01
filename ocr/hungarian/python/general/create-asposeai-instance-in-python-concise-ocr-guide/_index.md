@@ -62,7 +62,7 @@ Ha **AsposeAI példányt** kell létrehoznod Pythonban, ez az útmutató lépés
 
 Az Aspose AI OCR Python könyvtár egyszerűvé teszi az OCR integrációt, de sok fejlesztő azt kérdezi, hogyan **initializálja helyesen az AsposeAI**-t és hogyan rögzítse a diagnosztikai üzeneteket. Az alábbi szakaszokban egy teljes, futtatható példát, magyarázatot arra, hogy miért fontos minden sor, valamint tippeket a gyakori buktatókhoz kapsz.
 
-![AsposeAI példány létrehozása Python kódrészlet](image.png "Python kód, amely opcionális naplózással hoz létre egy AsposeAI példányt")
+
 
 ## Amire szükséged lesz
 
@@ -198,4 +198,4 @@ Ha a fájl hiányzik vagy a kép nem támogatott, a naplózó figyelmeztetést a
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan OCR-eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Hogyan OCR-eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)

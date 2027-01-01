@@ -47,7 +47,7 @@ Dalam tutorial ini kami akan membahas setiap baris yang Anda perlukan untuk mene
 
 Tidak diperlukan pengalaman sebelumnya dengan Aspose, hanya IDE yang kompatibel dengan Java dan file gambar kecil. Mari kita mulai.
 
-![Diagram yang menunjukkan alur memuat gambar untuk OCR, menerapkan koreksi ejaan, dan mengambil teks](load-image-ocr.png "diagram memuat gambar untuk OCR")
+
 
 ## Langkah 1 – Memuat Gambar untuk OCR
 
@@ -163,6 +163,6 @@ Selamat coding, dan semoga hasil OCR Anda selalu jernih!
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-- [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Ekstrak Teks dari Gambar Java dengan Mode Deteksi Area Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Konversi Gambar ke Teks di Java menggunakan Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/id/java/ocr-operations/perform-ocr-language-selection/)
+- [Ekstrak Teks dari Gambar Java dengan Mode Deteksi Area Aspose.OCR](/ocr/id/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Konversi Gambar ke Teks di Java menggunakan Aspose.OCR BufferedImage](/ocr/id/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

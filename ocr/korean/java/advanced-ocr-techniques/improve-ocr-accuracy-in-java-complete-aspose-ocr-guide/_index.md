@@ -240,7 +240,7 @@ java -cp ".:aspose-ocr-23.12.jar" SpellCorrectionTutorial
 
 ---
 
-![OCR 정확도 향상 예시](/images/ocr-example.png){alt="수정된 다국어 텍스트가 표시된 OCR 정확도 향상 스크린샷"}
+
 
 ---
 

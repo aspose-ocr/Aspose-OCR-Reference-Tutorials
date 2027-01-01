@@ -308,7 +308,7 @@ Jetzt kann jeder Teil Ihres Systems – Web‑API, Hintergrunddienst oder Deskto
 
 ## Visuelle Übersicht (Bild)
 
-![Diagramm, das die Preprocess‑Image‑für‑OCR‑Pipeline zeigt: Eingabe → Binärschwelle → Denoise → OCR‑Engine → Ausgabetext](preprocess-ocr-pipeline.png "Preprocess‑Image‑für‑OCR‑Pipeline")
+
 
 *Alt‑Text:* *Illustration der Preprocess‑Image‑für‑OCR‑Pipeline*
 
@@ -333,6 +333,6 @@ Wenn Sie die obigen Schritte befolgen, werden Sie eine deutlich höhere Genauigk
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man AspOCR verwendet: Bild‑OCR‑Filter für .NET vorverarbeiten](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Wie man den Schwellenwert bei der OCR‑Bilderkennung einstellt](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [Wie man Text aus einem Bild mit Aspose.OCR für .NET extrahiert](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Wie man AspOCR verwendet: Bild‑OCR‑Filter für .NET vorverarbeiten](/ocr/de/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Wie man den Schwellenwert bei der OCR‑Bilderkennung einstellt](/ocr/de/net/ocr-settings/set-threshold-value/)
+- [Wie man Text aus einem Bild mit Aspose.OCR für .NET extrahiert](/ocr/de/net/text-recognition/get-recognition-result/)

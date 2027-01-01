@@ -301,6 +301,6 @@ namespace ImageToEpubDemo
 
 ## 接下來你應該學習什麼？
 
-- [使用 Aspose.OCR 以語言選擇擷取圖像文字的 C# 範例](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [使用 Aspose.OCR .NET 從圖像擷取文字](/ocr/english/net/image-and-drawing-recognition/)
-- [從圖像擷取文字 – 使用 Aspose.OCR for .NET 進行 OCR 最佳化](/ocr/english/net/ocr-optimization/)
+- [使用 Aspose.OCR 以語言選擇擷取圖像文字的 C# 範例](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [使用 Aspose.OCR .NET 從圖像擷取文字](/ocr/zh-hant/net/image-and-drawing-recognition/)
+- [從圖像擷取文字 – 使用 Aspose.OCR for .NET 進行 OCR 最佳化](/ocr/zh-hant/net/ocr-optimization/)

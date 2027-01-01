@@ -221,4 +221,4 @@ Si vous êtes prêt à aller plus loin, essayez de remplacer le logger basé sur
 
 Bon codage, et que vos journaux soient toujours aussi clairs que vos résultats OCR !
 
-![capture d'écran de comment consigner l'AI](image.png "exemple de consigne d'AI")
+

@@ -41,7 +41,7 @@ url: /hi/python-java/general/how-to-ocr-roi-in-python-how-to-set-preprocessing/
 
 यदि आपके पास ये सब है, तो बढ़िया—आइए सीधे कोड में कूदते हैं।
 
-![ROI बॉक्सों को दिखाते हुए OCR ROI डायग्राम](ocr-roi.png "OCR ROI उदाहरण")
+
 
 *Alt text: इनवॉइस इमेज पर ROI बॉक्स दिखाते हुए OCR ROI डायग्राम*
 

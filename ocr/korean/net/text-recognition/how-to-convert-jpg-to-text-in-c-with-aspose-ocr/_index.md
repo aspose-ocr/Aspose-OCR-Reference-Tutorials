@@ -208,6 +208,6 @@ Console.WriteLine("Text saved to output.txt");
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 동작 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [C#에서 OCR 수행 방법 – Aspose OCR을 사용해 이미지에서 텍스트 추출](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-with-aspose/)
-- [Aspose OCR으로 C#에서 이미지 → 텍스트 변환 – 단계별 가이드](/ocr/english/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
-- [Aspose.OCR을 사용한 언어 선택으로 이미지 텍스트 추출 C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [C#에서 OCR 수행 방법 – Aspose OCR을 사용해 이미지에서 텍스트 추출](/ocr/ko/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-with-aspose/)
+- [Aspose OCR으로 C#에서 이미지 → 텍스트 변환 – 단계별 가이드](/ocr/ko/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
+- [Aspose.OCR을 사용한 언어 선택으로 이미지 텍스트 추출 C#](/ocr/ko/net/ocr-configuration/ocr-operation-with-language-selection/)

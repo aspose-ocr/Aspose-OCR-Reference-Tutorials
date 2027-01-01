@@ -66,7 +66,7 @@ var image = Image.Load(imagePath);
 
 Dosya çalıştırılabilir dosyanızla aynı klasörde değilse yolu ona göre ayarlayın. `Image.Load` çağrısı **görüntü metnini** OCR motorunun anlayabileceği iç temsil biçimine **dönüştürür**.
 
-![how to use aspose OCR example](/images/aspose-ocr-korean.png "how to use aspose OCR to recognize Korean text")
+
 
 *Görsel alt metni: “Korece bir sokak işareti gösteren aspose OCR örneği.”*
 

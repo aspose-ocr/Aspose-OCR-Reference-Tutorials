@@ -236,6 +236,6 @@ catch (Exception ex)
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετα χαρακτηριστικά API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να χρησιμοποιήσετε OCR σε C# – Εξαγωγή κειμένου από αρχεία εικόνας](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-files/)
-- [Μετατροπή εικόνας σε κείμενο σε C# με Aspose OCR – Οδηγός βήμα‑βήμα](/ocr/english/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
-- [Πώς να εκτελέσετε OCR σε C# – Εξαγωγή κειμένου και εγγραφή JSON](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-and-write-json/)
+- [Πώς να χρησιμοποιήσετε OCR σε C# – Εξαγωγή κειμένου από αρχεία εικόνας](/ocr/el/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-files/)
+- [Μετατροπή εικόνας σε κείμενο σε C# με Aspose OCR – Οδηγός βήμα‑βήμα](/ocr/el/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
+- [Πώς να εκτελέσετε OCR σε C# – Εξαγωγή κειμένου και εγγραφή JSON](/ocr/el/net/text-recognition/how-to-perform-ocr-in-c-extract-text-and-write-json/)

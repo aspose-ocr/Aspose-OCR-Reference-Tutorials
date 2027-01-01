@@ -249,4 +249,4 @@ foreach (var region in ocrResult.Regions)
 
 --- 
 
-![пример выравнивания изображения](deskew_example.png)
+

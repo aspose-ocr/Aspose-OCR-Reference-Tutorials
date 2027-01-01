@@ -107,7 +107,7 @@ Total: $1,234.56
 
 İçerik, beslediğiniz resme bağlı olarak değişecektir, ancak anlamsız karakterler yerine düzgün biçimlendirilmiş bir metin bloğu görmelisiniz.
 
-![OCR hattını gösteren diyagram – OCR çalıştırma, ön işleme, yükleme, tanıma](/images/ocr-pipeline.png "OCR çalıştırma hattı diyagramı")
+
 
 ### Her Adım Neden Önemli
 

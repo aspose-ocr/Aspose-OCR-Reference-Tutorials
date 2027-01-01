@@ -193,4 +193,4 @@ Klaar voor de volgende stap? Probeer het ROI‑rechthoek te wijzigen om op versc
 
 Heb je meer vragen over OCR, beeld‑preprocessing, of Java‑integratie? Laat een reactie achter, en happy coding! 
 
-![Voorbeeld van hoe OCR te gebruiken](/images/ocr-demo.png "hoe OCR te gebruiken – Java‑voorbeeld dat preprocessing en resultaat toont")
+

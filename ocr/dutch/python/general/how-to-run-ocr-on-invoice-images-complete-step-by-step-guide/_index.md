@@ -258,4 +258,4 @@ Volgende stappen? Breid de pipeline uit om **sleutelvelden te extraheren** (fact
 
 Happy coding, en moge je OCR‑resultaten altijd kristalhelder zijn! 
 
-![hoe OCR uit te voeren op een factuurafbeelding](ocr_invoice_example.png "hoe OCR uit te voeren op factuur")
+

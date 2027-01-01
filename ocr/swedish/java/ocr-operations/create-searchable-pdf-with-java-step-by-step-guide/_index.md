@@ -54,7 +54,7 @@ implementation 'com.aspose:aspose-ocr:23.9'
 
 Nu när förutsättningarna är avklarade, låt oss dyka ner i koden.
 
-![Skapa sökbar PDF‑illustration som visar ett skannat dokument som blir sökbar text](/images/create-searchable-pdf.png)
+
 
 *Bildtext: skapa sökbar pdf‑illustration*
 

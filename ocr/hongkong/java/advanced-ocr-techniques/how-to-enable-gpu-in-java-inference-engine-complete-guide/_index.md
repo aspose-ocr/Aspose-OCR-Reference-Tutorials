@@ -182,6 +182,6 @@ engine.initialize();
 
 以下教學涵蓋與本指南緊密相關的主題，建立在本教學示範的技巧之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通其他 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何使用 OCR - 使用 Aspose.OCR for Java 的進階技術](/ocr/english/java/advanced-ocr-techniques/)
-- [如何從 URL 提取圖像文字，使用 Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [如何使用 Aspose.OCR 進行語言圖像文字 OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [如何使用 OCR - 使用 Aspose.OCR for Java 的進階技術](/ocr/zh-hant/java/advanced-ocr-techniques/)
+- [如何從 URL 提取圖像文字，使用 Aspose.OCR for Java](/ocr/zh-hant/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [如何使用 Aspose.OCR 進行語言圖像文字 OCR](/ocr/zh-hant/java/ocr-operations/perform-ocr-language-selection/)

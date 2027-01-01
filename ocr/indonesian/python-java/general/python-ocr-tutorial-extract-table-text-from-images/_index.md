@@ -45,7 +45,7 @@ Dalam panduan ini kami akan membahas skenario dunia nyata: membaca tabel dari ga
 
 Jika Anda sudah memiliki semua itu, mari mulai—tanpa basa‑basi, hanya kode yang dapat langsung dipakai.
 
-![python ocr tutorial example of table region](table_region_example.png){alt="contoh tutorial ocr python yang menunjukkan wilayah tabel"}
+
 
 ## Langkah 1: Instal dan Impor Aspose OCR
 

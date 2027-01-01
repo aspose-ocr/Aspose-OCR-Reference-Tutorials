@@ -265,6 +265,6 @@ Program ukazuje **stažení všech zdrojů**, **hromadné stažení** a další.
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Stáhnout OCR jazykový model v C# s Aspose – Kompletní průvodce](/ocr/english/net/ocr-configuration/download-ocr-language-model-in-c-with-aspose-full-guide/)
-- [Jak zkontrolovat podporu OCR jazyků v C# – Kompletní průvodce](/ocr/english/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/)
-- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Stáhnout OCR jazykový model v C# s Aspose – Kompletní průvodce](/ocr/cs/net/ocr-configuration/download-ocr-language-model-in-c-with-aspose-full-guide/)
+- [Jak zkontrolovat podporu OCR jazyků v C# – Kompletní průvodce](/ocr/cs/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/)
+- [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/cs/net/ocr-configuration/ocr-operation-with-language-selection/)

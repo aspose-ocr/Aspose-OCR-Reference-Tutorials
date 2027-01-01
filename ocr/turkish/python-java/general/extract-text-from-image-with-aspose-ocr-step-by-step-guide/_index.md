@@ -192,4 +192,4 @@ Bir sonraki adıma hazır mısınız? Bu betiği bir Flask API'sine entegre etme
 
 Kodlamaktan keyif alın ve çıkarılan metniniz her zaman temiz olsun!  
 
-![Aspose OCR kullanarak görüntüden metin çıkarma sürecini gösteren iş akışı diyagramı](workflow.png){: .center-image alt="Aspose OCR kullanarak görüntüden metin çıkarma sürecini gösteren iş akışı diyagramı"}
+

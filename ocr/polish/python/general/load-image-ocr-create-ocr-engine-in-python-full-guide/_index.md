@@ -224,7 +224,7 @@ Jeśli obraz jest brakujący, skrypt elegancko zgłasza problem zamiast się zaw
 
 ## Przegląd wizualny
 
-![Diagram ładowania obrazu OCR pokazujący tworzenie silnika, obsługę błędów i ekstrakcję tekstu](load_image_ocr_diagram.png "Przebieg ładowania obrazu OCR")
+
 
 *Tekst alternatywny: diagram ładowania obrazu OCR ilustrujący kroki tworzenia silnika OCR, ładowania obrazu, obsługi błędów i ekstrakcji tekstu.*
 

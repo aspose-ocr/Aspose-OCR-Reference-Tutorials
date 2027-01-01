@@ -36,7 +36,7 @@ url: /zh/net/text-recognition/c-ocr-tutorial-batch-ocr-processing-for-scanned-ti
 
 无需除已有 OCR SDK 之外的外部库，代码可直接在 .NET 6+ 上运行。准备好了吗？让我们动手实践。
 
-![Diagram of OCR pipeline for batch processing of a multi‑page TIFF](/images/ocr-pipeline.png "c# OCR tutorial diagram")
+
 
 *图片替代文字：c# OCR 教程示意图，展示多页 TIFF 文件的批量 OCR 处理流程。*
 

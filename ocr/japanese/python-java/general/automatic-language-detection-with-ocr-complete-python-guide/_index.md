@@ -225,6 +225,6 @@ python automatic_language_detection_ocr.py
 
 ## 次に学ぶべきことは？
 
-- [Aspose.OCRを使用した言語付き画像テキストのOCR方法](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Aspose.OCRを使用したC#での言語選択付き画像テキスト抽出](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Aspose OCRで複数言語のテキスト画像を認識](/ocr/english/net/ocr-settings/working-with-different-languages/)
+- [Aspose.OCRを使用した言語付き画像テキストのOCR方法](/ocr/ja/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose.OCRを使用したC#での言語選択付き画像テキスト抽出](/ocr/ja/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose OCRで複数言語のテキスト画像を認識](/ocr/ja/net/ocr-settings/working-with-different-languages/)

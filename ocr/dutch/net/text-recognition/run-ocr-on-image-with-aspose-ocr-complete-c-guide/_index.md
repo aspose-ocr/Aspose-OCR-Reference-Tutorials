@@ -107,7 +107,7 @@ Total: $1,234.56
 
 De exacte inhoud hangt af van de afbeelding die je invoert, maar je zou een netjes geformatteerd tekstblok moeten zien in plaats van onzin.
 
-![Diagram dat de OCR‑pipeline toont – OCR op afbeelding, voorbewerken, laden, herkennen](/images/ocr-pipeline.png "OCR‑pipeline diagram voor afbeelding")
+
 
 ### Waarom elke stap belangrijk is
 

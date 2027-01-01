@@ -39,7 +39,7 @@ url: /hi/net/text-recognition/extract-text-from-png-complete-c-batch-ocr-tutoria
 
 बस इतना ही। यदि आपके पास ये सब हैं, तो आप शुरू करने के लिए तैयार हैं।
 
-![C# बैच OCR का उपयोग करके PNG से टेक्स्ट निकालें](image.png "PNG से टेक्स्ट निकालने का डेमो स्क्रीनशॉट")
+
 
 *छवि वैकल्पिक पाठ: “C# बैच OCR का उपयोग करके PNG से टेक्स्ट निकालें”*
 

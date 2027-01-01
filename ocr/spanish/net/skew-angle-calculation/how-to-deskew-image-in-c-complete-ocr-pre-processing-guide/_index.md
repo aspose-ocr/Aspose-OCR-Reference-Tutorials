@@ -242,7 +242,7 @@ Si la salida se ve distorsionada, verifica que la imagen fuente no esté rotada 
 
 ## Ejemplo de imagen (Ayuda visual)
 
-![ejemplo de cómo enderezar una imagen](/images/deskew-example.png)
+
 
 *La imagen muestra un antes/después de un escaneo ruidoso rotado 12° que ha sido enderezado y limpiado.*
 

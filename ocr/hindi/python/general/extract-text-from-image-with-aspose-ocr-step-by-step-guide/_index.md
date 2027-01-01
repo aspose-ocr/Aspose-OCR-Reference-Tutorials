@@ -196,7 +196,7 @@ python extract_invoice.py
 
 ---
 
-![इमेज से टेक्स्ट निकालने का उदाहरण](extract_text_image.png "Aspose OCR के साथ इमेज से टेक्स्ट निकालें")
+
 
 ---
 

@@ -230,4 +230,4 @@ Hindi: नमस्ते दुनिया! यह एक परीक्ष�
 
 コーディングを楽しんで、テキスト抽出の冒険がエラーなく進むことを願っています！
 
-![how to perform OCR example](/images/ocr-demo.png "how to perform OCR example")
+

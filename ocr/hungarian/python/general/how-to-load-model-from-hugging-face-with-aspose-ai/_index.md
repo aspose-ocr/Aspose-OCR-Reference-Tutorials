@@ -212,7 +212,7 @@ Miközben az alap **set gpu layers** sor (`cfg.gpu_layers = 30`) a legtöbb eset
 
 ## Vizuális áttekintés
 
-![Hogyan töltsünk be modellt a hugging face-ről diagram](image.png)
+
 
 *Alt szöveg:* Diagram, amely bemutatja **hogyan töltsünk be modellt a Hugging Face-ről** az Aspose AI használatával és hogy hol alkalmazzák a GPU rétegeket.
 
@@ -246,6 +246,6 @@ Próbáld ki,
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Képből szöveg kinyerése Aspose OCR-rel – Lépésről‑lépésre útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Hogyan állítsuk be az Aspose OCR licencet és ellenőrizzük Java-ban](/ocr/english/java/ocr-basics/set-license/)
-- [Hogyan OCR-eljük a képszöveget nyelv szerint az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Képből szöveg kinyerése Aspose OCR-rel – Lépésről‑lépésre útmutató](/ocr/hu/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Hogyan állítsuk be az Aspose OCR licencet és ellenőrizzük Java-ban](/ocr/hu/java/ocr-basics/set-license/)
+- [Hogyan OCR-eljük a képszöveget nyelv szerint az Aspose.OCR használatával](/ocr/hu/java/ocr-operations/perform-ocr-language-selection/)

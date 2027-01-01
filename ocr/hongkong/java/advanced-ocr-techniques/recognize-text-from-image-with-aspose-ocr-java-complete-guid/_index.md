@@ -64,7 +64,7 @@ url: /zh-hant/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose
 
 > **先決條件** – Java 8 或更新版本、基本的 Maven/Gradle 環境，以及你想要掃描的圖像（JPEG、PNG、BMP）。不需要先前的 OCR 經驗。
 
-![recognize text from image example](/images/ocr-example.png "Example of recognizing text from image using Aspose OCR")
+
 
 ## 從圖像辨識文字 – 完整 Java 範例
 
@@ -238,6 +238,6 @@ my-ocr-project/
 
 以下教學涵蓋與本指南緊密相關的主題，建立在所示技巧之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在專案中探索其他實作方式。
 
-- [使用 Aspose.OCR 依語言 OCR 圖像文字](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [使用 Aspose.OCR 偵測區域模式從圖像擷取文字（Java）](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [使用 Aspose.OCR BufferedImage 在 Java 中將圖像轉換為文字](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [使用 Aspose.OCR 依語言 OCR 圖像文字](/ocr/zh-hant/java/ocr-operations/perform-ocr-language-selection/)
+- [使用 Aspose.OCR 偵測區域模式從圖像擷取文字（Java）](/ocr/zh-hant/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [使用 Aspose.OCR BufferedImage 在 Java 中將圖像轉換為文字](/ocr/zh-hant/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

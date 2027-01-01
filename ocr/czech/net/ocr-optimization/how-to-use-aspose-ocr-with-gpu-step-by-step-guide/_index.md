@@ -29,7 +29,7 @@ Už jste někdy potřebovali během okamžiku zpracovat hromadu naskenovaných f
 
 Považujte to za rychlý průvodce během kávové pauzy — žádné zbytečnosti, jen části, které můžete zkopírovat a vložit do Visual Studia a sledovat, jak se děje magie. Na konci budete mít samostatnou C# konzolovou aplikaci, která běží na jakémkoli moderním Windows počítači s NVIDIA nebo AMD GPU.
 
-![jak používat aspose OCR s GPU](/images/aspose-gpu-example.png)
+
 
 ## Co budete potřebovat
 

@@ -98,7 +98,7 @@ ocrEngine.Filters.Add(new ContrastBoostFilter { Level = 1.5 });
 Если вы вставляете изображение, убедитесь, что alt‑текст содержит основной ключевой запрос:
 
 ```markdown
-![c# ocr tutorial preprocessing example](/images/ocr-preprocess.png)
+
 ```
 
 ## Шаг 4: Распознать текст с изображения – момент истины

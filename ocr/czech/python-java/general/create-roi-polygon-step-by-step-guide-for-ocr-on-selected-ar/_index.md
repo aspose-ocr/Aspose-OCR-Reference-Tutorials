@@ -199,7 +199,7 @@ Pokud vás zajímá **ocr on selected area** pro složitější dokumenty –�
 
 ### Vizuální přehled  
 
-![Diagram showing two ROI polygons on a sample image](roi_diagram.png){alt="příklad vytvoření ROI polygonu ukazující dvě vybrané oblasti"}
+
 
 Diagram ilustruje, jak se dva obdélníky (modrý a zelený) mapují na podkladový obrázek a přesně ukazují, co OCR engine přečte.
 

@@ -219,6 +219,6 @@ System.out.println("Text saved to " + outputPath);
 
 以下教程紧密围绕本指南中展示的技术，提供完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在自己的项目中探索替代实现方案。
 
-- [如何使用 Aspose.OCR for Java 从 TIFF 中提取文本](/ocr/english/java/ocr-operations/recognize-tiff/)
-- [使用 Aspose.OCR BufferedImage 在 Java 中将图像转换为文本](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [使用 Aspose.OCR 进行语言识别的图像文字 OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [如何使用 Aspose.OCR for Java 从 TIFF 中提取文本](/ocr/zh/java/ocr-operations/recognize-tiff/)
+- [使用 Aspose.OCR BufferedImage 在 Java 中将图像转换为文本](/ocr/zh/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [使用 Aspose.OCR 进行语言识别的图像文字 OCR](/ocr/zh/java/ocr-operations/perform-ocr-language-selection/)

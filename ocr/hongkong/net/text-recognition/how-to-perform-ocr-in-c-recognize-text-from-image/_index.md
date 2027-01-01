@@ -208,7 +208,7 @@ foreach (var file in Directory.GetFiles(@"images", "*.jpg"))
 
 ## 視覺概覽
 
-![在 C# 中執行 OCR 範例](ocr-example.png "在 C# 中執行 OCR 範例")
+
 
 *此螢幕截圖顯示執行範例程式碼後的完整主控台輸出。*
 

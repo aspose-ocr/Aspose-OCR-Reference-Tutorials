@@ -189,7 +189,7 @@ Buradan aşağıdakileri keşfedebilirsiniz:
 
 Adımları deneyin, yapılandırma seçenekleriyle oynayın ve sıfırdan bir OCR hattı oluşturmakla karşılaştırıldığında ne kadar zaman kazandığınızı çabucak göreceksiniz. İyi kodlamalar!
 
-![Görüntüden metin çıkarmak için OCR iş akışını gösteren diyagram](/images/ocr-workflow.png "görüntüden metin tanıma iş akışı")
+
 
 ---
 

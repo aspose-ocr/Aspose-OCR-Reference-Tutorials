@@ -129,7 +129,7 @@ This is a sample image containing text.
 
 此輸出證明我們已成功 **將影像轉換為文字**。主控台現在會顯示 OCR 引擎偵測到的精確字元，讓你進一步處理、儲存或分析。
 
-![Convert image to text console output](convert-image-to-text.png){alt="將影像轉換為文字的主控台輸出，顯示樣本圖片的辨識文字"}
+
 
 ## Handling Common Edge Cases
 
@@ -250,6 +250,6 @@ Next
 
 以下教學與本指南的技術緊密相關，能進一步延伸本章所示的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/zh-hant/net/text-recognition/get-recognition-result/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/zh-hant/net/image-and-drawing-recognition/recognize-image-from-stream/)

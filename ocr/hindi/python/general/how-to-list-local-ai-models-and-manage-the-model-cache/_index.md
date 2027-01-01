@@ -273,5 +273,5 @@ INFO:root:AI engine ready for inference.
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [कैश्ड मॉडल सूची – कैश फ़ोल्डर कैसे देखें और कैश डायरेक्टरी दिखाएँ](/ocr/english/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
-- [Python में फ़ाइलें कैसे हटाएँ – मॉडल कैश साफ़ करने का ट्यूटोरियल](/ocr/english/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)
+- [कैश्ड मॉडल सूची – कैश फ़ोल्डर कैसे देखें और कैश डायरेक्टरी दिखाएँ](/ocr/hi/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
+- [Python में फ़ाइलें कैसे हटाएँ – मॉडल कैश साफ़ करने का ट्यूटोरियल](/ocr/hi/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)

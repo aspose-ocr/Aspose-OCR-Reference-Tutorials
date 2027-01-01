@@ -97,7 +97,7 @@ Insluiten verwijdert de noodzaak om een apart licentiebestand mee te leveren, ve
 
 > **Pro tip:** Open de *Object Browser* of voer `Assembly.GetExecutingAssembly().GetManifestResourceNames()` uit in een snelle console‑app om elke ingesloten resource te tonen. Dit helpt je typfouten te vermijden wanneer je later **retrieve manifest resource stream**.  
 > 
-> ![how to set aspose license in C# example](path/to/image.png "how to set aspose license in C# example")
+> 
 
 ## Hoe de ingesloten licentie tijdens runtime laden
 

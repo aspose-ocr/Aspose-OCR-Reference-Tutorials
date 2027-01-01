@@ -123,7 +123,7 @@ Hello World
 
 Als de afbeelding onscherp is, zul je merken dat de ruwe tekst vreemde tekens bevat, terwijl de spell‑gecontroleerde regel meestal natuurlijker leest.
 
-![Diagram showing the flow to recognize text from image using Aspose OCR](/images/ocr-flow.png "recognize text from image workflow")
+
 
 *Let op: de alt‑tekst bevat het primaire zoekwoord, wat zowel zoek‑crawlers als schermlezers helpt.*
 

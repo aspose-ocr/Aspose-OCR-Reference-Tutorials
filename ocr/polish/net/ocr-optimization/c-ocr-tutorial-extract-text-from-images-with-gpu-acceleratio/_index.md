@@ -224,4 +224,4 @@ Miłego kodowania i niech Twoje potoki OCR będą zawsze szybkie!
 
 ---
 
-![Diagram przedstawiający przepływ c# ocr tutorial, który ładuje TIFF, przetwarza obraz przy użyciu GPU, wykonuje OCR i wypisuje tekst](csharp-ocr-tutorial-diagram.png "diagram c# ocr tutorial – przetwarzanie obrazu przy użyciu GPU w celu wyodrębnienia tekstu z tiff")
+

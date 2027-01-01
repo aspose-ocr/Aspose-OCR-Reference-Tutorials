@@ -63,7 +63,7 @@ url: /ja/java/ocr-operations/perform-ocr-on-pdf-with-aspose-ocr-in-java-complete
 
 余計なネイティブバイナリや特殊な設定ファイルは不要です。純粋な Java と 1 つの Maven 座標だけで完結します。
 
-![PDF の OCR 実行ワークフローダイアグラム](images/ocr-workflow.png "PDF の OCR ワークフロー")
+
 
 *(Image alt text: PDF の OCR 実行ワークフローダイアグラム)*
 
@@ -229,6 +229,6 @@ Happy coding, and may your PDFs always be searchable!
 
 ## 関連チュートリアル
 
-- [PDF テキストの認識 – Aspose.OCR for Java の OCR 操作](/ocr/english/java/ocr-operations/)
-- [Aspose.OCR for Java における PDF 文書の OCR 認識](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [Aspose.OCR for Java を使用して URL から画像のテキストを抽出する方法](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [PDF テキストの認識 – Aspose.OCR for Java の OCR 操作](/ocr/ja/java/ocr-operations/)
+- [Aspose.OCR for Java における PDF 文書の OCR 認識](/ocr/ja/java/ocr-operations/recognize-pdf/)
+- [Aspose.OCR for Java を使用して URL から画像のテキストを抽出する方法](/ocr/ja/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

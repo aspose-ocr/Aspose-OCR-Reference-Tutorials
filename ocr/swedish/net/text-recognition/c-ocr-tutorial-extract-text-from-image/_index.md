@@ -116,7 +116,7 @@ När du kör programmet bör du se något liknande:
 
 Det är ögonblicket för **convert image to text** som du har väntat på.
 
-![c# OCR-handledning – exempel på utdata av igenkänd text](/images/ocr-sample-output.png)
+
 
 *Alt text: c# OCR-handledning som visar extraherad text från en JPEG‑bild.*
 

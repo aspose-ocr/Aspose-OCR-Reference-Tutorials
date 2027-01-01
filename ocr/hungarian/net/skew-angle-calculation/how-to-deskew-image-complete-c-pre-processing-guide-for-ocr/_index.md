@@ -131,7 +131,7 @@ Thank you for your business!
 
 Ha a kimenet összezavarodott, ellenőrizd az eredeti képet – túlzott elmosódás vagy extrém sötétség további előfeldolgozást igényelhet (pl. SharpenFilter).
 
-![hogyan lehet kiegyenlíteni a kép dőlését példája](images/deskewed_example.png "hogyan lehet kiegyenlíteni a kép dőlését – elő- és utófeldolgozás")
+
 
 *A fenti kép bal oldalon az eredeti ferde beolvasás, jobb oldalon a korrigált, zajcsökkentett, nagy kontrasztú változat.*
 

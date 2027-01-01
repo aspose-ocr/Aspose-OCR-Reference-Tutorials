@@ -44,7 +44,7 @@ Bu rehberde gerçek bir senaryoyu adım adım inceleyeceğiz: bir görüntüden 
 
 Eğer bunlara sahipseniz, hadi başlayalım—gereksiz ayrıntı yok, sadece uygulanabilir kod.
 
-![python ocr tutorial example of table region](table_region_example.png){alt="python ocr öğreticisi örneği tablo bölgesini gösteriyor"}
+
 
 ## Adım 1: Aspose OCR'yi Yükleyin ve İçe Aktarın
 

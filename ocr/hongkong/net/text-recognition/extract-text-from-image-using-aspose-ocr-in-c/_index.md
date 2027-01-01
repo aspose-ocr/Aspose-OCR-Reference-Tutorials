@@ -253,6 +253,6 @@ string cleaned = result.Text
 
 以下教學涵蓋與本指南技術緊密相關的主題，並提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在專案中探索其他實作方式。
 
-- [使用 Aspose.OCR 於 C# 進行圖像文字提取與語言選擇](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [圖像文字提取 – 使用 Aspose.OCR 於 .NET 的 OCR 優化](/ocr/english/net/ocr-optimization/)
-- [如何使用 Aspose OCR 從串流執行圖像文字提取](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [使用 Aspose.OCR 於 C# 進行圖像文字提取與語言選擇](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [圖像文字提取 – 使用 Aspose.OCR 於 .NET 的 OCR 優化](/ocr/zh-hant/net/ocr-optimization/)
+- [如何使用 Aspose OCR 從串流執行圖像文字提取](/ocr/zh-hant/net/image-and-drawing-recognition/recognize-image-from-stream/)

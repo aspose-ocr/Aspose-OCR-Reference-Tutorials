@@ -227,6 +227,6 @@ Bir deneyin, görüntü ön işleme ayarlarını değiştirin ve OCR motorunun a
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose OCR ile Çoklu Dillerde Metin Görüntüsü Tanıma](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Görüntüden Metin Çıkarma – Aspose.OCR ile .NET için OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
-- [Görüntüden Metin Çıkarma – Aspose.OCR ile Satır Tanıma](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
+- [Aspose OCR ile Çoklu Dillerde Metin Görüntüsü Tanıma](/ocr/tr/net/ocr-settings/working-with-different-languages/)
+- [Görüntüden Metin Çıkarma – Aspose.OCR ile .NET için OCR Optimizasyonu](/ocr/tr/net/ocr-optimization/)
+- [Görüntüden Metin Çıkarma – Aspose.OCR ile Satır Tanıma](/ocr/tr/net/image-and-drawing-recognition/recognize-line/)

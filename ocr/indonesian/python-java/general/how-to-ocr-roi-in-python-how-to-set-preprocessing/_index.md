@@ -43,7 +43,7 @@ Jika Anda sudah memiliki semua ini, bagus—langsung saja ke kode.
 
 ---
 
-![How to OCR ROI diagram](ocr-roi.png "How to OCR ROI example")
+
 
 *Alt text: diagram cara OCR ROI yang menampilkan kotak‑kotak ROI pada gambar faktur*
 

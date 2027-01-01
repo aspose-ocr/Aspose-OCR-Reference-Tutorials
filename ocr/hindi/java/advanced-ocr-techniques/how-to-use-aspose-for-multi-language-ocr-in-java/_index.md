@@ -275,7 +275,7 @@ A: Aspose OCR Java 8 से लेकर Java 21 तक काम करत�
 
 ---
 
-![Aspose OCR का उपयोग कैसे करें स्क्रीनशॉट](/images/aspose-ocr-demo.png){alt="Java कोड दिखाते हुए Aspose OCR उदाहरण"}
+
 
 [Aspose OCR का उपयोग कैसे करें स्क्रीनशॉट](/images/aspose-ocr-demo.png)
 

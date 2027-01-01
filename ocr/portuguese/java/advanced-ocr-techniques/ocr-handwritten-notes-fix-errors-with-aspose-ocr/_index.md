@@ -252,7 +252,7 @@ Agora você tem uma solução completa de ponta a ponta para **converter notas p
 
 Sinta‑se à vontade para ajustar o exemplo, adicionar seus próprios dicionários e compartilhar suas experiências nos comentários. Feliz codificação!
 
-![Captura de tela mostrando saída de OCR corrigida para notas manuscritas](/images/ocr_handwritten_notes_result.png "saída de OCR de notas manuscritas")
+
 
 ---
 

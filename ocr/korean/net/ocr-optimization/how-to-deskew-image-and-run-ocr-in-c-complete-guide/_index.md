@@ -39,7 +39,7 @@ All of this works with the latest Aspose.OCR .NET NuGet package (v23.11 at t
 
 ---
 
-![이미지 기울기 보정 예시](/images/deskew-example.png "이미지 기울기 보정")
+
 
 *위 이미지는 기울기 보정 전후의 스캔 문서를 보여줍니다.*
 

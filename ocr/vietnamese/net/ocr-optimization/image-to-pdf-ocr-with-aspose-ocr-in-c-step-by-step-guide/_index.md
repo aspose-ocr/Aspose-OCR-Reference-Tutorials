@@ -142,7 +142,7 @@ Cuối cùng, ghi PDF ra đĩa. Chọn một đường dẫn mà ứng dụng c�
 
 Khi bạn mở `result.pdf` trong bất kỳ trình xem PDF nào, bạn sẽ thấy hình ảnh gốc và có thể chọn văn bản Cyrillic đã nhận dạng. Một tìm kiếm nhanh một từ xuất hiện trong ảnh nguồn sẽ làm nổi bật vị trí tương ứng trong PDF.
 
-![OCR conversion result](/images/ocr-conversion.png){alt="Ảnh chụp màn hình cho thấy quá trình chuyển đổi OCR từ hình ảnh sang PDF bằng Aspose OCR trong C#"}
+
 
 ## Ví dụ đầy đủ có thể chạy
 
@@ -228,6 +228,6 @@ Chạy chương trình (`dotnet run`) và xác nhận rằng `result.pdf` xuất
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Trích xuất văn bản từ hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Cách thực hiện OCR trong C# – Trích xuất văn bản từ hình ảnh bằng Aspose OCR](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
-- [Cách trích xuất văn bản từ hình ảnh bằng Aspose.OCR cho .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Trích xuất văn bản từ hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/vi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Cách thực hiện OCR trong C# – Trích xuất văn bản từ hình ảnh bằng Aspose OCR](/ocr/vi/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
+- [Cách trích xuất văn bản từ hình ảnh bằng Aspose.OCR cho .NET](/ocr/vi/net/text-recognition/get-recognition-result/)

@@ -36,7 +36,7 @@ url: /zh-hant/net/text-recognition/how-to-perform-ocr-on-arabic-images-extract-t
 
 就這樣。無需龐大的 SDK，無需雲端金鑰，只要幾行 C# 程式碼。  
 
-![如何在阿拉伯招牌上執行 OCR](/images/arabic_sign.jpg)
+
 
 *Image alt text: 如何在阿拉伯招牌上執行 OCR*  
 

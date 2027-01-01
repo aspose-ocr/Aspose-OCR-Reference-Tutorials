@@ -43,7 +43,7 @@ If you already have these, great—let’s jump straight into the code.
 
 ---
 
-![How to OCR ROI diagram](ocr-roi.png "How to OCR ROI example")
+
 
 *Alt text: how to OCR ROI diagram showing ROI boxes on an invoice image*
 

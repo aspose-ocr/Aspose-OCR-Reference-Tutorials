@@ -81,7 +81,7 @@ print(ocr_result.text[:200])  # Show first 200 characters for sanity check
 
 `ocr_result.text`‑egenskapen innehåller den råa strängen som extraherats från bilden. I detta skede kommer du sannolikt att märka stray‑tecken, radbrytnings‑quirks eller till och med några felstavade ord — exakt det problem vi ville lösa.
 
-![convert image to text workflow](image.png){alt="arbetsflöde för konvertera bild till text diagram"}
+
 
 ---
 

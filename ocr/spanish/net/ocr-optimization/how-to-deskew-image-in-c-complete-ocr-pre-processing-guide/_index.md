@@ -61,7 +61,7 @@ Antes de comenzar, asegúrate de tener:
 
 Eso es todo. Sin bibliotecas nativas adicionales, sin contenedores Docker—solo código gestionado puro.
 
-![Diagrama que muestra cómo corregir la inclinación de una imagen, eliminar ruido, aumentar contraste y luego OCR](/images/ocr-pipeline.png "Flujo de trabajo para corregir la inclinación de una imagen – pasos de preprocesamiento antes del OCR")
+
 
 *Texto alternativo de la imagen: “Flujo de trabajo para corregir la inclinación de una imagen que ilustra los pasos de preprocesamiento para OCR.”*
 
@@ -224,6 +224,6 @@ Siéntete libre de ajustar la combinación de filtros, jugar con resoluciones de
 
 ## Tutoriales relacionados
 
-- [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/es/net/ocr-optimization/preprocessing-filters-for-image/)
+- [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/es/net/ocr-optimization/prepare-rectangles/)
+- [How to Set Threshold Value in OCR Image Recognition](/ocr/es/net/ocr-settings/set-threshold-value/)

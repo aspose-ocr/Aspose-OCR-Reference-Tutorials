@@ -59,7 +59,7 @@ W tym samouczku zobaczysz dokładnie **jak wykonać OCR** przy użyciu bibliotek
 
 ---
 
-![Diagram ilustrujący, jak wykonać OCR przy użyciu Aspose.OCR w C#](ocr-flow.png "jak wykonać OCR")
+
 
 ## Czego się nauczysz
 
@@ -237,6 +237,6 @@ Szczęśliwego kodowania i niech twoje wyodrębnianie tekstu będzie zawsze dok�
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak używać Aspose OCR do uzyskania wyniku JSON w rozpoznawaniu obrazów](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Wyodrębnij tekst z obrazu C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Jak wyodrębnić tekst z obrazu przy użyciu Aspose.OCR dla .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Jak używać Aspose OCR do uzyskania wyniku JSON w rozpoznawaniu obrazów](/ocr/pl/net/text-recognition/get-result-as-json/)
+- [Wyodrębnij tekst z obrazu C# z wyborem języka przy użyciu Aspose.OCR](/ocr/pl/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Jak wyodrębnić tekst z obrazu przy użyciu Aspose.OCR dla .NET](/ocr/pl/net/text-recognition/get-recognition-result/)

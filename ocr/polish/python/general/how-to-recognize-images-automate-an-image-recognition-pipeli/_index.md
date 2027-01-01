@@ -38,7 +38,7 @@ W tym samouczku przeprowadzimy Cię przez kompletny, gotowy do uruchomienia przy
 
 > **Wymagania wstępne:** Python 3.8+, podstawowa znajomość funkcji i pętli oraz kilka plików obrazów (lub ścieżek), które chcesz przetworzyć. Do podstawowego przykładu nie są potrzebne zewnętrzne biblioteki, ale wspomnimy, gdzie można podłączyć prawdziwe SDK AI.
 
-![Diagram jak rozpoznawać obrazy w potoku przetwarzania wsadowego](pipeline.png "Diagram rozpoznawania obrazów")
+
 
 ## Krok 1: Grupowanie obrazów – Jak efektywnie grupować obrazy
 

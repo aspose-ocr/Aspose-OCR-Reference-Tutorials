@@ -239,4 +239,4 @@ Cobalah dengan beberapa foto berbeda, mainkan radius filter, dan saksikan akuras
 
 Selamat coding, semoga OCR Anda selalu membaca dengan bersih! 
 
-![contoh preprocess image OCR](/images/preprocess-image-ocr.png "preprocess image OCR – sebelum dan sesudah pemrosesan")
+

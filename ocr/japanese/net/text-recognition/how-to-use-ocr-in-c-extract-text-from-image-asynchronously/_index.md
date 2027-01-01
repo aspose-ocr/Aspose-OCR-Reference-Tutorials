@@ -195,7 +195,7 @@ All of these extensions still rely on the core steps we covered: initializing th
 
 ## Visual Summary
 
-![how to use OCR example](/images/ocr-example.png "how to use OCR in C# with Aspose OCR")
+
 
 *The diagram above illustrates the flow from loading an image to receiving the recognized text.*
 

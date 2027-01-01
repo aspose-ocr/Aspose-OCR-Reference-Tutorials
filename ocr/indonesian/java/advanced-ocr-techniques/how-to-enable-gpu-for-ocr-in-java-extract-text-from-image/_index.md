@@ -259,7 +259,7 @@ Siap untuk langkah selanjutnya? Cobalah mengalirkan output OCR ke pipeline pemro
 
 ---
 
-![Diagram showing how to enable GPU in Aspose OCR Java code – how to enable gpu](gpu-ocr-diagram.png)
+
 
 [Diagram showing how to enable GPU in Aspose OCR Java code – how to enable gpu](gpu-ocr-diagram.png)
 

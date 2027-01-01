@@ -27,7 +27,7 @@ url: /ja/net/ocr-optimization/how-to-use-aspose-ocr-with-gpu-step-by-step-guide/
 
 コーヒーブレイク程度の手順です—余計な説明は省き、Visual Studio にコピペしてすぐに動かせるコードだけを提供します。最後まで読めば、NVIDIA または AMD GPU を搭載した最新の Windows マシンで動作する、自己完結型の C# コンソール アプリが手に入ります。
 
-![GPU で Aspose OCR を使用する方法](/images/aspose-gpu-example.png)
+
 
 ## 必要なもの
 

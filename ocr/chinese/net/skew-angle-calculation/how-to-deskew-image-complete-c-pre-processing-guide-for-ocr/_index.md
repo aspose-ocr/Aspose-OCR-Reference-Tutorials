@@ -128,7 +128,7 @@ Thank you for your business!
 
 如果输出乱码，请检查原始图像——过度模糊或极暗可能需要额外的预处理（例如 `SharpenFilter`）。
 
-![如何校正图像倾斜示例](images/deskewed_example.png "如何校正图像倾斜 – 前后对比")
+
 
 *上图左侧为原始倾斜扫描，右侧为校正、去噪并提升对比度后的效果。*
 

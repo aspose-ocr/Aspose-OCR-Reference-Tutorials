@@ -65,7 +65,7 @@ Ebben az oktatóanyagban egy gyakorlati, vég‑től‑végéig példán kereszt
 
 Nincs szükség extra natív binárisokra, nincs rejtélyes konfigurációs fájl – csak tiszta Java és egyetlen Maven koordináta.
 
-![OCR végrehajtása PDF-en munkafolyamat diagram](images/ocr-workflow.png "OCR végrehajtása PDF-en munkafolyamat")
+
 
 *(Kép alt szöveg: OCR végrehajtása PDF-en munkafolyamat diagram)*
 
@@ -231,6 +231,6 @@ Boldog kódolást, és legyenek a PDF‑eid mindig kereshetők!
 
 ## Kapcsolódó oktatóanyagok
 
-- [PDF szöveg felismerése – OCR műveletek Aspose.OCR Java-val](/ocr/english/java/ocr-operations/)
-- [OCR PDF dokumentumok felismerése Aspose.OCR Java-ban](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [Hogyan nyerjünk ki szöveget képből URL‑ről Aspose.OCR Java-val](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [PDF szöveg felismerése – OCR műveletek Aspose.OCR Java-val](/ocr/hu/java/ocr-operations/)
+- [OCR PDF dokumentumok felismerése Aspose.OCR Java-ban](/ocr/hu/java/ocr-operations/recognize-pdf/)
+- [Hogyan nyerjünk ki szöveget képből URL‑ről Aspose.OCR Java-val](/ocr/hu/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

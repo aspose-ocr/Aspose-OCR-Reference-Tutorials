@@ -47,7 +47,7 @@ Nincs külső szolgáltatás, nincs kézi másolás‑beillesztés – csak tisz
 
 Ha valamelyik hiányzik, most állj meg és telepítsd őket; a további útmutató feltételezi, hogy már rendelkezésre állnak.
 
-![How to batch OCR example](/images/how-to-batch-ocr.png "how to batch ocr diagram")
+
 
 ## 1. lépés: Az Aspose.OCR NuGet csomag telepítése
 

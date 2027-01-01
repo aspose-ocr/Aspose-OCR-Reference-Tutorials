@@ -63,7 +63,7 @@ Dalam tutorial ini kami akan memandu Anda melalui solusi praktis yang memungkink
 
 Jika semua sudah siap, bagus—mari kita mulai.
 
-![Create searchable PDF example](image-create-searchable-pdf.png){alt="Buat PDF yang dapat dicari menggunakan Aspose OCR di C#"}
+
 
 ## Buat PDF yang Dapat Dicari – Ikhtisar Langkah‑per‑Langkah
 
@@ -267,6 +267,6 @@ Cobalah, sesuaikan daftar bahasa, dan saksikan PDF Anda langsung menjadi dapat d
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Extract image text C# with language selection using Aspose.OCR](/ocr/id/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose.OCR के साथ .NET में PDF को OCR कैसे करें](/ocr/hindi/net/text-recognition/recognize-pdf/)
 - [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)

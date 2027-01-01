@@ -212,7 +212,7 @@ foreach (var file in Directory.GetFiles(@"images", "*.jpg"))
 
 ## विज़ुअल ओवरव्यू
 
-![how to perform OCR example in C#](ocr-example.png "how to perform OCR example in C#")
+
 
 *स्क्रीनशॉट में सैंपल कोड चलाने के बाद पूरा कंसोल आउटपुट दिखाया गया है।*
 

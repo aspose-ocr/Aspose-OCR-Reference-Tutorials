@@ -271,4 +271,4 @@ Em seguida, você pode explorar:
 
 Tente, ajuste os limites de confiança e veja seu fluxo de processamento de documentos se tornar simples. Tem mais perguntas ou um caso de uso interessante para compartilhar? Deixe um comentário abaixo—feliz OCR!
 
-![exemplo de execução de OCR em PNG](run-ocr-on-png.png "executar OCR em PNG – exemplo visual do resultado OCR")
+

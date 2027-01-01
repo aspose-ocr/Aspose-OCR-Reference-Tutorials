@@ -225,10 +225,10 @@ This is a sample image for OCR testing.
 
 如有任何問題或發現好用的技巧，歡迎留言分享——祝開發順利！
 
-![How to perform OCR example](/images/ocr-example.png "How to perform OCR in C# – visual overview")
+
 
 ## 相關教學
 
-- [使用 Aspose.OCR 於 C# 進行語言選擇的影像文字擷取](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [將影像轉換為文字 – 從 URL 執行 OCR](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [如何 OCR 影像 – 在 OCR 影像辨識中執行 OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [使用 Aspose.OCR 於 C# 進行語言選擇的影像文字擷取](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [將影像轉換為文字 – 從 URL 執行 OCR](/ocr/zh-hant/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [如何 OCR 影像 – 在 OCR 影像辨識中執行 OCR](/ocr/zh-hant/net/image-and-drawing-recognition/perform-ocr-on-image/)

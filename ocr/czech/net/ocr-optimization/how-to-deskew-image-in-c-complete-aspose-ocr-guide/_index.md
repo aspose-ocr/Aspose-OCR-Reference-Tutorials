@@ -114,7 +114,7 @@ class DeskewExample
 ```
 
 > **Příklad obrázku**  
-> ![příklad opravy zkosení obrazu](/images/deskew-example.png "příklad opravy zkosení obrazu")
+> 
 
 ### Proč nejprve filtr pro opravu zkosení?
 
@@ -275,6 +275,6 @@ Vyzkoušejte to na své vlastní sadě dokumentů, upravte parametry filtrů a s
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak použít AspOCR: Předzpracování filtrů OCR pro obrázek v .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Jak OCR obrázek – Proveďte OCR na obrázku v rozpoznávání OCR obrázků](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [Jak nastavit prahovou hodnotu v rozpoznávání OCR obrázků](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Jak použít AspOCR: Předzpracování filtrů OCR pro obrázek v .NET](/ocr/cs/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Jak OCR obrázek – Proveďte OCR na obrázku v rozpoznávání OCR obrázků](/ocr/cs/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Jak nastavit prahovou hodnotu v rozpoznávání OCR obrázků](/ocr/cs/net/ocr-settings/set-threshold-value/)

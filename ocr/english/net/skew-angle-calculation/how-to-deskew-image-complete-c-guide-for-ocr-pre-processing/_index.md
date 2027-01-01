@@ -125,7 +125,7 @@ Finally, print the extracted text to the console—or write it to a file, a data
 
 The complete program is now runnable. Build and run it, and you should see clean, readable text even though the source picture started out skewed and noisy.
 
-![how to deskew image example](/images/deskew-demo.png "Demo of how to deskew image using Aspose OCR")
+
 
 *The screenshot above shows a before‑and‑after of the deskewed image, illustrating the impact of the preprocessing pipeline.*
 

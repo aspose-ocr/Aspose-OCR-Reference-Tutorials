@@ -95,7 +95,7 @@ ocrEngine.Filters.Add(new ContrastBoostFilter { Level = 1.5 });
 إذا أدرجت صورة، تأكد أن نص alt يحتوي على الكلمة الرئيسية:
 
 ```markdown
-![c# ocr tutorial preprocessing example](/images/ocr-preprocess.png)
+
 ```
 
 ## الخطوة 4: التعرف على النص من الصورة – لحظة الحقيقة

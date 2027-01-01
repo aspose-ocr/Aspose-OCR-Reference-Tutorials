@@ -243,4 +243,4 @@ Jika Anda siap ke langkah berikutnya, coba jalankan pipeline yang sama untuk fil
 
 Punya pertanyaan tentang kasus tepi, penyetelan performa, atau lisensi? Tinggalkan komentar atau hubungi komunitas Aspose—selamat coding!  
 
-![Ekstrak teks dari contoh PNG](extract-text-png.png "Ekstrak teks dari PNG menggunakan Aspose OCR")
+

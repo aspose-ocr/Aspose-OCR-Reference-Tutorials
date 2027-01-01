@@ -184,4 +184,4 @@ namespace AsposeOcrDemo
 
 ---  
 
-![ตัวอย่างการปรับปรุง OCR](/images/aspose-ocr-example.png "การปรับปรุง OCR – ก่อนและหลังการใช้ตัวกรอง")
+

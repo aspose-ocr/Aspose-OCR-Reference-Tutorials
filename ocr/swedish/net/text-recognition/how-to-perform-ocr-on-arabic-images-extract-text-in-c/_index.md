@@ -40,7 +40,7 @@ I den här handledningen får du se en komplett, körbar lösning som **extraher
 
 Det är allt. Inga tunga SDK:er, inga moln‑nycklar, bara några rader C#.
 
-![hur man utför OCR på arabisk skylt](/images/arabic_sign.jpg)
+
 
 *Bildtext: hur man utför OCR på arabisk skylt*
 

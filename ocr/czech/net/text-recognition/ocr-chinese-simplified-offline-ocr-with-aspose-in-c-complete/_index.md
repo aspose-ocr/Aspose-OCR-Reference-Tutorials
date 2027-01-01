@@ -75,7 +75,7 @@ V tomto tutoriálu projdeme plně funkční program v C#, který **načte obráz
 
 > **Požadavky** – Potřebujete .NET 6+ (nebo .NET Framework 4.7.2+), Visual Studio 2022 (nebo libovolné IDE dle vašeho výběru) a platnou Aspose.OCR NuGet licenci. Po stažení jazykových balíčků není potřeba internetové připojení.
 
-![příklad ocr chinese simplified](ocr-chinese-simplified.png "ukázka offline ocr chinese simplified")
+
 
 ## Krok 1: Instalace Aspose.OCR a stažení jazykových balíčků
 
@@ -272,6 +272,6 @@ Máte další otázky ohledně OCR, jazykových balíčků nebo ladění výkonu
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak OCR obrázkový text s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [rozpoznat textový obrázek s Aspose OCR pro více jazyků](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [rozpoznat textový obrázek s Aspose OCR – Kompletní Java OCR tutoriál](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Jak OCR obrázkový text s jazykem pomocí Aspose.OCR](/ocr/cs/java/ocr-operations/perform-ocr-language-selection/)
+- [rozpoznat textový obrázek s Aspose OCR pro více jazyků](/ocr/cs/net/ocr-settings/working-with-different-languages/)
+- [rozpoznat textový obrázek s Aspose OCR – Kompletní Java OCR tutoriál](/ocr/cs/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

@@ -121,7 +121,7 @@ Total: $1,234.56
 Thank you for your business!
 ```
 
-![extract text from scan example](/images/ocr-example.png)
+
 
 *Alt text: C#에서 Aspose OCR을 사용해 스캔에서 텍스트를 추출하는 화면 캡처*
 

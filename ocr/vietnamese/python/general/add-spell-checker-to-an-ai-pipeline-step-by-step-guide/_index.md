@@ -201,6 +201,6 @@ Thử nghiệm với các cấu hình khác nhau và chia sẻ kết quả của
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cải thiện độ chính xác OCR bằng kiểm tra chính tả trong hình ảnh](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
-- [Xử lý hậu OCR – Lấy các lựa chọn ký tự](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [Cách sử dụng AspOCR: Tiền xử lý bộ lọc OCR cho hình ảnh trong .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Cải thiện độ chính xác OCR bằng kiểm tra chính tả trong hình ảnh](/ocr/vi/net/ocr-optimization/result-correction-with-spell-checking/)
+- [Xử lý hậu OCR – Lấy các lựa chọn ký tự](/ocr/vi/net/text-recognition/get-choices-for-recognized-characters/)
+- [Cách sử dụng AspOCR: Tiền xử lý bộ lọc OCR cho hình ảnh trong .NET](/ocr/vi/net/ocr-optimization/preprocessing-filters-for-image/)

@@ -248,6 +248,6 @@ Windows पर वही कोड चलाने से एक पथ प्�
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण-दर-चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API सुविधाओं में निपुण बनने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [Aspose OCR लाइसेंस सेट करने और Java में सत्यापित करने का तरीका](/ocr/english/java/ocr-basics/set-license/)
-- [Aspose.OCR for Java के साथ PDF दस्तावेज़ों को OCR करने का तरीका](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [Aspose.OCR for Java का उपयोग करके URL से छवि से टेक्स्ट निकालने का तरीका](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Aspose OCR लाइसेंस सेट करने और Java में सत्यापित करने का तरीका](/ocr/hi/java/ocr-basics/set-license/)
+- [Aspose.OCR for Java के साथ PDF दस्तावेज़ों को OCR करने का तरीका](/ocr/hi/java/ocr-operations/recognize-pdf/)
+- [Aspose.OCR for Java का उपयोग करके URL से छवि से टेक्स्ट निकालने का तरीका](/ocr/hi/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

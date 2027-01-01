@@ -47,7 +47,7 @@ A következő néhány percben végigvezetünk egy kész‑a‑futtatásra péld
 
 Ha bármelyik hiányzik, szerezd be most—különben a kód nem fog lefordulni.
 
-![kereshető PDF konvertálás példa](convert-pdf-searchable.png){: .center alt="kereshető PDF konvertálás példa"}
+
 
 ## 1. lépés: Az OCR motor inicializálása (a **convert pdf searchable** központja)
 

@@ -35,7 +35,7 @@ Sie fragen sich vielleicht, warum man OCR auf ein Rechteck beschränkt, anstatt 
 
 Das ist alles. Keine zusätzlichen OCR‑Engines, keine nativen Binärdateien, nur reines Java und Aspose.
 
-![Aspose OCR Java Beispiel Screenshot](/images/aspose-ocr-java-example.png "Aspose OCR Java Beispiel zeigt Regionsextraktion")
+
 
 ## Aspose OCR Java Beispiel – Initialisierung der OCR‑Engine
 

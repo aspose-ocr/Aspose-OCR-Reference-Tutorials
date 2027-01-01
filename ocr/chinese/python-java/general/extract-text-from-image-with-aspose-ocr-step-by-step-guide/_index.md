@@ -188,4 +188,4 @@ ocr_engine.language = ocr.Language.French  # Example for French invoices
 
 祝编码愉快，愿你的提取文本始终干净整洁！  
 
-![Workflow diagram showing how to extract text from image using Aspose OCR](workflow.png){: .center-image alt="使用 Aspose OCR 从图像中提取文本的工作流"}
+

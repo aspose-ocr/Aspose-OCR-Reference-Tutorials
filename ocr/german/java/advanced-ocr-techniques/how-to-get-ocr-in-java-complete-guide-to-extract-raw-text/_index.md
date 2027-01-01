@@ -63,7 +63,7 @@ Wir verwenden Aspose.OCR für Java, aber die Konzepte gelten für jedes OCR SDK,
 
 Die Voraussetzungen sind minimal: Java 8+ installiert, eine Maven‑kompatible IDE (IntelliJ, Eclipse oder VS Code) und ein Beispielbild mit handschriftlichen Zeichen. Wenn Ihnen etwas fehlt, holen Sie sich einfach das JDK von Oracle und das Bild von Ihrem Handy – kein Problem.
 
-![Diagramm, das den OCR‑Ablauf veranschaulicht und zeigt, wie man OCR‑Rohtext aus einem Bild erhält](/images/ocr-workflow.png){: .center alt="Ablaufdiagramm für das OCR‑Rohtext‑Workflow"}
+
 
 ---
 
@@ -276,6 +276,6 @@ Probieren Sie diese aus und stellen Sie gerne Ihre Fragen in den Kommentaren. Vi
 
 ## Verwandte Tutorials
 
-- [Wie man Bildtext mit Sprache mittels Aspose.OCR OCR‑t](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Text aus Bild Java mit Aspose.OCR im Erkennungs‑Bereich‑Modus extrahieren](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Textbild mit Aspose OCR erkennen – Vollständiges Java OCR‑Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Wie man Bildtext mit Sprache mittels Aspose.OCR OCR‑t](/ocr/de/java/ocr-operations/perform-ocr-language-selection/)
+- [Text aus Bild Java mit Aspose.OCR im Erkennungs‑Bereich‑Modus extrahieren](/ocr/de/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Textbild mit Aspose OCR erkennen – Vollständiges Java OCR‑Tutorial](/ocr/de/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

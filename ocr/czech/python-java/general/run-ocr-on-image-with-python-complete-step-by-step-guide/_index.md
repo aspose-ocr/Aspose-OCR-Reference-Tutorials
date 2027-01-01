@@ -323,6 +323,6 @@ Právě jsme **spustili OCR na obrázku** pomocí Pythonu, prozkoumali celkovou 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou ovládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak nastavit hodnotu prahu v OCR rozpoznávání obrazu](/ocr/english/net/ocr-settings/set-threshold-value/)
-- [Jak použít Aspose OCR pro JSON výsledek v rozpoznávání obrazu](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Extrahovat text z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
+- [Jak nastavit hodnotu prahu v OCR rozpoznávání obrazu](/ocr/cs/net/ocr-settings/set-threshold-value/)
+- [Jak použít Aspose OCR pro JSON výsledek v rozpoznávání obrazu](/ocr/cs/net/text-recognition/get-result-as-json/)
+- [Extrahovat text z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/cs/net/ocr-optimization/)

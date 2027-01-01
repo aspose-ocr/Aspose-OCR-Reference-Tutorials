@@ -257,6 +257,6 @@ engine.getRecognitionOptions().setExtractAreas(true);   // get bounding boxes
 
 निम्नलिखित ट्यूटोरियल्स उन संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर करने में मदद करेंगे।
 
-- [Aspose.OCR for Java का उपयोग करके URL से इमेज से टेक्स्ट निकालना कैसे करें](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-- [Aspose.OCR BufferedImage का उपयोग करके Java में इमेज को टेक्स्ट में बदलना](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-- [Aspose.OCR Detect Areas Mode के साथ Java में इमेज से टेक्स्ट निकालना](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Aspose.OCR for Java का उपयोग करके URL से इमेज से टेक्स्ट निकालना कैसे करें](/ocr/hi/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Aspose.OCR BufferedImage का उपयोग करके Java में इमेज को टेक्स्ट में बदलना](/ocr/hi/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Aspose.OCR Detect Areas Mode के साथ Java में इमेज से टेक्स्ट निकालना](/ocr/hi/java/ocr-operations/perform-ocr-detect-areas-mode/)

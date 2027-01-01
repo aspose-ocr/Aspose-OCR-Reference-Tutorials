@@ -185,7 +185,7 @@ Si vous avez traité un livre multi‑pages, la console affichera le texte netto
 
 Voici une illustration rapide du flux de travail. Le texte alternatif est délibérément optimisé pour le SEO.
 
-![diagramme du flux de travail de comment faire de l'ocr pdf montrant l'initialisation du moteur, le réglage de la langue, les options de rendu, la reconnaissance et l'extraction du texte](/images/ocr-workflow.png)
+
 
 *Le diagramme n’est pas requis pour que le code fonctionne, mais il aide les apprenants visuels à voir où chaque étape s’insère.*
 
@@ -207,6 +207,6 @@ Bon codage, et que vos documents numérisés deviennent enfin consultables !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
+- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/fr/java/ocr-operations/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/fr/java/ocr-operations/perform-ocr-language-selection/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/fr/net/text-recognition/recognize-pdf/)

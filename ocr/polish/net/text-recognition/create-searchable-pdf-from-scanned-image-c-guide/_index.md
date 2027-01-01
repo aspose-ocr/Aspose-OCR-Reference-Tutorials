@@ -42,7 +42,7 @@ Zanim przejdziemy dalej, upewnij się, że masz:
 
 To wszystko — żadnych dodatkowych bibliotek, żadnej szalonej konfiguracji. Gotowy? Zaczynamy.
 
-![Przykład tworzenia przeszukiwalnego PDF](create-searchable-pdf.png "przykład tworzenia przeszukiwalnego pdf")
+
 
 ## Krok 1 – Inicjalizacja silnika OCR (Create Searchable PDF)
 

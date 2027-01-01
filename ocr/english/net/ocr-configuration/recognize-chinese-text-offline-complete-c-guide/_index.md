@@ -203,4 +203,4 @@ Got more scenarios you’re curious about—like handling multi‑page PDFs or c
 
 ---  
 
-![Screenshot of console output showing recognized Chinese text](/images/recognize-chinese-text-console.png "recognize chinese text console output")
+

@@ -233,6 +233,6 @@ my-ocr-project/
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックをカバーしています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose OCRで画像テキストを認識 – 完全Java OCRチュートリアル](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-- [Aspose.OCRで言語別に画像テキストをOCRする方法](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Aspose.OCRの検出領域モードで画像からテキストを抽出（Java）](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Aspose OCRで画像テキストを認識 – 完全Java OCRチュートリアル](/ocr/ja/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Aspose.OCRで言語別に画像テキストをOCRする方法](/ocr/ja/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose.OCRの検出領域モードで画像からテキストを抽出（Java）](/ocr/ja/java/ocr-operations/perform-ocr-detect-areas-mode/)

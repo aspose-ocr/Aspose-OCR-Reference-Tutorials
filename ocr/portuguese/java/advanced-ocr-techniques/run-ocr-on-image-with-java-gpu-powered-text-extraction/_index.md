@@ -201,4 +201,4 @@ Próximos passos? Experimente desativar a flag de GPU para observar a diferença
 
 Bom código, e que seus recibos estejam sempre legíveis!  
 
-![exemplo de execução de OCR em imagem](/images/run-ocr-on-image.png "execução de OCR em imagem – exemplo Java")
+

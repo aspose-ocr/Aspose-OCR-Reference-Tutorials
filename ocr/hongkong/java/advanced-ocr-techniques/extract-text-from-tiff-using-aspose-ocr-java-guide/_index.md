@@ -49,7 +49,7 @@ url: /zh-hant/java/advanced-ocr-techniques/extract-text-from-tiff-using-aspose-o
 
 如果上述條件皆已具備，讓我們開始吧。
 
-![使用 Aspose OCR Java 從 tiff 提取文字 – 平行處理圖示](image.png "說明平行 OCR 處理如何從 tiff 檔案提取文字的圖示")
+
 
 ## 步驟 1：設定您的專案 – 最快速的 Aspose OCR Java 範例
 
@@ -157,6 +157,6 @@ ocrEngine.setEnableStreaming(true);
 
 以下教學與本指南示範的技巧密切相關，提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/zh-hant/java/ocr-basics/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/zh-hant/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [How to extract text from image from URL using Aspose.OCR for Java](/ocr/zh-hant/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

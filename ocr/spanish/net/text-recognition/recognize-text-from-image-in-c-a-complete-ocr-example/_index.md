@@ -60,7 +60,7 @@ En este tutorial recorreremos un **ejemplo de OCR en c#** que utiliza Aspose.OCR
 
 ---
 
-![Diagrama que ilustra el flujo de trabajo de reconocer texto de imagen usando Aspose OCR en C#](/images/ocr-workflow.png "diagrama del flujo de trabajo de reconocer texto de imagen")
+
 
 ## Paso 1: Instalar el paquete NuGet Aspose.OCR
 
@@ -209,6 +209,6 @@ Si este guía te resultó útil, dale una estrella en GitHub, compártela con tu
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Extraer texto de imagen en C# con selección de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [reconocer texto de imagen con Aspose OCR para varios idiomas](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Cómo extraer texto de una imagen usando Aspose.OCR para .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Extraer texto de imagen en C# con selección de idioma usando Aspose.OCR](/ocr/es/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [reconocer texto de imagen con Aspose OCR para varios idiomas](/ocr/es/net/ocr-settings/working-with-different-languages/)
+- [Cómo extraer texto de una imagen usando Aspose.OCR para .NET](/ocr/es/net/text-recognition/get-recognition-result/)

@@ -43,7 +43,7 @@ url: /ar/python-java/general/how-to-ocr-roi-in-python-how-to-set-preprocessing/
 
 إذا كان لديك هذه مسبقًا، رائع—لننتقل مباشرة إلى الكود.
 
-![مخطط كيفية OCR ROI](ocr-roi.png "مثال على OCR ROI")
+
 
 *نص بديل: مخطط يوضح كيفية OCR ROI مع صناديق ROI على صورة فاتورة*
 

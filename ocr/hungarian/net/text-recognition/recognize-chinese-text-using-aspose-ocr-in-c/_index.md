@@ -236,4 +236,4 @@ Boldog kódolást, és ha elakadsz, ne felejtsd el duplán ellenőrizni, hogy a 
 
 --- 
 
-![Diagram az OCR folyamatról a kínai szöveg felismeréséhez](ocr-flow.png)
+

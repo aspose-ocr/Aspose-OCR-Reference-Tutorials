@@ -45,7 +45,7 @@ Không cần dịch vụ bên ngoài, không cần khóa cloud—chỉ cần cod
 
 ---
 
-![ví dụ cách thực hiện OCR](/images/ocr-example.png "cách thực hiện OCR trên tài liệu TIFF")
+
 
 *Văn bản thay thế ảnh: cách thực hiện OCR trên tài liệu TIFF – xem trước văn bản đã trích xuất.*
 

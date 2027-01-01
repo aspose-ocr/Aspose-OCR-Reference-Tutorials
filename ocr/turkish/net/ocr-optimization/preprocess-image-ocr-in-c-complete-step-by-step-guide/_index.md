@@ -239,4 +239,4 @@ Farklı fotoğraflarla deneyin, filter yarıçapını oynayın ve tanıma doğru
 
 İyi kodlamalar, OCR’nuz her zaman temiz okunsun! 
 
-![preprocess image OCR example](/images/preprocess-image-ocr.png "preprocess image OCR – before and after processing")
+

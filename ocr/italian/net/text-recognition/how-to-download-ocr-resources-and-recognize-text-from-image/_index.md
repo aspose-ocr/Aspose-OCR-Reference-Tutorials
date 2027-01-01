@@ -129,7 +129,7 @@ Eseguendo il programma dovrebbe stampare qualcosa del genere:
 
 Questa è la frase Hindi “Hello World” estratta dall'immagine—la prova che hai scaricato con successo le risorse **OCR**, configurato il motore e **riconosciuto il testo da un'immagine**.
 
-![Diagramma su come scaricare le risorse OCR](images/ocr-download-diagram.png "Come scaricare le risorse OCR")
+
 
 *Testo alternativo dell'immagine: Come scaricare le risorse OCR per l'elaborazione offline.*
 

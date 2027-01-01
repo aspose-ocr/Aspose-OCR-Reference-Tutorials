@@ -52,7 +52,7 @@ url: /th/python-java/general/how-to-deskew-image-complete-guide-for-ocr-preproce
 
 ถ้าคุณมีทั้งหมดนี้แล้ว ไปต่อกันเลย
 
-![how to deskew image example](deskew_before_after.png){alt="วิธีแก้ไขการเอียงของภาพ – ก่อนและหลังการแก้ไข"}
+
 
 ## ขั้นตอนที่ 1: ตั้งค่าเอนจิน OCR – วิธีแก้ไขการเอียงของภาพด้วย Python
 
@@ -215,6 +215,6 @@ show_comparison(raw_image, preprocessed)
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [วิธีใช้ AspOCR: ฟิลเตอร์เตรียมภาพ OCR สำหรับ .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [ดึงข้อความจากภาพด้วย C# พร้อมเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [วิธีทำ OCR ภาพ – ทำ OCR บนภาพใน OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [วิธีใช้ AspOCR: ฟิลเตอร์เตรียมภาพ OCR สำหรับ .NET](/ocr/th/net/ocr-optimization/preprocessing-filters-for-image/)
+- [ดึงข้อความจากภาพด้วย C# พร้อมเลือกภาษาโดยใช้ Aspose.OCR](/ocr/th/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [วิธีทำ OCR ภาพ – ทำ OCR บนภาพใน OCR Image Recognition](/ocr/th/net/image-and-drawing-recognition/perform-ocr-on-image/)

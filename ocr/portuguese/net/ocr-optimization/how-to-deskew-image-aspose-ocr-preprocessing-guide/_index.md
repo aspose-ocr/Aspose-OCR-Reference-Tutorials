@@ -213,4 +213,4 @@ Pronto para o próximo desafio? Tente alimentar um PDF de várias páginas no me
 
 Tem dúvidas ou um caso estranho? Deixe um comentário, e vamos solucionar juntos. Feliz codificação!  
 
-![exemplo de como corrigir inclinação de imagem](deskew-example.png "exemplo de como corrigir inclinação de imagem")
+

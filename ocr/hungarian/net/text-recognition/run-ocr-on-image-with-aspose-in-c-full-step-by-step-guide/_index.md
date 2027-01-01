@@ -162,7 +162,7 @@ Most már **OCR‑t futtattál képen**, és egy újrahasználható csővezeték
 
 Az alábbi egy helyőrző képernyőképe a konzolkimenetnek. Az alt szöveg szándékosan tartalmazza a fő kulcsszót a SEO érdekében.
 
-![Run OCR on image example output](example.png "Run OCR on image – console result showing recognized Hindi text")
+
 
 ---
 

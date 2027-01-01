@@ -121,7 +121,7 @@ This is an English line.
 
 Pokud vidíte poškozené znaky, zkontrolujte, že cyrilický jazykový balíček je správně umístěn ve složce se zdroji a že obrázek není příliš rozmazaný.
 
-![příklad extrahování textu z obrázku](extract_text_image.png "extrahování textu z obrázku")
+
 
 *Alt text obrázku: extrahování textu z obrázku – výsledek OCR zobrazující anglické a cyrilické řádky.*
 

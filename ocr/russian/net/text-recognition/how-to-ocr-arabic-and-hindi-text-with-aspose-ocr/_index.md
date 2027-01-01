@@ -34,7 +34,7 @@ url: /ru/net/text-recognition/how-to-ocr-arabic-and-hindi-text-with-aspose-ocr/
 
 ---
 
-![пример распознавания арабского](/images/arabic-ocr-sample.png "как распознать арабский – пример арабского знака")
+
 
 *Текст alt изображения:* **как распознать арабский – пример арабского знака**  
 

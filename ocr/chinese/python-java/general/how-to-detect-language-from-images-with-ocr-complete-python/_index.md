@@ -259,12 +259,12 @@ if __name__ == "__main__":
 
 如果你对边缘情况有疑问，或想分享有趣的使用案例，欢迎在下方留言。祝编码愉快，尽情将图像转化为可搜索的文本吧！  
 
-![如何检测图像语言](ocr-demo.png "Screenshot showing how to detect language from image using Python OCR")
+
 
 ## 接下来你应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在已有技巧的基础上进一步提升。每个资源都提供完整可运行的代码示例和逐步解释，助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [使用 Aspose OCR 从图像提取文本 – 步骤指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [使用 Aspose.OCR 在 C# 中提取图像文本并选择语言](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [如何使用 AspOCR：针对 .NET 的图像 OCR 预处理过滤器](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
+- [使用 Aspose OCR 从图像提取文本 – 步骤指南](/ocr/zh/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [使用 Aspose.OCR 在 C# 中提取图像文本并选择语言](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [如何使用 AspOCR：针对 .NET 的图像 OCR 预处理过滤器](/ocr/zh/net/ocr-optimization/preprocessing-filters-for-image/)

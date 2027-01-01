@@ -79,7 +79,7 @@ Aan het einde heb je een zelfstandige Java‑klasse die **OCR‑tekst kan lezen*
 
 Als een van deze onbekend is, pauzeer dan hier en haal het ontbrekende onderdeel. De rest van de gids gaat ervan uit dat je ze klaar hebt.
 
-![Diagram van OCR-tekst lezen dat batchstroom van afbeeldingen naar geëxtraheerde tekst toont](read-ocr-text-diagram.png)
+
 
 *Afbeeldingsalt-tekst: Diagram dat illustreert hoe OCR‑tekst uit meerdere afbeeldingen parallel kan worden gelezen.*
 
@@ -306,6 +306,6 @@ Als je ergens tegenaan loopt, laat dan een reactie achter of raadpleeg de Aspose
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Tekst uit afbeeldingen extraheren – OCR-basis met Aspose.OCR voor Java](/ocr/english/java/ocr-basics/)
-- [Tekst uit afbeelding Java extraheren met Aspose.OCR Detect Areas-modus](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Hoe OCR‑tekst van afbeelding met taal te gebruiken met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Tekst uit afbeeldingen extraheren – OCR-basis met Aspose.OCR voor Java](/ocr/nl/java/ocr-basics/)
+- [Tekst uit afbeelding Java extraheren met Aspose.OCR Detect Areas-modus](/ocr/nl/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Hoe OCR‑tekst van afbeelding met taal te gebruiken met Aspose.OCR](/ocr/nl/java/ocr-operations/perform-ocr-language-selection/)

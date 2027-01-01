@@ -146,7 +146,7 @@ Page 2: Additional text recognized on the second page.
 
 ผลลัพธ์บนคอนโซลแสดงให้เห็นว่าท่อประมวลผลทำงานจากต้นจนจบสำหรับ **วิธีการทำ OCR** บนเอกสารสแกนขนาดใหญ่.  
 
-![วิธีการทำ OCR บนภาพ TIFF ที่สแกน](/images/ocr-java-example.png "ภาพประกอบของวิธีการทำ OCR บนภาพ TIFF ที่สแกน")  
+  
 
 [วิธีการทำ OCR บนภาพ TIFF ที่สแกน](/images/ocr-java-example.png "ภาพประกอบของวิธีการทำ OCR บนภาพ TIFF ที่สแกน")  
 

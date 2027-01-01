@@ -133,7 +133,7 @@ This is a sample image containing text.
 
 Die output bewijst dat we succesvol **afbeelding naar tekst converteren** hebben. De console toont nu exact de tekens die de OCR‑engine heeft gedetecteerd, zodat je ze verder kunt verwerken, opslaan of analyseren.
 
-![Convert image to text console output](convert-image-to-text.png){alt="Afbeelding-naar-tekst console-uitvoer die de herkende tekst van een voorbeeldafbeelding toont"}
+
 
 ## Veelvoorkomende randgevallen behandelen
 
@@ -254,6 +254,6 @@ Volgende
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe tekst uit afbeelding extraheren met Aspose.OCR voor .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Afbeeldingstekst C# extraheren met taalselectie met Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Hoe afbeeldingstekst extraheren uit stream met Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Hoe tekst uit afbeelding extraheren met Aspose.OCR voor .NET](/ocr/nl/net/text-recognition/get-recognition-result/)
+- [Afbeeldingstekst C# extraheren met taalselectie met Aspose.OCR](/ocr/nl/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Hoe afbeeldingstekst extraheren uit stream met Aspose OCR](/ocr/nl/net/image-and-drawing-recognition/recognize-image-from-stream/)

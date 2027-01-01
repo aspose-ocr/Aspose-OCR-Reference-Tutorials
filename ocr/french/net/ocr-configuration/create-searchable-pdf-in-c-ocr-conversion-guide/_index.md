@@ -47,7 +47,7 @@ Si vous vous demandez *pourquoi se donner la peine d'un PDF consultable*, pensez
 
 ---
 
-![Exemple de PDF consultable](image.png "Capture d'écran montrant un PDF consultable créé avec Aspose OCR")
+
 
 ## Étape 1 – Installer Aspose OCR pour .NET  
 

@@ -194,6 +194,6 @@ Banana	5	0.30	1.50
 
 以下教學涵蓋與本指南密切相關的主題，並在此基礎上延伸。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [使用 Aspose OCR 從影像提取文字 – 步驟說明指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [如何使用 Aspose.OCR for .NET 從影像提取表格](/ocr/english/net/text-recognition/recognize-table/)
-- [如何透過在 OCR 中預備矩形來提取影像文字](/ocr/english/net/ocr-optimization/prepare-rectangles/)
+- [使用 Aspose OCR 從影像提取文字 – 步驟說明指南](/ocr/zh-hant/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [如何使用 Aspose.OCR for .NET 從影像提取表格](/ocr/zh-hant/net/text-recognition/recognize-table/)
+- [如何透過在 OCR 中預備矩形來提取影像文字](/ocr/zh-hant/net/ocr-optimization/prepare-rectangles/)

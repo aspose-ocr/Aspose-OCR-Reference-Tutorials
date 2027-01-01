@@ -117,7 +117,7 @@ Wanneer je het programma uitvoert, zou je iets moeten zien als:
 
 Dat is het **afbeelding naar tekst converteren**‑moment waar je op wachtte.
 
-![c# OCR tutorial – sample output of recognized text](/images/ocr-sample-output.png)
+
 
 *Alt text: c# OCR tutorial toont geëxtraheerde tekst uit een JPEG‑afbeelding.*
 

@@ -201,6 +201,6 @@ if __name__ == "__main__":
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Извлечение текста из изображения с помощью Aspose OCR – Пошаговое руководство](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Как распознавать прямоугольники страниц для OCR‑распознавания текста в Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-- [Как использовать OCR — распознавание изображения без определения текстовой области](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
+- [Извлечение текста из изображения с помощью Aspose OCR – Пошаговое руководство](/ocr/ru/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Как распознавать прямоугольники страниц для OCR‑распознавания текста в Aspose.OCR](/ocr/ru/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
+- [Как использовать OCR — распознавание изображения без определения текстовой области](/ocr/ru/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)

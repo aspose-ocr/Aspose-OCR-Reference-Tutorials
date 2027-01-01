@@ -232,6 +232,6 @@ else
 
 ## คุณควรเรียนรู้อะไรต่อไป?
 
-- [วิธีใช้ Aspose เพื่อจดจำภาพจาก Stream ใน OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [วิธีใช้ Aspose OCR เพื่อรับผลลัพธ์เป็น JSON ใน Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
-- [สกัดข้อความจากภาพด้วย C# พร้อมเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [วิธีใช้ Aspose เพื่อจดจำภาพจาก Stream ใน OCR Image Recognition](/ocr/th/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [วิธีใช้ Aspose OCR เพื่อรับผลลัพธ์เป็น JSON ใน Image Recognition](/ocr/th/net/text-recognition/get-result-as-json/)
+- [สกัดข้อความจากภาพด้วย C# พร้อมเลือกภาษาโดยใช้ Aspose.OCR](/ocr/th/net/ocr-configuration/ocr-operation-with-language-selection/)

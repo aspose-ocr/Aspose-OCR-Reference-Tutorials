@@ -40,7 +40,7 @@ Wir decken alles ab, von der Installation der Bibliothek bis zum Anpassen von Co
 
 Wenn Sie diese Punkte bereit haben, legen wir los.
 
-![Beispiel für Handschriftenerkennung](/images/handwritten-sample.jpg "Beispiel für Handschriftenerkennung")
+
 
 *(Alt‑Text: “Beispiel für Handschriftenerkennung, das eine gescannte handgeschriebene Notiz zeigt”)*
 

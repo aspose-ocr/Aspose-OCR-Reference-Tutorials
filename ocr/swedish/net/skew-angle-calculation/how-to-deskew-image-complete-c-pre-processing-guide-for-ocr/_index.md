@@ -130,7 +130,7 @@ Thank you for your business!
 
 Om utdata ser förvrängd ut, dubbelkolla originalbilden—överdriven oskärpa eller extrem mörkhet kan kräva ytterligare förbehandling (t.ex. ett `SharpenFilter`).
 
-![exempel på hur man räta upp bild](images/deskewed_example.png "hur man räta upp bild – före och efter bearbetning")
+
 
 *Bilden ovan visar den ursprungliga snedvridna skanningen till vänster och den korrigerade, brusreducerade, högkontrastversionen till höger.*
 

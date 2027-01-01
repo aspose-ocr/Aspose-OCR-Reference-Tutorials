@@ -229,4 +229,4 @@ Hãy chạy thử đoạn mã, thay thế các hình ảnh mẫu bằng ảnh c�
 
 Chúc lập trình vui vẻ, và hy vọng hành trình trích xuất văn bản của bạn sẽ không gặp lỗi!
 
-![how to perform OCR example](/images/ocr-demo.png "how to perform OCR example")
+

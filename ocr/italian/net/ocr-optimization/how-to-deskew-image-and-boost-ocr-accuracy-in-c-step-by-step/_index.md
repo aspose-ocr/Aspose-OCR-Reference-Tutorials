@@ -39,7 +39,7 @@ Se hai mai puntato la fotocamera del telefono su una ricevuta, un cartello o un 
 
 Nessuno strumento di terze parti complicato—solo la libreria Aspose.OCR e un po' di conoscenza di C#.
 
-![Esempio di come raddrizzare un'immagine](/images/deskew-demo.png "Come raddrizzare un'immagine – originale vs corretto")
+
 
 ---
 

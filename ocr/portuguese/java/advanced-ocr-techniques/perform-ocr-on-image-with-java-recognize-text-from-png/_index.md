@@ -200,7 +200,7 @@ Você deverá ver o **texto corrigido** impresso, confirmando que você realizou
 
 ## Resumo visual
 
-![Perform OCR on image example](/images/ocr-example.png){alt="realizar OCR em imagem – antes e depois da correção ortográfica"}
+
 
 A captura de tela ilustra um PNG ruidoso à esquerda e a saída limpa, corrigida ortograficamente, à direita.
 

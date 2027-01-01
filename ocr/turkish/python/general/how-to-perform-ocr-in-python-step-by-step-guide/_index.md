@@ -70,7 +70,7 @@ image_path = "YOUR_DIRECTORY/multilingual.png"  # replace with your actual path
 engine.load_image(image_path)
 ```
 
-> ![OCR örneği nasıl yapılır](/images/ocr-example.png "çok dilli bir görüntüde OCR nasıl yapılır")
+> 
 
 **Neden önemli:**  
 `load_image` çağrısı piksel verilerini belleğe okur ve OCR algoritması için hazırlar. Görüntü büyükse, motor otomatik olarak ölçeklendirebilir; yüksek çözünürlüklü taramalar için daha sonra `engine.set_max_resolution(3000)` ile ince ayar yapabilirsiniz.

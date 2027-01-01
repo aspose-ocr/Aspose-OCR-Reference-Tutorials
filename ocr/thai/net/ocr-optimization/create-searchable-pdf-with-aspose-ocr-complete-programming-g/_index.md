@@ -46,7 +46,7 @@ url: /th/net/ocr-optimization/create-searchable-pdf-with-aspose-ocr-complete-pro
 
 ไม่ต้องมีการพึ่งพาไลบรารีภายนอกใด ๆ นอกจาก Aspose OCR และโค้ดทำงานบน .NET 6+ (หรือ .NET Framework 4.6+) ไปกันเลย
 
-![ตัวอย่าง PDF ที่สามารถค้นหาได้ที่สร้างโดย Aspose OCR – ตัวอย่างการสร้าง PDF ที่สามารถค้นหาได้](images/searchable-pdf-sample.png "ตัวอย่างการสร้าง PDF ที่สามารถค้นหาได้")
+
 
 ## Step 1: Create Searchable PDF – Enable GPU & Set Resources Path  
 
@@ -189,6 +189,6 @@ Console.WriteLine(ocrEngine.GetResultAsJson());
 
 ## Related Tutorials
 
-- [วิธีทำ OCR PDF ใน .NET ด้วย Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [วิธีดึงตารางจากภาพโดยใช้ Aspose.OCR สำหรับ .NET](/ocr/english/net/text-recognition/recognize-table/)
-- [วิธีทำ OCR ข้อความในภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [วิธีทำ OCR PDF ใน .NET ด้วย Aspose.OCR](/ocr/th/net/text-recognition/recognize-pdf/)
+- [วิธีดึงตารางจากภาพโดยใช้ Aspose.OCR สำหรับ .NET](/ocr/th/net/text-recognition/recognize-table/)
+- [วิธีทำ OCR ข้อความในภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/th/java/ocr-operations/perform-ocr-language-selection/)

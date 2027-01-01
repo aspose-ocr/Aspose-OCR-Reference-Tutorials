@@ -231,4 +231,4 @@ Redo för nästa steg? Prova att experimentera med:
 
 Känn dig fri att lämna en kommentar om du stöter på problem, och lycka till med kodandet!
 
-![Diagram showing how to set GPU device for OCR processing](set-gpu-device.png "set GPU device")
+

@@ -150,7 +150,7 @@ img.save("annotated_output.png")
 img.show()
 ```
 
-![run OCR on image उदाहरण जिसमें बाउंडिंग बॉक्स दिखाए गए हैं](/images/ocr-bounding-boxes.png "run OCR on image – bounding box overlay")
+
 
 ---
 

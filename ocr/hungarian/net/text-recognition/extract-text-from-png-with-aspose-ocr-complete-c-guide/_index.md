@@ -74,7 +74,7 @@ Nem szükséges külső eszköz, nincs manuális nyelvi fájl letöltés—csak 
 
 ---
 
-![OCR munkafolyamat diagram – szöveg kinyerése PNG-ből](/images/ocr-workflow.png "Diagram, amely bemutatja, hogyan dolgozza fel és alakítja át szöveggé a PNG képet az Aspose OCR C#-ban")
+
 
 *Kép alternatív szövege: “Diagram, amely bemutatja a PNG-ből történő szöveg kinyerés folyamatát az Aspose OCR C#-ban.”*
 
@@ -240,6 +240,6 @@ Van kérdésed más ábécék kezelésével, a teljesítmény finomhangolásáva
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészletet tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat, és alternatív megvalósítási megközelítéseket fedezhess fel saját projektjeidben.
 
-- [Képszöveg kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Hogyan nyerjünk ki szöveget képből téglalapok előkészítésével az OCR-ben](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Kép konvertálása szöveggé – OCR végrehajtása URL-ről származó képen](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Képszöveg kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/hu/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Hogyan nyerjünk ki szöveget képből téglalapok előkészítésével az OCR-ben](/ocr/hu/net/ocr-optimization/prepare-rectangles/)
+- [Kép konvertálása szöveggé – OCR végrehajtása URL-ről származó képen](/ocr/hu/net/ocr-optimization/perform-ocr-on-image-from-url/)

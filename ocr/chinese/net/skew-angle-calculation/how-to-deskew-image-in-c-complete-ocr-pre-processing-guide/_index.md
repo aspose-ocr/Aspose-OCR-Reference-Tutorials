@@ -221,7 +221,7 @@ and the OCR engine has correctly read them.
 
 ## 图像示例（视觉辅助）
 
-![如何校正图像倾斜示例](/images/deskew-example.png)
+
 
 *该图片展示了一个旋转 12°、带噪声的扫描件在校正倾斜并清理后的前后对比。*
 

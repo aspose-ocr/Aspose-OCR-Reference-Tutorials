@@ -41,7 +41,7 @@ Omówimy wszystko, od konfiguracji pakietu NuGet po dostosowanie silnika OCR w c
 
 To wszystko. Jeśli masz zaznaczone te pozycje, możesz zanurzyć się w temat.
 
-![Diagram przedstawiający przepływ OCR – jak używać OCR do wyodrębniania tekstu z obrazu](/images/ocr-workflow.png)
+
 
 ## Krok 1: Zainstaluj Aspose.OCR i dodaj przestrzenie nazw
 

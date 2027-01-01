@@ -94,7 +94,7 @@ ocrEngine.Filters.Add(new ContrastBoostFilter { Level = 1.5 });
 画像を埋め込む場合は、alt テキストに主要キーワードを含めてください：
 
 ```markdown
-![c# ocr tutorial preprocessing example](/images/ocr-preprocess.png)
+
 ```
 
 ## Step 4: Recognize Text from Image – the moment of truth

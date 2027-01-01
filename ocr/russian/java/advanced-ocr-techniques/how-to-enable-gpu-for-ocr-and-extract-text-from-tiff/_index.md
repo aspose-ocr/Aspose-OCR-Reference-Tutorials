@@ -75,7 +75,7 @@ url: /ru/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-and-extract-text
 
 Нет Maven? Просто поместите JAR в ваш classpath.
 
-![Как включить GPU для OCR](gpu-ocr.png)
+
 
 [Как включить GPU для OCR](gpu-ocr.png)
 

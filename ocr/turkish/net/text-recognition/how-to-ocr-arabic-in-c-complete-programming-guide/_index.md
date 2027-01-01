@@ -40,7 +40,7 @@ Bu öğreticide Arapça metni çıkarmayı, görüntüyü metne dönüştürmeyi
 
 Hepsi bu. Başka OCR motoru, yerel DLL yok, sadece tek bir NuGet referansı.
 
-![Arapça OCR örneği](/images/ocr-arabic.png "Arapça OCR ekran görüntüsü")
+
 
 ## Adım 1 – Aspose.OCR NuGet Paketini Yükleyin
 

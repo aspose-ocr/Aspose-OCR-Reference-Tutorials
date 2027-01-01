@@ -36,7 +36,7 @@ I den här handledningen går vi igenom ett självständigt exempel som visar di
 
 Om det låter bekant, bra – låt oss dyka ner.
 
-![how to perform OCR example](image.png){alt="hur man utför OCR"}
+
 
 ## Hur man utför OCR med Aspose.OCR i C#
 

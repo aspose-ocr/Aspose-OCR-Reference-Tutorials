@@ -166,7 +166,7 @@ namespace SearchablePdfDemo
 
 Uložte, sestavte a spusťte (`dotnet run`). Pokud je vše nastaveno správně, uvidíte ✅ zprávu a zcela nové prohledávatelné PDF v `YOUR_DIRECTORY`.
 
-![Příklad vytvoření prohledávatelného PDF](/images/searchable-pdf.png "Vytvoření prohledávatelného PDF z obrázku pomocí Aspose OCR")
+
 
 ## Často kladené otázky
 

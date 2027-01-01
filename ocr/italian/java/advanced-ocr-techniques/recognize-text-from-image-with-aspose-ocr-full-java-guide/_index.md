@@ -214,7 +214,7 @@ Da qui potresti esplorare:
 
 Prova i passaggi, sperimenta le opzioni di configurazione e vedrai quanto tempo risparmi rispetto alla costruzione di una pipeline OCR da zero. Buon coding!
 
-![Diagramma che mostra il flusso di lavoro OCR per estrarre il testo dall'immagine](/images/ocr-workflow.png "riconoscere il testo dall'immagine workflow")
+
 
 ---
 

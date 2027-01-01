@@ -198,7 +198,7 @@ Bunu `Program.cs` olarak kaydedin, NuGet paketlerini restore edin (`dotnet add p
 
 ## Görsel Özet
 
-![Aspose OCR GPU example showing console output with character count](aspose-ocr-gpu-example.png "aspose ocr gpu")
+
 
 *Görsel alt metni SEO için anahtar kelimeyi içerir.*
 

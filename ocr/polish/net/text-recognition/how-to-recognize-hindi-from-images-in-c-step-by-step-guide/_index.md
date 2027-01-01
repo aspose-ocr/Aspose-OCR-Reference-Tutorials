@@ -242,4 +242,4 @@ Jeśli ten przewodnik był pomocny, wystaw gwiazdkę, podziel się nim z kolegą
 
 ---  
 
-![przykład rozpoznawania hindi](images/hindi_ocr_demo.png)
+

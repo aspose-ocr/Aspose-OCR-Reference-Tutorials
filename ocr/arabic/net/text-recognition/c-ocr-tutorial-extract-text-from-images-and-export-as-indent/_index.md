@@ -235,4 +235,4 @@ class JsonExportExample
 
 ---  
 
-![دليل c# ocr diagram](image.png "مخطط يوضح تدفق OCR")
+

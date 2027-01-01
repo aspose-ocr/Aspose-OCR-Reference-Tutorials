@@ -155,7 +155,7 @@ Bu hibrit yaklaşım, uygulamanızın eksik bir lisans nedeniyle hiç çökmemes
 
 ## Görsel Açıklama
 
-![Java uygulamasının lisans sunucusuna bağlanarak .lic dosyasını nasıl aldığını ve ardından filigransız OCR çalıştırdığını gösteren diyagram – değerlendirme filigranını kaldırma akışı](/images/remove-evaluation-watermark-diagram.png)
+
 
 *Alt metin:* *Aspose OCR Java için sunucu tabanlı lisans alımını gösteren değerlendirme filigranını kaldırma diyagramı.*
 

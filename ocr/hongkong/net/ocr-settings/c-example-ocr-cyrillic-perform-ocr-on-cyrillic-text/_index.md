@@ -191,6 +191,6 @@ class Program
 
 以下教學涵蓋與本指南緊密相關的主題，並以示範的技術為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [How to Perform OCR in C# – Recognize Cyrillic Text with Aspose](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
-- [read text from png – extract Cyrillic text with Aspose OCR](/ocr/english/net/ocr-configuration/read-text-from-png-extract-cyrillic-text-with-aspose-ocr/)
-- [Extract Text from Image in C# – Complete Aspose OCR Example](/ocr/english/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-example/)
+- [How to Perform OCR in C# – Recognize Cyrillic Text with Aspose](/ocr/zh-hant/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
+- [read text from png – extract Cyrillic text with Aspose OCR](/ocr/zh-hant/net/ocr-configuration/read-text-from-png-extract-cyrillic-text-with-aspose-ocr/)
+- [Extract Text from Image in C# – Complete Aspose OCR Example](/ocr/zh-hant/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-example/)

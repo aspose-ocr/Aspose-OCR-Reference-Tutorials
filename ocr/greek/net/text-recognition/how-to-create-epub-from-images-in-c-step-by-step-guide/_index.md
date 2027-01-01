@@ -42,7 +42,7 @@ url: /el/net/text-recognition/how-to-create-epub-from-images-in-c-step-by-step-g
 
 ---
 
-![Πώς να δημιουργήσετε ePub από σαρωμένη εικόνα](/images/how-to-create-epub.png "Πώς να δημιουργήσετε ePub από μια σαρωμένη εικόνα χρησιμοποιώντας Aspose OCR")
+
 
 ## Βήμα 1 – Ρύθμιση του έργου και εγκατάσταση του Aspose.OCR
 

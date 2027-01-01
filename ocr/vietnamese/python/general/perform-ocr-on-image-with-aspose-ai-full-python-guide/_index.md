@@ -82,7 +82,7 @@ Không cần dịch vụ bên ngoài, không cần API key—chỉ vài dòng Py
 
 Bây giờ nền tảng đã sẵn sàng, hãy bắt đầu với mã.
 
-![ví dụ thực hiện OCR trên hình ảnh](image.png)
+
 
 ## Thực hiện OCR trên hình ảnh – Bước 1: Khởi tạo engine OCR và tải hình ảnh
 
@@ -264,5 +264,5 @@ Bạn sẽ thấy đầu ra thô và đã được làm sạch được in ra co
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Trích xuất văn bản hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Chuyển đổi Hình ảnh thành Văn bản – Thực hiện OCR trên Hình ảnh từ URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Trích xuất văn bản hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/vi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Chuyển đổi Hình ảnh thành Văn bản – Thực hiện OCR trên Hình ảnh từ URL](/ocr/vi/net/ocr-optimization/perform-ocr-on-image-from-url/)

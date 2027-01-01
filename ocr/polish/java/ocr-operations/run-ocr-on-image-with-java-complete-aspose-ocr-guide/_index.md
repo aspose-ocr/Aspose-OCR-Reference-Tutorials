@@ -186,7 +186,7 @@ Tak. `RecognitionResult` zawiera `getConfidence()`, które zwraca liczbę zmienn
 
 ## Przegląd wizualny
 
-![Diagram przykładu uruchamiania OCR na obrazie](ocr_flow.png "Diagram przykładu uruchamiania OCR na obrazie")
+
 
 Diagram powyżej ilustruje przepływ: **uruchom OCR na obrazie → konfiguracja języka → auto detect language OCR (opcjonalnie) → wyodrębnij tekst z PNG**.
 

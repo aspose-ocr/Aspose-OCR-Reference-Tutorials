@@ -175,7 +175,7 @@ Console.ReadLine();
 
 ## 視覺摘要
 
-![將影像轉換為文字範例](/images/convert-images-to-text.png "將影像轉換為文字工作流程圖")
+
 
 *上圖說明了端對端的流程：進入的影像 → 批次 OCR → 純文字檔案。*
 

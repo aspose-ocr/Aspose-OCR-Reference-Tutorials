@@ -78,7 +78,7 @@ Do końca tego przewodnika będziesz mieć rozwiązanie „copy‑paste”, któ
 
 Jeśli czegoś brakuje, pobierz najnowszy JDK od Oracle lub AdoptOpenJDK i skonfiguruj prosty projekt Maven — nic skomplikowanego.
 
-![diagram rozpoznawania tekstu z obrazów](image.png){alt="diagram rozpoznawania tekstu z obrazów"}
+
 [diagram rozpoznawania tekstu z obrazów](image.png)
 
 ## Definicja biblioteki Aspose OCR

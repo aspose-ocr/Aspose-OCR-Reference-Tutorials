@@ -173,7 +173,7 @@ Als de afbeelding volledig leeg is, zal `ocrResult.Text` een lege string zijn �
 
 ## Visueel overzicht
 
-![Extract text from image flow diagram](ocr_flow.png "Extract text from image")
+
 
 Het diagram hierboven toont de pijplijn: **OCR‑engine maken → median filter toepassen → afbeelding laden voor OCR → OCR‑herkenning uitvoeren → tekst verkrijgen**. Een snelle referentie die je op je bureau kunt hangen.
 

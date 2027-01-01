@@ -41,7 +41,7 @@ Bu öğreticinin sonunda, bir sayfa olsun ya da yüzlercesi, **PDF'den metin ç�
 
 ---
 
-![OCR motorunun bir PDF'i işleyip yapılandırılmış metin çıktısı vermesini gösteren diyagram.](images/ocr_flow.png "pdf'den metin çıkarma diyagramı")
+
 
 *Görsel alt metni: pdf'den metin çıkarma diyagramı, OCR işleme adımlarını göstermektedir.*
 

@@ -38,7 +38,7 @@ url: /zh-hant/net/text-recognition/how-to-run-ocr-with-aspose-ocr-in-c-complete-
 
 不需要額外的設定；此函式庫已內建所有必要的 OCR 模型。
 
-![Receipt image for OCR processing – how to run OCR](receipt.png)
+
 
 > *替代文字：用於 OCR 處理的收據影像 – 如何執行 OCR*
 

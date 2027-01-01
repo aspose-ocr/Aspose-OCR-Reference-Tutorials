@@ -233,7 +233,7 @@ Tout cela tient dans un script autonome que vous pouvez intégrer à n’importe
 
 Si vous êtes curieux de savoir **how to OCR image** des fichiers en masse, envisagez de parcourir un répertoire et d’ajouter chaque résultat JSON à un fichier maître. Le même schéma fonctionne pour les PDF — il suffit de convertir chaque page en image d’abord.
 
-![Diagramme du pipeline OCR structuré – montrant load image OCR, prétraitement, moteur OCR, AI post‑processing, and output](/images/structured_ocr_pipeline.png "structured text ocr pipeline")
+
 
 *Texte alternatif de l’image : illustration du pipeline OCR de texte structuré*  
 
@@ -249,5 +249,5 @@ Si vous rencontrez un problème, laissez un commentaire ci‑dessous ou consulte
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d’API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment utiliser Aspose OCR pour le résultat JSON en reconnaissance d’image](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Comment OCR le texte d’une image avec langue en utilisant Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Comment utiliser Aspose OCR pour le résultat JSON en reconnaissance d’image](/ocr/fr/net/text-recognition/get-result-as-json/)
+- [Comment OCR le texte d’une image avec langue en utilisant Aspose.OCR](/ocr/fr/java/ocr-operations/perform-ocr-language-selection/)

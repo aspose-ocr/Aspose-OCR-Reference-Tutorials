@@ -73,7 +73,7 @@ Sem ferramentas externas, sem downloads manuais de arquivos de idioma—apenas c
 
 ---
 
-![Diagrama do fluxo de OCR – extrair texto de png](/images/ocr-workflow.png "Diagrama ilustrando como uma imagem PNG é processada e convertida em texto usando Aspose OCR")
+
 
 *Texto alternativo da imagem: “Diagrama mostrando o processo de extrair texto de PNG usando Aspose OCR em C#.”*
 
@@ -239,6 +239,6 @@ Tem dúvidas sobre como lidar com outros alfabetos, otimizar desempenho ou integ
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Extrair texto de imagem C# com seleção de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Como Extrair Texto de Imagem Preparando Retângulos no OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-- [Converter Imagem em Texto – Realizar OCR em Imagem a partir de URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Extrair texto de imagem C# com seleção de idioma usando Aspose.OCR](/ocr/pt/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Como Extrair Texto de Imagem Preparando Retângulos no OCR](/ocr/pt/net/ocr-optimization/prepare-rectangles/)
+- [Converter Imagem em Texto – Realizar OCR em Imagem a partir de URL](/ocr/pt/net/ocr-optimization/perform-ocr-on-image-from-url/)

@@ -294,6 +294,6 @@ if __name__ == "__main__":
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Βελτιώστε την ακρίβεια OCR με Aspose OCR & AI Post‑Processor](/ocr/english/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/)
-- [πώς να βελτιώσετε το OCR με Aspose OCR & AI – Οδηγός βήμα‑βήμα](/ocr/english/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide/)
-- [Αύξηση της ακρίβειας OCR με Aspose OCR – Πλήρης Python Guide](/ocr/english/python-java/general/improve-ocr-accuracy-with-aspose-ocr-complete-python-guide/)
+- [Βελτιώστε την ακρίβεια OCR με Aspose OCR & AI Post‑Processor](/ocr/el/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/)
+- [πώς να βελτιώσετε το OCR με Aspose OCR & AI – Οδηγός βήμα‑βήμα](/ocr/el/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide/)
+- [Αύξηση της ακρίβειας OCR με Aspose OCR – Πλήρης Python Guide](/ocr/el/python-java/general/improve-ocr-accuracy-with-aspose-ocr-complete-python-guide/)

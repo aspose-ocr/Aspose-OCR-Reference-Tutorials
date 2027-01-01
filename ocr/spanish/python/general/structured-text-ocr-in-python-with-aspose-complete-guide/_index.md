@@ -235,7 +235,7 @@ Si tienes curiosidad sobre **how to OCR image** archivos en lote, considera iter
 
 ---
 
-![Diagrama del Pipeline de OCR Estructurado – muestra load image OCR, preprocesamiento, motor OCR, post‑procesamiento IA y salida](/images/structured_ocr_pipeline.png "structured text ocr pipeline")
+
 
 *Texto alternativo de la imagen: ilustración del pipeline de OCR de texto estructurado*  
 
@@ -251,5 +251,5 @@ Si encuentras un problema, deja un comentario abajo o revisa la documentación o
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo Usar Aspose OCR para Resultado JSON en Reconocimiento de Imagen](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Cómo OCR Texto de Imagen con Idioma Usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Cómo Usar Aspose OCR para Resultado JSON en Reconocimiento de Imagen](/ocr/es/net/text-recognition/get-result-as-json/)
+- [Cómo OCR Texto de Imagen con Idioma Usando Aspose.OCR](/ocr/es/java/ocr-operations/perform-ocr-language-selection/)

@@ -230,4 +230,4 @@ Aspose.OCR은 PDF 페이지를 이미지로 읽을 수 있지만, 각 페이지�
 
 --- 
 
-![이미지 기울기 보정 예시](/images/deskew-example.png "이미지 기울기 보정")
+

@@ -169,7 +169,7 @@ def ocr_folder(folder_path: str, output_folder: str):
 
 下面是一张控制台输出的微型截图。
 
-![recognize text png example](path/to/console_screenshot.png "Console output after running the OCR script – recognize text png")
+
 
 ---
 

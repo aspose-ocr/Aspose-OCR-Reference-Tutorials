@@ -49,7 +49,7 @@ Tidak ada ketergantungan eksternal selain Aspose OCR, dan kode ini bekerja pad
 
 ---
 
-![Contoh PDF yang dapat dicari yang dihasilkan oleh Aspose OCR – contoh membuat PDF yang dapat dicari](images/searchable-pdf-sample.png "contoh membuat PDF yang dapat dicari")
+
 
 ## Langkah 1: Membuat PDF yang Dapat Dicari – Aktifkan GPU & Atur Path Sumber Daya  
 
@@ -196,6 +196,6 @@ Ada pertanyaan atau menemukan kendala? Tinggalkan komentar, dan selamat coding!
 
 ## Tutorial Terkait
 
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [How to extract table from image using Aspose.OCR for .NET](/ocr/english/net/text-recognition/recognize-table/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/id/net/text-recognition/recognize-pdf/)
+- [How to extract table from image using Aspose.OCR for .NET](/ocr/id/net/text-recognition/recognize-table/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/id/java/ocr-operations/perform-ocr-language-selection/)

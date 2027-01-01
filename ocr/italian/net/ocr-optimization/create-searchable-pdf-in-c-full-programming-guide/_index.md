@@ -49,7 +49,7 @@ Al termine di questa guida sarai in grado di:
 
 Se li hai, immergiamoci.
 
-![Crea PDF ricercabile con Aspose OCR](image.png "Crea PDF ricercabile con Aspose OCR")
+
 
 ## Crea PDF ricercabile – Panoramica
 

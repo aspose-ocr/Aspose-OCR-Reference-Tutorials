@@ -47,7 +47,7 @@ dotnet add package Aspose.OCR
 
 Bây giờ nền tảng đã sẵn sàng, chúng ta cùng đi vào mã.
 
-![ví dụ nhận dạng văn bản từ jpg](/images/recognize-text-from-jpg.png "Ảnh chụp màn hình hiển thị đầu ra console C# sau khi nhận dạng văn bản từ tệp JPG")
+
 
 ## Bước 1 – Bật Chế độ Dùng thử (hoặc Áp dụng Bản quyền của Bạn)
 

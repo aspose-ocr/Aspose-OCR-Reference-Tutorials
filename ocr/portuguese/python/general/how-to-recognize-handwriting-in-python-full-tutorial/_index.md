@@ -39,7 +39,7 @@ Cobriremos tudo, desde a instalação da biblioteca até o ajuste dos limites de
 
 Se você já tem esses itens prontos, vamos começar.
 
-![How to recognize handwriting example](/images/handwritten-sample.jpg "Exemplo de como reconhecer escrita manual")
+
 
 *(Texto alternativo: “exemplo de como reconhecer escrita manual mostrando uma nota manuscrita escaneada”)*
 

@@ -38,7 +38,7 @@ Użyjemy biblioteki Aspose.OCR, ponieważ dostarcza ona pewność na poziomie sy
 
 To wszystko. Jeśli masz te elementy, możesz zaczynać.
 
-![Przykład wykonania OCR](ocr-example.png "How to perform OCR in C#")
+
 
 *Tekst alternatywny obrazu: ilustracja jak wykonać OCR pokazująca aplikację konsolową C# przetwarzającą PNG.*
 

@@ -47,7 +47,7 @@ url: /th/net/ocr-configuration/how-to-create-ocr-engine-in-c-offline-setup-guide
 
 แค่นั้น—ไม่มีแพ็กเกจ NuGet ที่ต้องติดต่ออินเทอร์เน็ตขณะรัน.
 
-![แผนภาพแสดงการทำงานของ OCR แบบออฟไลน์ – วิธีสร้าง OCR engine โดยไม่ต้องเชื่อมต่อเครือข่าย](offline-ocr-diagram.png)
+
 
 *ข้อความแทนภาพ: how to create OCR engine offline diagram*
 

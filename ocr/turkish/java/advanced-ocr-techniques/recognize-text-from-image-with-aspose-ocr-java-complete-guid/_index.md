@@ -66,7 +66,7 @@ Bu öğreticide, yerleşik yazım denetleyiciyi açarak ve isterseniz özel bir 
 
 > **Önkoşullar** – Java 8 veya daha yeni, temel bir Maven/Gradle ortamı ve taramak istediğiniz bir görüntü (JPEG, PNG, BMP). Önceden OCR deneyimi gerekmez.
 
-![görüntüden metin tanıma örneği](/images/ocr-example.png "Aspose OCR kullanarak görüntüden metin tanıma örneği")
+
 
 ## Görüntüden Metin Tanıma – Tam Java Örneği
 
@@ -240,6 +240,6 @@ Sorularınız veya paylaşmak istediğiniz havalı bir kullanım senaryonuz mu v
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve onları genişleten konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım kod örnekleri içerir.
 
-- [Aspose.OCR Kullanarak Dil Seçimiyle Görüntü Metni OCR Yapma](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-- [Aspose.OCR Detect Areas Modu ile Görüntüden Metin Çıkarma (Java)](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Aspose.OCR BufferedImage Kullanarak Java'da Görüntüyü Metne Dönüştürme](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
+- [Aspose.OCR Kullanarak Dil Seçimiyle Görüntü Metni OCR Yapma](/ocr/tr/java/ocr-operations/perform-ocr-language-selection/)
+- [Aspose.OCR Detect Areas Modu ile Görüntüden Metin Çıkarma (Java)](/ocr/tr/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Aspose.OCR BufferedImage Kullanarak Java'da Görüntüyü Metne Dönüştürme](/ocr/tr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)

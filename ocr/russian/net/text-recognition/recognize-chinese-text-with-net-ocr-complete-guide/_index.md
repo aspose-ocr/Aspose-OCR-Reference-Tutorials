@@ -227,6 +227,6 @@ Arabic OCR Output:
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [распознавание текста на изображении с Aspose OCR для нескольких языков](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [Извлечение текста из изображения – оптимизация OCR с Aspose.OCR для .NET](/ocr/english/net/ocr-optimization/)
-- [Извлечение текста из изображения – распознавание строк с Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
+- [распознавание текста на изображении с Aspose OCR для нескольких языков](/ocr/ru/net/ocr-settings/working-with-different-languages/)
+- [Извлечение текста из изображения – оптимизация OCR с Aspose.OCR для .NET](/ocr/ru/net/ocr-optimization/)
+- [Извлечение текста из изображения – распознавание строк с Aspose.OCR](/ocr/ru/net/image-and-drawing-recognition/recognize-line/)

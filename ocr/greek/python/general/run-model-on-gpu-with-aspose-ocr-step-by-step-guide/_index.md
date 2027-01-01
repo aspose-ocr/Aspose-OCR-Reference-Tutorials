@@ -129,7 +129,7 @@ print(result.text)
 
 ## Οπτική Περίληψη
 
-![Run model on GPU diagram](run-model-on-gpu.png "Diagram showing model download, GPU layer allocation, and inference flow")
+
 
 *Alt text:* *Διάγραμμα εκτέλεσης μοντέλου σε GPU που απεικονίζει τη λήψη ενός αποθετηρίου Hugging Face, τη ρύθμιση των GPU στρωμάτων και την εκτέλεση του μοντέλου Qwen2.5 μέσω Aspose OCR.*
 

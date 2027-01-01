@@ -73,7 +73,7 @@ png 파일에서 **텍스트를 인식**해야 하는데 설정 과정이 복잡
 
 외부 서비스 없이, 숨겨진 마법 없이—그냥 `.py` 파일에 넣어 바로 실행할 수 있는 순수 Python 코드만 제공합니다.
 
-![Diagram of recognize text from png workflow](workflow.png){alt="png에서 텍스트 인식 워크플로우 다이어그램"}
+
 
 ## 사전 요구 사항
 
@@ -303,6 +303,6 @@ python recognize_text_from_png_batch.py
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 확장하고, 추가 API 기능을 마스터하며, 자체 프로젝트에 적용할 수 있는 다양한 구현 방식을 소개합니다.
 
-- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/ko/net/ocr-configuration/ocr-operation-with-list/)
+- [Extract Text from Images Using OCR Operation on Folders](/ocr/ko/net/ocr-configuration/ocr-operation-with-folder/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/ko/java/ocr-operations/perform-ocr-language-selection/)

@@ -50,7 +50,7 @@ Proces można sprowadzić do trzech logicznych kroków:
 
 Poniżej rozłożymy każdy krok, wyjaśnimy *dlaczego* jest ważny i pokażemy dokładny kod, którego potrzebujesz.
 
-![Diagram ilustrujący przepływ: JPG → silnik OCR → przeszukiwalny PDF](/images/create-searchable-pdf-flow.png "Diagram pokazujący, jak stworzyć przeszukiwalny PDF z JPG przy użyciu OCR")
+
 
 *Alt text: Diagram pokazujący, jak stworzyć przeszukiwalny PDF z JPG przy użyciu OCR.*
 

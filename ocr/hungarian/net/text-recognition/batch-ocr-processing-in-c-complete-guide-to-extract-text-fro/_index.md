@@ -71,7 +71,7 @@ A jó hír? Az Aspose.OCR‑rel *convert images to text* egyetlen, rendezett mű
 
 Ha ezeket már kipipáltad, vágjunk bele.
 
-![Diagram illustrating batch OCR processing flow](batch-ocr-workflow.png "Batch OCR processing flow")
+
 
 ## 1. lépés: Aspose.OCR telepítése NuGet‑en keresztül
 
@@ -266,6 +266,6 @@ Ezek a témák mind ugyanazokra az alapelvekre épülnek, amelyeket bemutattunk,
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Képek szöveggé konvertálása OCR művelettel mappákon](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Hogyan batch-elj OCR képeket listával az Aspose.OCR .NET‑hez](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Hogyan nyerj ki szöveget ZIP archívumokból az Aspose.OCR .NET‑hez](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [Képek szöveggé konvertálása OCR művelettel mappákon](/ocr/hu/net/ocr-configuration/ocr-operation-with-folder/)
+- [Hogyan batch-elj OCR képeket listával az Aspose.OCR .NET‑hez](/ocr/hu/net/ocr-configuration/ocr-operation-with-list/)
+- [Hogyan nyerj ki szöveget ZIP archívumokból az Aspose.OCR .NET‑hez](/ocr/hu/net/ocr-configuration/ocr-operation-with-archive/)

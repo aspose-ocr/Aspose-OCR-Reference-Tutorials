@@ -178,7 +178,7 @@ Nu **processar bilder med OCR** i realtid, vilket omvandlar varje ny bild till s
 
 ## Visuell sammanfattning
 
-![convert images to text example](/images/convert-images-to-text.png "convert images to text workflow diagram")
+
 
 *Diagrammet ovan visualiserar flödet från början till slut: inkommande bilder → batch‑OCR → ren‑text‑filer.*
 

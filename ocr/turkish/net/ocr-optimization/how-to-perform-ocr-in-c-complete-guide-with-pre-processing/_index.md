@@ -28,7 +28,7 @@ Bulanık, eğik bir taramada **OCR nasıl yapılır** diye hiç merak ettiniz mi
 
 İyi haber? Birkaç akıllı ön‑işleme adımı ekleyerek—**preprocess image for OCR**, **remove noise from image**, **auto deskew image**, ve **boost image contrast**—karışıklığı saniyeler içinde okunabilir metne dönüştürebilirsiniz. Aşağıda tam olarak bunu yapan, her filtre için gerekçeleri de içeren, çalıştırmaya hazır bir C# örneği bulacaksınız.
 
-![how to perform OCR example](ocr-example.png "how to perform OCR example")
+
 
 ## Öğrenecekleriniz
 

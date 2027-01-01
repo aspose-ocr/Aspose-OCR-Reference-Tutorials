@@ -217,4 +217,4 @@ A: 将密码作为第三个参数传入：`ocrEngine.RecognizePdf(path, selected
 
 在自己的 PDF 上试一试，调整页面列表，看看多快就能将不可读的扫描件转化为可搜索的文本。祝编码愉快！
 
-![how to ocr pdf](/images/how-to-ocr-pdf.png "how to OCR PDF – Aspose OCR example")
+

@@ -223,6 +223,6 @@ Sırada ne var? Çıkarılan metni bir doğal dil işleme (NLP) boru hattına be
 
 İyi kodlamalar! Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın—birlikte sorunları çözebiliriz. 
 
-![Screenshot of OCR result in console – recognize text from image](/images/ocr_console_result.png "recognize text from image example")
+
 
 ---

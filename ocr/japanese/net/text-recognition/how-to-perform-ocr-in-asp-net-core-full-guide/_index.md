@@ -151,7 +151,7 @@ curl -X POST http://localhost:5000/ocr/upload \
 
 以下は、OCR リクエストが成功した後に受け取る JSON 応答を示すプレースホルダー画像です。
 
-![How to perform OCR result – screenshot of JSON response showing extracted text](/images/ocr-result.png)
+
 
 *Alt text:* **how to perform OCR の結果スクリーンショット（画像から抽出されたテキスト）**
 
@@ -228,6 +228,6 @@ public async Task<IActionResult> BatchUpload([FromForm] List<IFormFile> files)
 
 ## 関連チュートリアル
 
-- [画像の OCR 方法 – OCR 画像認識で画像に OCR を実行する](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [Aspose を使用してストリームから画像を認識する方法 – OCR 画像認識](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [OCR 画像認識でしきい値を設定する方法](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [画像の OCR 方法 – OCR 画像認識で画像に OCR を実行する](/ocr/ja/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Aspose を使用してストリームから画像を認識する方法 – OCR 画像認識](/ocr/ja/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [OCR 画像認識でしきい値を設定する方法](/ocr/ja/net/ocr-settings/set-threshold-value/)

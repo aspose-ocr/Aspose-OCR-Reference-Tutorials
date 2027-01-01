@@ -245,4 +245,4 @@ Bir sonraki meydan okumaya hazır mısınız? Dili İngilizceye değiştirin, bi
 
 Sorularınız veya işbirliği yapmayan zor bir görüntünüz mü var? Aşağıya yorum bırakın, birlikte sorun giderelim. Kodlamanın tadını çıkarın!  
 
-![OCR nasıl yapılır örneği](images/ocr-example.png "OCR nasıl yapılır örneği")
+

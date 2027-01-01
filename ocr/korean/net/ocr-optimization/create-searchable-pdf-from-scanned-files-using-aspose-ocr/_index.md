@@ -224,4 +224,4 @@ A: PDF를 로드한 뒤 `ocrEngine.ExtractText();` 를 호출하면 평문 문�
 
 코드 사용 중 어려움이 있거나 유용한 팁을 발견하면 댓글로 알려 주세요. 즐거운 코딩 되시고, 즉시 검색 가능한 PDF를 마음껏 활용하시기 바랍니다! 
 
-![검색 가능한 PDF 흐름도: OCR 엔진 → 언어 설정 → PDF 저장 옵션 → 검색 가능한 PDF 출력](create-searchable-pdf-flow.png)
+

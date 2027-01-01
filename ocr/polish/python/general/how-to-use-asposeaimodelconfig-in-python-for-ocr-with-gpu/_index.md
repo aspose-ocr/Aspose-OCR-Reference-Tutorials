@@ -211,5 +211,5 @@ Następnie odkryj powiązane tematy, takie jak **Aspose OCR Python** przetwarzan
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Jak wykonać OCR na obrazie przy użyciu Aspose OCR i AI post‑processor w Pythonie](/ocr/english/python/general/how-to-perform-ocr-on-image-using-aspose-ocr-and-ai-post-pro/)
-- [Jak ustawić język w Aspose OCR z Pythonem – pełny przewodnik](/ocr/english/python-java/general/how-to-set-language-in-aspose-ocr-with-python-full-guide/)
+- [Jak wykonać OCR na obrazie przy użyciu Aspose OCR i AI post‑processor w Pythonie](/ocr/pl/python/general/how-to-perform-ocr-on-image-using-aspose-ocr-and-ai-post-pro/)
+- [Jak ustawić język w Aspose OCR z Pythonem – pełny przewodnik](/ocr/pl/python-java/general/how-to-set-language-in-aspose-ocr-with-python-full-guide/)

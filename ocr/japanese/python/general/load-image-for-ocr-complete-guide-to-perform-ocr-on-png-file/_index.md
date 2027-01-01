@@ -57,7 +57,7 @@ url: /ja/python/general/load-image-for-ocr-complete-guide-to-perform-ocr-on-png-
 
 `aocr` の事前知識は不要です。Python 3 が動作する環境と、読み取りたい画像さえあれば始められます。さあ、始めましょう。
 
-![load image for OCR example](assets/load-image-ocr.png "Python で OCR 用画像をロードするイラスト")
+
 
 ## 前提条件
 
@@ -236,6 +236,6 @@ Happy coding, and may your OCR pipelines be ever error‑free!
 
 以下のチュートリアルは、本ガイドで示したテクニックを基に、さらに関連するトピックを深掘りできるよう構成されています。各リソースには、ステップバイステップの解説と完全動作コード例が含まれており、API の追加機能習得や代替実装アプローチの探求に役立ちます。
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/ja/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/ja/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/ja/net/ocr-optimization/)

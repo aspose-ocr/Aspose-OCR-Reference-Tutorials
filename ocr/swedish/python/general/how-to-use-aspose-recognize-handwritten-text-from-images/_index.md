@@ -172,4 +172,4 @@ Vi har gått igenom hela arbetsflödet för **how to use Aspose** för att **rec
 
 Redo för nästa utmaning? Försök att mata OCR‑utdata i en sökbar databas, eller kombinera den med en transkriptionstjänst för att skapa ett fulltextarkiv av alla dina mötesklotter. Möjligheterna är oändliga, och Aspose gör det tunga arbetet smärtfritt.
 
-![how to use aspose OCR example](/images/aspose-ocr-handwriting.png "how to use aspose OCR to read handwritten notes")
+

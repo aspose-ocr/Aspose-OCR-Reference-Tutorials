@@ -85,7 +85,7 @@ var ocrEngine = new OcrEngine
 
 > **Pro tip:** Om du arbetar med bilder i svagt ljus, lägg till ett `ContrastFilter` före binarisering. Det är inte nödvändigt för vårt exempel, men det sparar ofta en del huvudvärk.
 
-![Diagram över OCR-pipelinen](ocr-pipeline.png "Diagram över OCR-pipelinen")  
+  
 
 > *Alt‑text:* Diagram över OCR-pipelinen
 

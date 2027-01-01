@@ -65,7 +65,7 @@ url: /zh-hant/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-com
 
 就這樣。無需外部服務、無需雲端額度，只要您的機器與正確的驅動堆疊即可。
 
-![GPU OCR 工作流程 – 如何啟用 GPU 處理](gpu-ocr-workflow.png)
+
 
 [GPU OCR 工作流程 – 如何啟用 GPU 處理](gpu-ocr-workflow.png)
 

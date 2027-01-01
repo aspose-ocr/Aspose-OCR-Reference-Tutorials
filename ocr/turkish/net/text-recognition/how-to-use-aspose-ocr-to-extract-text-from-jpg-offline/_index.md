@@ -232,6 +232,6 @@ Kenar durumları, performans ayarlamaları veya diğer Aspose ürünleriyle ente
 
 ## Sonra Ne Öğrenmelisiniz?
 
-- [Aspose'yi Kullanarak OCR Görüntü Tanıma'da Akıştan Görüntü Tanıma](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Aspose OCR'yi Kullanarak Görüntü Tanıma'da JSON Sonucu Alma](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Aspose.OCR ile Dil Seçimi Kullanarak C#'ta Görüntü Metni Çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Aspose'yi Kullanarak OCR Görüntü Tanıma'da Akıştan Görüntü Tanıma](/ocr/tr/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Aspose OCR'yi Kullanarak Görüntü Tanıma'da JSON Sonucu Alma](/ocr/tr/net/text-recognition/get-result-as-json/)
+- [Aspose.OCR ile Dil Seçimi Kullanarak C#'ta Görüntü Metni Çıkarma](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)

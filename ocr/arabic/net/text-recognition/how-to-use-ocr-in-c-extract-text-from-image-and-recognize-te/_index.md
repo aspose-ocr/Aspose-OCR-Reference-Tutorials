@@ -48,7 +48,7 @@ url: /ar/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-and-re
 
 ---
 
-![Diagram showing OCR process on a photo](path/to/ocr-diagram.png "Diagram showing OCR process on a photo")
+
 
 ## كيفية استخدام OCR: إعداد المحرك
 

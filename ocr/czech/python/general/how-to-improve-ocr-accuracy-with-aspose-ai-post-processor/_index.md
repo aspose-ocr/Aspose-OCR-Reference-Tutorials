@@ -294,6 +294,6 @@ V tomto tutoriálu jste se naučili, jak **zlepšit přesnost OCR** tím, že na
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Zlepšení přesnosti OCR s Aspose OCR & AI post‑procesorem](/ocr/english/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/)
-- [Jak zlepšit OCR s Aspose OCR & AI – krok za krokem průvodce](/ocr/english/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide/)
-- [Zvýšení přesnosti OCR s Aspose OCR – kompletní průvodce pro Python](/ocr/english/python-java/general/improve-ocr-accuracy-with-aspose-ocr-complete-python-guide/)
+- [Zlepšení přesnosti OCR s Aspose OCR & AI post‑procesorem](/ocr/cs/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/)
+- [Jak zlepšit OCR s Aspose OCR & AI – krok za krokem průvodce](/ocr/cs/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide/)
+- [Zvýšení přesnosti OCR s Aspose OCR – kompletní průvodce pro Python](/ocr/cs/python-java/general/improve-ocr-accuracy-with-aspose-ocr-complete-python-guide/)

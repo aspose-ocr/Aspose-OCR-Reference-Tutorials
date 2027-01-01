@@ -38,7 +38,7 @@ url: /ar/net/ocr-configuration/how-to-disable-ocr-in-c-offline-aspose-ocr-guide/
 
 إذا كنت تفتقد حزم اللغات، قم بتحميلها مرة واحدة من بوابة Aspose، فك ضغطها في مجلد مثل `AsposeOCRResources`، وستكون جاهزًا. لن يحدث أي تحميل إضافي بمجرد تعطيل ميزة التحميل التلقائي.
 
-![كيفية تعطيل OCR غير المتصل](/images/how-to-disable-ocr.png "رسم توضيحي لكيفية تعطيل OCR")
+
 
 ## الخطوة 1 – إنشاء مثيل محرك OCR  
 

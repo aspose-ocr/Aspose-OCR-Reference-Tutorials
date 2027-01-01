@@ -193,4 +193,4 @@ namespace ArabicOcrDemo
 
 إذا واجهت أي مشكلة أو لديك تحسين ذكي ترغب في مشاركته، اترك تعليقًا أدناه. برمجة سعيدة!  
 
-![how to ocr arabic example](arabic-ocr-example.png){alt="مثال على التعرف الضوئي على النص العربي"}
+

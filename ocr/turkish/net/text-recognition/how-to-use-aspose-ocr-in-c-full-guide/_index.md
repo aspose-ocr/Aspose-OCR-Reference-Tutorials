@@ -66,7 +66,7 @@ Başlamadan önce şunların yüklü olduğundan emin olun:
 
 Hepsi bu. Bu parçalar elinizdeyse, hemen kodlamaya başlayabiliriz.
 
-![how to use aspose OCR example](ocr-example.png "Illustration of how to use aspose OCR to process PNG files")
+
 
 ## Adım 1: Projeyi Oluşturun ve Aspose.OCR'ı Yükleyin
 
@@ -280,6 +280,6 @@ Sorularınız mı var ya da bir sorunla mı karşılaştınız? Aşağıya yorum
 
 ## İlgili Öğreticiler
 
-- [Dil seçimiyle C#'ta Görüntü Metni Çıkarma – Aspose.OCR Kullanarak](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Klasörlerde OCR İşlemi ile Görüntülerden Metin Çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Görüntü Optimizasyonu – Aspose.OCR ile .NET'te OCR İyileştirme](/ocr/english/net/ocr-optimization/)
+- [Dil seçimiyle C#'ta Görüntü Metni Çıkarma – Aspose.OCR Kullanarak](/ocr/tr/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Klasörlerde OCR İşlemi ile Görüntülerden Metin Çıkarma](/ocr/tr/net/ocr-configuration/ocr-operation-with-folder/)
+- [Görüntü Optimizasyonu – Aspose.OCR ile .NET'te OCR İyileştirme](/ocr/tr/net/ocr-optimization/)

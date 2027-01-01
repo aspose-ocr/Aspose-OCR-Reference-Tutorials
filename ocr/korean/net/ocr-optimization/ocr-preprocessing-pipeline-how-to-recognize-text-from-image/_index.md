@@ -212,4 +212,4 @@ class PreprocessExample
 
 ---
 
-![ocr 전처리 파이프라인 다이어그램: 이미지 로드 → 스마트 교정 → 노이즈 감소 → OCR → 텍스트 출력](ocr-preprocessing-pipeline.png "ocr 전처리 파이프라인 다이어그램")
+

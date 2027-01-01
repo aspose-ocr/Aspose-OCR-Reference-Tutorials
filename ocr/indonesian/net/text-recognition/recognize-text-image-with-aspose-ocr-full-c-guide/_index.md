@@ -38,7 +38,7 @@ Pernah membutuhkan untuk **recognize text image** tetapi tidak yakin pustaka man
 
 Kabar baik? Dengan Aspose OCR Anda dapat **recognize text image** dalam beberapa baris kode, kemudian langsung **convert image to ePub**, menyimpan file **image to txt OCR**, dan bahkan **export OCR Excel** spreadsheet untuk analisis lanjutan. Mari langsung ke solusi yang bekerja.
 
-![contoh pengenalan gambar teks](ocr_flow.png "contoh pengenalan gambar teks")
+
 
 ## Apa yang Anda Butuhkan
 
@@ -204,6 +204,6 @@ Silakan bereksperimen: coba format gambar berbeda, sesuaikan pengaturan bahasa, 
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengekstrak Teks dari Gambar Menggunakan Aspose.OCR untuk .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Konversi Gambar ke Teks – Lakukan OCR pada Gambar dari URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Cara Mengekstrak Teks dari Gambar Menggunakan Aspose.OCR untuk .NET](/ocr/id/net/text-recognition/get-recognition-result/)
+- [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/id/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Konversi Gambar ke Teks – Lakukan OCR pada Gambar dari URL](/ocr/id/net/ocr-optimization/perform-ocr-on-image-from-url/)

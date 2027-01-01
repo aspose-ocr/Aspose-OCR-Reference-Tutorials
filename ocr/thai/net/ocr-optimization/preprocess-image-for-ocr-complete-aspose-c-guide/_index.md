@@ -50,7 +50,7 @@ url: /th/net/ocr-optimization/preprocess-image-for-ocr-complete-aspose-c-guide/
 
 ในบทแนะนำนี้เราจะเดินผ่านตัวอย่างจากโลกจริงที่แสดงให้คุณเห็นวิธี **run OCR on JPEG** ภาพ, ใช้ pipeline การประมวลผลภาพแบบกำหนดเอง, และสุดท้าย **extract text using Aspose**. เมื่อจบคุณจะได้สคริปต์ C# ที่พร้อมคัดลอกและวางที่คุณสามารถใส่ลงในโปรเจกต์ .NET ใดก็ได้.
 
-![ตัวอย่างการเตรียมภาพสำหรับ OCR](preprocess-ocr.png "การเตรียมภาพสำหรับ OCR")
+
 
 ## สิ่งที่คุณจะได้เรียนรู้
 
@@ -217,6 +217,6 @@ class Program
 
 ## บทแนะนำที่เกี่ยวข้อง
 
-- [การเตรียมภาพ OCR ด้วยฟิลเตอร์ Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [ดึงข้อความจากภาพ – การปรับแต่ง OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-optimization/)
-- [ดึงข้อความจากภาพ C# ด้วยการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [การเตรียมภาพ OCR ด้วยฟิลเตอร์ Aspose.OCR สำหรับ .NET](/ocr/th/net/ocr-optimization/preprocessing-filters-for-image/)
+- [ดึงข้อความจากภาพ – การปรับแต่ง OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/th/net/ocr-optimization/)
+- [ดึงข้อความจากภาพ C# ด้วยการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/th/net/ocr-configuration/ocr-operation-with-language-selection/)

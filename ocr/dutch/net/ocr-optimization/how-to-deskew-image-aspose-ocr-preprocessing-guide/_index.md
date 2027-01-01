@@ -213,4 +213,4 @@ Klaar voor de volgende uitdaging? Probeer een multi‑page PDF in dezelfde pipel
 
 Heb je vragen of een vreemd randgeval? Laat een reactie achter, en laten we samen problemen oplossen. Veel programmeerplezier!  
 
-![voorbeeld van hoe afbeelding rechtzetten](deskew-example.png "voorbeeld van hoe afbeelding rechtzetten")
+

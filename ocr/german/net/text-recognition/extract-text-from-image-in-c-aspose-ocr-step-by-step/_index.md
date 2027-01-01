@@ -239,4 +239,4 @@ Damit haben Sie das komplette Rezept, um jedes unterstützte Bild – einschlie�
 
 Probieren Sie verschiedene Bildformate aus, justieren Sie die Vorverarbeitungs‑Einstellungen oder verknüpfen Sie diesen Code mit anderen Aspose‑Bibliotheken. Wenn Sie auf ein Problem stoßen, hinterlassen Sie einen Kommentar unten – happy coding!  
 
-![Beispiel für das Extrahieren von Text aus einem Bild](/images/ocr-example.png)
+

@@ -231,5 +231,5 @@ Veel programmeerplezier, en geniet van de boost in factuur‑verwerkingsbetrouwb
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe tekst van afbeelding herkennen in Python met Aspose OCR](/ocr/english/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/)
-- [Gratis AI‑bronnen: Hoe tekst extraheren uit een afbeelding met een OCR‑engine in](/ocr/english/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/)
+- [Hoe tekst van afbeelding herkennen in Python met Aspose OCR](/ocr/nl/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/)
+- [Gratis AI‑bronnen: Hoe tekst extraheren uit een afbeelding met een OCR‑engine in](/ocr/nl/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/)

@@ -217,6 +217,6 @@ Bereit für die nächste Herausforderung? Versuchen Sie, einen Stapel Bilder par
 
 ---
 
-![recognize text from image](/images/ocr-sample.png "recognize text from image example")
+
 
 ---

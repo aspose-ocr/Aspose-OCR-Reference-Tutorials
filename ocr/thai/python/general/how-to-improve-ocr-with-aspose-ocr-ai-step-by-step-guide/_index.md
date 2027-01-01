@@ -45,7 +45,7 @@ pip install aspose-ocr-python-net
 
 แค่นั้นเอง เริ่มกันเลย
 
-![ตัวอย่างการปรับปรุง OCR](/images/ocr-improvement.png "ภาพหน้าจอการปรับปรุง OCR แสดงข้อความดิบ vs ข้อความที่แก้ไขแล้ว")
+
 
 ## ขั้นตอนที่ 1 – สร้าง OCR Engine (พื้นฐานการปรับปรุง OCR)
 

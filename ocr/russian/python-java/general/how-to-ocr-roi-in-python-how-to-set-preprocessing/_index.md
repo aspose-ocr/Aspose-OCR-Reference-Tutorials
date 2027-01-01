@@ -43,7 +43,7 @@ url: /ru/python-java/general/how-to-ocr-roi-in-python-how-to-set-preprocessing/
 
 ---
 
-![Диаграмма OCR ROI](ocr-roi.png "Пример OCR ROI")
+
 
 *Alt text: диаграмма OCR ROI, показывающая коробки ROI на изображении счета*
 

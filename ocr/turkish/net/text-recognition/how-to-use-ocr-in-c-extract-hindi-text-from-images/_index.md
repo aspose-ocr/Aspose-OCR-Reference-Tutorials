@@ -39,7 +39,7 @@ Bu öğreticide, bir resimden **Hint metni çıkaran** tam, çalıştırmaya haz
 
 Hepsi bu kadar—ekstra AI hizmetleri yok, bulut anahtarları yok, sadece işi yapan yerel bir kütüphane.
 
-![Faturadan Hint metnini algıla](/images/hindi_ocr_example.png "Fatura görüntüsünde Hint metnini algılayan OCR motoru")
+
 
 *Görsel alt metni: C#'ta Aspose.OCR kullanarak faturadan Hint metnini algıla.*
 

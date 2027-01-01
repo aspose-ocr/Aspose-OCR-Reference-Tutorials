@@ -43,7 +43,7 @@ pip install aspose-ocr-python-net
 
 就这么简单。让我们开始吧。
 
-![如何提升 OCR 示例](/images/ocr-improvement.png "展示原始文本与校正后文本的 OCR 截图")
+
 
 ## 步骤 1 – 创建 OCR 引擎（如何提升 OCR 基础）
 

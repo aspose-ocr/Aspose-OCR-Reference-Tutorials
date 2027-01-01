@@ -63,7 +63,7 @@ url: /ko/python/general/how-to-improve-ocr-complete-guide-to-boost-accuracy/
 
 **Prerequisites** – Python 3.8+와 `pytesseract`와 같은 OCR 라이브러리, 그리고 `pyspellchecker`와 같은 맞춤법 검사 패키지가 필요합니다. 준비가 되었다면 시작해봅시다.
 
-![OCR 워크플로우 다이어그램 (원시 텍스트, 맞춤법 검사기, 최종 출력 표시)](/images/ocr-workflow.png){.center width=600px alt="포스트‑프로세싱을 통한 오류 수정이 포함된 OCR 워크플로우 다이어그램"}
+
 
 ## 1단계: OCR 이미지 실행 및 텍스트 추출
 
@@ -305,5 +305,5 @@ if __name__ == "__main__":
 
 다음 튜토리얼들은 이 가이드에서 보여준 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 동작 코드 예제가 포함되어 있어 추가 API 기능을 숙달하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
+- [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/ko/net/ocr-optimization/)
 - [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)

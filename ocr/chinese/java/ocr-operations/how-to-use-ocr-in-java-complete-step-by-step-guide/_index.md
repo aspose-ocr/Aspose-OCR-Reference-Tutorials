@@ -190,4 +190,4 @@ public class OcrDemo {
 
 对 OCR、图像预处理或 Java 集成还有其他疑问？留下评论吧，祝编码愉快！
 
-![如何使用 OCR 示例](/images/ocr-demo.png "how to use OCR – 展示预处理和结果的 Java 示例")
+

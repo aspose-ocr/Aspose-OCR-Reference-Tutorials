@@ -43,7 +43,7 @@ url: /zh-hant/net/ocr-configuration/create-searchable-pdf-in-c-ocr-conversion-gu
 
 ---
 
-![建立可搜尋的 PDF 範例](image.png "顯示使用 Aspose OCR 建立的可搜尋 PDF 的螢幕截圖")
+
 
 ## 第一步 – 安裝 Aspose OCR for .NET  
 

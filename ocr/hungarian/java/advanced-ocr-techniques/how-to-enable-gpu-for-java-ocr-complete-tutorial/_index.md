@@ -215,7 +215,7 @@ Az Aspose OCR képes csak image stream‑ekkel dolgozni, ezért előbb rasteriz�
 
 ## Vizuális összefoglaló
 
-![how to enable gpu for Java OCR engine](/images/gpu-ocr.png "Diagram showing GPU‑accelerated OCR pipeline")
+
 
 *A diagram a folyamatot mutatja a kép betöltésétől → GPU‑engedélyezett OCR → szöveg kinyeréséig.*
 

@@ -81,7 +81,7 @@ Date: 2024-07-15
 
 文字の前にある *zeroes* に気づきましたか？これは典型的な OCR アーティファクトで、後でクリーンアップします。
 
-![basic ocr python ワークフロー](/images/ocr-workflow.png "basic ocr python ワークフロー図")
+
 
 ---
 

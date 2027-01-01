@@ -206,7 +206,7 @@ for file, txt in batch_results.items():
 
 ถ้าคุณอยากเห็นผลลัพธ์ OCR แสดงบนภาพต้นฉบับ, ไลบรารีหลายตัวมี utility `draw_boxes` ด้านล่างเป็นแท็กรูปภาพ placeholder—เปลี่ยน `handwritten_ocr_result.png` เป็นสกรีนช็อตที่คุณสร้าง
 
-![ผลลัพธ์ OCR มือแสดงกล่องรอบคำที่จดจำ – แปลงบันทึกมือเป็นข้อความ](/images/handwritten_ocr_result.png)
+
 
 ## คำถามที่พบบ่อย
 
@@ -249,6 +249,6 @@ Happy coding, and may your notes become instantly searchable!
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/th/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Convert Image to Text – Perform OCR on Image from URL](/ocr/th/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [How to OCR Image Text with Language Using Aspose.OCR](/ocr/th/java/ocr-operations/perform-ocr-language-selection/)

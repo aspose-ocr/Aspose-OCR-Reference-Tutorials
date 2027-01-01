@@ -190,7 +190,7 @@ foreach (var path in images)
 
 All diese Erweiterungen basieren weiterhin auf demselben Kernmuster: Lizenz laden, Engine erstellen, Bild zufüttern und Text lesen.
 
-![Screenshot of console showing recognized text from image](/images/ocr-result.png "recognize text from image result screenshot")
+
 
 ## Fazit  
 

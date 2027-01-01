@@ -290,6 +290,6 @@ class Program
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Create Spell Check Processor with Aspose OCR AI – Full Guide](/ocr/english/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/)
-- [How to Run OCR with Aspose – Complete Guide to Adding a Postprocessor](/ocr/english/python/general/how-to-run-ocr-with-aspose-complete-guide-to-adding-a-postpr/)
-- [how to run OCR with Aspose AI – Step‑by‑Step Guide](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
+- [Create Spell Check Processor with Aspose OCR AI – Full Guide](/ocr/ru/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/)
+- [How to Run OCR with Aspose – Complete Guide to Adding a Postprocessor](/ocr/ru/python/general/how-to-run-ocr-with-aspose-complete-guide-to-adding-a-postpr/)
+- [how to run OCR with Aspose AI – Step‑by‑Step Guide](/ocr/ru/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)

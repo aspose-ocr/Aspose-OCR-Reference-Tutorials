@@ -76,7 +76,7 @@ OCR konusunda önceden deneyim gerekmez; sadece temel bir Python kurulumu ve bir
 
 ---
 
-![Diagram showing the flow of extracting text from image using Python OCR](extract-text-from-image-python-ocr.png){alt="Python OCR kullanarak görüntüden metin çıkarma akışını gösteren diyagram"}
+
 
 ## Görüntüden Metin Çıkarma – Adım Adım Python OCR
 
@@ -250,6 +250,6 @@ Sorularınız mı var ya da bir sorunla mı karşılaştınız? Aşağıya yorum
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Aspose.OCR for .NET ile Görüntüden Metin – OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
-- [Aspose.OCR for .NET kullanarak görüntüden tablo nasıl çıkarılır](/ocr/english/net/text-recognition/recognize-table/)
+- [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/tr/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
+- [Aspose.OCR for .NET ile Görüntüden Metin – OCR Optimizasyonu](/ocr/tr/net/ocr-optimization/)
+- [Aspose.OCR for .NET kullanarak görüntüden tablo nasıl çıkarılır](/ocr/tr/net/text-recognition/recognize-table/)

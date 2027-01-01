@@ -42,7 +42,7 @@ Begini keadaannya—kebanyakan pengembang langsung menggunakan pustaka sinkron, 
 
 ---
 
-![extract text from image workflow](workflow.png){: .align-center alt="alur kerja mengekstrak teks dari gambar"}
+
 
 ## Extract Text from Image – Async OCR Overview
 

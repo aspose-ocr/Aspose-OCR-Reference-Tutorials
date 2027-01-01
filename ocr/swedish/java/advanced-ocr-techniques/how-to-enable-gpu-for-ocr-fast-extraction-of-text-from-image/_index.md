@@ -213,7 +213,7 @@ Det är hela programmet—inga externa tjänster, inga dolda konfigurationsfiler
 
 ## Visuell översikt
 
-![hur man aktiverar gpu för OCR](gpu-ocr-diagram.png "Diagram som visar flödet från bildladdning till GPU‑accelererad OCR")
+
 
 [hur man aktiverar gpu för OCR](gpu-ocr-diagram.png "Diagram som visar flödet från bildladdning till GPU‑accelererad OCR")
 

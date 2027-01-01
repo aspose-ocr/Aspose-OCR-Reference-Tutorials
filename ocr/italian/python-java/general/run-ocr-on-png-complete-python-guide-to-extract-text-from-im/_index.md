@@ -271,4 +271,4 @@ Successivamente, potresti esplorare:
 
 Provalo, regola le soglie di confidenza e guarda il tuo flusso di lavoro di elaborazione documenti diventare una passeggiata. Hai altre domande o un caso d'uso interessante da condividere? Lascia un commento qui sotto — buona OCR!
 
-![esempio di OCR su PNG](run-ocr-on-png.png "esempio visivo del risultato OCR su PNG")
+

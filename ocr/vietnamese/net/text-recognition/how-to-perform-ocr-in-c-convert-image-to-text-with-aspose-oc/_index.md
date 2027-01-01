@@ -228,10 +228,10 @@ Tiếp theo bạn có thể thử đưa PDF vào engine (bằng cách chuyển m
 
 Hãy để lại bình luận nếu bạn gặp khó khăn hoặc khám phá ra mẹo hay—chúc bạn lập trình vui vẻ!
 
-![Ví dụ thực hiện OCR](/images/ocr-example.png "Cách thực hiện OCR trong C# – tổng quan trực quan")
+
 
 ## Các Tutorial Liên Quan
 
-- [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Chuyển đổi ảnh thành văn bản – Thực hiện OCR trên ảnh từ URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-- [Cách OCR ảnh – Thực hiện OCR trên ảnh trong Nhận dạng ảnh OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
+- [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/vi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Chuyển đổi ảnh thành văn bản – Thực hiện OCR trên ảnh từ URL](/ocr/vi/net/ocr-optimization/perform-ocr-on-image-from-url/)
+- [Cách OCR ảnh – Thực hiện OCR trên ảnh trong Nhận dạng ảnh OCR](/ocr/vi/net/image-and-drawing-recognition/perform-ocr-on-image/)

@@ -49,7 +49,7 @@ In diesem Leitfaden gehen wir den gesamten Ablauf durch: **Bild für OCR laden**
 
 Wenn Sie das bereits haben, holen Sie sich einen Kaffee und legen wir los.
 
-![Workflow‑Diagramm, das zeigt, wie OCR auf Bild ausgeführt, Text extrahiert und eine EPUB‑Datei erzeugt](perform-ocr-on-image-workflow.png "Workflow für OCR auf Bild")
+
 
 ## Schritt 1: Bild für OCR laden
 

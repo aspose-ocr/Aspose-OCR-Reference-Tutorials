@@ -207,7 +207,7 @@ Esegui il programma con `dotnet run` e vedrai il testo arabo stampato sulla cons
 
 Di seguito trovi uno screenshot segnaposto che illustra l'output della console.
 
-![convert image to text example – console showing Arabic OCR result](convert-image-to-text-example.png)
+
 
 ---
 

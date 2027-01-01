@@ -216,4 +216,4 @@ Chúc lập trình vui vẻ, và hy vọng kết quả OCR của bạn luôn ch�
 
 ---
 
-![Sơ đồ của một đường ống tiền xử lý OCR hiển thị các bước: tải hình ảnh → cân chỉnh thông minh → giảm nhiễu → OCR → xuất văn bản](ocr-preprocessing-pipeline.png "sơ đồ đường ống tiền xử lý OCR")
+

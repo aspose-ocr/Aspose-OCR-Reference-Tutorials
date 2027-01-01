@@ -217,6 +217,6 @@ python ocr_pdf.py YOUR_DIRECTORY/contract.pdf -o YOUR_DIRECTORY/contract_searcha
 
 행복한 코딩 되세요, 그리고 여러분의 PDF가 언제나 검색 가능하기를 바랍니다! 
 
-![OCR 사용 예시](/images/ocr_workflow.png "OCR 사용 방법")
+
 
 ---

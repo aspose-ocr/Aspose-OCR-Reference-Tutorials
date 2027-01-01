@@ -40,7 +40,7 @@ Innan vi sätter igång, se till att du har:
 
 Det är allt – inga extra bibliotek, ingen galen konfiguration. Är du redo? Kör igång.
 
-![Exempel på skapad sökbar PDF](create-searchable-pdf.png "exempel på skapad sökbar pdf")
+
 
 ## Steg 1 – Initiera OCR‑motorn (Create Searchable PDF)
 

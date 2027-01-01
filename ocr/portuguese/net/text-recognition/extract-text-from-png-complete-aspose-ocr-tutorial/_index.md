@@ -211,4 +211,4 @@ Pronto para o próximo passo? Experimente trocar o PNG por um recibo escaneado, 
 
 Feliz codificação, e que seu OCR esteja sempre preciso! 
 
-![Exemplo de extração de texto de png](/images/extract-text-from-png.png "extract text from png – Aspose OCR demo")
+

@@ -211,6 +211,6 @@ Nächste Schritte? Wechseln Sie den Standard‑Engine‑Modus zu einer hochpräz
 
 ---
 
-![how to extract pdf example](images/ocr_flowchart.png){alt="Wie man den PDF‑Arbeitsablauf extrahiert"}
+
 
 ---

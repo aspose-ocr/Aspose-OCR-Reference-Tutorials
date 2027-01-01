@@ -86,7 +86,7 @@ Không cần thư viện bên ngoài—chỉ cần Java 8+ và một chút trí 
 
 Nếu bạn đã đáp ứng các yêu cầu trên, bạn đã sẵn sàng.
 
-![Use all CPU cores diagram](cpu-cores.png){alt="Sử dụng tất cả các nhân CPU trong Java"}
+
 
 ## Bước 1: Truy Cập Cấu Hình Engine
 
@@ -254,6 +254,6 @@ Chúc lập trình vui vẻ, và mong mọi core đều được sử dụng t�
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm các ví dụ code đầy đủ và giải thích từng bước để giúp bạn làm chủ thêm các tính năng API và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
-- [How to Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
-- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/vi/java/advanced-ocr-techniques/)
+- [How to Set Threads Count to Improve OCR Accuracy in .NET](/ocr/vi/net/ocr-settings/set-threads-count/)
+- [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/vi/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

@@ -39,7 +39,7 @@ Imagina que estás construyendo una aplicación de seguimiento de gastos y neces
 
 No se requiere configuración adicional; la biblioteca incluye todos los modelos OCR necesarios.
 
-![Receipt image for OCR processing – how to run OCR](receipt.png)
+
 
 > *Texto alternativo: Receipt image for OCR processing – how to run OCR*
 

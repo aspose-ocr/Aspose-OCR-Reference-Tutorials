@@ -52,7 +52,7 @@ url: /hi/python/general/perform-ocr-on-image-with-aspose-ai-complete-guide/
 
 इस ट्यूटोरियल में हम पूरी पाइपलाइन को चरण‑दर‑चरण देखेंगे: इमेज लोड करना, OCR चलाना, कच्चे और संरचित दोनों परिणाम प्राप्त करना, बिल्ट‑इन स्पेल‑चेक पोस्ट‑प्रोसेसर लागू करना, और अंत में संसाधनों को साफ़ करना। अंत तक आपके पास एक तैयार‑चलाने‑योग्य Python उदाहरण होगा जिसे आप अपने प्रोजेक्ट में डाल सकते हैं।
 
-![Perform OCR on image example](image.png "Diagram showing OCR pipeline – perform OCR on image")
+
 
 ## आप क्या सीखेंगे
 
@@ -233,5 +233,5 @@ ai.free_resources()
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर करने में मदद करेंगे।
 
-- [Aspose OCR को JSON परिणाम के साथ इमेज रिकग्निशन में कैसे उपयोग करें](/ocr/english/net/text-recognition/get-result-as-json/)
-- [एकाधिक भाषाओं के लिए Aspose OCR के साथ टेक्स्ट इमेज को पहचानें](/ocr/english/net/ocr-settings/working-with-different-languages/)
+- [Aspose OCR को JSON परिणाम के साथ इमेज रिकग्निशन में कैसे उपयोग करें](/ocr/hi/net/text-recognition/get-result-as-json/)
+- [एकाधिक भाषाओं के लिए Aspose OCR के साथ टेक्स्ट इमेज को पहचानें](/ocr/hi/net/ocr-settings/working-with-different-languages/)

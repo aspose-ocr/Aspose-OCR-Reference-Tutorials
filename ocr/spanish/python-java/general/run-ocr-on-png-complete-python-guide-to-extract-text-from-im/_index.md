@@ -253,4 +253,4 @@ Próximamente, podrías explorar:
 
 Prueba, ajusta los umbrales de confianza y observa cómo tu flujo de procesamiento de documentos se vuelve una brisa. ¿Tienes más preguntas o un caso de uso interesante para compartir? Deja un comentario abajo—¡feliz OCR!
 
-![ejemplo de run OCR en PNG](run-ocr-on-png.png "run OCR on PNG – ejemplo visual del resultado OCR")
+

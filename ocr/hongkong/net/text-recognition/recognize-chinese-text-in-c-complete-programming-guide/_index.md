@@ -222,6 +222,6 @@ Confidence: 98.73%
 
 以下教學涵蓋與本指南密切相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [使用 Aspose.OCR 於 C# 提取影像文字並選擇語言](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [使用 Aspose OCR 辨識多語言影像文字](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [如何使用 Aspose.OCR for .NET 從影像提取文字](/ocr/english/net/text-recognition/get-recognition-result/)
+- [使用 Aspose.OCR 於 C# 提取影像文字並選擇語言](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [使用 Aspose OCR 辨識多語言影像文字](/ocr/zh-hant/net/ocr-settings/working-with-different-languages/)
+- [如何使用 Aspose.OCR for .NET 從影像提取文字](/ocr/zh-hant/net/text-recognition/get-recognition-result/)

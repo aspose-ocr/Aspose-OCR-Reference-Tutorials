@@ -44,7 +44,7 @@ url: /hi/net/text-recognition/convert-image-to-json-with-aspose-ocr-step-by-step
 
 ## Aspose OCR के साथ इमेज को JSON में बदलें
 
-![इमेज को JSON में बदलने का उदाहरण](image.png "इमेज को JSON में बदलने का उदाहरण")
+
 
 नीचे एक **complete, self‑contained program** दिया गया है जो इंजन निर्माण से लेकर फ़ाइल लिखने तक सब कुछ करता है। प्रत्येक ब्लॉक में एनोटेशन है जिससे आप देख सकते हैं कि हम *क्यों* यह कर रहे हैं।
 

@@ -263,6 +263,6 @@ A: Aspose OCR साफ़, 300 DPI स्कैन पर >95 % सटी�
 
 ## What Should You Learn Next?
 
-- [इमेज से टेक्स्ट निकालें – Aspose.OCR for Java के साथ OCR बेसिक्स](/ocr/english/java/ocr-basics/)
-- [इमेज से टेक्स्ट निकालें Java में Aspose.OCR Detect Areas Mode के साथ](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [भाषा के साथ इमेज टेक्स्ट OCR कैसे करें Aspose.OCR का उपयोग करके](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [इमेज से टेक्स्ट निकालें – Aspose.OCR for Java के साथ OCR बेसिक्स](/ocr/hi/java/ocr-basics/)
+- [इमेज से टेक्स्ट निकालें Java में Aspose.OCR Detect Areas Mode के साथ](/ocr/hi/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [भाषा के साथ इमेज टेक्स्ट OCR कैसे करें Aspose.OCR का उपयोग करके](/ocr/hi/java/ocr-operations/perform-ocr-language-selection/)

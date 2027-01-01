@@ -121,7 +121,7 @@ Most scanned documents are multi‑page PDFs, so we need to stitch the individua
 
 The resulting file (`combined_searchable.pdf`) contains selectable, searchable text underneath each page image—exactly what you need to **create searchable PDF** from scanned sources.
 
-![Create searchable PDF example](/images/create-searchable-pdf.png "create searchable pdf example")
+
 
 *Image alt text: create searchable pdf example showing a combined PDF with searchable text.*
 

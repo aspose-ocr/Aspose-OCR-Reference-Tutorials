@@ -160,7 +160,7 @@ Console.WriteLine($"Text saved to {Path.GetFullPath(outputPath)}");
 
 아래는 콘솔 출력의 자리표시자 스크린샷입니다.
 
-![Run OCR on image 예시 출력](example.png "Run OCR on image – 콘솔 결과 (인식된 힌디어 텍스트)")
+
 
 ---
 

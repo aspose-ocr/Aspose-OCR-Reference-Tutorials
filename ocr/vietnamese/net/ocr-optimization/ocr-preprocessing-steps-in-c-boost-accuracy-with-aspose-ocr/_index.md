@@ -222,6 +222,6 @@ Bạn có thể thoải mái thử nghiệm: thay `Language.Spanish` cho tài li
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Đặt số lượng luồng để cải thiện độ chính xác OCR trong .NET](/ocr/english/net/ocr-settings/set-threads-count/)
-- [Tính góc nghiêng cho tiền xử lý ảnh OCR](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
+- [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/vi/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Đặt số lượng luồng để cải thiện độ chính xác OCR trong .NET](/ocr/vi/net/ocr-settings/set-threads-count/)
+- [Tính góc nghiêng cho tiền xử lý ảnh OCR](/ocr/vi/net/skew-angle-calculation/calculate-skew-angle/)

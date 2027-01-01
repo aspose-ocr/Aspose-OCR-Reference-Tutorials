@@ -80,7 +80,7 @@ Aspose OCR suporta **mais de 70 idiomas**, incluindo Tamil, e pode lidar com ima
 
 Se algum desses itens for desconhecido, as seções abaixo incluem explicações curtas para que você possa se atualizar rapidamente.
 
-![exemplo de tutorial de imagem para texto](image-to-text.png)
+
 
 *Alt text: “tutorial de imagem para texto mostrando código Aspose OCR Java”*
 

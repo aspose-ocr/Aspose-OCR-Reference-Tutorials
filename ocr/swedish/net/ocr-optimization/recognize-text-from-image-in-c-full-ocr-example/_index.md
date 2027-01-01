@@ -269,6 +269,6 @@ Om den här guiden hjälpte dig att komma vidare, lämna en kommentar, dela dina
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man använder AspOCR: Förbehandla bild OCR-filter för .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-- [Extrahera text från bild – OCR-optimering med Aspose.OCR för .NET](/ocr/english/net/ocr-optimization/)
-- [Hur man extraherar text från bild med Aspose.OCR för .NET](/ocr/english/net/text-recognition/get-recognition-result/)
+- [Hur man använder AspOCR: Förbehandla bild OCR-filter för .NET](/ocr/sv/net/ocr-optimization/preprocessing-filters-for-image/)
+- [Extrahera text från bild – OCR-optimering med Aspose.OCR för .NET](/ocr/sv/net/ocr-optimization/)
+- [Hur man extraherar text från bild med Aspose.OCR för .NET](/ocr/sv/net/text-recognition/get-recognition-result/)

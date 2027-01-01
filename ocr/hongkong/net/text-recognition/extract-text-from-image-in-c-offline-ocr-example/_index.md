@@ -35,7 +35,7 @@ url: /zh-hant/net/text-recognition/extract-text-from-image-in-c-offline-ocr-exam
 
 不需要任何 Aspose 的先前經驗；只要有 .NET 6（或更新）SDK 以及 Visual Studio 2022（或 VS Code）即可。
 
-![使用 Aspose OCR 在護照照片上提取文字](/images/ocr-passport.jpg "從圖像中提取文字")
+
 
 ## 步驟 1：設定專案以提取圖像文字
 

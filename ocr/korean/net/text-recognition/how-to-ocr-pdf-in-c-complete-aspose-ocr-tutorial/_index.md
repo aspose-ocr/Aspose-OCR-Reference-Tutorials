@@ -215,4 +215,4 @@ Now that you’ve mastered **how to OCR PDF** with Aspose OCR, you might explore
 
 직접 PDF에 적용해 보고 페이지 목록을 조정해 보세요. 읽을 수 없는 스캔을 얼마나 빠르게 검색 가능한 텍스트로 변환할 수 있는지 확인해 보세요. 즐거운 코딩 되세요!
 
-![PDF OCR 방법](/images/how-to-ocr-pdf.png "PDF OCR 방법 – Aspose OCR 예제")
+

@@ -178,4 +178,4 @@ Acabas de aprender **cómo hacer OCR asíncrono en C#** usando el método `Recog
 
 ¿Tienes preguntas sobre **Aspose OCR async** o necesitas ayuda para ajustar el código a tu caso específico? Deja un comentario abajo, ¡y feliz codificación! 
 
-![Screenshot of console output showing async OCR completed and text length](/images/async-ocr-output.png "async OCR console result")
+

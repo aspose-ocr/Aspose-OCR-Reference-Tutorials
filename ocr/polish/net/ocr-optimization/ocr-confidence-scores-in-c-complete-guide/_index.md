@@ -252,6 +252,6 @@ Miłego kodowania i niech Twoje wyniki pewności zawsze pozostają wysokie!
 
 ## Co powinieneś nauczyć się dalej?
 
-- [Wyodrębnianie tekstu z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Jak uzyskać wybory znaków OCR dla rozpoznanych znaków w rozpoznawaniu obrazu](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-- [Jak używać Aspose OCR do uzyskania wyniku JSON w rozpoznawaniu obrazu](/ocr/english/net/text-recognition/get-result-as-json/)
+- [Wyodrębnianie tekstu z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/pl/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [Jak uzyskać wybory znaków OCR dla rozpoznanych znaków w rozpoznawaniu obrazu](/ocr/pl/net/text-recognition/get-choices-for-recognized-characters/)
+- [Jak używać Aspose OCR do uzyskania wyniku JSON w rozpoznawaniu obrazu](/ocr/pl/net/text-recognition/get-result-as-json/)

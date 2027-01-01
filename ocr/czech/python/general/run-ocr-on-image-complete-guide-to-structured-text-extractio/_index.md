@@ -140,7 +140,7 @@ img.save("annotated_output.png")
 img.show()
 ```
 
-![příklad spuštění OCR na obrázku zobrazující ohraničující rámečky](/images/ocr-bounding-boxes.png "spuštění OCR na obrázku – překrytí ohraničujících rámečků")
+
 
 ## Proč strukturované rozpoznávání OCR převažuje nad jednoduchým extrahováním textu
 

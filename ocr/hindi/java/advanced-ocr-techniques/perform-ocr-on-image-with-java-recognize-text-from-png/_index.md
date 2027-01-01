@@ -218,7 +218,7 @@ mvn compile exec:java -Dexec.mainClass=SpellCorrectExample
 
 ## दृश्य सारांश
 
-![इमेज पर OCR का उदाहरण](/images/ocr-example.png){alt="इमेज पर OCR – स्पेल करेक्शन से पहले और बाद"}
+
 
 स्क्रीनशॉट बाएँ ओर शोरयुक्त PNG और दाएँ ओर साफ़, स्पेल‑करेक्टेड आउटपुट को दर्शाता है।
 

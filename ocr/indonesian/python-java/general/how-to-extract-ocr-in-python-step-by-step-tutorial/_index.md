@@ -42,7 +42,7 @@ pip install aocr
 
 Itu saja. Tanpa kerangka kerja berat, tanpa layanan eksternal, hanya Python murni.
 
-![Hasil OCR kepercayaan tinggi – cara mengekstrak ocr dari kwitansi](/images/ocr-high-confidence.png)
+
 
 *Image alt text: cara mengekstrak ocr dari kwitansi menggunakan Python OCR*
 

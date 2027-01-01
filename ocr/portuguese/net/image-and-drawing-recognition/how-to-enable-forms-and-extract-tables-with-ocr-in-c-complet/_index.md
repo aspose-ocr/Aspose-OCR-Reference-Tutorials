@@ -211,7 +211,7 @@ Agora você sabe **como habilitar formulários c#**, **como extrair tabelas c#**
 
 Em seguida, experimente substituir a imagem de exemplo por um PDF de fatura com várias páginas, experimente `ocrEngine.Config.AutoRotate`, ou canalize os dados extraídos para um banco de dados. Essas extensões aprofundarão seu domínio de **detectar tabelas OCR** e **usar OCR C#** em cenários de produção.
 
-![how to enable forms with OCR C#](image.png)
+
 [how to enable forms with OCR C#](image.png)
 
 ---

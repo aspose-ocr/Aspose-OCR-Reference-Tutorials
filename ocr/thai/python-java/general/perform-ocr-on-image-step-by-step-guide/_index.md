@@ -38,7 +38,7 @@ url: /th/python-java/general/perform-ocr-on-image-step-by-step-guide/
 
 ถ้าคุณมีทั้งหมดแล้ว เยี่ยม—พร้อมเริ่มได้เลย หากยังไม่มี ให้ดาวน์โหลด Python จาก python.org แล้วรันคำสั่ง pip; ใช้เวลาแค่หนึ่งนาที
 
-![perform OCR on image example](/images/ocr-example.png)
+
 
 *ข้อความอธิบาย: ทำ OCR บนรูปภาพ – ตัวอย่างผลลัพธ์ที่แสดงข้อความที่ถูกดึงออกมา*
 

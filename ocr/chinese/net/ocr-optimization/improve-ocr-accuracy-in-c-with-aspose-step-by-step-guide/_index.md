@@ -137,7 +137,7 @@ Console.WriteLine(ocrResult);
 
 如果你更喜欢快速的流程图，请查看下方图片。
 
-![提升 OCR 准确率流程图](/images/ocr-accuracy-flow.png "Diagram showing steps to improve OCR accuracy")
+
 
 ## 进一步**提升 OCR 准确率**的高级技巧
 

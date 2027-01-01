@@ -85,7 +85,7 @@ In the beginning God created the heavens and the earth.
 
 Ez az egész – az első sikeres **szöveg kinyerése DJVU‑ból** művelet.
 
-![OCR használatának példája](/images/ocr-demo.png "Képernyőkép, amely bemutatja az OCR használatát egy C# konzolalkalmazásban")
+
 
 *Alt text: “OCR használatának” képernyőkép a konzol kimenetéről.*
 

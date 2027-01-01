@@ -98,7 +98,7 @@ Dozvíte se, jak:
 
 Žádná externí dokumentace není potřeba – stačí zkopírovat kód a pár osvědčených tipů.
 
-![Diagram ukazující, jak zkontrolovat podporu jazyka OCR](image.png "Diagram ukazující, jak zkontrolovat podporu jazyka OCR v C# konzolové aplikaci")
+
 [Diagram ukazující, jak zkontrolovat podporu jazyka OCR](image.png "Diagram ukazující, jak zkontrolovat podporu jazyka OCR v C# konzolové aplikaci")
 
 ## Rychlé odpovědi

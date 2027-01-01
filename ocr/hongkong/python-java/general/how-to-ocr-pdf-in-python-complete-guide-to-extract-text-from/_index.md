@@ -260,12 +260,12 @@ python ocr_pdf.py > extracted_text.txt
 
 對於加密 PDF 的處理或與雲端儲存的整合有任何問題，歡迎在下方留言——祝編程愉快！
 
-![顯示 OCR PDF 工作流程圖 – how to OCR PDF、load PDF from stream、recognize pages 以及 extract text](ocr-pdf-workflow.png "how to OCR PDF 工作流程圖")
+
 
 ## 接下來該學什麼？
 
 以下教學與本指南緊密相關，能進一步延伸本章所示技巧。每篇資源皆提供完整可執行的程式碼範例，並附上逐步說明，協助你掌握更多 API 功能，或在自己的專案中探索替代實作方式。
 
-- [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [How to OCR PDF in .NET with Aspose.OCR](/ocr/zh-hant/net/text-recognition/recognize-pdf/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/zh-hant/net/text-recognition/get-recognition-result/)
+- [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/zh-hant/net/ocr-configuration/ocr-operation-with-archive/)

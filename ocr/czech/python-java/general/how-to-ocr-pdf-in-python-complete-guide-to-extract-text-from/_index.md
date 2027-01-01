@@ -248,12 +248,12 @@ Co dál? Zkuste předat extrahované řetězce do vyhledávacího indexu, sumari
 
 Máte otázky ohledně zpracování šifrovaných PDF nebo integrace s cloudovým úložištěm? Zanechte komentář níže—šťastné kódování! 
 
-![Diagram ukazující workflow OCR PDF – how to OCR PDF, load PDF from stream, recognize pages, and extract text](ocr-pdf-workflow.png "diagram workflow OCR PDF")
+
 
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak provést OCR PDF v .NET s Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Jak extrahovat text z obrázku pomocí Aspose.OCR pro .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-- [Jak extrahovat text ze ZIP archivů pomocí Aspose.OCR pro .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [Jak provést OCR PDF v .NET s Aspose.OCR](/ocr/cs/net/text-recognition/recognize-pdf/)
+- [Jak extrahovat text z obrázku pomocí Aspose.OCR pro .NET](/ocr/cs/net/text-recognition/get-recognition-result/)
+- [Jak extrahovat text ze ZIP archivů pomocí Aspose.OCR pro .NET](/ocr/cs/net/ocr-configuration/ocr-operation-with-archive/)

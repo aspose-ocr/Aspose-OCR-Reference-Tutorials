@@ -198,7 +198,7 @@ Si tienes curiosidad sobre **ocr on selected area** para documentos más complej
 
 ### Visión general visual  
 
-![Diagram showing two ROI polygons on a sample image](roi_diagram.png){alt="ejemplo de creación de polígono roi que muestra dos áreas seleccionadas"}
+
 
 El diagrama ilustra cómo los dos rectángulos (azul y verde) se mapean sobre la imagen subyacente, resaltando exactamente lo que el motor OCR leerá.
 

@@ -60,7 +60,7 @@ Kodlamaya dalmadan önce ortamın hazır olduğundan emin olalım. Adımlar kas�
 
 Hepsi bu. Öğreticinin geri kalan kısmı bu üç adımın tamamlandığını varsayar.
 
-![formdan metin çıkarma örneği](form-region.png "formdan metin çıkarma örneği")
+
 
 *Görsel alt metni: formdan metin çıkarma örneği, taranmış bir belgede vurgulanmış bir bölgeyi gösteriyor.*
 

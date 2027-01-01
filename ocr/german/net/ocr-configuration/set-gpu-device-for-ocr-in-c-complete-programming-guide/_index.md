@@ -231,4 +231,4 @@ Bereit für den nächsten Schritt? Experimentieren Sie mit:
 
 Hinterlassen Sie gern einen Kommentar, falls Sie auf Probleme stoßen, und happy coding!
 
-![Diagram showing how to set GPU device for OCR processing](set-gpu-device.png "GPU‑Gerät festlegen")
+

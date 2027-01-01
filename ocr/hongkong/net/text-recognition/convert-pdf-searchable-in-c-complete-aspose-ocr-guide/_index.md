@@ -47,7 +47,7 @@ url: /zh-hant/net/text-recognition/convert-pdf-searchable-in-c-complete-aspose-o
 
 如果缺少任何項目，請立即取得——否則程式碼將無法編譯。
 
-![convert pdf searchable example](convert-pdf-searchable.png){: .center alt="可搜尋 PDF 範例"}
+
 
 ## 第一步：初始化 OCR 引擎（**convert pdf searchable** 的核心）
 

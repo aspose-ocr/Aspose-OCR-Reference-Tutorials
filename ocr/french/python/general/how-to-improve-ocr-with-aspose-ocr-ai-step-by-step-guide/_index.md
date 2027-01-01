@@ -47,7 +47,7 @@ pip install aspose-ocr-python-net
 
 C’est tout. Plongeons‑y.
 
-![exemple de comment améliorer locr](/images/ocr-improvement.png "capture d’écran de comment améliorer locr montrant le texte brut vs corrigé")
+
 
 ## Étape 1 – Créer le moteur OCR (Fondations pour améliorer locr)
 

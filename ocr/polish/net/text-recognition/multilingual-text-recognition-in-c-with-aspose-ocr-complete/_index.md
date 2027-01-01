@@ -239,4 +239,4 @@ Miłego kodowania i niech wyniki OCR zawsze będą krystalicznie czyste!
 
 ---
 
-![Diagram showing multilingual text recognition flow – load image, set languages, run OCR, get text](/images/multilingual-ocr-flow.png "Multilingual text recognition flow diagram")
+

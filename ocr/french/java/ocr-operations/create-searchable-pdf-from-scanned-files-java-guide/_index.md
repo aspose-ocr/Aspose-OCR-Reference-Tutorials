@@ -99,7 +99,7 @@ L’exécution du programme affiche « Conversion terminée. » et vous trou
 
 | Avant (numérisé) | Après (recherchable) |
 |------------------|----------------------|
-| ![Exemple de PDF recherchable créé](image.png) | Même mise en page visuelle, mais vous pouvez maintenant saisir du texte dans la zone de recherche et trouver les correspondances instantanément. |
+|  | Même mise en page visuelle, mais vous pouvez maintenant saisir du texte dans la zone de recherche et trouver les correspondances instantanément. |
 
 *(L’image ci‑dessus est un espace réservé ; remplacez‑la par une capture d’écran de votre propre PDF si vous publiez ce tutoriel.)*
 

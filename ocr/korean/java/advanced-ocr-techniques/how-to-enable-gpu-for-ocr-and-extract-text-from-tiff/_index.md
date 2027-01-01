@@ -76,7 +76,7 @@ If you need to **tiff 파일에서 텍스트 추출** quickly, turning on GPU ac
 
 Maven을 사용하지 않나요? JAR 파일을 클래스패스에 넣기만 하면 됩니다.
 
-![GPU 활성화 방법 튜토리얼](gpu-ocr.png)
+
 
 [GPU 활성화 방법 튜토리얼](gpu-ocr.png)
 

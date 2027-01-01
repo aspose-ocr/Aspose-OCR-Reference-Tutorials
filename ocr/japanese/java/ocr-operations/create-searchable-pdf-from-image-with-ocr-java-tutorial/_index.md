@@ -186,4 +186,4 @@ public class CreateSearchablePdf {
 
 実装上の疑問やライセンス、パフォーマンスチューニングに関する質問があれば、ぜひコメントで教えてください。Happy coding!  
 
-![Diagram illustrating OCR pipeline – create searchable pdf](/images/ocr-pipeline.png "Create searchable PDF diagram")
+

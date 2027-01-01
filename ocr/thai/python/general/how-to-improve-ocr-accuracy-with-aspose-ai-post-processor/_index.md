@@ -293,6 +293,6 @@ if __name__ == "__main__":
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลรวมตัวอย่างโค้ดที่ทำงานได้ครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโครงการของคุณ
 
-- [ปรับปรุงความแม่นยำของ OCR ด้วย Aspose OCR & AI Post‑Processor](/ocr/english/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/)
-- [วิธีปรับปรุง OCR ด้วย Aspose OCR & AI – คู่มือขั้นตอนต่อขั้นตอน](/ocr/english/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide/)
-- [เพิ่มความแม่นยำของ OCR ด้วย Aspose OCR – คู่มือ Python ฉบับสมบูรณ์](/ocr/english/python-java/general/improve-ocr-accuracy-with-aspose-ocr-complete-python-guide/)
+- [ปรับปรุงความแม่นยำของ OCR ด้วย Aspose OCR & AI Post‑Processor](/ocr/th/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/)
+- [วิธีปรับปรุง OCR ด้วย Aspose OCR & AI – คู่มือขั้นตอนต่อขั้นตอน](/ocr/th/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide/)
+- [เพิ่มความแม่นยำของ OCR ด้วย Aspose OCR – คู่มือ Python ฉบับสมบูรณ์](/ocr/th/python-java/general/improve-ocr-accuracy-with-aspose-ocr-complete-python-guide/)

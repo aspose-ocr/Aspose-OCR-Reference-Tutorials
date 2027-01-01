@@ -205,7 +205,7 @@ Salva il file, esegui `dotnet run` e osserva la console che stampa la frase russ
 
 ## Riepilogo visivo
 
-![come usare OCR in C# console output che mostra il testo russo estratto](ocr_console_output.png "come usare OCR in C# – esempio di output")
+
 
 *L'immagine sopra illustra la finestra della console dopo il completamento del programma, confermando che abbiamo **letto testo da PNG** e **convertito immagine in testo** con successo.*
 

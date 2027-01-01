@@ -222,6 +222,6 @@ Aspose 提供了 **Language Pack Downloader** 工具，你可以在有网络的�
 
 ## 相关教程
 
-- [使用 Aspose.OCR 进行语言选择的图像文本提取 C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [使用 Aspose OCR 进行多语言图像文本识别](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [从图像提取文本 – 使用 Aspose.OCR 进行 .NET OCR 优化](/ocr/english/net/ocr-optimization/)
+- [使用 Aspose.OCR 进行语言选择的图像文本提取 C#](/ocr/zh/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [使用 Aspose OCR 进行多语言图像文本识别](/ocr/zh/net/ocr-settings/working-with-different-languages/)
+- [从图像提取文本 – 使用 Aspose.OCR 进行 .NET OCR 优化](/ocr/zh/net/ocr-optimization/)

@@ -67,7 +67,7 @@ C# で **バッチ OCR 処理** を、画像ごとに個別のループを書か
 
 これらの項目が揃っているなら、さっそく始めましょう。
 
-![Diagram illustrating batch OCR processing flow](batch-ocr-workflow.png "Batch OCR processing flow")
+
 
 ## ステップ 1: NuGet で Aspose.OCR をインストール
 
@@ -262,6 +262,6 @@ ocrBatchProcessor.OnError += (sender, args) =>
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連したトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [フォルダー上で OCR 操作を使用して画像からテキストを抽出](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-- [Aspose.OCR for .NET でリストを使用して画像をバッチ OCR する方法](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-- [Aspose.OCR for .NET を使用して ZIP アーカイブからテキストを抽出する方法](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
+- [フォルダー上で OCR 操作を使用して画像からテキストを抽出](/ocr/ja/net/ocr-configuration/ocr-operation-with-folder/)
+- [Aspose.OCR for .NET でリストを使用して画像をバッチ OCR する方法](/ocr/ja/net/ocr-configuration/ocr-operation-with-list/)
+- [Aspose.OCR for .NET を使用して ZIP アーカイブからテキストを抽出する方法](/ocr/ja/net/ocr-configuration/ocr-operation-with-archive/)

@@ -44,7 +44,7 @@ url: /zh/java/ocr-operations/recognize-text-from-image-with-aspose-ocr-java-comp
 
 ---
 
-![Diagram showing OCR pipeline – recognize text from image](ocr-pipeline.png)
+
 
 *Alt text: 使用 Aspose OCR 识别图像中文本的步骤示意图。*
 

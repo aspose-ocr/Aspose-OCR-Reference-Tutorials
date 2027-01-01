@@ -218,4 +218,4 @@ java -cp ".:aspose-ocr-23.10.jar" AutoDetectDemo
 
 هل لديك سيناريو غير مغطى هنا؟ اترك تعليقًا، ولنحل المشكلة معًا. برمجة سعيدة!  
 
-![how to perform OCR example](/images/ocr-demo.png "Screenshot showing how to perform OCR with Aspose OCR in Java")
+

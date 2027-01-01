@@ -205,7 +205,7 @@ public class RoiOcr {
 
 Sla het Java‑bestand op, voer `mvn compile exec:java -Dexec.mainClass=RoiOcr` uit, en je zou de geëxtraheerde waarde in de console moeten zien.
 
-![Diagram die laat zien hoe afbeelding te laden voor OCR en een regio te definiëren](/images/ocr-region-diagram.png "voorbeeld afbeelding laden voor OCR")
+
 
 *De bovenstaande illustratie visualiseert de rechthoek (120, 340, 560, 80) over een voorbeeldformulier.*
 
@@ -226,6 +226,6 @@ Sla het Java‑bestand op, voer `mvn compile exec:java -Dexec.mainClass=RoiOcr` 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Tekst uit afbeeldingen extraheren – OCR-basis met Aspose.OCR voor Java](/ocr/english/java/ocr-basics/)
-- [Tekst uit afbeelding Java extraheren met Aspose.OCR Detect Areas-modus](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Hoe OCR-beeldtekst met taal te gebruiken met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
+- [Tekst uit afbeeldingen extraheren – OCR-basis met Aspose.OCR voor Java](/ocr/nl/java/ocr-basics/)
+- [Tekst uit afbeelding Java extraheren met Aspose.OCR Detect Areas-modus](/ocr/nl/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Hoe OCR-beeldtekst met taal te gebruiken met Aspose.OCR](/ocr/nl/java/ocr-operations/perform-ocr-language-selection/)

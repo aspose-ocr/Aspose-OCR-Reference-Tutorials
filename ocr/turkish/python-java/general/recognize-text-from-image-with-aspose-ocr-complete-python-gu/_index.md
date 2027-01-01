@@ -251,11 +251,11 @@ Bundan sonra şunları deneyebilirsiniz:
 
 Olasılıklar, dijitalleştirmeniz gereken belgeler kadar geniştir. İş birliği yapmayan zor bir görüntünüz mü var? Yorum bırakın, birlikte sorunu çözelim. Kodlamanın tadını çıkarın! 
 
-![recognize text from image example](/images/ocr_example.png "recognize text from image – Aspose OCR output")
+
 
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose OCR ile Çoklu Dillerde Görüntü Metni Tanıma](/ocr/english/net/ocr-settings/working-with-different-languages/)
-- [OCR Görüntü Tanımasında Eşik Değerini Nasıl Ayarlarsınız](/ocr/english/net/ocr-settings/set-threshold-value/)
+- [Aspose OCR ile Çoklu Dillerde Görüntü Metni Tanıma](/ocr/tr/net/ocr-settings/working-with-different-languages/)
+- [OCR Görüntü Tanımasında Eşik Değerini Nasıl Ayarlarsınız](/ocr/tr/net/ocr-settings/set-threshold-value/)

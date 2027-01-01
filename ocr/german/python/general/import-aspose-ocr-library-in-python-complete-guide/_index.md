@@ -221,6 +221,6 @@ Viel Spaß beim Coden und mögen Ihre OCR‑Ergebnisse kristallklar sein!
 
 ## Was du als Nächstes lernen solltest
 
-- [Wie man die Textextraktion aus einem Bild‑Stream mit Aspose OCR durchführt](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Wie man Aspose OCR für JSON‑Ergebnisse bei der Bilderkennung verwendet](/ocr/english/net/text-recognition/get-result-as-json/)
-- [Wie man Text aus einem Bild‑URL mit Aspose.OCR für Java extrahiert](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [Wie man die Textextraktion aus einem Bild‑Stream mit Aspose OCR durchführt](/ocr/de/net/image-and-drawing-recognition/recognize-image-from-stream/)
+- [Wie man Aspose OCR für JSON‑Ergebnisse bei der Bilderkennung verwendet](/ocr/de/net/text-recognition/get-result-as-json/)
+- [Wie man Text aus einem Bild‑URL mit Aspose.OCR für Java extrahiert](/ocr/de/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

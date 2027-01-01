@@ -205,7 +205,7 @@ Bu tüm programdır—harici hizmetler yok, gizli yapılandırma dosyaları yok.
 
 ## Görsel Genel Bakış
 
-![gpu'yu OCR için nasıl etkinleştirirsiniz](gpu-ocr-diagram.png "Görüntü yüklemeden GPU‑hızlandırmalı OCR akışını gösteren diyagram")
+
 
 [gpu'yu OCR için nasıl etkinleştirirsiniz](gpu-ocr-diagram.png "Görüntü yüklemeden GPU‑hızlandırmalı OCR akışını gösteren diyagram")
 

@@ -276,6 +276,6 @@ ai_processor.set_dictionary(custom_dict)
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετα χαρακτηριστικά API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Εξαγωγή Κειμένου από Εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/english/net/ocr-optimization/)
-- [Βελτιώστε την Ακρίβεια OCR με Έλεγχο Ορθογραφίας σε Εικόνες](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
-- [Βελτιώστε την Ακρίβεια OCR – Λειτουργία Ανίχνευσης Περιοχών στο OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
+- [Εξαγωγή Κειμένου από Εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/el/net/ocr-optimization/)
+- [Βελτιώστε την Ακρίβεια OCR με Έλεγχο Ορθογραφίας σε Εικόνες](/ocr/el/net/ocr-optimization/result-correction-with-spell-checking/)
+- [Βελτιώστε την Ακρίβεια OCR – Λειτουργία Ανίχνευσης Περιοχών στο OCR](/ocr/el/net/text-recognition/ocr-detect-areas-mode/)

@@ -144,7 +144,7 @@ Wenn die Ausgabe unleserlich erscheint, prüfen Sie, ob Ihr benutzerdefiniertes 
 
 ## Visueller Überblick
 
-![Diagramm zur Ausführung von OCR](ocr-workflow.png){alt="Diagramm zur Ausführung von OCR"}
+
 
 Das obige Diagramm veranschaulicht den Ablauf vom Laden eines Bildes bis zum Erhalt von sauberem Text und hebt hervor, wo Sie benutzerdefinierte Wörterbücher und Zeichensätze einbinden können.
 

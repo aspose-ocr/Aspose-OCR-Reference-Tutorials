@@ -45,7 +45,7 @@ url: /zh/net/text-recognition/convert-pdf-searchable-in-c-complete-aspose-ocr-gu
 | 一个扫描的 PDF 文件（例如 `scanned_invoice.pdf`） | 您想要**将扫描的 PDF 转换为可搜索**的源文件。 |
 | 基础 C# 知识 | 您将逐行跟随代码。 |
 
-![convert pdf searchable example](convert-pdf-searchable.png){: .center alt="可搜索 PDF 示例"}
+
 
 ## 步骤 1：初始化 OCR 引擎（**将 PDF 转换为可搜索** 的核心）
 

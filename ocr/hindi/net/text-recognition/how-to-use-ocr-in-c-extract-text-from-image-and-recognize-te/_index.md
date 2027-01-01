@@ -47,7 +47,7 @@ url: /hi/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-and-re
 
 ---
 
-![फ़ोटो पर OCR प्रक्रिया दिखाता आरेख](path/to/ocr-diagram.png "फ़ोटो पर OCR प्रक्रिया दिखाता आरेख")
+
 
 ## OCR का उपयोग कैसे करें: इंजन सेट अप करें
 

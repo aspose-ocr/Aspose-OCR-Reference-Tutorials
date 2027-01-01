@@ -71,7 +71,7 @@ En este tutorial recorreremos un ejemplo completo en C# que **reconoce texto en 
 
 Si ya cuentas con eso, vamos al grano.
 
-![flujo de trabajo de pdf protegido con OCR](ocr-protected-pdf.png "flujo de trabajo de pdf protegido con OCR")
+
 
 ## PDF protegido con OCR: Configurando el entorno
 
@@ -277,6 +277,6 @@ Acabamos de cubrir todo lo que necesitas para **PDF protegido con OCR** en C#: i
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo hacer OCR de PDF en .NET con Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-- [Convertir imágenes a PDF C# – Guardar resultado OCR multipágina](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
+- [Cómo hacer OCR de PDF en .NET con Aspose.OCR](/ocr/es/net/text-recognition/recognize-pdf/)
+- [Convertir imágenes a PDF C# – Guardar resultado OCR multipágina](/ocr/es/net/ocr-optimization/save-multipage-result-as-document/)
 - [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)

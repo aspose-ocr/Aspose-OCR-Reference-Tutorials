@@ -125,7 +125,7 @@ Thank you for your business!
 
 Nếu kết quả trông rối rắm, hãy kiểm tra lại đường dẫn ảnh và chắc chắn các tùy chọn tiền xử lý đã được bật. Thường thì một góc xoay nhẹ hoặc nhiễu mạnh là nguyên nhân.
 
-![ví dụ trích xuất văn bản từ ảnh quét](/images/ocr-example.png)
+
 
 *Alt text: ảnh chụp màn hình cho thấy việc trích xuất văn bản từ ảnh quét bằng Aspose OCR trong C#*
 

@@ -42,7 +42,7 @@ W tym przewodniku przeprowadzimy Cię przez cały proces — wczytanie zeskanowa
 
 Brak specjalnego sprzętu, zewnętrznych usług i tajnych plików konfiguracyjnych. Wystarczy kilka odwołań NuGet i jesteś gotowy do działania.
 
-![Przykład tworzenia przeszukiwalnego PDF](/images/create-searchable-pdf.png "Utwórz przeszukiwalny PDF ze zeskanowanego TIFF przy użyciu Aspose OCR")
+
 
 ## Krok 1 – Wczytaj zeskanowany obraz (Główne słowo kluczowe w akcji)
 

@@ -66,7 +66,7 @@ url: /ar/java/ocr-operations/perform-ocr-on-pdf-with-aspose-ocr-in-java-complete
 
 لا توجد ملفات تنفيذية أصلية إضافية، ولا ملفات إعدادات غامضة—فقط Java عادي وإحداثيات Maven واحدة.
 
-![مخطط سير عمل تنفيذ OCR على PDF](images/ocr-workflow.png "مخطط سير عمل تنفيذ OCR على PDF")
+
 
 *(نص بديل للصورة: مخطط سير عمل تنفيذ OCR على PDF)*
 
@@ -232,6 +232,6 @@ System.out.println("PDF converted to text file at " + output.toAbsolutePath());
 
 ## دروس ذات صلة
 
-- [التعرف على نص PDF – عمليات OCR مع Aspose.OCR للـ Java](/ocr/english/java/ocr-operations/)
-- [التعرف على مستندات PDF باستخدام OCR في Aspose.OCR للـ Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-- [كيفية استخراج النص من صورة عبر URL باستخدام Aspose.OCR للـ Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
+- [التعرف على نص PDF – عمليات OCR مع Aspose.OCR للـ Java](/ocr/ar/java/ocr-operations/)
+- [التعرف على مستندات PDF باستخدام OCR في Aspose.OCR للـ Java](/ocr/ar/java/ocr-operations/recognize-pdf/)
+- [كيفية استخراج النص من صورة عبر URL باستخدام Aspose.OCR للـ Java](/ocr/ar/java/advanced-ocr-techniques/perform-ocr-image-from-url/)

@@ -43,7 +43,7 @@ Wenn Sie das bereits haben, großartig – lassen Sie uns direkt zum Code sp
 
 ---
 
-![Wie man ROI OCRt Diagramm](ocr-roi.png "Wie man ROI OCRt Beispiel")
+
 
 *Alt‑Text: Diagramm, das zeigt, wie man ROI OCRt, mit ROI‑Boxen auf einem Rechnungsbild*
 

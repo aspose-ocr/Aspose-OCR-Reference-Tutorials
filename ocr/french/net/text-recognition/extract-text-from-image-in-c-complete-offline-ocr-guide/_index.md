@@ -122,7 +122,7 @@ This is an English line.
 
 Si vous voyez des caractères illisibles, vérifiez que le pack de langue cyrillique est correctement placé dans le dossier de ressources et que l’image n’est pas trop floue.
 
-![extract text from image example](extract_text_image.png "extract text from image")
+
 
 *Texte alternatif de l'image : extrait du texte d'une image – résultat OCR montrant des lignes en anglais et en cyrillique.*
 

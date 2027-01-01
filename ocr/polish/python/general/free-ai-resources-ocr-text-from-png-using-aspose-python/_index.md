@@ -39,7 +39,7 @@ Brak płatnej subskrypcji, brak ukrytych opłat — tylko darmowe zasoby AI, kt�
 
 ---
 
-![Ilustracja darmowych zasobów AI pokazująca laptop przetwarzający obraz PNG](/images/free-ai-resources.png "Darmowe zasoby AI")
+
 
 ## Darmowe zasoby AI: użycie Aspose OCR Python
 

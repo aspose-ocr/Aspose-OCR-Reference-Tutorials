@@ -39,7 +39,7 @@ Neste tutorial vamos percorrer todo o processo: desde a instalação da bibliote
 
 Nenhuma outra ferramenta de terceiros é necessária. A biblioteca lida com a desinclinação, OCR e até detecção de idioma internamente.
 
-![exemplo de como desinclinar imagem](/images/deskew-example.png "como desinclinar imagem usando Aspose OCR")
+
 
 ## Etapa 1: Configurar o Projeto e Instalar Aspose.OCR
 
