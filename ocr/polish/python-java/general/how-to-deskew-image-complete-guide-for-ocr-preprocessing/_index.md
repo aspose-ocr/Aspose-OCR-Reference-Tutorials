@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Jak szybko prostować obraz. Dowiedz się, jak wstępnie przetwarzać obraz

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Jak dávkově provádět OCR vašich dokumentů a extrahovat text ze skenů

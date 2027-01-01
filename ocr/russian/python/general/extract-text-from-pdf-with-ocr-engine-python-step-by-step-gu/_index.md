@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-12
 description: Извлечение текста из PDF с помощью OCR‑движка в Python – узнайте, как

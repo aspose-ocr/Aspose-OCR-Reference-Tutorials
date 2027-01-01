@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Ανάλυση αποδείξεων με OCR σε Python εύκολα – μάθετε πώς να εξάγετε δεδομένα

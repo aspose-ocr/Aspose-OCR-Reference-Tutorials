@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: OCR metnini nasıl çıkaracağınızı ve AI sonrası işleme ile OCR doğruluğunu

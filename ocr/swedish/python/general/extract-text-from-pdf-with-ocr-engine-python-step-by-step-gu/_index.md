@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-12
 description: Extrahera text från PDF med OCR-motor i Python – lär dig hur du läser

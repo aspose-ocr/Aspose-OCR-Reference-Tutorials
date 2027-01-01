@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: OCR을 사용하여 이미지에서 텍스트를 추출하는 방법 – PNG 파일에서 텍스트를 인식하고 OCR을 위해 이미지를 로드하는 빠른

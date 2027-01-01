@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: PythonでOCRエラーを素早く修正。OCRのクリーンアップ方法、OCRテキストのクリーンアップ方法、ゼロをOに置き換える方法、そしてPythonのOCR後処理の適用方法を学びましょう。

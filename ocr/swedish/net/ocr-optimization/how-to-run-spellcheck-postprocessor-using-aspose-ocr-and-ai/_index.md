@@ -286,6 +286,6 @@ Om du stöter på ett undantag som `ModelNotFoundException`, dubbelkolla att `Di
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa stavningskontrollprocessor med Aspose OCR AI – Fullständig guide](/ocr/sv/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/)
+- Skapa stavningskontrollprocessor med Aspose OCR AI – Fullständig guide
 - [Hur man kör OCR med Aspose – Komplett guide för att lägga till en postprocessor](/ocr/sv/python/general/how-to-run-ocr-with-aspose-complete-guide-to-adding-a-postpr/)
 - [hur man kör OCR med Aspose AI – Steg‑för‑steg‑guide](/ocr/sv/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)

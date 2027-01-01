@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Extraire du texte d’un fichier TIFF à l’aide d’Aspose OCR Java dans un

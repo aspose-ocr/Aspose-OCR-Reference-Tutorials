@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Améliorez la précision de l'OCR avec Python en prétraitant les images

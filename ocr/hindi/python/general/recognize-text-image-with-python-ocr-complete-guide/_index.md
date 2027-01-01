@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Python OCR का उपयोग करके टेक्स्ट इमेज को पहचानना, टेक्स्ट PNG फ़ाइलें

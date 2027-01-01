@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Receipt parsing OCR in Python made easy – learn how to extract receipt

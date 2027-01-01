@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: 如何在 Python 中使用 OCR 從圖像識別文字、提取文字、將圖像轉換為文字，並透過 AI 後處理清理 OCR 文字。

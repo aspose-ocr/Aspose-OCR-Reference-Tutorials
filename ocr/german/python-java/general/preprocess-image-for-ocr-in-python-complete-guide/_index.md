@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Bild für OCR vorverarbeiten und Text aus gescanntem Dokument mit Python

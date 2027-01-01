@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Python と Aspose OCR を使用して PNG からテキストを抽出します。OCR 用に画像を読み込む方法、複数ファイルで OCR

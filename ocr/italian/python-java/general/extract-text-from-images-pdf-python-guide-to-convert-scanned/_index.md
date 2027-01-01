@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Estrai il testo da PDF di immagini usando OCR in Python. Scopri come

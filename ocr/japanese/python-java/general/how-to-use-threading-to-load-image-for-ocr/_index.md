@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: PythonでOCR用に画像をロードするためのスレッド活用方法。コールバック、バックグラウンドスレッド、画像ロードを使った非同期OCR処理を数ステップで学ぼう。

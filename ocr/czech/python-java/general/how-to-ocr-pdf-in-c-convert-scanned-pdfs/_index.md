@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Jak provést OCR PDF v C# – naučte se převádět naskenované PDF, vytvářet

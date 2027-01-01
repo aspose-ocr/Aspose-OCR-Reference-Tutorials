@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Python tutoriál pro dávkové OCR ukazující, jak spustit vícevláknové OCR

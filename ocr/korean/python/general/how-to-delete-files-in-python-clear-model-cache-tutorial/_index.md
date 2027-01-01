@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: Python에서 파일을 삭제하고 모델 캐시를 빠르게 정리하는 방법. 디렉터리 파일을 나열하고, 확장자로 파일을 필터링하며,

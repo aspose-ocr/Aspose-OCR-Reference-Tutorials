@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Trích xuất văn bản từ PNG bằng Python và Aspose OCR. Tìm hiểu cách tải

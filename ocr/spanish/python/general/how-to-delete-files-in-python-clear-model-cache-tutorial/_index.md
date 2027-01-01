@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: cómo eliminar archivos en Python y borrar la caché del modelo rápidamente.

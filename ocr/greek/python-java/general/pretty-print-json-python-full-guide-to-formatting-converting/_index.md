@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Γρήγορη μορφοποίηση JSON σε Python και μάθετε πώς να μετατρέπετε JSON

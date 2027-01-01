@@ -230,4 +230,4 @@ Total Amount: $1,250.00
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [كيفية التعرف على النص من صورة بايثون باستخدام Aspose OCR](/ocr/ar/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/)
-- [Free AI Resources: كيفية استخراج النص من صورة باستخدام محرك OCR في](/ocr/ar/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/)
+- Free AI Resources: كيفية استخراج النص من صورة باستخدام محرك OCR في

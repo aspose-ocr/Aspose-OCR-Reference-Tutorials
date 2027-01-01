@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Hoe je documenten in batch OCR't en tekst uit scans haalt in Python.

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Python으로 검색 가능한 PDF 만들기. 스캔한 PNG에 OCR을 적용하고, 스캔 이미지 PDF를 변환하여 몇 분 안에

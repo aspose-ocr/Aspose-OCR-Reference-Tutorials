@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Verbeter de OCR-nauwkeurigheid met Python door afbeeldingen vooraf te

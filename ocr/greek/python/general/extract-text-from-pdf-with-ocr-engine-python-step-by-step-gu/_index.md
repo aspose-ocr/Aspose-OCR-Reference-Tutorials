@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-12
 description: Εξαγωγή κειμένου από PDF χρησιμοποιώντας τη μηχανή OCR Python – μάθετε

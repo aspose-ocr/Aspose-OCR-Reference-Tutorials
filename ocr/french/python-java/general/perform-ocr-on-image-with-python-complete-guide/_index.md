@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Effectuez rapidement la reconnaissance optique de caractères (OCR) sur

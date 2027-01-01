@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Erhalte Bounding‑Box‑Koordinaten aus Bildern mit Python. Lerne, wie man

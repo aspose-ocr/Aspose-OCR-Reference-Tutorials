@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-02
 description: 'Python का उपयोग करके दस्तावेज़ से तालिका निकालें। PDF से तालिकाएँ पढ़ना

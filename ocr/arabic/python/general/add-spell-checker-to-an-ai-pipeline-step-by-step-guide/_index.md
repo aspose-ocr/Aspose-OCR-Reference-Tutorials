@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: أضف مدقق إملائي إلى خط أنابيب الذكاء الاصطناعي الخاص بك وتعلم كيفية ضبط

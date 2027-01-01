@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: 如何在 OCR 引擎中設定語言並從圖像中提取手寫文字 – 逐步教學將圖像轉換為文字。

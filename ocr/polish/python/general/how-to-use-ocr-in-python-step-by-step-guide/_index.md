@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Jak używać OCR w Pythonie do rozpoznawania tekstu z obrazu, wyodrębniania

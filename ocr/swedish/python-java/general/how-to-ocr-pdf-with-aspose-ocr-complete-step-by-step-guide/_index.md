@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-03
 description: Hur man OCR:ar PDF med Aspose OCR Java. Lär dig hur du kör OCR på PDF,

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: كيفية تغيير اللغة في محركات OCR بسرعة. تعلم ضبط لغة OCR العربية (ar)

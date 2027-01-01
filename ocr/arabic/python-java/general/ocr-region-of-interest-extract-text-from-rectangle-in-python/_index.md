@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: تعلم كيفية استخدام منطقة الاهتمام في OCR لتحميل الصورة للـ OCR واستخراج

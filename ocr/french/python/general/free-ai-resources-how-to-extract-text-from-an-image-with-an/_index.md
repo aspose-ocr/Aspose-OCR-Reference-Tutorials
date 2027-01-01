@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Des ressources IA gratuites vous guident dans l'extraction de texte à

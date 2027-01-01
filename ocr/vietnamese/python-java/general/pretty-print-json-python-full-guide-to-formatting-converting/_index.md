@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: In ra JSON dạng đẹp trong Python nhanh chóng và học cách chuyển JSON

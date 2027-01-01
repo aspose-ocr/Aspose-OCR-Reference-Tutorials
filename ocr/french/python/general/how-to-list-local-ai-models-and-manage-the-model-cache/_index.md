@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-03
 description: Apprenez à répertorier les modèles d'IA locaux, à récupérer le chemin

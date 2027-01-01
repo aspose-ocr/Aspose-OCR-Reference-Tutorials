@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: จดจำข้อความจากภาพโดยใช้เครื่องมือ OCR ของ Python เรียนรู้วิธีกำหนดค่าเครื่องมือ

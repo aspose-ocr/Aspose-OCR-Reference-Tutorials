@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-15
 description: Correggi istantaneamente il testo generato dall'IA applicando il controllo

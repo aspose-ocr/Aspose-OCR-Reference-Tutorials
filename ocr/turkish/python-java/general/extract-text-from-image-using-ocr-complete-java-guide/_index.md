@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Aspose OCR ile Java’da görüntüden OCR kullanarak metin çıkarın. Görüntüyü

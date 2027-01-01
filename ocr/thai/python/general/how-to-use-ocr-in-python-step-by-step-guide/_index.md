@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: วิธีใช้ OCR ใน Python เพื่อจดจำข้อความจากภาพ, ดึงข้อความ, แปลงภาพเป็นข้อความ,

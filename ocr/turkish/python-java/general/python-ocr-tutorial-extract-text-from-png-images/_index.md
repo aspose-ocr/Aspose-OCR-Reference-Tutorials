@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Metin PNG dosyalarını çıkarmayı, metin görüntüsünü okumayı ve basit,

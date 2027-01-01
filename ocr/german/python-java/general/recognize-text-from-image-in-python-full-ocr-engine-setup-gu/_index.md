@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Texterkennung aus Bildern mit der Python-OCR-Engine. Lernen Sie, wie

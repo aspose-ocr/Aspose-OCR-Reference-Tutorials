@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Hozzon létre ROI sokszöget az OCR futtatásához a kiválasztott területen.

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: 即時載入 OCR 授權，了解如何在 Python 應用程式中套用更新的授權或設定授權檔案。快速、可靠的 OCR 設定。

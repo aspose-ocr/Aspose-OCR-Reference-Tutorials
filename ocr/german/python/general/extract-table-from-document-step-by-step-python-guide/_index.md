@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-02
 description: Tabelle aus Dokument mit Python extrahieren. Lernen Sie, wie man Tabellen

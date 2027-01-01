@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-12
 description: Ekstrak teks dari PDF menggunakan mesin OCR Python – pelajari cara membaca

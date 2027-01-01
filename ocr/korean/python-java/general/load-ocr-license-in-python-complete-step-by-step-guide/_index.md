@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: OCR 라이선스를 즉시 로드하고, 업데이트된 라이선스를 적용하거나 Python 앱에 라이선스 파일을 설정하는 방법을 알아보세요.

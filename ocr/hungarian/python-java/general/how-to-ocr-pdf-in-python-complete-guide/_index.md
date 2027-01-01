@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Hogyan OCR-elj PDF-et Python segítségével percek alatt – tanulj meg szöveget

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Python OCR‑tutorial die laat zien hoe je tekst uit PNG‑bestanden haalt,

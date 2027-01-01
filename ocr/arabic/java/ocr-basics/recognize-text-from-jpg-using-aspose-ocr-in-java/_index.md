@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: التعرف على النص من ملف JPG في جافا باستخدام Aspose OCR – تعلم كيفية تحميل

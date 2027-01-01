@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Python kullanarak PDF'yi OCR'leyin ve görüntülerden aranabilir PDF dosyaları

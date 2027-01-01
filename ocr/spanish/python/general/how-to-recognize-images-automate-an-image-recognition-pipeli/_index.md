@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Cómo reconocer imágenes rápidamente con Python. Aprende una canalización

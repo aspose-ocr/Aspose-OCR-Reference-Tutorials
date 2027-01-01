@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: 使用 Python 从图像获取边界框坐标。学习如何在几分钟内使用 Aspose OCR 和 JSON 解析从图像中提取文本。

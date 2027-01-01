@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Create ROI polygon to run OCR on selected area. Learn how to define multiple

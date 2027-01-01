@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Python के साथ OCR PNG इमेज – सीखें कैसे इमेज से टेक्स्ट निकालें, एक Python

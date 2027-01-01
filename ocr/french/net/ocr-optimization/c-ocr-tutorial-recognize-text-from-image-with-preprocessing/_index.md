@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-09
 description: Tutoriel C# OCR qui montre comment reconnaître du texte à partir d'une

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Python में OCR इंजन को इनिशियलाइज़ करें ताकि कस्टम डिक्शनरीज़, भाषा सेटिंग्स

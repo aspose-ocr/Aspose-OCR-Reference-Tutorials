@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Tiền xử lý hình ảnh cho OCR nhằm cải thiện đáng kể độ chính xác của OCR

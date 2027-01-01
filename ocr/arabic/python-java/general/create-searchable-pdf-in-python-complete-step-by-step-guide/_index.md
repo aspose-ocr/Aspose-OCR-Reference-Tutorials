@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: إنشاء ملف PDF قابل للبحث من صورة باستخدام OCR في بايثون. تعلم كيفية تحويل

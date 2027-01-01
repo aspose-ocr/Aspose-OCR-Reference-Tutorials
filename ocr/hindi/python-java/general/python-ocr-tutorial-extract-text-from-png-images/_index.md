@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Python OCR ट्यूटोरियल जो आपको दिखाता है कि कैसे टेक्स्ट PNG फ़ाइलों से

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-03
 description: 몇 가지 간단한 단계로 로컬 AI 모델을 나열하고, 모델 저장 경로를 가져오며, AI 엔진이 초기화되었는지 확인하는 방법을

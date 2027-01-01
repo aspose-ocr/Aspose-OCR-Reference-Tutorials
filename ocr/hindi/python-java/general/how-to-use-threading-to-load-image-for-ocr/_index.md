@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Python में OCR के लिए छवि लोड करने हेतु थ्रेडिंग का उपयोग कैसे करें।

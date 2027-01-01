@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Ajoutez un correcteur orthographique à votre pipeline d'IA et apprenez

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Hur du batch‑OCR:ar dina dokument och extraherar text från skanningar

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-15
 description: كيفية تحسين نتائج OCR بسرعة. تعلم استخراج النص من الصورة، تصحيح أخطاء

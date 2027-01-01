@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Предобработайте изображение для OCR, чтобы значительно повысить точность

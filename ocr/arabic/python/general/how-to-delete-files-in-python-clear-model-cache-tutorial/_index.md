@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: كيفية حذف الملفات في بايثون ومسح ذاكرة النموذج بسرعة. تعلم كيفية سرد

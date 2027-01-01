@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Tanulja meg, hogyan használja az OCR-t Java-ban az Aspose-szal. Ez a

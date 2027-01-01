@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Python'da fiş ayrıştırma OCR'u kolaylaştırıldı – fiş verilerini nasıl

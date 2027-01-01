@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Пакетная обработка OCR в Python стала простой. Узнайте, как извлекать

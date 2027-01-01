@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: 使用 Python 和 Aspose OCR 从 PNG 中提取文本。了解如何加载图像进行 OCR，批量处理多个文件，并通过并行图像识别实现批量

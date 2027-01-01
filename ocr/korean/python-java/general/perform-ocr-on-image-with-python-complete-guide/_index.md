@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Python에서 이미지를 빠르게 OCR 처리합니다. OCR을 위한 이미지 로드 방법, 스캔된 양식에서 텍스트 추출 방법, 그리고

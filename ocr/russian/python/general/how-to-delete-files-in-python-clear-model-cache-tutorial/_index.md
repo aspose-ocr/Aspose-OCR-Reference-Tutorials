@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: Как быстро удалять файлы в Python и очищать кэш модели. Узнайте, как

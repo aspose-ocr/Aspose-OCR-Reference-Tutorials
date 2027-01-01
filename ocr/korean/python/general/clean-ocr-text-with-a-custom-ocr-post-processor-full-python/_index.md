@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Python에서 OCR 후처리기를 사용해 OCR 텍스트를 정리하는 방법을 배워보세요. 단계별 코드와 설명, 그리고 신뢰할 수

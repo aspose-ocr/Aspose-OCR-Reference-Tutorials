@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Hoe je snel de taal in OCR‑engines wijzigt. Leer hoe je de Arabische

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Hoe stel je de taal in een OCR‑engine in en extraheer je handgeschreven

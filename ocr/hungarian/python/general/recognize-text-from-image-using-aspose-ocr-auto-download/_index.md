@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Szöveg felismerése képről az Aspose OCR segítségével, és megtanulni,

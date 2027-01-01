@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Tạo đa giác ROI để chạy OCR trên khu vực đã chọn. Tìm hiểu cách định

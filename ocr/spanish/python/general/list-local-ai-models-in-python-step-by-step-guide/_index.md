@@ -244,6 +244,6 @@ Ahora sabes cómo **listar modelos de IA locales** en Python, verificar la **ini
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [listar modelos de aprendizaje automático con Python – Guía rápida](/ocr/es/python/general/list-machine-learning-models-with-python-quick-guide/)
-- [Gépi tanulási modellek listázása Pythonban – Gyors útmutató](/ocr/es/python/general/list-machine-learning-models-with-python-quick-guide/)
-- [Lista de modelos de aprendizaje automático con Python – Guía rápida](/ocr/es/python/general/list-machine-learning-models-with-python-quick-guide/)
+- listar modelos de aprendizaje automático con Python – Guía rápida
+- Gépi tanulási modellek listázása Pythonban – Gyors útmutató
+- Lista de modelos de aprendizaje automático con Python – Guía rápida

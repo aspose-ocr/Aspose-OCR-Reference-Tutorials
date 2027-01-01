@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-02
 description: Táblázat kinyerése dokumentumból Python segítségével. Tanulja meg, hogyan

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Πώς να χρησιμοποιήσετε OCR στην Python για να αναγνωρίσετε κείμενο από

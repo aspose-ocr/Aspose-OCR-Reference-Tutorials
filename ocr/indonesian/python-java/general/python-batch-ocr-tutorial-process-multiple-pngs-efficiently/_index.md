@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Tutorial python batch OCR yang menunjukkan cara menjalankan OCR multithread

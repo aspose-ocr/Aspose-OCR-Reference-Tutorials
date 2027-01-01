@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Tanulja meg, hogyan ismerjen fel szöveges képet Python OCR segítségével,

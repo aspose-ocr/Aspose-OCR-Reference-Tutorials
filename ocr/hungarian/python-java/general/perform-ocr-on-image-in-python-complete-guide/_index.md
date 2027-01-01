@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Végezzen OCR-t egy képen Pythonban néhány sor kóddal. Tanulja meg, hogyan

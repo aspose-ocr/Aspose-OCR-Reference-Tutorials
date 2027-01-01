@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-03
 description: كيفية إجراء التعرف الضوئي على النص (OCR) لملف PDF باستخدام Aspose OCR

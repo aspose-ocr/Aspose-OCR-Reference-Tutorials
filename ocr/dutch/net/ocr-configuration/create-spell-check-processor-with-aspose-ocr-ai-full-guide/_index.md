@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Maak een spellingscontroleprocessor met Aspose OCR AI. Leer hoe je het

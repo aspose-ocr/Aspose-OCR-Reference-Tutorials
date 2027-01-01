@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-12
 description: 'Extraer texto de PDF usando motor OCR en Python: aprende a leer PDF

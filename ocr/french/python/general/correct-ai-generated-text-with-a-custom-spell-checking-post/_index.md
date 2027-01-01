@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-15
 description: Corrigez instantanément le texte généré par l'IA en appliquant une vérification

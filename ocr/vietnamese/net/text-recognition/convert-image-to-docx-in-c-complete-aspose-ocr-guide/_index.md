@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2025-12-29
 description: Chuyển đổi hình ảnh sang DOCX nhanh chóng bằng Aspose OCR trong C#. Tìm

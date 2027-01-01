@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Načtěte licenci OCR okamžitě a zjistěte, jak použít aktualizovanou licenci

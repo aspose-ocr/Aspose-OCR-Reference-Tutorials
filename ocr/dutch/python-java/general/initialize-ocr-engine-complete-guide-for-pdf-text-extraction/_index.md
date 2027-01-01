@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Initialiseer de OCR‑engine in Python om tekst uit meerpagina‑PDF’s te

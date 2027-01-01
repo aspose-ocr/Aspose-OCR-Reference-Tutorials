@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Cara mengubah bahasa di mesin OCR dengan cepat. Pelajari cara mengatur

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: OCR ảnh PNG bằng Python – học cách trích xuất văn bản từ hình ảnh, chạy

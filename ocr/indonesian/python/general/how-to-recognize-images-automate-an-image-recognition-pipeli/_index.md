@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Cara mengenali gambar dengan cepat menggunakan Python. Pelajari alur

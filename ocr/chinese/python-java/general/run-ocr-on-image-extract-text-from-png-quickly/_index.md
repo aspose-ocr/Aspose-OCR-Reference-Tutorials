@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: 对图像进行 OCR，提取 PNG 中的文本并生成可搜索的 PDF。了解如何识别文字图像并在几分钟内将 PNG 转换为 PDF。

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-03
 description: Học cách liệt kê các mô hình AI cục bộ, lấy đường dẫn lưu trữ mô hình

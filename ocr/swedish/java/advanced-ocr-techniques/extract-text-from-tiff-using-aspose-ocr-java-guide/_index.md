@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Extrahera text från tiff med Aspose OCR Java i en parallell OCR‑bearbetningsmiljö.

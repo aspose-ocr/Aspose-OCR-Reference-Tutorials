@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: 'reconhecer texto de PNG com Python: guia passo a passo para criar um

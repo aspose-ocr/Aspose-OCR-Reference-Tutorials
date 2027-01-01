@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Αρχικοποιήστε τη μηχανή OCR στην Python για την εξαγωγή κειμένου από

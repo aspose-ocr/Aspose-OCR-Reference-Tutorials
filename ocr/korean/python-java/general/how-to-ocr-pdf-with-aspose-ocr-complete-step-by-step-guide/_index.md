@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-03
 description: Aspose OCR Java를 사용하여 PDF를 OCR하는 방법. PDF에서 OCR을 실행하고, 텍스트를 인식하며, PDF를

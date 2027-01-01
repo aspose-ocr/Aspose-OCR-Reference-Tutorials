@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-02
 description: Extract table from document using Python. Learn how to read tables from

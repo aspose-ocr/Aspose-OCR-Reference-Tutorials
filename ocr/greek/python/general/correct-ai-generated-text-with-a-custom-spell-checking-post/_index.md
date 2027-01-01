@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-15
 description: Διορθώστε αμέσως κείμενο που παράγεται από AI εφαρμόζοντας ορθογραφικό

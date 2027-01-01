@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Trích xuất văn bản từ hình ảnh bằng OCR trong Java với Aspose OCR. Tìm

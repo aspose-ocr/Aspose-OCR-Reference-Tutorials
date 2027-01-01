@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-15
 description: 快速提升 OCR 結果。學習提取文字圖像、校正 OCR 錯誤，並使用簡單的 Python 後處理器提升 OCR 準確度。

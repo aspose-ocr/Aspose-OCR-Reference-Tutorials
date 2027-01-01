@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-12
 description: Extract text from PDF using OCR engine Python – learn how to read PDF

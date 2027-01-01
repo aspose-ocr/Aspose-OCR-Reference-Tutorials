@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Python OCR tutoriál ukazující, jak rozpoznat text na obrázku, provést

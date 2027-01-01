@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-08
 description: Μάθετε πώς να ορίσετε την άδεια Aspose σε C# ενσωματώνοντας το αρχείο

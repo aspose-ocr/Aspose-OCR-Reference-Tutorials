@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Учебник по OCR на Python, показывающий, как распознавать текст на изображениях,

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Thêm bộ kiểm tra chính tả vào quy trình AI của bạn và học cách thiết

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Riconosci il testo da un'immagine usando il motore OCR Python. Scopri

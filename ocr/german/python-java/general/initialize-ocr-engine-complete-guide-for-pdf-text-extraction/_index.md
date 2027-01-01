@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Initialisiere die OCR‑Engine in Python, um Text aus mehrseitigen PDFs

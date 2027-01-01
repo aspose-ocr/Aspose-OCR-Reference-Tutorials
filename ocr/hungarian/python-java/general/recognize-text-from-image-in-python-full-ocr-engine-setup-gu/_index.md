@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Ismerje fel a szöveget a képen Python OCR motorral. Tanulja meg, hogyan

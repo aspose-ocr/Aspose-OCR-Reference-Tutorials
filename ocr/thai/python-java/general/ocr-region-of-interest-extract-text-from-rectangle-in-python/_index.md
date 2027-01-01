@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: เรียนรู้วิธีใช้พื้นที่สนใจของ OCR เพื่อโหลดภาพสำหรับ OCR และดึงข้อความจากสี่เหลี่ยม

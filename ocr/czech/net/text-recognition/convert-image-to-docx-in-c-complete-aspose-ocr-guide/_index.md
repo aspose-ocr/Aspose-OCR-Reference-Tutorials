@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2025-12-29
 description: Rychle převést obrázek na DOCX pomocí Aspose OCR v C#. Naučte se, jak

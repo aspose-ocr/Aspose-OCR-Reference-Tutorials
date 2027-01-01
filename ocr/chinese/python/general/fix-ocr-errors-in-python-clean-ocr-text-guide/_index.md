@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: 快速修复 Python 中的 OCR 错误。学习如何清理 OCR、清理 OCR 文本、将数字 0 替换为字母 O，并应用 Python OCR

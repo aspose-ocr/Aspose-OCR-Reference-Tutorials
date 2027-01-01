@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Procesamiento por lotes de OCR en Python hecho fácil. Aprende cómo extraer

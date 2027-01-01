@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Aspose OCR Java का उपयोग करके tiff से टेक्स्ट निकालें एक समानांतर OCR

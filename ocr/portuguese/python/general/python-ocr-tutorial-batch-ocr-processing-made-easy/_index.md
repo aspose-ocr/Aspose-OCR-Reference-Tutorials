@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-03
 description: Tutorial de OCR em Python que mostra como carregar arquivos de imagem

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Extrahera text från bild‑PDF:er med Python OCR. Lär dig hur du snabbt

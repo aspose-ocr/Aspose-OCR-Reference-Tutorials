@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Extract text from tiff using Aspose OCR Java in a parallel OCR processing

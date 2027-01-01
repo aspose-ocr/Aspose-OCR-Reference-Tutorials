@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Samouczek OCR z ramką ograniczającą w Javie pokazuje, jak wyodrębnić

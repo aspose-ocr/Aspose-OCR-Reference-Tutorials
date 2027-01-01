@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: Lär dig hur du extraherar OCR‑text och förbättrar OCR‑noggrannheten med

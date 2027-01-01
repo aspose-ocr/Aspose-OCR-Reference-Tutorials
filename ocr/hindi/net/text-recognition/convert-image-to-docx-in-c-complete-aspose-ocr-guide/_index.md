@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2025-12-29
 description: Aspose OCR का उपयोग करके C# में छवि को जल्दी से DOCX में बदलें। जानें

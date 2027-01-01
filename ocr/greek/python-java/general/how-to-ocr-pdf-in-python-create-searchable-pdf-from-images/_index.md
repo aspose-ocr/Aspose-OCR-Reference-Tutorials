@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Πώς να κάνετε OCR σε PDF και να δημιουργήσετε αναζητήσιμα αρχεία PDF

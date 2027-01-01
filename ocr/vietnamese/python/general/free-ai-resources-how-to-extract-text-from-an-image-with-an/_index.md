@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Các tài nguyên AI miễn phí hướng dẫn bạn cách trích xuất văn bản từ hình

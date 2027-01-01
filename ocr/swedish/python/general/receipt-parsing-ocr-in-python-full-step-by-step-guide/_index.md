@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Kvittoavläsning med OCR i Python gjort enkelt – lär dig hur du extraherar

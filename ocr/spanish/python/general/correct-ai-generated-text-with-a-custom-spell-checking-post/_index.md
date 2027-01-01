@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-15
 description: Corrige el texto generado por IA al instante aplicando corrección ortográfica

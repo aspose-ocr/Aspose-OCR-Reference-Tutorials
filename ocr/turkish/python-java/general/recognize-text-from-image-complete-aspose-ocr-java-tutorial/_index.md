@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Aspose OCR ile görüntüden metin tanımayı ve JPEG'ten metin çıkarmayı

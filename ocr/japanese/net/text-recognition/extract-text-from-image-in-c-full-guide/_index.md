@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-23
 description: C#でAspose OCRを使用して画像からテキストを抽出し、リアルタイムフィードバック用のコンソールロガーの追加方法を学ぶ。

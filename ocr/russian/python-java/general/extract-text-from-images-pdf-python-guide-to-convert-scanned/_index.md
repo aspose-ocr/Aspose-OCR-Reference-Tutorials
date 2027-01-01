@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Извлекайте текст из изображений PDF с помощью Python OCR. Узнайте, как

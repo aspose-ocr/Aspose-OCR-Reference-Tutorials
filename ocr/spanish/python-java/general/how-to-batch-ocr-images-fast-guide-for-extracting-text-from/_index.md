@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-12
 description: Cómo procesar OCR por lotes rápidamente y extraer texto de archivos JPEG

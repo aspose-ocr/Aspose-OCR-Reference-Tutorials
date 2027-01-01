@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-03
 description: Πώς να κάνετε OCR σε PDF χρησιμοποιώντας το Aspose OCR Java. Μάθετε πώς

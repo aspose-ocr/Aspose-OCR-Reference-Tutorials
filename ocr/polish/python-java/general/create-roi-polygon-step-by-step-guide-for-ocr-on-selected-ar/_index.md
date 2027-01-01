@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Utwórz wielokąt ROI, aby uruchomić OCR na wybranym obszarze. Dowiedz

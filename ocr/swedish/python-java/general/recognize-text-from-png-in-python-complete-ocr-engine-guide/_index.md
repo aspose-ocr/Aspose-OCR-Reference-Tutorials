@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: 'Känn igen text från PNG med Python: steg‑för‑steg‑guide för att skapa

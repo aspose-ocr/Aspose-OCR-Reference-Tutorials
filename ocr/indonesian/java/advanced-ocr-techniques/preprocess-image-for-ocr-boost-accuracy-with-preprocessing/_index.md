@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Pra‑proses gambar untuk OCR guna secara dramatis meningkatkan akurasi

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: เรียนรู้วิธีจดจำข้อความจากภาพและดึงข้อความจากไฟล์ JPEG ด้วย Aspose OCR

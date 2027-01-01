@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: OCR PNG-afbeelding met Python – leer hoe je tekst uit een afbeelding

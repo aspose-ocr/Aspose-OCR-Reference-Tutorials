@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Εξάγετε κείμενο από εικόνες PDF χρησιμοποιώντας Python OCR. Μάθετε πώς

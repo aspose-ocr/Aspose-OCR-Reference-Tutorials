@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: How to OCR PDF using Python in minutes – learn to extract text from PDF,

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-03
 description: 学习如何列出本地 AI 模型、获取模型存储路径，并在几个简单步骤中验证 AI 引擎已初始化。

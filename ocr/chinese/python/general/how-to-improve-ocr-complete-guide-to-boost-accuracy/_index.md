@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-15
 description: 如何快速提升 OCR 结果。学习提取文本图像、纠正 OCR 错误，并使用简单的 Python 后处理器提升 OCR 准确率。

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Wie man PDFs in C# OCRt – lernen Sie, gescannte PDFs zu konvertieren,

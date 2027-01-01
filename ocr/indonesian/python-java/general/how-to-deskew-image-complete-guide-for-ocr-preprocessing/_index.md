@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Cara menghilangkan kemiringan gambar dengan cepat. Pelajari cara memproses

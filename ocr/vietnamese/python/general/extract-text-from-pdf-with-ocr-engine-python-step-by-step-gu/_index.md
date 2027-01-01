@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-12
 description: Trích xuất văn bản từ PDF bằng công cụ OCR Python – học cách đọc PDF

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Adjon hozzá helyesírás-ellenőrzőt az AI csővezetékéhez, és tanulja meg,

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: OCR के रुचि क्षेत्र (ROI) का उपयोग करके OCR के लिए छवि लोड करना और आयत

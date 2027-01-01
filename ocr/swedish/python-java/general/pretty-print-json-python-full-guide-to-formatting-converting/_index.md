@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Snyggt formatera JSON i Python snabbt och lär dig hur du konverterar

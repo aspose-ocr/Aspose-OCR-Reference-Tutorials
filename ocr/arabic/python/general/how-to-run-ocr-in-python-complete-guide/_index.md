@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: كيفية تنفيذ OCR خطوة بخطوة وتحسين دقة OCR باستخدام تقنيات OCR للنص العادي.

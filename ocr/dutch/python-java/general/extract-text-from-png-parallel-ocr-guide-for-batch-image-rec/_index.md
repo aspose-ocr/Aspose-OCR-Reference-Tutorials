@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Tekst extraheren uit PNG met Python en Aspose OCR. Leer hoe je een afbeelding

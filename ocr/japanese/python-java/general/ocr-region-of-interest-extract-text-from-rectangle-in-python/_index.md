@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: OCRの関心領域（ROI）を使用して画像を読み込み、矩形からテキストを抽出する方法を学びましょう。請求書の金額認識に最適です。

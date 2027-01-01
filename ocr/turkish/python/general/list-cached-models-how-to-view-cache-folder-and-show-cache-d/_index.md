@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: Önbelleğe alınmış modelleri nasıl listeleyeceğinizi ve makinenizdeki

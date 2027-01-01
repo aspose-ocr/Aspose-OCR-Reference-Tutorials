@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Python-OCR-Tutorial, das zeigt, wie man Bildtext erkennt, hochauflösende

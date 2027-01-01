@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: كيفية تنفيذ OCR دفعي لمستنداتك واستخراج النص من المسحات الضوئية باستخدام

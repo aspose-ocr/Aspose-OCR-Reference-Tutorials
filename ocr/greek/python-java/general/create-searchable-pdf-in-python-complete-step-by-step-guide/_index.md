@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Δημιουργήστε αναζητήσιμο PDF από μια εικόνα χρησιμοποιώντας Python OCR.

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-23
 description: 使用 Aspose OCR 在 C# 中提取图像文本，并学习如何添加控制台日志记录以实现实时反馈。

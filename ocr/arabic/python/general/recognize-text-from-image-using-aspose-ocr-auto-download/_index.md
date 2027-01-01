@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: التعرف على النص من الصورة باستخدام Aspose OCR وتعلم كيفية تنزيل نموذج

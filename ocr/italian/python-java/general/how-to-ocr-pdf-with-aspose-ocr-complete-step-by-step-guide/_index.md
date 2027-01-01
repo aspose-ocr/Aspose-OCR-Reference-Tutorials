@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-03
 description: Come eseguire l'OCR su PDF con Aspose OCR Java. Scopri come avviare l'OCR

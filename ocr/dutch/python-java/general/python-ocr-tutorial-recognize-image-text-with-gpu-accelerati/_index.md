@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Python OCR-tutorial die laat zien hoe je afbeeldings­tekst herkent, OCR

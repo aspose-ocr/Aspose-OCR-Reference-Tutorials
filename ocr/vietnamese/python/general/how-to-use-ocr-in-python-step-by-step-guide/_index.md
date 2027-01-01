@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Cách sử dụng OCR trong Python để nhận dạng văn bản từ hình ảnh, trích

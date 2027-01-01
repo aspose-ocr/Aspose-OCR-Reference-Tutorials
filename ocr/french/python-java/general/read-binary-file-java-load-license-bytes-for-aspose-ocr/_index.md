@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-03
 description: Lire un fichier binaire Java pour charger une licence Aspose OCR. Apprenez

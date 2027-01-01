@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Cara melakukan OCR batch pada dokumen Anda dan mengekstrak teks dari

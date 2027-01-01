@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: OCR‑rutavgränsningshandledning i Java visar hur man extraherar text från

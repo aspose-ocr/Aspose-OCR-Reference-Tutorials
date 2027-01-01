@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-02
 description: Extrahujte tabulku z dokumentu pomocí Pythonu. Naučte se, jak číst tabulky

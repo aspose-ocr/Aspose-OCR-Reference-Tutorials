@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Java'da birkaç satır kodla görüntüde OCR gerçekleştirin. OCR için görüntüyü

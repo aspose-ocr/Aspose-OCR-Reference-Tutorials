@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Hur man räta upp en bild snabbt. Lär dig förbehandla bilden för OCR,

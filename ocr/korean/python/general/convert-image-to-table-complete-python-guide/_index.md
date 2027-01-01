@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: OCR와 AI를 활용한 파이썬으로 이미지를 테이블로 변환합니다. 이미지에서 테이블을 추출하고 OCR 정확도를 향상시켜 빠르게

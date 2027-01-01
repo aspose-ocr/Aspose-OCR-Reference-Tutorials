@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: szöveg felismerése jpg-ből Java-ban az Aspose OCR segítségével – tanulja

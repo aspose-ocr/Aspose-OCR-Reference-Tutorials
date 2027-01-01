@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Python OCR을 사용하여 이미지 PDF에서 텍스트를 추출합니다. 비동기 배치 인식을 통해 스캔한 문서를 빠르게 텍스트로

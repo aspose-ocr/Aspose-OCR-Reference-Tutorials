@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Το tutorial OCR bounding box σε Java δείχνει πώς να εξάγετε κείμενο από

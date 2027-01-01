@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Lär dig hur du använder ett intresseområde för OCR för att ladda en bild

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Känn igen text från bild med Java OCR-motor. Lär dig hur du extraherar

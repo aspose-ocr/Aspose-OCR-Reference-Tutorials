@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Leer hoe je tekstafbeeldingen herkent met Python OCR, tekst‑png‑bestanden

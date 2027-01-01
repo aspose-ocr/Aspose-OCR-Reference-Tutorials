@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-28
 description: Effectuer une OCR sur l'image et obtenir du texte propre avec les coordonnées

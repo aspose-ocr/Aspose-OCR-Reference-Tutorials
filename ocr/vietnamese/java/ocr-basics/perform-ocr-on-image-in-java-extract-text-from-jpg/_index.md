@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Thực hiện OCR trên hình ảnh trong Java chỉ với vài dòng mã. Tìm hiểu

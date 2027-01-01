@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Lakukan OCR pada gambar di Java dengan beberapa baris kode. Pelajari

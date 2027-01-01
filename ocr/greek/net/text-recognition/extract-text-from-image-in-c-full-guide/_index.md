@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-23
 description: Εξαγωγή κειμένου από εικόνα χρησιμοποιώντας το Aspose OCR σε C# και μάθετε

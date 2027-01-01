@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Cách OCR PDF bằng Python trong vài phút – học cách trích xuất văn bản

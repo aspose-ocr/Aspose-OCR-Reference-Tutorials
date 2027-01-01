@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Wykonaj OCR na obrazie w Javie w kilku linijkach kodu. Dowiedz się, jak

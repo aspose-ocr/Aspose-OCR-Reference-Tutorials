@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Python OCR 教程，展示如何提取 PNG 文件中的文本、读取文本图像，并使用简单、免授权的引擎识别图像文字。

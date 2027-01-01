@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: How to use OCR to extract text from images – a quick guide for recognizing

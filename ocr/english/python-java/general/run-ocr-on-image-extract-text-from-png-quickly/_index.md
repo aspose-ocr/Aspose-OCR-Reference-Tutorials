@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Run OCR on image to extract text from PNG and generate searchable PDF.

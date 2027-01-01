@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-15
 description: Hoe je OCR‑resultaten snel verbetert. Leer tekst uit afbeeldingen te

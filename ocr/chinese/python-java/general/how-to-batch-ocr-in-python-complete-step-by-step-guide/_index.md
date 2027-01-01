@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: 如何使用 Python 批量 OCR。学习对多个图像进行 OCR，从 PNG 中提取文本，并通过完整的 Python OCR 教程将图像转换为文本。

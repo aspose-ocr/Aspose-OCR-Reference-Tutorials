@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Utför OCR på en bild i Java med några få rader kod. Lär dig hur du laddar

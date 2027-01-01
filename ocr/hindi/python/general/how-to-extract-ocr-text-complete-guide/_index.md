@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: जानें कि OCR टेक्स्ट को कैसे निकालें और AI पोस्ट‑प्रोसेसिंग के साथ OCR

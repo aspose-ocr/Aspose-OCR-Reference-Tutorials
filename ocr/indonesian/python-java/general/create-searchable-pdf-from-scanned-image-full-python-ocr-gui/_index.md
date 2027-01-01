@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Buat PDF yang dapat dicari dengan Python. Pelajari cara melakukan OCR

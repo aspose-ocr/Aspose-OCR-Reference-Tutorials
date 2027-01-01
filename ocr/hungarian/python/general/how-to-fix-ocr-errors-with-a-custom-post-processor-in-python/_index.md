@@ -280,5 +280,5 @@ print("After first line  :", cleaned_struct["
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [Egyedi OCR post‑processor létrehozása Pythonban az Aspose AI-val](/ocr/hu/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/)
-- [OCR szöveg tisztítása egy egyedi OCR post‑processorrel – Teljes Python útmutató](/ocr/hu/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/)
+- OCR szöveg tisztítása egy egyedi OCR post‑processorrel – Teljes Python útmutató
 - [Hogyan javítsuk az OCR pontosságát az Aspose AI post‑processorral](/ocr/hu/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/)

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Crea un polígono ROI para ejecutar OCR en el área seleccionada. Aprende

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-15
 description: Perbaiki teks yang dihasilkan AI secara instan dengan menerapkan pemeriksaan

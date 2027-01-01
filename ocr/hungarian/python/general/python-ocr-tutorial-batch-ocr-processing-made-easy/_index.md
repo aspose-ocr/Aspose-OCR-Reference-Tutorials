@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-03
 description: Python OCR oktató, amely bemutatja, hogyan lehet PNG képfájlokat betölteni,

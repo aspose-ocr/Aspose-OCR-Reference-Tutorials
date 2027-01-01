@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Estrai il testo da file TIFF utilizzando Aspose OCR Java in un ambiente

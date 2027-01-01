@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Das OCR‑Bounding‑Box‑Tutorial in Java zeigt, wie man Text aus einem Bild

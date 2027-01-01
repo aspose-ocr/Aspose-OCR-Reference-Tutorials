@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Ekstrak teks dari gambar PDF menggunakan OCR Python. Pelajari cara mengonversi

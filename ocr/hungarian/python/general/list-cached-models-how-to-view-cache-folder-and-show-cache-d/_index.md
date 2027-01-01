@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: Tanulja meg, hogyan listázhatja a gyorsítótárazott modelleket, és hogyan

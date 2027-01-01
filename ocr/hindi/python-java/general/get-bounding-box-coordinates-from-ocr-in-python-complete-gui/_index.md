@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Python का उपयोग करके छवियों से बाउंडिंग बॉक्स निर्देशांक प्राप्त करें।

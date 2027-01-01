@@ -280,5 +280,5 @@ print("After first line  :", cleaned_struct["
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code-Beispiele mit Schritt-für-Schritt-Erklärungen, um Ihnen zu helfen, zusätzliche API-Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Erstellen eines benutzerdefinierten OCR‑Post‑Processors in Python mit Aspose AI](/ocr/de/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/)
-- [OCR‑Text mit einem benutzerdefinierten OCR‑Post‑Processor bereinigen – Vollständiger Python‑Leitfaden](/ocr/de/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/)
+- OCR‑Text mit einem benutzerdefinierten OCR‑Post‑Processor bereinigen – Vollständiger Python‑Leitfaden
 - [Wie man die OCR‑Genauigkeit mit dem Aspose AI‑Post‑Processor verbessert](/ocr/de/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/)

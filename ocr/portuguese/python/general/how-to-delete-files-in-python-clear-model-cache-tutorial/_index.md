@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: como excluir arquivos em Python e limpar o cache do modelo rapidamente.

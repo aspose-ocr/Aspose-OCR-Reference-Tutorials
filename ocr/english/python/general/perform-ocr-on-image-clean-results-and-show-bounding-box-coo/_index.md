@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-28
 description: Perform OCR on image and get clean text with bounding box coordinates.

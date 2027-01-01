@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: OCR gambar PNG dengan Python – pelajari cara mengekstrak teks dari gambar,

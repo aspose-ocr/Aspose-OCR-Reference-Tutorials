@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Voer snel OCR uit op een afbeelding in Python. Leer hoe je een afbeelding

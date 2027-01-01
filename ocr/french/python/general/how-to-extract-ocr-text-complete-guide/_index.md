@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: Apprenez à extraire le texte OCR et à améliorer la précision de l'OCR

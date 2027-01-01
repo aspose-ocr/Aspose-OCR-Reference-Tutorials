@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Rozpoznawaj tekst z obrazu przy użyciu silnika OCR w Javie. Dowiedz się,

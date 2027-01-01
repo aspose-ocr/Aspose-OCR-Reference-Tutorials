@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-09
 description: Aspose.OCR フィルターを使用して画像からテキストを認識し、OCR 用に画像を前処理する方法を示す C# OCR チュートリアル

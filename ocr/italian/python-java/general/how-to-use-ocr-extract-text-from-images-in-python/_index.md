@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Come usare l'OCR per estrarre testo dalle immagini – una guida rapida

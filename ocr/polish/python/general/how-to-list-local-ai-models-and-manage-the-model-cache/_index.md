@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-03
 description: Dowiedz się, jak wyświetlić listę lokalnych modeli AI, uzyskać ścieżkę

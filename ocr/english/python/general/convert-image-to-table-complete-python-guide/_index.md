@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Convert image to table with Python using OCR and AI. Learn how to extract

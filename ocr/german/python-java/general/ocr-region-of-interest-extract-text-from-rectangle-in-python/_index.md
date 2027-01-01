@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Erfahren Sie, wie Sie den OCR‑Bereich von Interesse nutzen, um ein Bild

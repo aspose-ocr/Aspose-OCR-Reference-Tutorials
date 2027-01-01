@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Cách thực hiện OCR hàng loạt cho tài liệu và trích xuất văn bản từ các

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: قم بتنفيذ التعرف الضوئي على الأحرف (OCR) على صورة في جافا ببضع أسطر من

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Aspose OCR AI를 사용하여 맞춤법 검사 프로세서를 만들고, 모델을 설정하고 후처리를 실행하여 몇 분 안에 교정된 텍스트를

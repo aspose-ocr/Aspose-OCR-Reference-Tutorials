@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: 使用 Python 快速執行影像 OCR。學習如何從 PNG 識別文字、載入影像進行 OCR，並在一步一步的指南中從影像中提取詞彙。

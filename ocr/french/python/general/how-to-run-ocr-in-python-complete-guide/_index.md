@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Comment exécuter l’OCR étape par étape et améliorer la précision de l’OCR

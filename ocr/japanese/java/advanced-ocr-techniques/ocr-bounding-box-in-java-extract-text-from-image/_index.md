@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Java の OCR バウンディングボックスチュートリアルでは、画像からテキストを抽出し、画像のテキストを読み取り、JPG ファイルの OCR

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Képek szövegének kinyerése Pythonban egy egyszerű OCR motorral. Tanulja

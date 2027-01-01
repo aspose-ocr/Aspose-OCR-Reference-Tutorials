@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-03
 description: Узнайте, как вывести список локальных ИИ‑моделей, получить путь к их

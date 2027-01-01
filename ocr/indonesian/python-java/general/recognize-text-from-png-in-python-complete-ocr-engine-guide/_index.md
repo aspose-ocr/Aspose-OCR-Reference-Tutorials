@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: 'mengenali teks dari png dengan Python: panduan langkah demi langkah

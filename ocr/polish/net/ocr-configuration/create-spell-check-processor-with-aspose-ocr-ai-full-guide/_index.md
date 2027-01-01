@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Utwórz procesor sprawdzania pisowni przy użyciu Aspose OCR AI. Dowiedz

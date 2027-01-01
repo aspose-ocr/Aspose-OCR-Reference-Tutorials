@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Erfahren Sie, wie Sie Text aus Bildern erkennen und Text aus JPEGs mit

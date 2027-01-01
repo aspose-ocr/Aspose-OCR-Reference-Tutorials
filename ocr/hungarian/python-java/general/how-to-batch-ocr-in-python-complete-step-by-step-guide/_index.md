@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Hogyan végezzünk kötegelt OCR-t Pythonban. Tanulj meg több képet OCR-ozni,

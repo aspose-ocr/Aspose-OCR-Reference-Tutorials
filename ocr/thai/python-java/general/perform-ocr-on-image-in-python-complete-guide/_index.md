@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: ทำ OCR บนภาพด้วย Python เพียงไม่กี่บรรทัด เรียนรู้วิธีโหลดภาพสำหรับ OCR,

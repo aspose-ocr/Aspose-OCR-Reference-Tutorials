@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-03
 description: Samouczek OCR w Pythonie, który pokazuje, jak wczytywać pliki PNG, rozpoznawać

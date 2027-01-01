@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: 了解如何列出缓存的模型并快速显示您机器上的缓存目录。包括查看缓存文件夹和管理本地 AI 模型存储的步骤。

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: Scopri come estrarre il testo OCR e migliorare l'accuratezza OCR con

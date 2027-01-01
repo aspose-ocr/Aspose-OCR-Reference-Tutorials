@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Jalankan OCR pada gambar menggunakan Python dan lihat skor kepercayaan.

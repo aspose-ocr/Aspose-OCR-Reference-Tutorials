@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-12
 description: Come eseguire OCR di immagini in batch rapidamente ed estrarre testo

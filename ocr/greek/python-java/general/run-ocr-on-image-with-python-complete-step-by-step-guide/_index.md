@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Εκτελέστε OCR σε εικόνα χρησιμοποιώντας Python και δείτε τις βαθμολογίες

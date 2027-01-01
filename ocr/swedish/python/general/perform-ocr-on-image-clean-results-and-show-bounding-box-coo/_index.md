@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-28
 description: Utför OCR på bilden och få ren text med koordinater för avgränsningsrutor.

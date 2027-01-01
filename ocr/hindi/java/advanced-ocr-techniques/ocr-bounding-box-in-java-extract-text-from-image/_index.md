@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: जावा में OCR बाउंडिंग बॉक्स ट्यूटोरियल दिखाता है कि कैसे इमेज से टेक्स्ट

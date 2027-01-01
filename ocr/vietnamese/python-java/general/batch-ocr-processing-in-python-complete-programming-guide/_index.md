@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Xử lý OCR hàng loạt trong Python trở nên dễ dàng. Học cách trích xuất

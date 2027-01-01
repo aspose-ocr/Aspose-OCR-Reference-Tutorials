@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Voer OCR uit op een afbeelding met Python en bekijk de vertrouwensscores.

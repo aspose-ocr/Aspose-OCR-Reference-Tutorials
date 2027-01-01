@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Python में बैच OCR प्रोसेसिंग आसान बना दी गई है। जानिए कैसे इमेज बैच

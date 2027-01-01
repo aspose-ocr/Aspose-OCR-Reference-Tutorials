@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-03
 description: Erfahren Sie, wie Sie lokale KI‑Modelle auflisten, den Speicherort des

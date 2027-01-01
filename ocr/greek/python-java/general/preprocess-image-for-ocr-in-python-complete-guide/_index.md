@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Προεπεξεργασία εικόνας για OCR και αναγνώριση κειμένου από σαρωμένο έγγραφο

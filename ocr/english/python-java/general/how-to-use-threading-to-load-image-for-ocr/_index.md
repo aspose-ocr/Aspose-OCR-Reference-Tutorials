@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: How to use threading to load image for OCR in Python. Learn async OCR

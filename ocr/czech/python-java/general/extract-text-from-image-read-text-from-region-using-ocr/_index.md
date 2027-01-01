@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Extrahujte text z obrázku pomocí Python OCR. Naučte se, jak načíst obrázek

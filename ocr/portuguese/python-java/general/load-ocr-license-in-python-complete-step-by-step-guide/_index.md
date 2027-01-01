@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Carregue a licença OCR instantaneamente e aprenda como aplicar a licença

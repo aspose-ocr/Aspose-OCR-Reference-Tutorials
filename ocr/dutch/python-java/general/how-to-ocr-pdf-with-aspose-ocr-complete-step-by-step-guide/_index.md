@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-03
 description: Hoe PDF OCR'en met Aspose OCR Java. Leer hoe je OCR op PDF uitvoert,

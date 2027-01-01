@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Łatwe przetwarzanie wsadowe OCR w Pythonie. Dowiedz się, jak wyodrębnić

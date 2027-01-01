@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: पायथन बैच OCR ट्यूटोरियल जो टेस्सरैक्ट और pathlib का उपयोग करके PNG छवियों

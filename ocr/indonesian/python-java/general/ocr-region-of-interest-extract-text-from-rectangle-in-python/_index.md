@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Pelajari cara menggunakan wilayah minat OCR untuk memuat gambar dan mengekstrak

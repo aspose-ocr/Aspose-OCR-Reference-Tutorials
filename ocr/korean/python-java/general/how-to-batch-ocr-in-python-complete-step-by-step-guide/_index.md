@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Python을 사용한 배치 OCR 방법. 여러 이미지를 OCR하고, PNG에서 텍스트를 추출하며, 이미지를 텍스트로 변환하는

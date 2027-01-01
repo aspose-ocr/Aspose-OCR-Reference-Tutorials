@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Nhận dạng văn bản từ hình ảnh bằng Aspose OCR và tìm hiểu cách tự động

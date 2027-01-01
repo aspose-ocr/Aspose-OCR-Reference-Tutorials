@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: herken tekst van een afbeelding met Aspose OCR en leer hoe je automatisch

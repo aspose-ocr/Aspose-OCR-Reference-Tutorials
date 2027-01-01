@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Ottieni le coordinate del bounding box dalle immagini usando Python.

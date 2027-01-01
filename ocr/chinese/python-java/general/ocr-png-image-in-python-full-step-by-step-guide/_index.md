@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: 使用 Python 对 PNG 图像进行 OCR —— 学习如何从图像中提取文本，运行 Python OCR 示例，甚至轻松读取古希腊文本。

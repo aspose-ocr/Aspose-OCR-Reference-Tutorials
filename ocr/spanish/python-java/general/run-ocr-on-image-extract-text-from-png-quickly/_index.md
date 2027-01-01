@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Ejecute OCR en la imagen para extraer texto de PNG y generar un PDF buscable.

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: igenkänn text från bild med Aspose OCR och lär dig hur du automatiskt

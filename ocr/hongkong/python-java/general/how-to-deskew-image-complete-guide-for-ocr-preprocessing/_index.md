@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: 快速校正圖像傾斜。學習為 OCR 預處理圖像、校正圖像旋轉，並使用 Python 將掃描轉換為文字。

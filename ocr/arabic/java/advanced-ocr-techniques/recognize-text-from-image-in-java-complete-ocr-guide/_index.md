@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: التعرف على النص من الصورة باستخدام محرك OCR بلغة Java. تعلّم كيفية استخراج

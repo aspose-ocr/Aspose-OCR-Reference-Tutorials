@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Java OCR 엔진을 사용하여 이미지에서 텍스트를 인식합니다. 이미지에서 텍스트를 추출하는 방법, OCR 정확도를 향상시키는

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: كيفية التعرف الضوئي على النص في ملفات PDF باستخدام بايثون في دقائق –

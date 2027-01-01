@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-02
 description: Извлечение таблицы из документа с помощью Python. Узнайте, как считывать

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Mengenali teks dari gambar menggunakan mesin OCR Java. Pelajari cara

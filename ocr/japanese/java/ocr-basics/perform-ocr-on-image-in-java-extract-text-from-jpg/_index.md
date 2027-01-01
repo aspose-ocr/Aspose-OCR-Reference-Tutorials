@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: 数行のコードでJavaで画像のOCRを実行します。OCR用に画像を読み込む方法、画像からテキストを抽出する方法、そしてJPGからテキストを効率的に認識する方法を学びましょう。

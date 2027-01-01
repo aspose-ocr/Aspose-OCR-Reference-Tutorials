@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Come utilizzare i thread per caricare immagini per OCR in Python. Impara

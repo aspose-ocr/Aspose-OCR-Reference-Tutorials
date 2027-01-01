@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Cómo configurar el idioma en un motor OCR y extraer texto manuscrito

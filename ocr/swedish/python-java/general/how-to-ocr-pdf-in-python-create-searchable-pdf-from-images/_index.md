@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Hur man OCR:ar PDF och skapar sökbara PDF-filer från bilder med Python.

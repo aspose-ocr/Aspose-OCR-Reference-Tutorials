@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: Tìm hiểu cách trích xuất văn bản OCR và nâng cao độ chính xác OCR bằng

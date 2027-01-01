@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-15
 description: Wie man OCR‑Ergebnisse schnell verbessert. Lernen Sie, Text aus Bildern

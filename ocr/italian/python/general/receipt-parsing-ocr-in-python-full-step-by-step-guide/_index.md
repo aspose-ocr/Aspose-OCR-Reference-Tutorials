@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Parsing di ricevute con OCR in Python reso semplice – impara come estrarre

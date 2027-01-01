@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Obtén las coordenadas del cuadro delimitador de imágenes usando Python.

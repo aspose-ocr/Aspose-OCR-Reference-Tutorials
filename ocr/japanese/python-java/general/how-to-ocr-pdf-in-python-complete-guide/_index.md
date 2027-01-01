@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Pythonで数分でPDFをOCRする方法 – PDFからテキストを抽出し、PDFにOCRを実行し、スキャンしたPDFのテキストを効率的に変換する方法を学びましょう。

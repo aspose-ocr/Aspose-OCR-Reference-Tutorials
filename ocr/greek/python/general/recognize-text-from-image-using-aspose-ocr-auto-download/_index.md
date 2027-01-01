@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Αναγνωρίστε κείμενο από εικόνα με το Aspose OCR και μάθετε πώς να κατεβάζετε

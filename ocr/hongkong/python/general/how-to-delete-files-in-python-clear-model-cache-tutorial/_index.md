@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: 如何在 Python 中刪除檔案並快速清除模型快取。學習使用 Python 列出目錄檔案、按副檔名篩選檔案，以及安全地刪除檔案。

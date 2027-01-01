@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: 學習如何使用 Python OCR 辨識文字圖像、提取文字 PNG 檔案，並以穩健的錯誤處理列印辨識出的文字。

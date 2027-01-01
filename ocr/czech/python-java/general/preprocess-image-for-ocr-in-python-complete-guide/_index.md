@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Předzpracování obrázku pro OCR a rozpoznání textu ze skenovaného dokumentu

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: 使用 Aspose OCR 從圖像辨識文字，並了解如何自動下載 AI 模型以實現無縫的 OCR 增強。

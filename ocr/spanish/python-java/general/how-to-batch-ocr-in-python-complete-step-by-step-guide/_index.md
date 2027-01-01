@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Cómo hacer OCR por lotes usando Python. Aprende a hacer OCR en múltiples

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Создайте полигон ROI, чтобы выполнить OCR на выбранной области. Узнайте,

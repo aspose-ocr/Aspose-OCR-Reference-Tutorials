@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Exécutez la reconnaissance OCR sur une image pour extraire le texte d’un

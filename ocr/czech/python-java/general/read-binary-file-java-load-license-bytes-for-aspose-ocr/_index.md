@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-03
 description: Čtěte binární soubor v Javě pro načtení licence Aspose OCR. Naučte se

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2025-12-29
 description: حوّل الصورة إلى DOCX بسرعة باستخدام Aspose OCR في C#. تعلّم كيفية استخراج

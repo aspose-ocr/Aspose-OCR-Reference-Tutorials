@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Python में तेज़ी से इमेज पर OCR करें। जानें कि OCR के लिए इमेज कैसे लोड

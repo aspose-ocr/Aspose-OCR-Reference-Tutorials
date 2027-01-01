@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Aspose OCR Java kullanarak ön işleme ile OCR doğruluğunu büyük ölçüde

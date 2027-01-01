@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Maak een doorzoekbare PDF met Python. Leer hoe je een gescande PNG kunt

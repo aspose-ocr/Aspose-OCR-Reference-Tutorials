@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: Hogyan töröljünk fájlokat Pythonban és gyorsan tisztítsuk a modell gyorsítótárát.

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: วิธีใช้ OCR เพื่อดึงข้อความจากภาพ – คู่มือสั้นสำหรับการจดจำข้อความจากไฟล์

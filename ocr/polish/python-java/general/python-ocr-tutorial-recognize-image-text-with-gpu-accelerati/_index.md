@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Samouczek OCR w Pythonie, pokazujący, jak rozpoznawać tekst na obrazie,

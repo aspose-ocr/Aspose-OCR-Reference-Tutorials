@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-03
 description: Учебник по OCR на Python, показывающий, как загружать PNG‑изображения,

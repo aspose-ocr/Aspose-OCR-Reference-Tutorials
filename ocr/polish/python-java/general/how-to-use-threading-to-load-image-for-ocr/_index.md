@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Jak używać wątków do ładowania obrazu dla OCR w Pythonie. Naucz się asynchronicznego

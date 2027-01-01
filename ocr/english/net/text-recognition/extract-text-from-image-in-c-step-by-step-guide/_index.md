@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-06
 description: Extract text from image using Aspose OCR in C#. Learn how to convert

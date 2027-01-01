@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Extrahujte text z obrázku pomocí OCR v Javě s Aspose OCR. Naučte se,

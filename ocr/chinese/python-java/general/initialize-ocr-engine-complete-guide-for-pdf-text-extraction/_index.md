@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: 在 Python 中初始化 OCR 引擎，以使用自定义词典、语言设置和区域定位从多页 PDF 中提取文本。

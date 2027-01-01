@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-02
 description: 使用 Python 從文件中提取表格。學習如何從 PDF 讀取表格，並以乾淨、可重用的方式遍歷表格列。

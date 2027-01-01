@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Az OCR bounding box tutorial Java-ban bemutatja, hogyan lehet szöveget

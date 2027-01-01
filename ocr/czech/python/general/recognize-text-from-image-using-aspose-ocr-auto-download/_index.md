@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Rozpoznávejte text z obrázku pomocí Aspose OCR a zjistěte, jak automaticky

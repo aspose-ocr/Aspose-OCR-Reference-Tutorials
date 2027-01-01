@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Быстро красиво выводите JSON в Python и узнайте, как преобразовать JSON

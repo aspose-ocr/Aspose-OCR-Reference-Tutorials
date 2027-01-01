@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-03
 description: Jak wykonać OCR pliku PDF przy użyciu Aspose OCR Java. Dowiedz się, jak

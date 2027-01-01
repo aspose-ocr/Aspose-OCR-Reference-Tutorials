@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-06
 description: Képből szöveg kinyerése Aspose OCR-rel C#-ban. Tanulja meg, hogyan konvertáljon

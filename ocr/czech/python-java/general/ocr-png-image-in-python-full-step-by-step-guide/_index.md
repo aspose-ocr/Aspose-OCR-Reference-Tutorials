@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: OCR PNG obrázek s Pythonem – naučte se, jak extrahovat text z obrázku,

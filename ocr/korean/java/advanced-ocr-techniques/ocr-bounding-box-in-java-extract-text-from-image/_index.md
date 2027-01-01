@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Java에서 OCR 바운딩 박스 튜토리얼은 이미지에서 텍스트를 추출하고, 이미지의 텍스트를 읽으며, JPG 파일에 대한 OCR

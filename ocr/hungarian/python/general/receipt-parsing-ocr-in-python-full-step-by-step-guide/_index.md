@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: A nyugták feldolgozása OCR-rel Pythonban egyszerű – tanulja meg, hogyan

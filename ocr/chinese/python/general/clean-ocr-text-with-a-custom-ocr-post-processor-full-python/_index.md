@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: 学习如何使用 Python 中的 OCR 后处理器清理 OCR 文本。提供逐步代码、解释以及可靠结构化 JSON 输出的技巧。

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Rychle provádějte OCR na obrázku pomocí Pythonu. Naučte se, jak rozpoznat

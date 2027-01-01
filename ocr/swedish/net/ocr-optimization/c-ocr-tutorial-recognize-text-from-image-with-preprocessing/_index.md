@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-09
 description: c# ocr‑handledning som visar hur man känner igen text från en bild och

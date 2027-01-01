@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: Μάθετε πώς να εξάγετε κείμενο OCR και να βελτιώσετε την ακρίβεια του

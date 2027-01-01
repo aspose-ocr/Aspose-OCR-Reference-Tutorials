@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: ดึงข้อความจากไฟล์ TIFF ด้วย Aspose OCR Java ในการตั้งค่าการประมวลผล OCR

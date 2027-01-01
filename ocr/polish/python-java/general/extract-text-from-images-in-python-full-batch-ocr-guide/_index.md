@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Wyodrębnij tekst z obrazów w Pythonie za pomocą prostego silnika OCR.

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Utför OCR på bild med Python på bara några rader. Lär dig hur du laddar

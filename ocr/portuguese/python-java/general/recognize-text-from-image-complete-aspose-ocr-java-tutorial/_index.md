@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Aprenda a reconhecer texto a partir de imagens e extrair texto de JPEG

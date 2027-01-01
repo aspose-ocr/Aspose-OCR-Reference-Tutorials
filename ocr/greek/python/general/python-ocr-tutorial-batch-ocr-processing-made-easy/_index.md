@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-03
 description: Μάθημα Python OCR που δείχνει πώς να φορτώνετε αρχεία εικόνας PNG, να

@@ -251,6 +251,6 @@ Setiap topik ini membangun di atas konsep konfigurasi yang dibahas di sini, memp
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Daftar model pembelajaran mesin dengan Python – Panduan Cepat](/ocr/id/python/general/list-machine-learning-models-with-python-quick-guide/)
+- Daftar model pembelajaran mesin dengan Python – Panduan Cepat
 - [Cara Mengoreksi Kemiringan Gambar – Panduan OCR Berakselerasi GPU](/ocr/id/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/)
 - [Cara Mengatur Jumlah Thread untuk Meningkatkan Akurasi OCR di .NET](/ocr/id/net/ocr-settings/set-threads-count/)

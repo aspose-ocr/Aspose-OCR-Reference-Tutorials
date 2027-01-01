@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Ekstrak teks dari gambar di Python dengan mesin OCR sederhana. Pelajari

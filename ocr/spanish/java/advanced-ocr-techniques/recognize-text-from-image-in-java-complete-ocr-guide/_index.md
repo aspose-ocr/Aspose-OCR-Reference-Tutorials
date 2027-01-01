@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Reconocer texto de una imagen usando el motor OCR de Java. Aprende cómo

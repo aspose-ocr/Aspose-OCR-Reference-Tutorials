@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Pemrosesan OCR batch di Python menjadi mudah. Pelajari cara mengekstrak

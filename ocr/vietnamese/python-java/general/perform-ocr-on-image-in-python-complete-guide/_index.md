@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Thực hiện OCR trên hình ảnh bằng Python chỉ trong vài dòng. Tìm hiểu

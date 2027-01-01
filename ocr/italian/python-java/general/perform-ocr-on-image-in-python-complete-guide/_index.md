@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Esegui OCR su un'immagine usando Python in poche righe. Scopri come caricare

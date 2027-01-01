@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-12
 description: วิธีทำ OCR รูปภาพเป็นชุดอย่างรวดเร็วและดึงข้อความจากไฟล์ JPEG ด้วย Python.

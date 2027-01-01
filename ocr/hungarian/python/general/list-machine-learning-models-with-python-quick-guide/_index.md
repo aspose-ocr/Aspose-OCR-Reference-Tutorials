@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-02
 description: Listázd a gépi tanulási modelleket Pythonban – tanuld meg, hogyan ellenőrizheted

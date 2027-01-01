@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Extrahieren Sie Text aus TIFF mit Aspose OCR Java in einer parallelen

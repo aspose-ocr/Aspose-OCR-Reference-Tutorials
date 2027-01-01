@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: OCR bounding box tutorial in Java shows how to extract text from image,

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Crea PDF ricercabili con Python. Scopri come fare OCR su un PNG scansionato,

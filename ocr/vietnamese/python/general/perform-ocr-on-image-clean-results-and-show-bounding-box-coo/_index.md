@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-28
 description: Thực hiện OCR trên hình ảnh và lấy văn bản sạch cùng tọa độ hộp bao.

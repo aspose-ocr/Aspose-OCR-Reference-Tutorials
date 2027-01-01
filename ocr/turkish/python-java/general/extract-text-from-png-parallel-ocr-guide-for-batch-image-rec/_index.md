@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Python ve Aspose OCR kullanarak PNG'den metin çıkarın. OCR için görüntüyü

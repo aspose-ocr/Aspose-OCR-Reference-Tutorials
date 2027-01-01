@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-02
 description: Extrair tabela de documento usando Python. Aprenda a ler tabelas de PDF

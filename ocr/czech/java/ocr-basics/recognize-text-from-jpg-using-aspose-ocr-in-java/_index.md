@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Rozpoznávejte text z JPG v Javě pomocí Aspose OCR – naučte se, jak načíst

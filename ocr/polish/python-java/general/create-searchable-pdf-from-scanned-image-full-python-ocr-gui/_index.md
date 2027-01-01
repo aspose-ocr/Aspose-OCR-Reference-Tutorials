@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Utwórz przeszukiwalny PDF przy użyciu Pythona. Dowiedz się, jak wykonać

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Cách thay đổi ngôn ngữ trong các công cụ OCR một cách nhanh chóng. Học

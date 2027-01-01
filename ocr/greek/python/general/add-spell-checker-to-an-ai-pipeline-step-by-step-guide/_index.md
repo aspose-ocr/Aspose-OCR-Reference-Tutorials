@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Προσθέστε ελεγκτή ορθογραφίας στην αλυσίδα AI σας και μάθετε πώς να ρυθμίσετε

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: 'Nhận dạng văn bản từ file PNG bằng Python: hướng dẫn từng bước để tạo

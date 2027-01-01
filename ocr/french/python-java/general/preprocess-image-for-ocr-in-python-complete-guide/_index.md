@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Prétraiter l'image pour l'OCR et reconnaître le texte d'un document numérisé

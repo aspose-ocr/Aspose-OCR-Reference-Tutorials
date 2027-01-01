@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: αναγνώριση κειμένου από jpg σε Java με Aspose OCR – μάθετε πώς να φορτώνετε

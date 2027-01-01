@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Voorverwerk afbeelding voor OCR om de OCR‑nauwkeurigheid drastisch te

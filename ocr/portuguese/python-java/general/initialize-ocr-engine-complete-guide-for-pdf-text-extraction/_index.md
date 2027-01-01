@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Inicializar o motor OCR em Python para extrair texto de PDFs multipáginas

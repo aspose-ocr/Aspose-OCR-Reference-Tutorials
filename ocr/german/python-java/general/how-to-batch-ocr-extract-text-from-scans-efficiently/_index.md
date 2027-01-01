@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Wie Sie Ihre Dokumente im Batch OCRen und Text aus Scans in Python extrahieren.

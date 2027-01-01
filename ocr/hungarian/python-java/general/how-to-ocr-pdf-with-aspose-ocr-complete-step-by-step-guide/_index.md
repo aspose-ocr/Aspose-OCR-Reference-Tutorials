@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-03
 description: Hogyan használjuk az Aspose OCR Java-t PDF OCR-hez. Tanulja meg, hogyan

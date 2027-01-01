@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-28
 description: Wykonaj OCR na obrazie i uzyskaj czysty tekst z współrzędnymi prostokątów

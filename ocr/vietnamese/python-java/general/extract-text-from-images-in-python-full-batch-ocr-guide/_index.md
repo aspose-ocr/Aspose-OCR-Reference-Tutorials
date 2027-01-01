@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Trích xuất văn bản từ hình ảnh trong Python bằng một công cụ OCR đơn

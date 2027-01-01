@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-02
 description: Extrahera tabell från dokument med Python. Lär dig hur du läser tabeller

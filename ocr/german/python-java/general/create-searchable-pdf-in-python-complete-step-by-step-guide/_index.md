@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Erstelle ein durchsuchbares PDF aus einem Bild mit Python‑OCR. Lerne,

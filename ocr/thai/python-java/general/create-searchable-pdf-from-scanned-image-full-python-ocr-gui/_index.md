@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: สร้าง PDF ที่ค้นหาได้ด้วย Python เรียนรู้วิธีทำ OCR กับ PNG ที่สแกน แปลง

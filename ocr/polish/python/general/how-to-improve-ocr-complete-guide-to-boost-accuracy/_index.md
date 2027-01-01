@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-15
 description: Jak szybko poprawić wyniki OCR. Dowiedz się, jak wyodrębniać tekst z

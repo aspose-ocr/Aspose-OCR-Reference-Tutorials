@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: دورة تعليمية في Python للتعرف الضوئي على الأحرف توضح كيفية التعرف على

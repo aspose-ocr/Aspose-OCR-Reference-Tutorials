@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Kostenlose KI‑Ressourcen führen Sie durch das Extrahieren von Text aus

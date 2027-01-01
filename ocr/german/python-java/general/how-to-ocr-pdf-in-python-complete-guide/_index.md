@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Wie man PDFs mit Python in wenigen Minuten OCR verarbeitet – lernen Sie,

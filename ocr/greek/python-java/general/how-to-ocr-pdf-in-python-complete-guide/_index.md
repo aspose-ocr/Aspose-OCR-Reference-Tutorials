@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Πώς να κάνετε OCR PDF με Python σε λίγα λεπτά – μάθετε να εξάγετε κείμενο

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2025-12-29
 description: Μετατρέψτε γρήγορα εικόνα σε DOCX χρησιμοποιώντας το Aspose OCR σε C#.

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Hoe OCR stap voor stap uit te voeren en de OCR‑nauwkeurigheid te verbeteren

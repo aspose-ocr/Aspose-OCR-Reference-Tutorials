@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Python OCR का उपयोग करके छवि से खोज योग्य PDF बनाएं। OCR को PDF में बदलना,

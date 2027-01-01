@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Python으로 OCR을 위한 이미지 전처리를 통해 OCR 정확도를 향상시키세요. 이미지 파일에서 텍스트를 추출하고, PNG에서

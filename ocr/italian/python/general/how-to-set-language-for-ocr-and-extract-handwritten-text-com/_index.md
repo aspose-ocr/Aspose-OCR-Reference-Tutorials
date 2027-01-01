@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Come impostare la lingua in un motore OCR ed estrarre testo scritto a

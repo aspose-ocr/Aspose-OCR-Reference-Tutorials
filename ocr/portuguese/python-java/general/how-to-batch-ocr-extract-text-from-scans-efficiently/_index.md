@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Como fazer OCR em lote dos seus documentos e extrair texto de digitalizações

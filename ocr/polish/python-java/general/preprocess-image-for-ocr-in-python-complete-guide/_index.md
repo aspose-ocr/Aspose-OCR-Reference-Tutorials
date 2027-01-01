@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Przetwórz obraz do OCR i rozpoznaj tekst ze zeskanowanego dokumentu przy

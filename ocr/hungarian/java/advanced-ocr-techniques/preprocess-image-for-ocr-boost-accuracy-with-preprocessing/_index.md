@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Előfeldolgozza a képet OCR-hez, hogy drámaian javítsa az OCR pontosságát

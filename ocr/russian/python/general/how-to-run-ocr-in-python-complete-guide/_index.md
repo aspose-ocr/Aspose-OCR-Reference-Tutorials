@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Как пошагово выполнять OCR и повышать точность распознавания с помощью

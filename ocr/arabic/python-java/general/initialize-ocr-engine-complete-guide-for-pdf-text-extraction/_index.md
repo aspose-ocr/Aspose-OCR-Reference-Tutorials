@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: تهيئة محرك OCR في بايثون لاستخراج النص من ملفات PDF متعددة الصفحات باستخدام

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2025-12-29
 description: 快速使用 Aspose OCR（C#）將影像轉換為 DOCX。了解如何從表單擷取文字並儲存為 Word。

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Gratis AI-resurser guidar dig genom att extrahera text från en bild med

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Create searchable PDF from an image using Python OCR. Learn to convert

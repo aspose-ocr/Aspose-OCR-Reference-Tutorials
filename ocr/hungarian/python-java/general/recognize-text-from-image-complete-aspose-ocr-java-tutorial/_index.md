@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Tanulja meg, hogyan ismerje fel a szöveget képről, és hogyan nyerjen

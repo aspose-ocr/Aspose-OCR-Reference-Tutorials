@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Узнайте, как распознавать текст с изображения и извлекать его из JPEG

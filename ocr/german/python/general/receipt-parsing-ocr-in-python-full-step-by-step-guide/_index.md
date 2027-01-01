@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Beleg‑Parsing‑OCR in Python leicht gemacht – lernen Sie, wie Sie Belegdaten

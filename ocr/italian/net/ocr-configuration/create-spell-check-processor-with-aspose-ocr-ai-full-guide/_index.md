@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Crea un processore di correzione ortografica usando Aspose OCR AI. Impara

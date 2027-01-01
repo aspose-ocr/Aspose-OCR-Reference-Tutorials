@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Aspose OCR AI का उपयोग करके स्पेल‑चेक प्रोसेसर बनाएं। मॉडल को कॉन्फ़िगर

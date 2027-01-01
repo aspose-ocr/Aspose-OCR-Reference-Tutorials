@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Python OCR を使用して画像 PDF からテキストを抽出します。非同期バッチ認識でスキャンした文書を迅速にテキストに変換する方法を学びましょう。

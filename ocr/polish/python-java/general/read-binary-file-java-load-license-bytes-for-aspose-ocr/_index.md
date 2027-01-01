@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-03
 description: Odczytaj plik binarny w Javie, aby załadować licencję Aspose OCR. Poznaj

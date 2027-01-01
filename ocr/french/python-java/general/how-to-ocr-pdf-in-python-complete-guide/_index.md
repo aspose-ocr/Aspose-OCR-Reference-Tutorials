@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Comment faire de l'OCR sur un PDF avec Python en quelques minutes – apprenez

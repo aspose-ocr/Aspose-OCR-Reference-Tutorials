@@ -251,6 +251,6 @@ Każdy z tych tematów opiera się na koncepcjach konfiguracji omówionych tutaj
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które budują na technikach przedstawionych w tym przewodniku. Każde źródło zawiera kompletne, działające przykłady kodu wraz z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Lista modeli uczenia maszynowego w Pythonie – szybki przewodnik](/ocr/pl/python/general/list-machine-learning-models-with-python-quick-guide/)
+- Lista modeli uczenia maszynowego w Pythonie – szybki przewodnik
 - [Jak prostować obraz – przewodnik OCR przyspieszony GPU](/ocr/pl/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/)
 - [Jak ustawić liczbę wątków, aby poprawić dokładność OCR w .NET](/ocr/pl/net/ocr-settings/set-threads-count/)

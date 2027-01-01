@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Учебник по OCR на Python, показывающий, как извлекать текст из PNG‑файлов,

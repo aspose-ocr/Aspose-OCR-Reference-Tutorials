@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: ทำ OCR บนรูปภาพใน Java ด้วยเพียงไม่กี่บรรทัดของโค้ด เรียนรู้วิธีโหลดรูปภาพสำหรับ

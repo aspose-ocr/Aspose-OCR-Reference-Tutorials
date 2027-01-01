@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Πώς να εκτελέσετε OCR βήμα‑βήμα και να βελτιώσετε την ακρίβεια του OCR

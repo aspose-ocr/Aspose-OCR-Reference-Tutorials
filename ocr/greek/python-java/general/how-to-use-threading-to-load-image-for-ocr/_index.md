@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Πώς να χρησιμοποιήσετε νήματα για τη φόρτωση εικόνας για OCR σε Python.

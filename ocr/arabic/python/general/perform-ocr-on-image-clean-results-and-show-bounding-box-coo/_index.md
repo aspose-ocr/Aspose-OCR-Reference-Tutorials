@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-28
 description: قم بإجراء التعرف الضوئي على الأحرف (OCR) على الصورة واحصل على نص نظيف

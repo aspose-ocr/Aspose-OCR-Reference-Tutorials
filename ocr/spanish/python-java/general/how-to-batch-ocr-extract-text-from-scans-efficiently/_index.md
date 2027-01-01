@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Cómo procesar OCR por lotes tus documentos y extraer texto de escaneos

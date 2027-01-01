@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Cara menggunakan OCR untuk mengekstrak teks dari gambar – panduan cepat

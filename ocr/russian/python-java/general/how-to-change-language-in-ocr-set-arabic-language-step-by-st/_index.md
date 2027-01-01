@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Как быстро изменить язык в OCR‑движках. Узнайте, как установить арабский

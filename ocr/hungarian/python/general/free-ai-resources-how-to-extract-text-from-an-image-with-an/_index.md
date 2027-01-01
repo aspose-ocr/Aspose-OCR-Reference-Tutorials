@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Az ingyenes AI források végigvezetnek a képről szöveg kinyerésének folyamatán

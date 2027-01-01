@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: herken tekst van afbeelding met Java OCR‑engine. Leer hoe je tekst uit

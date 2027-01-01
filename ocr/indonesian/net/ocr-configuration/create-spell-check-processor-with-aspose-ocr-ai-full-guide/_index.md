@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Buat proses pemeriksaan ejaan menggunakan Aspose OCR AI. Pelajari cara

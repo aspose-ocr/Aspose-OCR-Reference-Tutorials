@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-15
 description: Cara meningkatkan hasil OCR dengan cepat. Pelajari cara mengekstrak teks

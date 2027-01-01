@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-03
 description: Aprende a listar los modelos de IA locales, obtener la ruta de almacenamiento

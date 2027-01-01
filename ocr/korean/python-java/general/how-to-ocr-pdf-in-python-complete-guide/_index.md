@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Python으로 몇 분 안에 PDF OCR하기 – PDF에서 텍스트를 추출하고, PDF에 OCR을 적용하며, 스캔된 PDF

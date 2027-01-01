@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Python'da OCR hatalarını hızlıca düzeltin. OCR'ı nasıl temizleyeceğinizi,

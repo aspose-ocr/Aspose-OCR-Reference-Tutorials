@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: 'Распознавание текста из PNG с помощью Python: пошаговое руководство

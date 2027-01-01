@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: C#でPDFをOCRする方法 – スキャンしたPDFを変換し、検索可能なPDFを作成し、PDFに透かしを追加し、シンプルなOcrEngineワークフローでPDFからテキストを抽出する方法を学びましょう。

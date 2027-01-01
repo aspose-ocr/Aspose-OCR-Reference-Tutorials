@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: come eliminare file in Python e svuotare rapidamente la cache del modello.

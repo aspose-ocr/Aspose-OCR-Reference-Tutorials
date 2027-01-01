@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Comment définir la langue dans un moteur OCR et extraire le texte manuscrit

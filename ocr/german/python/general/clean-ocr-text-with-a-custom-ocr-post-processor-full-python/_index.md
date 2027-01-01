@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Erfahren Sie, wie Sie OCR‑Text mit einem OCR‑Postprozessor in Python

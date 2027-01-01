@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: يظهر دليل صندوق حدود OCR في جافا كيفية استخراج النص من الصورة، قراءة

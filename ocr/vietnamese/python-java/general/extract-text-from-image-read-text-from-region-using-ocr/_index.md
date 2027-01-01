@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Trích xuất văn bản từ hình ảnh bằng Python OCR. Tìm hiểu cách tải hình

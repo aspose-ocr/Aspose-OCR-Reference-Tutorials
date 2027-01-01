@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: Python'da dosyaları nasıl silinir ve model önbelleği hızlıca nasıl temizlenir.

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-28
 description: Képen OCR-t hajtson végre, és kapjon tiszta szöveget a körülhatároló

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Lär dig hur du rengör OCR‑text med en OCR‑postprocessor i Python. Steg‑för‑steg‑kod,

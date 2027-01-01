@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: حمّل ترخيص OCR فورًا وتعرّف على كيفية تطبيق الترخيص المحدث أو تعيين ملف

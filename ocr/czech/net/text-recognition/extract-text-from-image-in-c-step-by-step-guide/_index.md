@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-06
 description: Extrahujte text z obrázku pomocí Aspose OCR v C#. Naučte se převést JPG

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Tutorial OCR Python yang menunjukkan cara mengenali teks gambar, melakukan

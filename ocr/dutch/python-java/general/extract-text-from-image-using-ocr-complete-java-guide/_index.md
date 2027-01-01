@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Haal tekst uit een afbeelding met OCR in Java met Aspose OCR. Leer hoe

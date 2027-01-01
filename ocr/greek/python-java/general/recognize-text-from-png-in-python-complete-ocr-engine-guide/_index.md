@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: 'αναγνώριση κειμένου από png με Python: βήμα‑βήμα οδηγός για δημιουργία

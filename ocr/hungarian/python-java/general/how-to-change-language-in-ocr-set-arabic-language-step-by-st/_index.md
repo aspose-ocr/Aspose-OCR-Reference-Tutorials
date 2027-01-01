@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Hogyan változtassuk meg gyorsan az OCR motorok nyelvét. Tanulja meg,

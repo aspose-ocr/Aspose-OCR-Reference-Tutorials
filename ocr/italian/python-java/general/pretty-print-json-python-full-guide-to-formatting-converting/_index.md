@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Stampa formattata di JSON in Python rapidamente e impara come convertire

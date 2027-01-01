@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Python में OCR का उपयोग करके छवि से टेक्स्ट को पहचानना, टेक्स्ट निकालना,

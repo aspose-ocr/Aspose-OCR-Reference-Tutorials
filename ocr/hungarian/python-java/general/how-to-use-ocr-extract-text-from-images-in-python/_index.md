@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Hogyan használjuk az OCR-t a képek szövegének kinyeréséhez – egy gyors

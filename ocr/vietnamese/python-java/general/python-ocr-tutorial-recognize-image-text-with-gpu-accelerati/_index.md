@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Hướng dẫn OCR bằng Python cho thấy cách nhận dạng văn bản trong hình

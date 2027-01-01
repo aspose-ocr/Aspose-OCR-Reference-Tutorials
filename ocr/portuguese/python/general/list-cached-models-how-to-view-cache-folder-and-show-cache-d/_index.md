@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: Aprenda a listar modelos em cache e a exibir rapidamente o diretório

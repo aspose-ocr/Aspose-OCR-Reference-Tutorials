@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: इमेज को जल्दी से डेस्क्यू कैसे करें। OCR के लिए इमेज को प्रीप्रोसेस करना

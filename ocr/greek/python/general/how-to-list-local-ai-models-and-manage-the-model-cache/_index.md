@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-03
 description: Μάθετε πώς να παραθέτετε τα τοπικά μοντέλα AI, να ανακτάτε τη διαδρομή

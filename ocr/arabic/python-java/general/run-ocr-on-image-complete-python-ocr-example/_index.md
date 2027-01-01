@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: قم بتشغيل OCR على الصورة بسرعة باستخدام بايثون. تعلّم كيفية التعرف على

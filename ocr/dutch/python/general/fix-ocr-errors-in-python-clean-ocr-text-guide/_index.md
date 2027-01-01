@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Los OCR-fouten snel op in Python. Leer hoe je OCR kunt opschonen, hoe

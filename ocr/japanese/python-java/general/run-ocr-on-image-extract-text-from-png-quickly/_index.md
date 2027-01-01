@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: 画像にOCRを実行してPNGからテキストを抽出し、検索可能なPDFを生成します。数分でテキスト画像の認識方法とPNGからPDFへの変換方法を学びましょう。

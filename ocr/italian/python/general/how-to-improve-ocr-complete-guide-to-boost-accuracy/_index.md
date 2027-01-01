@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-15
 description: Come migliorare rapidamente i risultati OCR. Impara a estrarre il testo

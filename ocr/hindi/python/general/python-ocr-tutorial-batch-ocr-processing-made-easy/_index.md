@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-03
 description: Python OCR ट्यूटोरियल जो दिखाता है कि PNG इमेज फ़ाइलें कैसे लोड करें,

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Realiza OCR en una imagen en Java con unas pocas líneas de código. Aprende

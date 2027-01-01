@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-15
 description: How to improve OCR results quickly. Learn to extract text image, correct

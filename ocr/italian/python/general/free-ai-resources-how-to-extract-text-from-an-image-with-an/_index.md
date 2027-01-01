@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Le risorse gratuite di IA ti guidano nell'estrazione del testo da un'immagine

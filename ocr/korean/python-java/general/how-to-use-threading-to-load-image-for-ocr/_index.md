@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Python에서 OCR용 이미지를 로드하기 위해 스레딩을 사용하는 방법. 콜백, 백그라운드 스레드 및 이미지 로딩을 활용한

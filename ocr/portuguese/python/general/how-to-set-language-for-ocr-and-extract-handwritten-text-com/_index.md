@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Como definir o idioma em um motor OCR e extrair texto manuscrito de imagens

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Uruchom OCR na obrazie, aby wyodrębnić tekst z pliku PNG i wygenerować

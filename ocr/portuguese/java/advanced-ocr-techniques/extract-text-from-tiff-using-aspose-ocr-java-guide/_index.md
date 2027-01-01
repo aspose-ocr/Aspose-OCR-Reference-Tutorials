@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Extraia texto de TIFF usando Aspose OCR Java em um ambiente de processamento

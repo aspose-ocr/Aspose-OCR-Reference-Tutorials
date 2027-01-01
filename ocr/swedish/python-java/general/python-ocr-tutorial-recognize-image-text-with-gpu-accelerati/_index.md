@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Python OCR-handledning som visar hur man känner igen bildtext, utför

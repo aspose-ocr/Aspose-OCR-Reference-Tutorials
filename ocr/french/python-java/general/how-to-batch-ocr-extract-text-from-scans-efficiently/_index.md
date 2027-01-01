@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Comment effectuer une OCR par lots de vos documents et extraire le texte

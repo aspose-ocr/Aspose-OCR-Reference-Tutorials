@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: How to OCR PDF and create searchable PDF files from images using Python.

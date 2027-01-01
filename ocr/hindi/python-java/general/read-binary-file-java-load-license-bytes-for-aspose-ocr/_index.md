@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-03
 description: Java में बाइनरी फ़ाइल पढ़ें ताकि Aspose OCR लाइसेंस लोड किया जा सके।

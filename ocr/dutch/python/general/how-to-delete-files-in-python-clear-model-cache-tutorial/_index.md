@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: Hoe je bestanden in Python verwijdert en snel de modelcache leegt. Leer

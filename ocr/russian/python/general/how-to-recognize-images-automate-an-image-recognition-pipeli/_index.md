@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Как быстро распознавать изображения с помощью Python. Изучите конвейер

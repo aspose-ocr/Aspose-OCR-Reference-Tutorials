@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-02
 description: Python에서 머신러닝 모델 목록 보기 – 사용 가능한 모델을 확인하고, 로컬에서 AI 모델을 확인하며, ai_engine_module을

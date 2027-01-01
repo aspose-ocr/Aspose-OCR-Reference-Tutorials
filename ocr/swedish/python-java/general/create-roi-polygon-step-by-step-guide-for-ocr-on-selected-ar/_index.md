@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Skapa ROI‑polygon för att köra OCR på valt område. Lär dig hur du definierar

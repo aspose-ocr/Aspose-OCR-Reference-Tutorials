@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Узнайте, как распознавать текстовые изображения с помощью Python OCR,

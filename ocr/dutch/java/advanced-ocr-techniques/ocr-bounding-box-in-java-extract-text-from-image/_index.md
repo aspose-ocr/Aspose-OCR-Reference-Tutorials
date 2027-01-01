@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: OCR-boundingbox-tutorial in Java laat zien hoe je tekst uit een afbeelding

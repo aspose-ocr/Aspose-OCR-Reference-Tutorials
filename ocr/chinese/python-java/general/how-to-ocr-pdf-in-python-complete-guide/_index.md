@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: 如何在几分钟内使用 Python 对 PDF 进行 OCR——学习从 PDF 中提取文本、对 PDF 进行 OCR，以及高效转换扫描 PDF

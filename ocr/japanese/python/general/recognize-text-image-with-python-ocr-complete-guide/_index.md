@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Python OCR を使用してテキスト画像を認識し、テキスト PNG ファイルを抽出し、堅牢なエラーハンドリングで認識されたテキストを出力する方法を学びましょう。

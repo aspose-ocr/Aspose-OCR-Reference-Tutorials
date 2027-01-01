@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: OCR इंजन में भाषा को जल्दी बदलने का तरीका। सरल कोड का उपयोग करके अरबी

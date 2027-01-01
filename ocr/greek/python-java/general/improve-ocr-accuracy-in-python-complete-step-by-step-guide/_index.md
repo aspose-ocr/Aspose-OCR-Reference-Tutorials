@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Βελτιώστε την ακρίβεια του OCR με Python, προεπεξεργάζοντας εικόνες για

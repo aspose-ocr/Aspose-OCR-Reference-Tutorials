@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Vytvořte procesor pro kontrolu pravopisu pomocí Aspose OCR AI. Naučte

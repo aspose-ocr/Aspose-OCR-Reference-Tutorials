@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: C#에서 PDF OCR하는 방법 – 스캔된 PDF를 변환하고, 검색 가능한 PDF를 만들며, PDF에 워터마크를 추가하고,

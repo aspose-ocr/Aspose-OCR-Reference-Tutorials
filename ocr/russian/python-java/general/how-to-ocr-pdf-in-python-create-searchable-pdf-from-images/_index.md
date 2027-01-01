@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Как выполнять OCR PDF и создавать поисковые PDF‑файлы из изображений

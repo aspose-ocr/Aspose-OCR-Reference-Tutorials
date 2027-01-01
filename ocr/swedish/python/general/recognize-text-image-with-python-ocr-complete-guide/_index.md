@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Lär dig att känna igen textbilder med Python OCR, extrahera text‑png‑filer

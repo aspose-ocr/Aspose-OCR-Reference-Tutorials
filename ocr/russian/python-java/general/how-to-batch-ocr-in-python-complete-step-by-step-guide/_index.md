@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Как выполнять пакетное OCR с помощью Python. Узнайте, как распознавать

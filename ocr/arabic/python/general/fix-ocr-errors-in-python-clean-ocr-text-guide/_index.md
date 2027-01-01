@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: قم بإصلاح أخطاء OCR في بايثون بسرعة. تعلّم كيفية تنظيف OCR، وكيفية تنظيف

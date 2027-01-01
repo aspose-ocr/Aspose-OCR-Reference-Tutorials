@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Extrayez du texte à partir d'images en Python avec un moteur OCR simple.

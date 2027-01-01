@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: OCRをステップバイステップで実行し、プレーンテキストOCR技術で精度を向上させる方法。信頼できるテキスト抽出のための高速ワークフローを学びましょう。

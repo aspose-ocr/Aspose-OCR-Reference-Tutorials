@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Dowiedz się, jak używać OCR w Javie z Aspose. Ten przewodnik krok po

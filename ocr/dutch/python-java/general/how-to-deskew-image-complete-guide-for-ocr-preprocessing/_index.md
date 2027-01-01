@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Hoe je een afbeelding snel rechtzet. Leer hoe je een afbeelding voor

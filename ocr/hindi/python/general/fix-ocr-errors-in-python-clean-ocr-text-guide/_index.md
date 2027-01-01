@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Python में OCR त्रुटियों को जल्दी ठीक करें। जानें OCR को कैसे साफ़ करें,

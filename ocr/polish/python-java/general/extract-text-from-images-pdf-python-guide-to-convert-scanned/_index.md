@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Wyodrębnij tekst z obrazów PDF przy użyciu OCR w Pythonie. Dowiedz się,

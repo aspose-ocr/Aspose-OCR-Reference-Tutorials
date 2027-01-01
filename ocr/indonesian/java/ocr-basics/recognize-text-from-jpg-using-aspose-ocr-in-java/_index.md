@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Mengenali teks dari JPG di Java dengan Aspose OCR – pelajari cara memuat

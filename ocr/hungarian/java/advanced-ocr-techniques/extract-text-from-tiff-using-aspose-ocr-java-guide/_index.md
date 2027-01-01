@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Szöveg kinyerése TIFF fájlból az Aspose OCR Java segítségével párhuzamos

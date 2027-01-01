@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: 使用 Python 辨識 PNG 圖片文字：一步一步教你建立 OCR 引擎、在技術文件上執行 OCR，並從技術文件圖像中擷取文字。

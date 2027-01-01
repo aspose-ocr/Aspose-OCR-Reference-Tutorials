@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: รับพิกัดกล่องขอบเขตจากภาพโดยใช้ Python. เรียนรู้วิธีดึงข้อความจากภาพด้วย

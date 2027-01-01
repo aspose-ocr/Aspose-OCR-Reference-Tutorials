@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Πώς να αναγνωρίζετε εικόνες γρήγορα με την Python. Μάθετε μια αλυσίδα

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Python में OCR पोस्ट‑प्रोसेसर का उपयोग करके OCR टेक्स्ट को साफ़ करना

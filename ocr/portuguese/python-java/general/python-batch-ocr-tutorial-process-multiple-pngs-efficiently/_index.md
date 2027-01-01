@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Tutorial de OCR em lote com Python mostrando como executar OCR multithread

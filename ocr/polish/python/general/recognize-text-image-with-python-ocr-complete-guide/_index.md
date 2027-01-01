@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Dowiedz się, jak rozpoznawać tekst na obrazach przy użyciu OCR w Pythonie,

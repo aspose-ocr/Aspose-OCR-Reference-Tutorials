@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Wie man OCR Schritt für Schritt ausführt und die OCR‑Genauigkeit mit

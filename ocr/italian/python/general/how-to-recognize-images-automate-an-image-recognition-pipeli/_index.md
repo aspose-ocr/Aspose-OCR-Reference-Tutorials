@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Come riconoscere rapidamente le immagini con Python. Impara una pipeline

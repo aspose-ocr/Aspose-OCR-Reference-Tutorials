@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Cách sử dụng threading để tải ảnh cho OCR trong Python. Học xử lý OCR

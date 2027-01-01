@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Yapay zeka hattınıza imla denetleyicisi ekleyin ve post işleyiciyi nasıl

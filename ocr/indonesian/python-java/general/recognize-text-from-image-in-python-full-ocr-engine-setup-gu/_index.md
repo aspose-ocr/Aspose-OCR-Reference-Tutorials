@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Mengenali teks dari gambar menggunakan mesin OCR Python. Pelajari cara

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Maak een doorzoekbare PDF van een afbeelding met Python OCR. Leer hoe

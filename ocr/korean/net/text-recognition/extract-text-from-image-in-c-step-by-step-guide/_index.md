@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-06
 description: C#에서 Aspose OCR을 사용하여 이미지에서 텍스트를 추출합니다. JPG를 텍스트로 변환하고, OCR 언어를 설정하며,

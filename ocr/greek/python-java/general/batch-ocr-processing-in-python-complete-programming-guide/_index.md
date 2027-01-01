@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Η ομαδική επεξεργασία OCR σε Python γίνεται εύκολη. Μάθετε πώς να εξάγετε

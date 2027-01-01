@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Python을 사용하여 OCR을 위한 이미지 전처리 및 스캔 문서에서 텍스트 인식. 전체 코드를 포함한 단계별 튜토리얼.

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: 使用 Java OCR 引擎识别图像中的文本。了解如何从图像中提取文本、提升 OCR 准确率，并对 PNG 文件进行 OCR 前的图像预处理。

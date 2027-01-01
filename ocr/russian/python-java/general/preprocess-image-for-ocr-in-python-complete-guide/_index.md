@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Подготовьте изображение для OCR и распознайте текст из отсканированного

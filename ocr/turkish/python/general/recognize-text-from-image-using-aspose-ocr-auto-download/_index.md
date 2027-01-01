@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Aspose OCR ile görüntüden metin tanıyın ve sorunsuz OCR geliştirmesi

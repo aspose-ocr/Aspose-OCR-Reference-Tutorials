@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Pythonで検索可能なPDFを作成する。スキャンしたPNGのOCR方法、スキャン画像PDFの変換方法を学び、数分で検索可能なPDFを取得する。

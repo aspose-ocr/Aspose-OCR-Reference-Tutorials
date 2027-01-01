@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Python バッチ OCR チュートリアル：Tesseract と pathlib を使用して PNG 画像フォルダに対してマルチスレッド

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Εκτελέστε OCR σε εικόνα για να εξάγετε κείμενο από PNG και να δημιουργήσετε

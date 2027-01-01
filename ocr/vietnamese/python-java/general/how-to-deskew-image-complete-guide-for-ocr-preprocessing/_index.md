@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Cách chỉnh nghiêng ảnh nhanh chóng. Học cách tiền xử lý ảnh cho OCR,

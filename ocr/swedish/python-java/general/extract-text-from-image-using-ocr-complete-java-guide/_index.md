@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Extrahera text från bild med OCR i Java med Aspose OCR. Lär dig hur du

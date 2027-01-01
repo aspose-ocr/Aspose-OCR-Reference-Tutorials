@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Jak przetwarzać dokumenty wsadowo przy użyciu OCR i wyodrębniać tekst

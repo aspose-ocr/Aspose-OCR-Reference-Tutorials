@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: كيفية التعرف الضوئي على النص في ملفات PDF وإنشاء ملفات PDF قابلة للبحث

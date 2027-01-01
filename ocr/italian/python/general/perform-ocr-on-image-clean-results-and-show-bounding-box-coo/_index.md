@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-28
 description: Esegui OCR sull'immagine e ottieni testo pulito con le coordinate delle

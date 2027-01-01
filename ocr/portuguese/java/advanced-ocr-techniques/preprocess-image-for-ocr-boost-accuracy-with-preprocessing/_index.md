@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Pré‑processar imagem para OCR para melhorar drasticamente a precisão

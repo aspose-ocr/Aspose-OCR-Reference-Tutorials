@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Python에서 OCR 오류를 빠르게 수정하세요. OCR을 정리하는 방법, OCR 텍스트를 정리하는 방법, 0을 O로 교체하는

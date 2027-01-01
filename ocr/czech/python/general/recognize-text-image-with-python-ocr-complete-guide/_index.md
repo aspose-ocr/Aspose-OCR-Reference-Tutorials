@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Naučte se rozpoznávat textové obrázky pomocí Python OCR, extrahovat text

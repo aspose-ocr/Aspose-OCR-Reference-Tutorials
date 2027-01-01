@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Как использовать OCR в Python для распознавания текста с изображения,

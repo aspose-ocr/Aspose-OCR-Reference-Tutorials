@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Python का उपयोग करके OCR के लिए छवि को पूर्व‑प्रसंस्करण करें और स्कैन

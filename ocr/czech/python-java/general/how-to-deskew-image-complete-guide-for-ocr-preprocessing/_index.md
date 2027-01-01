@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Jak rychle vyrovnat sklon obrázku. Naučte se předzpracovat obrázek pro

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Futtass OCR-t egy képen Python segítségével, és nézd meg a bizalmi pontszámokat.

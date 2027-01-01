@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Hướng dẫn OCR bằng Python cho thấy cách trích xuất văn bản từ các tệp

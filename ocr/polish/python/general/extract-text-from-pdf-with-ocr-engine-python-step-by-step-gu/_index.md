@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-12
 description: Wyodrębnij tekst z PDF przy użyciu silnika OCR w Pythonie – dowiedz się,

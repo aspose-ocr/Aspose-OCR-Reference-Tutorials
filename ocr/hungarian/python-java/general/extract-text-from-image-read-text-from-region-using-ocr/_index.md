@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Szöveg kinyerése képről Python OCR-rel. Tanulja meg, hogyan töltsön be

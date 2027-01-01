@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: How to run OCR step‑by‑step and improve OCR accuracy with plain text

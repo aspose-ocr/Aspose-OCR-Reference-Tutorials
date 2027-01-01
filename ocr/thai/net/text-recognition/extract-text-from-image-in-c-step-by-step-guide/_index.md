@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-06
 description: สกัดข้อความจากภาพด้วย Aspose OCR ใน C# เรียนรู้วิธีแปลง JPG เป็นข้อความ

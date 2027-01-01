@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-02
 description: Daftar model pembelajaran mesin di Python – pelajari cara memeriksa model

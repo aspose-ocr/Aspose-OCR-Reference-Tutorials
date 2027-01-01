@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Add spell checker to your AI pipeline and learn how to set post processor,

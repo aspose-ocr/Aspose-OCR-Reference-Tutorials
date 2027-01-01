@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Python'da OCR'yi kullanarak görüntüden metin tanıma, metni çıkarma, görüntüyü

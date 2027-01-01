@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Bild für OCR vorverarbeiten, um die OCR‑Genauigkeit mit Vorverarbeitung

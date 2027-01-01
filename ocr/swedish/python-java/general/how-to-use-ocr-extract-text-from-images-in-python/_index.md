@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Hur man använder OCR för att extrahera text från bilder – en snabb guide

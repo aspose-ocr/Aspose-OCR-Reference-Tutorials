@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Pythonで画像を前処理し、OCRの精度を向上させましょう。画像ファイルからテキストを抽出する方法、PNGからテキストを認識する方法、そして結果を高めるコツを学びます。

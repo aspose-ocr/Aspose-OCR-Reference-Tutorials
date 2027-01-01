@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Aspose OCR के साथ छवि से टेक्स्ट को पहचानना और JPEG से टेक्स्ट निकालना

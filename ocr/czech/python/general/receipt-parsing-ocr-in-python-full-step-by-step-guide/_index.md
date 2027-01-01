@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Zpracování účtenek OCR v Pythonu snadno – naučte se, jak extrahovat data

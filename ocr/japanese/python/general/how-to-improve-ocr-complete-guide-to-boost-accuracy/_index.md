@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-15
 description: OCR結果をすぐに改善する方法。テキスト画像の抽出、OCRエラーの修正、シンプルなPythonポストプロセッサでOCR精度を向上させる方法を学びましょう。

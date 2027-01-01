@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-09
 description: C# OCR 教學，展示如何從圖像辨識文字以及使用 Aspose.OCR 篩選器對圖像進行 OCR 前處理 – 步驟說明指南。

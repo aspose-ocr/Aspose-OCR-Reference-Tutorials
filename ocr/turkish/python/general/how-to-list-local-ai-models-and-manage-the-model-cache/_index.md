@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-03
 description: Yerel AI modellerini listelemeyi, model depolama yolunu almayı ve AI

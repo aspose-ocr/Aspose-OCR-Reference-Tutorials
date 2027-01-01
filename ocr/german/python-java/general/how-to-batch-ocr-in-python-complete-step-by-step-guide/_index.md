@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Wie man OCR stapelweise mit Python verwendet. Lernen Sie, mehrere Bilder

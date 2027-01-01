@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Extrahera text från PNG med Python och Aspose OCR. Lär dig hur du laddar

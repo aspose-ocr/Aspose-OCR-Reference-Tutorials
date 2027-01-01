@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Tutorial de OCR por lotes en Python que muestra cómo ejecutar OCR multihilo

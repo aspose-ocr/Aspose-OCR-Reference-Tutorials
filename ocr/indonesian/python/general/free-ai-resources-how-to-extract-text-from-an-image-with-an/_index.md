@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Sumber daya AI gratis membimbing Anda mengekstrak teks dari gambar menggunakan

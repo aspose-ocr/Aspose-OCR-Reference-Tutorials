@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: เพิ่มตัวตรวจสอบการสะกดใน pipeline AI ของคุณและเรียนรู้วิธีตั้งค่าตัวประมวลผลหลัง,

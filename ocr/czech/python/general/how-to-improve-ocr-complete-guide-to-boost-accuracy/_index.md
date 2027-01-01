@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-15
 description: Jak rychle zlepšit výsledky OCR. Naučte se extrahovat text z obrázku,

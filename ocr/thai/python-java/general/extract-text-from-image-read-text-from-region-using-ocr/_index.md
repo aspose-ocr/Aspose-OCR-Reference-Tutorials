@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: ดึงข้อความจากรูปภาพด้วย Python OCR. เรียนรู้วิธีโหลดรูปภาพสำหรับ OCR,

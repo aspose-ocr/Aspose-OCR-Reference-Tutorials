@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Convertir une image en tableau avec Python en utilisant l’OCR et l’IA.

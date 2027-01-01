@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-12
 description: Tekst extraheren uit PDF met OCR-engine Python – leer hoe je PDF leest

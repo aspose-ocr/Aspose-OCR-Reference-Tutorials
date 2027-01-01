@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: OCRテキストの抽出方法と、AIによる後処理でOCR精度を向上させる方法を学びましょう。ステップバイステップの例で、Pythonを使ってOCRテキストを簡単にクリーンアップできます。

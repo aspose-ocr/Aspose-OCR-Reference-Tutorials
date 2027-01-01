@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Nhận dạng văn bản từ file jpg trong Java với Aspose OCR – học cách tải

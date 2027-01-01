@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Como fazer OCR de PDF e criar arquivos PDF pesquisáveis a partir de imagens

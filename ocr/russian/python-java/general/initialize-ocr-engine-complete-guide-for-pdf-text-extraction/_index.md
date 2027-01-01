@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Инициализировать OCR‑движок в Python для извлечения текста из многостраничных

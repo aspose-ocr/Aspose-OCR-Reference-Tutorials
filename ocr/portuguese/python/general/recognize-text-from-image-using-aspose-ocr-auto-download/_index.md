@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Reconheça texto de imagem com Aspose OCR e aprenda como baixar automaticamente

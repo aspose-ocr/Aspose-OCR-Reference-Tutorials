@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-09
 description: c# OCR ट्यूटोरियल जो दिखाता है कि कैसे इमेज से टेक्स्ट को पहचानें और

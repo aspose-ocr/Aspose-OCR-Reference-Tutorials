@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: استخراج النص من ملفات TIFF باستخدام Aspose OCR Java في إعداد معالجة OCR

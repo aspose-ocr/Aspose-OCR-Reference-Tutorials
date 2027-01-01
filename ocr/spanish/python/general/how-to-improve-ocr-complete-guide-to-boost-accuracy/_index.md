@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-15
 description: Cómo mejorar los resultados de OCR rápidamente. Aprende a extraer texto

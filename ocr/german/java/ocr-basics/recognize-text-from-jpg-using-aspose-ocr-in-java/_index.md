@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Texterkennung aus JPG in Java mit Aspose OCR – lernen Sie, wie Sie ein

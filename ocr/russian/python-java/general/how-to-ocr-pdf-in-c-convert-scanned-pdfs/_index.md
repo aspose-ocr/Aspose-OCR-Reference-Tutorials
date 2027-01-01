@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Как выполнять OCR PDF в C# – научитесь конвертировать отсканированные

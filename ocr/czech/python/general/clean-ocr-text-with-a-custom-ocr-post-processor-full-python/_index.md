@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Naučte se, jak vyčistit OCR text pomocí OCR postprocessoru v Pythonu.

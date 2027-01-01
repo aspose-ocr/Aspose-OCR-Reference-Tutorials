@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-12
 description: Como fazer OCR em lote de imagens rapidamente e extrair texto de arquivos

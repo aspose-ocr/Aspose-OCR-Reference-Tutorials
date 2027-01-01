@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Bonverwerking OCR in Python eenvoudig gemaakt – leer hoe je bongegevens

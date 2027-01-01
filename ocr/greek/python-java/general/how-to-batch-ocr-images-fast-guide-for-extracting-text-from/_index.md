@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-12
 description: Πώς να εκτελέσετε μαζική OCR εικόνων γρήγορα και να εξάγετε κείμενο από

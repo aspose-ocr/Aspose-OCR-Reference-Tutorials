@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Πώς να κάνετε OCR PDF σε C# – μάθετε να μετατρέπετε σαρωμένα PDF, να

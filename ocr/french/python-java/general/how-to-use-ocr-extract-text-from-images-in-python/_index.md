@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Comment utiliser l’OCR pour extraire du texte à partir d’images – un

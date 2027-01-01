@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: 'Python 배치 OCR 튜토리얼: Tesseract와 pathlib을 사용해 PNG 이미지 폴더에서 멀티스레드 OCR을

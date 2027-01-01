@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: OCR इंजन में भाषा कैसे सेट करें और छवियों से हस्तलेखित पाठ निकालें –

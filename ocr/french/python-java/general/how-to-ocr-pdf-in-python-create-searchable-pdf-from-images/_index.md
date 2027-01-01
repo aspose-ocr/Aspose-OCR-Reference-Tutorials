@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Comment faire de l’OCR sur un PDF et créer des fichiers PDF recherchables

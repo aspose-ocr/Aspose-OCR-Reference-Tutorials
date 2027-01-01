@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: Comment supprimer des fichiers en Python et vider rapidement le cache

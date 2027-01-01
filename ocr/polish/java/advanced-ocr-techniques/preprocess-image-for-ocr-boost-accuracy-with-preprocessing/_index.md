@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Wstępnie przetwórz obraz pod OCR, aby dramatycznie zwiększyć dokładność

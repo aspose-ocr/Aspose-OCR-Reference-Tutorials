@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Analyse OCR de reçus en Python simplifiée – apprenez à extraire les données

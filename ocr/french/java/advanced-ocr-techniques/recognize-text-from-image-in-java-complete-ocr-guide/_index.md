@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Reconnaître le texte à partir d’une image en utilisant le moteur OCR

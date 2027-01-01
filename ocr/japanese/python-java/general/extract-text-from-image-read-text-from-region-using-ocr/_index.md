@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Python OCR を使用して画像からテキストを抽出します。OCR 用に画像を読み込む方法、領域からテキストを読み取る方法、数行のコードで請求書からテキストを抽出する方法を学びましょう。

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-03
 description: Learn how to list local AI models, retrieve the model storage path, and

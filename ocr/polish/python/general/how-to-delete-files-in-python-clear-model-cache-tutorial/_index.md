@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: jak usuwać pliki w Pythonie i szybko wyczyścić pamięć podręczną modelu.

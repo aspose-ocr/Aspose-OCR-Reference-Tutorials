@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Aspose OCR AI を使用してスペルチェックプロセッサを作成します。モデルの設定、ポストプロセッサの実行、数分で修正されたテキストの取得方法を学びましょう。

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-12
 description: Как быстро выполнять пакетное OCR изображений и извлекать текст из JPEG‑файлов

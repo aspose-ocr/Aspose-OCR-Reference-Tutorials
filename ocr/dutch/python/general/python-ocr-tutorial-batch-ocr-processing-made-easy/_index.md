@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-03
 description: Python OCR-tutorial die laat zien hoe je PNG‑afbeeldingsbestanden laadt,

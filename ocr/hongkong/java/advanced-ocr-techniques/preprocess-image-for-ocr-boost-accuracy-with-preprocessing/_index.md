@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: 使用 Aspose OCR Java 進行圖像預處理，以大幅提升 OCR 準確度。請遵循完整的逐步指南。

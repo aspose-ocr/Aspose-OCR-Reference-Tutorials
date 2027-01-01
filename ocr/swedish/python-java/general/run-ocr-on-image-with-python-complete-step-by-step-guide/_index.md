@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Kör OCR på en bild med Python och se förtroendesiffror. Lär dig hur du

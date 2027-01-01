@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Buat PDF yang dapat dicari dari gambar menggunakan Python OCR. Pelajari

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-02
 description: listar modelos de aprendizado de máquina em Python – aprenda como verificar

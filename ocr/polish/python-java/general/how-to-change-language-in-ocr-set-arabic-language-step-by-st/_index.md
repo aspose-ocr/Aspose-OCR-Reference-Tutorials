@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Jak szybko zmienić język w silnikach OCR. Dowiedz się, jak ustawić język

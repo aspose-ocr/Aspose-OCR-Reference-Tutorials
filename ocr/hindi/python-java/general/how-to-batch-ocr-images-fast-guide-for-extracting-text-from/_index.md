@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-12
 description: Python में तेज़ी से बैच OCR इमेजेज कैसे करें और JPEG फ़ाइलों से टेक्स्ट

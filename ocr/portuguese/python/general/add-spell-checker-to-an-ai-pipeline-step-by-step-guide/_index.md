@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Adicione verificador ortográfico ao seu pipeline de IA e aprenda como

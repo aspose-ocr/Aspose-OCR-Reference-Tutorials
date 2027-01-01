@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Cách nhận dạng hình ảnh nhanh chóng bằng Python. Tìm hiểu quy trình nhận

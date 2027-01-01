@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Crie PDF pesquisável com Python. Aprenda a fazer OCR em um PNG escaneado,

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Come correggere rapidamente l'inclinazione di un'immagine. Impara a pre‑processare

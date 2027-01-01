@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Python’da görüntü üzerinde hızlı bir şekilde OCR gerçekleştirin. OCR

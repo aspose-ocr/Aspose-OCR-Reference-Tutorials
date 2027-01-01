@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-12
 description: Comment effectuer rapidement une OCR par lots d'images et extraire le

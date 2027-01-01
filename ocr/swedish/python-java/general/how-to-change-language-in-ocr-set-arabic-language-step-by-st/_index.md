@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Hur man snabbt byter språk i OCR-motorer. Lär dig att ställa in arabiska

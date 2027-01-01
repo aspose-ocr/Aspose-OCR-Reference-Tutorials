@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: 使用簡易 OCR 引擎在 Python 中從圖像提取文字。了解如何將掃描圖像轉換為文字、從圖片辨識文字，以及高效地使用 Python 列出圖像檔案。

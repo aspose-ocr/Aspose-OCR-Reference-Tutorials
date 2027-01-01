@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: قم بتشغيل تقنية التعرف الضوئي على الأحرف (OCR) على الصورة لاستخراج النص

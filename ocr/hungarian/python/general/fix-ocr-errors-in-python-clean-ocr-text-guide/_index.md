@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Javítsd gyorsan az OCR hibákat Pythonban. Tanuld meg, hogyan tisztítsd

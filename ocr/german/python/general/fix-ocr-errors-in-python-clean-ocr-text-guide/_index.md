@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Behebe OCR-Fehler in Python schnell. Erfahre, wie man OCR bereinigt,

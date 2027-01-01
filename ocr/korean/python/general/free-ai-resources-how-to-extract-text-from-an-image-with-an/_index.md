@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: 무료 AI 리소스가 OCR 엔진 파이썬 코드를 사용해 이미지에서 텍스트를 추출하는 과정을 안내합니다. 이미지 OCR 로드,

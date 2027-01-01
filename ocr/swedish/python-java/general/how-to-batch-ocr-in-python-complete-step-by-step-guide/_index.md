@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Hur man batch-OCR:ar med Python. Lär dig att OCR:a flera bilder, extrahera

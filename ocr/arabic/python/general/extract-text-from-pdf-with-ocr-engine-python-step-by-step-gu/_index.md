@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-12
 description: استخراج النص من ملف PDF باستخدام محرك OCR في بايثون – تعلم كيفية قراءة

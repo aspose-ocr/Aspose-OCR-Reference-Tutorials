@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-06
 description: C# में Aspose OCR का उपयोग करके छवि से टेक्स्ट निकालें। जानें कि JPG

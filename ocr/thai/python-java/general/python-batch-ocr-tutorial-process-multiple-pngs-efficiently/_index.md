@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: บทเรียน OCR แบบแบตช์ด้วย Python แสดงวิธีรัน OCR แบบหลายเธรดบนโฟลเดอร์ของภาพ

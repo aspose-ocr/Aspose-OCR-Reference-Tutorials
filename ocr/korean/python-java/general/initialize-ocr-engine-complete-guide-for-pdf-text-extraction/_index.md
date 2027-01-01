@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Python에서 OCR 엔진을 초기화하여 사용자 정의 사전, 언어 설정 및 영역 타깃팅을 사용해 다중 페이지 PDF에서 텍스트를

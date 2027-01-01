@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-12
 description: Cara melakukan OCR gambar secara batch dengan cepat dan mengekstrak teks

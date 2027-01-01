@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-03
 description: Aspose OCR 라이선스를 로드하기 위해 Java에서 바이너리 파일을 읽습니다. 이 단계별 가이드에서 FileInputStream

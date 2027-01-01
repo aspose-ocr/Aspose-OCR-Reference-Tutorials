@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Aspose OCR Java का उपयोग करके इमेज को प्रीप्रोसेस करें और प्रीप्रोसेसिंग

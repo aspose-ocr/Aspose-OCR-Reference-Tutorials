@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Haal de coördinaten van de begrenzingskader uit afbeeldingen met Python.

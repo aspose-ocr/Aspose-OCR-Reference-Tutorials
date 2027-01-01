@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Rozpoznávejte text z obrázku pomocí Java OCR enginu. Naučte se, jak extrahovat

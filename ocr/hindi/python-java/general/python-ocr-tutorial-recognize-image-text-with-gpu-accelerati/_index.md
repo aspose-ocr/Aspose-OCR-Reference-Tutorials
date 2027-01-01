@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Python OCR ट्यूटोरियल जो दिखाता है कि कैसे इमेज टेक्स्ट को पहचानें, हाई‑रिज़ॉल्यूशन

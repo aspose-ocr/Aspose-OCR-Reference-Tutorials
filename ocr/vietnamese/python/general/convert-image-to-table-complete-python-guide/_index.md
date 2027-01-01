@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Chuyển đổi hình ảnh thành bảng bằng Python sử dụng OCR và AI. Tìm hiểu

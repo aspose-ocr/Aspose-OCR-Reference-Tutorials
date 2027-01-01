@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Python का उपयोग करके बैच OCR कैसे करें। कई छवियों को OCR करना सीखें,

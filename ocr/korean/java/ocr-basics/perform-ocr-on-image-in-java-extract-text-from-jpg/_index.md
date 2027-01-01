@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: 몇 줄의 코드만으로 Java에서 이미지에 OCR을 수행합니다. OCR을 위한 이미지 로드 방법, 이미지에서 텍스트를 추출하는

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: Tìm hiểu cách liệt kê các mô hình đã được lưu trong bộ nhớ đệm và nhanh

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: How to deskew image quickly. Learn to preprocess image for OCR, correct

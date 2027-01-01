@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Cara melakukan OCR PDF menggunakan Python dalam hitungan menit – pelajari

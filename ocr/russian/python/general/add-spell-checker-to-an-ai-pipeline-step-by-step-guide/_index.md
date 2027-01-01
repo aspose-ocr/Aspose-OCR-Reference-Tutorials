@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Добавьте проверку орфографии в ваш AI‑конвейер и узнайте, как настроить

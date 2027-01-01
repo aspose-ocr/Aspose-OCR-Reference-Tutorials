@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-03
 description: Aprenda a listar modelos de IA locais, recuperar o caminho de armazenamento

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Python'da toplu OCR işleme artık çok kolay. Görüntü toplularından metin

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Python’da OCR için görüntü yüklemek amacıyla threading nasıl kullanılır.

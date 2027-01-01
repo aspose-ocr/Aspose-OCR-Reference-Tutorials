@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Python और Aspose OCR का उपयोग करके PNG से टेक्स्ट निकालें। OCR के लिए

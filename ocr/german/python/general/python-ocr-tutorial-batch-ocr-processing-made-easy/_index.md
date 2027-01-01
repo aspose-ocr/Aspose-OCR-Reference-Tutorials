@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-03
 description: Python-OCR‑Tutorial, das zeigt, wie man PNG‑Bilddateien lädt, Text aus

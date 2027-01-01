@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Cómo usar hilos para cargar imágenes para OCR en Python. Aprende el procesamiento

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Học cách nhận dạng hình ảnh văn bản bằng OCR Python, trích xuất các tệp

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Naučte se, jak používat OCR v Javě s Aspose. Tento krok‑za‑krokem průvodce

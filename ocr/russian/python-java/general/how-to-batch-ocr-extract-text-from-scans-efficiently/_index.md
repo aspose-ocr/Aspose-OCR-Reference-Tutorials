@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Как пакетно выполнять OCR ваших документов и извлекать текст из сканов

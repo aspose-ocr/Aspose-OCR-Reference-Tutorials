@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: เรียนรู้วิธีจดจำภาพข้อความด้วย Python OCR, แยกไฟล์ PNG ที่มีข้อความ,

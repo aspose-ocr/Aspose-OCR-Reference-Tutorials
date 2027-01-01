@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-03
 description: Чтение бинарного файла в Java для загрузки лицензии Aspose OCR. Узнайте,

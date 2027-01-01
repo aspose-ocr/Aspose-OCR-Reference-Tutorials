@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Hur man snabbt känner igen bilder med Python. Lär dig en bildigenkänningspipeline,

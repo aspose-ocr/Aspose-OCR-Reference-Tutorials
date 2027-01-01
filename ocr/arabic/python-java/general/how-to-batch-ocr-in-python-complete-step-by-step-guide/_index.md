@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: كيفية تنفيذ OCR على دفعات باستخدام بايثون. تعلم إجراء OCR لعدة صور، استخراج

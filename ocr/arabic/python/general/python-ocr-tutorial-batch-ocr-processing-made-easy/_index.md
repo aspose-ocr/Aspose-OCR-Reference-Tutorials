@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-03
 description: دورة بايثون لتقنية OCR تُظهر كيفية تحميل ملفات PNG، والتعرف على النص

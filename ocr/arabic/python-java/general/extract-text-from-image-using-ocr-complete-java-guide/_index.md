@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: استخراج النص من الصورة باستخدام OCR في جافا مع Aspose OCR. تعلم كيفية

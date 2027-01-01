@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Δημιουργήστε αναζητήσιμο PDF με Python. Μάθετε πώς να κάνετε OCR σε σκαναρισμένο

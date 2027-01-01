@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Πώς να κάνετε ομαδική OCR με τη χρήση της Python. Μάθετε πώς να κάνετε

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Khởi tạo công cụ OCR trong Python để trích xuất văn bản từ các tệp PDF

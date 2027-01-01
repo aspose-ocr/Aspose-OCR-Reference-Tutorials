@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-02
 description: Trích xuất bảng từ tài liệu bằng Python. Tìm hiểu cách đọc bảng từ PDF

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Pelajari cara mengenali gambar teks menggunakan Python OCR, mengekstrak

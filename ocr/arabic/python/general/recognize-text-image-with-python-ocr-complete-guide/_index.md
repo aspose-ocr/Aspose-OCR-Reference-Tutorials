@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: تعرّف على كيفية التعرف على صور النص باستخدام OCR في بايثون، استخراج ملفات

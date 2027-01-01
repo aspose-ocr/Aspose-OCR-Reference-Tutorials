@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Pré-processar imagem para OCR e reconhecer texto de documento escaneado

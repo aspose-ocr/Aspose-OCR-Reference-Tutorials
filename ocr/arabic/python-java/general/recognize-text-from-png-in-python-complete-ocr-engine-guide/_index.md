@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: 'التعرف على النص من ملف PNG باستخدام بايثون: دليل خطوة بخطوة لإنشاء محرك

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: 'recognize text from png with Python: step‑by‑step guide to create OCR

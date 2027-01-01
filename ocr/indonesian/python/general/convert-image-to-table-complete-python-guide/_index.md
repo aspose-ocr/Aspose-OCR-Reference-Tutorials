@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Ubah gambar menjadi tabel dengan Python menggunakan OCR dan AI. Pelajari

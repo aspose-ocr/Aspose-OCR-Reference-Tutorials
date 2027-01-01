@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: JavaでAspose OCRを使用してJPGからテキストを認識する – OCR用に画像を読み込む方法、画像からテキストを抽出する方法、そして画像をすばやくテキストに変換する方法を学びましょう。

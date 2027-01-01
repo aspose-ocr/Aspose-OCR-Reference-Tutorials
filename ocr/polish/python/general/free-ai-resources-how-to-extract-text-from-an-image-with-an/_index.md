@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Darmowe zasoby AI prowadzą Cię przez wyodrębnianie tekstu z obrazu przy

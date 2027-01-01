@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-12
 description: Python에서 JPEG 파일의 텍스트를 빠르게 추출하고 이미지를 일괄 OCR하는 방법. 완전한 실행 가능한 예제와 함께 단계별

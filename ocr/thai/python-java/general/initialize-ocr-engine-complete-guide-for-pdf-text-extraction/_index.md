@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: เริ่มต้นเครื่องมือ OCR ใน Python เพื่อดึงข้อความจากไฟล์ PDF หลายหน้าโดยใช้พจนานุกรมกำหนดเอง

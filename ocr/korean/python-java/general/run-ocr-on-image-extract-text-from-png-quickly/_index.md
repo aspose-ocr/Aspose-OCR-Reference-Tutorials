@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: 이미지에 OCR을 실행하여 PNG에서 텍스트를 추출하고 검색 가능한 PDF를 생성합니다. 몇 분 안에 텍스트 이미지를 인식하고

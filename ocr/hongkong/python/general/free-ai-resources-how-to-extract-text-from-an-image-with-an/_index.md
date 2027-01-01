@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: 免費 AI 資源指引你使用 OCR 引擎的 Python 程式碼從圖像中提取文字。學習載入圖像 OCR、後處理及清理 OCR。

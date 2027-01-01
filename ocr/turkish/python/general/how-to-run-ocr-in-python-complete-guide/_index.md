@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: OCR'yi adım adım nasıl çalıştırılır ve düz metin OCR teknikleriyle OCR

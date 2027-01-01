@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Laden Sie die OCR‑Lizenz sofort und erfahren Sie, wie Sie die aktualisierte

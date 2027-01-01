@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Vytvořte prohledávatelný PDF pomocí Pythonu. Naučte se, jak provést OCR

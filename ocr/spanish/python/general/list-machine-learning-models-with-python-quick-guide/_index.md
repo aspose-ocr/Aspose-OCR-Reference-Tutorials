@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-02
 description: lista modelos de aprendizaje automático en Python – aprende cómo verificar

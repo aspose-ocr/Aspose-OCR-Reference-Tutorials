@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Sửa lỗi OCR trong Python nhanh chóng. Tìm hiểu cách làm sạch OCR, cách

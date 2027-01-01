@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Extract text from image using OCR in Java with Aspose OCR. Learn how

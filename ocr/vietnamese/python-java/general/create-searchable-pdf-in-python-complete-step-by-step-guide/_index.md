@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Tạo PDF có thể tìm kiếm từ hình ảnh bằng Python OCR. Học cách chuyển

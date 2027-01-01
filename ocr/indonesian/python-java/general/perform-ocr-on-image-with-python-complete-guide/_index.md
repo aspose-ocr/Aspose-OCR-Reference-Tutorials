@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Lakukan OCR pada gambar di Python dengan cepat. Pelajari cara memuat

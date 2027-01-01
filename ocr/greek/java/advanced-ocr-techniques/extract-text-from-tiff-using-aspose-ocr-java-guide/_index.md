@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Εξαγωγή κειμένου από tiff χρησιμοποιώντας το Aspose OCR Java σε παράλληλη

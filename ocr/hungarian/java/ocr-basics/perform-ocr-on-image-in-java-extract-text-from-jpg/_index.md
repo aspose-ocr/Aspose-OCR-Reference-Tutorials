@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Végezzen OCR-t képen Java-val néhány sor kóddal. Tanulja meg, hogyan

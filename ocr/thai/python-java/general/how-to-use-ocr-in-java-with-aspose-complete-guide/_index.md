@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: เรียนรู้วิธีใช้ OCR ใน Java กับ Aspose คู่มือแบบขั้นตอนนี้ครอบคลุมการปรับแนวภาพอัตโนมัติ

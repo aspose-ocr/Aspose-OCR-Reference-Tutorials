@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-09
 description: c# OCR tutoriál, který ukazuje, jak rozpoznat text z obrázku a předzpracovat

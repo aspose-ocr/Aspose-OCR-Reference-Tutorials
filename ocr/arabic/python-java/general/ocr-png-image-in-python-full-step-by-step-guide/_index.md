@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: التعرف الضوئي على الأحرف (OCR) لصورة PNG باستخدام بايثون – تعلم كيفية

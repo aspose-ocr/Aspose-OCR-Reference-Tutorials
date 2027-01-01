@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Elaborazione OCR batch in Python resa semplice. Scopri come estrarre

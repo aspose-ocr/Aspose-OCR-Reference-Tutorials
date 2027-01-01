@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Cách thiết lập ngôn ngữ trong công cụ OCR và trích xuất văn bản viết

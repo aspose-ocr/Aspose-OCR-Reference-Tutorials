@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-03
 description: บทเรียน OCR ด้วย Python ที่แสดงวิธีโหลดไฟล์ภาพ PNG, แยกข้อความจากภาพ

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Python के साथ छवि पर OCR तेज़ी से चलाएँ। PNG से टेक्स्ट पहचानना, OCR

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Aspose OCR Java를 사용한 전처리로 OCR 정확도를 크게 향상시키기 위해 이미지를 전처리하십시오. 전체 단계별 가이드를

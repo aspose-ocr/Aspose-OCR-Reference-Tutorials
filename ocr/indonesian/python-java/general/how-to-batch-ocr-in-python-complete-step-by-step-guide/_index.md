@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Cara melakukan OCR batch menggunakan Python. Pelajari cara OCR banyak

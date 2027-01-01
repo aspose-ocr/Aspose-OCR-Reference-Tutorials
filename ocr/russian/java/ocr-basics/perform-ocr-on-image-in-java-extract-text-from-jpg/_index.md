@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Выполните OCR изображения в Java с помощью нескольких строк кода. Узнайте,

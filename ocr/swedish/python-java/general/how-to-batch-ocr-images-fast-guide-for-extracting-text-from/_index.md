@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-12
 description: Hur man batchar OCR‑bilder snabbt och extraherar text från JPEG‑filer

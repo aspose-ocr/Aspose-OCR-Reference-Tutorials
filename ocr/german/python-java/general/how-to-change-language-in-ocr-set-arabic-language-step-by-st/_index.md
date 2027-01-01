@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Wie man die Sprache in OCR‑Engines schnell ändert. Lernen Sie, die arabische

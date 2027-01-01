@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: herken tekst uit een afbeelding met Python OCR‑engine. Leer hoe je de

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: معالجة الصورة مسبقًا للتعرف الضوئي على الأحرف (OCR) واستخراج النص من

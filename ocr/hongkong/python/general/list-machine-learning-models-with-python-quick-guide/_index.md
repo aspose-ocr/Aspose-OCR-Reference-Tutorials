@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-02
 description: 在 Python 中列出機器學習模型 – 了解如何檢查可用模型、本地查看 AI 模型，以及使用 ai_engine_module 以 Python

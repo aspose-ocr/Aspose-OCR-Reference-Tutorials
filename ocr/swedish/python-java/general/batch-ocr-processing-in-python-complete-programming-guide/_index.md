@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Batch‑OCR‑behandling i Python gjort enkelt. Lär dig hur du extraherar

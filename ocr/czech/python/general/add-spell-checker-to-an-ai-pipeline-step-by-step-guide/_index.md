@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Přidejte kontrolu pravopisu do svého AI pipeline a naučte se, jak nastavit

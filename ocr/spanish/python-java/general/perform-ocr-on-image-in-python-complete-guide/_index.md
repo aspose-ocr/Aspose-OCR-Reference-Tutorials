@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Realiza OCR en una imagen usando Python en solo unas pocas líneas. Aprende

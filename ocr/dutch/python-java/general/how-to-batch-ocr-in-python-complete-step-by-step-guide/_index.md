@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Hoe batch‑OCR uit te voeren met Python. Leer meerdere afbeeldingen OCR’en,

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: OCR de imagen PNG con Python – aprende cómo extraer texto de una imagen,

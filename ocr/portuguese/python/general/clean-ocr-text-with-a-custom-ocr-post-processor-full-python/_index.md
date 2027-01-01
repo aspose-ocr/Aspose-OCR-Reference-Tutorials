@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Aprenda a limpar texto OCR usando um pós‑processador OCR em Python. Código

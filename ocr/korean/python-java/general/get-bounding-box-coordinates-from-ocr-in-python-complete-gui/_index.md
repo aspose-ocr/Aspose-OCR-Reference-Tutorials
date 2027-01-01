@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Python을 사용하여 이미지에서 경계 상자 좌표를 가져옵니다. Aspose OCR과 JSON 파싱을 활용해 몇 분 안에 이미지에서

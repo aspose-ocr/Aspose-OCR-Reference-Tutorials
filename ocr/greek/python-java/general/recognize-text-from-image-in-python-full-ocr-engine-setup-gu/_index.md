@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Αναγνώριση κειμένου από εικόνα χρησιμοποιώντας τη μηχανή OCR της Python.

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Spusťte OCR na obrázku, abyste extrahovali text z PNG a vytvořili prohledávatelný

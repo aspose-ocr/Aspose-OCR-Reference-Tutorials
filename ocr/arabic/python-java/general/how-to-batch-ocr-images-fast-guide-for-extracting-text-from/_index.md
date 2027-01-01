@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-12
 description: كيفية تنفيذ التعرف الضوئي على الأحرف (OCR) للصور دفعةً واحدة بسرعة واستخراج

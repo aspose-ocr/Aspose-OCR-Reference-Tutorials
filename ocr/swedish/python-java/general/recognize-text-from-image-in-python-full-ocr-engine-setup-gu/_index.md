@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: igenkänna text från en bild med Python OCR-motor. Lär dig hur du konfigurerar

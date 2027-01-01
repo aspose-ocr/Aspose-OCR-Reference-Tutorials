@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Extrahiere Text aus Bild‑PDFs mit Python OCR. Lerne, wie du gescannte

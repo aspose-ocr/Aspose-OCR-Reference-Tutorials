@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: OCR PNG kép Python-nal – tanulja meg, hogyan lehet szöveget kinyerni

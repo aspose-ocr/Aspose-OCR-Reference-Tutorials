@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: C#'ta PDF'yi OCR nasıl yapılır – taranmış PDF'yi dönüştürmeyi, aranabilir

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-15
 description: 即時校正 AI 產生的文字，使用 Python 進行拼寫檢查。學習一個可重複使用的後處理器，清理 LLM 輸出。

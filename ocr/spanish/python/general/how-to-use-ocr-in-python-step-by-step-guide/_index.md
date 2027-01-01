@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Cómo usar OCR en Python para reconocer texto de una imagen, extraer texto,

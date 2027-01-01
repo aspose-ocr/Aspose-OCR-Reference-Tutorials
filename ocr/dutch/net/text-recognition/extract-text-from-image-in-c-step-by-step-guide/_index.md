@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-06
 description: Tekst extraheren uit afbeelding met Aspose OCR in C#. Leer hoe je JPG

@@ -216,5 +216,5 @@ Poniżej znajduje się samodzielny skrypt, który łączy wszystkie kroki. Uruch
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Utwórz własny post‑procesor OCR w Pythonie z Aspose AI](/ocr/pl/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/)
-- [Wyczyść tekst OCR przy użyciu własnego post‑procesora OCR – Pełny przewodnik w Pythonie](/ocr/pl/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/)
+- Wyczyść tekst OCR przy użyciu własnego post‑procesora OCR – Pełny przewodnik w Pythonie
 - [Jak poprawić dokładność OCR przy użyciu post‑procesora Aspose AI](/ocr/pl/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/)

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: C# में PDF को OCR कैसे करें – स्कैन किए गए PDF को बदलना सीखें, खोज योग्य

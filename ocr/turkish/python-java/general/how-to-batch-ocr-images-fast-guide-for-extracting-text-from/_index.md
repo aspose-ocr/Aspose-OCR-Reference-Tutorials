@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-12
 description: Python’da görüntüleri hızlı bir şekilde toplu OCR yapma ve JPEG dosyalarından

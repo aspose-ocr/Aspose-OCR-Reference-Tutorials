@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Rychle opravte chyby OCR v Pythonu. Naučte se, jak čistit OCR, jak čistit

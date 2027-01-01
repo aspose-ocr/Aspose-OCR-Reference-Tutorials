@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-15
 description: Sửa ngay văn bản do AI tạo ra bằng cách áp dụng kiểm tra chính tả trong

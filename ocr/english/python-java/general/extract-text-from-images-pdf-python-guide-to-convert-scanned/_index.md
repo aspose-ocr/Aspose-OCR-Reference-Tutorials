@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Extract text from images pdf using Python OCR. Learn how to convert scanned

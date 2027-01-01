@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-12
 description: Jak rychle provádět dávkové OCR obrázků a extrahovat text z JPEG souborů

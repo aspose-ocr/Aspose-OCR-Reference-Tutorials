@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-03
 description: स्थानीय AI मॉडल्स को सूचीबद्ध करना, मॉडल स्टोरेज पथ प्राप्त करना, और

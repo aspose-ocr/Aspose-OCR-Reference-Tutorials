@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: 只需幾行 Python 程式碼，即可對圖像執行 OCR。了解如何載入 OCR 圖片、從 PNG 識別文字，以及高效使用 OCR 引擎。

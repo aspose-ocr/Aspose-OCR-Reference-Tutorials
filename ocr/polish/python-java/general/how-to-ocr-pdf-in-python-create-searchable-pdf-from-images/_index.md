@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Jak wykonać OCR PDF i tworzyć przeszukiwalne pliki PDF z obrazów przy

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Распознавайте текст на изображении с помощью OCR‑движка на Python. Узнайте,

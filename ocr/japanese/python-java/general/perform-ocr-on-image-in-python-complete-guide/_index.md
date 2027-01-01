@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Python で数行のコードだけで画像の OCR を実行します。OCR 用に画像を読み込む方法、PNG からテキストを認識する方法、そして

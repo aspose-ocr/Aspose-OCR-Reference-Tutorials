@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-03
 description: PNG görüntü dosyalarını nasıl yükleyeceğinizi, görüntüden metin tanımayı

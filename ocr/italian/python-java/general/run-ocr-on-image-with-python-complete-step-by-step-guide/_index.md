@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Esegui OCR su un'immagine usando Python e visualizza i punteggi di confidenza.

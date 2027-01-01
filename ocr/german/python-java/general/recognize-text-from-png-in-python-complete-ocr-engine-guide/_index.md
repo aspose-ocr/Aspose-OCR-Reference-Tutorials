@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: 'Texterkennung aus PNG mit Python: Schritt‑für‑Schritt-Anleitung zur

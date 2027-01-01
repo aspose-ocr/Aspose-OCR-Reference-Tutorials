@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: 使用几行代码在 Java 中对图像进行 OCR。学习如何加载用于 OCR 的图像、从图像中提取文本，以及高效识别 JPG 中的文本。

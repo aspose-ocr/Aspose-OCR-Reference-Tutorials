@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-03
 description: Naučte se, jak vypsat místní AI modely, získat cestu k úložišti modelu

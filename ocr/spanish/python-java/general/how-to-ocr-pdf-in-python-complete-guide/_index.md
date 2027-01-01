@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Cómo hacer OCR a PDF usando Python en minutos – aprende a extraer texto

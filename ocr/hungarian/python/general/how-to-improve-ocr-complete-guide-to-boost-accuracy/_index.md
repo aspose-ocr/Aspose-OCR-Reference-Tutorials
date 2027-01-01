@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-15
 description: Hogyan javítsuk gyorsan az OCR eredményeket. Tanulja meg, hogyan vonja

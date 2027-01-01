@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Wie man PDFs OCRt und durchsuchbare PDF-Dateien aus Bildern mit Python

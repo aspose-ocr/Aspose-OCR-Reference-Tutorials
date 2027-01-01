@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Extrae texto de una imagen usando OCR en Python. Aprende cómo cargar

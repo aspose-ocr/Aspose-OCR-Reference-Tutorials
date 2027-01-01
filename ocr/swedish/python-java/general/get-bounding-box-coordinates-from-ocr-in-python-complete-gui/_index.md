@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Hämta koordinater för omgivningsrutor från bilder med Python. Lär dig

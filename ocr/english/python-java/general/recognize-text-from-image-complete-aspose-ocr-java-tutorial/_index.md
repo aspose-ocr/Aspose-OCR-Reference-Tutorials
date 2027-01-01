@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Learn how to recognize text from image and extract text from jpeg with

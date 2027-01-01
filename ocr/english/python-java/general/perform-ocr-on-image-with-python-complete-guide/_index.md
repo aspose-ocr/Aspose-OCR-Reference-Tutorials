@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Perform OCR on image in Python quickly. Learn how to load image for OCR,

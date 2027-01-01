@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Hur man kör OCR steg för steg och förbättrar OCR‑noggrannheten med enkla

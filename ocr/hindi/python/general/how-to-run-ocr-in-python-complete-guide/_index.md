@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: OCR को चरण‑दर‑चरण कैसे चलाएँ और साधारण टेक्स्ट OCR तकनीकों से OCR की

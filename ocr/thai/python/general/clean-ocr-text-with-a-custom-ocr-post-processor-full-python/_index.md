@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: เรียนรู้วิธีทำความสะอาดข้อความ OCR ด้วยตัวประมวลผลหลัง OCR ใน Python

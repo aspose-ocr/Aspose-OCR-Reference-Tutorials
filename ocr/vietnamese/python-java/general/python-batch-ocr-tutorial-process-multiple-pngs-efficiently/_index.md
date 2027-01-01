@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Hướng dẫn OCR hàng loạt bằng Python, trình bày cách chạy OCR đa luồng

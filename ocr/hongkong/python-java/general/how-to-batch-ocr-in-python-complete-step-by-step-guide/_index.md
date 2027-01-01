@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: 如何使用 Python 批次進行 OCR。學習對多張圖片進行 OCR、從 PNG 提取文字，並將圖片轉換為文字的完整 Python OCR

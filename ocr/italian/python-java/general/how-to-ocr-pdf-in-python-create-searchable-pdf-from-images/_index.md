@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Come fare OCR di PDF e creare file PDF ricercabili da immagini usando

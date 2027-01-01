@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Tutorial de OCR em Python que mostra como extrair texto de arquivos PNG,

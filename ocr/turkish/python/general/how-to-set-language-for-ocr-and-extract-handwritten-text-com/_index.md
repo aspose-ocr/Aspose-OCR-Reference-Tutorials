@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Bir OCR motorunda dili nasıl ayarlayacağınız ve görüntülerden el yazısı

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: OCR de análise de recibos em Python facilitado – aprenda como extrair

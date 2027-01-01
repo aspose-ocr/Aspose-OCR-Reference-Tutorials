@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-23
 description: C# में Aspose OCR का उपयोग करके छवि से टेक्स्ट निकालें और वास्तविक‑समय

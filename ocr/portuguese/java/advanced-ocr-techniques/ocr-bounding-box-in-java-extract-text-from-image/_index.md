@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: O tutorial de caixa delimitadora OCR em Java mostra como extrair texto

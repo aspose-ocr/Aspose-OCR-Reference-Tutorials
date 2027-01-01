@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Créez un PDF consultable avec Python. Apprenez à OCR un PNG numérisé,

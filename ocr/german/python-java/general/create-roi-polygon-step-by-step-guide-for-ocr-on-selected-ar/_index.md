@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Erstellen Sie ein ROI-Polygon, um OCR im ausgewählten Bereich auszuführen.

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Görüntüyü hızlıca eğriltmeyi düzeltme. OCR için görüntüyü ön işleme,

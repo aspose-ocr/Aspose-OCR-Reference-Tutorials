@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Kép előfeldolgozása OCR-hez és szöveg felismerése beolvasott dokumentumból

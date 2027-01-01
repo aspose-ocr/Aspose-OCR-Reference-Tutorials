@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Print JSON in Python snel mooi op en leer hoe je JSON naar een dict converteert

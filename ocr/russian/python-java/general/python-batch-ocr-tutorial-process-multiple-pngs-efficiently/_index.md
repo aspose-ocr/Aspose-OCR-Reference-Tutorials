@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Учебник по пакетному OCR на Python, показывающий, как выполнить многопоточный

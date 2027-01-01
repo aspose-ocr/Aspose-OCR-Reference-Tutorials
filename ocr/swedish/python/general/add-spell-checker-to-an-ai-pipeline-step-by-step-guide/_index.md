@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Lägg till en stavningskontroll i din AI-pipeline och lär dig hur du ställer

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: How to batch OCR using Python. Learn to OCR multiple images, extract

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: Aprende cómo extraer texto OCR y mejorar la precisión del OCR con post‑procesamiento

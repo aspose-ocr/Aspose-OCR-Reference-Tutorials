@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: Wie man Dateien in Python löscht und den Modell‑Cache schnell leert.

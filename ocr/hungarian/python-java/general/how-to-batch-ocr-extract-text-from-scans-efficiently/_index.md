@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Hogyan végezz kötegelt OCR-t a dokumentumaidon és nyerj ki szöveget a

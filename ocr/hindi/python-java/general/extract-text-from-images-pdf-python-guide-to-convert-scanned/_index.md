@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Python OCR का उपयोग करके इमेज़ PDF से टेक्स्ट निकालें। असिंक्रोनस बैच

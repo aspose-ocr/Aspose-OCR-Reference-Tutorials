@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: ใช้ Python ทำ OCR บนรูปภาพและดูคะแนนความเชื่อมั่น เรียนรู้วิธีกรองคำที่มีความเชื่อมั่นต่ำ

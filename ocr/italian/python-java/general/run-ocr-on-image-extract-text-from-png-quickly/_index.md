@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Esegui OCR sull'immagine per estrarre il testo da PNG e generare un PDF

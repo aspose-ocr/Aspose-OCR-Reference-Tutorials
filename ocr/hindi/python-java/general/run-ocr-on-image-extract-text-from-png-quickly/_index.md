@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: इमेज पर OCR चलाएँ ताकि PNG से टेक्स्ट निकाला जा सके और सर्चेबल PDF बनाया

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Extraer texto de tiff usando Aspose OCR Java en una configuración de

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Python を使用して OCR 用に画像を前処理し、スキャンした文書からテキストを認識します。フルコード付きのステップバイステップチュートリアル。

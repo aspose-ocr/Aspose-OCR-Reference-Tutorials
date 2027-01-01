@@ -246,6 +246,6 @@ Model directory: /home/user/.ai/models
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API सुविधाओं में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण कर सकें।
 
-- [list machine learning models with Python – Quick Guide](/ocr/hi/python/general/list-machine-learning-models-with-python-quick-guide/)
-- [Gépi tanulási modellek listázása Pythonban – Gyors útmutató](/ocr/hi/python/general/list-machine-learning-models-with-python-quick-guide/)
-- [Lista de modelos de aprendizaje automático con Python – Guía rápida](/ocr/hi/python/general/list-machine-learning-models-with-python-quick-guide/)
+- list machine learning models with Python – Quick Guide
+- Gépi tanulási modellek listázása Pythonban – Gyors útmutató
+- Lista de modelos de aprendizaje automático con Python – Guía rápida

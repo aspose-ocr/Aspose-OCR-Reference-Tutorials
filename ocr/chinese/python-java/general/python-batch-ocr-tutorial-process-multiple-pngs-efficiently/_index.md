@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Python 批量 OCR 教程，展示如何使用 Tesseract 和 pathlib 对 PNG 图像文件夹进行多线程 OCR。学习在

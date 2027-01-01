@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Hogyan ismerjünk fel képeket gyorsan Python segítségével. Tanulj meg

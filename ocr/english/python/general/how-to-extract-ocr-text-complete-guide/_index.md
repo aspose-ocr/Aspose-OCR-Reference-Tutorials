@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: Learn how to extract OCR text and improve OCR accuracy with AI post‑processing.

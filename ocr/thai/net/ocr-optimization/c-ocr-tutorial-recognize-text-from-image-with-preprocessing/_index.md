@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-09
 description: บทเรียน c# OCR ที่แสดงวิธีการจดจำข้อความจากภาพและเตรียมภาพล่วงหน้าสำหรับ

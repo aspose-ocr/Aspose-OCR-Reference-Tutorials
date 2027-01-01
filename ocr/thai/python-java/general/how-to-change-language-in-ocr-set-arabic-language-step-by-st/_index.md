@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: วิธีเปลี่ยนภาษาของเครื่อง OCR อย่างรวดเร็ว เรียนรู้การตั้งค่าภาษา OCR

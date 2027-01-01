@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Szybko ładnie wyświetl JSON w Pythonie i dowiedz się, jak przekonwertować

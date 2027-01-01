@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Java'da OCR sınırlama kutusu öğreticisi, görüntüden metin nasıl çıkarılacağını,

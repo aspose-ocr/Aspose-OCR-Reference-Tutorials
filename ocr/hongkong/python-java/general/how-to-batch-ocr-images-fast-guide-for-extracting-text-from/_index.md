@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-12
 description: 如何快速批量 OCR 圖像並從 JPEG 檔案中提取文字（Python）。學習逐步批次處理，提供完整可執行範例。

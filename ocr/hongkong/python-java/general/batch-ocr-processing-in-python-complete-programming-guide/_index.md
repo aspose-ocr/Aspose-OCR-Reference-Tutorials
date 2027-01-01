@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: 批次 OCR 處理在 Python 中變得輕鬆。學習如何從圖像批次提取文字，並以平行執行緒掌握批次圖像文字提取。

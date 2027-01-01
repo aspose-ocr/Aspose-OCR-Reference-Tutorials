@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Führen Sie OCR auf einem Bild in Java mit wenigen Codezeilen durch. Lernen

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Запустите OCR на изображении, чтобы извлечь текст из PNG и создать PDF

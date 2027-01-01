@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Prétraitez l'image pour l'OCR afin d'améliorer considérablement la précision

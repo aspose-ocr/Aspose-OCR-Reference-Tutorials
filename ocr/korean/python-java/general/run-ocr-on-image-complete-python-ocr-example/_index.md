@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Python으로 이미지를 빠르게 OCR하세요. PNG에서 텍스트를 인식하고, OCR을 위해 이미지를 로드하며, 단계별 가이드에서

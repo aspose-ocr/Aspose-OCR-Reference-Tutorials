@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Leer hoe je OCR-gebied van interesse gebruikt om een afbeelding te laden

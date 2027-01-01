@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: วิธีจดจำภาพอย่างรวดเร็วด้วย Python. เรียนรู้กระบวนการจดจำภาพ การประมวลผลแบบกลุ่ม

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: ทำ OCR บนภาพด้วย Python อย่างรวดเร็ว เรียนรู้วิธีโหลดภาพสำหรับ OCR ดึงข้อความจากแบบฟอร์มที่สแกน

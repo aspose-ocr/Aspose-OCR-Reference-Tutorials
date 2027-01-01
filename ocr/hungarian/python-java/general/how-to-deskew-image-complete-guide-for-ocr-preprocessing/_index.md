@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Hogyan javítsuk gyorsan a kép ferdeségét. Tanulja meg, hogyan előkészítsük

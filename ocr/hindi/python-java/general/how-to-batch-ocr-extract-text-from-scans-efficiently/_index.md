@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Python में अपने दस्तावेज़ों को बैच OCR करके स्कैन से टेक्स्ट निकालना

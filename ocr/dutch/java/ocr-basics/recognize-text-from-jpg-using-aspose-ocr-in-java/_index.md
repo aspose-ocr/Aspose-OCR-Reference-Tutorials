@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: herken tekst uit jpg in Java met Aspose OCR – leer hoe je een afbeelding

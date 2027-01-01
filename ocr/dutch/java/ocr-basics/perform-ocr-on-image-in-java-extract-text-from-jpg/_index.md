@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Voer OCR uit op een afbeelding in Java met een paar regels code. Leer

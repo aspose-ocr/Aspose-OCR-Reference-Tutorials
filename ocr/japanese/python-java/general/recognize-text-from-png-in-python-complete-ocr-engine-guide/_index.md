@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: PythonでPNGからテキストを認識する：OCRエンジンを作成するステップバイステップガイド、技術文書にOCRを実行し、技術文書画像からテキストを抽出する。

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Uruchom OCR na obrazie przy użyciu Pythona i zobacz wyniki pewności.

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-03
 description: Aspose OCR Java का उपयोग करके PDF को OCR करने का तरीका। जानिए कैसे PDF

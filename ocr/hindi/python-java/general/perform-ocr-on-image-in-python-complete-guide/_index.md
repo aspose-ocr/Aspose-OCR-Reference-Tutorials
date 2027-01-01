@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Python का उपयोग करके कुछ ही पंक्तियों में छवि पर OCR करें। जानें कि OCR

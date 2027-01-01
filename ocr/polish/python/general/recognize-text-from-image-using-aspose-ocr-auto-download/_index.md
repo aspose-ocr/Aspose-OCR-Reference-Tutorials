@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Rozpoznawaj tekst z obrazu przy użyciu Aspose OCR i dowiedz się, jak

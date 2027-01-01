@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Lấy tọa độ hộp bao quanh từ hình ảnh bằng Python. Học cách trích xuất

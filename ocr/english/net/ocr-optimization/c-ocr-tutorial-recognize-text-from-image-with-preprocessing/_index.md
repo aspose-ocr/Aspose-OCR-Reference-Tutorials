@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-09
 description: c# ocr tutorial that shows how to recognize text from image and preprocess

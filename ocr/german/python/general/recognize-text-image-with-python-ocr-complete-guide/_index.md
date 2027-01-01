@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Lernen Sie, wie Sie Textbilder mit Python OCR erkennen, Text‑PNG‑Dateien

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Obtenez les coordonnées des boîtes englobantes à partir d’images avec

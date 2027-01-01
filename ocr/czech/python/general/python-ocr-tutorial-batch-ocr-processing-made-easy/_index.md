@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-03
 description: Python OCR tutoriál, který ukazuje, jak načíst PNG soubory obrázků, rozpoznat

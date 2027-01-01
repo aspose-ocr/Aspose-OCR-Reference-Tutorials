@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: ปรับปรุงความแม่นยำของ OCR ด้วย Python โดยการทำการประมวลผลล่วงหน้าภาพสำหรับ

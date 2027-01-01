@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Inicializálja az OCR motorját Pythonban, hogy többoldalas PDF-ekből szöveget

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-03
 description: PNG画像ファイルの読み込み方法、画像からの文字認識、バッチOCR処理のための無料AIリソースを紹介するPython OCRチュートリアル

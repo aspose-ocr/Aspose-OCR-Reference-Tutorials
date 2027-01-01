@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-03
 description: Tutorial Python OCR che mostra come caricare file immagine PNG, riconoscere

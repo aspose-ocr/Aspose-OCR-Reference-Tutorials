@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-12
 description: Extrahujte text z PDF pomocí OCR enginu v Pythonu – naučte se, jak číst

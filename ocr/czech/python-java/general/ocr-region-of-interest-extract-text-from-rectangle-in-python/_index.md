@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Naučte se, jak použít oblast zájmu OCR k načtení obrázku pro OCR a extrahování

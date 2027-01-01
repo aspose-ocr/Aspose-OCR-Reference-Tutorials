@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: πώς να διαγράψετε αρχεία σε Python και να καθαρίσετε γρήγορα τη λανθάνουσα

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: Pelajari cara mengekstrak teks OCR dan meningkatkan akurasi OCR dengan

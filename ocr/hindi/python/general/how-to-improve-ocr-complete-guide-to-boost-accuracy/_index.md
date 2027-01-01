@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-15
 description: OCR परिणामों को जल्दी सुधारने का तरीका। टेक्स्ट इमेज निकालना, OCR त्रुटियों

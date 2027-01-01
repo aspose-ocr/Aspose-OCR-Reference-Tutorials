@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Wie man Bilder schnell mit Python erkennt. Lernen Sie eine Bilderkennungspipeline,

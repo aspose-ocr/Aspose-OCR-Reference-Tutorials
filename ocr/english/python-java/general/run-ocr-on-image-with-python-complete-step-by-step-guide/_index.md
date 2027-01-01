@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Run OCR on image using Python and see confidence scores. Learn how to

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Come eseguire OCR batch con Python. Impara a fare OCR su più immagini,

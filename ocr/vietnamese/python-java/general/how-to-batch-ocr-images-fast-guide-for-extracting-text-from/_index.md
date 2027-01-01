@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-12
 description: Cách thực hiện OCR hàng loạt hình ảnh nhanh chóng và trích xuất văn bản

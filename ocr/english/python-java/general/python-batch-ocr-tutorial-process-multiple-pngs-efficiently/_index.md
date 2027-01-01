@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: python batch ocr tutorial showing how to run multithreaded OCR on a folder

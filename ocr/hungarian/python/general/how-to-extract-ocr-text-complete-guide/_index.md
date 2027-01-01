@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: Tanulja meg, hogyan lehet kinyerni az OCR‑szöveget, és javítani az OCR

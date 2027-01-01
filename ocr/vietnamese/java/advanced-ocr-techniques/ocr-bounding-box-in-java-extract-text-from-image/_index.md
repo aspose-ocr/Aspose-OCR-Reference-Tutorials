@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Bài hướng dẫn bounding box OCR trong Java cho thấy cách trích xuất văn

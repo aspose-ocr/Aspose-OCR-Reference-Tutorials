@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Kör OCR på bilden för att extrahera text från PNG och skapa en sökbar

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: 如何使用 OCR 從圖像中提取文字 – 快速指南，教你從 PNG 檔案辨識文字及載入圖像以進行 OCR。

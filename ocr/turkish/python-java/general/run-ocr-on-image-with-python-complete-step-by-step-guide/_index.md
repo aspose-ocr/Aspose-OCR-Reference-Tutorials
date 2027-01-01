@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Python kullanarak görüntüde OCR çalıştırın ve güven puanlarını görün.

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Python batch‑ocr‑handledning som visar hur man kör multitrådad OCR på

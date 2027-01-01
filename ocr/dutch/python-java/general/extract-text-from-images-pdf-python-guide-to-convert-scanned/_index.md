@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Haal tekst uit afbeeldingen en pdf's met Python OCR. Leer hoe je gescande

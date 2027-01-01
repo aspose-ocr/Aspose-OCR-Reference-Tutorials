@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Pythonで画像を素早く認識する方法。画像認識パイプライン、バッチ処理を学び、AIを活用して画像認識を自動化しましょう。

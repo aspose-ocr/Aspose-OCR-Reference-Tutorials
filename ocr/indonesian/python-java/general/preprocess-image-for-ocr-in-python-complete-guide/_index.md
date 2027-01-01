@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Pra‑proses gambar untuk OCR dan mengenali teks dari dokumen yang dipindai

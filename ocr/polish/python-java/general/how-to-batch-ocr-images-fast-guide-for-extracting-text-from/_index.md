@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-12
 description: Jak szybko przetwarzać obrazy metodą OCR w partiach i wyodrębniać tekst

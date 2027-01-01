@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-03
 description: Leer archivo binario en Java para cargar una licencia Aspose OCR. Aprende

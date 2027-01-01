@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Rozpoznávejte text z obrázku pomocí OCR enginu v Pythonu. Naučte se,

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Εκτελέστε OCR σε εικόνα με Java με λίγες γραμμές κώδικα. Μάθετε πώς να

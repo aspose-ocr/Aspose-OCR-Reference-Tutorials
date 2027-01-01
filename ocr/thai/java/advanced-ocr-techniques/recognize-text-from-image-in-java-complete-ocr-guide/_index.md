@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: จดจำข้อความจากภาพโดยใช้เครื่องมือ OCR ของ Java เรียนรู้วิธีดึงข้อความจากภาพ

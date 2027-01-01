@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Парсинг чеков с помощью OCR в Python стал простым — узнайте, как извлекать

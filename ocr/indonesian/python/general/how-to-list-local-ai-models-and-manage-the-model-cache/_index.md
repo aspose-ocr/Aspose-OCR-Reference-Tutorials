@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-03
 description: Pelajari cara menampilkan daftar model AI lokal, mengambil jalur penyimpanan

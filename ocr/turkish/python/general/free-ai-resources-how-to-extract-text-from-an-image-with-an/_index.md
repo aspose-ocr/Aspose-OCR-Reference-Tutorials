@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Ücretsiz AI kaynakları, bir OCR motoru Python kodu kullanarak bir görüntüden

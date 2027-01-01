@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Inicializujte OCR engine v Pythonu pro extrakci textu z vícestránkových

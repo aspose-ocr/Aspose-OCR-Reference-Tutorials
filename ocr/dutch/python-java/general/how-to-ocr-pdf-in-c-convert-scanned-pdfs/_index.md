@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Hoe PDF OCR'en in C# – leer gescande PDF's te converteren, doorzoekbare

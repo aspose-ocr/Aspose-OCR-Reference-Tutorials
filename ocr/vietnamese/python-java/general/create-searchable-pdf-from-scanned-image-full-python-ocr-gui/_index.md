@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Tạo PDF có thể tìm kiếm bằng Python. Tìm hiểu cách OCR một PNG đã quét,

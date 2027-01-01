@@ -246,6 +246,6 @@ Nyugodtan adaptáld a kódot a saját SDK‑dhez, vagy egészítsd ki naplózás
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépés‑ről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [list machine learning models with Python – Quick Guide](/ocr/hu/python/general/list-machine-learning-models-with-python-quick-guide/)
-- [Gépi tanulási modellek listázása Pythonban – Gyors útmutató](/ocr/hu/python/general/list-machine-learning-models-with-python-quick-guide/)
-- [Lista de modelos de aprendizaje automático con Python – Guía rápida](/ocr/hu/python/general/list-machine-learning-models-with-python-quick-guide/)
+- list machine learning models with Python – Quick Guide
+- Gépi tanulási modellek listázása Pythonban – Gyors útmutató
+- Lista de modelos de aprendizaje automático con Python – Guía rápida

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: rozpoznawaj tekst z pliku jpg w Javie przy użyciu Aspose OCR – dowiedz

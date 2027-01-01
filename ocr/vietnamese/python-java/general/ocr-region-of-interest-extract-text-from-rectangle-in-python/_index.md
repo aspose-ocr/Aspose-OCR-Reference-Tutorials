@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Tìm hiểu cách sử dụng vùng quan tâm OCR để tải hình ảnh cho OCR và trích

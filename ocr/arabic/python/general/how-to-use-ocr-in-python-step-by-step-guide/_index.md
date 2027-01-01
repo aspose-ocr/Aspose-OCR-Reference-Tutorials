@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: كيفية استخدام OCR في بايثون للتعرف على النص من الصورة، استخراج النص،

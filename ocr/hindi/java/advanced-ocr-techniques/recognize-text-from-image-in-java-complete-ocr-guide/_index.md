@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Java OCR इंजन का उपयोग करके छवि से टेक्स्ट पहचानें। छवि से टेक्स्ट निकालना,

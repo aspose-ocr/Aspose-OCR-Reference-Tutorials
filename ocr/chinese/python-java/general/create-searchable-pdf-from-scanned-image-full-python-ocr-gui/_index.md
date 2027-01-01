@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: 使用 Python 创建可搜索的 PDF。学习如何对扫描的 PNG 进行 OCR，转换扫描的图像 PDF，并在几分钟内生成可搜索的 PDF。

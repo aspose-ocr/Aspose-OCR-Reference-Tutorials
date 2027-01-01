@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Tanulja meg, hogyan használja az OCR érdeklődési területet a kép betöltéséhez

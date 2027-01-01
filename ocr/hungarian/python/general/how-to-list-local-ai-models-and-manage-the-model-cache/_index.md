@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-03
 description: Tanulja meg, hogyan listázhatja a helyi AI modelleket, hogyan szerezheti

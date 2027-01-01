@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-15
 description: Korrigera AI‑genererad text omedelbart genom att använda stavningskontroll

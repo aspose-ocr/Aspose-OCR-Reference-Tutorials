@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Tutorial OCR in Python che mostra come riconoscere il testo nelle immagini,

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: 使用 Aspose OCR Java 在并行 OCR 处理环境中提取 TIFF 文本。此简洁的 Aspose OCR Java 示例展示了如何通过多核线程提升性能。

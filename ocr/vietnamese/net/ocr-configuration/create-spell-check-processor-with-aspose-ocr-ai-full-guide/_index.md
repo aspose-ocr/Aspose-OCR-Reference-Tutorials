@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Tạo bộ xử lý kiểm tra chính tả bằng Aspose OCR AI. Học cách cấu hình

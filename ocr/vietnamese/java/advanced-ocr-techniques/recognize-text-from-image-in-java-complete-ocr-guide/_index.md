@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Nhận dạng văn bản từ hình ảnh bằng công cụ OCR Java. Tìm hiểu cách trích

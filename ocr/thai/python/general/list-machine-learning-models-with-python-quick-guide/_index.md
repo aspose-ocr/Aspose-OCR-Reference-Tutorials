@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-02
 description: แสดงรายการโมเดลการเรียนรู้ของเครื่องใน Python – เรียนรู้วิธีตรวจสอบโมเดลที่มีอยู่,

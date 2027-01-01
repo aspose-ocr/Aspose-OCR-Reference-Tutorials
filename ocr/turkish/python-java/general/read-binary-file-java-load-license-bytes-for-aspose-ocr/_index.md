@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-03
 description: Aspose OCR lisansını yüklemek için Java’da ikili dosya okuyun. FileInputStream

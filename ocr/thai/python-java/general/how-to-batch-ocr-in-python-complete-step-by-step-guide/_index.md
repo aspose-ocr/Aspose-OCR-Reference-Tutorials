@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: วิธีทำ OCR เป็นชุดโดยใช้ Python เรียนรู้การทำ OCR หลายภาพ แยกข้อความจากไฟล์

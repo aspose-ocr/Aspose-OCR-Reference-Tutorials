@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Aspose OCR के साथ जावा में OCR का उपयोग करके छवि से टेक्स्ट निकालें।

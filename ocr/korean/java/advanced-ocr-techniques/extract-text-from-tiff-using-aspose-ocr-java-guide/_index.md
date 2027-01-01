@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: 병렬 OCR 처리 환경에서 Aspose OCR Java를 사용하여 TIFF에서 텍스트를 추출합니다. 이 간결한 Aspose

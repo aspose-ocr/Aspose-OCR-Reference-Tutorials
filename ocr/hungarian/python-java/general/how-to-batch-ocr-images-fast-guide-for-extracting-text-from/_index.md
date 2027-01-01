@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-12
 description: Hogyan végezzünk gyors kötegelt OCR-t képeken, és nyerjünk ki szöveget

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: recognize text from image with Aspose OCR and learn how to auto download

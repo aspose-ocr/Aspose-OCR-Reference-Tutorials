@@ -228,4 +228,4 @@ Boldog kódolást, és élvezze a számlafeldolgozás megbízhatóságának növ
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
 - [How to recognize text from image python with Aspose OCR](/ocr/hu/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/)
-- [Free AI Resources: How to Extract Text from an Image with an OCR Engine in](/ocr/hu/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/)
+- Free AI Resources: How to Extract Text from an Image with an OCR Engine in

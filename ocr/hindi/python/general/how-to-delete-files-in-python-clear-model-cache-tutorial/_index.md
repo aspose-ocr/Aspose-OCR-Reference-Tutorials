@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: Python में फ़ाइलें कैसे हटाएँ और मॉडल कैश को जल्दी साफ़ करें। Python

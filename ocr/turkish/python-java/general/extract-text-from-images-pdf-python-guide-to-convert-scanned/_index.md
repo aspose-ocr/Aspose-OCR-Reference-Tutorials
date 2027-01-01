@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Python OCR kullanarak görüntü PDF'lerinden metin çıkarın. Tarama belgelerini,

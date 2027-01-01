@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-15
 description: Python’da yazım denetimi uygulayarak AI tarafından üretilen metni anında

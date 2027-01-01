@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Μάθετε πώς να χρησιμοποιείτε την περιοχή ενδιαφέροντος OCR για να φορτώνετε

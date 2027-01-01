@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Python ile dakikalar içinde PDF'yi OCR'lamak – PDF'den metin çıkarmayı,

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Python toplu OCR öğreticisi, Tesseract ve pathlib kullanarak PNG görüntülerden

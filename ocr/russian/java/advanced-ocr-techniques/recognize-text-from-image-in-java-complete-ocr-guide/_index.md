@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Распознавать текст с изображения с помощью Java OCR‑движка. Узнайте,

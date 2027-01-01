@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Tingkatkan akurasi OCR dengan Python melalui pra‑pemrosesan gambar untuk

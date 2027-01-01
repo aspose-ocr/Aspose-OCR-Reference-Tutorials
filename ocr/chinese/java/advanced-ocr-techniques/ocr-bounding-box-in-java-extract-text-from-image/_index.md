@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Java 中的 OCR 边界框教程展示了如何从图像中提取文本、读取图像中的文本以及获取 JPG 文件的 OCR 置信度分数。

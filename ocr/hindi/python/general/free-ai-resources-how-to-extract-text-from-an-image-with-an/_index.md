@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: मुफ़्त AI संसाधन आपको OCR इंजन Python कोड का उपयोग करके छवि से टेक्स्ट

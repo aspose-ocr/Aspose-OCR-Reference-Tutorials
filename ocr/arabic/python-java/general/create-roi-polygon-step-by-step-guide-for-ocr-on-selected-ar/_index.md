@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: إنشاء مضلع ROI لتشغيل OCR على المنطقة المحددة. تعلم كيفية تعريف مناطق

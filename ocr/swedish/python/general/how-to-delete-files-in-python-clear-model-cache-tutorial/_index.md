@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: hur man tar bort filer i Python och snabbt rensar modellcache. Lär dig

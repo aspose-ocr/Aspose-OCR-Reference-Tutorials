@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-03
 description: Baca file biner Java untuk memuat lisensi Aspose OCR. Pelajari penggunaan

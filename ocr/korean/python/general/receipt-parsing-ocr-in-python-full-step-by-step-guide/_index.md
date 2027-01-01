@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Python으로 영수증 파싱 OCR을 쉽게 만들기 – 영수증 데이터를 추출하고, 이미지 OCR을 로드하며, 완전한 파이썬 OCR

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Python ile aranabilir PDF oluşturun. Tarama yapılan bir PNG'yi OCR'lamak,

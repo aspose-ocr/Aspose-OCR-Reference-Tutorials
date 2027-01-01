@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Aprende a usar la región de interés de OCR para cargar una imagen y extraer

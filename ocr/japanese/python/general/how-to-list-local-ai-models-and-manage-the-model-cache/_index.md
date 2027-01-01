@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-03
 description: ローカルの AI モデルを一覧表示し、モデルの保存パスを取得し、AI エンジンが初期化されていることを確認する方法を、簡単な手順で学びましょう。

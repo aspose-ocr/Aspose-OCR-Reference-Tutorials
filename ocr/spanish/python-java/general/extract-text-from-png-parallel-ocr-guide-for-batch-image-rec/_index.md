@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Extraer texto de PNG usando Python y Aspose OCR. Aprende cómo cargar

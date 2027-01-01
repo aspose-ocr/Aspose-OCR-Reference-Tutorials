@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Hoe OCR te gebruiken om tekst uit afbeeldingen te extraheren – een snelle

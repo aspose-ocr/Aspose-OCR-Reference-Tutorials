@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Εκπαιδευτικό σε Python για batch OCR που δείχνει πώς να εκτελείτε πολυνηματικό

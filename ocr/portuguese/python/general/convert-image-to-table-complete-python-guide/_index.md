@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Converta imagem em tabela com Python usando OCR e IA. Aprenda como extrair

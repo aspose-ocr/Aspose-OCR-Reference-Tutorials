@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-15
 description: Natychmiast poprawiaj tekst generowany przez AI, stosując sprawdzanie

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Tutorial bounding box OCR dalam Java menunjukkan cara mengekstrak teks

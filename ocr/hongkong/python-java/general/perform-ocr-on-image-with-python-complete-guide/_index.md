@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: 在 Python 中快速執行影像光學字符辨識（OCR）。學習如何載入影像以進行 OCR、從掃描表格中提取文字，以及在 Python 中使用

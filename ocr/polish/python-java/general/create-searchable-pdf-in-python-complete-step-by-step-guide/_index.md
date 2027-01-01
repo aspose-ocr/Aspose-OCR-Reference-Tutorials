@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Utwórz przeszukiwalny PDF z obrazu przy użyciu OCR w Pythonie. Dowiedz

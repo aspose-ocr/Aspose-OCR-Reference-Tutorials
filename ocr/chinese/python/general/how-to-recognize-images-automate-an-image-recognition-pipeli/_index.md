@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: 如何使用 Python 快速识别图像。学习图像识别流水线、批处理，并使用 AI 自动化图像识别。

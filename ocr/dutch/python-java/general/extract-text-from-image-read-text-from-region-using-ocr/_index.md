@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Tekst uit afbeelding halen met Python OCR. Leer hoe je een afbeelding

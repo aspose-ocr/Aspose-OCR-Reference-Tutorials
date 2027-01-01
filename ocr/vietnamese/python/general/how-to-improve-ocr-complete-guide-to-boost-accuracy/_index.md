@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-15
 description: Cách cải thiện kết quả OCR nhanh chóng. Học cách trích xuất văn bản từ

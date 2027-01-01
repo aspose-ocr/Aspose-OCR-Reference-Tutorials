@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Tutoriel OCR Python qui vous montre comment extraire du texte de fichiers

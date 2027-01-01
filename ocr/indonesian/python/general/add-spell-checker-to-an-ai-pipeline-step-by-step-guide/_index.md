@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Tambahkan pemeriksa ejaan ke pipeline AI Anda dan pelajari cara mengatur

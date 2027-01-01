@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: 'tekst herkennen uit png met Python: stapsgewijze handleiding om een

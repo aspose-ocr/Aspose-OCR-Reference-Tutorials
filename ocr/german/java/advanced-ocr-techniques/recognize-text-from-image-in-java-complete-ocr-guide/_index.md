@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Texterkennung aus Bildern mit Java-OCR-Engine. Erfahren Sie, wie Sie

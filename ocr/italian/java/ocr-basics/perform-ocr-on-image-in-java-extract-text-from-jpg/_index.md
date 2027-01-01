@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Esegui OCR su un'immagine in Java con poche righe di codice. Scopri come

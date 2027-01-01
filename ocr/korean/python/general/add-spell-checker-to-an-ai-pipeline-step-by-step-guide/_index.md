@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: AI 파이프라인에 맞춤법 검사기를 추가하고, 포스트 프로세서를 설정하고, 포스트 프로세싱을 추가하며, 파이썬에서 맞춤법 검사를

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Python के साथ छवियों को जल्दी पहचानना। इमेज रिकग्निशन पाइपलाइन, बैच प्रोसेसिंग

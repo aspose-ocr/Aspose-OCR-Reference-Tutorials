@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Create searchable PDF with Python. Learn how to OCR a scanned PNG, convert

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: كيفية التعرف الضوئي على النص في ملفات PDF باستخدام C# – تعلم تحويل PDF

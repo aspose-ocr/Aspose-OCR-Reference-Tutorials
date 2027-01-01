@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Skapa en sökbar PDF med Python. Lär dig hur du OCR:ar en skannad PNG,

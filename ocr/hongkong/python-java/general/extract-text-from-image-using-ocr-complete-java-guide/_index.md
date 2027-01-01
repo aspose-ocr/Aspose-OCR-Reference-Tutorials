@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: 使用 Aspose OCR 在 Java 中從圖片提取文字。了解如何快速且可靠地將圖片轉換為可搜尋的文字。

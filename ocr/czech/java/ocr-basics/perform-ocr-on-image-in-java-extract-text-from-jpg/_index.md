@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Proveďte OCR na obrázku v Javě pomocí několika řádků kódu. Naučte se,

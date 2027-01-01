@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Python का उपयोग करके OCR और AI के साथ छवि को तालिका में बदलें। सीखें

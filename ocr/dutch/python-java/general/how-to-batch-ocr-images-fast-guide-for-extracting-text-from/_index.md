@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-12
 description: Hoe je afbeeldingen snel batch‑OCR't en tekst uit JPEG‑bestanden haalt

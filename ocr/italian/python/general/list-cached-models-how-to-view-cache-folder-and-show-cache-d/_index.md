@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: Impara come elencare i modelli nella cache e visualizzare rapidamente

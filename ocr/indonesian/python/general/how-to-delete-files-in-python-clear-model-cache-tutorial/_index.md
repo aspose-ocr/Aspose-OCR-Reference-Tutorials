@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: Cara menghapus file di Python dan membersihkan cache model dengan cepat.

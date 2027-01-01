@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Aspose के साथ जावा में OCR का उपयोग करना सीखें। यह चरण‑दर‑चरण गाइड ऑटो‑डेस्क्यू

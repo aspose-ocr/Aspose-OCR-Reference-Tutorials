@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-15
 description: Pythonでスペルチェックを適用し、AI生成テキストを即座に修正します。LLM出力をクリーンアップする再利用可能なポストプロセッサを学びましょう。

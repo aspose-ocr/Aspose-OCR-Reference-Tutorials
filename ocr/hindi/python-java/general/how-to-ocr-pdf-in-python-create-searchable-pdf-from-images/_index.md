@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Python का उपयोग करके PDF को OCR कैसे करें और छवियों से खोज योग्य PDF

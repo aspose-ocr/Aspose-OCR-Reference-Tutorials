@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Python으로 PNG 이미지 OCR – 이미지에서 텍스트를 추출하는 방법을 배우고, 파이썬 OCR 예제를 실행하며, 고대

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Apprenez à utiliser la région d'intérêt OCR pour charger une image, effectuer

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Python में रसीद पार्सिंग OCR को आसान बनाएं – जानें कैसे रसीद डेटा निकालें,

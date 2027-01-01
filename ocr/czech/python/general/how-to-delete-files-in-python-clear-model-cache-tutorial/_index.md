@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: jak rychle smazat soubory v Pythonu a vyčistit mezipaměť modelu. Naučte

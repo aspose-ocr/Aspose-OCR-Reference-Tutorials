@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Voeg een spellingscontrole toe aan je AI‑pijplijn en leer hoe je een

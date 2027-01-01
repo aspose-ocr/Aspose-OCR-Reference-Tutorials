@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-15
 description: Πώς να βελτιώσετε γρήγορα τα αποτελέσματα OCR. Μάθετε να εξάγετε κείμενο

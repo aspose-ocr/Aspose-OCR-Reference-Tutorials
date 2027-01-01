@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Pelajari cara mengenali teks dari gambar dan mengekstrak teks dari JPEG

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Aspose OCR के साथ छवि से पाठ को पहचानें और सहज OCR सुधार के लिए AI मॉडल

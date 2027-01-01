@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: 在 Python 中輕鬆實現收據解析 OCR – 學習如何提取收據資料、載入影像 OCR，並查看完整的 Python OCR 範例。

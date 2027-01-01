@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Come eseguire OCR in batch dei tuoi documenti ed estrarre il testo dalle

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: การแยกข้อมูลใบเสร็จด้วย OCR ใน Python ทำได้ง่าย – เรียนรู้วิธีดึงข้อมูลใบเสร็จ,

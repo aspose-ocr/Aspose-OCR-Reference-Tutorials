@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Créer un PDF consultable à partir d’une image en utilisant l’OCR Python.

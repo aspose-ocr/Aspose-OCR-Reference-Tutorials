@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Tìm hiểu cách làm sạch văn bản OCR bằng bộ xử lý hậu OCR trong Python.

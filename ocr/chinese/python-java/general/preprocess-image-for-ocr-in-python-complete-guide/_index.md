@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: 使用 Python 对图像进行 OCR 预处理并识别扫描文档中的文本。一步一步的教程，附完整代码。

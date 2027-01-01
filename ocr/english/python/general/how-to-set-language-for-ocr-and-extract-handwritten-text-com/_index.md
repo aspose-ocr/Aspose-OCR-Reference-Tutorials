@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: How to set language in an OCR engine and extract handwritten text from

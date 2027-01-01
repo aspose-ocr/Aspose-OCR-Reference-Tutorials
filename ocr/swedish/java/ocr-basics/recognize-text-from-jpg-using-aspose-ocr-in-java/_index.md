@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: känn igen text från jpg i Java med Aspose OCR – lär dig hur du laddar

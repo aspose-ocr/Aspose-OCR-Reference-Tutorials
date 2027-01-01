@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: OCRエンジンの言語を素早く変更する方法。シンプルなコードでアラビア語（ar）OCR言語を設定し、一般的な落とし穴を回避する方法を学びましょう。

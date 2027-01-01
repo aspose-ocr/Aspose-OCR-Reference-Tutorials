@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Run OCR on image quickly with Python. Learn how to recognize text from

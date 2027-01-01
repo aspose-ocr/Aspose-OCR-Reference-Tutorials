@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Python kullanarak OCR için görüntüyü ön işleme tabi tutun ve taranmış

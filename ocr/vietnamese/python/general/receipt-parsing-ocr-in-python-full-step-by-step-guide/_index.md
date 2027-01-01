@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Phân tích biên lai OCR bằng Python trở nên dễ dàng – học cách trích xuất

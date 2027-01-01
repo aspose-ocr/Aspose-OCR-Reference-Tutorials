@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Aspose OCR के साथ जावा में JPG से टेक्स्ट पहचानें – OCR के लिए इमेज कैसे

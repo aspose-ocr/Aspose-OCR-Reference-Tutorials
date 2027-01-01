@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: สร้างตัวประมวลผลการตรวจสอบการสะกดโดยใช้ Aspose OCR AI เรียนรู้การกำหนดค่าโมเดล,

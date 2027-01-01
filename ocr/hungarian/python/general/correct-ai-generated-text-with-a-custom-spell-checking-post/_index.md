@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-15
 description: Javítsd az AI által generált szöveget azonnal Pythonban végzett helyesírás-ellenőrzéssel.

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Pythonで簡単にレシート解析OCR – レシートデータの抽出方法、画像OCRの読み込み方法、そして完全なPython OCR例をご覧ください。

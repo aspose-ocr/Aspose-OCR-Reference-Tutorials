@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Hoe threading te gebruiken om een afbeelding te laden voor OCR in Python.

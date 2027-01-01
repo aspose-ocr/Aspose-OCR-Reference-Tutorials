@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Trích xuất văn bản từ các tệp PDF hình ảnh bằng Python OCR. Tìm hiểu

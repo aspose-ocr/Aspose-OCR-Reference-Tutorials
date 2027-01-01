@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-02
 description: Wyodrębnij tabelę z dokumentu przy użyciu Pythona. Dowiedz się, jak odczytywać

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Zainicjuj silnik OCR w Pythonie, aby wyodrębniać tekst z wielostronicowych

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Reconocer texto de un JPG en Java con Aspose OCR – aprende cómo cargar

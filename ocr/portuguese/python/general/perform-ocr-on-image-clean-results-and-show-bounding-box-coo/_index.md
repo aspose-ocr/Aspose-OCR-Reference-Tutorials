@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-28
 description: Execute OCR em imagem e obtenha texto limpo com coordenadas de caixa

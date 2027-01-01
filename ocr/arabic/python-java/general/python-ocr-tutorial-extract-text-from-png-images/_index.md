@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: دروس OCR بلغة بايثون تُظهر لك كيفية استخراج النص من ملفات PNG، قراءة

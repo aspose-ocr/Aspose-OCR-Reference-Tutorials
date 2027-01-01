@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-23
 description: ดึงข้อความจากภาพโดยใช้ Aspose OCR ใน C# และเรียนรู้วิธีเพิ่ม console

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: استخراج النص من ملفات PNG باستخدام بايثون و Aspose OCR. تعلّم كيفية تحميل

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Führen Sie OCR auf dem Bild aus, um Text aus einer PNG-Datei zu extrahieren

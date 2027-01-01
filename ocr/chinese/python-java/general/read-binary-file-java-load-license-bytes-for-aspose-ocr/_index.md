@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-03
 description: 在 Java 中读取二进制文件以加载 Aspose OCR 许可证。学习 FileInputStream 的使用、二进制数据处理以及本分步指南中的实用技巧。

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Python 批次 OCR 教學，示範如何使用 Tesseract 與 pathlib 在 PNG 圖片資料夾上執行多執行緒 OCR。學習在

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-23
 description: Aspose OCR kullanarak C#'ta görüntüden metin çıkarın ve gerçek zamanlı

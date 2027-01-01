@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-08
 description: تعلم كيفية تعيين رخصة Aspose في C# عن طريق تضمين ملف .lic واسترجاع manifest

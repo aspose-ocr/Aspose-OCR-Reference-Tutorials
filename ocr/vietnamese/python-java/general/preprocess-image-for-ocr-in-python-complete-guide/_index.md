@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Tiền xử lý hình ảnh cho OCR và nhận dạng văn bản từ tài liệu quét bằng

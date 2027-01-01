@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: แยกข้อความจากภาพด้วย Aspose OCR และเรียนรู้วิธีดาวน์โหลดโมเดล AI อัตโนมัติเพื่อการปรับปรุง

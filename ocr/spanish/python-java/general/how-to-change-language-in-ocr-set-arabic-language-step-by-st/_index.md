@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Cómo cambiar el idioma en los motores OCR rápidamente. Aprende a configurar

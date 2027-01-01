@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Gratis AI‑bronnen begeleiden je bij het extraheren van tekst uit een

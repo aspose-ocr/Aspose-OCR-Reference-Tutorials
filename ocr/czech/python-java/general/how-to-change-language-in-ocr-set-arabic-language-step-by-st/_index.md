@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Jak rychle změnit jazyk v OCR enginech. Naučte se nastavit arabský (ar)

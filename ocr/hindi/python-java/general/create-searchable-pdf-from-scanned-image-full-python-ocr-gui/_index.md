@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Python के साथ खोज योग्य PDF बनाएं। जानें कि स्कैन किए गए PNG को OCR कैसे

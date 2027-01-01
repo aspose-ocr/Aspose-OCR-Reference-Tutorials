@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Skapa sökbar PDF från en bild med Python OCR. Lär dig konvertera OCR

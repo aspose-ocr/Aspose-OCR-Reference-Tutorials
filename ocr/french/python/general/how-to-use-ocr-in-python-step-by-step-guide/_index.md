@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Comment utiliser l’OCR en Python pour reconnaître le texte à partir d’une

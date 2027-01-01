@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Python में एक सरल OCR इंजन के साथ छवियों से टेक्स्ट निकालें। सीखें कि

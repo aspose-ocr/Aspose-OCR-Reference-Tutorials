@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: OCR 엔진에서 언어를 빠르게 변경하는 방법. 간단한 코드를 사용해 아랍어(ar) OCR 언어를 설정하고 흔히 발생하는 실수를

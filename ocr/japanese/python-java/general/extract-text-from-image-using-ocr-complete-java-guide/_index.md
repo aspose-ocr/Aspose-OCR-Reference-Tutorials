@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Aspose OCR を使用した Java での画像からのテキスト抽出。画像を迅速かつ確実に検索可能なテキストに変換する方法を学びましょう。

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Εξάγετε κείμενο από εικόνα χρησιμοποιώντας OCR σε Java με το Aspose OCR.

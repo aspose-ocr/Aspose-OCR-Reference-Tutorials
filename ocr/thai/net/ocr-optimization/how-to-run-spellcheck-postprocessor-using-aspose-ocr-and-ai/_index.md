@@ -287,6 +287,6 @@ class Program
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบต่าง ๆ ในโครงการของคุณ
 
-- [สร้าง Spell Check Processor ด้วย Aspose OCR AI – คู่มือเต็ม](/ocr/th/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/)
+- สร้าง Spell Check Processor ด้วย Aspose OCR AI – คู่มือเต็ม
 - [วิธีการรัน OCR ด้วย Aspose – คู่มือครบถ้วนสำหรับการเพิ่ม Postprocessor](/ocr/th/python/general/how-to-run-ocr-with-aspose-complete-guide-to-adding-a-postpr/)
 - [วิธีการรัน OCR ด้วย Aspose AI – คู่มือขั้นตอนต่อขั้นตอน](/ocr/th/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)

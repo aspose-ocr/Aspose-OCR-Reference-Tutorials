@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Cách OCR PDF và tạo các tệp PDF có thể tìm kiếm từ hình ảnh bằng Python.

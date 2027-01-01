@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Como fazer OCR de PDF em C# – aprenda a converter PDF escaneado, criar

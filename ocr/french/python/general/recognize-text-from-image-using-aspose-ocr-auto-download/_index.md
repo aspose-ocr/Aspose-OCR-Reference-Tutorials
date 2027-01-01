@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Reconnaître le texte d’une image avec Aspose OCR et apprendre comment

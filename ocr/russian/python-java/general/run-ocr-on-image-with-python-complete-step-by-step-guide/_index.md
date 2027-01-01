@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Запустите OCR на изображении с помощью Python и посмотрите оценки уверенности.

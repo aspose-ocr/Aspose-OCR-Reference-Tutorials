@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Extrae texto de imágenes PDF usando OCR en Python. Aprende cómo convertir

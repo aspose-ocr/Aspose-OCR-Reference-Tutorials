@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Python OCR tutoriál, který vám ukáže, jak extrahovat text z PNG souborů,

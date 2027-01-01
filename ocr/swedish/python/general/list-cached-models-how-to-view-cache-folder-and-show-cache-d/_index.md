@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: Lär dig hur du listar cachade modeller och snabbt visar cachekatalogen

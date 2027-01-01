@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-12
 description: OCR motoru Python kullanarak PDF'den metin çıkarma – OCR ile PDF nasıl

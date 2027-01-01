@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: 使用 OCR 感興趣區域載入影像，從矩形中擷取文字，完美適用於辨識發票金額。

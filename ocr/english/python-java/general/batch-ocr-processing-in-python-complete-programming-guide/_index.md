@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Batch OCR processing in Python made easy. Learn how to extract text from

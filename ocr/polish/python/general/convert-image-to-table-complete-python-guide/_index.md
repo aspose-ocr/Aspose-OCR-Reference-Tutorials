@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Konwertuj obraz na tabelę w Pythonie przy użyciu OCR i AI. Dowiedz się,

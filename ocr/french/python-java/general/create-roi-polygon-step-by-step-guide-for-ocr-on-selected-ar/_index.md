@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Créez un polygone de ROI pour exécuter l'OCR sur la zone sélectionnée.

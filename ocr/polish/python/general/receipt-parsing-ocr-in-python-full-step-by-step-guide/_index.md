@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Łatwe parsowanie paragonów OCR w Pythonie – dowiedz się, jak wyodrębnić

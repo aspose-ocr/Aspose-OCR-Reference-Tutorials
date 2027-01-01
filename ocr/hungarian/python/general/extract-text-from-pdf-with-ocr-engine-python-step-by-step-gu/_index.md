@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-12
 description: Szöveg kinyerése PDF-ből OCR-motorral Pythonban – tanulja meg, hogyan

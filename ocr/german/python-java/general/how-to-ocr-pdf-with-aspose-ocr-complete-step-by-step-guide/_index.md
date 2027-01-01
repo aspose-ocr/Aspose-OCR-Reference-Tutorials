@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-03
 description: Wie man PDFs mit Aspose OCR Java OCR verarbeitet. Erfahren Sie, wie Sie

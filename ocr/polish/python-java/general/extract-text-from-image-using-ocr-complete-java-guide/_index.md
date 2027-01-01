@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Wyodrębnij tekst z obrazu przy użyciu OCR w Javie z Aspose OCR. Dowiedz

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: إنشاء معالج تدقيق إملائي باستخدام Aspose OCR AI. تعلّم كيفية تكوين النموذج،

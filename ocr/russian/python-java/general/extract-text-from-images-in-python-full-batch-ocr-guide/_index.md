@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Извлекайте текст из изображений в Python с помощью простого OCR‑движка.

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Cómo ejecutar OCR paso a paso y mejorar la precisión del OCR con técnicas

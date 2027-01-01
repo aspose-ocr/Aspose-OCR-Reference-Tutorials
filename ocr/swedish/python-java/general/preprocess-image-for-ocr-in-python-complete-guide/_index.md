@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Förbehandla bild för OCR och känna igen text från skannat dokument med

@@ -251,6 +251,6 @@ Každé z těchto témat staví na konceptech konfigurace zde popsaných a posil
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohly zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Seznam modelů strojového učení v Pythonu – Rychlý průvodce](/ocr/cs/python/general/list-machine-learning-models-with-python-quick-guide/)
+- Seznam modelů strojového učení v Pythonu – Rychlý průvodce
 - [Jak vyrovnat obrázek – Průvodce OCR s GPU akcelerací](/ocr/cs/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/)
 - [Jak nastavit počet vláken pro zlepšení přesnosti OCR v .NET](/ocr/cs/net/ocr-settings/set-threads-count/)

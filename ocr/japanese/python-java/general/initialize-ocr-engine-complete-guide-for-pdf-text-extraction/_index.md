@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: PythonでOCRエンジンを初期化し、カスタム辞書、言語設定、領域指定を使用してマルチページPDFからテキストを抽出する。

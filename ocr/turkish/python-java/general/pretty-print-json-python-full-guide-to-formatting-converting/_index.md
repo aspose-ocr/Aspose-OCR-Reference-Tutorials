@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: JSON'u Python'da hızlıca güzel bir şekilde yazdırın ve JSON'u sözlüğe

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Μάθημα OCR σε Python που δείχνει πώς να εξάγετε κείμενο από αρχεία PNG,

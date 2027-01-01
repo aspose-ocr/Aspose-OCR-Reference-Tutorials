@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Hoe PDF's OCR'en met Python in enkele minuten – leer tekst uit PDF's

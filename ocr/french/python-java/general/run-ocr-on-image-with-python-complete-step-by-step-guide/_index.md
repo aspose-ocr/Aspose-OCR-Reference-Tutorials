@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Exécutez la reconnaissance optique de caractères (OCR) sur une image

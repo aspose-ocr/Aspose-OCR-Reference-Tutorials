@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Jak provést OCR PDF pomocí Pythonu během několika minut – naučte se extrahovat

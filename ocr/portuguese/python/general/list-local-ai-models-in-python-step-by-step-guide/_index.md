@@ -244,6 +244,6 @@ Sinta-se à vontade para adaptar o código ao seu SDK específico ou estendê-lo
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [listar modelos de aprendizado de máquina com Python – Guia rápido](/ocr/pt/python/general/list-machine-learning-models-with-python-quick-guide/)
-- [Listar modelos de aprendizado de máquina em Python – Guia rápido](/ocr/pt/python/general/list-machine-learning-models-with-python-quick-guide/)
-- [Lista de modelos de aprendizado automático com Python – Guia rápida](/ocr/pt/python/general/list-machine-learning-models-with-python-quick-guide/)
+- listar modelos de aprendizado de máquina com Python – Guia rápido
+- Listar modelos de aprendizado de máquina em Python – Guia rápido
+- Lista de modelos de aprendizado automático com Python – Guia rápida

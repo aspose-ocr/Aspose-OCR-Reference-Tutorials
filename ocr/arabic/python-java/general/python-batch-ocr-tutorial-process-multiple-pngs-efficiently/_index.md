@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: دورة تعليمية للـ OCR الدفعي في بايثون تُظهر كيفية تشغيل OCR متعدد الخيوط

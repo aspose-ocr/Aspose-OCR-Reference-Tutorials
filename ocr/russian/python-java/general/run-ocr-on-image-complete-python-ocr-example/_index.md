@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Быстро выполняйте OCR изображения с помощью Python. Узнайте, как распознавать

@@ -277,5 +277,5 @@ print("After first line  :", cleaned_struct["
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Aspose AI を使用した Python カスタム OCR ポストプロセッサの作成](/ocr/ja/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/)
-- [カスタム OCR ポストプロセッサで OCR テキストをクリーンアップ – 完全 Python ガイド](/ocr/ja/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/)
+- カスタム OCR ポストプロセッサで OCR テキストをクリーンアップ – 完全 Python ガイド
 - [Aspose AI ポストプロセッサで OCR 精度を向上させる方法](/ocr/ja/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/)

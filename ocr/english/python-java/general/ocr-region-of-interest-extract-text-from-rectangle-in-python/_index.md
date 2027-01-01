@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Learn how to use OCR region of interest to load image for OCR and extract

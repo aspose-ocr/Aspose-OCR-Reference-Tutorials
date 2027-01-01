@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Comment changer rapidement la langue dans les moteurs OCR. Apprenez à

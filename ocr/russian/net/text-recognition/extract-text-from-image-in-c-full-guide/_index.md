@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-23
 description: Извлеките текст из изображения с помощью Aspose OCR в C# и узнайте, как

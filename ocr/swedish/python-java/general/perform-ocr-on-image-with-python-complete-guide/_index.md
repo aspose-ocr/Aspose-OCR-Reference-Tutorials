@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Utför OCR på bild i Python snabbt. Lär dig hur du laddar bild för OCR,

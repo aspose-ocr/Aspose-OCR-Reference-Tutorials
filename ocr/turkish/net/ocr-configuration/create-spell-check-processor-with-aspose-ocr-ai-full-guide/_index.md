@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Aspose OCR AI kullanarak yazım denetimi işleyicisi oluşturun. Modeli

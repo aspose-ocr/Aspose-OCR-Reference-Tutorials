@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Create spell check processor using Aspose OCR AI. Learn to configure

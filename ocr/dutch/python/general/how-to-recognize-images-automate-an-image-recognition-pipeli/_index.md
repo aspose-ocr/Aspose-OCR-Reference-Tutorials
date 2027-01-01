@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Hoe herken je afbeeldingen snel met Python. Leer een beeldherkenningspipeline,

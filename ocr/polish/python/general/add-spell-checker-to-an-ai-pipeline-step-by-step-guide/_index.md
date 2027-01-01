@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Dodaj sprawdzacz pisowni do swojego potoku AI i dowiedz się, jak ustawić

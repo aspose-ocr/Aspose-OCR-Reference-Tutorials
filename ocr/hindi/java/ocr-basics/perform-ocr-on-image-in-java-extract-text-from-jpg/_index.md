@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: जावा में कुछ ही पंक्तियों के कोड से इमेज पर OCR करें। जानें कि OCR के

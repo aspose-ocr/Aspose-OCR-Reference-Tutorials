@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Töltse be az OCR licencet azonnal, és tanulja meg, hogyan alkalmazza

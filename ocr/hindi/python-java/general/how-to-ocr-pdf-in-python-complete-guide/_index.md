@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Python का उपयोग करके मिनटों में PDF को OCR कैसे करें – PDF से टेक्स्ट

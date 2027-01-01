@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: التعرف على النص من الصورة باستخدام محرك OCR في بايثون. تعلم كيفية تكوين

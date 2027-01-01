@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Preprocese la imagen para OCR y mejore drásticamente la precisión del

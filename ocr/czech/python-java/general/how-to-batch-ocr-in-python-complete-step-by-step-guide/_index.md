@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Jak provádět dávkové OCR pomocí Pythonu. Naučte se OCR více obrázků,

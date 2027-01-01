@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Pythonで文書をバッチOCRし、スキャンからテキストを抽出する方法。OcrEngine を使用した JSON 出力のバッチ処理をステップバイステップで学びましょう。

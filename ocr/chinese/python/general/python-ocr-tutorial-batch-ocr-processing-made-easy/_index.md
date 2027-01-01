@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-03
 description: Python OCR 教程，展示如何加载 PNG 图像文件、识别图像中的文本以及用于批量 OCR 处理的免费 AI 资源。

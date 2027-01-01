@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Python을 사용하여 PDF를 OCR하고 이미지에서 검색 가능한 PDF 파일을 만드는 방법. 몇 분 안에 검색 가능한 텍스트를

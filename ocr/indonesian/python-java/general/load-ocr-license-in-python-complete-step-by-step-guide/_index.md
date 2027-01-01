@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Muat lisensi OCR secara instan dan pelajari cara menerapkan lisensi yang

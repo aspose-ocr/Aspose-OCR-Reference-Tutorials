@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Képről szöveg kinyerése OCR-rel Java-ban az Aspose OCR segítségével.

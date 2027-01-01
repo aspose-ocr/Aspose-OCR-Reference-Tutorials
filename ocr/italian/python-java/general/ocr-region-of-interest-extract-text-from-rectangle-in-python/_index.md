@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Scopri come utilizzare la regione di interesse OCR per caricare l'immagine

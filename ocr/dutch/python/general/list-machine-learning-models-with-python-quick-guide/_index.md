@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-02
 description: lijst machine learning-modellen in Python – leer hoe je beschikbare modellen

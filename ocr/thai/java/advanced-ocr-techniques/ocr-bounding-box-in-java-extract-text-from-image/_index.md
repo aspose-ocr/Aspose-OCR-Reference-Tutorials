@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: บทเรียน OCR bounding box ใน Java แสดงวิธีการดึงข้อความจากภาพ, อ่านข้อความจากภาพ,

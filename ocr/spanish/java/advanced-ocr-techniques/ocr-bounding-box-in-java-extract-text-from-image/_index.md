@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: El tutorial de cuadro delimitador OCR en Java muestra cómo extraer texto

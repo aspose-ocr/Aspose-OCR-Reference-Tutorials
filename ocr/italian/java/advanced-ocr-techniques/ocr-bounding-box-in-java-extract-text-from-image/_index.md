@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Il tutorial OCR bounding box in Java mostra come estrarre testo da un'immagine,

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-15
 description: Corrigeer AI‑gegenereerde tekst onmiddellijk door spellingscontrole toe

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Aspose OCR を使用して画像からテキストを認識し、JPEG からテキストを抽出する方法を学びましょう。OCR の精度を向上させ、画像を

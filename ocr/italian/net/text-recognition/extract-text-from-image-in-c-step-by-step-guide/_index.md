@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-06
 description: Estrai il testo da un'immagine usando Aspose OCR in C#. Scopri come convertire

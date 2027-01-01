@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: พรีตีพริ้นท์ JSON ด้วย Python อย่างรวดเร็วและเรียนรู้วิธีแปลง JSON เป็น

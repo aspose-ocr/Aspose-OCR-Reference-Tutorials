@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: วิธีทำ OCR ทีละขั้นตอนและปรับปรุงความแม่นยำของ OCR ด้วยเทคนิค OCR ข้อความธรรมดา

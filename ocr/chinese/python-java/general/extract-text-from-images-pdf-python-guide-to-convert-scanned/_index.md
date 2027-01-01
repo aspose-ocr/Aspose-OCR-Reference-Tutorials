@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: 使用 Python OCR 从图像 PDF 中提取文本。了解如何使用异步批量识别快速将扫描文档转换为文本。

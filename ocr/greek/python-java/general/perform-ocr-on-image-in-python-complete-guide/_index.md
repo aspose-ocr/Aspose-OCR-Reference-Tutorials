@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Κάντε OCR σε εικόνα χρησιμοποιώντας Python σε λίγες μόνο γραμμές. Μάθετε

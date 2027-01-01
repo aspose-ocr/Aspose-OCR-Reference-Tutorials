@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Haal tekst uit afbeeldingen in Python met een eenvoudige OCR‑engine.

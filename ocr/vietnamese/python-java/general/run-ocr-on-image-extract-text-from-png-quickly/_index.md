@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Chạy OCR trên hình ảnh để trích xuất văn bản từ PNG và tạo PDF có thể

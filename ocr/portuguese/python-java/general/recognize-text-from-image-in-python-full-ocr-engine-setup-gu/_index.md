@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Reconheça texto a partir de imagem usando o mecanismo OCR em Python.

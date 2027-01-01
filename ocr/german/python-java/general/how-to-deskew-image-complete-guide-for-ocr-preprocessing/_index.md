@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Wie man ein Bild schnell entneigt. Lernen Sie, das Bild für OCR vorzubereiten,

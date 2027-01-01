@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Samouczek OCR w Pythonie, który pokazuje, jak wyodrębnić tekst z plików

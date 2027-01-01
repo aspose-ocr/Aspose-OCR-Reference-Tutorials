@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Voer OCR uit op een afbeelding om tekst uit een PNG te extraheren en

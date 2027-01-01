@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: इमेज से टेक्स्ट निकालने के लिए OCR का उपयोग कैसे करें – PNG फ़ाइलों से

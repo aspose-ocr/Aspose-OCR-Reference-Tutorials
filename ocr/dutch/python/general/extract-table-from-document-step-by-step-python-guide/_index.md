@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-02
 description: Tabel extraheren uit document met Python. Leer hoe je tabellen uit PDF

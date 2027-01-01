@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Apprenez à reconnaître les images de texte avec l'OCR Python, à extraire

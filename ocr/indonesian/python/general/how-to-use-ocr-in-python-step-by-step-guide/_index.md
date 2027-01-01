@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Cara menggunakan OCR di Python untuk mengenali teks dari gambar, mengekstrak

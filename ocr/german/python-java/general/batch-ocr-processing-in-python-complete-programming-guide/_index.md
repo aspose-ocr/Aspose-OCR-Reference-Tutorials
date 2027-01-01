@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Batch-OCR-Verarbeitung in Python leicht gemacht. Lernen Sie, wie Sie

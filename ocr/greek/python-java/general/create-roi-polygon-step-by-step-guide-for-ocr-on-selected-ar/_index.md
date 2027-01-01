@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Δημιουργήστε πολύγωνο ROI για να εκτελέσετε OCR στην επιλεγμένη περιοχή.

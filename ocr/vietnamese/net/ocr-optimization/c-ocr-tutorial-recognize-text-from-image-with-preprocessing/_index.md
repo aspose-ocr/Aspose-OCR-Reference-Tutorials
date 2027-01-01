@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-09
 description: Hướng dẫn C# OCR cho thấy cách nhận dạng văn bản từ hình ảnh và tiền

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Extrahiere Text aus einem Bild mit Python OCR. Erfahre, wie du ein Bild

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Extrahujte text z obrázků v Pythonu pomocí jednoduchého OCR enginu. Naučte

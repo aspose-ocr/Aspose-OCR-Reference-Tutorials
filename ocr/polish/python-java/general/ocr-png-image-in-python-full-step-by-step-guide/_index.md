@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: OCR obrazu PNG w Pythonie – dowiedz się, jak wyodrębnić tekst z obrazu,

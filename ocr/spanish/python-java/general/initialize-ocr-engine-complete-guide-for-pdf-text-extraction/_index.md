@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Inicializa el motor OCR en Python para extraer texto de PDFs de varias

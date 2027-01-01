@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-15
 description: Korrigiere KI‑generierten Text sofort, indem du Rechtschreibprüfung in

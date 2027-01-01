@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: 画像からテキストを抽出するOCRの使い方 – PNGファイルのテキスト認識とOCR用画像の読み込みに関するクイックガイド

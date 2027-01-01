@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Pemrosesan OCR struk dalam Python menjadi mudah – pelajari cara mengekstrak

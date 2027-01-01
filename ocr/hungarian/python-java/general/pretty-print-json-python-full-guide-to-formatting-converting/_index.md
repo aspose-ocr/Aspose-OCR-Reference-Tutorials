@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Formázd szép módon a JSON-t Pythonban gyorsan, és tanuld meg, hogyan

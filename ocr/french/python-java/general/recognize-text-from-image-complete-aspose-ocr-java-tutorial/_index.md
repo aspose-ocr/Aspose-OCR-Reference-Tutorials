@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Apprenez à reconnaître le texte à partir d’une image et à extraire le

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: حسّن دقة التعرف الضوئي على الأحرف (OCR) باستخدام بايثون عبر معالجة الصور

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: How to OCR PDF in C# – learn to convert scanned PDF, create searchable

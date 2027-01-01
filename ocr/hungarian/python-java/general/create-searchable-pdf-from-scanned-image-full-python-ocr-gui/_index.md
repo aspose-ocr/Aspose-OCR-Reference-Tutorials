@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Készíts kereshető PDF-et Python segítségével. Tanuld meg, hogyan OCR-ozz

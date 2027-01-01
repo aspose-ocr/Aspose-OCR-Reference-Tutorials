@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-12
 description: ดึงข้อความจาก PDF ด้วยเครื่องมือ OCR ใน Python – เรียนรู้วิธีอ่าน PDF

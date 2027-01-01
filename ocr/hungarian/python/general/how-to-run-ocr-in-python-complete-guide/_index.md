@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Hogyan végezzünk OCR-t lépésről lépésre, és javítsuk az OCR pontosságát

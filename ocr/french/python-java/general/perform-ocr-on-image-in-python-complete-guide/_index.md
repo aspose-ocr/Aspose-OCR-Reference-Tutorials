@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Effectuez la reconnaissance OCR d’une image avec Python en quelques lignes

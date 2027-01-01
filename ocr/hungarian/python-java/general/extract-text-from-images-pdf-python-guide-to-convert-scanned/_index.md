@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Szöveg kinyerése képekből és PDF-ből Python OCR-rel. Tanulja meg, hogyan

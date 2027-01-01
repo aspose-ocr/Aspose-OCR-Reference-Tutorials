@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Initiera OCR-motorn i Python för att extrahera text från flersidiga PDF-filer

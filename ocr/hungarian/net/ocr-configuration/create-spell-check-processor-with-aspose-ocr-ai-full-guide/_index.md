@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Készítsen helyesírás-ellenőrző feldolgozót az Aspose OCR AI segítségével.

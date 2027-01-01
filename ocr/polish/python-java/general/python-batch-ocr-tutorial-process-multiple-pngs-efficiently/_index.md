@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Samouczek batch OCR w Pythonie pokazujący, jak uruchomić wielowątkowe

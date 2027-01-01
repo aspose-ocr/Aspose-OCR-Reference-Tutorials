@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-22
 description: เรียนรู้วิธีดึงข้อความ OCR และปรับปรุงความแม่นยำของ OCR ด้วยการประมวลผลหลังจาก

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: 如何在 Python 中批量 OCR 文档并从扫描件中提取文本。学习使用 OcrEngine 进行逐步批处理以获取 JSON 输出。

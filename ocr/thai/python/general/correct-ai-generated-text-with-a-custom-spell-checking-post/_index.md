@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-15
 description: แก้ไขข้อความที่สร้างโดย AI ได้ทันทีโดยใช้การตรวจสอบการสะกดใน Python เรียนรู้

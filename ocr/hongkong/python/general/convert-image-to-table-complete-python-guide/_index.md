@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: 使用 Python 結合 OCR 與 AI，將圖片轉換為表格。學習如何從圖片中提取表格、提升 OCR 準確度，並快速獲得結構化結果。

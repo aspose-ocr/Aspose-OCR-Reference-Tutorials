@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Leer hoe je OCR in Java met Aspose kunt gebruiken. Deze stapsgewijze

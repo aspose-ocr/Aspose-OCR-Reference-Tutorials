@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Hur man OCR:ar PDF i C# – lär dig konvertera skannade PDF-filer, skapa

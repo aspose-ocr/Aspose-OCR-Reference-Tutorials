@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Ismerje fel a szöveget a képről Java OCR motorral. Tanulja meg, hogyan

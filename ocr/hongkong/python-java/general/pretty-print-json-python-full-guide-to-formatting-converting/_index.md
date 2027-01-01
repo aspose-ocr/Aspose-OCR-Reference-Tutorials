@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: 快速在 Python 中美化列印 JSON，並學習如何將 JSON 轉換為 dict 或載入 JSON 字串以進行資料操作。逐步教學。

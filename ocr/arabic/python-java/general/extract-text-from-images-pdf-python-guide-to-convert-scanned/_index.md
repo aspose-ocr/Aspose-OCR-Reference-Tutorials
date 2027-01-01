@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: استخراج النص من ملفات PDF التي تحتوي على صور باستخدام OCR في بايثون.

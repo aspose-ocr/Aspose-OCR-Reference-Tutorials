@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Bezplatné AI zdroje vás provedou extrakcí textu z obrázku pomocí OCR

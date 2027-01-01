@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: 'Python ile PNG''den metin tanıma: OCR motoru oluşturmak için adım adım

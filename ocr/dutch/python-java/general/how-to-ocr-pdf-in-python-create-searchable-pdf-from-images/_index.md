@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Hoe PDF's OCR'en en doorzoekbare PDF-bestanden maken van afbeeldingen

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Aspose OCR을 사용하여 이미지에서 텍스트를 인식하고 JPEG에서 텍스트를 추출하는 방법을 배웁니다. OCR 정확도를

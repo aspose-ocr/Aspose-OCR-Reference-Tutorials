@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: 並列 OCR 処理環境で Aspose OCR Java を使用して TIFF からテキストを抽出します。この簡潔な Aspose OCR

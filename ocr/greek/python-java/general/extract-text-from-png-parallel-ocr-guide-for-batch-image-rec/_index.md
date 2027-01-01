@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-18
 description: Εξαγωγή κειμένου από PNG χρησιμοποιώντας Python και Aspose OCR. Μάθετε

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-22
 description: Pelajari cara membersihkan teks OCR menggunakan post‑processor OCR di

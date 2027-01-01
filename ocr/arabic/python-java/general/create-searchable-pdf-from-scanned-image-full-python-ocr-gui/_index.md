@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: إنشاء ملف PDF قابل للبحث باستخدام بايثون. تعلّم كيفية تحويل صورة PNG

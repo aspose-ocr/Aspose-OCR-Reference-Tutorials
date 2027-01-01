@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-06
 description: Hogyan OCR-elj PDF-et, és hozz létre kereshető PDF-fájlokat képekből

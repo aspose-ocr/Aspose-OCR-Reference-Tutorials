@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-02
 description: Extrae una tabla de un documento usando Python. Aprende a leer tablas

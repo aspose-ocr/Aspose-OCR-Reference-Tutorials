@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-02
 description: elenca i modelli di machine learning in Python – scopri come verificare

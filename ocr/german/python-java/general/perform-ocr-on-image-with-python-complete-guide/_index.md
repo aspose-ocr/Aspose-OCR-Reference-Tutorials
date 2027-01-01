@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Führen Sie OCR schnell in Python auf Bildern durch. Lernen Sie, wie Sie

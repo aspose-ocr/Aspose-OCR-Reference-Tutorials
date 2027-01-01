@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-28
 description: Cách thực hiện OCR hàng loạt bằng Python. Học cách OCR nhiều hình ảnh,

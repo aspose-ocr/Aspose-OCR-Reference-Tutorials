@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-01-09
 description: samouczek c# OCR, który pokazuje, jak rozpoznawać tekst z obrazu i wstępnie

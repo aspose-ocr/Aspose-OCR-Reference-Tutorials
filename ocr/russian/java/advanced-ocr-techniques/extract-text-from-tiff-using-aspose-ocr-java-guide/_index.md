@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Извлеките текст из TIFF с помощью Aspose OCR Java в параллельной системе
